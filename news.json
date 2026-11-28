@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-11-28T19:00:28.784Z",
- "agendaCal": "2026-11-28T13:00:34.446Z",
+ "atualizado": "2026-11-28T19:30:26.580Z",
+ "agendaCal": "2026-11-28T19:30:26.580Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -28,6 +28,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "e3mpw4",
+   "titulo": "Internautas associam autismo a protagonista de GTA VI",
+   "fonte": "Canal Autismo",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYUgzMFV6LWZUT05mQWpITGhrX3Mwdl9nZTRNVnk2dWVwOTJsODdGbzdoSVVlZnZTY0NZeUY1QUJHckZsUU54TlJ4SmpZSXlyVUFfS29VTFNwdm1YRE1nY3NGc1VETnduMmVIekpiV0lPSVhuLXV2NTVVaGdvNW01aWk3di1KWXl0cVBzT3ZGVzZHSXNWQzFDbzBB?oc=5",
+   "data": "2026-11-28T19:17:29.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1cslq0x",
+   "titulo": "GTA VI não é só um jogo, é a radiografia do colapso americano",
+   "fonte": "Jornal GGN",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZXJoS1FTNHhhVUgwQjA2UVhHdnE1QXVIdjYwSlVEZ28weTdEalVkOUxvbE5Vb0hKd1dlU1M1SlNsS2tIYzVBS1BtbnJXRHlnbW5HclJXSkhJUXlhZGtVQ0pHb3ZXQ0pZTDg2MkRoN2JQb1NpSDJkVU1ET2FsWlhUbFJHd3VwQlNIcWROb0tydjhuenRSZjU5emNR?oc=5",
+   "data": "2026-11-28T19:07:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1hbui26",
    "titulo": "Áudio de GTA 6: Rockstar descreve sistema de diálogos",
@@ -1804,30 +1828,6 @@
    "data": "2026-11-27T12:39:02.000Z",
    "cat": "Lançamento",
    "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17cekaf",
-   "titulo": "Milho abre sexta-feira em queda de mais de 1% na B3 com dólar despencando frente ao real",
-   "fonte": "Notícias Agrícolas",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdHJUREh1aVY4aUNqU2EyRFRwVnJYblJtdU1VM3hWdG9GMkpOR283dU43YjNacTlhSTBuNlpwVHJrb25TWWRreUN0UDdBY0FqX05GcHRGUFVjUF9UbFd4NFRTRFhBTnRnZFNTMzFaVWhUd05Bd09pVTIyYVJFNHdULTlIWkdTZW1JNWlTaVBvWjM5WXhoVS1DWVl0bTVZR1Bsc3JsQWpmRXYzbC1zam1FLXlFajZGanJBQTFheWU0cU1LSnhKaGJFbDV0Vm5EemdIZTREY19HNkpIQXR6QW0wWHZyRzlndnfSAewBQVVfeXFMUDU5aTF3N1l1MXREN0cwWlA1bExTZFp3RWpmdGlvRVhKVTBIQ3Jsc20tbDhhT2J1QXM2WTFXTFdSY2hEd2pLU0F6ZmlLS0FVeXdiOHo5ejVsbXhLMS1MNzVPZ1JHODZXOGVxUHkzRmlMVnUyQnFqZW51YTJQTGF5a2U2ay1kMmlhMTdkNHJvQ1otb0dZWlN4dGwxVWo3UDdyeW41c3lXWFJESHVoSW1QTF9TaV9fRmgwX3laclBGRUZERGM3NV9SbTdIU1lxcFRZcVNpNFZLOWNrR3NyTUpLei0xSmV5Z0Nra1Y2cVk?oc=5",
-   "data": "2026-11-27T12:33:26.000Z",
-   "cat": "Movimento",
-   "empresa": "B3",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "vyurzx",
-   "titulo": "Panini e Rockstar Games transformaram as cartas colecionáveis de GTA 6 em cards de verdade",
-   "fonte": "Arkade",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc1hscmV0dkcyYmtzSjMwdnY2SlhrY1IzSG03Nlk3d1NUYTdVOWpoeDVTa01HeGdDaER1UUp6bk1MZTMyUXlTZUdpR3hoUUJqUXh0WUhac05Sajd2TXJ0clNfZS1tRzF1eVozTlZlWllJUmFJQVVfazFmcUhFOXBPTTVaaHoxbVdmY3VZWTVvdmZCa1NTM2k4R2dSck41TG9RRVlRZlYxNU0wTGQxbHdPdjRCdw?oc=5",
-   "data": "2026-11-27T12:30:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
    "score": 6,
    "marco": false,
    "avisado": false
