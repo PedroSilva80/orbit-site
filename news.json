@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T20:00:30.155Z",
+ "atualizado": "2026-11-28T20:30:27.715Z",
  "agendaCal": "2026-11-28T19:30:26.580Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -28,6 +28,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "19eob2u",
+   "titulo": "Galaxy Z Fold6 5G despenca 42% na Amazon e bate menor preço da Black Friday 2026",
+   "fonte": "Canaltech",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX0dhNGJnbU13WnhTYnBQWG4zZlZuOTEtd0hoVGw5TTFud0N3SXRIeWVVRXQyaWlXMXpPMzhfekJFSXBlZmliQmtqYVJYLXJ6QkxxVmNSeVdpQjM1aEg4SVR0SFh2dWZVQ0JqTXFmSWVETXA5UlVHZWxtUmF1bTlsY2t4Q3hMd2ZJLTBCZk9SM211ZTVfenQxMjZPVGYwcjZ4U1R5Z3U3YVQyV3ZxdmFwd2l5SDVfbVE?oc=5",
+   "data": "2026-11-28T20:02:47.000Z",
+   "cat": "Movimento",
+   "empresa": "Amazon",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "e3mpw4",
    "titulo": "Internautas associam autismo a protagonista de GTA VI",
@@ -265,6 +277,18 @@
    "cat": "Regulação",
    "empresa": "",
    "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "rsi2h2",
+   "titulo": "NeoSpace vence prêmio de IA e mantém negociação de R$ 2,9 bi com o Itaú sob aval do Cade",
+   "fonte": "iMasters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR1pTSFdwQ0I3ZlJxbjJSeDk2OWtFcURCTUNJOHdHdmxvbDl6b21qYU91a3hGSTVfdUFaTmdDdzFVRVlDZVd2UEhsb3ZaUDM5Mkl3eWQ1bzBXd0VFT2NSbGczTmswUnI4WkIzQVU2QzR6cEtjZy00bXdKcUlOMlNRTXZXMnBoMlJ0MkNZLUtWbUNhV1llZTZYaU53dHVFRUJBbzc4bUhoYjBxLTlYZzJNNnVGd3M?oc=5",
+   "data": "2026-11-28T13:07:01.000Z",
+   "cat": "Regulação",
+   "empresa": "Itaú",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1806,30 +1830,6 @@
    "empresa": "Bradesco",
    "score": 6,
    "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "7fon8r",
-   "titulo": "GTA VI: 5 fantasmas, mistérios sobrenaturais e onde encontrá-los",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yNHBmR2RZMmtUcUpmeHMyWGp2eGU2X2xKVHNmcGUybWhpeWZ5MGtpejdVMXlzSXVMQzVQSGkzRE9yOU1CUi1OalFBNDRkVlJfdm9zREtZRjgwT0hndUZiT1ZiTE9zb2hKTi0xMjF5SWNwVVBXVnJqbWxBeDlrdTQ?oc=5",
-   "data": "2026-11-27T12:41:51.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1b7inne",
-   "titulo": "Bradesco comunica ao mercado ida de Trabuco à Fazenda, mas não fala em renúncia",
-   "fonte": "Gazeta do Povo",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObVhBb0YzUnhhOF9GeGt5RnRvWWFqQ2FsVThodXhacnVFbFhrcFhCRTRNS0hGQnRQdXdHR2UxdDBkd0NxdWk2U2JnaDNkamRSNlhKRTlLVzh5VWlUZE5ING9FSEZBUjFrSmF6WHd0ZDVER0otRXNsRzYtSWF1bzZYYlFSNnN4eHVtOERFUElMVi12NDRCQUQ4Q1FVa3B3UUJKOUVjS0F5TXQ3QWMtdlZwS1FnWHFEbzItTmNxNzZaOWxLb0U?oc=5",
-   "data": "2026-11-27T12:41:00.000Z",
-   "cat": "Liderança",
-   "empresa": "Bradesco",
-   "score": 8,
-   "marco": true,
    "avisado": false
   }
  ]
