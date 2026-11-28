@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T22:30:28.508Z",
+ "atualizado": "2026-11-28T23:00:33.468Z",
  "agendaCal": "2026-11-28T19:30:26.580Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -48,6 +48,18 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1795905028508
+  },
+  {
+   "id": "1t2cks7",
+   "titulo": "Jensen Huang volta à Nvidia; investigação continua",
+   "fonte": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU01Qb3VGTEQ5anVEeE0ydEpyb2V0RzdLZDhibVVmZ2FxVWdPalZTTzdrUXBDdnlia0cxR3BJa09fNF94Mk50ZkhHQzByaF84d2pBM3VUWk9kS05PS3NhZ0E4ektlSFd1MGI2OUs3bE4tVXo0eV8xMXBpTkxYcEljV3RSN3JYdzJDMHU5WGJCZw?oc=5",
+   "data": "2026-11-28T21:40:21.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
   },
   {
    "id": "fvxbgn",
@@ -143,7 +155,8 @@
    "empresa": "Disney",
    "score": 8,
    "marco": true,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1795906833468
   },
   {
    "id": "e3mpw4",
@@ -482,6 +495,18 @@
    "avisado": false
   },
   {
+   "id": "aduug0",
+   "titulo": "Itaú lança com a Vanguard ETF que investe em 98% das ações globais",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMTRNWktnaEd3dDA1a2NtX0hsUURlUGQ5bmxUY0NhU092a1R5cVB0Ql9vMzVRQXAzRmFxV2w2aG9hVVc4aEFQUzB1VWRiQnZTS2lnQjlCWnotOTVOU3NxckhNRFU0bzd1QXdTZU9kMzF4M3V6bmZHY2xnbDhGMFFSeklpZ3NXU21kd0lkUjFycUFmN21wY2dnbW5oeHNlMGM0S0VJVzlLS0pEZ3d3WGdzYkZlYTQtWEx4Qi1EbzVXTVJmVVZmZG1DUU93akp4T00?oc=5",
+   "data": "2026-11-28T10:31:41.000Z",
+   "cat": "Lançamento",
+   "empresa": "Itaú",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "g8x6sx",
    "titulo": "Como o calote do agro levou o Banco do Brasil ao pior resultado da história",
    "fonte": "UOL Economia",
@@ -600,6 +625,18 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1rl5zhp",
+   "titulo": "Conselho da Nvidia reconduz Jensen Huang ao cargo de CEO por unanimidade",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT2NMNWc2SzVkdm54Q1VjZHpYY29OTDE0VE5uOXRyY0J4ak1QMzZPNDRiMmx6QUhsa1Yyc25XdnJMeThWRjJ0OVltZmJsMXRHMUhMcEZySXFaR2k5blEzMU1mNmN4ZGF4dDU1bXpONGxmaFJRZVRuaHlnalVZQ3dOcWpETlprZ3VWcHBlV2pNc3NRSnZJRmJxWGRuSEViOU9JajVBajhZUVNVRDZIQTd6ek50ZlR3U2pfRWdzUGZn?oc=5",
+   "data": "2026-11-28T04:10:13.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 9,
    "marco": false,
    "avisado": false
   },
@@ -1802,42 +1839,6 @@
    "cat": "Movimento",
    "empresa": "Ibovespa",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1a2uaio",
-   "titulo": "Empresas do Bradesco divulgam ida de Trabuco ao governo sem renúncia",
-   "fonte": "Tribuna do Paraná",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaU5MR3VtaXc5T2YwTE9RUVZxWHhYck9NVEg0UEhFTmpLcTFhRDNyUFNTVVJBdVhITkkzWUZubjZ5YW5WV2lFQ1ZuYTU3b2loUjRqSXlYZFlWRi02U3BJZXpjaUdmRmNnQWVRRmpMT0NPeVBoZ0FCeU5McmE5Z1h6YjN1dWNJQXY4bFVzZ3JtdnV5dk9KNjREYUhlajhIUmJ1dDlUbWJPOVdZUXYyR1RlLVJrOERjNDR4UVlEdXpkQdIBxAFBVV95cUxPUHE2dS02SkFBQzBHcXZlTnRqWERPY0VsWmJEaTNDajRHZjNsUm9KY29NVHdFM05BRk9kSjhrZS1nVVBwb2pGZVV0RHJvdGNoeERMSmRvaXhRemIwRjlELTIwUkNNaUFaNmNQYUNxM1pYLTlMalZxeTNPTGszbTF0Ri1aXzhjQVRVLTY3NHY2SEtnMlZDcXA2TVdvZWJabVNxMTM1SnFWZ20wVFY2eEVad3V6ZkVfQjBIZ3NOeXdoN0ZoWl9R?oc=5",
-   "data": "2026-11-27T13:07:00.000Z",
-   "cat": "Liderança",
-   "empresa": "Bradesco",
-   "score": 8,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1hng4bn",
-   "titulo": "Ações da Nvidia ganham fôlego em NY com receita recorde e nova nota",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR2d6M09sRW1vQXFpVEN6UlhvYU95aHRlVVN0bHQ3Q3NYR1BuSFVZekZDN0FBWko0cjgyTVVManlXODJQVU5oaFcxNXVYZVA3ODZ0SlhYMWltendYU1llYTI4VmdkT21SbHVjdl9ueVVPM1VMa0hxb0FEVGthaEFPUTB4d3FkLWIy?oc=5",
-   "data": "2026-11-27T13:06:04.000Z",
-   "cat": "Resultado",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hawj4j",
-   "titulo": "Ibovespa hoje: Governo anuncia Trabuco na Fazenda, dólar cai e bolsa dispara; veja destaques desta sexta (27)",
-   "fonte": "Empiricus",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPanItallJazhRQnc4TnI1aXpVZ2U1X05Xc25yWjN6VWF4VWhvZ1g2RjZUZ2xQTWZYc0M2SXNkTUk0dlNSNVFodkJKRHp0Q1JMV2NLWWc1MEJSNjVZUEQzOWR4TTNDRXdtSlJlRTZ1ZkRDMXgzeC1pNDJLNXZQbGRpaWsycXZYd2NCVnhIRHhNNEtLZ09CVVdSclpiVm5faEdrMHZBYzNFSGw2YXhQeTllZFdMSE1uTW83d0xGWnV2bk1YNHdTSzJadlJldURqZUNqZHRWMzh5cUd5SlZHZ2xMWVoxa2tyUDNxMnY5SUYtWUJ6X0E?oc=5",
-   "data": "2026-11-27T13:06:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
