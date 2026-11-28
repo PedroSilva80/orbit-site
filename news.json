@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T19:30:26.580Z",
+ "atualizado": "2026-11-28T20:00:30.155Z",
  "agendaCal": "2026-11-28T19:30:26.580Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -61,6 +61,18 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ong52o",
+   "titulo": "Desdobramento na Mega da Virada: como funciona e quando vale a pena?",
+   "fonte": "Gazeta da Semana",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUlg3MkVkdkpodkNWV3JKZHNEd2YxcGhkZlFqNkhpbS1WalZuYXZMczQwa21KREN3SHd1aUJqRE9TZ0E1em1KelNvOXVrVHZlUUhLNjdkSkFxd2JtMzM0NGxsVE9rdy1Nb2VfYkpFWmFfcHlXNTUwbHdWVG5mLTZ6VWZUcWk5T0F6enNjdFZxdXlIRTJYT3Z3Y3Zya29laVJoYTUwOTJybkQ3Yko5cTc0c0k2R1dsZw?oc=5",
+   "data": "2026-11-28T18:47:51.000Z",
+   "cat": "Corporativo",
+   "empresa": "Vale",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1818,18 +1830,6 @@
    "empresa": "Bradesco",
    "score": 8,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "11sjbbn",
-   "titulo": "Trillia, da B3, lança 42 audiências de Black Friday na Meta",
-   "fonte": "Let's Money",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WYmgyZjMxcjUtUkhKdkVyMmJvMW5uVHQwemEybV9KaVIzeTJoZGtlN0pWdFVUNXJoU2ViWUxFb1ZkbGtzM1N3a3N3WF9DWEN2MFFWNVl2eW5JS3F0eHJwVmpPUHFqb0RZaFdYSldaWko2UWsybkZJOU9B?oc=5",
-   "data": "2026-11-27T12:39:02.000Z",
-   "cat": "Lançamento",
-   "empresa": "B3",
-   "score": 6,
-   "marco": false,
    "avisado": false
   }
  ]
