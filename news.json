@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T22:00:29.982Z",
+ "atualizado": "2026-11-28T22:30:28.508Z",
  "agendaCal": "2026-11-28T19:30:26.580Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -36,6 +36,19 @@
   }
  ],
  "itens": [
+  {
+   "id": "30ivi9",
+   "titulo": "Jensen Huang voltou, mas investigação sobre o CEO da Nvidia continua; entenda os próximos passos",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYzlaZ1FmZVcydkRYRnByM05MR3hWT1d3ckxiNVVsWlktLVpLN1RuSDh0M0JOLTRBT2dRN1R6NmdjdVhjamdIMWlEVGEwczBJMTRfbHp0ekJobDdEZ1g5UkJXSC1Dbm9CazYxenNQQnF1ckxTZkxLTWdMMGVGUWpQcF9hMGQ0b21ndjdHSHcwR25hbC1CNFltQVZQM2x6ZFVzeVZRS2djNGFrVVZSNExIdTR6SWp0WGkxVHQ2cndPdEdmUl96TFhJ?oc=5",
+   "data": "2026-11-28T22:00:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1795905028508
+  },
   {
    "id": "fvxbgn",
    "titulo": "Take-Two freia Leonida, um projeto que pretendia levar 'GTA VI' ao Windows a partir de uma versão vazada de Xbox",
@@ -97,6 +110,18 @@
    "avisado": false
   },
   {
+   "id": "1cz0mj1",
+   "titulo": "Justiça do AP extingue ação sobre impactos do petróleo e MPF recorre pedindo suspensão da exploração",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNlNzekNkcHdDa1ZsdW5mUno4TnpFRERIeHZpNU12dUJtaUE1V184WW4zbUJBLWJ0V2JFVUZXNEhSbmJTVFlRcUdJZ3NZZFpsd1ZuSHZnUnF4QU1oN3ZqVzBVaHp3cHNrWkwxY2JQVGs4eW56RnZJb2Y0d01aSlZIQkxFcEFHZ29CRWNYS1dqTkxnVEd5NTlWVzJFM3QzMlVVbmtsMGlVanZqUzRfbVR6Y0k4aUo3alZWZUVYNzV0N0pVeTJIdHZnNHBaWTgzUU5OT0l4ZENISjBnbVppV0ZReElWZ3VNbDc4bmRNcnBranM2NGtITUpGeVBVbEhCakpVVy1FZ0hMdERLcVJmQ0HSAY4CQVVfeXFMUDZTc3pDZHB3Q2tWbHVuZlJ6OE56RURESHh2aTVNdnVCbWlBNVdfOFluM21CQS1idFdiRVVGVzRIUm5iU1RZUXFHSWdzWWRabHdWbkh2Z1JxeEFNaDd2alcwVWh6d3Bza1pMMWNiUFRrOHluekZ2SW9mNHdNWkpWSEJMRXBBR2dvQkVjWEtXak5MZ1RHeTU5VlcyRTN0MzJVVW5rbDBpVWp2alM0X21UemNJOGlKN2pWVmVFWDc1dDdKVXkySHR2ZzRwWlk4M1FOTk9JeGRDSEowZ21aaVdGUXhJVmd1TWw3OG5kTXJwa2pzNjRrSE1KRnlQVWxIQmpKVVctRWdITHRES3FSZkNB?oc=5",
+   "data": "2026-11-28T20:10:26.000Z",
+   "cat": "Mercado",
+   "empresa": "",
+   "score": 4,
+   "marco": true,
+   "avisado": false
+  },
+  {
    "id": "19eob2u",
    "titulo": "Galaxy Z Fold6 5G despenca 42% na Amazon e bate menor preço da Black Friday 2026",
    "fonte": "Canaltech",
@@ -106,6 +131,18 @@
    "empresa": "Amazon",
    "score": 5,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "24ea8a",
+   "titulo": "Percy Jackson, suspense coreano, investigações e mais: confira as novidades que chegam ao Disney+ em dezembro",
+   "fonte": "O Imparcial",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUDhxMUFoMDZ0dEpxV0FVNWhKbkZuUkJfdGpxS0MzWUdpdUlydUowNV9Pb3U3MExmVzRmWmptWmZ5a0lySzR3S3JPTndiMnNiVGdsWUJHSUlxN1ViVEFuUDRzMWRXZ2FhMnNlUjU2elBRMlhDM0t1VDV4UmxWTkxndFZjTEJqeHYyMlFOU3JReXV5WExOM1pRSGVsYU1vWkRMODZRbkwxRGhFU1JHd04yNjBONXlxcHFrQ2IzRUpNOS1waDZuYmhoNEZ3UkN6ZkkzWENjNXBTX1JkVTVyODQxT1dYVkFWa3FvMmVfbG5MbGphbDN5dHJLZmh4Yw?oc=5",
+   "data": "2026-11-28T19:50:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Disney",
+   "score": 8,
+   "marco": true,
    "avisado": false
   },
   {
@@ -1801,42 +1838,6 @@
    "cat": "Movimento",
    "empresa": "Ibovespa",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "10on07q",
-   "titulo": "Petrobras lança nova licitação para planta de bioquerosene de US$1,2bi em Cubatão",
-   "fonte": "BNamericas",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS2kyQ01zRGlnSE0tUGNtcll6NHBnQW1DQlQxeENNQ1dvN29jdUxhOTI4eWQzWU5pcEM1UTUtUDc2NmE1RXJCY0xQTjh3eEFzaC1VTEpOZTNjX1piLUNWYU1uYi1wandhWWk3SEV6Tk9keGdyRlgwQVZ6UVU2WkJySVlZYmhtVUZUOEFZVWc2TVRucGJZMHp6UjVKTFoxLVlfZnk4WlhLM1JzSlhVdUg1S2dLdUdxeWNad0E?oc=5",
-   "data": "2026-11-27T13:04:10.000Z",
-   "cat": "Lançamento",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "zbga68",
-   "titulo": "Altas de juros do BCE insuficientes para atingir meta de inflação de 2%",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM1lOVUE1a1FYVkV2bGp6aEFYdXY3SjVaaEtPNDRheHRGbE9xVnVfZzk5TjFVUlRYMUpHUXZrQkFkS2VTSEdWemFXRTFsdlpJeGs4VlYzRWhJN3BidTRXeWtNQzZERE16NEkzX0VRdEpLTlFxbFp3aDF6ZGVDVDlmS254TzJaNzIzMENXSTJodURYelZoUTlCc1FEM21DdlBjeFl0ZlZXZ2R5R0NuVWlGaUVLbnRpVHlfbHBrOUJR?oc=5",
-   "data": "2026-11-27T13:02:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15o4ao7",
-   "titulo": "Jovem de 15 anos desafia a Take-Two e continua a trabalhar num port de GTA 6 para PC com IA",
-   "fonte": "IGN Portugal",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVGFpWHQ4LTFqOC1wWkV3UXM0OXpuZk1SOWxfU0U4Q3oxVkFFRHFJd0I1SXctaTA3dlNWZ2szcGdfTEUyR29BdFBDZDJNeGlBUDZjVDQwZnZaRDk0Q3kyb2NuQTJuU1ZKOVhPdWxlZHhuSEhHQktSYmdoWFZRZk5ESnBhNXBIa2ZGWmozUU5qU2NxZGhNeHdCYUlFbmNkRmRZSmdrRVJTQ2FaOVFobHhHRUZVMUd0OVVILVZsSWwxMWtmek9pUUVMS3pESTdUeWpzWHM0?oc=5",
-   "data": "2026-11-27T13:01:18.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
