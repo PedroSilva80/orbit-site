@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T15:30:32.298Z",
+ "atualizado": "2026-11-28T16:30:29.112Z",
  "agendaCal": "2026-11-28T13:00:34.446Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -28,6 +28,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "16b7qso",
+   "titulo": "Dólar tem maior queda semanal desde 2008 e fecha a R$ 5,51; Ibovespa sobe 6,13%",
+   "fonte": "Rádio Cidade 99.7 FM",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOGlzR1V1akJPMFgzbzJHQ252S2RGQVc1b3hWVl9NQ096M3c0eE1CVmNHbkdHcHFNWTE1dGdCT2RHYUxHSzBBX3diZzA5X0M4Wjc4eHhEa3dOYS1UeVNqNWhyYlBmLVV5WC03dm5QRGNHUTNYMnkweFJpNVpBZURoTjc5ZmgycktmQjk5NF9jelQ2SlRaa20xZElnenJieEdjcmc?oc=5",
+   "data": "2026-11-28T16:12:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1imd8gx",
+   "titulo": "Só hoje! Amazon derrete preço do headset gamer Logitech G321 LIGHTSPEED",
+   "fonte": "Canaltech",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb28ydnVqSmdxZEhYRG5felN0cUdDNkcxR0h3cUptdEpPQ1JMY3BrZFF3ZjQtYWlnREdoeTQ2SUFNNkV3V0FtR1BUY2FLOE1TY3R0ZkJhQjVyVnZ4TXpsMVV2Mi13aV9UYnlaZVFCdFFaQ2pBQ0FHandGb2dROGU2ZXJ1eEt4cy02cURrXzFKenNqUFE?oc=5",
+   "data": "2026-11-28T15:46:24.000Z",
+   "cat": "Movimento",
+   "empresa": "Amazon",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1tpeze5",
    "titulo": "Apple HomePod mini 2 na cor vermelha vaza na internet antes do lançamento oficial",
@@ -1805,30 +1829,6 @@
    "cat": "Movimento",
    "empresa": "Amazon",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "100kfbl",
-   "titulo": "Ibovespa Futuro dispara quase 3% após confirmação de Trabuco na Fazenda",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcS1melFYdGZadHVjQl9TVFRtZncxeVloTUswQnh0QlJzZkcyQ3A2bk5xMS1BNTFkSHJmTGk0UW1JQkhTN1lLTEpTXzRkeGwxNThnR2c5bDFMWHVCUjZ3ZDJqYVlkOTVob2NFTXdWOVZ4Q29kWFVyV0h3ZmRlZkROR2o0VHlsWXZ1TUktSFRQb1QtNVRvRmNoaWpCRFJnamVyTUppaTUxeWFKR1VKX1HSAbMBQVVfeXFMTTQ5Q2lhOWRyTjFmUE40aVc1emxOc1NCcjBvQUVETVl6Qmh5NENHckZ3ZmpNVGFzV2JBekhLZ1JtaUptdXFSUW96RnVaMFc3LXpSeXgwUG5wUVB3UlNOY1k1RzU5aDlfRU5pM3RpaDRLQVJHQktpeHFKcVRGWVFuVXhPRXdEeUt2TEpHcTdTNExtZWVlUEZna2huLXBTdWRNeXVCeGEzckYyZURjU1FhTU10eFk?oc=5",
-   "data": "2026-11-27T12:06:20.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "v8i605",
-   "titulo": "Multiplayer de GTA VI já roda em port não oficial de PC",
-   "fonte": "GameFoxHub",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSnZTb05wYXJLMlBmdmRpaUluUkEtR2tidi1kVFBrMDY3N1o2RUNNWVh6WmdncXJzY0dQamt6aU5oU1FDSXlmZ2pOUU9uUlZJQzRBSWJyNElONzk1ZTEybEk3cjc0X2luc2dwUzFBMWw5N1dQVHJyWDVBS29TY0ZCT09Ybkh0NGtoTGNQQ2NENA?oc=5",
-   "data": "2026-11-27T12:02:56.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
