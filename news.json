@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T18:30:25.547Z",
+ "atualizado": "2026-11-28T19:00:28.784Z",
  "agendaCal": "2026-11-28T13:00:34.446Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -28,6 +28,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1hbui26",
+   "titulo": "Áudio de GTA 6: Rockstar descreve sistema de diálogos",
+   "fonte": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcHVhU1NXbGlnWVNzbUJ5eHB1TlVDTU9naTZqdTcyVlpmdmoyeGRHc1ZsTTRaT18wbm8wcE5sMEdJQS1yZWdjdWxlXzdpdHY1VHhqTlJ6WHBJQmY0YUNLNkRoYW1WZnc1akZnSEs2c0ZPRTgxTlMzSWtoaWVZb0k1NXQzWU4tOWZDZlVwNEpoOFlmSTFiMUxzQXBSdV8?oc=5",
+   "data": "2026-11-28T18:58:15.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ogy24w",
+   "titulo": "B3 e seis bancos anunciam a Open BRL, stablecoin vinculada ao real com lançamento previsto para o primeiro trimestre de 2027.",
+   "fonte": "www.portalviu.com.br",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcWN3ZU1qYWxmWnpZZ2RLWFoteUxyNEVQbXJGWWlXWlF0NXdueTh1ZjZoZ0M2ZUE3UklEbTkwUXNVVlJYb210bzVMRGZfSDNmUGNrSzdmWEliWXBRekZNQ1Q3OVVSWDZlN2c0ZVVtVDBvakZmdi13Xy1Jc09QallybnVLajdxOG5FdDBaa2gwamZTSGdKMTlRX01UM2Ewa24tRGpHZW1jQVM0SFpjQ3dvRXU2aUtiWmVHbXpkZkxxbEt4YWY0QUk3MG9oTTlmYmVCNW43eHp5aGV5TTh4djdNbHBOcXEtN05IdEZWd2ZIOWk0Wjl1dmc?oc=5",
+   "data": "2026-11-28T18:45:53.000Z",
+   "cat": "Lançamento",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1mifu0i",
    "titulo": "GTA VI: quando a fidelidade vira uma transgressão",
@@ -1805,30 +1829,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "r31c4o",
-   "titulo": "Buser entra em passagens aéreas e mira R$ 1 bi com aquisição em 2027",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV1NSV2hwU2dOM3FuVlVLR3hGYWFqNld2RjlkajlZOEgwMnlGQ0lVNkpRVzM4Y3pHdWVONTlnUTVWaUd3VF9nTnJDa3pzUWRvQy02TEd3Z04wSWRoRl9rRWF2XzZLN0tqUWtTSGdudkFvaVI2M2FWVFlTb0VnYXR6UUh1Tm9vMDg3NEFXY0t1cVBkWWtVR0tOSkNTRGt6SWp6U3I5MkJXc2xOdw?oc=5",
-   "data": "2026-11-27T12:28:31.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "l0uo4x",
-   "titulo": "Cade aprova sociedade entre Itaú e Klabin em negócio de R$ 1,2 bilhão",
-   "fonte": "Poder360",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMVZOTWg5eVlwajJnVTBZZi1WLVhkc29QSHdwMlNEY21ya0w0NDJwRXlNSkNLM2x1QVF0dHJzMnlkMWt5elM3ZnNjY1BxWExrZC1yMUZkeWQ2a1I4SnBFZTJmTDdtYVRSS181NlRnSWxKckNYbFhqWFhGbG16Nm5SVmR3RmVraWRGSDZnSmxNZ0pvSU5UaWhhdnpHNmtkazJlWV9SSFFCbWZ6b1dZTFhYNw?oc=5",
-   "data": "2026-11-27T12:26:58.000Z",
-   "cat": "Regulação",
-   "empresa": "Itaú",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
