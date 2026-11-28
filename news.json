@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T16:30:29.112Z",
+ "atualizado": "2026-11-28T17:00:32.346Z",
  "agendaCal": "2026-11-28T13:00:34.446Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -28,6 +28,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1146abu",
+   "titulo": "Google Play lança a divulgação do endereço de desenvolvedores solo em março de 2027",
+   "fonte": "Pasquale Pillitteri",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZlowdjUyMDQ2bHA3MUNHblp3SnZaNnVWcHA1QUNjU19RSHVFQXRaZG00eE9FSGNiUWdjUWptSUFnS3FIaktOY213SThSSXpCd3lHOFZGTVpQRHVGY1Y1Q2NuLXRQLWV6RC1DdXpEbnMtcWduSFp0djRUWldDRTNaSXlPNHc0SmRJM2lwM2ZzbUQ0ZWpS?oc=5",
+   "data": "2026-11-28T16:37:23.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "16b7qso",
    "titulo": "Dólar tem maior queda semanal desde 2008 e fecha a R$ 5,51; Ibovespa sobe 6,13%",
@@ -1816,18 +1828,6 @@
    "data": "2026-11-27T12:19:51.000Z",
    "cat": "Movimento",
    "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "9egtsq",
-   "titulo": "Black Friday 2026: Galaxy A37 despenca 65% em oferta inédita na Amazon",
-   "fonte": "Tecnoblog",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVTZ3THVOSjhpOHlJdnM3eFAzd1hsZFp2X2xLaWZRZjBHNjdsMXdJWlhuQ3BkR2xJLXpoci1XZ1RTWHZmMlhiUW03MF9JYUFxRUdPSWhKejFvNFR4UFE4b2wxc0NFcmgyZ3VIdTNzRTk2R1ZRbGFkd095aTk0dHVrQU4tdm5PNkQ3SDVtWHdnZG00cGlFdlpkZXpXU2tzN0Fa?oc=5",
-   "data": "2026-11-27T12:10:42.000Z",
-   "cat": "Movimento",
-   "empresa": "Amazon",
    "score": 5,
    "marco": false,
    "avisado": false
