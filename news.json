@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T14:00:36.075Z",
+ "atualizado": "2026-11-28T14:30:28.444Z",
  "agendaCal": "2026-11-28T13:00:34.446Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -28,6 +28,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "e1m805",
+   "titulo": "Box de mangás Dragon Ball Vols. 1 ao 21 despenca 40% e sai com frete grátis na Amazon",
+   "fonte": "Canaltech",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNWgyZ1V5bF9XaUVSTFpaUjd4a2wzdEhTUGgxVFo3N0JlMUtLYWNIcUVSazl4TEFfcWtpd0dZS1ZSM0NaSTBmRmtoRUpBUnVoOVZROTZiNWxUbUZzMFI5LXFZT1Y2c3pmaWNGUnZfODViSVVzRVp4aXJRNEJVTURQbWtzS054MHYwd09HNF9hajdKbzFiTS1VQ2xwZnhJZWxDcTM2WVJ3dUI5TC0tazZaX21HT3U4ODNRSEdsdXVyckhKdw?oc=5",
+   "data": "2026-11-28T14:20:01.000Z",
+   "cat": "Movimento",
+   "empresa": "Amazon",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "pzxcor",
+   "titulo": "CrowdStrike e Zscaler fecham fusão de US$ 43,9 bilhões",
+   "fonte": "Diolinux",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRFdKazk4S3VweEZTdEtKNmhiMGhyX0V3eHI5VW52YmpvWHNvdG5SSWpfZno0aHE0dmJibzN0RS02bWF6cjVpZTBmM1ExY2dQcVFBWDdSZmdWSlVRSThkaHRFRFQ0cGV1TDBIZTdOX0Jld1M3T3NLdWpYR3JpbnlraWdR?oc=5",
+   "data": "2026-11-28T14:00:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "14bxvvs",
    "titulo": "Efeito Trabuco, dólar em queda e Vamos (VAMO3) dispara 33%: os destaques do Ibovespa na semana",
@@ -158,7 +182,8 @@
    "empresa": "Banco do Brasil",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1795876228444
   },
   {
    "id": "1s0vhy8",
@@ -1806,32 +1831,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "1gukzh3",
-   "titulo": "‘GTA VI’ bate recorde com quase US$ 4 bilhões em vendas no dia do lançamento",
-   "fonte": "Rolling Stone Brasil",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSU1rTkw3SHNITzlmWWI3V25yVnJ5X0FhLTktX2ZwREpTNTZQalZLVTRnV1JLOUJQU3c1SU1lTkpYQUxWRnJObHB0WV81ZWVxVTJKZUxpY1IxZGF3dmlSZ2llbDcxbHFJNWdjUkZTbVdzZ3p4eDhwdnZFWll6eWc0TDNFa0ozcGF3aGZWdDVzcVNVbXBWckVUaGxXcTdwWFM2VjlSVWVTS3NUUTR4a0pXMDVn?oc=5",
-   "data": "2026-11-27T11:34:33.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1795784431589
-  },
-  {
-   "id": "15je3c7",
-   "titulo": "Fundo imobiliário vende agência do Banco do Brasil (BBAS3) por R$ 14 milhões; veja lucro por cota",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVUdockI2YTJuSC04c1h1eG9kT3owWWx5RndLODhKaGpZdG5IWWp5U1dkbkp1ckMyZ05GMzcwaXNtUjVqVWllaVc1QnNudHkxeUNsTjhiN3dMRWdva29FVDZrWnF5ODRwTGxXVVVEVTZxUDU2T1hLcTZvdHVySWFzS01RSk1ad0R6RXlUVEdUNVR3blMxcVlfOThVZzJQZ2VnSTVxWVRpTUV6RWo2UGhzS1NBMVBVenN1TEE2aUl2ejc3RlZ5T044Xw?oc=5",
-   "data": "2026-11-27T11:33:00.000Z",
-   "cat": "Resultado",
-   "empresa": "Banco do Brasil",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1795786227826
   }
  ]
 }
