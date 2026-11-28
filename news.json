@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T14:30:28.444Z",
+ "atualizado": "2026-11-28T15:00:31.235Z",
  "agendaCal": "2026-11-28T13:00:34.446Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -28,6 +28,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "5uyoq",
+   "titulo": "Calote do agronegócio leva Banco do Brasil à menor rentabilidade de sua história",
+   "fonte": "O Potiguar",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONm5ORTZCeXA1WTdPNFY1REtYaS13eHcwRTZySXJjWnVKeGNSNVlvdGxPRTdrdWZ3eTUwRElUMngydlNkNXNtOF80N0NaeHZxeFl3Z3JfdFR0T01FWldxOE52akk4d1VZNURXeHBHTVhiR3MxQmpGNGx3S0x1eVI2S0xncW5lUFZiQzhvTllFMWNoU3h0Y1l6Z2luYlR4WW9lTmVTSHpUQmV4b09BWEE?oc=5",
+   "data": "2026-11-28T14:53:03.000Z",
+   "cat": "Risco grave",
+   "empresa": "Banco do Brasil",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "e1m805",
    "titulo": "Box de mangás Dragon Ball Vols. 1 ao 21 despenca 40% e sai com frete grátis na Amazon",
@@ -544,6 +556,18 @@
    "cat": "Movimento",
    "empresa": "Apple",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "13497u3",
+   "titulo": "FII vende agência alugada ao Banco do Brasil (BBAS3); saiba o lucro por cota",
+   "fonte": "Investidor10",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN0R0MDBoYklHT3pDeUFlOV91dElhNDNmM25QVFFiUmJZemhRcGoxSktsX0NBOXpwTUpzbkU2RjdhclY3MS1xTGpwODdNQ01ncHBVUGE0dUdZbEpCRFN6dHpMSHBQUERWX1RqUS02MTBDNkxvQmxXZ3ZEMFo0cS1qMElNZDFaT002emxheGRtclpSZlBYWnNkY1RMOXk4V1V3b0wwNmF5QnBVMzdDLTRkUGhfSHJ1T25nMG83cW00MNIBvwFBVV95cUxQN0R0MDBoYklHT3pDeUFlOV91dElhNDNmM25QVFFiUmJZemhRcGoxSktsX0NBOXpwTUpzbkU2RjdhclY3MS1xTGpwODdNQ01ncHBVUGE0dUdZbEpCRFN6dHpMSHBQUERWX1RqUS02MTBDNkxvQmxXZ3ZEMFo0cS1qMElNZDFaT002emxheGRtclpSZlBYWnNkY1RMOXk4V1V3b0wwNmF5QnBVMzdDLTRkUGhfSHJ1T25nMG83cW00MA?oc=5",
+   "data": "2026-11-27T21:09:00.000Z",
+   "cat": "Resultado",
+   "empresa": "Banco do Brasil",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1804,30 +1828,6 @@
    "data": "2026-11-27T12:00:00.000Z",
    "cat": "Movimento",
    "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "r5q9k8",
-   "titulo": "Dólar tem maior queda semanal desde 2008, pressiona Vale e Petrobras, e Ibovespa fica no zero a zero",
-   "fonte": "Valor Investe",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRGdENW9FcHB1S2NRX3Q1X04xMS0xWG5oZlkxRjNkbVY2QlZYZmNFUFU4SUhzOThqLUxodHV4bXRwUWplamprZkg1NTNUeDh3cDBoZTFmRXVHUFhoSEpwVGs4LUdwdG5wUE9UVXF2MkxqTUNGSnJQMnlDZGY5RXR6SDZmemY3aU8yVmsyallIS0N3bWRIT0dHTjF6Q2pLdkQtWTg4Rjh5aFhpcTI4eEhELVpUM3FpY2F2VkFXV1MySV9EcTRNVDlIZzRnb25NaEgxNURWM090d05mTnVfRkRLYzlkdmFvZEJHM3FEQ3B0TXdvVEHSAYICQVVfeXFMT1ZzaDlMVllWblowZlVaUUZETVZtbFZVNGdycW9mRW40UkZyU1BaZ3RlMTRNby1zamtJM05ZVDV4OFBoYmdMaHJESmNPR0lxM185T1Y4ZkFqMllGeVA5UklTVWNlQWNTYjBqZEtObm5lX2szbmY4STZwSVBfc0hJeDE4alFWdVlFRTZXYi15bVY2NDVWTkJwRkJrampEQjVuWWhKV2lDWmZMV0R6Z2l5MnMxcHJsNEpoRlgxTmVHOHR5OEZ4WkpqaGVEczBHN1haeldFZFZsdkdyVjFuaTBIQ1pTZWFTb3NFOFNTeXdZWkRkRDZFWHU0UDNMSXJqakZia2NR?oc=5",
-   "data": "2026-11-27T11:59:21.000Z",
-   "cat": "Movimento",
-   "empresa": "Vale",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15qinlf",
-   "titulo": "Rockstar contratou antigo jogador de Gran Turismo para melhorar a condução em GTA 6",
-   "fonte": "Eurogamer.pt",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOazNwbzdxc3hDZ3Awc25UV0hYZGk1N3g1NkZrUkl6UWVXMjB1RnkxMXRxeks5NHdhZTdZNWwtODVvLWVodWdSWHBab3Bxak81UlVMd3NDelZnTG1RNGU4aXhvVDRfMkQ3eFJrRUtBZlVialhNTWh6bWdjSTJXbC1SN3hXQlJsUGFOckFYY05LUzk3UEd0elppajdzLXQ2d3V5RTNlV1Q3TERaSU1K?oc=5",
-   "data": "2026-11-27T11:48:50.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
    "score": 6,
    "marco": false,
    "avisado": false
