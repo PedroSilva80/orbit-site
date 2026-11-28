@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T15:00:31.235Z",
+ "atualizado": "2026-11-28T15:30:32.298Z",
  "agendaCal": "2026-11-28T13:00:34.446Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -28,6 +28,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1tpeze5",
+   "titulo": "Apple HomePod mini 2 na cor vermelha vaza na internet antes do lançamento oficial",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONjBISzhWV01PQnZZZ2RSZjk4Sm5IMnJZM081eTRJR3RQSTRIenJEd2g3Nm1uZGMwUHlhUWdSWmJGSFMzNXRjTUd6bVNoX2FqUjZuQkhOREtCU3o3QUV6aDAtQTFXek82YnlYb0paX1BPZXBMTElIQmtqSm5BZGdrUUNBdC1QNUtUUWVKb1RHMmJyZw?oc=5",
+   "data": "2026-11-28T15:10:37.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "mpkxx",
+   "titulo": "Ainda dá tempo! LEGO Harry Potter Emblema da Casa de Hogwarts despenca de preço na Ressaca Black Friday Amazon",
+   "fonte": "IGN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVFJOUFRyRjdacFBndTRnSUNKZi1BOU96OUc5Qng4TzA4eUJnV1VGYmtfVWFaSnMzaEc3UTFWa21ZQ1V2b1ZYMXpNeUJTaGpfTmxaVjlYSXFfNWs0bEVZLU51WUtSa0d2VDVFelJZTHllekVQS25SZUZFMGpvWmpGbnZIS29fY19TYkRtN3I3Y012bU5ZZVoyYWM1cHBmSzViaDNQUTQ2cW5aTnJoWmMwTm1yZWhBVGpUVXIyZ3NfaEtrMXk2NUc2WTY4Q1p3OEtKdnc?oc=5",
+   "data": "2026-11-28T15:00:24.000Z",
+   "cat": "Movimento",
+   "empresa": "Amazon",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "5uyoq",
    "titulo": "Calote do agronegócio leva Banco do Brasil à menor rentabilidade de sua história",
@@ -1804,30 +1828,6 @@
    "data": "2026-11-27T12:02:56.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "14pksbe",
-   "titulo": "Dólar despenca após o anúncio de Trabuco, do Bradesco, no Ministério da Fazenda de Lula 4",
-   "fonte": "O GLOBO",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdW1LTWlFNWZNbzA2NXNmbE5YQnlyc1AxeDdORVpNMlFvTDZkRWFDeXExWFRVemdCSHk1d0RXQXBGaWZLNWh2UmJ6cC1lNzZ0RWF5QzZwcmYzR1hYelV5OEIweWJkMlpwODAwT2dyNVVtZl9SbGMySXFTQmhpaGJQcGVMd0RXc0tKdGRmMDR1RmttYUhxMVpyRjdXUlRsbmVpeWRRSFNlWFVNaG9XQ1o3R0o5OGhPRktmM2tBUnNpdGNIX3g2S0lmY0RRLWMyeXdZYU5fMEZCVHlKekdTNHBTalFSWXhsNlZ1UjBDdkN6Tk3SAfABQVVfeXFMUHVtS01pRTVmTW8wNjVzZmxOWEJ5cnNQMXg3TkVaTTJRb0w2ZEVhQ3lxMVhUVXpnQkh5NXdEV0FwRmlmSzVodlJienAtZTc2dEVheUM2cHJmM0dYWHpVeThCMHliZDJacDgwME9ncjVVbWZfUmxjMklxU0JoaWhiUHBlTHdEV3NLSnRkZjA0dUZrbWFIcTFackY3V1JUbG5laXlkUUhTZVhVTWhvV0NaN0dKOThoT0ZLZjNrQVJzaXRjSF94NktJZmNEUS1jMnl3WWFOXzBGQlR5SnpHUzRwU2pRUll4bDZWdVIwQ3ZDek5N?oc=5",
-   "data": "2026-11-27T12:00:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Bradesco",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1hnuobx",
-   "titulo": "Dólar despenca 3% e opera a R$ 5,57 com escolha de Trabuco para a Fazenda; Ibovespa sobe",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JdE5zdDBPbHB0eXpjTmEtVWVOM28yQjdpVjZOSVBSUTBmZ1Z5dGdNNnZ0NWFUT3hWSmN1Wi1KbnVmaVd3OU1CTkR2N1h4Sl9pVEppejAyejd4dDBxcUVTNnNLQnl5enNXNkxrQVFvelNZRkszV2NXRdIBhwFBVV95cUxPdUhPazRUUjlWbHhCUHU4RDg1TTAyeERRUEhCRG5nVXVaYmdLWDNQa0wzUTRzOUJUeTBLU0xBelZWSE9zcnc4YzB6Y0RSdjFTdVhiUV9IbGtTeUstd2V2T0VOS1BEbjhVckJRcHhubUVxS2l3RDJsenBSRU42OWZhN2VMZjlZc00?oc=5",
-   "data": "2026-11-27T12:00:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
    "avisado": false
