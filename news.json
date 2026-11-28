@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T21:30:27.171Z",
+ "atualizado": "2026-11-28T22:00:29.982Z",
  "agendaCal": "2026-11-28T19:30:26.580Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -562,6 +562,18 @@
    "data": "2026-11-28T04:14:59.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "xwuids",
+   "titulo": "Petrobras mira produção recorde e aumenta previsão de dividendos em US$ 10 bilhões até 2031",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPN1l4NEpzQmhJNV9jTXJHTkk0N1NfNHlsS2RPSlJhNjN0MFQ1WDdJalpkdVZZU2E2MlphcHFHVHBWMkJ3cnJVZkpqMzJjYzk2ZmJvQ1RqcjFoUjlTcGdoZ1JDV0RYdW1welNLV18zUGlQNE40NmVyUm5mN21vN1pCSGc3RnMzV1loalpMVm9wOUZMMVZrTWk3SEh5MDlNai13MUdES3RkaUJLbDByUnFmWDl1MnRqWGt3OWlsRDNZUjY1R1lMM1p0d0Nodi00Nk1rUmVfWlZia3BRZlVRaHhJQk9ldHpTa2xiN05qNGJB?oc=5",
+   "data": "2026-11-28T04:09:27.000Z",
+   "cat": "Movimento",
+   "empresa": "Petrobras",
    "score": 7,
    "marco": false,
    "avisado": false
@@ -1824,18 +1836,6 @@
    "data": "2026-11-27T13:01:18.000Z",
    "cat": "Lançamento",
    "empresa": "Take-Two",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "bba792",
-   "titulo": "GTA 6 tem motosserras, mas jogadores não podem usá-las e a Rockstar explica o motivo",
-   "fonte": "Terra",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZkR4alNReWZyM08tYV81Z056WERQc2VIX0d2V0ttZjR3MERFcldpOFY2Wk4xLWFVZVZVUkstYm90bzVQRVgyRXdrN3ZEb3o0djNKM2Q5TTA2ck54Tkc0b1ZWUzh6MFQ0cmxLLXpVQ2JlcURCY2RJZWw1dkpmcmRtYmc4dm5fYmY0MFB6cXJUbVdnSG91YzNQdDVBZmR2ZGhVSlAybmtiN3RVb1pEWUwyQUpTX1U2ZTd1TmVaYmFXaGphTTVFanhoQmhCSUlnVWtZN2tsLVNmbEdyX0c4OXg0VFd4VnlQOW9VcXJFRzI1U2tTa1ZrY1ktVXE3WG9KOXI2Y1I0a3BpY3BPR1ZwZERLYTJ3?oc=5",
-   "data": "2026-11-27T12:59:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
    "score": 6,
    "marco": false,
    "avisado": false
