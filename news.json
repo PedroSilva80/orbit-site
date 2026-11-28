@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T20:30:27.715Z",
+ "atualizado": "2026-11-28T21:00:30.178Z",
  "agendaCal": "2026-11-28T19:30:26.580Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -18,6 +18,14 @@
   "dig|2026-11-28": 1795860032584
  },
  "agenda": [
+  {
+   "data": "2026-12-01",
+   "tipo": "Balanço",
+   "empresa": "Nvidia",
+   "origem": "Acionista.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxX1BGOGd5dTE2SmVOVnhGNmVWMnpFMVotdEJOYmFZQk96VlFSVWtZNnF3eHVKcEdLTHZGbXpkUWc0Q01DNkVEWWZhTW04ZUZWZDRNeDdPRlA5SFU?oc=5",
+   "manchete": "Nvidia (NVDC34) divulga resultados nesta terça; o que está em jogo para as ações?"
+  },
   {
    "data": "2026-12-03",
    "tipo": "Lançamento",
@@ -473,6 +481,18 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1795869027866
+  },
+  {
+   "id": "1w0ol1q",
+   "titulo": "Ibovespa dispara 6% com ‘efeito Trabuco’ e recupera os 176 mil pontos; dólar cai a R$ 5,74",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPR1IzLXprZWFZeXFXZTdXUktwckQ4OHQyZjY5TURreHV2REJBbExQSEdIczg5ZGhjU2c2RGkzb0NWNFBwaGllaE5wVjV5enFzaktzdFBCWFR3bkphckZMNkFOLXhYUTlUZ21zRndyMkVrMDdIUDc4TnJNRnNJZ1ZpcVNlMktBZ2JHTUlmUllLSTItV3ltSW5jMnF2SzZvcHdlUnBBay0tWWtadHVMcjRYSVNNNVdNRUJvYnJtSzJNekJIelZWc2NzN0VQZ1p2WXc4Tl85T2tpZV96ZXNlbXBKS2VZWklZMHlmLXdhcDBCb2Q?oc=5",
+   "data": "2026-11-28T04:28:50.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
   },
   {
    "id": "1vo2pvq",
@@ -1816,18 +1836,6 @@
    "data": "2026-11-27T12:47:00.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "cqcgd8",
-   "titulo": "Bradesco dispara com Trabuco na Fazenda; o que muda para a ação?",
-   "fonte": "Valor Investe",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ1czVUctOUlLOVdYNGI5OHNoNGpNX2JFYnhDODlYVTJEYU9fN1lNOGpPQVl2N0RsS3YyMW5OeHh6di0wazRYWUJMR0JHNGZrZ2V2dHBYQnRrN1pyQ2xrUVhvb2E4bldzRENhdHN1WHBCZU94MXZDTERrMFU3dVBNX2RoYjQxeG8wMXo0R0I4RXhoY0dsdFVqZ3NiaXRxZ0hGYXVQN1FfdlR5NkxYNWt1bkNVY3Nrb1JTZVBjLUN1dEtJdUlyclpYVUxfa1lHNk1rSWdV0gHiAUFVX3lxTE9vc3U4ZjBQRmxqQnViRjlVX0dKS3FMXzJIOGdfRjEyZTBITDM5cGMxQ1kxRTNPb2tmSDBxNjM5dkFMLWhYZXR6S0hTelpmaXItV3psVXdjRTZOWF9aNzJaeXYzSVJOTlNtYzNBRzBPUXg3WE9VYnR6T3p5YUtsOW93dTN0N0lrVkd0TmU3X1J3bDJoVzlxazgzWHJxQThvMVVDVktWRGc4MW1rNTZsM1plWjlxb08za2R6c202WGJlZHlKTEVHNFo3dW5VMmotLW9MeUNjT3hlVnRUeXNOTlYwSmc?oc=5",
-   "data": "2026-11-27T12:43:11.000Z",
-   "cat": "Movimento",
-   "empresa": "Bradesco",
    "score": 6,
    "marco": false,
    "avisado": false
