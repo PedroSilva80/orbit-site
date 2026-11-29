@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T13:00:31.533Z",
+ "atualizado": "2026-11-29T13:30:25.831Z",
  "agendaCal": "2026-11-29T07:30:29.225Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -45,6 +45,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "e2gg10",
+   "titulo": "RuneScape e Old School RuneScape sofrem ataque hacker, e Jagex recomenda que jogadores alterem suas senhas",
+   "fonte": "mmorpgbr",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWm85SlZ2ejFIVTk5NkY4T2gxbGVzTHRWX2JkQ0d4NlFZTUZVejFmYkJkSkF2ZGlWQlFlM2lJTmdFcGxhellDSE83WXEyN3BRSnFoRWtwOHIxYkFWUW01VGYyWHltVWNSQjlud045cW9GcWltSGZSLUMwUkNXSTJZSUZuQWNCRnJZSjN6M1hNVHpvcnRRM2dNcVlHd2FxUzJvdnB5cU1hd19IVE5Oalk1VHNzdk10aVREcXNnVEJ2bXQ3elViNDd0c3BR?oc=5",
+   "data": "2026-11-29T13:02:18.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "oyzbpm",
+   "titulo": "Funcionários da Rockstar rejeitam criação de sindicato após lançamento de GTA 6",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX01mTVF3ci1Yc2tUam1jWTB1QkVOZkZXWlE2ekZQbF9DQ29SREtaQ0hmREg5dTZDU1dlR0RTV2hVTncyeWYtLXJhNGpCNmJVbG1pVjNRSUlmdjZYWFBoVk9VX3lnRnFjUm1fTHZnbmFrM0lDSHJMR3I4cC1zME5XM3Eyd3RlQWdvN3lOQWZQai1RcG5QUDhsMmFISnlMUjNXdHpHeFRwbG43N0tlZzExT0dKMVZndjN2X1BYY3dxN1lZbXV2SnMwOXJR?oc=5",
+   "data": "2026-11-29T11:36:16.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "pan14w",
    "titulo": "Conheça Michel Dornes, tradutor de Uberlândia que trabalhou no GTA VI",
@@ -1825,30 +1849,6 @@
    "data": "2026-11-27T16:15:27.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "pw8ttv",
-   "titulo": "Atriz de Lucia em GTA 6, Manni L. Perez confirma que está trabalhando no jogo ‘há quase uma década’",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeWZMbWZyRHMwbTJZQ3NuaHlJaXJrdF9ucS1pd2xhM3VVYUxSbkdfNlZmZl9wRHh5X2NXSldDOFZid2tUSDFYaktDMmpkc3JDd3ItNERJeE56aFpkS3VBVVk2WjJOak5pWEVYM0h6TUE3U3I0S2YzazJVQml0cWJvZWpRRnRfWTE5cUZiU2ktYlBZcUpvQXZ2Rk83X0VVbnFhLUo1Y1hWaFBid29mdVFPZ09vWXlxLTU4RTJ6clZMdnVVMktnLTQ2VmxadWpxR3d1T1MzZtIB2gFBVV95cUxQbkdZbzJUdWhVcEE5cVFrNzBHYWJNNlJIRE04U1lkRkdOLU8xR3Jld3JQd2ljNGoxclFad3puRFZuaDJHcnBEaWNYVml2UHpRMnpZMnFRTmNMYmJfdHlSSzZaclVKOFRkSmJ4S2otOWtNUEM1enJzeTZBV19zTkJvN3lpU3FoWEoyczVQbGpCLXkwbmYxZVgzb1pyMlJ5Q3U5WmFPdVZXWUdIek1McnBKTk5kVEEtUkRPdDFidkJkUkRJWi1oeVBTVlNnTnBiR1FaU3p4RVEzUHZoUQ?oc=5",
-   "data": "2026-11-27T16:15:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1itk4gf",
-   "titulo": "Hapvida salta quase 12% e Petrobras fica entre as maiores baixas do Ibovespa hoje",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYnVOMl9LdVc3VmlLczZnNTdvc2RXM3Y3ZGt1TUQyd2NwUzF0SHVhNUx3SUQtREVJcURGNGNYTGt1SmVXcXhYdmlfSllDX1lzNVVPNV9fOVdYc184UVd0cTVycDE0dmpiLU1EY3lrTWJLM2NhYUMwdXpxcWRTd3RRRnJDSmdrb2wtM3VvRnBJS0g2ejdFa2NOYVhOcVFGNUwwc2FPUjQ3cEhDWmxRUDZ2Z21ENXFxM0V3LUNyc2hreklZa3djS0hXc2tkdWtidUotVnV3?oc=5",
-   "data": "2026-11-27T16:13:12.000Z",
-   "cat": "Movimento",
-   "empresa": "Petrobras",
    "score": 6,
    "marco": false,
    "avisado": false
