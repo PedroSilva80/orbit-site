@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T04:00:28.279Z",
+ "atualizado": "2026-11-29T04:30:26.220Z",
  "agendaCal": "2026-11-29T01:30:28.624Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -37,6 +37,18 @@
  ],
  "itens": [
   {
+   "id": "1vxx2ht",
+   "titulo": "Port não oficial de GTA VI para PC impressiona com multiplayer a 30 FPS",
+   "fonte": "mmorpgbr",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSVBmUUdmY3BlWjJnY3I4SlpMOVZ5YTNqVjFESEhqUmtLbWxUMXltYmZDQ3pjVENnQ2Z3TGN0ZnlFeFlBZDFUbFZ4OTFQcUtqWGNVb0VYaUhqU3g1WU56RTJKZGZZVmIwbS04bm8zT3hfSEU2YWFDc0RVWjY0Q2xiWXdmSHR0aUNWVURMbTZkWmNXNUFFVUM0MFN2RFE?oc=5",
+   "data": "2026-11-29T04:19:33.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "hhvxkj",
    "titulo": "Ciberataques com ARTEX: a atribuição da Microsoft",
    "fonte": "NeoTeo",
@@ -69,6 +81,18 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1mij2ol",
+   "titulo": "Polícia investiga últimos passos de jovem encontrado morto em Guarulhos",
+   "fonte": "Metrópoles",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUWNna20tWTZrNURKRHp5WGQxRVhCM3NwX3VWS1lrdVdXR0k4RUZzMUxLeUxpUUE3dS05SDdzSmkxSzdjZl9tdjhBaGxhUldTQzdNZ000MWFxOXpvRGFaVTU2T2UyQTlkMDFLZzVCRFJlejg5cmt2YzhZeXUzSTNYVWZOTnpDVlBvMG9BUWN5aG03cGNKX29BMTE5eWtnVVdDX2NjeVo1LUEyTXp4?oc=5",
+   "data": "2026-11-29T00:13:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1814,30 +1838,6 @@
    "data": "2026-11-27T14:00:01.000Z",
    "cat": "Movimento",
    "empresa": "Meta",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1bbiyfe",
-   "titulo": "Banco do Brasil (BBAS3), Itaú (ITUB4) e BTG (BPAC11) e mais bancos disparam na Bolsa",
-   "fonte": "Investidor10",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbVVKVlNiT0RpaEtPVVpOQW1BUElkenRTN18xbEVvSDhQYkdpb2Iwb0kxWEh5RlhxNjZVOW4xRUlLSVdiU01WVFpsd2JOMEgzWGhvRWJ6RE9tQU03WkRzbUxBWEtYSUVRaW1DbnRKNHdzejc4X0V6TUFFc0R5b0NwemxTYkVNdUtUaXVkWmlndEVGZ29SS3E5dTdJLXFoZ0Y3a0FDX2JWSml0ZG9rcVl6LTdRU2RtLU9EdEljNXpqONIBxAFBVV95cUxQeUlST0phd1JaRUVYT0J5RmNxUzJtVUk1Znh2cTVHUnQzNzJnU1NFZ1pON2JNTV9YZVM4TkVnV295S05zUnh5bnFQcm0tZWFsUVU4SXlVWnhlSjByeHUzMFI2Z21tMGFoSVl3MEt6YWRxeG52Sm1TWTl2SFJ6MEtPS0hQR0lHWncxY01QQ29SR2ltaVdmZ2VsdDVad1YtYkZvb183dXZLMXFaZDJCVThiTXM3ci10NW5wZmE3cVU4cVdiMFNF?oc=5",
-   "data": "2026-11-27T13:54:05.000Z",
-   "cat": "Movimento",
-   "empresa": "Banco do Brasil",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "u4y96f",
-   "titulo": "Ações de bancos e da B3 disparam após anúncio de Trabuco na Fazenda",
-   "fonte": "UOL Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNclgybmZzdG4xNU5tcXBjR0gxb19zUWI3OEZZbzVHTEw0NEdWSWRKc0VWZGVCRmQwREptSk9DNUpuRzNaZTN0dEhjOU42WTItc3FqY180bTdBTF9MbzFRMnhXWWNiTVRtMVZsSDNCSmJyOUk3TElVbEdPV0M5M29VNEZiaG96eGNPcEhXUkF2UGxmdXRUNjZralYyQTJIZW9GbEtxQjdiMGdQbmFaUHhiLUVGcjF3MGxYZ3IxamJDUzN2b180ZFl5clJHVENPWExV?oc=5",
-   "data": "2026-11-27T13:48:09.000Z",
-   "cat": "Movimento",
-   "empresa": "B3",
    "score": 5,
    "marco": false,
    "avisado": false
