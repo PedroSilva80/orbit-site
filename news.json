@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T15:30:30.453Z",
+ "atualizado": "2026-11-29T16:00:29.172Z",
  "agendaCal": "2026-11-29T14:00:32.708Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -45,6 +45,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ma0l10",
+   "titulo": "GTA VI: onde achar a caverna submersa com meteoritos e uma faca lendária",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PeWc2Sjd3YVlPaEhOTWdWbVFRWWttWWx3eVVqUkdmV0s2SzVJRVNWYko1YVRJRGx5LXhHMEdUQ3VXSURqSXNhZ1M5b3k1UGNHRHl2QzB6Mlhxb21pYk5Yeng1SVZRN1dESUU3MzN0UWpreUVUTG9aRkdtNTgwVzQ?oc=5",
+   "data": "2026-11-29T15:42:30.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "19pnt6o",
+   "titulo": "GTA VI: onde encontrar a Ferrari SF90 Stradale, o carro mais rápido do jogo",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX2lrOGlhck45RVFnZllEOUhub0JNcWJNaE1uZW91Z1ZRS0xrNzlPbWVhMHhZQkNYaTRxU3J4TjJpcEVDb0Vtek43RUZsRjdzX2U3WlFFRkpEbVdTNF94TEpMSUczQ25WTnY3cmFILURjX3V6dElUOVZjWVN3S0dVdQ?oc=5",
+   "data": "2026-11-29T15:35:02.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1krjogu",
    "titulo": "GTA VI: onde encontrar a McLaren Senna, o carro mais caro do jogo",
@@ -1826,30 +1850,6 @@
    "cat": "Movimento",
    "empresa": "Ibovespa",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "vpkwhl",
-   "titulo": "Petrobras recua com queda do dólar e desvalorização do petróleo",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU0ZySU1sT1RQRERCQ1UybWRqT1JHZnowWi1aSWdkWWVCYzAyRk5QVXlZekYzOUp2cDd6ZDBUZk9DcmozMm9Jd191U09sWDlLd3hqcGFlV3VsUTJ1Q3YwbE9jVzhRNUgxcUMzZkZFc2RFcTB3VEtZUERQY3RiODcyb0x4d0tiaGl3XzdhdS1TNXJmakNqVEh6RjJMZEkxZDFLNnFjZzhxbS1aeTNlTXQ3eDRTRUllc3RlcXJQenJn0gHMAUFVX3lxTFBaT1BJSWJITVZaQXdHYkFpdHdUbDc3YjZmSlRlMTRYRk8wcGRJRzVwRFBvdm9VeUg4Und6V1dvZjBxZ0ZDeWxjQWVBSm4tU29KZVpXZUVfN2UyYTlLVGx4czBOZ0RFbk5zWHgySm1fck1mU1BNWlJCTXowY3AwSkswMUxVMWdzaUhiUWtwZVpTdEQwS3dHdUY2cmhjb2cxRDY3ZjVJQ1A5ODR0RWE2NV82ckE5WVFVV0tCaUdBWFl6YlRFUjctTk5TSUZJbg?oc=5",
-   "data": "2026-11-27T17:13:43.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "bqjht3",
-   "titulo": "\"Extremamente desapontado\": Denis Villeneuve não gostou que a Disney colocou Vingadores: Doutor Destino no mesmo dia de lançamento de Duna: Parte Três",
-   "fonte": "IGN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ0VMekxQdi13cWRSdmc0WUs5Z0ZfWFVlTEZvb1pGVmVPTGNIRGNVVzZ4eEVDdlBicEg1aXV3TTVmemJYYTl1M016V2tMakFFeUczYWZWMWZ2aUI5VzJhU1ZjeGtNSWJ1akRXd2pWY3liVUVuT0J6cnZYeWs4M0hMNzJlQXBOYmdLa2Zhb1NXYzFhUThxY2kwd29OcGFTNmZyYTJiT01FaUVia3V5OEhwYlg0X2R4bGpEZ2JiVEp4ZVRWaHBGVmVPbGpjaHlOR3RLNjF3LQ?oc=5",
-   "data": "2026-11-27T17:10:15.000Z",
-   "cat": "Lançamento",
-   "empresa": "Disney",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
