@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T11:00:28.076Z",
+ "atualizado": "2026-11-29T11:30:25.926Z",
  "agendaCal": "2026-11-29T07:30:29.225Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -45,6 +45,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "17fw5j2",
+   "titulo": "Vários usuários mostraram ao vivo como 'GTA VI' frita seus consoles. Por enquanto, não é para perder a calma",
+   "fonte": "Terra",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOcWU5dVJuaGxDMi02MnQzOHpmMTRBMVZwTzV5dk1PQmpxWGprYS1RT3RZUDhtRllsc2kyMjJBM3h4QXlOd0VyQ09oVk5UbDdWU1RHYUVteDd6UUhSalhOSEkyaENncHRPemlEdzd0Z000OGpGWW9qblRna2F5dy1sRjNCMks0Wk5taFlTSzlSU09Qd3g5SU84SF9XZVdOdHV1eU1hVlc4NzRua3AyZU4xOVFsSGh5ZnhZdmFMYzd5aWlaNjNGcGtVa00zYjlxREs3a2g2NEstZVlYaGxDMWxPZHhwdE9idTQ0SXlHUk1kaEdWRVJab09hNjlUNS11NVRSeWt6bzVNT25NTkVK?oc=5",
+   "data": "2026-11-29T11:07:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "10sazoq",
    "titulo": "Vale a pena fazer staking de Ethereum? Rendimentos caem enquanto o staking bate recorde",
@@ -1835,18 +1847,6 @@
    "fonte": "ativovirtual.com.br",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTXBVbGVza241TG0tVnZHcmEwRmZxWnU5SHc0c1d4SFNUZlJ4MFFwN3Q4QzlhcFo3TlIyejRhTVVtNmpkU0lCRXVzcnNQYkhRMUVEMHh3S1RweGJ2endTNFRjNHBHdzNZTUtBTEcyOTNVam5NN1RLRjc5U0huZ1hka3dpemtLWHVjSmhiYUdfUWpDVHhsNTNRVQ?oc=5",
    "data": "2026-11-27T15:47:46.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1gr8quc",
-   "titulo": "Rockstar contratou finalista mundial de Gran Turismo para aperfeiçoar física dos carros de GTA 6",
-   "fonte": "Proddigital POP",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTGlhYXFkTFlIdGdKV2tTS2Z3dTY1VFo4eFlXRmlySGN0a2dfUWZTMGxXSTVhWlhGcEdYbHdlSEVZWFBiR1ZqdkNYcjhXSU1wNTJzTWttdEZsVGw4NU5tcm5aZ2hCblhOdFVwazNoekRuamZmSElUaUtBbDNCV3cwWGlCVE1GZWtFUVV2S1pES0l5aWg0bkstRjQzNm5sdXg1WUM1VEtiSlhJSW5HOXFnVWszNDJhbHIxdjhwMWwteWhiT3NXVlZLQ1pSa0dkX09yNDZ1c0U3akx5UjRNdjF2YmRRVEdBcEF2ajBwZVI4NEl0VlNk?oc=5",
-   "data": "2026-11-27T15:43:58.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
