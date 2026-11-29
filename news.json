@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T10:30:27.233Z",
+ "atualizado": "2026-11-29T11:00:28.076Z",
  "agendaCal": "2026-11-29T07:30:29.225Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -45,6 +45,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "10sazoq",
+   "titulo": "Vale a pena fazer staking de Ethereum? Rendimentos caem enquanto o staking bate recorde",
+   "fonte": "CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xSGdQVHBKLWRjdVcwbWZ1LTBtdnluVUJOVUFWNlgwU29SazFVblFvRHIyV2xRMEJHbzFiTDZlU0dqLU9jaGRqNnpjektRdG1ISkZZMnBnNkEwLXRiZjF1ZEt3NHA3UlZuRkFiTkhUNkZJVUZQVjRVeHl3?oc=5",
+   "data": "2026-11-29T10:30:52.000Z",
+   "cat": "Movimento",
+   "empresa": "Vale",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1bht7s2",
    "titulo": "GTA VI e violência: como proteger crianças nos videogames",
@@ -730,6 +742,18 @@
    "cat": "Movimento",
    "empresa": "Itaú",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1m8txsd",
+   "titulo": "Sebrae lança projeto para transformar Vale do Catimbau em referência no ecoturismo",
+   "fonte": "Blog do Magno",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVE5oUTFKNnhYdXZYUFp1eFJLRjFFRkVURm9OQUtkRjBEMGFwUVUweEVaUlRIVFRYajRmRUQwSl9JbzNKUi1lTEw1NWp6WFlSY1dYWDJTOWFwWWJRTkRzWEEwd04ybGN5ZEowcnliWnBJazUwcXQwWjB5TjJWZ1JkZE1EX2RsZGs2b0VrYXFBSUtjRlhrLXVYNDhkMThuSzFpMVRpNTI4QXRoaXJ2dlUw?oc=5",
+   "data": "2026-11-28T12:43:46.000Z",
+   "cat": "Lançamento",
+   "empresa": "Vale",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1826,30 +1850,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1sqdkbb",
-   "titulo": "Chefe da Rockstar explica por que GTA 6 traz mais consequências para crimes e violência",
-   "fonte": "Tenho Mais Discos Que Amigos",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY19QQ2Y0SWZhdS1wSjUzZjI1QzVEMExyTnZ1b0hSRHltMm5zejVyUHJ5R3QzZnN5OWFobkxocGt0bVNaZDI4RHR1bjEwRngtRkZ4SGRiaUF0aTkzRk5CLUFOLUtVTHE1R2QtMVAxSG43eE9IQmtDRXdWTFZSN1ltZjZqT25MbGNMR0o2X1JTVmRiUndHc3ZfWnFKUk1FeklZNGlNT0JVXzRRWUxTV0dR?oc=5",
-   "data": "2026-11-27T15:40:54.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1w3fiq7",
-   "titulo": "Retorno de Jensen Huang ao comando da Nvidia gera críticas sobre sexismo",
-   "fonte": "Vero Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQWc5eWRqVUFRdkxqcW9uRWswWFFrYnhCczBlVlRGUG1xbWhxVjVGODRBT2NRS1A2NThxaHhjZlY0eDM5cU85dkNKX1NBMk8tM09fUjV3Y3d3T09aOHEzeV9HSHU3T0JCbzZRVHRGcnR1OFlNLWlkcW5LQTNtaTlwa0s3NmVwamV4ZnRzMUtxeTFTa1oxM2tUNzRFbG5JNUNLZE9zbXhGWnhwSkE?oc=5",
-   "data": "2026-11-27T15:40:00.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
