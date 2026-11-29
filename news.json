@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T06:00:29.816Z",
+ "atualizado": "2026-11-29T06:30:26.991Z",
  "agendaCal": "2026-11-29T01:30:28.624Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -36,6 +36,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "o85bgk",
+   "titulo": "GTA VI vende 47,8 milhões de cópias e bate recorde histórico",
+   "fonte": "TV Sim Brasil",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV2Y3ZjJLZE5zSkd1S2hVNDdGV3JseG00cVVuZnY0ZklMSThJMlBPWnRPQ3RpUDRKZ0JDeE1oRk5NUkpGMWlkM1JGbjlSTndHTVFFOVFrdUFsTTNpeHVHU2pFZ2Z0dHpsWnR0aVN3bEdqT0lpeDhXb1A3YmJOZ1A4Nzh3X3pwZWlNeXRwdm9UX1VpQW5mell2T1JhTTAtQjVEcWJoejB4cHdac0wySk9FUg?oc=5",
+   "data": "2026-11-29T06:01:34.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "b785z4",
    "titulo": "A comunidade de criptomoedas está indignada e criticando a Netflix por transformar os crimes de fraude de Sam Bankman-Fried em um filme romântico.",
@@ -104,6 +116,18 @@
    "data": "2026-11-29T01:37:30.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "16jnmdn",
+   "titulo": "Valor líquido do ativo por ação de Petroleo Brasileiro SA Petrobras ADR Cert Deposito Arg Repr 1 ADR – BCBA:PBR.CI",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcjVnRXZRendHTnlkSk11TXZxVi1Wdk13M0RVQXh0NmxtdEpGalVfbG9YODZYUTBsTFZ6TVc0M0gyOWg1d0RPNVZmdUIteEtpd1NuU3c5QVpSTzRrVjNQTFRIS0hYaHpwU1BNTmFCZlZFZkswNGpfWXQ2eUp6WnJVYm90SGpVVEs0N0xybjJMc2lIeTAybkhhcw?oc=5",
+   "data": "2026-11-29T01:10:28.000Z",
+   "cat": "Mercado",
+   "empresa": "Petrobras",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1812,30 +1836,6 @@
    "fonte": "Canaltech",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWnhlbklOYVVNZEFVVU1TTk1tY2stRmpEbFhrZkR2WXhRR3pndE1ydnBKcnlqV1FBUEpPQWlvelVReWpKT3ljQnRvREVsS2diSlRSOE1VWkNaVC1ESVdaSkVJSzBTUF9Pd0l5NHlFLXVBaWVTQlc3d3NRUndhY0NLb29FT2tQd0JVRDl1MmQyb0ZzTUxwRnJtUFdxMVdKRmZySmREcW9HSExaU3V6NktEU05WYw?oc=5",
    "data": "2026-11-27T14:11:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hbn75k",
-   "titulo": "GTA 6: o parque inspirado na Disney World que a Rockstar decidiu não construir em seu jogo...",
-   "fonte": "Sortir à Paris",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPNVF2Yml5TTM5NmpKNGxiS0YzXzBlNHhSM04wM01LTkdUZTR4UkpKRFJUcHVaYkkxQnZTbGdBNUpxS1dzd2dUcFdpbGdSUkFZZE9yaGhDM29YS0drVEU2U0RTNjNxdzl0OE9jOEl5R2xrdm5CTlhOdW9uQVdkQ0lRcFRacHcxSGEwT3VVNDdPQ3liTlc1TzNnYlBtY3VPSEw3NGpjSjl4Ukpvc0RzYVF5NDZsU0NRSnp3Q1FQbnJMRWRfTHQwN082aVdxaHVfOG5WSWh2N090Q0hyMXZnLXExVUM5QWJ2Y0w0ZWM3S3NRMWFaLVlS?oc=5",
-   "data": "2026-11-27T14:06:07.000Z",
-   "cat": "Lançamento",
-   "empresa": "Disney",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1rrbili",
-   "titulo": "Chefe da Rockstar North sabia que alguns jogadores de GTA 6 “rejeitariam” novos sistemas, como os perfis criminais, mas insiste que “você ainda pode fazer tudo o que queria fazer antes”",
-   "fonte": "IGN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUktqOVgyOXpkbTdCeTliMFRobExRMGlCejhGMUFjYURCVmhFVnUyMDJZck9DQ2FsMkVYb2dHcXkxdHIxZUg2SEFaQXlwUXJzbkJhdmlXM1lXeHRtRnN6MzZ1SUpVSnNiZFM1MW1fN2IzYXRXTGJpUmhWcE5LdW14UFhqU213OVNVSnMwVUFPQWlZbjB6d0dxOEJ0X3dVZU50dms5SUh4YjkybmM5ck1abTFJMDhnc2Vzc1JKZ28tUHdnRTV1endVMlFXczU4djdZR2hLXzdHbk40MDFoTGNn?oc=5",
-   "data": "2026-11-27T14:05:20.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
