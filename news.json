@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T02:30:25.429Z",
+ "atualizado": "2026-11-29T04:00:28.279Z",
  "agendaCal": "2026-11-29T01:30:28.624Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -733,6 +733,18 @@
    "cat": "Movimento",
    "empresa": "Ibovespa",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1hh9zta",
+   "titulo": "Stranger Things Prequel Spin-Off Other Worlds Ordered At Netflix",
+   "fonte": "IMDb",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnVDlxcDBHVEdHQ3pyT2w0aEoyY2RwMUlIVzJQT0FmaW1jR3dycG8zWTU5V1NyRDVwQWIyVlV3aEF6TnJ2V2ZkbGtrdnBzVEZnZUE?oc=5",
+   "data": "2026-11-28T04:18:43.000Z",
+   "cat": "Corporativo",
+   "empresa": "Netflix",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1827,18 +1839,6 @@
    "cat": "Movimento",
    "empresa": "B3",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "11lwx7z",
-   "titulo": "Por que o GTA VI mobiliza as redes sociais mas as ações da Take-Two seguem voláteis",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQS3Z1eVluV2Nfa1drUlkyS2lveHJqRXM1MGFZd0hYTDZwR1gxZ200elAzNjZ3OW03SUJmUEwySWlmMU1EUDI3M3dsOElDR1k3Q2JwZVdVdlZtd1F1OHZlN2NwcTQ2dXFuVXZ0cmVGZmN0bkcxRmMxVzVoVkt5YVN3aUpiNS1jcWNFVUZqeDVGS0ZIazVIRFBXRWRDN2J4U1dUcm1mSWZwWnpjTFhiakJGN3dGbHl2M3BBNWpmTnoyZ3djbGZQSFNoOV9CVFZIN1VQLVpVc1BqemYxT0RzcUx1dDJpNG1ZZ9IB9AFBVV95cUxQeUNzUmpvV05nMUVPWXNxLTFSLWZVbnFudThVdjZsYzdyMHdHbGRVMWhiX0stdFhTc3dsMHBmODhtMk1fVUh6TUtVS1UzTWxmaGkyM0RFUEE4djJSX09uVzFJRVpLRjVudWU5d2VRdWc1b00tOEhxYlN2VHdxSmtPYUpucGZlOXFDYWFuSFZiU3ZhZ3FFTnpsQ0dGSlVmVWo5MzJjanFxX0d2VDEzU2ppQmRzaktRandlQjZsaG5BTEpldWtydWpxdDlmeG1UYVhwbXU4aEJoUmZyaDVpdk5mODFIbEZlaU5laE5ZZ0NWbExybmJz?oc=5",
-   "data": "2026-11-27T13:46:01.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
