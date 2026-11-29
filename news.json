@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T08:00:35.077Z",
+ "atualizado": "2026-11-29T09:00:28.846Z",
  "agendaCal": "2026-11-29T07:30:29.225Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -19,6 +19,14 @@
  },
  "agenda": [
   {
+   "data": "2026-11-29",
+   "tipo": "Lançamento",
+   "empresa": "Netflix",
+   "origem": "Itamaraju Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWWhtSXVaWFR2NmdZUHlGbnVEcF9NUXdGd0FQb19wNG82bnQyTVFxMlRoMmlnN0VrdGRmQmRLLTMxeUpoOVBWOTE4S3hrcDZzcUI3dW5SS0FBU0dfZjJUcFVtaHlURUkwQWozdHBHMWtxVE93N0oteWtkTW9tNHN6VlJpdVR4bko0YWN4dTY3SjQ4U0ptVFI5a0Z4QUx5aWVRSjh1Wi1WaHlrYWxnTjZkcWZ3Vnp5VW9P?oc=5",
+   "manchete": "Série médica da Netflix estreia com 7 episódios neste domingo (29/11)"
+  },
+  {
    "data": "2026-12-01",
    "tipo": "Balanço",
    "empresa": "Nvidia",
@@ -36,6 +44,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "de24g2",
+   "titulo": "Amazon lança máquinas de café (estilo Nespresso) ao melhor preço de sempre",
+   "fonte": "Magazine.HD",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzBMTWFsTEFELTRsTUNXdURFdzM2dXhkSXo1SFprdmFwTHMtNXF3VkJ1RDMyZXRxYkF2TGtOdjZiNU5HS2I0dEFSYlhzNDNJVzRJa3ptUFRsZUxEVHVidTF4SllyNHljMjZnbkRGRGxfUUtuTTJSWWxiNFFLUHBwRGtERHlOWG5ZQU5hcExqUTBIakN2UU1mNTN5blNEWHI1b1E?oc=5",
+   "data": "2026-11-29T08:30:49.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1pbizvs",
+   "titulo": "Todos a Bordo: Mona Lisa a GTA VI: 'Piloto Picasso' desenha obras de arte com avião no céu",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWGkwTElpaDNjcTVaV0pONXl6M0JKX1YxYXlkbWdQdFduOTB4dXcwNDlmbGNqN3FDbUo3cmNwTmpOQllWQ3dzX1JHUHNCUm5TQ1llUTdPUF9tSUFRUVBxU240U0VGZlRDWmNWazMtQjE1UWY2ZmkxRFNOUXVuN2xnY3VYWENpR09xVnA2TzVXRkpTWEh0bmtBeTV6RVdVR1NSY1d5MHY4dDVPbFl5SmlYYjE0N0xDaUg3MF9mdDBHWnNZWDF6R0VkZkNZNzBpZTdPTUs5cjB3?oc=5",
+   "data": "2026-11-29T08:30:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1b7c4yy",
    "titulo": "De EA FC a GTA VI: como os videogames viraram o passatempo favorito dos jogadores de futebol",
@@ -80,6 +112,18 @@
    "data": "2026-11-29T05:20:20.000Z",
    "cat": "Movimento",
    "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "18vktb8",
+   "titulo": "A Bolsa de Valores do Brasil (B3) lança a stablecoin “Open BRL Real”",
+   "fonte": "Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY0FfM05xbEpacEpVY1RYVHlyZlZ6dEdWVzJlV3pQTWx4eU1HZWpRMndlSFl5cVdqMWsxME05d2dSS1hlZnBXaGtYcl9VR3U4TzRjQ2pKbzhXaHdWMV9IRkh6Q3ZKNEozZDM3Uk1GcjZmNE8ybm1IQ0k3c1BmUmhJUzczR3VKYzhmVXpneWF5TlZhZUQxSlJYMTFtZkpNbU1nUFlzZHppamw?oc=5",
+   "data": "2026-11-29T04:40:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "B3",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1803,42 +1847,6 @@
    "cat": "Lançamento",
    "empresa": "B3",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "jscj1e",
-   "titulo": "GTA VI preocupa instituição islâmica por violência e magia",
-   "fonte": "Jornal Correio do Brasil",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ0FQVkczUlZGTkdfMlBlZEFNUHRyd240RENpR3hDczVMVEU5MFFqTG5iWVk4Z25RSTU3Q2RzOVp2WW9RbTRFbWg3QVdNejA3WjMxekZ0V0oteE4zWHFXc1pHb3doa2UtUkM2ay1FNURLeUdzN0JOQjVWQzk4d0p1LWY2ODBhWFhoVkk3Y0tR?oc=5",
-   "data": "2026-11-27T14:47:01.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1stfiog",
-   "titulo": "CARAMBA! SERIES S MAIS RÁPIDO QUE O PS5 EM TESTE DE GTA VI! E O XBOX ONE IMPRESSIONOU!",
-   "fonte": "Xboxers",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS01yWDRtVXdQTlBHQTZLSVp6Y0VhcW1wNTJiMVg4ZC13dk04SjJIUUVmQVp4UFlqelM0ZUVKWmpySTdURHQwZDY4WkxzRnB4aFdiSDZxUW13TklSd0VBaTB2VS1DNG1BV0FEbzVqSmItTHNGWGhPYW1PSTJBTzFmekRzVUFnSmlxZlVSVTkydjhiLXYyQW9SaEk4VS1vYXVfOUNiSUVsRXhWZEk?oc=5",
-   "data": "2026-11-27T14:42:51.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3eg7y5",
-   "titulo": "Dólar cai a R$ 5,74 e Ibovespa dispara 6,07% após anúncio de Trabuco",
-   "fonte": "Agência Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ1k0cE9OLVdLOHl4eWlqX3dTd2l4TmVZUU4yNlVQWHhQOVRJRXNhdUNHdmhOOUdjaS1IYWs1b2YwR2V6R0lyWXNCS3NkRXl4SHNiVjRiMGxoR09WXzRWVTVmZDdUS2E3c3hqYk0yV28wQVhnVEcwZlNBT0NreFlNWHJyb2ltbXJUZWhaQVBrYmtHSkg1WTB6dVdBSWxKcE1wNHpxSTI1WUt0dmVBMHg1Xy1vbk1sMVZsVW9EalBSM21NWUNiOUw0dHFWc0FteFI5NWtMcWRTVQ?oc=5",
-   "data": "2026-11-27T14:42:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
