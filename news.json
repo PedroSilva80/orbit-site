@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T07:30:29.225Z",
+ "atualizado": "2026-11-29T08:00:35.077Z",
  "agendaCal": "2026-11-29T07:30:29.225Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -36,6 +36,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1b7c4yy",
+   "titulo": "De EA FC a GTA VI: como os videogames viraram o passatempo favorito dos jogadores de futebol",
+   "fonte": "Goal.com",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcGJXclVVSGRMSlUwd1JJVGhiSGhJZ3Nzb0xzby1FMXNoaWozUUxHYmtLbkhqOGhjbm04TjBNS3BzNHNQMzRjUVpYaVFHOEZKRWhMclJxMEE3MkdiR2h4b254MmhSZndLWVFudlA5OWFwd3dfbmZPdW9HRTZJblMzS2hURy1NbnliQ3lqaXZaTnU3VERpTnE3bTJTRUYtX3FoZ3NMMXV0UFk5TUZwN29nTWNnRDlzQm1iTkU4cDZjVk00SUtkYVdlLVotampMbU82aHFLOE02VWV5Yzk1dUE?oc=5",
+   "data": "2026-11-29T07:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "o85bgk",
    "titulo": "GTA VI vende 47,8 milhões de cópias e bate recorde histórico",
@@ -105,6 +117,18 @@
    "cat": "Risco grave",
    "empresa": "Microsoft",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "nlgqgn",
+   "titulo": "Corinthians: Sérgio Janikian vence eleições e é o novo presidente do Timão",
+   "fonte": "Metrópoles",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU3c1MlFQUTNKYjd0UGZQVjk4RWV4UlVhTVBBcElUeE1mUzRPcjV0LU03VW5uNFB5b3pCaUJtM01zOEhzOXlVV3FyRkVvWGtnVmI2dElZeGQ0dm1MRkljV3c1ZDdGemZYcTFYWTJXWDh1MjR3NlVoNGdCNHNLQTNWLWxQMVBhNG51SGJTY1ZkLURucFFEMFNVeEZ5VEtDZ2RRT3ZERGxuTW5vUFJMOVE?oc=5",
+   "data": "2026-11-29T01:42:00.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1815,30 +1839,6 @@
    "cat": "Movimento",
    "empresa": "Ibovespa",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1512fut",
-   "titulo": "Autoridade antitruste do Chile pede multa de US$ 80 milhões à Apple por causa do iOS",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ESG4xcE5nd2pBU2JQMmNXWWswWEt0WFp2cWFtWHNMTFZ4UFh5bTZEbkZ4RThVekkzVVZjUllUc0k3aGV6T2hfM0l4OTlQdVBXNVE3R2EzTDR1Q0t1TUxXOEtOVHdnRlhxS2VKNlg5dWtrSldOS05F?oc=5",
-   "data": "2026-11-27T14:30:33.000Z",
-   "cat": "Regulação",
-   "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "8gwvcp",
-   "titulo": "Elon Musk é o maior beneficiado de uma possível fusão entre SpaceX e Tesla. Entenda",
-   "fonte": "InvestNews",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX2tRa3FJYVRpVVVYX3JPb0Y3VlVmUmxQbFRUdkZRaENzRmRNMzFyWGJMYy0wS2lhOE81cE1jcUp2TGd4cXFrVHhSTXVSbjNybTg0TGNmQ0JfWkRlM0ZQRVBpZjhnYXZvaUd1Q3FFV0Y4al9WVnhaaHh6R256WkNXNDdwckxDWTBuR1JERTRIMUZxNzF0R0dRVkY1MFYxTWVxdDNadS1mbWdJbVk0WmVzb1BNQlQyNXVZTlHSAb8BQVVfeXFMTi0zd2FwckUzSGtMNVk1eWdac0gxU2JHZ2xvWlV1Q3RDVkJydG41NkhDNmhJRUtJRDRxNUlyWUtqTGlpWU81bEItVV82cW5jY0RLZDJhVzROOU55ajMzd05FdkViYzI5SWROT2tJVmh1RGs1Z2VCdFZLY1JlTThndFVxNUJpNFRubjR4SUp2MkVTUjV0Qm5DVENfNTJGdGFqQkl0Q2pSMnZRSXM4REVqYU5ERENRdWoybF9qaXBGd28?oc=5",
-   "data": "2026-11-27T14:26:19.000Z",
-   "cat": "Corporativo",
-   "empresa": "SpaceX",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
