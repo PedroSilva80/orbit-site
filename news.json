@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T17:30:26.116Z",
+ "atualizado": "2026-11-29T19:30:25.983Z",
  "agendaCal": "2026-11-29T14:00:32.708Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -45,6 +45,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "tp9v4c",
+   "titulo": "‘Tá na Rede, Tá na Rios’ entra no mundo de GTA VI",
+   "fonte": "Portal - Rios de Notícias",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT04wekNuN2I3U2w0ZjRETlVSbHBEZHVDYWxfTGliRWhOSjBtOGJLOFRyZHJEUERCMTFRRldqVi00cFh6d1d3OEp1VjVkc3BjNGR3cDIxejNldEJyOXZoU1hkYlBRd2h1SmRJajh4U2NPVHlZemhzZEh6YmJyTjEza1NMOHpHYzBFUXNoUndKcER1NTFDVnJWczZWMi10TnAyYnFobUxhS2h0NTFTUXVaS3dZTHVqZWZSaWdYcG9KVkZ0MGFYRVE?oc=5",
+   "data": "2026-11-29T19:05:41.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1hbxkps",
    "titulo": "Big techs chegam a valer até 39 vezes o próprio lucro no 3º trimestre",
@@ -1838,18 +1850,6 @@
    "empresa": "Apple",
    "score": 6,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1i1ssgu",
-   "titulo": "GTA VI ganha primeiras versões não oficiais para o macOS",
-   "fonte": "MacMagazine",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkxuRTlxNnlXRHh5QTRBbHA0OWUybkU3T2QySjVOdnRzeW53eWJzam1jcW9YRTB6MVZzeEpLUUZoRWVjYW94ZDhBVU9Vanp4MnJsR1hvY2hlREFrUXRLSjV1LURXQVRPWHdxbVB2SnZTeFYtN0haczhkMGJuQ0dWRlVkX1lOX2lRS3ZISTJ0YUlvZ3E4Y1dzZXpjVFFyUHBfOUE?oc=5",
-   "data": "2026-11-27T18:52:36.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
    "avisado": false
   }
  ]
