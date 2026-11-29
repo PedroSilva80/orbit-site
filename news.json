@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T21:00:30.125Z",
+ "atualizado": "2026-11-29T21:30:27.466Z",
  "agendaCal": "2026-11-29T20:30:32.268Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -45,6 +45,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "j04w92",
+   "titulo": "Apple chega a valer 39 vezes o próprio lucro enquanto big techs apostam alto em inteligência artificial",
+   "fonte": "www.radio96fmns.com.br",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR0JpNW9NbWZKTmpMdEFHOHNsVEUyU01idVhYNWc4bHVCUVVJemJfZmpJM0h3ejV5TDVBMk9UR3hWZEphZmJ4dzVYbUNqMFYwVUkxQW1KM1BhVUNlZWFuYWJYN2E3Qy1zNGVZem9MdTJ4NHRSUkpJcnRueV9QWFp2YXNac3NoVXVsNkYxU0NhZ2dsSHVKblBhcWFobFFqSG5Yc2hibjdqdm9nTVFTOGY4dzZuT0JvQktZcEZSVkw3aFN4X2d2?oc=5",
+   "data": "2026-11-29T21:06:44.000Z",
+   "cat": "Resultado",
+   "empresa": "Apple",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "v7s4ot",
+   "titulo": "Valor Investimentos anuncia aquisição da Ville Capital e chega a R$ 20 bi sob gestão",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNS19RRHowZlZxSXpFclNLcmRzcGVxbjNhclJLbENzRC0wRFpncmlzajktbF9LZ3ZiSXhLSHVrX2thd19ZOVR0U1B3U0lXdzBJb2FWc0JUNFVlNXRqNWdJYUFKMkZLQ2RybksycHdiSGQwcHdtVWFPWW1vc3A1X2o5bnVCZ2UxQ1BWRTRRVC1LY2JoOUNmWlQ1dU5idDkycTV1TDRLSUdfYTRkNXZlMExPMFlvcUlIQjF6cEo1Qko1QUlKRnFwQjRoSEgzdHVHQTV6eEFoMGFWUURBMEFBNkNaUEhHbVROVFU?oc=5",
+   "data": "2026-11-29T20:59:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "xgce5p",
    "titulo": "Os Altruístas: a história real da fraude financeira que inspirou série da Netflix",
@@ -1826,30 +1850,6 @@
    "empresa": "Vale",
    "score": 8,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1ma6936",
-   "titulo": "A regra de ouro de Sam e Dan Houser, fundadores do GTA 6: nascidos na década de 1970, os irmãos fizeram a marca RockStar Games brilhar com 'sumiço' estratégico em entrevistas e tapetes vermelhos",
-   "fonte": "Terra",
-   "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNRFdXbDZMekpRRGlVcldxY2ZNQUpZX29lUG1TV3ZvQzFQR21wM0pjNUdsUjE3WTFjeUxYbWp6V2x1QmdnandFV1ZuaVNyX1Z6UWhRQnhaSi16em1QZFd4bF9hSjdUOGJacUdNT3RQajNyYlkzekVpMjV5dkMwQnNLVkM2SGdWbjlkTmFKUlExeUI1R2JJeWpZMmhMNEpaRHA2bUNCTC1VZUM4bFpzalJTTFh1cndsZVAya2dGNERUV05BRzZJWGppNXhma3hpaExfM1RMRk1aWmxkT20xdTZIOFBoTF9YUjk3TFZndzF4ODBiT1NfMWFEaDEzbE9TS2lfSGJHQlFWeUgxMnQ3ZGNfVk8yTm5jZE5mOGdtMFExcUNJazcyR1hoekFtUldqa21qVlRCbFhjLWNRaUxuMTc1dDNJeG1URU8tbEtGVzJOUFBYd0tFenNveEM3a25hcjN4WHVONS1qbkJwQi05TURvU0ZnVS1OOEhEbElneXBuSXRfaDg?oc=5",
-   "data": "2026-11-27T19:14:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1u3ck5v",
-   "titulo": "É possível comprar casas no GTA 6? Veja como a Rockstar lida com a questão imobiliária",
-   "fonte": "IGN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcUVFdTJjdkc4ZWVGQ0dqTXhZTUQ3ajVVQ2gyV040RDA5RnQ3QkNPWjNxNGZRZXFKeU1mOUlJSHpzYUswZlpZT1RQOTRzYVdtb3JaZlFNeDVLYW9IYlp3ZXZIdXZCRE9SWWl3STUwVkVxMFIwUEo0c2x3VGFiVzRkU0VSU1oxd0FIUGVzeUFsSzVlbzJlb1ZOcUd3emNFUWpqR0MwNGZOaUVlQlUybmV3SV8xM2Z6SFhrbUpXWFQ2V2hYLXNGaEg1NTEwdw?oc=5",
-   "data": "2026-11-27T19:02:40.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
    "avisado": false
   }
  ]
