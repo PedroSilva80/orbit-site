@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T22:00:32.709Z",
+ "atualizado": "2026-11-29T22:30:28.247Z",
  "agendaCal": "2026-11-29T20:30:32.268Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -45,6 +45,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "tywx02",
+   "titulo": "NVIDIA Lança Desktops RTX Spark: A Potência da IA Local Chega aos Criadores e Desenvolvedores (E o Impacto nos Games?)",
+   "fonte": "Gamerscore Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNalVwMnF4c3U0OEo2ZXIxc1pkaU5nd2RtWXZjQl9sZExTVDRtTTA1UURMa3p5WUtqTEZHWnl3ZFdIWWJiWTRvcWdMUWl6aHBNUERMY1d5TnhpQ2dOV2lJbmoyZldIbzVOZWpMTWV4ZXIwSkxHSzcyY0M0X1VNSmJJZkNQNnFJc09Kd0NDRlp6ZTdXb05XRW0yTW5hbnkwMHZpVGk1UW45bGZ5WTBrcVRuaXlaM0ttTU43MEtRTW9ZYlBLRkdveFdieWFDazhvNk5mNDFLMXM4NW1JSHhHU1E?oc=5",
+   "data": "2026-11-29T22:04:09.000Z",
+   "cat": "Lançamento",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "j04w92",
    "titulo": "Apple chega a valer 39 vezes o próprio lucro enquanto big techs apostam alto em inteligência artificial",
@@ -1837,18 +1849,6 @@
    "cat": "Lançamento",
    "empresa": "Amazon",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1c6gred",
-   "titulo": "Auren Energia colhe ganhos acima do esperado com aquisição bilionária, aponta Itaú BBA",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVHN4TXNOT3d6M1ZYVHY2b1hMVTM5V3JNMFpKTHJpbEozZ0NXR1kweHlnbnl6TElHa2ZuelBTQUdtTFczblFYOGpiTWZ4QlQ1X2NLeWRhb2NCaEVCdTRnREsxTW9vOTFnc1BOS1hZTWFUcW9BNzJHRk9tcDNKMkF4UUI2X3lEWHVETHVfU1dnQk9leWNPbEdyenBHU1VPamNKVVZkLTZrYXpHRER5WHd2REJhU1dtSXhYc0NDb1RwbnVNdUNIU1hHOTRoMjQ0bjV2WFB0SEN5amR1WG1KaklJb09tT19uX28?oc=5",
-   "data": "2026-11-27T19:28:27.000Z",
-   "cat": "Corporativo",
-   "empresa": "Itaú",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
