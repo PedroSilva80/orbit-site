@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T15:00:30.799Z",
+ "atualizado": "2026-11-29T15:30:30.453Z",
  "agendaCal": "2026-11-29T14:00:32.708Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -45,6 +45,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1krjogu",
+   "titulo": "GTA VI: onde encontrar a McLaren Senna, o carro mais caro do jogo",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51OC1PSUI5SXBNSnBfdU04bm9xWHI5a3VBVWV0QldZdGI2Mjk0eEluR0VXU3d6TE5JMlR4R2ZZUkhfc0Q5WnJyQzlQMHlOUHE3QUx5Q2RlMjdxSWpoTmIyX2gzQXFmcHVhdW1uMkZucDVSVkxSb2c?oc=5",
+   "data": "2026-11-29T15:25:54.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "wj4eht",
+   "titulo": "Nvidia cria novo cargo de compliance após retorno de Jensen Huang; veja o que muda",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZkxmS3N4ZWpIWDZ1Tzk2NDVVV2htTW5tbURBM2liVzJDV3pMbk9OTGJWTEx6VlFNNGdyZ2VZMVVMc0VBYndGdXQzdmJMX21QS0Q0X2p4UDZjNFlHTW40dGFCVHhLSVg1MkNpT0FpZXZOSk1CRzg0YVpkUEpDYmZtcnhVcGkzUC1Hc204T0NaUktKVUVSMEdBSWVfQ2g4dER6QzV6cGVrRzcwSkNjOGc5eVdWOXU0Zw?oc=5",
+   "data": "2026-11-29T15:00:00.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "pk6lcz",
    "titulo": "Ace Combat 8 para PS5 despenca de preço no Esquenta Cyber Monday da Amazon",
@@ -1825,30 +1849,6 @@
    "data": "2026-11-27T17:10:15.000Z",
    "cat": "Lançamento",
    "empresa": "Disney",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1p7zmig",
-   "titulo": "Euforia dos investidores com Trabuco na Fazenda faz dólar despencar e Ibovespa subir",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZaGZhR0dvY1EyMVJ0UUFQdXpveEY3OXhpY2FCeE9ESktuS04wdjZiXzZrTmVKVWx3NHc2NmdjVnhXdktMSlJBTmJrZFl6MEF4SDRBXzZPT2tWMFl6SHBjTWpJTzZCZ2cxRDFwajdNajh6d2pVQy1J?oc=5",
-   "data": "2026-11-27T16:31:43.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1bu66xr",
-   "titulo": "Como a Rockstar escondeu o maior segredo do início de GTA 6",
-   "fonte": "Eurogamer.pt",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYmRJT04wTFlhaDlsdFgwRTR1blJjVVZGZ0JjaGI0S1NKeUR0UjRkX3AyTGNCbEJRckdRRktDNXdQeVFoTDhSSFo2eVBtZzBjN3c5OU9jX2VuclVXU2ZIWmZMX0I2VG9OQUFpcERGTENpZENFTS0yTmJ4WjE5Z25EZ1VCZVU1dGx6V0VFcFdBRXlXdFdsb1VRSWljNXo?oc=5",
-   "data": "2026-11-27T16:22:50.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
    "score": 6,
    "marco": false,
    "avisado": false
