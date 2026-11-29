@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T04:30:26.220Z",
+ "atualizado": "2026-11-29T05:00:30.844Z",
  "agendaCal": "2026-11-29T01:30:28.624Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -45,6 +45,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1uenglh",
+   "titulo": "Os preços dos modelos mais antigos da Tesla Cybertruck dispararam após a notícia de sua descontinuação.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ1FxNzEweU5XMkV4NVl0aXRnbE9BcHZVaktVN20wdGJNUDk3TndDdzQ4MUo0N0t0X3RyLWJWRFFyZ3NuMVVPdDI3OEdha2IwcVBhZUdndDJxODMweEJmWVB6U2hYdDFYZHhyS2k5Ukpob09OUlhrbGF4eHNHRndYRFU4Sjd3Z1Ji?oc=5",
+   "data": "2026-11-29T02:43:04.000Z",
+   "cat": "Movimento",
+   "empresa": "Tesla",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1827,18 +1839,6 @@
    "cat": "Corporativo",
    "empresa": "Petrobras",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1dewjsq",
-   "titulo": "Recorde do Brasileiro 2026 e última meta do ano: o que está em jogo para o Cruzeiro contra o Fluminense",
-   "fonte": "ge",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSUN3Q0RZNFZsUUpOS3ppaGR3VUQtblBmV1pOODNuRE9HdDdweVFGQ0NTR1h1MElVWTNGNkcyRHg1bXFWdGNwVnNaYU5RcGRseDdwdWNCREJnNktuMXptMFNHWE53WEphRndPemZydkltQ1hNTi14UmtvOW5MQTFEZmZQWHdabjhHTmFlenVZaF91eDJmVXA3UE5xMHhrcG1uOExvR0FCVWdTZnZqQjZ0bGd6b29RaEh3enNQZDRoZ1NmTzBQekxBYU1NYVlPekljWU1BTXE2SEJ6dDdkTnY1elhscjQzQXJfbDIwemZNdnJjNlBhQ21SZFZBc0JOTzVC0gGPAkFVX3lxTE01Q01NczVZSFJscmQtRm43QVZnMHgxOURXWldoLVZSOENucll0N1lfeFJRTkxFZTFCVHpRREdyMUNHamVqMWktblVpNjNydHhWSkYyQUt3ZmtvcmQ0Z1c5STVVM0pMaUl6YWptTGlhU0t1ZDZPeTZYb3pXTXlHVzdaZnNrNk9KN0s5ZjJDYXVackg1ZHc4YTg2UmI2dFhNZlVoVk1VYlBaUVc4d0otb2dzbl8xd0gxT3JUZHVhS29veHNQZ3hWTVd3bHVMX3ZMSWRIRXFYUGIxeUJwNl9pSmFHOEJPZ3BSTlNJRnBvMXdMaXk0OTFvXy1yNVI0SGhkcVZacEc2VHJIYXd6cTdJNjQ?oc=5",
-   "data": "2026-11-27T14:00:01.000Z",
-   "cat": "Movimento",
-   "empresa": "Meta",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
