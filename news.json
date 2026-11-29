@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T09:00:28.846Z",
+ "atualizado": "2026-11-29T10:00:30.659Z",
  "agendaCal": "2026-11-29T07:30:29.225Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -15,7 +15,8 @@
   "dig|2026-11-25": 1795600834137,
   "dig|2026-11-26": 1795687232371,
   "dig|2026-11-27": 1795773634083,
-  "dig|2026-11-28": 1795860032584
+  "dig|2026-11-28": 1795860032584,
+  "dig|2026-11-29": 1795946430659
  },
  "agenda": [
   {
@@ -44,6 +45,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "15m7pxc",
+   "titulo": "A versão da vida real da casa de Jason em 'GTA VI' está à venda",
+   "fonte": "Hypebeast",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ1BHOTNvMVVJSmZ5UjRKdW9aWGF1QVJlS2M0akhhM2JXZHpoZkZtUnFDVFhrdWxJNTVQUTZaU0JjcU4tNzlBcGFST1FfZFVzSzQwVU1YY0RnMTZHbTB5VmJDOVZfYXNJR1ZIMjdqSlppVGZPNWlfYU9OaHZhRE9OcDJmRU9ULTlyTzRQbEVlcEp5allKUkNSOTNrZE1WZw?oc=5",
+   "data": "2026-11-29T09:00:28.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "de24g2",
    "titulo": "Amazon lança máquinas de café (estilo Nespresso) ao melhor preço de sempre",
@@ -102,7 +115,8 @@
    "empresa": "Netflix",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1795946430659
   },
   {
    "id": "1qf1au0",
@@ -1835,18 +1849,6 @@
    "cat": "Liderança",
    "empresa": "Nvidia",
    "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1d1c2vo",
-   "titulo": "B3 lança stablecoin em parceria com bancos",
-   "fonte": "Startups",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX3FwcGJfbWxIOUp6c29NZjRiMnNsVmw5TC1JSHVZaW1XTEdNSTlfcWltUTFnbXROUnpQbDJ3WUM2bE5LSEY5emViQ3ZwQUZGSGhzQ3BwTmNTZnQwQjFUUlFZMnVGSVdWdmVPLVFmRk1vcnNNOUk2ZFU4MHZVdnd6OVJJTDZzM3BfVFhv?oc=5",
-   "data": "2026-11-27T14:57:19.000Z",
-   "cat": "Lançamento",
-   "empresa": "B3",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
