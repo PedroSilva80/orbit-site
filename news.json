@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T12:30:26.528Z",
+ "atualizado": "2026-11-29T13:00:31.533Z",
  "agendaCal": "2026-11-29T07:30:29.225Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -45,6 +45,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "pan14w",
+   "titulo": "Conheça Michel Dornes, tradutor de Uberlândia que trabalhou no GTA VI",
+   "fonte": "Diário de Uberlândia",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaVhqNE1aUFVWRmVvVzF5eWRuWkpuT2xqUlhnVGU3NUZaajZFckRrQ2lRaUsyTGdaQ0NpSzhiQXdVZTExUTZRM0N4allRbWUtY2lLU2hpX0hNLVRvejk5RUp3RmZncnJqbC00aFdGMm9lbG9KWFZMR3pNM0E3SlhYcFJ2MVlBdkRuRjBMTUlZTlF4R0hRb0JxbGdkY0drTHd2el9hT01DNXBVU3drRWZ4cUczdHFCVU0?oc=5",
+   "data": "2026-11-29T11:28:45.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "17fw5j2",
    "titulo": "Vários usuários mostraram ao vivo como 'GTA VI' frita seus consoles. Por enquanto, não é para perder a calma",
@@ -1838,18 +1850,6 @@
    "cat": "Movimento",
    "empresa": "Petrobras",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "yfcksf",
-   "titulo": "Banco do Brasil (BBAS3) dispara 11% e B3 (B3SA3) salta 11,7% com Trabuco na Fazenda",
-   "fonte": "Guia do Investidor",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMzRZOXlsNWs3MWFKeDNmS3RxNUFuOU1pVF9KYVk4REp4Zm52a0RHZ1lGaE1nUDE0SnBGUHUtSEt6TFE2NDNQLVZfTzJ2Y0IxSkNSTmNrN25xZmI3VmlUZGs5QWVOejVJTVZkNFYwblNFRDNyRUlVNHQ1MjFnbGhRNnRBRHZjajhOQ1FkaHkxcHlVMWs4LW10XzZ6S1hXM0pBVUN3Yml5MFhpVzR1RDlDUUhNa3pjSUNG?oc=5",
-   "data": "2026-11-27T16:13:03.000Z",
-   "cat": "Movimento",
-   "empresa": "Banco do Brasil",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
