@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T17:00:28.712Z",
+ "atualizado": "2026-11-29T17:30:26.116Z",
  "agendaCal": "2026-11-29T14:00:32.708Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -45,6 +45,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1hbxkps",
+   "titulo": "Big techs chegam a valer até 39 vezes o próprio lucro no 3º trimestre",
+   "fonte": "Poder360",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLVpBODY3Znl5WDIzNTdzanlLT180RTNQTS1tSFJHYUZKS3pQOFlvWGUzUlJhVFBwdUlkWXRZVllJSUN4bkZnYmZZOTBvSUM2elRYV01vYzJ6WnowdEItLVdaVlYwQjhUazRVaHJualp6X0djNU4xOFdaX0R2VFRFY1pfR0hnZHhOdy1DM3hhTWZEVGdINVhodXNTenVINkxQSWNDbXlFdndHa2FNelE?oc=5",
+   "data": "2026-11-29T17:02:23.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "ozfj8l",
    "titulo": "GTA VI: onde encontrar 3 armas douradas raras por Leonida",
@@ -198,6 +210,18 @@
    "cat": "Risco grave",
    "empresa": "",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1w5dwdz",
+   "titulo": "Hey! Ainda nem te contei… o GTA VI saiu e as opiniões divergem",
+   "fonte": "SAPO",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDlHMnY2dnVITUpRMVZqalJENmtDc0NOMzhKUzVibUpvSkxzZmJUdTJCbVZQQzRGLVM2QlByRHBUTHdseURCWndCamJNaDdJSFozLVB4bkZEWV9xc3hyb20taTI5YjYyUjBtd2Nsd1VYYlN2Vy03OGlJMkNXMmxsT3JBclBjUGIydlJpWHg1S0Q0aTdILThvTjdCVmhrc3loQ3NNLWRtVGg0Mi1N?oc=5",
+   "data": "2026-11-29T13:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1825,30 +1849,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1q1gyh1",
-   "titulo": "Rockstar revela receio com sistema de moralidade que muda a forma de jogar GTA 6",
-   "fonte": "Xbox Power",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdFFvMkR6ODZ0M19NSnNsdmRiMTZ0UGxzTHE3MzlGOTk0a2wxNWlxM0lqU3Q5bkd0cTlBd3hGN2VVNk1NYk8xU1pqVWxxaXkwVGU3cmdjRHZBQy0wTkp1WXgxOVUtLVR3Qk9LYmNiWGhZbHUwWGk1NF9oVmk4dC1fMFdlMDNSQnlDVHRqbzc5YTZGS0ZiTUVfMnRWLUJ6X0Roczg1M1ZMNFhobnQ3NDRYZnhqaGVmbkpFbFFvUUpR?oc=5",
-   "data": "2026-11-27T18:51:08.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13l85sk",
-   "titulo": "Amazon Echo Dot Max despenca de R$999 e custa R$599 na Black Friday",
-   "fonte": "AdoroCinema",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51cXZXcmFYUG5IZVZTN1F0SzVSSUlCTWpYbFdza19LdVdjUTNqU2dMYmZLM0d4N2RYQ3Ric2tGU1VRc2RyQlRYcVJURjFWdXBaazNUM2ZFTUlJRDAyUm9GdHpRajhya0NaZ0tVa2JCNELSAXZBVV95cUxPLWMta3JsZjlKY2dtZEF2YVVhdnlsZmFvUFhRb0MtQTYwRmRSY0NUZzNZVTM1QmRQa21RRmJpbVRMUjFQUXVRb0NaRzJxckdhbEcwb0MzZElVdXd0T3dEZ3VHZnlFZjM2VERGS2ZyVmlBcW94c2pB?oc=5",
-   "data": "2026-11-27T18:43:47.000Z",
-   "cat": "Movimento",
-   "empresa": "Amazon",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
