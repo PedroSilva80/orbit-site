@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T21:30:27.466Z",
+ "atualizado": "2026-11-29T22:00:32.709Z",
  "agendaCal": "2026-11-29T20:30:32.268Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -270,6 +270,18 @@
    "cat": "IPO",
    "empresa": "Anthropic",
    "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "z12nm2",
+   "titulo": "PM prende três pessoas em Cruzeiro do Sul e lança nova operação de segurança no Vale do Juruá",
+   "fonte": "juruá comunicação",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV2ZRQTBlWWhxM3FOTFREQWw5N2dpTm1CX095VXRFbVU5WHhnQmFEbmJMVnREQUJJbmxDSE9YNVRpUExxM2hoX2ZUMjA2Z1REWFNTeU9vWXdTVmdPRVkzSHNyYW95VG5TY1ZYOUR3eDFPck1KOXVkcks2eGdyM29rVklDSUI4dXhXMVF4SEtDZF9sRjNSbHdmMWRkSnppdXR0d2dZQW01VHNCUXJKbHFrLU4yak5OalpZbVJnRTdubXctMDd2?oc=5",
+   "data": "2026-11-29T13:56:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Vale",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1838,18 +1850,6 @@
    "empresa": "Itaú",
    "score": 8,
    "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ka8tqn",
-   "titulo": "Indústria de bicicletas do Vale do Sinos pede recuperação judicial de R$ 122 milhões",
-   "fonte": "GZH",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQd1JaOVB2Zi01OEE3S1RIWndYd1d6bFpKaC1TZzBuVnlkeWRsZHl3Tk1zeUJndUNoNDE0dkxrUzRPdVM2TVQzYTdhQTZCUzNMQVNDTTVHNUE0bW5kM0ZjMjlIMlp5SjE4V0JWMDRuUjAxV0hWZVhPeE5GM19TVUxJazdXbW1jY2V6aFloUG9FeXJtUGNNY2hsUjBqcm53eWJFMjFqRGZKcTdQVGQ1YjFzUXMyekZxLThSbDFnUEdtcEVrLUVOSF9MbHdHZVZlaHo2LV8tN2xPdW5LVHUyTXJ5S0xWbG5TODlBS1pPNXVRMmJqajJ1U3dyVFVScmFfZVozVWt6c2dRaV9lM0ZZUDBFWm5WRWQ?oc=5",
-   "data": "2026-11-27T19:19:39.000Z",
-   "cat": "Risco grave",
-   "empresa": "Vale",
-   "score": 8,
-   "marco": true,
    "avisado": false
   }
  ]
