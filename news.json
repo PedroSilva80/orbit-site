@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T02:00:29.906Z",
+ "atualizado": "2026-11-29T02:30:25.429Z",
  "agendaCal": "2026-11-29T01:30:28.624Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -45,6 +45,18 @@
    "cat": "Risco grave",
    "empresa": "Microsoft",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1mu2bqe",
+   "titulo": "A Rockstar animou cada interação com itens em GTA VI três vezes: “Foi uma baita dor de cabeça”",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbm0wTVBONWlZcE5kV3czeGxLRmY1UGh2VGFjQ08wTkFLZ1N2ZmI4M19IMkhhVjRoTjFJODlnRDJFZUFKYjJHX0N6TW45VHhYcnB0Q2lYRjNrV185cDY0SHZBOUVXNkdiMkliM1hQM1N6YkswX0NRM2dsckI2MEhUbi1aaDg2SlBHMXRZNVNCMUlYOXVhTmcyaUhza0MyYTU3TEh2R0VjQVlXQ1dLT09uc0xCS3VHXy0xcXFlTTFwWGF0TTRsMDIwUTRTV1l4VDNXbmNB?oc=5",
+   "data": "2026-11-29T01:38:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -315,6 +327,18 @@
    "avisado": false
   },
   {
+   "id": "1eu939n",
+   "titulo": "Sete empresas disputam contrato para recuperar duas antigas plataformas da Petrobras e ajudar a manter campo de petróleo ativo até 2047",
+   "fonte": "CPG Click Petróleo e Gás",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQbml6NUhvTjJPb3Raamt5V19mTjhRRk9YZzF5OFlQakc1aldwdmUwOEJaaTVMdWxGbl9TOGlid2xPQzhfbjB5eEFvXzd6T0prbU9DcUNMZk1LUlVmNWFjSkF2b0NqWkVwNVRPMHZCVjJtTGcwOXF2XzJKaThkR1FHOFQyWVZBblZxYjVURXU3WF9YdkR3clQ5V25sa1ctb3BHaGo1bHVfR2QtYW5VT3hrZmZpejZxX3h0M0RSalVYUkY3OHlYLXNrVDk0VWowc2NRNU9PS202MmRZRmdhS2lEWXRMUU9yc2hjZ2RjYVluRkVhVGc1QjQ2TlZXS0ZqZ0ZtbVhEZHZxVQ?oc=5",
+   "data": "2026-11-28T18:01:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Petrobras",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "11gf992",
    "titulo": "Avatar 4 estreia em 2029; Disney confirma data de lançamento",
    "fonte": "Portal UAI",
@@ -411,6 +435,18 @@
    "avisado": false
   },
   {
+   "id": "hnynid",
+   "titulo": "Petrobras implanta sistema capaz de rastrear trabalhadores em plataformas de petróleo e identificar a última posição antes da perda de sinal",
+   "fonte": "CPG Click Petróleo e Gás",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNMWwyQkZJd2txT0ViVVN2Sm5SLUlUU3VCQ3BKMzNFMFkxNVd1VWpUOWhVU0ZBcXBXNWFQSDV0SFlWd01MVUxzT0N6VWR0cUJSSHBlOU9jREF3TEt3RUxUVGJ5RW4xRUNHNDdoYUhnTUdSWDRweHFib0xiZ2pXNUptU0JyTlhzSTFYNXI4UDRXUTEzZ3BiQ2hoejJBN1c1R0xIaS1fU1JMYW12Rk4yemFDMlZYcUJPTm5NSkw0MHYxQmZERHkxV0QtUjV6QTJRWXFOdmNGeFlZeHJjZ0JDMjJtSFhIRk15SmI1aFJicWxjOFZzckJJYS1OekpCZlpuUGNIVGs0allnZzZVQ25Tanc?oc=5",
+   "data": "2026-11-28T14:33:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Petrobras",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "e1m805",
    "titulo": "Box de mangás Dragon Ball Vols. 1 ao 21 despenca 40% e sai com frete grátis na Amazon",
    "fonte": "Canaltech",
@@ -491,6 +527,18 @@
    "cat": "Lançamento",
    "empresa": "Take-Two",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ximsoe",
+   "titulo": "Itaú BBA projeta recorde de 15,8 milhões de toneladas de frango em 2027",
+   "fonte": "O Cafezinho",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaDk1X21QQl9NRkQxeF9yZDF5aHBNQWVfd3RVdVFsWGoybVpZdnB3akp2dnpQZlJoU3VmVUpsclFwNVpPV2pUX0VzUmNKRWtXZGRDWnNzbng5c0JfMzdKclBWeGRzM1hFUUxFbnBnYVJ6d0w0M0VGVllKdFRlTU16MGcyRG1VWjRMdUxtc05hUjlfZmxQb0t0dVZIR1cwZW12S3BHaEppX2YwNTk5M0HSAbMBQVVfeXFMUHBGRkdxRjdlQk5ibzZNQjJvSV9NNW11OGYyN1lkZlNzSnl5RXBjQmRxblFSRHBPOXdHOEx6V2w1UElpSmJYbnRrbldkVXNYQU9WVVMxVWxHZFVqVm9YRFpUeTJnZlNVWXZic2cwMVZwQU9lVk5FLUpGOE9XbllldGNEcHRuMFpLU3NHZ2ZHNkJIVzg4aGNEVllVRGd1NHdLb1Y2RWtiRUdnRE5FdGQ3Y3B4aGc?oc=5",
+   "data": "2026-11-28T13:01:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Itaú",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1790,54 +1838,6 @@
    "data": "2026-11-27T13:46:01.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1hipa4y",
-   "titulo": "Como a nova CEO da Sanofi fechou um acordo de US$ 41 bi em tempo recorde para comprar a Insmed",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNclZXWXhpLWNuRDlDRktaaC1IRjc5N2NZMmtwOFVxRmppeWlLMG1HNk11V3dpY1Q0RlJocVh5SXlCekR3ajZKcXdYTkduTnZIUTdZakg2dlNYeUktbUJaNVFTSTUyUDQxX2xXV1BjbE9lSWJIck1mYUg2OGhHR25hUXF2Smw3MmliR3lCczBsLXBZMDhLcVkyMmNFYVE2OG5YSFFUNDRMV1J3OWlYNF8yZ2dPa2d0UGY4RlhnR05XYTM3endJdk5MTEk2TnJFejJUYjQzWnYzZ0RTVnJUeTJvLUIzbjAwUdIB9AFBVV95cUxOMGpnbk1Ld1Fvb0l1dzQwVVpBbzA0ZmdId01NblVuRjR2Y1Q0WnVWcTFEMFV6NzhJbzd6cnFDWXVUVFNNYzZfSG4zZUNqTmJ0UE9YTWJsWHloc3M3QkktWkNyVkh0SWNoZ2d0OE82eGJUUzlEY3dNRm9HNl81Q1pRVl9kdWpTZGRiVEtDYVFmSWNDZ3p6ZFNBQXlkdG9JdFpjejZrbmJ6WnA1TGJkVHZyQ0VBbzFKX3FpUjJicFU5dzhLZ0FNckpKdnNVR1F1b3A1bG8xblRTM09MTmE2UEJ5d1Z5Q0o2d2pMUG83WnNERTQwMGZO?oc=5",
-   "data": "2026-11-27T13:40:26.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "12nip90",
-   "titulo": "GTA 6: port não oficial de PC ganha multiplayer antes mesmo da Rockstar revelar o online",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVVJ4OEJ6U2tWT0kweUpDQ0hyeUdqbUhELVl6c3VPRmc2X3MzS1B5d3IxVEdYUVFaRkp4bXl3OS1GNzFhcGMybDlGVEl1Y2JaeGRZMGotdmdTSmJqNjFHX3NaajMycXk5bUJ0NTQ4b2owMlVNdkdEd01vaE54SExhQ2cxcUt0MUV6OFZZaVU5XzJxYmNVT1hKZWZuYmRLWnpJ?oc=5",
-   "data": "2026-11-27T13:38:50.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1vz3jox",
-   "titulo": "Ibovespa sobe mais de 3% com Trabuco na Fazenda; ADRs do Bradesco disparam 24%",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOWNXYjkxMTFxMnVCVTg2OHp5RXBYaWdoVVlUazl5SUZ4dXRIQ1o1Ym5ReWZUUTN4dDQ1X0ItUWtlTjFKRThOS0JLeWxxcC14V0FtRlhSTUJGVzh6MXFqYU9PNldiRWxaZV9UNGZzVlFuWDZ6UDNrQ1U5LXRzck50MjdDZWswR3Y5b3JqdmJaODZHUnl0YmQ4MlNlczMtRUJ4NWRNMzBUTjU4WEdqQy1ia0JrZWZhT2FDT293ekdZZllnZk1GdFlreE50dnZPX084b2lwbVZDMDF3UjZjUVhrdtIB7wFBVV95cUxPUkFmbmR2QVRWUHdTcFFNUmdrYk9RNERoaUhlbFg0ZVBzcVppbDdXanRCYkxQYjBzQnZSWW8zZFYxamtWMXpHcjJlelpmR09mX29zTzcxUy1hX2pmRzFTamZUUjNWSk15SlF2bUtKU3pqc3BYc3EtZzJfcTdRMWVtdUN5dDhDM1gtR0FZUGpMeE94QmNaRmVsZ2Q1MlRTaGlDNG5HMzZfLXNtcmtFMG16THRfMjBjMlZGTm54d25YdHprNWNQbXVSRWRZeTVYaFlwT3YxcXAzeUd0VjdjWnNleWVuVTgwZ1l1UzZoTjlhcw?oc=5",
-   "data": "2026-11-27T13:37:26.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "14me8yf",
-   "titulo": "Bradesco lança ETF de setores estratégicos e pode receber R$ 200 milhões do BNDES",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVEpxTzJHZGpJM2NYR3NhNGFSdjhwc21WTm9aZHBTQjZSWEtoQmZpQ21yR0hJSkJCNGlIcEFBYTI3dENaYW12eGRnWWpMMk5NU3FTMzlFQTBIYlpFWkpyZG9QYWY1Z2hmNmYwOEZ5d2Ewa093Z3J3cmVDWVdrVk9WcHJ0c1BacUN0TkV3allkQlF4cFpSSzJQRXh5Rld1UVZHT0lVTk5RUWMteEd5STlqOHRXNThfTWtqd1BicWJoSTZaZ3IxLVVyYTBGalhOZEdWdWE1WEhrLWtFT3FqYWFORg?oc=5",
-   "data": "2026-11-27T13:32:16.000Z",
-   "cat": "Lançamento",
-   "empresa": "Bradesco",
    "score": 7,
    "marco": false,
    "avisado": false
