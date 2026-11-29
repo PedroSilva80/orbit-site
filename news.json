@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T01:00:33.296Z",
+ "atualizado": "2026-11-29T01:13:19.444Z",
  "agendaCal": "2026-11-28T19:30:26.580Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -45,6 +45,30 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "100mv2n",
+   "titulo": "Nvidia dispara 31% em Nova York após anunciar que Jensen Huang será reconduzido ao cargo de CEO",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNS1E2NUYybHk3UWZxRnViMGREUGRlZjVubi0tWThxT2s3QkV6UTFIaVYwYXZQU0QzVDlqd3pzb0NKUXQtelFyZkFQdmNGLUh5aDJkSlV6SDh2Q00zd2R3dkgtdmlIRDFQXzhCR3lzUHFjY2p4T1VoMmFSeUVUNlU4LVd0WEg4QzJsWGIzMWlIY2pjLV9MVGoyTWl5czdsVk1DYXpoNDlacFBsQjFLSzhiMTlVZFlsNjFSeE1rd1FvT2FmMTNsOHNUTlhQSWduUE5TQ2htNmR2R2Fubk9mUGtGUEdQNFVIRHhhVFc0a0JITWVubXlNcGc?oc=5",
+   "data": "2026-11-28T22:32:50.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 10,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "169jdpi",
+   "titulo": "Hoje no TecMundo (23): Jensen Huang voltou para a Nvidia, GTA 6 bate recorde e mais",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSmFzX3RMTWJybWtMR1lOazU1RHpKNy1pR0dzMllwcE1VZmtsVXdyXzhzeWFySjY2Z3ptOFdiU1owVzJFQmNnZV9oQWxTR1B1TW0yRVhlbVR1WUVpWEVzWDV5SS1mV3BfbW0yREtISDhDS1VLQU5nWnRfSFJUeWxHYVl3V1ZHaEtpd2lteFc1eWM2MW5NTUk2NlkzeFFHN0RJdkwxWVB6UHN4OHNuUHhzeFVTSkdtdkRoaHUxTDRDRGg0OTVwT19Z?oc=5",
+   "data": "2026-11-28T22:31:59.000Z",
+   "cat": "Lançamento",
+   "empresa": "Nvidia",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -1815,30 +1839,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "p55uss",
-   "titulo": "Ibovespa salta mais de 3% e recupera os 182 mil pontos; 5 coisas para saber antes de investir hoje (27)",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObEJVRk5Wc19kaVhDeE5GSW5EZk1yRnRwN1Y4d3JPM2FkZUtWckFZMXBPMUNsQkNicFZqRHE2NGkxQVJjTlZub09CU0t4eEhlc2E1eEhpZkFnWWw0WEVBY0JIUWVET184aHpsMjYzWUxQTDZmY2duc3VkeTd1UGl0N2xZOHhVY1c0VUJ0b3E3VmdESjUzNElWQ3pnQ0FVSUprYTd2UVl5eDZpcVVHY2tVWGdlVTlaUWNKX1dYbGpMeUptbmxEMmNYUnBFSVZ6Uk1Y?oc=5",
-   "data": "2026-11-27T13:23:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ruzlb3",
-   "titulo": "GTA 6 ganha versão pirata estável no PC e modders testam até multiplayer",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTjdXZEJRMmp5V3RGUDhsbEhJV3AxZHlTWHJEVEk1S0ticlNsT0tPaVMydGNaMHdRQnI3NGdicmxYTHUtZERBNTh3N3AyXzdUU21tMjJJVnJlOEJiZl9YaHZuUjI4b0tMSTdCSWdQSG9kQ2E3dElpUFQ0emhjOGlDV01aZ205WUlVeUZLWHg1MGVEUzBacGNwUF9SYmJDa0pfYmdpRG5keWEwcGVETTRPSlgwcHJld9IBuwFBVV95cUxQUlFSRUJxb1NpSWRLR3pLSjRtaGsyd29KSFlhSjEyNDlaZ0lpUi03d25xQVlacUNQREdHVmpqR0ttMXVRS1lBekNOOU9rSHZ3cUNiNlhYTHZrWmJwSnVIVFBtZ2ZacEVOVDh5M3JrSU5KUmcya203THQxZ1BkSjAzemdMYnVHZFZSTWJscDM2dmtmRUVTSFpoME5Ja0t1c09BaF93TncwNGNEMWtyS1RlYldvVmdKUEN4a1lv?oc=5",
-   "data": "2026-11-27T13:15:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
