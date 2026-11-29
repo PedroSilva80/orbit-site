@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T00:30:28.137Z",
+ "atualizado": "2026-11-29T01:00:33.296Z",
  "agendaCal": "2026-11-28T19:30:26.580Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -36,6 +36,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1awvxje",
+   "titulo": "Em modo GTA VI: bis de Thuram pelo Inter dedicado a... Lucia Caminos (vídeo)",
+   "fonte": "A Bola",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcUptNVMtNldxYl9nYXFxVzNiZnBkRUZMZXM1LXdScDlLQlRiSEptajBLSFJuM3VFTjhyQ2lwMHJ5SlBWVzd5QWhCQzIwc3hURW5aMUplMHNpbkxjS1Q5cDRSblVBdlhZTmI1c0c3RlFJSXZEdExrX2szWldLVXUxQXpmRGRkeWFzTXZtd3h5eDduVk0tVTRpYjJGMmJsY0NWM05aR20zS0l3OEtpNEp0Q2k3ZVVwR1A5RDZYbA?oc=5",
+   "data": "2026-11-28T23:04:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "12w9ak9",
    "titulo": "A oferta pública inicial (IPO) da Freshworks vendeu ações a US$ 36; agora, suas ações são negociadas 64% mais baixas.",
@@ -1827,18 +1839,6 @@
    "cat": "Lançamento",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1fyr2ph",
-   "titulo": "Sabesp aprova saída da EMAE da CVM e da B3 após assembleia; entenda",
-   "fonte": "tmc.com.br",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tNkZQLU9rRmlHcmpjN2tSWk5ad1U2eF9HaWF0eU10STY2QTJlRUtuN2RiY0ZUNWVvcFlVd3k1ZUpBbVl5amM4LURMcjUzVFllalhUcG03blM0VklmdXVRZlJLQ29xRU1XXy1OUFNYNTdfTW1G?oc=5",
-   "data": "2026-11-27T13:14:49.000Z",
-   "cat": "Regulação",
-   "empresa": "B3",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
