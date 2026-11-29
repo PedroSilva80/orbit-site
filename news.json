@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T11:30:25.926Z",
+ "atualizado": "2026-11-29T12:30:26.528Z",
  "agendaCal": "2026-11-29T07:30:29.225Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -126,6 +126,18 @@
    "data": "2026-11-29T08:30:00.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ijw1ih",
+   "titulo": "A oferta pública inicial (IPO) da Qualys vendeu ações a US$ 12; US$ 1,000 agora valem US$ 17.",
+   "fonte": "FourWeekMBA",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVjR6ejYyNzNFdUc2VVlkTTA5dnF6X2xTYlF0VmxxbmpNbnEyMUF2UmdmWjNUY1dmbGM0V2dNTzEtd2JLTUlGR1Y1QzFlYWJIR3NmLVE4QVFPX3R0Z19OWEtTbEQyNDNBWGhGSUc3QUlHdlJPZ0JfYW1ULTI3UkF5QVJ3OVotVUpPcHRnY3VhWGtWb3B6a3F3NzNFUGx0dHNrU3lOS0Vmd0gzN0NJ?oc=5",
+   "data": "2026-11-29T08:28:55.000Z",
+   "cat": "IPO",
+   "empresa": "",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1838,18 +1850,6 @@
    "cat": "Movimento",
    "empresa": "Banco do Brasil",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ng9xxd",
-   "titulo": "GTA 6: portes com IA ameaçam modelo da Rockstar",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTXBVbGVza241TG0tVnZHcmEwRmZxWnU5SHc0c1d4SFNUZlJ4MFFwN3Q4QzlhcFo3TlIyejRhTVVtNmpkU0lCRXVzcnNQYkhRMUVEMHh3S1RweGJ2endTNFRjNHBHdzNZTUtBTEcyOTNVam5NN1RLRjc5U0huZ1hka3dpemtLWHVjSmhiYUdfUWpDVHhsNTNRVQ?oc=5",
-   "data": "2026-11-27T15:47:46.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
