@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T10:00:30.659Z",
+ "atualizado": "2026-11-29T10:30:27.233Z",
  "agendaCal": "2026-11-29T07:30:29.225Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -45,6 +45,31 @@
   }
  ],
  "itens": [
+  {
+   "id": "1bht7s2",
+   "titulo": "GTA VI e violência: como proteger crianças nos videogames",
+   "fonte": "Correio do Povo Penedo",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNW9DcTZSc3BMVW8tQktNOElodU40S2lldDBpTmtPZHRjU1YxRTZwci1NVzVIeVZOLXR4T2VlaG85Y3BSQVVHMTFEZzd2WEtEM2lIeXNuTExiV1NQcG5YNUVfX2ZtZWZydkFIN0VYTGFiTFpKNVMyano4Q1BKd2hJSDEyamRpSG9SZFR4UTVYZ3FJaU51RnNRTEg0ZF81MVNzbXcxX1VpQVotNDQ?oc=5",
+   "data": "2026-11-29T10:24:06.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "3fco8l",
+   "titulo": "O que é o Artex? IA open-source acusada de ciberataques à CIA e à Microsoft",
+   "fonte": "Pplware",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWHh4bUZ0cF9ORGhhRDRKSWE3TC1hUy1ZMmRWRl80ODVqSVNhUUlsdk0wd1lMMThMMEhGT1RUMXBLSWh4TktHZk4wZUsxNWZ1cm5rT2JxSHNsM25LS3hGQWFPdm1Uc1Z1ejB4M2ZjZ1oxUEQ3azBUZHZ5ZUZmQUREaC10ME1hNzZEZVIyLWsweDZoaURHMFBzVjhmLVAyVzk4cjlEMldIY3J0NWJnX0FRdWJIcFRBX2VPdXRUZDZvWWdoMXY3dXN2RkJQTTBjeEJiQV9WblRVUzbSAd4BQVVfeXFMTkdnbGdiQ1Z2bGx3VGQtR21xekt4NzdZNGNoajR4d2pVSkY5S1NzRm1wR0tNa2Z1bGM3eGo1c1hObm1NR0FvUjJ1TjZmdHVTXzc3X3lFS0g0WFlGNUdRZXduT0tVcXZuNHlHQ1lRaEdaLUVaOEpnS2VuRGN0OWgwRWl5STVfNTVPaHF0NkV1c0VTbjVEZGptdTFRLUQ1bU1Na2VaM2UzM3NfVldySlZUZ3FyRy02a2pyMVdrMlUwMWczY3ZDblEtbnpSUjdBVkdBRW1lSUkyN2d1NXVmZElR?oc=5",
+   "data": "2026-11-29T10:00:31.000Z",
+   "cat": "Risco grave",
+   "empresa": "Microsoft",
+   "score": 8,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1795948227233
+  },
   {
    "id": "15m7pxc",
    "titulo": "A versão da vida real da casa de Jason em 'GTA VI' está à venda",
@@ -1825,30 +1850,6 @@
    "cat": "Liderança",
    "empresa": "Nvidia",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1rhzva6",
-   "titulo": "A ação da Tesla sobe mais de 3% após relatos de possível fusão com a SpaceX",
-   "fonte": "Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNFdxR0p3ODB1MUszMm1JNzFPTEpLTGpERWtWZU9BSG9xWTN4VDNaWTZyMXJyV0VLQzBGTHFPaTI1UnBGajhUeFNuckhLX0NOVGR5Q3JTQkV2YTdBTW9ZSHFJbFZVNjZaSndsY0FlUk1HQ2hLdE1neE1YcWZ4eWFuMGZELXltTlhtSE5UdjRRZGQ?oc=5",
-   "data": "2026-11-27T15:02:59.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1oetdie",
-   "titulo": "Ações da Coherent Inc disparam com retorno de Jensen Huang à NVIDIA Corporation",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkdBUzRILTREQWp1S3pNcWJqdVdXVVBmNE5mRFNobTRkdmNLMDFpTktHc3d4YWNLem9PLVNES2liSUItbmUzLVZVQzlnTWxEWjNYM3B1bEg4X2d2VFZHMWdENHdLWHZUZm9TLWo2YmlIV0NxRjFXUDJ3QnBDV1BCN1NkYzRoT05yMjRYX1FhQjVzRDRHVFlCQjVESkxIZ0dEaU5UcUtqWGRKNGkwYllEbk5jWENLYVoxU2NSa0NfenFTdTZjZlVDaDVLbG9fdVFnbGwtS0g5RQ?oc=5",
-   "data": "2026-11-27T14:59:00.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 9,
    "marco": false,
    "avisado": false
   }
