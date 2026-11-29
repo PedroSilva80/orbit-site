@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-11-29T19:30:25.983Z",
- "agendaCal": "2026-11-29T14:00:32.708Z",
+ "atualizado": "2026-11-29T20:30:32.268Z",
+ "agendaCal": "2026-11-29T20:30:32.268Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -45,6 +45,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "xgce5p",
+   "titulo": "Os Altruístas: a história real da fraude financeira que inspirou série da Netflix",
+   "fonte": "Aventuras na História",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcEZXbGZneU1hdmRJalFfTFJIdkd6MWpub0JQTmh1ZnFsWThmZVJSbFN1a01ITlE4Y1pWWEVmNHd0Y1R2RGV6RUNEYW1NY01YMkFoRDkzcVpmd043NVRkQ0VNOHA0WlRVbHgzUmNuRXJLMDJOMDhuXzZPTmpyMmFtQWFQT0JVX01pcGdKdjFsNmV1ZzdOckVzVTRUQ1lLekx1SGJZVGZUN2VtZFprZkY3VXQ5aTNlTGhIUDg0STFRel9VejNvbjRyeHlJSjMtVFNNUDIxUHNOWG9uZGpzNjJR?oc=5",
+   "data": "2026-11-29T20:00:29.000Z",
+   "cat": "Risco grave",
+   "empresa": "Netflix",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "dpz455",
+   "titulo": "De volta ao comando da Nvidia, Jensen Huang enfrenta um Congresso hostil",
+   "fonte": "InvestNews",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WRThHN1FWbzFVZXFJZkNqUk9NdnE0SFd3d0tnTjNXSEdHSE5QUmhUSWF0TDBCeVZLNDBKNEhzLWhMYWZqM0NhcjVkczExMEVXVUhGbGJWYzlUZExQRXQxS3dhRDZldFhSX25Oa1NBbUlXVW1keTBJd3NFQTTSAYIBQVVfeXFMT2JkZndFeTk5WGktalFuQXdXTFVIVlpPQzg5REdlTUZvb0RuVUhUbGNpazVNc3ZkWnRrN2VPRnMzOUc5MUdRQ0tKa01NLTNhLWlfWmZ1eTB5d2tYdFYyejB1YmtjWlRXYVY3OHBkSXFjc1A5OEVkaWxzWEdPWlJDdWp4dw?oc=5",
+   "data": "2026-11-29T19:59:32.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "tp9v4c",
    "titulo": "‘Tá na Rede, Tá na Rios’ entra no mundo de GTA VI",
@@ -1826,30 +1850,6 @@
    "empresa": "Take-Two",
    "score": 6,
    "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ma3yub",
-   "titulo": "GTA VI e a disputa pela atenção que não se compra",
-   "fonte": "Meio e Mensagem",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNG5zRGR3SEtaZ3NVLUtTM09rdzdrMEc1YW5mR0FobnpuWXNjcmFuZWJyV1B0NU5vMmNxNE9heDFxZUozT2Q1YXdramliQ0R0cEhxZ0dybGdXUXlCU3V1LUs1X1RPSjdydVlPNFNqQkxZU0F4Vm1uZWRjNFk0Z2hKNVdXckIzZWpUU2F5YnNBa0dhT3Nj?oc=5",
-   "data": "2026-11-27T19:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "s2esg",
-   "titulo": "Apple pode ter adiado início da produção dos iPhone 18 e iPhone 18e para janeiro",
-   "fonte": "Mundo Conectado",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOUNySnpQODZVZFB6dmN2LWFpUkl0MnVBdGd5NkRBZWdjb3ZUVHJocHpsSzZNTnRMbDQxSzZ1V3JqcU9kM0xMT0FuS1c3a1lIWTBLM05Qdzd6WHZpUlBnOTdjM2xIQzV3XzJmMDA2U2QwVWpGdXJUQmtuTWFONWhHaG9VRmE2OG5xMm45aHM0RXJ3ejQ5ejRLV2hQV1Q?oc=5",
-   "data": "2026-11-27T18:54:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Apple",
-   "score": 6,
-   "marco": true,
    "avisado": false
   }
  ]
