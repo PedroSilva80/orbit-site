@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T23:00:33.468Z",
+ "atualizado": "2026-11-29T00:30:28.137Z",
  "agendaCal": "2026-11-28T19:30:26.580Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -36,6 +36,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "12w9ak9",
+   "titulo": "A oferta pública inicial (IPO) da Freshworks vendeu ações a US$ 36; agora, suas ações são negociadas 64% mais baixas.",
+   "fonte": "FourWeekMBA",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSHY2NThRaVdDVEhaYUFMeEpXUmhfR05GTWNybk9sX0RNUEdrbEJVdzlTa2xhS0c3Q0x1X3RES1ptQjQ4cTJSRm9vYTZ4Z0dXM2VmWGozRjFVMFdtcEhFVFAtZHloUGYwT2w3WFFTbHd2WEh4bGdPRFByU0lBbTZMLWZsOHl3QzRBei1NUERwQQ?oc=5",
+   "data": "2026-11-28T22:09:36.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "30ivi9",
    "titulo": "Jensen Huang voltou, mas investigação sobre o CEO da Nvidia continua; entenda os próximos passos",
@@ -1826,18 +1838,6 @@
    "data": "2026-11-27T13:14:49.000Z",
    "cat": "Regulação",
    "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "j3agdm",
-   "titulo": "Ibovespa salta quase 4% e supera 183 mil pontos com confirmação de Trabuco na Fazenda",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcFpiY2hxUVNYbEZrYlZ1R2dQSThoU0NSVnlONW9IaDdSZ1dabXZEdEEtODRyR2kxWmhwZklMYzFTNlFlRl8wZk9fMWlwaXV3T2Z4eUpMcnBDeTFzZnhCdkliSWRKLVJicHZoRkZrUjFQXzZLS1dBZU03U3BMRzVYamhZblpzZGRfcXQ3cFUtbGZwekxsVEJ4WlBPZFRqZ1N4U1puT0ZIbUxWRGpLSXM1THZTVdIBuAFBVV95cUxOeElEYWxFdmRabUN2cHVRcGlmOThiekV6a3NTNWtIbzl0S3QzWm8xV2tmd1Q2Vk9fX2U0dmpmQkJtR2NwaDZxNmhLUXR5bHI0WjE0ekwyclhBOEt3UVYzcHBiZVVqc2dLMmgzblhDelpaTE1mZ3BfajNOOW1Wa2JjcW15MVl0bW1pNGJtRG5qTThUdC1ZS1hUZElqbjBUa2lqanNqeF9GbXdvV0RoTUxJd01fSnNlZ1BN?oc=5",
-   "data": "2026-11-27T13:12:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
    "avisado": false
