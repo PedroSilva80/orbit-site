@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T20:30:32.268Z",
+ "atualizado": "2026-11-29T21:00:30.125Z",
  "agendaCal": "2026-11-29T20:30:32.268Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -77,6 +77,18 @@
    "data": "2026-11-29T19:05:41.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1c6x4o2",
+   "titulo": "A Flywire realizou seu IPO vendendo ações a US$ 24; agora, suas ações são negociadas com uma queda de 1%.",
+   "fonte": "FourWeekMBA",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWi1kOVR4V0NhS3ZDbUhFWWNoNEFEM1JZWVNUUXl1UXNXYjJOZThhRWNfdUx1Zy02SGVyblQ3em45QldYRDg4bktyM0wxUy1TMkpaS2RiYjRnaTZRN0FmYzZETU9SaVEwTVNzWkdJaWlEUkdkNWYwb0Nad0FvQ0hmaTZtM0hHaXF4QWdjWXBmY2pVaFVxOXB1RmNyMVFnTmVVLTdFTnpIcFZSNzVmcnNOcGoyOGowTGV6R3Y0MGtSVjFhQ29ZaHJHbnM2dGxxbzROaVplUlNqakQ3dHRURmk3aEVfb3k?oc=5",
+   "data": "2026-11-29T17:46:57.000Z",
+   "cat": "IPO",
+   "empresa": "",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1836,18 +1848,6 @@
    "data": "2026-11-27T19:02:40.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1glxykt",
-   "titulo": "Take-Two manda remover mais de 3.000 repositórios ligados a GTA VI para PC após vazamento",
-   "fonte": "Administradores",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTmNqQk9uanJmV2lVNEhSbmNINUpQYmVPQlN6WF9la0dFVERGRVBIS2dBVl9GdFVjbUFJaHlvb2h3azdpMUJWbUl6UENKeFlsbmRGWTAzNjU4V0RNV2xac3hVMUFJSW5ybzN6UWptU1lWM0tzak9JRThJcmJJNE96VFVkbWZXenRvckNYSEptOGpXazZ1S1ZfRnM3Rlp6UDFPQ3BHM05SMDYzX1huTWpHLXJBNDJCNGVrbmlGZDlnWmJpRnc?oc=5",
-   "data": "2026-11-27T19:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
    "score": 6,
    "marco": false,
    "avisado": false
