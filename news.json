@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T05:00:30.844Z",
+ "atualizado": "2026-11-29T06:00:29.816Z",
  "agendaCal": "2026-11-29T01:30:28.624Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -36,6 +36,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "b785z4",
+   "titulo": "A comunidade de criptomoedas está indignada e criticando a Netflix por transformar os crimes de fraude de Sam Bankman-Fried em um filme romântico.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRDUzMWhrTmVCSHp5UjFwVVlXYi1tb3NDSUFCVHhyal9JM0ZhZHh1WXlRd0N1WWdwT0JrNnAteFY4dFBSRXV1Z0JaZGw2NU9KNWpqcDdiakpfTHkyQS1OMzNCWjlkeVRnN3dNTFNNWXZJbk9OemVZQkJ0YjREM3pVd0FrVnBRT1VWVGpWRkFqWW95OVdFam5ocUhZdWhtVTRlY0RGdGRLVzBKVzhwWk94enl5T01WRWdzUlMzd1I1RFJjYmM5czFkSjc0bWZfckE?oc=5",
+   "data": "2026-11-29T05:49:46.000Z",
+   "cat": "Risco grave",
+   "empresa": "Netflix",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1vxx2ht",
    "titulo": "Port não oficial de GTA VI para PC impressiona com multiplayer a 30 FPS",
@@ -1827,18 +1839,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "6nyg79",
-   "titulo": "Petrobras negocia aquisição de 100% de bloco na Bacia de Campos",
-   "fonte": "MegaWhat",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNejJ4bzdaU25zN0Q3d0UxTTltNlZsS0VsaHFaX3VOdFRiN0JTOTRRbm1JYXV5ZHVXajZhQnpJM3B4S0EzZl80MzFLMjd6TExfdWljVGUwT3l4eWtqOGY1ejFpbGd2UVc3RXhoZFp2LWstOVY1aXYxU2pwZ1hfYjZtanVOa1V2VDFqV2szWXdiTXY1SXBmRHdCcVNOREVla1ZZZkZnZ2xndU9FNVZHNHJ1Tg?oc=5",
-   "data": "2026-11-27T14:00:17.000Z",
-   "cat": "Corporativo",
-   "empresa": "Petrobras",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
