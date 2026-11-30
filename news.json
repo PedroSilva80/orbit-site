@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T16:00:34.002Z",
+ "atualizado": "2026-11-30T16:30:29.602Z",
  "agendaCal": "2026-11-30T15:00:35.898Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -54,6 +54,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "1xkils",
+   "titulo": "Fim do reinado do Office e do Docs? Amazon lança pacote de escritório com IA",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZE9LMTBtM00zQkJrWXZpVl84TVQ1ZjV0SVVQX09jRGhzOG5ERjNjNVlYRFlvMUNNY3FGanZqMUk3aGUxZkctNEswck5uYmh0TlVRejFRMXpfTXdCV29qN1lUZWFBX2JieDNTcEFaS2tocmdSekl6UWJfX0w2N0RRckhoYkhLRktfSkVmVnR6U0drUEhRSzVfYm16Nk82Wm51bG9pdmNR?oc=5",
+   "data": "2026-11-30T16:24:06.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1xyj0gh",
+   "titulo": "Ações da Take-Two miram melhor mês desde 2017 enquanto GTA 6 recebe correções",
+   "fonte": "Economic News Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX0dGM081Q3A0ejhPTlN2YV9WTW1SVzNXYlpnUk1jenhCZXVOVFVwaDB3ZDlpZ00wT3Jibm9sNkk5M3hVaGV4czV5S1FpY2pfX2tKeXRpcDMzZWtyQmlkT2xqZ2V1YURPXzBKY2xxdlhuSkRIa0NwbzY2dDBXMHczMTM5WTdWblVM?oc=5",
+   "data": "2026-11-30T16:18:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1l6pxpe",
+   "titulo": "Vale a pena comprar GTA 6 na Cyber Monday 2026?",
+   "fonte": "Quero Bolsa",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWWh2SG51MHd3cVE2UUNQUWUtMXNOWkNFMXUwS290SEZwNHB1OENGalU2azZ6RFhZWW1Ca2pvOEY4eXNNdDNLaHA5WkxTTDNxZGp2LUdHcDk4ODZaOVhaRTEzMnFsNnRxZDB4T0E0SjMwTFRWSDFzUHA2UlBxYkd0M3o3TQ?oc=5",
+   "data": "2026-11-30T16:11:15.000Z",
+   "cat": "Lançamento",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "13hlqyd",
    "titulo": "ANT fechou acima do preço do IPO em 27 de novembro",
@@ -1826,42 +1862,6 @@
    "empresa": "GTA VI",
    "score": 6,
    "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15ospuc",
-   "titulo": "GTA VI e saúde mental: Jogos violentos influenciam o comportamento de adolescentes?",
-   "fonte": "A voz do Algarve",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM2RkTXZMWkNGRzBOOFpVMWgxVWl2RWpEbkR1eE5md3pweGZycmQtbVcyYjl0ZnhxVm1XZnlqRG93Qm9fZkVzRXZzdDBNa3dseEZuZXJWeGVDd3dMSjNUUGlCRkVsU29ad3hKQ1BoX2pCeTZIc3BkSDltYTNMeUh4LUdYaG5jSHp4aFpHRjVCVk9rZXNab0tNY3JpN24yTmlKVWEySzdhSkFWMW9HWEpUaDBBek1BVTRCbkE?oc=5",
-   "data": "2026-11-28T18:05:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1eu939n",
-   "titulo": "Sete empresas disputam contrato para recuperar duas antigas plataformas da Petrobras e ajudar a manter campo de petróleo ativo até 2047",
-   "fonte": "CPG Click Petróleo e Gás",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQbml6NUhvTjJPb3Raamt5V19mTjhRRk9YZzF5OFlQakc1aldwdmUwOEJaaTVMdWxGbl9TOGlid2xPQzhfbjB5eEFvXzd6T0prbU9DcUNMZk1LUlVmNWFjSkF2b0NqWkVwNVRPMHZCVjJtTGcwOXF2XzJKaThkR1FHOFQyWVZBblZxYjVURXU3WF9YdkR3clQ5V25sa1ctb3BHaGo1bHVfR2QtYW5VT3hrZmZpejZxX3h0M0RSalVYUkY3OHlYLXNrVDk0VWowc2NRNU9PS202MmRZRmdhS2lEWXRMUU9yc2hjZ2RjYVluRkVhVGc1QjQ2TlZXS0ZqZ0ZtbVhEZHZxVQ?oc=5",
-   "data": "2026-11-28T18:01:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "11gf992",
-   "titulo": "Avatar 4 estreia em 2029; Disney confirma data de lançamento",
-   "fonte": "Portal UAI",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQVlUYUFSaGFpRmtlMUVSSThleG8tM0d5ZGhHY21LR3lfLXh0U3JqTVJINnNMbjNuOEplSU9paVJHZkU4eWxya0p4aVhBZG9BNVg1b2RQdjNHWlBPbTRZNFJfRHFzMmExX2xlc0ZZOG1TeEdoMEY3MlIzUHR4TkFwVVdtX0ttd1AyT3NjNGtWdlhFYzBQY0tkSnB0Z05qNmRC0gGmAUFVX3lxTE13YnA2S1ZrSDdIQWJDTnhhVHFXbnVWX2FzOTU0bU1ITG0zMzJJQ3FvcGlJM1dsZFpuQTFCclRtSFRzbjhjQmVFRU5WNlVEVHpRQm9rWWZBYWFWQUJ0SExqNm9SLUNzUFRUdmlXcF9HNXJHYW9FVGhWXzFKQ0xuTmI2UElaZElpQkFUYWlKVV9iMjNBakxqNVRvTFR4LUlOaU82RElCWHc?oc=5",
-   "data": "2026-11-28T18:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Disney",
-   "score": 6,
-   "marco": true,
    "avisado": false
   }
  ]
