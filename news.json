@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T13:30:28.995Z",
+ "atualizado": "2026-11-30T14:00:33.064Z",
  "agendaCal": "2026-11-30T09:00:32.427Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -46,6 +46,79 @@
   }
  ],
  "itens": [
+  {
+   "id": "1x60gtt",
+   "titulo": "GTA VI e novos dispositivos devem impulsionar as vendas da Cyber Monday para mais de US$ 15 bilhões, segundo dados",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50RmNzYWo5el93MjBpOXF5a1paN2Q3ZTFGSUxZcnZId2c0dGM5anNZbGhxZ01vZEUwb2lJX25jclFyWFdQTlpIUTl5UmduSzg3X2VSSmZCRmZhaE9GaEkzS1F2S1dQU0t1SERRbUk1ZWVZcGRjN3NV?oc=5",
+   "data": "2026-11-30T13:50:08.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ln2h7b",
+   "titulo": "FIIs batem recorde de negociação na B3 em outubro; veja os mais negociados",
+   "fonte": "VEJA",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX3BYZEtuNEk4VjhLbGVMdkFLdzFHQzI5WnFYOEtLR0ZNUV9qSTU5TFhOeWJkYnU3dnMwZVo5YzJYdUd3ODhpeDVrSWNMNjR2bFpYaWNHSkVxSkF1dU5aaThXOHBIMGJ0X0ExaUh0LWJGeGxGejVFZno3STVWc0E5eDJ5VW1iSHFjWFBxX2NqTHVmWFhCNF9fY3FkLXY1bm5JbjZPaVRWQ1RoUE1nX0tuUXdGdWZSeEctVE5tWEVvSVl2dkEz?oc=5",
+   "data": "2026-11-30T13:49:04.000Z",
+   "cat": "Movimento",
+   "empresa": "B3",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "3k6rps",
+   "titulo": "‘GTA VI’: trilha estreia em 1º lugar no Billboard 200 e bate recorde",
+   "fonte": "Billboard Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NVk5mVEp0M0pRMkViQnJXVmo1NGFCbVRleTlqRTRDR0NLZ3ZHS1lUY2dQRm1QRVVpTUJIY3lHLU1IdV9XSkRwRmVRMWZib0NWcy1GM0t2YlhUb1JnNUxjVW1hUWJKZFU?oc=5",
+   "data": "2026-11-30T13:34:53.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 8,
+   "marco": true,
+   "avisado": true,
+   "avisadoEm": 1796047233064
+  },
+  {
+   "id": "ei2q7j",
+   "titulo": "Mercado prevê crescimento abaixo de 1% em 2027 e inflação acima do teto da meta",
+   "fonte": "JBNEWS",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON0xxNnJXMDZYYVZsbVU5bWttV1R2OFN2X3Z3US1WWFgybDlKUGRqOVNDT3ZlZU1FZUFlYl9Vbnp4Wjd0eFVvaWJJVE9wa0hCalkxNEhNa0hJdy1TQ1hwQm16UWR2a2Z3WDB3aC14ZW1PN1RvZ25FT2QwWGMya29GZlJLZXBkYVlIdUhnOFZYaEZRb2hmMG1ZN01JQnl4Ulg0cl84?oc=5",
+   "data": "2026-11-30T13:34:33.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "qiplhi",
+   "titulo": "Novo update de GTA VI corrige bloqueios de missões, crashes e framerate desbloqueada na Xbox",
+   "fonte": "Geekinout",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMndsUVREQW1RblZWS0t5dXNRYVMyZUk3RHVVYXl3TkVmTmR2Um9xdEFJd1BGbU4xbHBOS3pUU1JDS3E2ZmdPbE9iSTV0aGNTdmtJM3BFMWRlYlBrTWVtM1FNZ1pNQzJsWEZxMHNPa01KZUR1NFBJeTFadFBzWE83c2VRcjZWc041cU5LbW1jOVIyNVFfck1HTUg4ejZiU1lfMVJjMmdJZ2lNRVljYnIzUmMzcS1lb0tzRXI3dA?oc=5",
+   "data": "2026-11-30T13:29:59.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1gnoa5v",
+   "titulo": "Atualização GTA VI: veja as correções no PS5 e Xbox Copiar",
+   "fonte": "Sopa Cultural",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oZUNHSFFHeDAyVmhYX2RlamREWmNwR0xaVmg1SE1WS2xFWm9vY1NCYkhITEM1djlrakVzR1RjT0Juc1ZVY2hHLUpPdTI3UVdfcGo3QmlmNWNDOTk2M2E0WFRZYzNaYi1PUS1UaVRB?oc=5",
+   "data": "2026-11-30T13:28:45.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1zmnhz",
    "titulo": "Nem o PS5 Pro é ‘potente o bastante’ para rodar ‘GTA 6’ a 60 quadros, diz Rockstar",
@@ -181,6 +254,18 @@
    "avisadoEm": 1796041830853
   },
   {
+   "id": "12f0fe2",
+   "titulo": "Refinaria de Dangote capta US$ 2 bilhões em maior IPO da história da África",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaG9QVzNxLW5hZlhhMzFkVTNLOTZsYVk4WTNHQnZJX0xNaWZtejBZSGs4MWdSR0JYYlRUbnJkVmdtY2xPdG5TdjY0dG9NUU1DT1lOcFBIRHo4WFY1TGxwY0h1OGplOEcxVGtGXzYxbTBxUjY4UjU3LWVfMXhNN1RXaGFvMEtOeEdTTzN2bzNKZ3NrWm9MbzQwWUdINlF3RklILXBxckVncG1IS3c1NEE?oc=5",
+   "data": "2026-11-30T12:14:49.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1psicbx",
    "titulo": "A REALIDADE BATE À PORTA DE LULA: MERCADO PIORA PREVISÃO E INFLAÇÃO ESTOURA TETO DA META NO GOVERNO",
    "fonte": "Diário 360 Notícias",
@@ -297,6 +382,18 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1yqnl7a",
+   "titulo": "SpaceX e Tesla estão perto de alcançar acordo de fusão, diz jornal",
+   "fonte": "Jovem Pan",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcFFPSXJveDliZHVqSmZSNDBxMDVEeW5ORTZVMzBwWXM5TUxrYjFhdV8tMFBnQzJCai15X29QX05HRUVfWGV4ZzFYekppdm9ZY09nOFI1d05ZVWJHeV9Ram4zSmlEdHdBYV8zbTkwbmZ0UWRVeFJ5Y3dkbmc0bWhkWlRlTTBNWTREc3l0dGh3U3JCdWU2aDJtV2hRa20?oc=5",
+   "data": "2026-11-30T11:31:04.000Z",
+   "cat": "Corporativo",
+   "empresa": "SpaceX",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1754,103 +1851,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "m0dlkf",
-   "titulo": "A música de sucesso \"Run Away With Me\", que não alcançou a popularidade esperada, encontra um novo interesse após 11 anos graças ao GTA VI.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV19hRWUtaE9RSk1EYmNjSkVhRjUwdUVPcFBmanhUeWdYZTlJLWpINWtXSVF2SHJSSXdlc1FYUkxSMmJXem5hRXB1cGtrRzdPclpEWmpUSGdsX3VXNlRGOF80S0wxRnVhblJ5ckpjQ2V0VW1TTGRROV9Tb3JiNUs4MWloTU1vLUFjZmRZb3p5MHpkV0Z5Qnl5U1FxSzZyUVV1WUVOUEp3?oc=5",
-   "data": "2026-11-28T11:05:22.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "mco0i8",
-   "titulo": "Novas tarifas dos EUA, dividendos da Petrobras e Nvidia; veja os destaques da semana",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTWVTei1uUzQ5a3FRbUw5bW9nZlZFNktlM0lBSW44eV9PWUo5Q0s0QzRqVG1uSFd0X0g5Q2JDbmwybzlyX3hxOTFFZ3pfS00tYVVSVzVManoxbDljaDNOU0s0dUF3RU91bGVIVTBYSjd1Y29sNmVGM0VXTWdqb0RDOThBN2VIT04wNk1SNUJXVzdMV3FFc2dITEZ4VnF2SnpwRU1FTFNDakEyS09GNlF4ZWoxWm1yaEFueUVIV3ZsYkdFaC1a0gHKAUFVX3lxTFBYOUEtaFZjak5OdXdUbU11d3VXMS0wUER4d1o2bWJRQWFMR081RUYtRjhpU1FaQkUxSWc0VXg0dFFuanc0blRVQUpGZFVwM0VnM2VObVBlNXptUHYtbXdKOTBVMDFsNU5TUmFfS0g0dUdNMXZmcXhnTjJqdGd1V0Mtc29UWnNyejFfVlJ1R2hIdEczbTU5Z2ZsaHBndndNX1hrZEtTcjlwYmQ1UW5aRnMxcjRtS0tnNjZxXzM2dTZHNUUyQ0Qtb3FobEE?oc=5",
-   "data": "2026-11-28T10:46:00.000Z",
-   "cat": "Regulação",
-   "empresa": "Petrobras",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "aduug0",
-   "titulo": "Itaú lança com a Vanguard ETF que investe em 98% das ações globais",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMTRNWktnaEd3dDA1a2NtX0hsUURlUGQ5bmxUY0NhU092a1R5cVB0Ql9vMzVRQXAzRmFxV2w2aG9hVVc4aEFQUzB1VWRiQnZTS2lnQjlCWnotOTVOU3NxckhNRFU0bzd1QXdTZU9kMzF4M3V6bmZHY2xnbDhGMFFSeklpZ3NXU21kd0lkUjFycUFmN21wY2dnbW5oeHNlMGM0S0VJVzlLS0pEZ3d3WGdzYkZlYTQtWEx4Qi1EbzVXTVJmVVZmZG1DUU93akp4T00?oc=5",
-   "data": "2026-11-28T10:31:41.000Z",
-   "cat": "Lançamento",
-   "empresa": "Itaú",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "g8x6sx",
-   "titulo": "Como o calote do agro levou o Banco do Brasil ao pior resultado da história",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMERKUlkwV1RtNDdVVndYTzg2QVV2aHJjQVpnSy1UZEV1YU15TVV6RUY2Rkh3SlpPRFl5ZzlZdVRYTkpWelJWOEFVLXpaOWR2Wl9wS3JmY1JzeWZKdll6WXY2SmMzY1VjalBBUGJnbVpDTEJ4V2pGRjFIb1J0WEpaaFZUeEVBMGtzOXphdnZmZmdwY3VYdGJ4Zlh3S1QxVXZPODFUUGdoekFrS1lhZzZKSjMxUmMwTERKUkFzM2E5aUNuUHJfdXJmck5FeUluYW1q?oc=5",
-   "data": "2026-11-28T08:30:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Banco do Brasil",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1795876228444
-  },
-  {
-   "id": "1s0vhy8",
-   "titulo": "Rockstar revela inspirações reais de Jason, protagonista de GTA 6",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTldsdkZiQjFlZzh1MF9DVl9Cbzlic250eTBjZGFnVlN6eDFqX3QzTXRaMnY1Q1k2TFoxOC1Bclc1X1UtU0NhYTRnNjNrWUc1ZGRZOUdqem9GbWVwV09IcE16MzBFa3dGQkZjQ1BlQ2VWM2NYUk1nc0FYNGNWUUVVdTNCblhGZzA4S2dyMzNvbm5FaExNSnhheHM5UzVSUmdxQnpLMWJNTElRZnpJUDhiNTljWHdyQQ?oc=5",
-   "data": "2026-11-28T08:12:28.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "kor8m7",
-   "titulo": "Os números inacreditáveis ​​do sucesso de bilheteria GTA VI, que arrecadou bilhões de dólares.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02VTJHR0U4YU5hYkF6RzhRaEItdFpQSGhmRDFXTlgwN0EyeWZ4ZjEwOVpHaFdDck9LZjBoVnNxTFUzTjZ1dnNPdXRUWTFlc2d4VE5zT3NDdXE3UXFuaDd6Z1FTTHVGTXNsUzcxT0g4d1BVZVRVcjF2dHNmQmw?oc=5",
-   "data": "2026-11-28T08:04:44.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "r9dlp",
-   "titulo": "Brasileiro formado na Unicamp comemora participação em GTA 6: 'Realizei um sonho'",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOU2ZqLXkxR1l0c2Y4OHVPcGtXQll0dEhJTmpxQ0pSNEpMcmJDTXRLY1AxMGJ6ZkZfR253WDhMZUs3YjUxRmdXOXg5NXRXbE1iSUFld0x2a0NDU0l4cms0VGtDVUo5Ni12bDcwdmVVOE8zOXVJV0JZc1V0U2ZCaVdfdXRMVEg1U1RTRzE1UktuSXNJVF9aYlczYmRDVHN5TE0xREtXbHlMX3l2dnlPa3B0QlBEY2RWY2UxNVY3VTNLRHhUbHk4blY1cU43aTZIN2hSQ0FsZV9ReEJfMFEtcDVUb0c2QWtuVDZmVGfSAeoBQVVfeXFMTlNmai15MUdZdHNmODh1T3BrV0JZdHRISU5qcUNKUjRKTHJiQ010S2NQMTBiemZGX0dud1g4TGVLN2I1MUZnVzl4OTV0V2xNYklBZXdMdmtDQ1NJeHJrNFRrQ1VKOTYtdmw3MHZlVThPMzl1SVdCWXNVdFNmQmlXX3V0TFRINVNUU0cxNVJLbklzSVRfWmJXM2JkQ1RzeUxNMURLV2x5TF95dnZ5T2twdEJQRGNkVmNlMTVWN1UzS0R4VGx5OG5WNXFON2k2SDdoUkNBbGVfUXhCXzBRLXA1VG9HNkFrblQ2ZlRn?oc=5",
-   "data": "2026-11-28T08:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ayx2j5",
-   "titulo": "Ações da Anthropic disparam 11% em semana volátil na Nasdaq",
-   "fonte": "Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaVkyVGtvVk1MMGozSTZ6eFZGR2dBbDV2UU16Y21ZMlhVdENBZjViZEFzSXNRcm03R0l2ZTVsT0ppeUFLRFJYU19lREktU3N1Sy1TOU1DdmN0UVR0Sy14NjdEb2xDZzc4T3YwcXVrbWpFUk1RUmptTjcydUJ4cm9HelB2cWZJZE1XbHc?oc=5",
-   "data": "2026-11-28T07:49:03.000Z",
-   "cat": "Movimento",
-   "empresa": "Anthropic",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
