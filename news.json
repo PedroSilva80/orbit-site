@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-11-30T21:00:34.897Z",
- "agendaCal": "2026-11-30T15:00:35.898Z",
+ "atualizado": "2026-11-30T21:30:28.485Z",
+ "agendaCal": "2026-11-30T21:30:28.485Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -62,6 +62,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1arhbrz",
+   "titulo": "A transição energética da Petrobras começa pelo petróleo",
+   "fonte": "brazileconomy.com.br",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVDAyQ043Q0hXa0F3YnhjMEJDem9MQXlqdUVOQTYydUctWHNCUDJFMWFGYUJfUEl0QmZycEtNWFNOVlI0d1pCSkhuVU5WQy1KYWE5MTBnVG9IRUE5TWxxY1R2aFpUS082aXJKZWtNejg0Rjc0bUM3di1yQVpRdE5SdzJlQy00a2dlZ1VmRk91dGlSZnJIUkJYNUQtd2xzR3RVZ1JtM3hhQ3JGX3ds?oc=5",
+   "data": "2026-11-30T21:23:44.000Z",
+   "cat": "Mercado",
+   "empresa": "Petrobras",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1s4aepk",
+   "titulo": "GTA VI no Xbox One: acesso pela nuvem e passos",
+   "fonte": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sUlJTQzljWUgtUVJTbFVzaW43VF9ncHVOVktEOFhVUGExV3V4ajMtWDBHbWdhQTJwcXJTby1ld0FPT1JJS2ZwdWNpSkRzOUNnMGdVb2djWVg2eUtfUkhsQk40RWZRd0N6aUtfNWZOaDRyZk5l?oc=5",
+   "data": "2026-11-30T21:20:13.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "171s38p",
    "titulo": "Apple lança 5 produtos vermelhos para apoiar combate ao HIV",
@@ -1838,30 +1862,6 @@
    "fonte": "Diário de Uberlândia",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaVhqNE1aUFVWRmVvVzF5eWRuWkpuT2xqUlhnVGU3NUZaajZFckRrQ2lRaUsyTGdaQ0NpSzhiQXdVZTExUTZRM0N4allRbWUtY2lLU2hpX0hNLVRvejk5RUp3RmZncnJqbC00aFdGMm9lbG9KWFZMR3pNM0E3SlhYcFJ2MVlBdkRuRjBMTUlZTlF4R0hRb0JxbGdkY0drTHd2el9hT01DNXBVU3drRWZ4cUczdHFCVU0?oc=5",
    "data": "2026-11-29T11:28:45.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17fw5j2",
-   "titulo": "Vários usuários mostraram ao vivo como 'GTA VI' frita seus consoles. Por enquanto, não é para perder a calma",
-   "fonte": "Terra",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOcWU5dVJuaGxDMi02MnQzOHpmMTRBMVZwTzV5dk1PQmpxWGprYS1RT3RZUDhtRllsc2kyMjJBM3h4QXlOd0VyQ09oVk5UbDdWU1RHYUVteDd6UUhSalhOSEkyaENncHRPemlEdzd0Z000OGpGWW9qblRna2F5dy1sRjNCMks0Wk5taFlTSzlSU09Qd3g5SU84SF9XZVdOdHV1eU1hVlc4NzRua3AyZU4xOVFsSGh5ZnhZdmFMYzd5aWlaNjNGcGtVa00zYjlxREs3a2g2NEstZVlYaGxDMWxPZHhwdE9idTQ0SXlHUk1kaEdWRVJab09hNjlUNS11NVRSeWt6bzVNT25NTkVK?oc=5",
-   "data": "2026-11-29T11:07:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "havmsh",
-   "titulo": "GTA VI ganha port não oficial para PC que já inclui até mesmo modo multiplayer rodando a 30 FPS",
-   "fonte": "mmorpgbr",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSVBmUUdmY3BlWjJnY3I4SlpMOVZ5YTNqVjFESEhqUmtLbWxUMXltYmZDQ3pjVENnQ2Z3TGN0ZnlFeFlBZDFUbFZ4OTFQcUtqWGNVb0VYaUhqU3g1WU56RTJKZGZZVmIwbS04bm8zT3hfSEU2YWFDc0RVWjY0Q2xiWXdmSHR0aUNWVURMbTZkWmNXNUFFVUM0MFN2RFE?oc=5",
-   "data": "2026-11-29T11:05:23.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
