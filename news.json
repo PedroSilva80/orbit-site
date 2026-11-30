@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-11-30T08:30:26.894Z",
- "agendaCal": "2026-11-30T03:00:28.527Z",
+ "atualizado": "2026-11-30T09:00:32.427Z",
+ "agendaCal": "2026-11-30T09:00:32.427Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -20,6 +20,14 @@
  },
  "agenda": [
   {
+   "data": "2026-11-30",
+   "tipo": "Lançamento",
+   "empresa": "Netflix",
+   "origem": "Itamaraju Notícias",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOWRDcndlZURjcFN1R3o1RlNpRFM0OFlmRlR3b3Njbk1PRVJSRlM4eGVsU3cxMm82eV94Z21WTk4tUFJPV1hET0NNYk1rR3B6SU9MQzg1YXpsN2dqdktLMmVBWTg0TDZvTXQ1M05YV3dGTDlWUE9IT2t3M3RJUWZOMDQxYUFLYzhkdTRzRUZYRDJfLTVNWWtDR1c4cFNyb05BMUlnX0F5NzJkUi1lNXpUaFczM0JwNGM?oc=5",
+   "manchete": "Netflix lança filme inédito para vencer a segunda-feira (30/11)"
+  },
+  {
    "data": "2026-12-01",
    "tipo": "Balanço",
    "empresa": "Nvidia",
@@ -37,6 +45,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "x2wak2",
+   "titulo": "Netflix lança filme inédito para vencer a segunda-feira (30/11)",
+   "fonte": "Itamaraju Notícias",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOWRDcndlZURjcFN1R3o1RlNpRFM0OFlmRlR3b3Njbk1PRVJSRlM4eGVsU3cxMm82eV94Z21WTk4tUFJPV1hET0NNYk1rR3B6SU9MQzg1YXpsN2dqdktLMmVBWTg0TDZvTXQ1M05YV3dGTDlWUE9IT2t3M3RJUWZOMDQxYUFLYzhkdTRzRUZYRDJfLTVNWWtDR1c4cFNyb05BMUlnX0F5NzJkUi1lNXpUaFczM0JwNGM?oc=5",
+   "data": "2026-11-30T08:44:51.000Z",
+   "cat": "Lançamento",
+   "empresa": "Netflix",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "14ialzo",
+   "titulo": "Empresas e Faria Lima se preparam para a volta do mercado de capitais e IPOs com Trabuco na Fazenda",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLW1jcldMcjRYQ1VTVFQtLTkxUndOY01JNHBCRlFWXzNvNm10UFl4Y1JzcUhqR1ZibldwQU5wRkZYcVk2NnY5SFMtTThKNUQtejhVUWVTOElCd2hrR0FZbFA1ejBnbV9HN1p6ajRxdUluMzZRSW0tRHFDMHpvLTFPOHlNSTZ2U2N0Z2ZYeGNyT2FSUjNhdTZFYmNiNmJva0xlVWNyblVNNmlNblpxel8teGw4QzdYSC1XX1BhS3FHcWw5SVpfVkRMeGl0MlhqaTlIM0Nj0gHYAUFVX3lxTE1BWEdzdnR5RTNQUzByMXpqWkkxUUE5Ym5JWWxoaElQNU9yWEt2UGg5MlQ1U0xZeTJlVk9wdVBwNE5ubl95QlJDeURieWJDVWY5LWhTck1FUjhaai1DQ2hMcW5ZcWVXVHFrSzZfdmdsYzhsQV9NMXhUd3FXRm41UmlHb2M1SloyMVRwR2hnWkxfWl9hRFZjclVYZ2pJT08zbzhueVN3dW5IQ3dVUFFfOEJvLUFUZUl4Ym51SUllN19HeGRMSEs5SWRqaW5GUFR2QXN3WDJ3WDN4aA?oc=5",
+   "data": "2026-11-30T08:30:00.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1g0unt5",
+   "titulo": "CLSA eleva recomendação da Tesla Inc com perspectiva de fusão com SpaceX e preço-alvo de US$ 520",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUnRUOHdKZkNGMjRBbnZpcHVzX1pNM0M4ZHF1X1o5d3ZheXdHVHlxb2w5ckwzZHVPNEZvbzBuckxZczdVZWpvN2VTdV94T0I2UGxCZHR6TVdnSmhCN2gwdTdrOEg0NVZnUVRueUJGeE1kSnBfUElEdmRGaldKRmgwTW5KYVlQMkhkWWoweDlYUEhuejF2TTh2MFZpVFZpU0hTdXl5b0oxS1laNG9jUFNkanpkVlZ2M0cycmpfMFlOcTZkYnFrZEUyejZVbFJCV2tUS2VHRW4zVkNrWGxLb3l2U1JCMDh1cTho?oc=5",
+   "data": "2026-11-30T08:28:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "kevn2i",
    "titulo": "‘GTA VI: The Album’ é a primeira trilha sonora de videogame a chegar ao topo da Billboard 200",
@@ -1805,42 +1849,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "adsnvo",
-   "titulo": "Dólar despenca a R$ 5,51 com ‘efeito Trabuco’, e Ibovespa devolve ganhos e fecha estável",
-   "fonte": "A Crítica de Campo Grande",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdVVoTDM3NTNSZGExX2RsTnM2bUljdENoWlQzT05GeWdfSDVJU2drNDNuZWMyV09tdVRJRWJ2TlE3MEc5eTdMcjlwbHVGSGg0YmRUNGFRdVlVTW5lUGtMQ05IcnhNb1daWnpDbXJqQlRMZE9fenZhbmNhYWFvZFVzTU9XeVFOZVdxbTRkQ0hBbmxGd2ZxcXlISGM4QWtFUTVCeUxmN1dNalo?oc=5",
-   "data": "2026-11-27T21:13:45.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ues900",
-   "titulo": "Ações da Apple batem valor recorde pela quinta vez neste mês",
-   "fonte": "MacMagazine",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRWMxWEZTNEdSbkJ2aV9HMDkxWTg1eDVOTU1yMExVNWZTdk1Cc2NWY3RqbEJtT19nTnRDcFhDcC10ZW1pTXpMc1FpRC1YSDBIajVTeG5NX0VkN2NORkVhZkVyUmlTRGFrRkFiZUpaZzZtZkRNenFiMnVkcVp4c0oxS2ZUN3V4djE3SVZBbFpHMEEtZDNwcUJjR0dUV0YtajZjVzlVZEdtbw?oc=5",
-   "data": "2026-11-27T21:10:38.000Z",
-   "cat": "Movimento",
-   "empresa": "Apple",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13497u3",
-   "titulo": "FII vende agência alugada ao Banco do Brasil (BBAS3); saiba o lucro por cota",
-   "fonte": "Investidor10",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN0R0MDBoYklHT3pDeUFlOV91dElhNDNmM25QVFFiUmJZemhRcGoxSktsX0NBOXpwTUpzbkU2RjdhclY3MS1xTGpwODdNQ01ncHBVUGE0dUdZbEpCRFN6dHpMSHBQUERWX1RqUS02MTBDNkxvQmxXZ3ZEMFo0cS1qMElNZDFaT002emxheGRtclpSZlBYWnNkY1RMOXk4V1V3b0wwNmF5QnBVMzdDLTRkUGhfSHJ1T25nMG83cW00MNIBvwFBVV95cUxQN0R0MDBoYklHT3pDeUFlOV91dElhNDNmM25QVFFiUmJZemhRcGoxSktsX0NBOXpwTUpzbkU2RjdhclY3MS1xTGpwODdNQ01ncHBVUGE0dUdZbEpCRFN6dHpMSHBQUERWX1RqUS02MTBDNkxvQmxXZ3ZEMFo0cS1qMElNZDFaT002emxheGRtclpSZlBYWnNkY1RMOXk4V1V3b0wwNmF5QnBVMzdDLTRkUGhfSHJ1T25nMG83cW00MA?oc=5",
-   "data": "2026-11-27T21:09:00.000Z",
-   "cat": "Resultado",
-   "empresa": "Banco do Brasil",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
