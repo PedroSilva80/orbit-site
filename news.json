@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T10:30:27.305Z",
+ "atualizado": "2026-11-30T11:30:27.020Z",
  "agendaCal": "2026-11-30T09:00:32.427Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -46,6 +46,55 @@
   }
  ],
  "itens": [
+  {
+   "id": "a1w70a",
+   "titulo": "Adeus, B3: Claro avança para fechar capital da Desktop após adesão de 70,2% dos acionistas à OPA",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOckpXNW8xVldHcFJtbDQ0ZWJQMXlDRmFLVnlnZmxYZzNJUVdpTjhWZ3dkN1kxNVJVV3RvUUtoMlNjdXV5S3BpbWdNQmsyMEtQT0YzczA0ZUN5U2drSkp6MkFiRFRibzZhYnAtMUc3cE5HNEYyRDVDeERqNDlUNDFpREc5Nk51ZFZUMUI3RXFzVTRGTEZFX1lWbnNnMzNpaTRoaTRDWHNkd2tXM1Ryc0ZFNzlWUW9WelBWME9taENGa002dWlpaERn?oc=5",
+   "data": "2026-11-30T11:16:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "B3",
+   "score": 8,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1796038227020
+  },
+  {
+   "id": "bxojo4",
+   "titulo": "Futuros de NY sobem com rali de IA, fusão SpaceX-Tesla e Nvidia",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVDlheDRiWlhOd3JqTFNqT04xWlU2ZHhGekMzdjNxQi1TMzV5SkZ4aGZkNklqSUx4X29HSWhLMFNMeFhlU1Z0WHhYN3JoZUpSTnF6YkJxMTRKSXpCM0RWMFBWZnV3X19qY0ljejZiZXJwLW5VYUF6cGRobHhsOXVIWUl0T3JENEFMU2pPemk4bjI?oc=5",
+   "data": "2026-11-30T11:14:44.000Z",
+   "cat": "Corporativo",
+   "empresa": "SpaceX",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1en2x34",
+   "titulo": "Red Dead Redemption 2 bate recorde de jogadores no Steam à espera de GTA 6 no PC",
+   "fonte": "IGN Portugal",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa2xyWWxtVTl6djlERW5vcEJnSDI5ZTdFOTNKSDlBYVNqMVNldmRMY3dZaV9ueXJLS3p5MXRJV0JsUi1GdVZyWllnMEZBTUY5SWF3M3lnOWtOd0oxSnF4VF8xQXJVQWZFV3RVWGZfd3NXUXA4aThycVgwWjZpSGkzQlE1enY0ME1CdlA5Vlk5enJqNGN0YU5OekVGTmxnTUw3aVdpdkF0aE44bGNKU2IwejhlakYxZ2hnM1RZM091V2JkSlU4?oc=5",
+   "data": "2026-11-30T11:09:44.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "hdokdi",
+   "titulo": "Corte em incentivo fiscal pode encarecer leilões e pressionar tarifas",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOFkySURZTlpnNVJtNVl0bk1KWkpDYUhZVFlwa0dGdkdPNW45UXdodXY4VlU1c21vTHU1UVVpeUNrTl8tTG5XRkw3aFJsWEN2S3hHT2VFT3ZPVkVSY3hGNXZYY1RqQzE3LWY1SVphMXJWY1FXemUtNnphOGdDX1FuZTZoOTZ4Q3Z1MGEzeFZDRDNSYnMyUk5EZ1V5RjU0c2pJQjczLUN3NWk?oc=5",
+   "data": "2026-11-30T10:00:09.000Z",
+   "cat": "Regulação",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "h66vf8",
    "titulo": "Amazon lança seu próprio ‘Office’ com IA para editar textos, planilhas e slides",
@@ -1801,55 +1850,6 @@
    "cat": "Mercado",
    "empresa": "Netflix",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1daf3rs",
-   "titulo": "Ex-CEO da Disney terá engravidado uma funcionária com quem mantinha um caso extraconjugal",
-   "fonte": "SÁBADO",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWU05Vzk4VE5qX1p0OUpjZnVzNkxab2VyM1BJUVRiWXdvTjY2NlYydUhwS2lYQ1lhRHBRNnVGdzlkbF9MY3JUTEpfM0lmN2REYU5mY2ZicHhJZ3JoXzhLWjZJT2dsT2x2TXVxYW1MTUthRkJBWTVKbjdBVjQwb3ZtT1J3VUJGei1qc2w2dGh6dE5lT09wQWVhNVZDSnhRVDZFS183anhzOGpnOGpkZ04wWlc1aFQ3S2Y4S01DQkVyV2gwMC1R?oc=5",
-   "data": "2026-11-27T21:44:31.000Z",
-   "cat": "Liderança",
-   "empresa": "Disney",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1795816835787
-  },
-  {
-   "id": "1bbrnjm",
-   "titulo": "Ibovespa cai 0,13% após disparar no início do pregão com Trabuco; índice fecha semana com alta de 6,13%",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObkZ5bGFmbm9KVFI1NjFUSUl3YjM2UjlEbTJCbEt2ckliYnp4VVRpblJzQXEwR1hfUU5qN3diVmtQdVBIa3Q1Y0ZSZWxDQS1GMmx3RzBKTDZzNWVEdlFSSVZZVW00cG1XTUV1a3U4eGJ5bXhSRW4tbGl4Ukd4WHpDaVVPZkFNclJfU21FQ19uUzJwMmJIbFdPUTBpNzY0RGs1dERhMkswLTliQVozVGlvME9LeXdRZUkzYURyZXFSRGtLUEVGWVpseFRjbm9YZ29CdURudEdlSGpJVWV0ekpJ?oc=5",
-   "data": "2026-11-27T21:43:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "6xn9l3",
-   "titulo": "Ibovespa recua após disparada com efeito Trabuco, mas acumula forte alta na semana",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMmhoc3NVemttel9CYzh2MHRLZE01bEpZVkNCVlduTzhOdjJjd1lHdkZlWWVSdHRoM3RuMFpDWHE1c0V4ODNUVTVjOE5fMEw0VWZKMFVnUE1fajVjODZ5bFptM1N2RXpXYU4yVlZKeDBkQ25LM1lFVF84VjAyQkVZaC1fNWtzbDdndWRlQTgyU1ZMQmFZQUdIZy1nOFlmUTRjNGRDRzVBSFAxaTNxWTJmdUNaUEdQZm5f?oc=5",
-   "data": "2026-11-27T21:39:49.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1mxdl0u",
-   "titulo": "Apple e OpenAI em guerra judicial. Criadora do ChatGPT responde a acusações de roubo com novo processo por roubo contra a dona do IPhone",
-   "fonte": "CNN Portugal",
-   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOblViVVZUaE5Fa1RNR3dKOGlZVG4ySzRMeG9aRUdTOUlTOUVidmk2R0JXZDdfeC01UXdDUHFOVl9XMzJubG5IRFpHS0RBMS01TFBRUEl4QUhjbm4zdWdiS2l4ckJFWFZKekJua29MbFZsZWVGOVdGVG5LZnNJTld2cndsaUhIcGtLV0JmejNfRWVFZlg0ZHJGbzl0UzNaN3BFWEx4NnQ1VlhIRlNBOC0wTkN6Y1RrUWxsb2tnaF91SzF2U0Fnb01xWDBrc2RvWDc4aWF1eThPc080N2tNeExkSkV5N1VzM3JoSW1kc0J4Y2Zickp5YWZ5T2RJZEhqSWE3MmJKMk04WEI1VDlVODlhNlVQZFNhdWZUUXBLLVFIUTR6eUVmWUl2QjM3bG9QenVoTFM4?oc=5",
-   "data": "2026-11-27T21:25:56.000Z",
-   "cat": "Mercado",
-   "empresa": "Apple",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
