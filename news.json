@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T22:00:33.811Z",
+ "atualizado": "2026-11-30T22:30:28.503Z",
  "agendaCal": "2026-11-30T21:30:28.485Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -62,6 +62,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ct2rnp",
+   "titulo": "Magazine Luiza dispara 127% em novembro e puxa recuperação do Ibovespa",
+   "fonte": "Brasil 247",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUFdpV1ZfYnhQSFVvZEFGUkFHS2NtZ3Njcjh5S1lBeVEwVlMwRE5ndXdfX3ladWlGaF9SdGp4RFlzemJ1Q0NLLUZ1WWRwejhtMFAzWGtMV1VXTXFtMWhFR0JWZEkyTy1SemhmM21QWlRjdENhX1dENU81UnpCZ2dFN1VBc09nc2RUaGhyVmM0cnRxcldUX2FJUklscExhZ29FbFUwdzQ3bkE?oc=5",
+   "data": "2026-11-30T22:20:58.000Z",
+   "cat": "Movimento",
+   "empresa": "Magazine Luiza",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1eno0u9",
+   "titulo": "Ibovespa tem segundo melhor mês do ano e Magalu (MGLU3) dispara mais de 120%",
+   "fonte": "Suno - Investimentos Inteligentes",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42c2htZ0hHZUhHaTU2LWR0QW00cGZnYU16OEYwTi1ITjVnLVBCOEwtMXRyaWN2N2RpVU9YSFBIZG1QLUN2LXdKYnIwWXZlNE5iTk9pOGpueG11NVA3cG1WMHEwUVVfd2NYYlB3UUhraWpCMlVqWFJCV3J6RmtaUdIBgwFBVV95cUxNdl9QSDU3bzl0RXRrOEpnVHZ6Y1FfemdqRlF2LWdfVEg1VzVldlRtZUhfMUc5Y3dSQVZUU3dEQ0VQQmJxRDZGWnVXOFQ3U0ZsN0pyTmlWWFhzVVZYUTVKRGxITGMyWDdGMU1Hb25ySElFVXV5OE9zYXFfUkl1amo2UElhZw?oc=5",
+   "data": "2026-11-30T22:18:53.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "eaqumo",
+   "titulo": "IBOV salta 6,21% em novembro, apesar de esculacho da Petrobras (PETR4) no mês",
+   "fonte": "Investidor10",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMEJ3SFJxaUtLSDZRRlptOG1tMWJSTmlURXJ5bkdTMWFDMnBRUzQtcVgwZ2dDSkZSS0Q2akpoX2lxak5kYzVwMHR4Sjh3cmRBUGNSQVZsVGx3bGdRdzZxcWcxUXV1T2tvY1hLZDJ3VGtrZk85Vlg1SGlBNXIyM1BQY0RNbTFlUEJ3R2d2eER4MnhQWGhoYWotYi1ReTBvdVNhS0Z1M0UtUFFWNzQxT2dMaEt6VWJuT29BTXfSAb8BQVVfeXFMT0ktb2MzRDgxTzBGYlpLSzlZSVk0R1k1SDRWVXp0MTNtdkd3blpQbUJyZHIxTHAxM1Vid0NNSlZUcUc4WEdoUU5NOVlQQVlid3RaQ3pueXJNeUR4aVJKMndndEI4d2JNVU9XTVhRbEVSTm5VTkUtazVDbWs4NXEyX1MzX19DRHowYmRSWkVSUWdHY2M5QmM0Ry15X29XalRiYUVteXQ0bEJtOTNnWkFaWVNBTlZRbzVzOVFPT081R2c?oc=5",
+   "data": "2026-11-30T22:01:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Petrobras",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1k72oy8",
+   "titulo": "Netflix lança Casa dos Animes com ranking global mensal",
+   "fonte": "Omelete",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTUhWSlR0MmVOS1B4UWlneUNUeWZ3UFN2WnN4WnBqX2dyS2tLb21DTko0b043ODlidzg4WUZCZ2RaUExZamh5UVBlYldDS0ZEbnNsdjBHcGY2MDl0MEt0LW9Md0NPaTlOb3pSOXNuQ0NxbG5fdVctVkJkTGt6czBTMEVpTF9YZw?oc=5",
+   "data": "2026-11-30T22:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Netflix",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1stohtd",
    "titulo": "Apple celebra 20 anos de parceria com a (RED) e lança cinco produtos para apoiar a luta contra a aids",
@@ -1817,54 +1865,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1krjogu",
-   "titulo": "GTA VI: onde encontrar a McLaren Senna, o carro mais caro do jogo",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51OC1PSUI5SXBNSnBfdU04bm9xWHI5a3VBVWV0QldZdGI2Mjk0eEluR0VXU3d6TE5JMlR4R2ZZUkhfc0Q5WnJyQzlQMHlOUHE3QUx5Q2RlMjdxSWpoTmIyX2gzQXFmcHVhdW1uMkZucDVSVkxSb2c?oc=5",
-   "data": "2026-11-29T15:25:54.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "wj4eht",
-   "titulo": "Nvidia cria novo cargo de compliance após retorno de Jensen Huang; veja o que muda",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZkxmS3N4ZWpIWDZ1Tzk2NDVVV2htTW5tbURBM2liVzJDV3pMbk9OTGJWTEx6VlFNNGdyZ2VZMVVMc0VBYndGdXQzdmJMX21QS0Q0X2p4UDZjNFlHTW40dGFCVHhLSVg1MkNpT0FpZXZOSk1CRzg0YVpkUEpDYmZtcnhVcGkzUC1Hc204T0NaUktKVUVSMEdBSWVfQ2g4dER6QzV6cGVrRzcwSkNjOGc5eVdWOXU0Zw?oc=5",
-   "data": "2026-11-29T15:00:00.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "pk6lcz",
-   "titulo": "Ace Combat 8 para PS5 despenca de preço no Esquenta Cyber Monday da Amazon",
-   "fonte": "IGN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOFlFNW9HREQ1Y2NCdDBnREJpWXFJaTNWUWRxRndiZi1ZRFhBbzRyR3hfRXhLOTI2ZEVpbXl3LXhYbzg3TUI5WDR6V3ROaFVkV19YcktwMW1kazVYbVZvNFNOZG1aZVhQcVVZQVQ5bjBIbWl3cWlSQjkyRHpaMDdqUnVzeE5GeXVxa3ZGYlpGbno5YXdQbXBvYVlWcjNvVVdKWmhkRTFtVVJXZWpETVJN?oc=5",
-   "data": "2026-11-29T14:54:50.000Z",
-   "cat": "Movimento",
-   "empresa": "Amazon",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1p06d4q",
-   "titulo": "Netflix lança seção dedicada a animes após recorde de 12 bilhões de horas assistidas.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMjdHSTItdG5uWDhSSlp2TnRuXzZjXzk2b2pHa3lCdmxETGdDMElQSF9NYjM4dFRHbk03RXpxTTZnLTNVczh5OE1qT0F6Y1hWRlVvWXM1cnY2dkxQMWhKcWxSODM1Mm9GUkJoQTdMWU41TFVFQlBOU1N5QUl6Y2Z2U09ETXpHNEJKNkk1U2tfQQ?oc=5",
-   "data": "2026-11-29T14:44:14.000Z",
-   "cat": "Lançamento",
-   "empresa": "Netflix",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
