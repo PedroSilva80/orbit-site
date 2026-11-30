@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T13:00:38.432Z",
+ "atualizado": "2026-11-30T13:30:28.995Z",
  "agendaCal": "2026-11-30T09:00:32.427Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -47,6 +47,30 @@
  ],
  "itens": [
   {
+   "id": "1zmnhz",
+   "titulo": "Nem o PS5 Pro é ‘potente o bastante’ para rodar ‘GTA 6’ a 60 quadros, diz Rockstar",
+   "fonte": "Rolling Stone Brasil",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUVVwcTRxQjZMOVVxV2U4WTBCRE1PdVMwRUxGTFJ0TjZSWnAyYTkxb09kUW1jT1BWRjYwTC1uVDdGZjFxSzlvTXVTa01MQWpaNVh1blFXaGRlQmN5X1pkWkFpZHV1VE1qWWV0SFRXOEVzVVItWk5LT1BkZXFxUlpBTE9vNXpwQmFOck5QYTdpT2phaXd1RDUxTzFldGdCZWw5ZDhWcXhuNHJBdjYwNWFDUndaY0hnZnM?oc=5",
+   "data": "2026-11-30T13:25:53.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1cxek5x",
+   "titulo": "Drag queen de GTA 6 quase não respondeu convite da Rockstar por achar que era um golpe",
+   "fonte": "IGN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVjNQcnFMLWdXTFJFeTdYV0pyWWNlbThnSE41Z3hCb1Z5bTNQTS00RDlCN0I0akxDa19pN1BxTWIzME4zUzdIeDFxVHdWUnFPYzNqdC1ENTh6UGQyR0dVanFmbVpuWGxXYk40WTVjcXZ4ZFZFVk1ucGJhc0x4b1NsTEtYQ05TdHJnX1dXZmVXZkhFTzFLU0JWbkk1cVNmZXZIY19Xc2ZRanVtRVhWSzRWR1BPM3ZZRlRIb2FFZEtoRl8yTVd2X09UY2tTb2U?oc=5",
+   "data": "2026-11-30T13:00:29.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "17h9vpz",
    "titulo": "Tesla e SpaceX avançam em negociação de fusão de US$ 3,4 trilhões",
    "fonte": "Money Report",
@@ -72,6 +96,18 @@
    "avisado": false
   },
   {
+   "id": "12uuyek",
+   "titulo": "JBL Boombox 3 despenca de preço na Amazon e surpreende com desconto de 16%",
+   "fonte": "Oficina da Net",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMGYyUzhuSTBrbUpNOEpYR1N3OXg4VXUwWFdMOVczb0cwYVZ2NC1jR2RSTHJRWjZLbFdJWTQ5RnA1clRiWldTclpFZEcxNGg4aEk3QUtmYTQ3V2h6ZXhPT0t1UW1kM1BjTE02bmViVDdkZmxNbXlnSnI2M3pieEZ1NG8ydS1feWNEV3BKZnJRT19qVFVYTHo5UzI3WHdIM3pJZC1CQUhIYWVjNmM5RVpDY1F0MlpRWW5RYUHSAb8BQVVfeXFMTkpRbUU2Z3Qwc1I3N29xLVNfdF9uUkM4WmktMjRrZzdGckQ4d3d0d2dFbVRxSExhb2JaS3MxWU42YUJJY29PdFE5cDIwTVkxUzAyTDQzdVRkd3FCaUZHdEg2YXdFZ2RUODJhVlRvYll0OHN4RFRvWk5JNXNrMkVrWG0xcUQ0OEtJVnphOXBad3d5SEVpYnlkWVR6Umx6cTRMcEZ4VklxRVZnZ19aYlRlVFNvY2Y0RGZ3UmJVN1dKNjg?oc=5",
+   "data": "2026-11-30T12:43:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Amazon",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1k6d2hj",
    "titulo": "Votos na CVM aproximam varejo de novos derivativos da B3",
    "fonte": "Let's Money",
@@ -92,6 +128,18 @@
    "cat": "Movimento",
    "empresa": "Anthropic",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ysqnkz",
+   "titulo": "Com mais de 50 milhões de cópias comercializadas, 'GTA VI' se aproxima do top 10 de jogos mais vendidos da história",
+   "fonte": "CBN",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUE1BWDVKMXZ4VUF1TjU0VFBuT0FGdXRvMExJbldoN0k1ZUNCUTVXNUxFNGRZSUFXVVVmMzN0VGY4dDZCekFZYk9GR0xaZi1KN3ZlQlo5emxLbkU2N0c1OU1OY1VqYUJ0WG9JQ2xMUENCbElkajFFRlQzbjVHTVZ5Sl9OWGNob2Yyb3ZvMTJTaS1qZkg3RVRMUW9KTWIyamVUTTZaQmMyRHZ1Z1BXVnRuSHl3TlE3UDg1U196X2xkVE5iNVljM2oxbjhJNUh1bmQ4NVF0WDdYMzJtamlacjRDcEpOb05jUm0zX3hoWGZQcFoydWh6aHfSAYQCQVVfeXFMUEF6TGxZTW1FY0NXU0NBMnN3Nk5uMFA3V3ZONU9vU1FDOWlUdW41aS1mdm1NV3hTcGVwajQyb29IZkdmVlpNRnJaZ0FJWFNjNDVBTW1aU29EYjFiRmh4Vmp4VzY4MGdZNlpJLWlGX0FuUEdJdVhpOTkzUFBOWWl0LTZKVGlMZDdGbkk2b3JVcmhPZFdjNGVNMDVLU3dvTTl0QTMwZjFRVkwxUHlFdk9PazNVcEh0d2NCYW1iWVRFMlNqcWFjQ0FGRWJITjVxbi04bnBDQjB4N2FBZlFUa2lKd2h1cWtKUXRrRHNoSl8zYjRlOUxwVG5EMzJBUVk0d3Bkc2g5SFI?oc=5",
+   "data": "2026-11-30T12:31:48.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -193,6 +241,18 @@
    "avisado": false
   },
   {
+   "id": "k0fvfo",
+   "titulo": "Apostas em alta dos juros pelo Fed podem estimular realização de lucros com ações da Tesla",
+   "fonte": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYzdtUlpVZ2pYV0NIeDdPSzJ4bVJac084dWlHLUtGTm1DY1k0MGVGM0Y2ZkZPdzB2dlp4S0s5REp4ZzFBaWlDUmlBRzNWa29XeW01aF91T3pVdGd6Rm9qR2I5NDZOY2R4aDU5SFFnMVFTalhwQlNGSFNrZ3pYaUdsb25xWndkUQ?oc=5",
+   "data": "2026-11-30T11:49:55.000Z",
+   "cat": "Mercado",
+   "empresa": "Tesla",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1h6mwao",
    "titulo": "Amazon (AMZN) lança rivais de Word e Docs com agentes de IA",
    "fonte": "ADVFN",
@@ -213,6 +273,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "107c0k3",
+   "titulo": "SpaceX e Tesla negociam fusão histórica por meio de ações, diz jornal",
+   "fonte": "UOL",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUTVlUzBIV1RLWE1IYnBoWThqeHhCRkpOX3piamZRbkRrS19QLW1XSWk3a1RwOFFyZC1ZWUtOZ0cwSWQ5ZHVvTm5DNEVnYzZzaGZyRVNSMlpHcjBuRmZFZnZQYnZWZUluczZZcVMteU5kSTBTVmZkcmlJV01leHlRc0RDMTBkMG1sOXdpZlNkemhPelZLSTJPeTdsbFpqRkNMSUNxQU9YN3BKNkcycmdqVUpOQjVJVGZCdzMxbGxEVXJsbVdlYzdF?oc=5",
+   "data": "2026-11-30T11:43:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "SpaceX",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1779,79 +1851,6 @@
    "cat": "Movimento",
    "empresa": "Anthropic",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "tdkkb",
-   "titulo": "IPO da refinaria de Dangote mira maior listagem da África",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMG1vQ3BDZXZuU25FQ3lNUUltUEZrSEFITXY2WjRvcUU3WXFRMkMzNzVNQ29IT29DX0lkZ0lPY29Dcnh5MXIzRXk0aUxSUkNVeUN2cW1Uc2hlLTBBOEthZHdaWENNRE1FMC1LSzdtRlVIVHJYbWU5b2RxQ3RNSG5YcFI4ZE5Cck5RT3RsVTNnaDdheF82V3dZ?oc=5",
-   "data": "2026-11-28T06:49:14.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "14d6qdc",
-   "titulo": "Braskem salta 12% na B3 e 25,5% em NY após notícia sobre acordo com credores",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZWcxOGExRUZrdFVTcHpxS2ZlX0RkSmhFbmNSN1pJNmlpN0VSclViU2VrRGtza0pOWE1fd25lYllPTTMyT0xzQmJfYU5RSnVSSkdPMmVNd1FsX2lXTmdUdjdidFJBQ2YyMUVsb1BFTXExRDRiMzVKdEZPU2Y5YUx5NTF2bmdrX3JXQnRCa1MtYktXd2JEd000OU1yd3N6ekZIMXc4NW9qVW5tSWtaMjVWejZmZXRoSHZ2NlN6X29ZMXo1YXAyLUdycWQ2Mkd3YndQMUstQkZ3?oc=5",
-   "data": "2026-11-28T06:37:46.000Z",
-   "cat": "Movimento",
-   "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ot35cn",
-   "titulo": "IPO da Anthropic: por que as estimativas diferem",
-   "fonte": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMFZ6Q0lYaGVuV0J2cUJONlF1Y29rUHNSNjBVdFNySGFXUWNPbDktMFVFS0VoZ0k0bEE2aTU1bnhadWhkSVJJRlJReDI0NXg2Z2lVYWNyV1Z4Ty1UczhuMmJDcDVOS2FzWXlZRml6STg0X04yNk56MUlGRWlYc3Foa0dGbmE5dTFIU2RScVE3Qk1veF9xb1dRNy1LMjhFZw?oc=5",
-   "data": "2026-11-28T05:41:31.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1795869027866
-  },
-  {
-   "id": "1w0ol1q",
-   "titulo": "Ibovespa dispara 6% com ‘efeito Trabuco’ e recupera os 176 mil pontos; dólar cai a R$ 5,74",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPR1IzLXprZWFZeXFXZTdXUktwckQ4OHQyZjY5TURreHV2REJBbExQSEdIczg5ZGhjU2c2RGkzb0NWNFBwaGllaE5wVjV5enFzaktzdFBCWFR3bkphckZMNkFOLXhYUTlUZ21zRndyMkVrMDdIUDc4TnJNRnNJZ1ZpcVNlMktBZ2JHTUlmUllLSTItV3ltSW5jMnF2SzZvcHdlUnBBay0tWWtadHVMcjRYSVNNNVdNRUJvYnJtSzJNekJIelZWc2NzN0VQZ1p2WXc4Tl85T2tpZV96ZXNlbXBKS2VZWklZMHlmLXdhcDBCb2Q?oc=5",
-   "data": "2026-11-28T04:28:50.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1hh9zta",
-   "titulo": "Stranger Things Prequel Spin-Off Other Worlds Ordered At Netflix",
-   "fonte": "IMDb",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnVDlxcDBHVEdHQ3pyT2w0aEoyY2RwMUlIVzJQT0FmaW1jR3dycG8zWTU5V1NyRDVwQWIyVlV3aEF6TnJ2V2ZkbGtrdnBzVEZnZUE?oc=5",
-   "data": "2026-11-28T04:18:43.000Z",
-   "cat": "Corporativo",
-   "empresa": "Netflix",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1vo2pvq",
-   "titulo": "Rockstar lança edição deluxe de álbum de GTA 6 com música de Anitta",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZGthTERRaUdjREJ6bHJiZmlVVkcwRUhQQkNuQ2V3Um1FeGFtOWVUbktCQ29FOWZaeDM0dl9SckRzQktmNEctVUhYblAwSjRVamkxdFU4ZTFxc2JWU1JSdlYwMHVvSFBkWERIV241TUxxVGRiZE1yZDNXY0hyaDFlUTlWN2FvVG00RUs3V1IzclZWNThoZDUwbG45dWNWNmN1S21vYl9kUDhFRzlFalJERUZ4R3h4Z0sweFE?oc=5",
-   "data": "2026-11-28T04:14:59.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
