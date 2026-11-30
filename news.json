@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T18:00:38.303Z",
+ "atualizado": "2026-11-30T18:30:28.940Z",
  "agendaCal": "2026-11-30T15:00:35.898Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -54,6 +54,66 @@
   }
  ],
  "itens": [
+  {
+   "id": "1nohhsw",
+   "titulo": "Heróis ou bandidos: GTA VI e a inversão da realidade",
+   "fonte": "Gazeta do Povo",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2tYVXhJcW5rcFFBOWRMZ1N1XzBUZVF5NWZOZUxkbUpkWUNwN1lZN3l3RGp2cWxjNUVfY3A4UFp1TXFheHNPRGxNUWE5MXBQWW9renZPWjlLajJRazN6dVN4a3dueUdPdnRsOE9ScWdRWmJmcXpOSEFTTFpRZnY1OWtyaGRIcnNVWlUxb1dxQnc2dXlGSXduN2VscjNJR2JJTmJQLXZYQQ?oc=5",
+   "data": "2026-11-30T18:08:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "fhkrx",
+   "titulo": "GTA 6 no PC: projeto ScarlettPort avança com AMD FSR 3 e salta até 71% em FPS",
+   "fonte": "Canaltech",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ1p6R1NOMjdacEFPVngyaUtGdjBkb29TLW5ybG81dG9Lbi14WkxjaHNKM1FJWTNBREpQYkxmMWJaUjdld1N6OGd4ZG9NX1FBVHRXN2ZWRWNNWi11bnhOUUlSazNQQ195RW9kSzM0NUsxbW5fMmZ4eXQ1b1pTZUt3elpGdnZ5clBOU2xsSDlFM0NBTjNmT095RThjaHozbE5FdWxhR1BaTEFHaEk?oc=5",
+   "data": "2026-11-30T18:08:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "AMD",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1yzdw6w",
+   "titulo": "Fusão da SpaceX e Tesla vai gerar nova empresa com 30.221 Bitcoins em reservas",
+   "fonte": "BitNotícias",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ0x4U0k3YW5IUzJVZFZpUHgwa3pJZTFkbEE4bk1WTTlybng0UUFSdWF3ZGVWckRsdDk5QW4wSHdxbHA2VjlpU1dsLWc5WDdBWkUzZkNIZ0RrOVlxVFlmXzFZYkJsNHFhNVFtcmt1Y3lZUFdGM2lVY2xZSHgtRTdTUExZZHdqYms?oc=5",
+   "data": "2026-11-30T18:00:52.000Z",
+   "cat": "Corporativo",
+   "empresa": "SpaceX",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "aniwma",
+   "titulo": "Rockstar acaba com o glitch que desbloqueava o framerate de GTA 6 na Xbox",
+   "fonte": "IGN Portugal",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMjFpTXNGRmJ3VS1RcHR4Ul9uRFU5ZVRnczRydFNtdzNXNmhLZGJBdEtnOUhkemd6cE13amRiMmlRelg4blNsLWxMaVcxazJVSlRmRGlKOUlzdzBJU3JlVTNKYmgzckpGX0NkRXZtN1Bpamc0a0JYRld5dV9GWlRWMm5ldk5CeFJvLXV5eGRoZ21kWk9qOXYyd3M0M1AzNnJ6azYtVGdneGUySm5jWUQ0WmhVMkJ5UkJ0dkpV?oc=5",
+   "data": "2026-11-30T18:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1cd14d5",
+   "titulo": "Petrobras (PETR4) perde recomendação de compra do JP Morgan e afunda na B3",
+   "fonte": "Investidor10",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONWpobER2RlMzTzhrWVBZVlY3SE1pck9CN3hfVEFGLTR2b1BaZi1MdjdNZVpRc3d3QkdidWQ1ajZWZFZmemMteU42bEROcTNfaUg4Y1hVSEhNek9aRTJITlFzc20wRGJaUkxoaFJ3QjlPN3RkOTJuTHBzOUhCSEduZm9Gc0lzNGVvWjJUWVEtNkZ2SDVTOTJFMXRSTVViRFN2N1Z1bkFxQTVzcDVENXRjdWdnakFpekhZ0gG-AUFVX3lxTE9IdGsyVnF6d0tPQzB6eEtJSlQwUFUyRWFuY29rWVV3MTdmdmJweW9hc0RQWU4tV1RwR3RwUnVUOEx4UmozbzEzWjlkMjVleXdZdnFOQ3VyRzhLZFZGRlJrVzk3c1RyNjBpU0h1cjUwWDE4MFRPV0M3NGxwUlFETWU1cTFXUGpRMTd5eUY0ZVlzYmxTdUZTbjVEUjlUSDhYeVowcWhSd0dmd3VTOFBUWDJBNWtVdDZpMDFYcHhERWc?oc=5",
+   "data": "2026-11-30T17:59:57.000Z",
+   "cat": "Corporativo",
+   "empresa": "Petrobras",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "t5xajl",
    "titulo": "Patch GTA VI: veja o que muda com atualização",
@@ -1201,6 +1261,18 @@
    "avisado": false
   },
   {
+   "id": "7rl9vd",
+   "titulo": "A oferta pública inicial (IPO) da GoPro vendeu ações a US$ 24; agora, suas ações são negociadas a uma queda de 98%.",
+   "fonte": "FourWeekMBA",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbmpnWUVOMDhReUFHc2oyYko0YlhMY242MzBTU1A2ZTg2ODExdnd4Mk56THRUWk1iN2RYOG0yeTRhZ0h3MHdDRHhSRnZVWjM3X2phZVVEU3NZeWJYUmUzOVNGUWpCaWZqeVc3V2pvc1NoTFB0Y1ZEQTRCbmtTUUhXTFY4SF9abHBla1E?oc=5",
+   "data": "2026-11-29T22:07:45.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "tywx02",
    "titulo": "NVIDIA Lança Desktops RTX Spark: A Potência da IA Local Chega aos Criadores e Desenvolvedores (E o Impacto nos Games?)",
    "fonte": "Gamerscore Brasil",
@@ -1787,78 +1859,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "evyjpl",
-   "titulo": "Rockstar explica por que a violência sem sentido tem consequências em GTA VI",
-   "fonte": "Notebookcheck.info",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYVlaSnk1T1d5UllOTVlDOVlKdy1hLVowYi0xRFJyNWZGQ2dhRkMwNXJsZmtrSy1fNE0zQVprSTZqUDN6NXBnRnNWMkozSmhSNHJjNUdrM1dDSGZBWXpkMU55ZzE2T1F2NFFsWC1XTS1Fd2JENk9PUnVoT1BnS0tFSHc0MFJTWk14bng2b0VOM0hGSU9rdFR4RVZ1dndTckk3S0dhdzN6d3J2Y1NVeGdPaDRueFhKdm0yQkZIYXVHYw?oc=5",
-   "data": "2026-11-29T01:37:30.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "16jnmdn",
-   "titulo": "Valor líquido do ativo por ação de Petroleo Brasileiro SA Petrobras ADR Cert Deposito Arg Repr 1 ADR – BCBA:PBR.CI",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcjVnRXZRendHTnlkSk11TXZxVi1Wdk13M0RVQXh0NmxtdEpGalVfbG9YODZYUTBsTFZ6TVc0M0gyOWg1d0RPNVZmdUIteEtpd1NuU3c5QVpSTzRrVjNQTFRIS0hYaHpwU1BNTmFCZlZFZkswNGpfWXQ2eUp6WnJVYm90SGpVVEs0N0xybjJMc2lIeTAybkhhcw?oc=5",
-   "data": "2026-11-29T01:10:28.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1mij2ol",
-   "titulo": "Polícia investiga últimos passos de jovem encontrado morto em Guarulhos",
-   "fonte": "Metrópoles",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUWNna20tWTZrNURKRHp5WGQxRVhCM3NwX3VWS1lrdVdXR0k4RUZzMUxLeUxpUUE3dS05SDdzSmkxSzdjZl9tdjhBaGxhUldTQzdNZ000MWFxOXpvRGFaVTU2T2UyQTlkMDFLZzVCRFJlejg5cmt2YzhZeXUzSTNYVWZOTnpDVlBvMG9BUWN5aG03cGNKX29BMTE5eWtnVVdDX2NjeVo1LUEyTXp4?oc=5",
-   "data": "2026-11-29T00:13:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1awvxje",
-   "titulo": "Em modo GTA VI: bis de Thuram pelo Inter dedicado a... Lucia Caminos (vídeo)",
-   "fonte": "A Bola",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcUptNVMtNldxYl9nYXFxVzNiZnBkRUZMZXM1LXdScDlLQlRiSEptajBLSFJuM3VFTjhyQ2lwMHJ5SlBWVzd5QWhCQzIwc3hURW5aMUplMHNpbkxjS1Q5cDRSblVBdlhZTmI1c0c3RlFJSXZEdExrX2szWldLVXUxQXpmRGRkeWFzTXZtd3h5eDduVk0tVTRpYjJGMmJsY0NWM05aR20zS0l3OEtpNEp0Q2k3ZVVwR1A5RDZYbA?oc=5",
-   "data": "2026-11-28T23:04:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "100mv2n",
-   "titulo": "Nvidia dispara 31% em Nova York após anunciar que Jensen Huang será reconduzido ao cargo de CEO",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNS1E2NUYybHk3UWZxRnViMGREUGRlZjVubi0tWThxT2s3QkV6UTFIaVYwYXZQU0QzVDlqd3pzb0NKUXQtelFyZkFQdmNGLUh5aDJkSlV6SDh2Q00zd2R3dkgtdmlIRDFQXzhCR3lzUHFjY2p4T1VoMmFSeUVUNlU4LVd0WEg4QzJsWGIzMWlIY2pjLV9MVGoyTWl5czdsVk1DYXpoNDlacFBsQjFLSzhiMTlVZFlsNjFSeE1rd1FvT2FmMTNsOHNUTlhQSWduUE5TQ2htNmR2R2Fubk9mUGtGUEdQNFVIRHhhVFc0a0JITWVubXlNcGc?oc=5",
-   "data": "2026-11-28T22:32:50.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 10,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "169jdpi",
-   "titulo": "Hoje no TecMundo (23): Jensen Huang voltou para a Nvidia, GTA 6 bate recorde e mais",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSmFzX3RMTWJybWtMR1lOazU1RHpKNy1pR0dzMllwcE1VZmtsVXdyXzhzeWFySjY2Z3ptOFdiU1owVzJFQmNnZV9oQWxTR1B1TW0yRVhlbVR1WUVpWEVzWDV5SS1mV3BfbW0yREtISDhDS1VLQU5nWnRfSFJUeWxHYVl3V1ZHaEtpd2lteFc1eWM2MW5NTUk2NlkzeFFHN0RJdkwxWVB6UHN4OHNuUHhzeFVTSkdtdkRoaHUxTDRDRGg0OTVwT19Z?oc=5",
-   "data": "2026-11-28T22:31:59.000Z",
-   "cat": "Lançamento",
-   "empresa": "Nvidia",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
