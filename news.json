@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-11-30T01:00:31.183Z",
- "agendaCal": "2026-11-29T20:30:32.268Z",
+ "atualizado": "2026-11-30T03:00:28.527Z",
+ "agendaCal": "2026-11-30T03:00:28.527Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -20,14 +20,6 @@
  },
  "agenda": [
   {
-   "data": "2026-11-29",
-   "tipo": "Lançamento",
-   "empresa": "Netflix",
-   "origem": "Itamaraju Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWWhtSXVaWFR2NmdZUHlGbnVEcF9NUXdGd0FQb19wNG82bnQyTVFxMlRoMmlnN0VrdGRmQmRLLTMxeUpoOVBWOTE4S3hrcDZzcUI3dW5SS0FBU0dfZjJUcFVtaHlURUkwQWozdHBHMWtxVE93N0oteWtkTW9tNHN6VlJpdVR4bko0YWN4dTY3SjQ4U0ptVFI5a0Z4QUx5aWVRSjh1Wi1WaHlrYWxnTjZkcWZ3Vnp5VW9P?oc=5",
-   "manchete": "Série médica da Netflix estreia com 7 episódios neste domingo (29/11)"
-  },
-  {
    "data": "2026-12-01",
    "tipo": "Balanço",
    "empresa": "Nvidia",
@@ -45,6 +37,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "vev9wh",
+   "titulo": "GTA VI: onde encontrar o melhor rifle lendário do jogo e uma pistola rara",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa0k1VzcwUW5wSEdLZVF5NDRFQjF4Z3psREhxeGdVbXY2dFZyaGlKYnA5a003WGZyUWt1RXhBWkFVbEtEWmhzRzhzUTdncXU2YTI3OXI4X20xN1kwT19TSVN3Y1pDNXRYT3JtMVJicEhzUGd5RmdlRURFcm1DZWV2VUhxdEI?oc=5",
+   "data": "2026-11-30T02:30:10.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "110z9aa",
    "titulo": "Os Altruístas: Conheça a história real por trás da nova minissérie da Netflix sobre fraude de US$ 8 bi",
@@ -1837,18 +1841,6 @@
    "cat": "Resultado",
    "empresa": "Vale",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1tsj41v",
-   "titulo": "Guerra Aberta: OpenAI Contra-Ataca na Justiça e Processa a Apple por Práticas Desleais",
-   "fonte": "Seletronic",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbkVha0ppS2ZKdmtCZk9MYlNEaGZFUDNlQ0pXWDAyWTlhX25YczlDUGhDNEpJazllTFpUS293cXd5MGMzUnk0WF9wdHZ1MFlXemtfREdLSDlzSzZURVpERGFsYUQtS0sxbFAzOTZ6RGxJUHVydzZMRE53UVMtckJpbzczamtOZjhabkh2ZkVmLUFQS2lNRFhaNTJMQQ?oc=5",
-   "data": "2026-11-27T20:06:56.000Z",
-   "cat": "Mercado",
-   "empresa": "OpenAI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
