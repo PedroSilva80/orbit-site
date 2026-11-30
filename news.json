@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-11-30T14:30:28.753Z",
- "agendaCal": "2026-11-30T09:00:32.427Z",
+ "atualizado": "2026-11-30T15:00:35.898Z",
+ "agendaCal": "2026-11-30T15:00:35.898Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -47,6 +47,43 @@
  ],
  "itens": [
   {
+   "id": "1yjz79e",
+   "titulo": "Rockstar lança atualização 1.003.000 para GTA 6 com dezenas de correções no PS5 e Xbox Series X|S",
+   "fonte": "Pinga Fogo Notícias",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV0V0b2gtN2dKdWF3dlpiRm8xc09fZnJ4VWU2dHFIMHo4R2NoT2tNWldvYWR0UmVQTlpsc0UxTGVvdnlRdWNnM2wyY3hheXcxRXo3blZsZXFlZ1NaWHJjbXRZRlpvaFhDZFU5YVJYSkRhbkt3UnRxN05FV3BCNy1mbnFMb1lVWjJ6S0RmODFtVGR0c01mb0xDVzF6NlkxXzNFZ2tkQWJBMzVuSUN2V1EwcEFBTUpYZktoRG5tSUQ0WlhwZzB0elo5X2xwS1M?oc=5",
+   "data": "2026-11-30T14:50:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "e6s4q4",
+   "titulo": "Após IPO recorde, Anthropic adia treinamento de nova geração de modelos de IA por preocupações com segurança",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPUGNtT1NGT2g4T01lMElMZkJQSjQ1VThoRTgzUFFGNktVZ1BaZ0hjd0dkX2lwVUg5TmdhbmItVzhzeThUN0pBZEQ1dEkyY200aFgtODFLcUxrZjY2ekRvMjBOOU5MUlQtVjlwdVplSW9KY2JoenNfTDctQ1F0TllENmVRSHpySE9xbzE1aUVqMmQ4akcyNE9ZVDZBZnI0YWZRNDBiOGlMY1lJYk8tenI5cGZXTmRSSkxKNFJkVmhXNmtCNVJjYzJRczh0Mms4RWU3RjBCekdWTUlUd1pCNWs0X25ITS1fUndhRUNWSFg2RUdkUmg1UDFMM1JTYk9JUUQ4dExrNXlsdloxLU0?oc=5",
+   "data": "2026-11-30T14:41:00.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 10,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1796050835898
+  },
+  {
+   "id": "15snc94",
+   "titulo": "Galaxy Watch Ultra 2 despenca de preço e surge com mais de 40% OFF na Amazon",
+   "fonte": "Oficina da Net",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hcGdwYlo3NS1xaERQdVN1ZVlfSGFadjhNWmVrRWRITEFmZHJqM3hpa1VOQWNiN2drX2Z1V3hiWWd2X2NkeWVibFdPR0pYTUVvbTJjMW90VXRWTUM3TWFjc095VG0wOU52cndjTEc3aFdsNTlkM053LUZ3ZnZqZ9IBgwFBVV95cUxOeTZTUnBhS3lYblIwdVVHWWRaak1tZnIyVFdCX0ZUQ1Rnc254anV4WHc0VUoteEh6TjhXcjl5SE8zT3ZDRVU5Sk82SVJoM0lDTDVlbkI0RHhLRXhIdWlDVnp2Zm1TR3hONUo0WHdTZy1oTXFMdElDN1FLc0xWT2VTNERaMA?oc=5",
+   "data": "2026-11-30T14:38:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Amazon",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "tq1oku",
    "titulo": "‘The Mosquito Bowl’: Vídeo nos leva aos bastidores do novo drama de GUERRA da Netflix!",
    "fonte": "CinePOP Cinema",
@@ -54,6 +91,18 @@
    "data": "2026-11-30T14:25:13.000Z",
    "cat": "Mercado",
    "empresa": "Netflix",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ewbc1a",
+   "titulo": "Consumo de carne de porco deve bater recorde este ano, com carne bovina mais cara, mostra relatório do Itaú",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOQmU1eGRQbEVhVmFmbFlDTHc0YnBLaElJWGxLRlVUUjRKZUR2Yk03aFFGUm4xbVdocVBlT1pxTmpaMW5qd0JOQW9mdTFJR1dacUloRHdSalVfbmdpREd6dFBwV3JpdVhzc19fTmpQeUtIbGhiRWNUQ2FXOUR5OVVfRWdsNWFMWktjR1dCb3N4ZW9UcTkyeDBvdFNoa2VSVE9DX2ZfU2JUbHNzZ25nMm9GYk5vRmZIYzBrQi1MYlhmc0hkQWFKdkNrZVRSY3dFSTQ4WGxTM00xVGZpLTZkbGcydHRZdVNMVTZ2a3hHeWtIbXBLVkYwR1F6RzJRSFRTQVg0TDA00gGSAkFVX3lxTFBxVWlOOGpvcHh3MUVYZTRFd19aanhYN3dfYVBESVN4ZS15RzdHNDNaVEQtUHhpTzhXMURuNDlnMmFSVktVUjc3VmFacHZ4czhUOGxfSjFuNkZ4NVRnbHhkLTZjSlBhOHdpb3dCclV1dmoyTHVBSHNFdS1XZVVybjIxSWV2QnY5Qjh6SWFOU0xiZVBrM3VPYlRmcFNTWnpqcWo5c0lCLV9OMlZVcEZwS19kT1V0aFlJbEJVT296V0ZMa0NpZFNzcVhmblZXSUtvNFdyLU54eE9rb1k2WGtwbF9LXzgwcTBUdDc1TVZVWE9sRlBSYmZJOGhCZGlSd0V1aEpzNW50MjFuVTQ3NVFYQXNEQ3c?oc=5",
+   "data": "2026-11-30T14:13:21.000Z",
+   "cat": "Movimento",
+   "empresa": "Itaú",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -158,6 +207,18 @@
   {
    "id": "1gnoa5v",
    "titulo": "Atualização GTA VI: veja as correções no PS5 e Xbox Copiar",
+   "fonte": "Sopa Cultural",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oZUNHSFFHeDAyVmhYX2RlamREWmNwR0xaVmg1SE1WS2xFWm9vY1NCYkhITEM1djlrakVzR1RjT0Juc1ZVY2hHLUpPdTI3UVdfcGo3QmlmNWNDOTk2M2E0WFRZYzNaYi1PUS1UaVRB?oc=5",
+   "data": "2026-11-30T13:28:45.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1w8dxtr",
+   "titulo": "Atualização de GTA VI corrige falhas nas missões, clima e desempenho no PS5 e Xbox",
    "fonte": "Sopa Cultural",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oZUNHSFFHeDAyVmhYX2RlamREWmNwR0xaVmg1SE1WS2xFWm9vY1NCYkhITEM1djlrakVzR1RjT0Juc1ZVY2hHLUpPdTI3UVdfcGo3QmlmNWNDOTk2M2E0WFRZYzNaYi1PUS1UaVRB?oc=5",
    "data": "2026-11-30T13:28:45.000Z",
@@ -540,6 +601,18 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "cjvyl9",
+   "titulo": "GTA 6: Guias, dicas, lista de códigos e tudo o que você precisa saber sobre o game da Rockstar",
+   "fonte": "IGN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRXFjeVBGV3dDcmJCNUNKaTg5RV9FUVpLSklKV1I5MUpPVlBqVWJxTE9PZUtUbGxZTzVnQTg4cjRKVHozVjZEd3FxdjkxYmI2YjFBVFJZb0ZGWEozNjJfMUdyRjNBVVBDckhkUTkzUlFFY21VcE1OOTF0SGREcVFoYzlDNm1VY0dkc3AxcWlMcEdLR0s2dTR3WXAtYTZWU0s4SnRuMGliN2FNNDlSQ0Iydy1NY20wSHBHREJOTVdnU1pLd0Y0NktLN25vMFlaWGZiREpB?oc=5",
+   "data": "2026-11-30T08:12:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1779,78 +1852,6 @@
    "data": "2026-11-28T14:00:00.000Z",
    "cat": "Corporativo",
    "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "14bxvvs",
-   "titulo": "Efeito Trabuco, dólar em queda e Vamos (VAMO3) dispara 33%: os destaques do Ibovespa na semana",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ0ZNZ25nQkhpQXpKakphYU5QMkpuR1VIUzQtNFI1REQ5UWZVLUhMZUYzTE5FdUx0RUtzTDJJa1RfSHd5VF9DODE3M0ZpWlgtM3pnWWF0dTE0andvZHdNbjk1SDdoT1kxcGxuRUcyQmxqZTdBSDAxQ2Vvd3lHRUt6Z0xEVVJnNzRMU0I2Q1NLS3dFbGNhbFNTb3pOZVc5YjEyNHlyVDRCRFQ5S1ZuMEgxZUs0VnotRUMxUUZXeVNB?oc=5",
-   "data": "2026-11-28T13:22:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1rsqyry",
-   "titulo": "Vídeo: jogadores usam telão gigante de estádio para brincar com GTA VI",
-   "fonte": "Terra",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOGpQbFJoYlZKbzRiSGlOZmx5eHo5NC1ITFBIUTJZZ1NpR3JGYml2NkFoeXdFMWlSVnFoZDlkOE1nbk1tV3pmdTNyU1h0R3ZJTE5GeFBqaEdxdXR0UVdaRTdJeVZhZVdDMWNqdFgwNkNJU0ZKRVZEeFRaWkhUQjBYc2ZVcU94ZXptbFRVVVp4eWVMd0lwbjZET0RjV0p3MDNKYkt5eElZYXl1STA0MHVuVVVLbXFidktqY3FuR1BjR0dpaEN5X2xKbmxhQ3M1WHF6QkxkNHd6N1pWWlhYaktuU2pIbE1lU2plN2V6aWpR?oc=5",
-   "data": "2026-11-28T13:21:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1cnsgui",
-   "titulo": "Tarifa Social de Energia: 27 mil famílias podem perder benefício no Alto Tietê",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOEdmcmx3bUV6by1ZWF9QNF9nTHl0bVFIb192a0hSek5xVFJwMkdqUVRlZWNuSF94aUdIdDMwcmQ4Y3hfNjNfcHk0Mlo2VDJkQVFTYmlUQWtYamNaRWxfX3hZMklFbEJZSHhfWHJBbHVjdExyalNONDM0UjBqbjVNak1fNVlkUmNOeXUyM0FlV0RJb0Y2U3RDMVdjVEVXTjRZc0NZWlNfNVpuVTFMRExvQjBRY2JvdnU4UURwTXB4di1zeGtXLUtlZFZEMmQzMU85LWN2V00tajViVjZ3ajJpNzc4Z9IB8gFBVV95cUxQb1hKN2RVeGY0UlE4bEd0LUtUcFpjU0Z5UVo5VVJzdVB3X28walJERkRpNnYyT1ZvNDZvOVVXdGJ3bXpLZ25ZV0dzU1BiT3NNeU1BcmI3WTFnMmxZdFdxUDYtMlNNNTRkRDhPRE9xVlZWY3VibkFPdkE1UkxZdVFZWG5zaWRDVXIzQndub00tVGwxUTNRaTJwRk02YU9lYXJjZlZTUkhKRlR2OElrS3dya2pBb2djVnZmOW5MUjB3eGhLQldHNDVIMWhaWHZnYVBOb252OEg1cnhPb3NKNklRalI2UjJkRm9OX01IR3doVXFqdw?oc=5",
-   "data": "2026-11-28T13:16:47.000Z",
-   "cat": "Regulação",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "rsi2h2",
-   "titulo": "NeoSpace vence prêmio de IA e mantém negociação de R$ 2,9 bi com o Itaú sob aval do Cade",
-   "fonte": "iMasters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR1pTSFdwQ0I3ZlJxbjJSeDk2OWtFcURCTUNJOHdHdmxvbDl6b21qYU91a3hGSTVfdUFaTmdDdzFVRVlDZVd2UEhsb3ZaUDM5Mkl3eWQ1bzBXd0VFT2NSbGczTmswUnI4WkIzQVU2QzR6cEtjZy00bXdKcUlOMlNRTXZXMnBoMlJ0MkNZLUtWbUNhV1llZTZYaU53dHVFRUJBbzc4bUhoYjBxLTlYZzJNNnVGd3M?oc=5",
-   "data": "2026-11-28T13:07:01.000Z",
-   "cat": "Regulação",
-   "empresa": "Itaú",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1fs9yf8",
-   "titulo": "GTA 6 PC – Fãs usam IA e build roubada, Take-Two manda apagar projetos",
-   "fonte": "Future Behind",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9paGlPLS1lRTgtZ1VBY3F6SC1tb1JBZTlIVmUyTVk1X0dUejRhSWQ0TVN6X0ZjZTNZRE5XSl94bEpaUFNsX1E0Y0tpYzM2d3B1eW5QTk9OQmRSeFZlU2xz?oc=5",
-   "data": "2026-11-28T13:04:49.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ximsoe",
-   "titulo": "Itaú BBA projeta recorde de 15,8 milhões de toneladas de frango em 2027",
-   "fonte": "O Cafezinho",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaDk1X21QQl9NRkQxeF9yZDF5aHBNQWVfd3RVdVFsWGoybVpZdnB3akp2dnpQZlJoU3VmVUpsclFwNVpPV2pUX0VzUmNKRWtXZGRDWnNzbng5c0JfMzdKclBWeGRzM1hFUUxFbnBnYVJ6d0w0M0VGVllKdFRlTU16MGcyRG1VWjRMdUxtc05hUjlfZmxQb0t0dVZIR1cwZW12S3BHaEppX2YwNTk5M0HSAbMBQVVfeXFMUHBGRkdxRjdlQk5ibzZNQjJvSV9NNW11OGYyN1lkZlNzSnl5RXBjQmRxblFSRHBPOXdHOEx6V2w1UElpSmJYbnRrbldkVXNYQU9WVVMxVWxHZFVqVm9YRFpUeTJnZlNVWXZic2cwMVZwQU9lVk5FLUpGOE9XbllldGNEcHRuMFpLU3NHZ2ZHNkJIVzg4aGNEVllVRGd1NHdLb1Y2RWtiRUdnRE5FdGQ3Y3B4aGc?oc=5",
-   "data": "2026-11-28T13:01:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Itaú",
    "score": 5,
    "marco": false,
    "avisado": false
