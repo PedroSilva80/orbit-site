@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T15:30:27.951Z",
+ "atualizado": "2026-11-30T16:00:34.002Z",
  "agendaCal": "2026-11-30T15:00:35.898Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -54,6 +54,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "13hlqyd",
+   "titulo": "ANT fechou acima do preço do IPO em 27 de novembro",
+   "fonte": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX1Y4cXJfVzBaZVJxVFBZOTVWOWVrWHdSZXk0MDFYdjh1ejY5TjFRcnV2Qm5DQ09nNDlibWRXNjk5bTh2ZDFKUzlQaUNVTFFMZWtURTNkMHM0bjlTaVhWVlBqeGpKc1pJX0tIYXY5d1V2RV9yd3RlT3BBbkI1WEhrRlljNkdzZFRiSGlEbFJyZEZ6X3lVWnVn?oc=5",
+   "data": "2026-11-30T15:40:36.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "k3bnha",
+   "titulo": "Amazon lança 'Office com IA' e acirra disputa com Microsoft e Google",
+   "fonte": "UOL",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVXlHS0hzVDZMaFMtbHJ4SlhGUGVqMWk0TldzMXYzN1NrRDQ1LWpHb0VReTRGdlBHbTY0SWpRZTc0MF9MNmFyTHI0YkQ3clpjdmFsMEZxWUVHLTBIN0Y2aFRnUXFEejUxN2FsOEhFZkxtWmdzS2YzRTJZNFRhNGE2b2ZhSS04UXZ1NG4wR0dvcUt1NTh1cHNmbTVfU0hxYVkwalcyUGtTQ0RKOWJ0cmladDU1LXNaRE1VOWVVY0ZucDFqdw?oc=5",
+   "data": "2026-11-30T15:40:22.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1l2g9af",
+   "titulo": "Quer jogar GTA 6? Veja quanto custa montar o setup completo na Cyber Monday",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYWtCRzZMVWs1WUc0eGdVUVVkQTVNS2hDeXBGaF9TMjNUTV9jYXRqTU5DR0QtcUhJRWNJYjU5em4wTnhFVmpIRUgwa3R1V0VzQnZKZ05sTmU4aEVlS3ZXX2lGcXIzQzVvSGVfZVBTRUhvQWpJdEFDM3F2QWlYWXV6Z9IBhgFBVV95cUxNYXJhLUVnMHp0cVRCQ1NQZWx1Y0JoZWlLYTNOdERnVFVDZl9rOURmd25zR3BMQjJHSlY4b2ZnekIwWVYyUkRxZTUtS3cwY2w5LVZFWmdzbzR1WW0zTTQ2MHBZdXdOZHJvV3ktWmU5WWNpZ1UxV3VxYVlIbzZuaWpiek1WbWFMdw?oc=5",
+   "data": "2026-11-30T15:40:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "g9vu6a",
    "titulo": "Após retorno de Jensen Huang, Nvidia endurece controles sobre exportação e acesso a chips",
@@ -1826,42 +1862,6 @@
    "empresa": "Disney",
    "score": 6,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "177hawu",
-   "titulo": "GTA VI: os alertas para segurança digital e saúde mental",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUmZqM2owSXVpMjdlWXQ3Z1AxWks5VkxOVURpZzJGblZrcGZER2EtRzVNTEduV3ZCVjJzTVhYcU9MNk10by1NenA0VzZiYklaRjBUUHNxZU5zcHVpdzFzUUZ3cVlGNG1MRXVIaFpDVVhTelhBUzRjamVuWFR4TUhxbmpUT2xKUmxzMkhjRU1oRmkta0JtZ0x6TW5yYVlMS3IzUzdwZjVpdmFYYkM1WkZndXRVWDE1d2dFZVZYOGxESVQzNkkzREHSAdQBQVVfeXFMTVVlTTVtX2dqekNoVURKY2RZNUtnVG0zMk5vbEhuMnRmQzMxOVFncHlBd2t4c2tkOWNSSUZUUWxJVlJNeERKX2hFYUxqTnVKYWMtRHpiODFzX21qQndSMldhelJLNUEyU2wwenFuWFRsQzRzcFhNWndwMm1aQ1BEZlQ4NVVUSFpEWEVJaS1tcFhKbGF1TzRMWTBvQTNnbUpKNkN1Y3cxSGxIM21IelpINnQ2THNsUUlfVmZDbTdveEx0WndGbUJRd0NZbzRkNFZkdGRqdnE?oc=5",
-   "data": "2026-11-28T17:18:33.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1146abu",
-   "titulo": "Google Play lança a divulgação do endereço de desenvolvedores solo em março de 2027",
-   "fonte": "Pasquale Pillitteri",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZlowdjUyMDQ2bHA3MUNHblp3SnZaNnVWcHA1QUNjU19RSHVFQXRaZG00eE9FSGNiUWdjUWptSUFnS3FIaktOY213SThSSXpCd3lHOFZGTVpQRHVGY1Y1Q2NuLXRQLWV6RC1DdXpEbnMtcWduSFp0djRUWldDRTNaSXlPNHc0SmRJM2lwM2ZzbUQ0ZWpS?oc=5",
-   "data": "2026-11-28T16:37:23.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "16b7qso",
-   "titulo": "Dólar tem maior queda semanal desde 2008 e fecha a R$ 5,51; Ibovespa sobe 6,13%",
-   "fonte": "Rádio Cidade 99.7 FM",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOGlzR1V1akJPMFgzbzJHQ252S2RGQVc1b3hWVl9NQ096M3c0eE1CVmNHbkdHcHFNWTE1dGdCT2RHYUxHSzBBX3diZzA5X0M4Wjc4eHhEa3dOYS1UeVNqNWhyYlBmLVV5WC03dm5QRGNHUTNYMnkweFJpNVpBZURoTjc5ZmgycktmQjk5NF9jelQ2SlRaa20xZElnenJieEdjcmc?oc=5",
-   "data": "2026-11-28T16:12:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
    "avisado": false
   }
  ]
