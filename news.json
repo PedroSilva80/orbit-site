@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T06:30:28.762Z",
+ "atualizado": "2026-11-30T07:00:33.104Z",
  "agendaCal": "2026-11-30T03:00:28.527Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -37,6 +37,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1xqdlad",
+   "titulo": "Dólar despenca 7% na semana e fecha a R$ 5,51; Ibovespa tem queda de 0,13%",
+   "fonte": "brasilagro.com.br",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeHlDNnpFNjVRalVyUEo1b090eHBuSTQzTUtHMDBPTEZOS1BEb0dLRGhObHFJTThkd2pDQVpfaXpLbV9aUzVEajlvWEN2NlhTRlRYaDNrdG8yN3ItbWFpX2t5cjNyeHdkM19jSUM5alVPWl9mVEhvUzZLRXVRb3lyMjJITEFJX0wzNlhleVN6c19OejgtZnBsdnotUmxJWEhlU09IODM3X3M0cW85cVk3UGxB?oc=5",
+   "data": "2026-11-30T06:29:19.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "l4ab4p",
    "titulo": "Gigabyte investiga desvio de servidores com chips da Nvidia para a China",
@@ -1829,18 +1841,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15qlfmj",
-   "titulo": "GTA 6 | Desenvolvedor defende Rockstar após votar contra sindicalização: “Melhor lugar que já trabahei”",
-   "fonte": "Omelete",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaEI2eThTd2VNXzNkd2dkYzFSZkNJd1NKWHRKSlJWSXBNYlJGQmMyTVE1cDJVdUNmelFFSXAwdTJGalFiLTYtNHdQS3o0U3FzLXZwT25WRF85aVNrZVA0V2dxRFBrb0ZYVU41Y0QzTFNlbnphUzhaTWUtNlNKVjhKSXlPRFZZLWFHcVUyQU9KZEZOb3E3SEhYSzVXYkZTOEtRTF9Lbw?oc=5",
-   "data": "2026-11-27T20:57:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
