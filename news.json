@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T07:00:33.104Z",
+ "atualizado": "2026-11-30T08:30:26.894Z",
  "agendaCal": "2026-11-30T03:00:28.527Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -37,6 +37,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "kevn2i",
+   "titulo": "‘GTA VI: The Album’ é a primeira trilha sonora de videogame a chegar ao topo da Billboard 200",
+   "fonte": "Hypebeast",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGtIR2tKaDdMNTZ6aFgyeTBkb01jQmxZZFdHLXhzUmRpV0hyRjNsTlMzZXlmNnVrUm84cGpGY2tVNnZaZV90MUdadXVDVXhVdkliTUlxU0RxdV95RlNOalBBTmJkNklMcjNGV0N5TFZTS3JRemFPQjJsbGFaWkZETGlpQjdiTW9LMTZmZFhlUk5jVnQ4SXlPVFU4dXRJZXNmdDdxUnhTamJnNmxDNTNMTUxkZFNjdE1fZ0x4TVVLd0phQ2FBV1pXcw?oc=5",
+   "data": "2026-11-30T07:10:44.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1xqdlad",
    "titulo": "Dólar despenca 7% na semana e fecha a R$ 5,51; Ibovespa tem queda de 0,13%",
@@ -1828,18 +1840,6 @@
    "data": "2026-11-27T21:09:00.000Z",
    "cat": "Resultado",
    "empresa": "Banco do Brasil",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "tuv2vf",
-   "titulo": "GTA 6 começa a rodar no PC, mas Rockstar luta para evitar versão pirata",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNzI3TGxkMVdYaHlNdGN6WjRjVjZyQXRyWVYtT21BOUl6VU9RSEI0bmUybUdnWTlCd3p4Z0NUSG5zaXF6XzhsTUhWdkhXNFpidzJvX0FQT1VrcEM2QThNUUhiTHVBSUxHSnpDSk5obHpRazc1MzlSanZSdDFOWFRZT3dzT01sNzhfYkphYVc0bEg2YzNCWXNfbUVRd1pjRG53c1Zvbi1KSlUtbkFRNkR1S2VfU1NjVnc5d04xQnBB?oc=5",
-   "data": "2026-11-27T21:02:17.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
    "score": 7,
    "marco": false,
    "avisado": false
