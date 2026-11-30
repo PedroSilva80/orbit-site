@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T23:00:35.477Z",
+ "atualizado": "2026-11-30T23:20:35.421Z",
  "agendaCal": "2026-11-30T21:30:28.485Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -95,6 +95,18 @@
    "cat": "Lançamento",
    "empresa": "",
    "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1cuczzo",
+   "titulo": "Ibovespa sobe 6% e tem melhor mês desde janeiro; Magazine Luiza dispara 127%",
+   "fonte": "InvestNews",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkbnAxbkNxRWVRXzhUYmFRV1pQamNCWm53ZGdaX3ZBdURCYVRNZ3U0VnF4M0MyVWE4TTJZOXJwU2N3eVpxSmlfSWxLdnp5SzJoZm5jQ2lWVlBNSTlCQlA2Q2pKRG9XbEhSNFI1QlRxWl9udFhjNEM4UHVkONIBgAFBVV95cUxPcVdTMENOM3ZqblFmTjZqWWRvblRtUTBXNXczMFVUQVNYZWJlbG1BMHBjVTQ0NjZuMWhzQnF0VW9jbmNLRERrc2drU1FEZVJsTTJVTWlFSlVSenRQanFVSEFVUElqcXpfeEhXcS0xY1I3UVpKYjB2eEJmZUZfN1JGag?oc=5",
+   "data": "2026-11-30T22:48:25.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -203,6 +215,18 @@
    "cat": "Movimento",
    "empresa": "Ibovespa",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "12r35xs",
+   "titulo": "Ibovespa sobe 1%, recupera 178 mil pontos e tem 2ª maior alta mensal do ano, de 6,2%",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ScTFoZTFneXg4WThQM2Q5Q1VoNVBOVkFLZFZQMkh6MlZQeFBxYWdQSjJrTnRlc3dzOHBjWXZPT0hiM29RWGJBdFoxY1p0YTFCVU5VdWNucXVnUE55aUtqX2oyQ053VW5WekdZ?oc=5",
+   "data": "2026-11-30T21:36:46.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1841,30 +1865,6 @@
    "cat": "Resultado",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ozfj8l",
-   "titulo": "GTA VI: onde encontrar 3 armas douradas raras por Leonida",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUVZ6YnA3cHNWVVN2ckk1RUpHYk56bGprSWd4SGV1bGpvUHQ0X1k2eF90WllnRGJYR0o3blh2eHZaZ1pGT0RzZmQ0cXFVcFdvc2k5UWloclBRYVhqMzhGd3FGc2tDd3dwOF9uWmxPUk1odWxEdjdtaUZzeXkzcWpwUklB?oc=5",
-   "data": "2026-11-29T16:32:17.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "l2367w",
-   "titulo": "GTA VI: onde encontrar a McLaren Senna e o Nissan Skyline personalizados",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43REd3TkxyQXcySzFwN3dJNVBPRzhqM2FXT3NqS2x0YlJxOW12SXJOZzViVGNFSElFeFljOWtxSW03MnNNdjFvN0U2MU55cExwRVRvMTRfcWVBOUYxaEltT09tUlJVeGJDUThaN0NHZTI0SHpSN1hCb3JqdkI?oc=5",
-   "data": "2026-11-29T16:27:26.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
