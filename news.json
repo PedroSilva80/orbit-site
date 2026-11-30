@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T03:30:29.322Z",
+ "atualizado": "2026-11-30T04:00:33.834Z",
  "agendaCal": "2026-11-30T03:00:28.527Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -283,6 +283,18 @@
    "fonte": "Pizza Fria",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX3FIRlJnT2xqQnEzblZtSzBVZUd2aGtvYVdna1lOSTRLeFBJVjhzeGNSSzJzR2VYNERNUk0xSjlIQkdrX2lST2JLcjItYU1PYTlpWi0wUGxDdHJVcHFqUGFrRktMdzBrT0hfNDRpd3dBamQyZkVuY1FDZEs3eWE5Rw?oc=5",
    "data": "2026-11-29T16:03:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "85j43w",
+   "titulo": "GTA VI: como conseguir um Grotti Cheetah grátis e uma garagem secreta",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9XQ1pmbmZsYWMtY2drSjVqbElsS3dhZmpOc2F4WVFxanY3dXpiNnZFbEF4QWh6YldHdFRlUldNeXFkRVFmV2RHa1lhSjRUT0I4bER2M3JjazAteTlibkdXNGNjYzhzMjdfeGdhZ01Zc1BHeFltY0dsTHJNM2pzdw?oc=5",
+   "data": "2026-11-29T15:52:10.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
@@ -1829,18 +1841,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "w72hds",
-   "titulo": "Prévia da Assembleia de Acionistas da Tesla: Negociações de Fusão com a SpaceX se Intensificam, Relação de Troca de Ações e Controle de Musk em Foco",
-   "fonte": "TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUURBTFlUNXRJOU1SbjlVZjNNVWlYQ1ZybUpOLU5YLUhIdU9NNnY4TUhCY2U5RHdSVFE0amtkaFpDZjd1MGQzTE96T1NKa3NrZUFVeXdmaUNVaWxrNk1XUFh0cjBwX2oxZ0pZVllxcUtsQ3BIRTJLYVBtWWNQczdYYjhmOG55WHd3endIZ3Zuc3cxa0JqXzVBUnV3dVF5UGFKMkNNYkt1NFU4LUZyX1FPVHlVVTZuMHVpYnZsbU5fenZ2dFUybTYxUmE2cm9Jb3Rnd3hIZHoxVURiV0NyeHFQUWZR?oc=5",
-   "data": "2026-11-27T20:19:04.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
