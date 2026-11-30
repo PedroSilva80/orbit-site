@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T03:00:28.527Z",
+ "atualizado": "2026-11-30T03:30:29.322Z",
  "agendaCal": "2026-11-30T03:00:28.527Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -37,6 +37,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "okosqa",
+   "titulo": "SpaceX e Tesla mais perto de uma fusão histórica: WSJ",
+   "fonte": "cointelegraph.com.br",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcDhrZUI0S1pid3F1Y1hwcTNKMzBPbXhLdnN5UkdmRFJ2YVRlTDYwWmFXblpzbVRtVURqRnpPbXFRUk9wdDRoR3lOVVg2ekwwVTJtZ1NIZ0M2ajZidjBUMXFVU0o1NlV1cS1CT01yNlJ1SFh3THgzOGdVcENZNGFLN0s3bjloZm9mM2FpVUg4TGdobzA?oc=5",
+   "data": "2026-11-30T03:10:34.000Z",
+   "cat": "Corporativo",
+   "empresa": "SpaceX",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "zntqog",
+   "titulo": "SpaceX e Tesla próximas de fusão total em ações, diz WSJ",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSzNYZGd0WlJSb3pQTklLejhhN2RzU1B4TmhmR21BWVB3M3Rqa2s1WFhBUjJMT3plMmJWT3V0c2pYNThERWptMGdpOFgxLXRRWFFicTY0aVVPcVFkUVZxVndyc1N5Y2Vsd1N3UGNtemZ6cU9vTzRFSVVpRFVvY0prenc2cl9GMmJVazdZZVFHQjBJc1k4a3NKd3lOczYzZzNNbzczMXRMYkJWXzRTY1poOA?oc=5",
+   "data": "2026-11-30T03:02:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "SpaceX",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "vev9wh",
    "titulo": "GTA VI: onde encontrar o melhor rifle lendário do jogo e uma pistola rara",
@@ -1817,30 +1841,6 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "159qwko",
-   "titulo": "GTA VI: Rockstar explica ausência de recurso presente em GTA V –...",
-   "fonte": "Combo Infinito",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdmJQeHFBSHlkeHBZZWUzUzBuNmh4aW96ZGx6X09hWGZTLTB0RF90UUlHRUFhVmxLcl9pS2o4S2cyYTNreXhtNWtZVVpmYlpNelNsTmNRdHdwX1k4aEkwZWd4TzJFb1ppOUNyejNBSFBici1LV0NrdjY2YXc0UnMyZ3lsN3pXckpETU5UUF85MERZY09rNlE?oc=5",
-   "data": "2026-11-27T20:16:19.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15jaunu",
-   "titulo": "Efeito Trabuco: vale vender títulos do Tesouro com lucro ou ainda é hora de comprar?",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeVBhNTI3QmxNZ2t0cFVQME94SDYxU25LOTVBMzlmdGxoazU5VTBsVVVRM09PZnlHbHlRQTJNUERxblRPcVNtLU15U2J6U1lmTVdNYmV4aGR6VDU3c1dMZjdWNzRCNm1BYVZ1eDI1V1duSnRsWHI3cUkyX1d1YVhoVVpGVDgxT1hTWVo4WXdfY1FKOUlsV1JxVUtyQW1JTjk1cXBDbXZiYm1OTlZzSFptZ0QxdXJpQUZaUGtXSUFBWHZ2MFQ00gHKAUFVX3lxTE1GUVJMTElrUWNMM3p3Mnl6S091b19LdXM1UV8tc2lZVkxIOVc3Yjg1Z1lRb2RGOE9obmVybEZQRHpRS19YOWxfNGE1RGh6dkY3ZTZzRGJ2cjJ1SGVyNWNTNHMzQWFVSE1KZVZ6VHJLMDhrcFVINml3ZEE5dHF6ei10NlhKdWZyRGI3clVUT2JGUl9pZzdMeGxETGFBQVRmMWxQTGtZSEhQOVZCR1p5am1Ka0I5R1c3bEo2bFlqTUlOWXUtb1FlcHJFTnc?oc=5",
-   "data": "2026-11-27T20:14:07.000Z",
-   "cat": "Resultado",
-   "empresa": "Vale",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
