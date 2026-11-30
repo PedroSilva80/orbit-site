@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T22:30:28.247Z",
+ "atualizado": "2026-11-30T00:00:29.670Z",
  "agendaCal": "2026-11-29T20:30:32.268Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -45,6 +45,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "110z9aa",
+   "titulo": "Os Altruístas: Conheça a história real por trás da nova minissérie da Netflix sobre fraude de US$ 8 bi",
+   "fonte": "tvlw.com.br",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUnl3aDNmZGRUUXVqdHRyODlTVEI2UWxmZnVSTHkxZ1dOTG9scGNqdHh6ZmxIRTdnT19aSGZjLVNPeHdQbjE5V2xkbkZKZ2dBYWR4eExfdEN3OTdZT2FnYmx0U0xVaFRDYkprNFhVcUljRHJMTHV1T0U5eFVwUFhObm1IRnZHa21vZmJFMnJCQUNqbzFadjN4NWFKNHA4cGpGYjJZUmZuNTYyY21BaVhGdkw3ZlNxQTBfWjFhanNNcjVmMWRsQnNnNlo2SWlOaFRMc2hRSVdHTlNldGxjeVZsNHoxNUp0dVdyQlgtUw?oc=5",
+   "data": "2026-11-29T23:28:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Netflix",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "hp1fpa",
+   "titulo": "Novo ministro da Fazenda enfrentará um cenário com economia que perde fôlego, inflação acima da meta, juros elevados e desconfiança de investidores",
+   "fonte": "TV Pampa",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQbGZMeW1zODJTSnRPajIyeUFxUWMtOEs0ZDh1dlNrNFlHSDBuSDFTbmNvZ2Nxakc2d0tzUjNnbFlnVVpXS2lESlJfWjdFOVpBV2NGdENuQU5pTlRNcUwxVVRIa29PNW9iSjBpdkJsTzZvUVhnTFFrZlZQeE9qR2pCOFpZNF9yQmhIbG50dWotajlLbDlsRmlqUVdFcV9lWjFXQ1VaMWExVklBcXhQWFdzcmd2a3paM2cxRnplSkpIQ0NWRURHV0tUZWdCNnZLRl9hWXZpcmFBNUJwVnlKT1RnWGRlVV9UZ2RlbGpfUjc4X0Q4SEpFdEpORGFzcTRBTmMwSkRF?oc=5",
+   "data": "2026-11-29T23:10:55.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "tywx02",
    "titulo": "NVIDIA Lança Desktops RTX Spark: A Potência da IA Local Chega aos Criadores e Desenvolvedores (E o Impacto nos Games?)",
@@ -1826,30 +1850,6 @@
    "empresa": "",
    "score": 5,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1l8opgp",
-   "titulo": "FTX: Amazon lança série sobre fraude de US$ 8 bi",
-   "fonte": "www.ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMWktMDAzdmNVS25BX0d3YjI4NWZvWk9wREpmckVMVHJyT3Fhazd1VkRTVGIydXI1SXVDRnZCOWlJQnNfMTJKWm1PUndrU1dyaHBBckxkdVdGenBDM0l0eWk0aThZcGNySHFVMmltSktUcFFRdWt4R3EwbHVoR0c5eDNDYzloanV4TkhWa24wbHQyYU9MU3RDRg?oc=5",
-   "data": "2026-11-27T19:47:32.000Z",
-   "cat": "Risco grave",
-   "empresa": "Amazon",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "uy72ci",
-   "titulo": "“O Garoto Que Roubou Bilhões?”: Amazon lança série documental sobre Sam Bankman-Fried, fundador da FTX",
-   "fonte": "Livecoins",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOHR5azRPdHZFclBYemhsVjZYMUlSZUhidTRuaXdYUncwNTRlR3hoVGdTSFNDMHBIOTVkcVJYeVc3UWpiZlZBeXVWaFVIalFvN3owN1R5T0tSUmZvNkZfX0xLbkRPeHZTSXU4dmVPZnQtQkxCdzhzeUVDZ25UcS1XUWJ1MWtsNzk0TThCOHBvSWpjWGxaZjNMbkxwUTdJWks0Y0pzVldwTk9OQXJ2UjR1MWI1TndiOEhpNVhlRS00VmrSAcYBQVVfeXFMUDMta3B3bTZaNUptU3FjZDdRMENpN2xnV1NkZFVBMTg4a2I1VGJVa3pvemo5M08weFdXVGVLQzZUalUzVk0tN3lVc29Eam16R1V0ZERCTUx3OWlkV0VpQ2x3eDJsY01aX2VRWEhkWkFSTHRQb3RJaWZqM2hCd2hlYnU0bmFnTVhDYlUxb0pPeFEtOG9JTXM3bm8xMlk4VUtQNTZuTjFWb056U2tLV0RoMmRTaVpab2txQkt5cmNkdW1hTUNwUnNn?oc=5",
-   "data": "2026-11-27T19:44:09.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 7,
-   "marco": false,
    "avisado": false
   }
  ]
