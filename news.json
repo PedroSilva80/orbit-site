@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T17:00:34.876Z",
+ "atualizado": "2026-11-30T17:30:34.207Z",
  "agendaCal": "2026-11-30T15:00:35.898Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -54,6 +54,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "1cabj3d",
+   "titulo": "GTA VI: Max Verstappen está quase a acabar… mas não percebe a história",
+   "fonte": "Record",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTFJmbzlYcW91QlNXcDdzVXJWSjBYZzdSSkRmOUxOcTdMZHJVZHZEcnV4LW1oczNwVGdWR3VfUkFUQWpNQmFXV2EzcUhHcFBIMUg4aUhwdG50UXdOdy1OelVrTnk0dTZzSUp4SEk0RVQ3ZllWeHBtNEZ3RXI4TEp4dEx0SEdzT3VPb3A1bDFrM0hXWlN5OTItQ1p0T0NTUzVFWGNyQ2tWTFphZW1GZ1U3MHVfY1FNNExDTE4zOVBRWElza3g5ZXJJ0gHCAUFVX3lxTE9XbHBCYm5YOGdTOVlXNVE3WjBGNlJIZDYxSmZfR3M5MEMzaU5YYWJJRlJEYmR6eHVsOWVOUnRiTm02LXJPZHJId2djZVZsWndLZVk2Y0o4bHV4QXQ3azBUWGRzaWFBMndhS0ZxNkhqdGU4a0djTVpmNnJrVVREeTRUaDUyc1pSYXZDQ2ZONGg5OVpOVEpfNzdvZVNnV1Zta1pGQ09WUE9XSE9BRGY4ZjRGVUpPU2lNVEFVeG44WWxTYUNn?oc=5",
+   "data": "2026-11-30T17:25:13.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1skue62",
+   "titulo": "Anthropic suspende lançamento de IAs avançadas para melhorar segurança",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeFhOcGE1RXA1cEtrc2lQcHh5dnh3U0EzSXgxOWFkSUhhd1Q0V3dINlk3Mm1jbmlENGpwZFd2OG5DWHhhR3psZVBrN2pmQzRqNWlfekhwUjItYmlIMGRPdDdRX002UXJ3RHpVaFpSRk9kQ3BKMnQ4RTN4NWJjak1naE5xajBRVUJQQm5ISFEwR29pNE1yRkxMWWJ2REo0SzZHTDFTbXlFUUk0VGVscVdadV9VZXp2UWZGRlVxdXBvMmIxRjN0Yk5PdHRLS2lPQmEybEx5OWJ3?oc=5",
+   "data": "2026-11-30T17:19:44.000Z",
+   "cat": "Lançamento",
+   "empresa": "Anthropic",
+   "score": 7,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "19faa1d",
+   "titulo": "GTA VI conquista feito inédito na história da Billboard",
+   "fonte": "Combo Infinito",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQjRSTFFGUEl1Z2RVS1BrM1NWU2R1N2lrSEQ0NjJTTC1GOU84d0l3Q0hIMm9fV2lvTm9OSlpPYk1nSWZGemU3ZEduLUs4Vk5BZDhUbUVUZW96VzdWV1VMWm1wbTdMa2tmQkxsci1kaGFuZjRzcmdqZHV3ZUZjdWdBZjkwTTlleTQwUlFrQU9iZDBFdw?oc=5",
+   "data": "2026-11-30T17:16:55.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "9arpwq",
+   "titulo": "Amazon lança apps de produtividade com IA para disputar com Microsoft e Google",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQkNYcWpzS1VCSHA1bWk1YkJtSVpYQmZPeGhHeF9KZXhXNDRNWVU2MXlqbWlhdkpTOHhOWjVjNHJpOEUwM3U1MEtFbWpfbkdINXNKYXlteEppaG5NYXZtaGp6SzdadjZKMUdsSDhJeWtJNFpxUmE3OUV2N2RpbVFqLS11NTFBSF9kdFlqamxmZjJVLXJWMjY5NGN5c1hGN0VWR194WkJHRi00UTFYLTFJMlIwd3c0NExFMTBYRVQ3LW9ZcW5JaWJ6ekhBTG1FdjdCVjc1U0dyNNIB3AFBVV95cUxPbEJlY01yVFQ0VVJ0aWxZREdseGhpbzhIWTlIMGZGZGFRX0RQb2NKZzVRQmRoV1RBMmVqd0ZpX3JXbGF2Rk9LcDdCYnFiNWlzVC1mNW5KOWlrUktTZFhwb0dOTkJVN242c29OdExPcDlHVVhqUmxfYVpZc0plQzBsVWxvOGJHUDNzUllPbnF0NURPZ3VDTnRhYTB5S0ZHc1N1TjJDdDY3eGxJbmhnczFQQXpTMEV2UVRoNFNTOTVwRkNSbmh2WEhOdnNwa2hmYkJJZHllQWl1OHE5S0pl?oc=5",
+   "data": "2026-11-30T17:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "11ko66i",
    "titulo": "Claude não vai ajudar em versão não-oficial de GTA VI para PC",
@@ -1812,55 +1860,6 @@
    "cat": "Movimento",
    "empresa": "Amazon",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "24ea8a",
-   "titulo": "Percy Jackson, suspense coreano, investigações e mais: confira as novidades que chegam ao Disney+ em dezembro",
-   "fonte": "O Imparcial",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUDhxMUFoMDZ0dEpxV0FVNWhKbkZuUkJfdGpxS0MzWUdpdUlydUowNV9Pb3U3MExmVzRmWmptWmZ5a0lySzR3S3JPTndiMnNiVGdsWUJHSUlxN1ViVEFuUDRzMWRXZ2FhMnNlUjU2elBRMlhDM0t1VDV4UmxWTkxndFZjTEJqeHYyMlFOU3JReXV5WExOM1pRSGVsYU1vWkRMODZRbkwxRGhFU1JHd04yNjBONXlxcHFrQ2IzRUpNOS1waDZuYmhoNEZ3UkN6ZkkzWENjNXBTX1JkVTVyODQxT1dYVkFWa3FvMmVfbG5MbGphbDN5dHJLZmh4Yw?oc=5",
-   "data": "2026-11-28T19:50:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Disney",
-   "score": 8,
-   "marco": true,
-   "avisado": true,
-   "avisadoEm": 1795906833468
-  },
-  {
-   "id": "e3mpw4",
-   "titulo": "Internautas associam autismo a protagonista de GTA VI",
-   "fonte": "Canal Autismo",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYUgzMFV6LWZUT05mQWpITGhrX3Mwdl9nZTRNVnk2dWVwOTJsODdGbzdoSVVlZnZTY0NZeUY1QUJHckZsUU54TlJ4SmpZSXlyVUFfS29VTFNwdm1YRE1nY3NGc1VETnduMmVIekpiV0lPSVhuLXV2NTVVaGdvNW01aWk3di1KWXl0cVBzT3ZGVzZHSXNWQzFDbzBB?oc=5",
-   "data": "2026-11-28T19:17:29.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1cslq0x",
-   "titulo": "GTA VI não é só um jogo, é a radiografia do colapso americano",
-   "fonte": "Jornal GGN",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZXJoS1FTNHhhVUgwQjA2UVhHdnE1QXVIdjYwSlVEZ28weTdEalVkOUxvbE5Vb0hKd1dlU1M1SlNsS2tIYzVBS1BtbnJXRHlnbW5HclJXSkhJUXlhZGtVQ0pHb3ZXQ0pZTDg2MkRoN2JQb1NpSDJkVU1ET2FsWlhUbFJHd3VwQlNIcWROb0tydjhuenRSZjU5emNR?oc=5",
-   "data": "2026-11-28T19:07:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1hbui26",
-   "titulo": "Áudio de GTA 6: Rockstar descreve sistema de diálogos",
-   "fonte": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcHVhU1NXbGlnWVNzbUJ5eHB1TlVDTU9naTZqdTcyVlpmdmoyeGRHc1ZsTTRaT18wbm8wcE5sMEdJQS1yZWdjdWxlXzdpdHY1VHhqTlJ6WHBJQmY0YUNLNkRoYW1WZnc1akZnSEs2c0ZPRTgxTlMzSWtoaWVZb0k1NXQzWU4tOWZDZlVwNEpoOFlmSTFiMUxzQXBSdV8?oc=5",
-   "data": "2026-11-28T18:58:15.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
