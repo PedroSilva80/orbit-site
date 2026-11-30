@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T20:00:34.752Z",
+ "atualizado": "2026-11-30T20:30:28.326Z",
  "agendaCal": "2026-11-30T15:00:35.898Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -54,6 +54,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "878p8g",
+   "titulo": "SpaceX e Tesla negociam fusão que pode sair até o fim do ano, diz jornal",
+   "fonte": "Poder360",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZnRHeWMzeXZjaUN0QVROcXZuVHZBeHFRa2F1amVlRHZfQWVVOHNJVnlZWDhLSWktZTduWVBmcGtuTXFDT0NHblA2bGZJZG96TWstRk5abkFWdmRDd0Zrd0JYbUZnV2dncnlUd3NNalZvUU9CMGtzQm43RGJINzUxbW5rdS1CVHB4NEVaVExLd0FaMUF2N1BwZFBqdi1ZYnd3ZUkxaVZpZncxWHJEMC04WEotUE5uVllUcTVsTw?oc=5",
+   "data": "2026-11-30T20:16:15.000Z",
+   "cat": "Corporativo",
+   "empresa": "SpaceX",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ryvcfo",
+   "titulo": "Ministério Público abre investigação sobre decoração de Natal em SP",
+   "fonte": "Diário de Suzano",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMng0X2dwVWZCeDYydlJMeWpfSEtmZjRrZGNaa2w1VzJueTNzeHp2S3liV0FLT0tNWXdlU0hjVEVDZFZDc25SNFkzLUV2dW8tRzkxNjRlbnd3SS1XWUJ4SFRYZkgzVlZMdFc3UTdJXzNXUmxfdjVNNy1Yd3dMZmhkampwMEE5YXRZdFRVc2d3UTlnX29GcTZyUUM1RUI1Q3FqUVlMaGx3S0NkNmJvZF9CckdKVlRodnJnNTkzcTRRNkEzZw?oc=5",
+   "data": "2026-11-30T20:16:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1awx78e",
+   "titulo": "Apple lança coleção vermelha para apoiar combate à Aids",
+   "fonte": "Money Report",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRXE4UjRUQTNBZV9ocC1tWE9fY21oVUEwT3FkOF9lbnFpRHFRbVE2UFFUOUpjR2hQaVktNnVCOHVnTERGM19uR3dic21RS3VRYzRFZ0lDWnJMN054Zi1hM3dzNk4zUHQ3N1dZd2lzMEt0VTU2UFFJd3pLNjRkWWpYQ0xPcnNfMnMtM3gwSEtINW5FUEdFcnNJR2lvWnhjQQ?oc=5",
+   "data": "2026-11-30T20:04:03.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1jstwei",
    "titulo": "Tupy (TUPY3): presidente do conselho renuncia e vice assume comando imediatamente",
@@ -111,6 +147,18 @@
    "cat": "Resultado",
    "empresa": "Banco do Brasil",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "y3gkm8",
+   "titulo": "Panini anuncia coleção oficial de cards colecionáveis inspirados em GTA VI",
+   "fonte": "Conexão POP",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMGFKenBlRVBEeGpEY3g5cFlzOE1RUlkySHhlUndLdjIxUVozMWVnRGlYNHk5RFhXWjlTREhBV2VhNEw2NnFMODdtQU9fenAtMlRCc1NVMkRTdjRSTGVTOXluaXdxZ0tZQnJTX1o2aTJsQXh5d1h4ZHpZNDJ1NXhNdk9lVEd3UFVhd202WEkzbThLZEMzN21FYTlmci1FTWxxdGU4?oc=5",
+   "data": "2026-11-30T18:52:40.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1810,54 +1858,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "de24g2",
-   "titulo": "Amazon lança máquinas de café (estilo Nespresso) ao melhor preço de sempre",
-   "fonte": "Magazine.HD",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzBMTWFsTEFELTRsTUNXdURFdzM2dXhkSXo1SFprdmFwTHMtNXF3VkJ1RDMyZXRxYkF2TGtOdjZiNU5HS2I0dEFSYlhzNDNJVzRJa3ptUFRsZUxEVHVidTF4SllyNHljMjZnbkRGRGxfUUtuTTJSWWxiNFFLUHBwRGtERHlOWG5ZQU5hcExqUTBIakN2UU1mNTN5blNEWHI1b1E?oc=5",
-   "data": "2026-11-29T08:30:49.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1pbizvs",
-   "titulo": "Todos a Bordo: Mona Lisa a GTA VI: 'Piloto Picasso' desenha obras de arte com avião no céu",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWGkwTElpaDNjcTVaV0pONXl6M0JKX1YxYXlkbWdQdFduOTB4dXcwNDlmbGNqN3FDbUo3cmNwTmpOQllWQ3dzX1JHUHNCUm5TQ1llUTdPUF9tSUFRUVBxU240U0VGZlRDWmNWazMtQjE1UWY2ZmkxRFNOUXVuN2xnY3VYWENpR09xVnA2TzVXRkpTWEh0bmtBeTV6RVdVR1NSY1d5MHY4dDVPbFl5SmlYYjE0N0xDaUg3MF9mdDBHWnNZWDF6R0VkZkNZNzBpZTdPTUs5cjB3?oc=5",
-   "data": "2026-11-29T08:30:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ijw1ih",
-   "titulo": "A oferta pública inicial (IPO) da Qualys vendeu ações a US$ 12; US$ 1,000 agora valem US$ 17.",
-   "fonte": "FourWeekMBA",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVjR6ejYyNzNFdUc2VVlkTTA5dnF6X2xTYlF0VmxxbmpNbnEyMUF2UmdmWjNUY1dmbGM0V2dNTzEtd2JLTUlGR1Y1QzFlYWJIR3NmLVE4QVFPX3R0Z19OWEtTbEQyNDNBWGhGSUc3QUlHdlJPZ0JfYW1ULTI3UkF5QVJ3OVotVUpPcHRnY3VhWGtWb3B6a3F3NzNFUGx0dHNrU3lOS0Vmd0gzN0NJ?oc=5",
-   "data": "2026-11-29T08:28:55.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3qij8",
-   "titulo": "A Constrexim Holdings (CTX) quitou VND 210 bilhões em dívidas referentes à aquisição de ações da Indochina, em meio à queda acentuada dos lucros do terceiro trimestre.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb29Oa1l2a1ZNY0xfOTVlOGxnY1pJUEltekpNZkMweVFKd1g0aHhQUkJEY0pRdTFvZ3VVUFpzX0ZlS003LXJwcjFuMFpYVEp0dk9qSUFyUEo5SVYyQjRuTE5YTWFKMzBRb1NIRC04bEltbWNreTlINE9lMFp4dTFSV0plYXh2ckRfMHgtaTVGV0ZPUmZ1NjF1a2taS3JNTkdyOVVqNERsSmJBc1k1dnFrUm9aTUhCZGQ1dGRudVRoaDVjTDg?oc=5",
-   "data": "2026-11-29T07:02:13.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
