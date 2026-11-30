@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T15:00:35.898Z",
+ "atualizado": "2026-11-30T15:30:27.951Z",
  "agendaCal": "2026-11-30T15:00:35.898Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -43,9 +43,89 @@
    "origem": "Terra",
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdXk5RkJybzZaUEQ4cVQ4bmRjSllFNTU4T1daWXpGeWJtX2VZWWIzQldnLUNJNnRSb3p1TXZoNHRsekc1czJRenFjLUNIaUozNmF2VTA4UnF3ZXItYWV2SUN5WXRZTHZIYVk4Y2tPak96T3pRcU0zRnJoZWZQaFM4dGJxbmRDbUxSMkdNNC1KdjMyNW5kVVdnNV9EWVl2R2FUSkJaZVVJQWdGd3A5WmRiNlJBemZVQ1ljS19LQXBSV3lWR3VXX2FnYTh6dnNaX25tSVdwR0pIT0ZHOUdYd3pId2h4Y3gyQVlfQjU0cW9lcGJPVW12dGl2UWM5ajhEb3dtU0xfajZCRHlnX00?oc=5",
    "manchete": "Netflix estreia documentário de Jão em 3/12 e revela bastidores da pausa e da volta aos palcos"
+  },
+  {
+   "data": "2026-12-09",
+   "tipo": "Lançamento",
+   "empresa": "Netflix",
+   "origem": "Terra",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQOWhZdHR2c1ZEb1FCOGlrRTdnMXNhNlJoZXdpcGljYUt5WTZyTUh3ZTI5ekRteVlhYTB5RjdJbzRObmJCdjhDQUNTMnVtYXpjeG5xRWlseVdUT0szVGZKRUVrRWhNSUR2UkNBeVNCWnlBbXQtSUwtdlUtMkVPZWRnbklaVGtsRkZGSm54Q3VuemJOM2RRV1l4WnZUNkpySzAxbTkxM2JVbnZFVW5meGZYSG1xY0htb2l3SHZ3WTRXcDZmR29MNXFrMjBjS19BcS0yWUNJSEpyRGpmUjczd2FQNWFyT3Q3aExYMEZjWjFHR2treWh4UGxuNEhoak5iNENVbi1YNG1JRjZ4cFJQNkotaXppTVdfbUExRGdpeE0tQzNSR3hwNWRvUQ?oc=5",
+   "manchete": "Netflix estreia RAULS em 9 de dezembro com os produtores de Sintonia e uma trama sobre golpes digitais"
   }
  ],
  "itens": [
+  {
+   "id": "g9vu6a",
+   "titulo": "Após retorno de Jensen Huang, Nvidia endurece controles sobre exportação e acesso a chips",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLVp6U0UyUEFUU0Jya1RQXzA4TXFUYVFoT2g3dDVmVFk1RWRHZ3VHY19vazRZX1NwSElhT1NKdlVVSUlVSk16blZMQjV2VFAwcXgxZXNJOXdyWGVqazJhX2RJWXU4dldDRC1XQTk1cEtERExacFRoZ1ZEc2ZXOHpWTEhkSGJDdmF4SlhZWWtWTUNXR1ZHdlNXTDlmYVN6WGpKcVBZTGNfRkdHb2dFMDhXdVU2MURKM1BaT1llZzN3dzJ3endYY0VNUU9QbHBnSnhXMXc?oc=5",
+   "data": "2026-11-30T15:16:00.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "126xg7d",
+   "titulo": "PRIO (PRIO3) dispara no radar do Bradesco BBI: banco eleva ação para compra e vê valor de R$ 79",
+   "fonte": "Guia do Investidor",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZk94cThmYm9zNkpxZktyUnRpaE9OTXpwZ3JWT2J0cnBLRHd3cktfWDZRWVhxblVOMjNtZ3JvaHloUnFLLW1ZekZ4ekJka0xfQnNkNFFvakNUOFloMjVRUkRZWC15R0NmTmwzbWZ5blJVQ0Z4cmYweXVURTRkRWlTYWxkVWgtNVN0SlJQMmZ0ZFBlb0ctc3hCNVlnb3F1bGhjMklWck1pbmh0YUlTMlNWZDEyVkt1UnZwNzJEQUZCaUkxcGRxVWxBM25CMGc?oc=5",
+   "data": "2026-11-30T15:15:57.000Z",
+   "cat": "Movimento",
+   "empresa": "PRIO",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1mggwa5",
+   "titulo": "GTA 6 chega ao macOS antes mesmo da versão oficial da Rockstar",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdkxDTDB4VEJUS0szWU53ekRDVDZDTUZNTjZEZHNnMmJiUGxwQjRHWnFSaEotQ1ZqTF9PaU9fQk9WbWlDS1ZQR1RVSmZXX1JrV2NqTERDWVAtVWIwM1N6aUxVc0dyT0lWNS1yMlBQWHJ6WG85QVJCLWFSZGd2VnZvZGJJSVdwZEpwbXktempiUDQ?oc=5",
+   "data": "2026-11-30T15:10:51.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "eg9dvx",
+   "titulo": "GTA VI: entenda o mistério dos palhaços e saiba onde encontrar o easter egg",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORHZFWWhFRVUxZjludVE4TEZfUlZyYXpmbUh5VHJ4VGZpc3ltQVdiSGJ2aC1LbUx4OTF0SVpTUWl1T0V6eWtrWnB0aFpqVkRWeERvTVhNWjhpOGVUbmZfMDRTUzE3bkJfQkxCQUZlM0VWLXBnbGdZMC1OTEE0OUxFYzhvaw?oc=5",
+   "data": "2026-11-30T15:09:34.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "12xx6bn",
+   "titulo": "Petrobras (PETR3; PETR4) perde recomendação de compra do JPMorgan e banco corta preço-alvo em até 12%",
+   "fonte": "Guia do Investidor",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORlU0Q2FJN1ZyUGFxZGY0WlR4X1NlS25Sb1VGbUx3d2k2VDZLSWlxTjJydTk5MTlObXpsSzlzYlhYZDlvWWJMd0JUUkJhcFRQYTZoYkhScVIwdjB0SnFTWEFRM3M3M1BIYmRYLU03V2JReUF0ZkxjRjJDYlhlVE1WUjZsdXN0VWxfVzcyZjR6Y1B3RlVSNkpMelFSTnJ0bThGSFBLeUFjUF81cGZrZWNIYk1oSWdscWdaak1GMDBmc09kN2REcU9kWmN4WHMzQ2w3LUJVZg?oc=5",
+   "data": "2026-11-30T15:08:45.000Z",
+   "cat": "Corporativo",
+   "empresa": "Petrobras",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "190rh84",
+   "titulo": "Red Dead Redemption 2 atinge novo pico de jogadores no Steam enquanto fãs da Rockstar aguardam versão para PC de GTA 6",
+   "fonte": "IGN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdkR5ZE1ob3hTME05ZS16UDdmREtOT2NET2VxbGxKdkU1cHNKcWFTRUMtYVgwdFBFTVBWSGxOTjNTOVRVTjZZVHg1cndmU0ljTUhQWmYwVHZpVkdwXzY5b2Uyd1BXcVhEQ0dQeTFZUUtDR1g5Q3RadTJDcnFTWm1Vc0ljcXBnN0FCc1NWeUdBNVlTeW1xM1NrYkZaRUY5M0gtYzdWM3VQU0N0eTZSbk1BbndUOEhHUWh4T1pqdk1JTE8tdUlZWEdrMzdnT3lPdENWX29JYnJOejdDZ2Fxb0FocFdR?oc=5",
+   "data": "2026-11-30T15:05:29.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1yjz79e",
    "titulo": "Rockstar lança atualização 1.003.000 para GTA 6 com dezenas de correções no PS5 e Xbox Series X|S",
@@ -80,6 +160,18 @@
    "cat": "Movimento",
    "empresa": "Amazon",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "y97b5m",
+   "titulo": "GTA 6: Rockstar explica por que cortou motosserra do jogo",
+   "fonte": "Mix FM",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tU2wxTExMSGM2bjJuUkY1VERJeXhiNGNPbzlrU3RpeGVsdmdSY1VZcjY2T09IRFlybHpuZGpuUzEwN052Rm0zeU1WREJ2SlJMVmJvUmdvM2NLSW1wTGtoTEF5blNXNlQ5Y1VJ?oc=5",
+   "data": "2026-11-30T14:35:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1768,90 +1860,6 @@
    "data": "2026-11-28T16:12:00.000Z",
    "cat": "Movimento",
    "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1imd8gx",
-   "titulo": "Só hoje! Amazon derrete preço do headset gamer Logitech G321 LIGHTSPEED",
-   "fonte": "Canaltech",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb28ydnVqSmdxZEhYRG5felN0cUdDNkcxR0h3cUptdEpPQ1JMY3BrZFF3ZjQtYWlnREdoeTQ2SUFNNkV3V0FtR1BUY2FLOE1TY3R0ZkJhQjVyVnZ4TXpsMVV2Mi13aV9UYnlaZVFCdFFaQ2pBQ0FHandGb2dROGU2ZXJ1eEt4cy02cURrXzFKenNqUFE?oc=5",
-   "data": "2026-11-28T15:46:24.000Z",
-   "cat": "Movimento",
-   "empresa": "Amazon",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1tpeze5",
-   "titulo": "Apple HomePod mini 2 na cor vermelha vaza na internet antes do lançamento oficial",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONjBISzhWV01PQnZZZ2RSZjk4Sm5IMnJZM081eTRJR3RQSTRIenJEd2g3Nm1uZGMwUHlhUWdSWmJGSFMzNXRjTUd6bVNoX2FqUjZuQkhOREtCU3o3QUV6aDAtQTFXek82YnlYb0paX1BPZXBMTElIQmtqSm5BZGdrUUNBdC1QNUtUUWVKb1RHMmJyZw?oc=5",
-   "data": "2026-11-28T15:10:37.000Z",
-   "cat": "Lançamento",
-   "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "mpkxx",
-   "titulo": "Ainda dá tempo! LEGO Harry Potter Emblema da Casa de Hogwarts despenca de preço na Ressaca Black Friday Amazon",
-   "fonte": "IGN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVFJOUFRyRjdacFBndTRnSUNKZi1BOU96OUc5Qng4TzA4eUJnV1VGYmtfVWFaSnMzaEc3UTFWa21ZQ1V2b1ZYMXpNeUJTaGpfTmxaVjlYSXFfNWs0bEVZLU51WUtSa0d2VDVFelJZTHllekVQS25SZUZFMGpvWmpGbnZIS29fY19TYkRtN3I3Y012bU5ZZVoyYWM1cHBmSzViaDNQUTQ2cW5aTnJoWmMwTm1yZWhBVGpUVXIyZ3NfaEtrMXk2NUc2WTY4Q1p3OEtKdnc?oc=5",
-   "data": "2026-11-28T15:00:24.000Z",
-   "cat": "Movimento",
-   "empresa": "Amazon",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "5uyoq",
-   "titulo": "Calote do agronegócio leva Banco do Brasil à menor rentabilidade de sua história",
-   "fonte": "O Potiguar",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONm5ORTZCeXA1WTdPNFY1REtYaS13eHcwRTZySXJjWnVKeGNSNVlvdGxPRTdrdWZ3eTUwRElUMngydlNkNXNtOF80N0NaeHZxeFl3Z3JfdFR0T01FWldxOE52akk4d1VZNURXeHBHTVhiR3MxQmpGNGx3S0x1eVI2S0xncW5lUFZiQzhvTllFMWNoU3h0Y1l6Z2luYlR4WW9lTmVTSHpUQmV4b09BWEE?oc=5",
-   "data": "2026-11-28T14:53:03.000Z",
-   "cat": "Risco grave",
-   "empresa": "Banco do Brasil",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hnynid",
-   "titulo": "Petrobras implanta sistema capaz de rastrear trabalhadores em plataformas de petróleo e identificar a última posição antes da perda de sinal",
-   "fonte": "CPG Click Petróleo e Gás",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNMWwyQkZJd2txT0ViVVN2Sm5SLUlUU3VCQ3BKMzNFMFkxNVd1VWpUOWhVU0ZBcXBXNWFQSDV0SFlWd01MVUxzT0N6VWR0cUJSSHBlOU9jREF3TEt3RUxUVGJ5RW4xRUNHNDdoYUhnTUdSWDRweHFib0xiZ2pXNUptU0JyTlhzSTFYNXI4UDRXUTEzZ3BiQ2hoejJBN1c1R0xIaS1fU1JMYW12Rk4yemFDMlZYcUJPTm5NSkw0MHYxQmZERHkxV0QtUjV6QTJRWXFOdmNGeFlZeHJjZ0JDMjJtSFhIRk15SmI1aFJicWxjOFZzckJJYS1OekpCZlpuUGNIVGs0allnZzZVQ25Tanc?oc=5",
-   "data": "2026-11-28T14:33:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "e1m805",
-   "titulo": "Box de mangás Dragon Ball Vols. 1 ao 21 despenca 40% e sai com frete grátis na Amazon",
-   "fonte": "Canaltech",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNWgyZ1V5bF9XaUVSTFpaUjd4a2wzdEhTUGgxVFo3N0JlMUtLYWNIcUVSazl4TEFfcWtpd0dZS1ZSM0NaSTBmRmtoRUpBUnVoOVZROTZiNWxUbUZzMFI5LXFZT1Y2c3pmaWNGUnZfODViSVVzRVp4aXJRNEJVTURQbWtzS054MHYwd09HNF9hajdKbzFiTS1VQ2xwZnhJZWxDcTM2WVJ3dUI5TC0tazZaX21HT3U4ODNRSEdsdXVyckhKdw?oc=5",
-   "data": "2026-11-28T14:20:01.000Z",
-   "cat": "Movimento",
-   "empresa": "Amazon",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "pzxcor",
-   "titulo": "CrowdStrike e Zscaler fecham fusão de US$ 43,9 bilhões",
-   "fonte": "Diolinux",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRFdKazk4S3VweEZTdEtKNmhiMGhyX0V3eHI5VW52YmpvWHNvdG5SSWpfZno0aHE0dmJibzN0RS02bWF6cjVpZTBmM1ExY2dQcVFBWDdSZmdWSlVRSThkaHRFRFQ0cGV1TDBIZTdOX0Jld1M3T3NLdWpYR3JpbnlraWdR?oc=5",
-   "data": "2026-11-28T14:00:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
    "score": 5,
    "marco": false,
    "avisado": false
