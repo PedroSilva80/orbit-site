@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T21:30:28.485Z",
+ "atualizado": "2026-11-30T22:00:33.811Z",
  "agendaCal": "2026-11-30T21:30:28.485Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -63,6 +63,42 @@
  ],
  "itens": [
   {
+   "id": "1stohtd",
+   "titulo": "Apple celebra 20 anos de parceria com a (RED) e lança cinco produtos para apoiar a luta contra a aids",
+   "fonte": "Agência Aids",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVWI0TlpXTUVFZ0hxbFhVRWpoM01KOVcyekJwMW5nYkJGbmp2VkZPQklhdWgxdUhJNWZSMUVzUGVRRW1uNjcwajNvMWxJRWI3amdvZjJEZmE2T29YYnBCVkV5Rm5KcWwwYm5nZTJnRnVVQlZib29jeVo4Q0g1dFJIN3hlemlOTk4xYkdIckU0ZVBmd0lmWmtfM1FISGRWUVc0Qy11SlFsbzNuSkhKajhfdWxfR29RaDZtV3psNjdwVzZyclYyVmNNM09pSmVnMENBU3c?oc=5",
+   "data": "2026-11-30T21:46:36.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1a3g459",
+   "titulo": "Dívida pública brasileira poderia cair R$ 66 bilhões com corte de 1 ponto na Selic",
+   "fonte": "Economic News Brasil",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOazBpR2FtZjNERTF6dXphbmkzTHE2cENxZVkyNjY4UmtSYXl3YlB0VE1Na3BRdmRQd2IxRVlFSDFTWDYzSWtWY2dvejFwYVlwampPenpwX3h0YzVocW5oSHVOdTVIM2xyMktHLU5ZRVZjWVBfRThpNDBKOS1ka0cxc3AzZkU0dzFYU19SOHZn?oc=5",
+   "data": "2026-11-30T21:43:00.000Z",
+   "cat": "Mercado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "sw4gw5",
+   "titulo": "Otimismo com Trabuco na Fazenda leva Ibovespa à maior alta mensal desde jan/26",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYzlTLXpNbTd2ck1jb0JhaDFHVzRrLWlQc3dNNGY5eDBJdm1mdjBnMzNtZENpZ3J4NG5SSjVMOTBFWVFkUGFLYU5vemRqc09XbTJfRHdMblc5bVRqQ2VZcVFxb1RFZkpxWlRDNVloTFNwZVdZR2tBaWhLWnNrQVZMOUxFZElaLW14Q1RWMEVSSlJwVE55YUNOeVNyaFY1N1pEWFd0Y0tnUHIwVWxwYV9POGgxX29mTms0R0RVS0UtMzNXVUpEdUdqa1dSNzU4WjVtQU50Qi1PT0tsQm1VUUkw?oc=5",
+   "data": "2026-11-30T21:40:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1arhbrz",
    "titulo": "A transição energética da Petrobras começa pelo petróleo",
    "fonte": "brazileconomy.com.br",
@@ -83,6 +119,30 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "rxt51m",
+   "titulo": "Resumo da noite: Petróleo cai, negociações de fusão entre Tesla e SpaceX avançam",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KNDh1bHVyTnBkUXdGRENHYmtwSEtzdkFaSzUzbXVfMVJDd1Jqb1JZOF9EbUF6VTRzeG9DN2sxMURaVC05RWpKa3pYM3ZzNmd6b3Jwa1VGdUpaYUVQcUlmYjRHRllMQQ?oc=5",
+   "data": "2026-11-30T21:06:08.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1rzk5eb",
+   "titulo": "Previsão de preço do Ethereum: BitMine enfrenta prejuízo de US$ 10 bilhões enquanto saídas de ETFs de ETH superam US$ 3 bilhões",
+   "fonte": "www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQb1ZKeUx1WnVVUUVuTFUxQVNKSldsZVRjbG1TdFpnVzNrQ2lnNjh1bnpyc25wS2hPR3F4UmdfMkw4OGF4R2Nyck9WOUFvU2pnRy1aM0h6MkhQOE1FUVZNeF9SbldvVEtNMnpBYktxUHhFWG1LSjFtQVdPbFFseDBSa1Vwc0VWY09MN3JIT0hnUXd1UHlfZDRBUTFQZUlnaVBOSzc5VU9pTEFVTHJrbWJNeFdqT2JzNXpvejBNR18zalc5REs3bk9rWDhpQ25kMlN0Sm9EWjUycw?oc=5",
+   "data": "2026-11-30T20:59:40.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -287,6 +347,18 @@
    "cat": "Lançamento",
    "empresa": "AMD",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1wmuv3d",
+   "titulo": "Jefferies rebaixa Ashland após aquisição de US$ 4,7 bi pela Clariant",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb1JWRnNBVXhUaWVKRkxOanF5d3c0Z0NLQjBXVWd4eUdMTng1UDRqQ3pZY3NHbmJFWmNCbUUxcFdfVU5DX09tRTlPMTcxeGdTeWpaM1EtZTc3ZGJBYUp2MVR5TXpCT3M4a1AzelN4VFpNV2R2aTZiQl90UkQ4b2NLMDRMaXJieUlkWVR3Q2J3RkRUMFZzNVNOTXAyVjZScm9pQUJYM1ZZWmt4TFptSXJxMTN0RkVJbjA0RUdRbFBYZGFRS1E?oc=5",
+   "data": "2026-11-30T18:08:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -579,6 +651,18 @@
    "avisado": false
   },
   {
+   "id": "1p4w37m",
+   "titulo": "GTA 6: Rockstar explica por que os casinos estão fechados e deixa pistas sobre futuras atualizações",
+   "fonte": "Xbox Power",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaTFYR2dPVHZEbEtzb0hUZEFPYkVRTmJWNHNncnFGRGUxUnNIdFlIZHBHanpFdVQyNFFlbzViNU9aTkV3S1FYY3ZqVzlwekFyWHNrUnAxR0hiQ2ZnMk1CVTlZYzNoQ1BiS0FnUDdSUGlkTm1SWHZiZWFaaDg5NFBURTVjS0hKcGl6THE3bmh5M2gycVYwbHNCQWhlSHY1T0NlZTZfNHhDTWZFNnJmM1psdEZFb045NVFoT0ZINUxMSlVGanh4VVhRdW5wTHU2LVpoSkkydnZR?oc=5",
+   "data": "2026-11-30T16:18:58.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1xyj0gh",
    "titulo": "Ações da Take-Two miram melhor mês desde 2017 enquanto GTA 6 recebe correções",
    "fonte": "Economic News Brasil",
@@ -635,6 +719,18 @@
    "cat": "Lançamento",
    "empresa": "",
    "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "gpbeg8",
+   "titulo": "GTA VI: como recuperar o primeiro carro de Jason e ganhar uma garagem grátis",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxc3lBVUtFUWRJLUVaU1B1SlhacnF4YW9qcmJ6SXFjam1waGdGMl9Jc252ZlJGRlZoUlRyZWxRYjVYeTIyQnk4c053Qi1adXFJUThobmNGYUZwT1VHOUEyM2xRMGUtN3ppVlZ2TTdXWWxSTUtvdndOd3Q5TjVtekU?oc=5",
+   "data": "2026-11-30T15:26:18.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1769,102 +1865,6 @@
    "cat": "Lançamento",
    "empresa": "Netflix",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "yv5y48",
-   "titulo": "Do cinema aos videogames: os filmes que ajudam a entender o universo de GTA VI",
-   "fonte": "A Crítica",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORllTNWFHSHctVVVEaEJZc21sMmJKRVV4MnhoMWVVTnF1bHhTYWVpMmc0U2FLOTFlQ2h1SDEtcFZyd0VWTjhmcGFxNFpEMFptYlEtZEpETm1Zbk80SFQ5MTlpLTVVYVNHVHNWWFhueWgxdTF1ODdQRkExS1IwdHd3ZmxKeGpCbGozZ0xmZGZKdFZ0ZmwwUFUycVc4MC1RMnNEX1VVc1ZrMFJzMEV4R1JFWnV3MlZoYjJpMkE?oc=5",
-   "data": "2026-11-29T14:36:19.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1hon2ea",
-   "titulo": "Ações da Anthropic após IPO: fechamento a US$ 91,88",
-   "fonte": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1NaREJic1NHQl9Cd0p3dHdXTVlyWWZIYllsS1U0SlBEWVNtT1BiYUcwN1A4RVZEWFNkdXZ0TVVrR0Nxel83WDZnTHVXb2hzNEJ0aEg3T1ZjaHJxRkt0X09DM0djbEJIQWRvRWRzNG5zVHIzVWNLZVpkYWt4NG9GVy1MNFNySnBMaGNQbnNlUEl5LU41eDU2bXJ4aG9YaVk?oc=5",
-   "data": "2026-11-29T14:17:03.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "z12nm2",
-   "titulo": "PM prende três pessoas em Cruzeiro do Sul e lança nova operação de segurança no Vale do Juruá",
-   "fonte": "juruá comunicação",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV2ZRQTBlWWhxM3FOTFREQWw5N2dpTm1CX095VXRFbVU5WHhnQmFEbmJMVnREQUJJbmxDSE9YNVRpUExxM2hoX2ZUMjA2Z1REWFNTeU9vWXdTVmdPRVkzSHNyYW95VG5TY1ZYOUR3eDFPck1KOXVkcks2eGdyM29rVklDSUI4dXhXMVF4SEtDZF9sRjNSbHdmMWRkSnppdXR0d2dZQW01VHNCUXJKbHFrLU4yak5OalpZbVJnRTdubXctMDd2?oc=5",
-   "data": "2026-11-29T13:56:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Vale",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "e2gg10",
-   "titulo": "RuneScape e Old School RuneScape sofrem ataque hacker, e Jagex recomenda que jogadores alterem suas senhas",
-   "fonte": "mmorpgbr",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWm85SlZ2ejFIVTk5NkY4T2gxbGVzTHRWX2JkQ0d4NlFZTUZVejFmYkJkSkF2ZGlWQlFlM2lJTmdFcGxhellDSE83WXEyN3BRSnFoRWtwOHIxYkFWUW01VGYyWHltVWNSQjlud045cW9GcWltSGZSLUMwUkNXSTJZSUZuQWNCRnJZSjN6M1hNVHpvcnRRM2dNcVlHd2FxUzJvdnB5cU1hd19IVE5Oalk1VHNzdk10aVREcXNnVEJ2bXQ3elViNDd0c3BR?oc=5",
-   "data": "2026-11-29T13:02:18.000Z",
-   "cat": "Risco grave",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1w5dwdz",
-   "titulo": "Hey! Ainda nem te contei… o GTA VI saiu e as opiniões divergem",
-   "fonte": "SAPO",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDlHMnY2dnVITUpRMVZqalJENmtDc0NOMzhKUzVibUpvSkxzZmJUdTJCbVZQQzRGLVM2QlByRHBUTHdseURCWndCamJNaDdJSFozLVB4bkZEWV9xc3hyb20taTI5YjYyUjBtd2Nsd1VYYlN2Vy03OGlJMkNXMmxsT3JBclBjUGIydlJpWHg1S0Q0aTdILThvTjdCVmhrc3loQ3NNLWRtVGg0Mi1N?oc=5",
-   "data": "2026-11-29T13:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1nsijbg",
-   "titulo": "Fed: Sete gigantes da tecnologia têm mais de US$ 3 trilhões em obrigações fora de seus balanços",
-   "fonte": "FourWeekMBA",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOaWhQYVBDQ2tJem9kREQ1QWhRZGJQUFhWcTBDS19GSUgtb2xqQkZXUXl3dmVnb1V4RWdjMU9MQUlzalhqMXZWOUNhRmZxWFBCUDd5bnlWRDAzQnpYYWlQb2haVVZ5TUIzTzFGY3FwSl9vNVdPVnBCb0xuZFNiZ3ZBeE82cmhOc1UzVVFMbmJSblJmWWdFeUtBcEhtVEUzX3ZQR3Rnak1SaVNTaVp1QkJGeU9SV1FFYkIzeGw5Y2J1MnNoSnFTNnpiNUxaN2lGMnhhcE5mdVdzT0Zla1FQRWNFay1xMnAyOW44UVJfOEdYVHZ4TzB5RkZNMGt5OEV3ckNsS2RVTTdKMXExeFVCd2pJ?oc=5",
-   "data": "2026-11-29T11:56:28.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "oyzbpm",
-   "titulo": "Funcionários da Rockstar rejeitam criação de sindicato após lançamento de GTA 6",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX01mTVF3ci1Yc2tUam1jWTB1QkVOZkZXWlE2ekZQbF9DQ29SREtaQ0hmREg5dTZDU1dlR0RTV2hVTncyeWYtLXJhNGpCNmJVbG1pVjNRSUlmdjZYWFBoVk9VX3lnRnFjUm1fTHZnbmFrM0lDSHJMR3I4cC1zME5XM3Eyd3RlQWdvN3lOQWZQai1RcG5QUDhsMmFISnlMUjNXdHpHeFRwbG43N0tlZzExT0dKMVZndjN2X1BYY3dxN1lZbXV2SnMwOXJR?oc=5",
-   "data": "2026-11-29T11:36:16.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "pan14w",
-   "titulo": "Conheça Michel Dornes, tradutor de Uberlândia que trabalhou no GTA VI",
-   "fonte": "Diário de Uberlândia",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaVhqNE1aUFVWRmVvVzF5eWRuWkpuT2xqUlhnVGU3NUZaajZFckRrQ2lRaUsyTGdaQ0NpSzhiQXdVZTExUTZRM0N4allRbWUtY2lLU2hpX0hNLVRvejk5RUp3RmZncnJqbC00aFdGMm9lbG9KWFZMR3pNM0E3SlhYcFJ2MVlBdkRuRjBMTUlZTlF4R0hRb0JxbGdkY0drTHd2el9hT01DNXBVU3drRWZ4cUczdHFCVU0?oc=5",
-   "data": "2026-11-29T11:28:45.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
