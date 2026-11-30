@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T16:30:29.602Z",
+ "atualizado": "2026-11-30T17:00:34.876Z",
  "agendaCal": "2026-11-30T15:00:35.898Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -54,6 +54,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "11ko66i",
+   "titulo": "Claude não vai ajudar em versão não-oficial de GTA VI para PC",
+   "fonte": "GameFoxHub",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWVlWbEVndGVMcnp3X3JDdEpqY2lQTHROOTd5b0xYUVhiRk9vc05OUzFKRkhhVkQ4b3V3dmE5VERnTVlGR1RrTDctVG1BZmNHVjR3dzVjSHp6VnJnel9zZGE3b19JU2o2elZpNzg5bzAxVEowYmw2cU9MYnJpTkdsbHd5WTdEWjY1X1pqVVdSek04RkJ0bU9qUDNn?oc=5",
+   "data": "2026-11-30T16:53:45.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1mtdqex",
+   "titulo": "Meta amplia canais para denúncias e busca evitar sanções da UE",
+   "fonte": "correiodobrasil.com.br",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQUdQdGZ0MzRvMjB3aV8yRzJleF9Zb0R2cGxnaFgzY3JoTGNBYURyemUyQUJSMnVVNnMtSWcxVFRhXzZYRTRVN1g4WEpzUGRzYXZjYVljcXpyMXRvemxqWDlzR1NNYXcwR1JQc3ZFOWVJWkozaW16TDBodXRZYWwycmhnWm9sbzh0MklyWkln?oc=5",
+   "data": "2026-11-30T16:52:33.000Z",
+   "cat": "Regulação",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1tu2trl",
+   "titulo": "Refinaria de petróleo da Nigéria afirma ter arrecadado US$ 2 bilhões no maior IPO da África",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNczdFY3BXQXplYzdXdjJITUhXMzJJM3pyMUJHbEJZT05kRDBtLVR4RlIySVlSVG83YUFoVXFLN3pRNllTd2FqdHNGTm1sNWF6OGhDUTJQanpWLTdONTU3enJ5SC1rbndVTXlKdUhjeWVibEI3UXNkeW9lc1VoemxYd3oyZzZEMGRpNEpyWU0yajRyUHZhY1NPNXkxTGxfUDhWaDNDVWlmb0t2MGwzSjV6NXRJQW54UzdnUjF5X0VFaTlwbEdKM3dvb3U5bkJzZw?oc=5",
+   "data": "2026-11-30T16:37:00.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "tnf3r7",
+   "titulo": "Apple lança coleção especial de cinco produtos em parceria com Fundo Global contra a AIDS; veja itens e preços",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUmwzSjNub1BkaUpzeDlzazM0TnlZQ0hlSHBFdXRIU3B3U2FrZk1TTjVFcml1TzdCSHNjM2J5TFRaV3RfVmZFRTBKbVBqUFdfMHFJbXhZYnI0cnNqaVlqMWRFVGRWc3VvSmhLSXpqdU1Kck0wWmxzanBpU2RCQjVYQ0VaOWRmT1pGVUlDbmUzWndDWmFNQms2TXY0RDV5YzhEVk5xZUNPNFpLazZvd2dsY3RnRkViNzlQNk1KUlVWaUpYc3FuLUFrN0pwZ25JckZUNTZBM3Zpcm9Pd0k?oc=5",
+   "data": "2026-11-30T16:34:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1xkils",
    "titulo": "Fim do reinado do Office e do Docs? Amazon lança pacote de escritório com IA",
@@ -1812,54 +1860,6 @@
    "data": "2026-11-28T18:58:15.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ong52o",
-   "titulo": "Desdobramento na Mega da Virada: como funciona e quando vale a pena?",
-   "fonte": "Gazeta da Semana",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUlg3MkVkdkpodkNWV3JKZHNEd2YxcGhkZlFqNkhpbS1WalZuYXZMczQwa21KREN3SHd1aUJqRE9TZ0E1em1KelNvOXVrVHZlUUhLNjdkSkFxd2JtMzM0NGxsVE9rdy1Nb2VfYkpFWmFfcHlXNTUwbHdWVG5mLTZ6VWZUcWk5T0F6enNjdFZxdXlIRTJYT3Z3Y3Zya29laVJoYTUwOTJybkQ3Yko5cTc0c0k2R1dsZw?oc=5",
-   "data": "2026-11-28T18:47:51.000Z",
-   "cat": "Corporativo",
-   "empresa": "Vale",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ogy24w",
-   "titulo": "B3 e seis bancos anunciam a Open BRL, stablecoin vinculada ao real com lançamento previsto para o primeiro trimestre de 2027.",
-   "fonte": "www.portalviu.com.br",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcWN3ZU1qYWxmWnpZZ2RLWFoteUxyNEVQbXJGWWlXWlF0NXdueTh1ZjZoZ0M2ZUE3UklEbTkwUXNVVlJYb210bzVMRGZfSDNmUGNrSzdmWEliWXBRekZNQ1Q3OVVSWDZlN2c0ZVVtVDBvakZmdi13Xy1Jc09QallybnVLajdxOG5FdDBaa2gwamZTSGdKMTlRX01UM2Ewa24tRGpHZW1jQVM0SFpjQ3dvRXU2aUtiWmVHbXpkZkxxbEt4YWY0QUk3MG9oTTlmYmVCNW43eHp5aGV5TTh4djdNbHBOcXEtN05IdEZWd2ZIOWk0Wjl1dmc?oc=5",
-   "data": "2026-11-28T18:45:53.000Z",
-   "cat": "Lançamento",
-   "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "2yr1zi",
-   "titulo": "CARNIFICINA DE LUCRO: Ação da B3 chega a render 7x o CDI após sinal do Preço-Justo",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN3BmRFpGZFM5aWZMeVRYTnB1WFhNQXVUS1Fta2JmenBTU3huUzRsaVpqcTNXQXVyY0E5V0VfOXcyc0NUeGNSd3NuZFpzVDF1dVJUb0taRjJpY0RQUTNmN3pvOEluc19hTl9ud3lmRlNwZS0wUVRPS0pwVVpkcUM2TExKZjFiM2VjMlJUZGRSQUxSaDlpWWZKWTlPUHZ5VlJaV0ZEUlV6UTBWOEJfanhHeTRyVmJSWlEzQkZRMUFCd2V1VkhsZE5EQ256TWgwNENnQVE?oc=5",
-   "data": "2026-11-28T18:44:00.000Z",
-   "cat": "Resultado",
-   "empresa": "B3",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1mifu0i",
-   "titulo": "GTA VI: quando a fidelidade vira uma transgressão",
-   "fonte": "MiscelAna",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcGdJcHZNdkhyaWhKTG0tOXJNN3ltLXNUX1NvT0toTC1OUGZjcXY5VjREZy02OE9MLW9pWFlRZktZQzdXNDJnVC1VVDRCbnNUcHg4V1oybTQyRzVpYklUVG1wMzdIX2xDM3JfT2FVX2ZrMjZMUkY2bEZQaWpBYldwdmJDdURDVUlycFE?oc=5",
-   "data": "2026-11-28T18:14:19.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
