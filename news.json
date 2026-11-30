@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T00:00:29.670Z",
+ "atualizado": "2026-11-30T00:30:25.528Z",
  "agendaCal": "2026-11-29T20:30:32.268Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -54,6 +54,18 @@
    "cat": "Risco grave",
    "empresa": "Netflix",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "qvx49m",
+   "titulo": "GTA VI e o 25 de Novembro: não havia botão de reiniciar",
+   "fonte": "Observador",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR0xIaWxWUFUwZGxTZl9UT1hHaGs5bEtORW43T2hVZlU3aGZ2Q09fT2pkRHpuRGN2M1BrWjlJR0lSa09tVkJJNFN3TDNma25PdkVCUFJYSlR3b2x0aklJelJlcTg3bHR0YXFwT2tJbkMtRjQwcGtlUzVzTW9oSDgtYUlsMVNnNy1EWEh5c1V3?oc=5",
+   "data": "2026-11-29T23:11:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -548,6 +560,18 @@
    "cat": "Movimento",
    "empresa": "Nvidia",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "135b5xp",
+   "titulo": "Com banqueiro do Bradesco na Fazenda, mercado derrete prêmio",
+   "fonte": "Jornal Liberdade",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcUhNdk55OC05SmNVYVoyRlBLcWFBMEpnd2g4Nmh6MmpBNjdUMzVYenZIZ3hUZEtiTXZPbUVjOXhGRDdNVWdPVFN0b2M0M0JtQ1ZmTWxNMUdZX29pSFlsSF9FNUFQakczbWJpXzRSZkxxaV9VdF9hckJiRVF5eDRhbFZFSXdITzVXd19Ia0tHRzdxN1pGZERJeFcwQmNKX0NCZF91MmhaU0ZJVHVGdFE5bDhCTmVkcnB0MEhOb29jZDBtQklkWDUybE1lQ3dDdU1GVUpSN2RPZEJXR3MwVGNJa1YzWWNRWENibnRuWHhR?oc=5",
+   "data": "2026-11-29T05:18:03.000Z",
+   "cat": "Movimento",
+   "empresa": "Bradesco",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1826,30 +1850,6 @@
    "empresa": "",
    "score": 6,
    "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "14lx8g4",
-   "titulo": "Exposição no Itaú Cultural investiga as relações entre criação artística contemporânea e inteligência artificial",
-   "fonte": "Visite Brasília",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZXB0dTdQbUwzem9SUkExOFhPdWotekFGWHdGWVZvQkVFblV1Z0pWMV9USVFWV2VLX2JlVGtUNzJ3ZVJfeEotNzR5OHdjSzRMUHNkQ0FvUkJ0cUtXaVdyVDE3Z0h6VFoyNjFRa0xhV1hFWXEweUloVW9GeGdRYktkaGpoQkxmNmExbUJtVWJaLUlKTE5STDF4bXFwN1kxQXpVOUViSWJSVXBwamNfYkVTeEMwUnpCa1hhdG5VOUpHODBCQ1czZ19MLUtKZ25OVGFhYjRlbVRmdHRkd01lN2FSYzlFRk5qZw?oc=5",
-   "data": "2026-11-27T19:50:50.000Z",
-   "cat": "Risco grave",
-   "empresa": "Itaú",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1l6xeld",
-   "titulo": "Companhia aérea norueguesa vai à falência em meio à alta de combustíveis",
-   "fonte": "DW.com",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdFhEZ2RqV2xGZnNpVHQ0dE0ybXhvQkhuS0dabHA4eFVtVDZSQWtpM1h2MVRDWEN6NFZyOXA0dFRZY1pWU0R2T1pyZnNsckV3YXczejBFSmhYeFZfaVNlbUJDQjlLaUdqN0w5RlNxcm1kcFNoSjN6LUxuaUx6c0lrVzd5TF9yTGV0N3BMT0dtRDN4Q3dkNVNJUHdkUzM2WHVBUmw3QS1Ia1ZpQkF0ZW01WFFCc3FJTWJzQWplWElDdC10N1lrVFVVUWFsN1FrUdIBzgFBVV95cUxOVHVNMzJDb25NRlhaZ1JlZjBIUDBhSDJsSVM3cGoxb1lJd01tNjEwTklKeFRxSWtVdWhtTEVUYTVycUFJT1FnbjAwS04zNlJvbDZCS1AyMm9tMGt0aERMZzdmYlZtdHUtM3FLMXBHdVJKNkdRTEU0SkdsUktlckRMeV85dTEwYUI0THBReEtmN1BHWUFQTHdGNXpnblo2OE1oa1I0aDBoUlR0TDZlelFxR29COFhNMDcxNUdkS0FiX01NQ1g1cW1Ld0JQX1RvZw?oc=5",
-   "data": "2026-11-27T19:50:45.000Z",
-   "cat": "Risco grave",
-   "empresa": "",
-   "score": 5,
-   "marco": true,
    "avisado": false
   }
  ]
