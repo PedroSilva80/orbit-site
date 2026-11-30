@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T11:30:27.020Z",
+ "atualizado": "2026-11-30T12:00:34.725Z",
  "agendaCal": "2026-11-30T09:00:32.427Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -46,6 +46,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "1h6mwao",
+   "titulo": "Amazon (AMZN) lança rivais de Word e Docs com agentes de IA",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdE9MT1hJU2tTQVVWN0gtUEhUTWdnVlJ6ZDlnOXdyb280VTRZTGJNNFlCOFhlblFyelFvSXU2ZnVHZkhNeFY1MHJaMVFNRkUtVkhQVWtyWWlLU3IwY0JwN3FKRFNxVGYyaVJqUE1TejlEcnhiVTROR2t0M3BhZl81X0hPdkpVbUQw?oc=5",
+   "data": "2026-11-30T11:44:56.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1xuq89m",
+   "titulo": "GTA VI: a violência do jogo pode afetar os adolescentes?",
+   "fonte": "Gazeta do Povo",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaFBFaUk0bkJRN2JfRXNQdjVRLUlGTV9reTIwRGFkaHowVmdVRFQ1NGNvdFM0d01CbEFjanRBcFJRaVRpN004cml1ZTJoWDNqbXVEOW0zWXVJVkdPMkxjclZ4Z0NLSmRTdkpDUlFfREctckItV21JaEEtSlJRWUU4WnFiTkpscldiWGJYS2U5QXVyQVk3YWV3SG5B?oc=5",
+   "data": "2026-11-30T11:44:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "19r8hdi",
+   "titulo": "Mod de GTA 6 na PS5 deixa jogar com o presidente da Rockstar, Sam Houser",
+   "fonte": "Eurogamer.pt",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa2VJTGtpR0F1Z1lkb0F3Q3M4eTJMVmNZMm5UZmdXRVhGcHc4ZUxIeFNTZTM5OUxhR0Fici1RMHFGal84QTBKdTRvWVUwMGMzNlVPVm5qb24xMlFTNmRPSk1aUlo4dUpDZmhjeXY4UEd2aEhTTlJBQjh6NTR0WGk1ZkJHbEhnWW9zWTFKR1pMLWlYY0xyaUg3UEZhSXQ?oc=5",
+   "data": "2026-11-30T11:42:20.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "a1w70a",
    "titulo": "Adeus, B3: Claro avança para fechar capital da Desktop após adesão de 70,2% dos acionistas à OPA",
@@ -1814,42 +1850,6 @@
    "cat": "Regulação",
    "empresa": "B3",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "tk72fr",
-   "titulo": "Dólar despenca 4%, Magalu (MGLU3) dispara e Ibovespa tem melhor semana desde o primeiro turno",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR0FKTjdmM19Pa0FyTnBEN3BGQ1RTVV8zR3UwQ3VQSTVPdjYzekl0T0c2TUp1b1JHMndkX0s0RnB2em1wSlR5bzdEdnMtR0lTZVg0N1JqcTg4WTZuaEVtdVBuNUNHVi1JZjlmMEtHREgzNnNscjRlTWJKR3RXY3l3UlNmekRQUdIBiwFBVV95cUxPMzFxYmQ0UXBrRFVvQXpYeVdnOS0yRE5ER3RNS2htSS1aQ2tudUd6akh4RmJqMUp5dERXRzhTMXNvWWgwYm9iRE5pa1h6dVRkUlhSRVlDRUVRQW1DYnZjd28zVHFXTHc2WTNVU29oS0NRc083Z3lTTS1iWmg1eWl6Y1lFT2QtX1NhdmlN?oc=5",
-   "data": "2026-11-27T22:31:56.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "mmwaxp",
-   "titulo": "GTA VI (PS5): o favorito a jogo do ano cumpre o que promete? | Análise / Review",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSUJEOXRHcUhBNlV6SlpEMldaVm80eXFmSVREZ2RCa19wUjNLbnVHY2JzTDFIZ0xuVGppcWdRbzFNdktyd2NDQ0tFeEppMmNtS0FDOEdQV1hPdlh3TTY4OUNvXzV0WXpQdXhyaFFuRUcydzU0UG9FTFVEeElSX3RSLUlhMzFRYU1oZ1Rj?oc=5",
-   "data": "2026-11-27T22:20:33.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "195mkvi",
-   "titulo": "Tupac critica guerra entre costas, fala de Biggie e dispara contra Mobb Deep em gravação inédita na Netflix",
-   "fonte": "Portal Rap Dab",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZEhLd3ZoLW9ONUFDSF9LSnh3V3U1MTVwaGJhVUE2Ul9iY1NKVjRWV1BPSFhhVkpraVlCck5TdGJxUE9CYlYyeVI0X044cXhVR0FLRUxVdjFkRGQ2ZmwxV0RtaXlkdFJZMXBPVjJyc2pwenRvMXY3WEFEejJydmVmYnVNQ1FPeWc40gGIAUFVX3lxTE9kSEt3dmgtb041QUNIX0tKeHdXdTUxNXBoYmFVQTZSX2JjU0pWNFZXUE9IWGFWSmtpWUJyTlN0YnFQT0JiVjJ5UjRfTjhxeFVHQUtFTFV2MWREZDZmbDFXRG1peWR0UlkxcE9WMnJzanB6dG8xdjdYQUR6MnJ2ZWZidU1DUU95Zzg?oc=5",
-   "data": "2026-11-27T22:05:28.000Z",
-   "cat": "Mercado",
-   "empresa": "Netflix",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
