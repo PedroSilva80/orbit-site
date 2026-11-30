@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T17:30:34.207Z",
+ "atualizado": "2026-11-30T18:00:38.303Z",
  "agendaCal": "2026-11-30T15:00:35.898Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -55,6 +55,90 @@
  ],
  "itens": [
   {
+   "id": "t5xajl",
+   "titulo": "Patch GTA VI: veja o que muda com atualização",
+   "fonte": "Administradores",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZlVubXY2UlVkTmVOb1dZeGtKWmdZSkxONDg4dTg5RkcxaVd5cHpLcjFicHJxUUtmY21GaWFkeHRDZ3IzTkJDcUZiWGdndm8zZ3NQN2thWkwtQ1ZwQVdGUG0xMDB2elJScU5xeGRUWnV3eVVPOV9jQm9HTFZDWEczdGlIMHk2LUI2ZnUyeXhJOHVCZw?oc=5",
+   "data": "2026-11-30T17:48:11.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1h8sl3d",
+   "titulo": "GTA 6 recebe grande atualização e Rockstar corrige bugs de missões, clima e FPS no Xbox",
+   "fonte": "Proddigital POP",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTGVfbjNuVUJGak1Ca2RZXzduWG5XWmtERUFNSFhIeU5GQl9xRFJZWXFrZGxjMlMzbllWay11czNsd3l3SkhJRjVGdmRCdWdUNzktZV9qVC16bE05Y3N0Z3Y0bWNSQWlLMEpkYkVjTmxTVXdZZnd2dW9KaHRud0FBRXNxNVlIaXNjbUJEd2E4QnpDVk5SUzVMQmVkRl9LNV9FZDZ5UlRRS1p5ZldNU0t3WEtGQ25qUFNOa2RuZTVOWWFGWHh1a2FXZFpSU21fcXZrX29seXEzdGlnQ01M?oc=5",
+   "data": "2026-11-30T17:45:18.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "sm7lfh",
+   "titulo": "GTA 6: Rockstar prepara estratégia para entregar novos conteúdos mais rápido",
+   "fonte": "Combo Infinito",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdlNBaWEwOTFvZjBNQ1dWUUdBdXZTcFY5c3NlRUpCUDJfbl9BV3Nta1NkTDczZjZPVkk2WkVGWnVSdmluZkVVVnlMcjlZU01wMF9xcmZXdThkX1dLMzA3Y2Vvc1hJLVVkZWNzQ0l0R3VnTkFubVdSNUxWSDFZem43SkxMaE1nSVdXaHBTeGVWVWs3VFZIVlE?oc=5",
+   "data": "2026-11-30T17:44:20.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1vm4d5n",
+   "titulo": "Amazon lança pacote de IA para competir com Word, Excel e PowerPoint",
+   "fonte": "Fast Company Brasil",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOExkbXdVSUJaRnpUSFV2Tnp3OUxVdVVLYjZIRTM1LU9LWHgybzFqV0JYU0lUanZZNmZlbkxHSUxId2ZfVHRqeHBJSXVZV0pNTEgwYjJNdjJoUmtVaHN3NGVWV3A4MFdtRHNFVGlRYTJ1QUZFQmdObndxekhfVUFrd204aUxwT3ZOVFFtZkZHbDE?oc=5",
+   "data": "2026-11-30T17:36:47.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1d2wswq",
+   "titulo": "SpaceX e Tesla discutem fusão que pode ser a maior operação corporativa da história",
+   "fonte": "www.radio96fmns.com.br",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZmtJaU1sQl80NDZOSjdDZU5Ickx6dnZldkhpT2JhckptQm1HQjdseUVCbnh6YVZzMW12NGdUcm50Zmc5bFZJT3Nvc3J1UTE2Q1lZSll3NHhwZkllUUhRT0tmWkIxZ3BRZXVha0I3czQtcHVIYjFoNGVFd3JZRU5SOUh6cjYybVRIcE1RR1FJcWU5UThDU2VadUQtVjZJQ2JKVE9KVV9qUjlOZUZjWnhsSEs2MlpQZ2pqcC1vLTZ4aFVhLVoxUHc?oc=5",
+   "data": "2026-11-30T17:34:35.000Z",
+   "cat": "Corporativo",
+   "empresa": "SpaceX",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1dejv7l",
+   "titulo": "Ausência de GTA VI no PC coincide com recorde de Red Dead Redemption 2",
+   "fonte": "Combo Infinito",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXY2b1pDcVdoRmpBVGJmLTNxNl9sRkdzUXpLRmpBcHdKYnZzeDFZWE5DQkVOdmdoelVCa1AtZkRLRWN5N2duQWtjeDFWekN3RVRnRmh3aVdMcTlvalRDZnAzTHdEWl9PRFpRU2ZyWWFSZm9vQXE5SHVub1pyallBdk14eHZBbDdKT1JOR2NnVFFLOG8?oc=5",
+   "data": "2026-11-30T17:32:17.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "13qdlpc",
+   "titulo": "Apple comemora 20 anos da linha (RED) com lançamento de novos produtos",
+   "fonte": "Mundo Conectado",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb3NVWDk5a19fQ2o0RXVVSHlNOHhubXAzM0UxTTgxM1dKM3ZEaEFjQlRBanZqTjltRlVpckFNbHV0UDRLeUVXOC1YRGI2NHhhN1E1TWlVSWZvWWtJTnd5MHYtMHBJS1BCUVNrQ0Q2R1dlQXR4Z19CNEo2MzdEV0xhV19tb3lsbU5qcjlHTHQwU0ZkTjB4ZmU3aHNQRkFESVNGWW8wUTJoZXJUYW9ma3hQeDVCMWxYMVhEeF9hRTBzYmN5QQ?oc=5",
+   "data": "2026-11-30T17:28:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1cabj3d",
    "titulo": "GTA VI: Max Verstappen está quase a acabar… mas não percebe a história",
    "fonte": "Record",
@@ -87,6 +171,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1peiemy",
+   "titulo": "Por que as ações da Anthropic disparam 9% hoje?",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWVhJeXhMT1Nscjg4VWtXSzRpdjlBVWhOdUQ1OXFCdHhWNG9nb0laWnktOUpuci1WaGNaMWtTbU1NM1RsdTJMYklwUk9jZlI1ZklleUFySi1vYU10R0trU2hsLTMtZw?oc=5",
+   "data": "2026-11-30T17:10:03.000Z",
+   "cat": "Movimento",
+   "empresa": "Anthropic",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -139,6 +235,18 @@
    "avisado": false
   },
   {
+   "id": "1uzmqcg",
+   "titulo": "Anthropic adia lançamento de modelo de IA para melhorar padrão de segurança",
+   "fonte": "O GLOBO",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTDJjQ3V1bzI5b2tNazZGZTU1VXdfMFhkbFhsQ2VJamYxSFAtV1RLaF91Y0dlZWtYTjVMZG9ZUkxzX0RqeXlWTTdTR0lUZ240Y3pSUndzSlJjNC03d2dMTEFCeWNQQVQxcnJqWjc5bU04YWhTNjFwbk5VNzV5b1BONmlxaFlTUzczVzdQMlYzXzIyUGRoVVA3Y0RGRlQzVEpzc0dNRGVYbTJSN1FzOEd2T1VZWnFGcXdwdThxNGd3ZHU3YVlKc1IyRFlXdFdsdGVNRFYzVE1heUNJWm5kTU1SaXV5cUhKaER4ZjNEcdIB7AFBVV95cUxNTDJjQ3V1bzI5b2tNazZGZTU1VXdfMFhkbFhsQ2VJamYxSFAtV1RLaF91Y0dlZWtYTjVMZG9ZUkxzX0RqeXlWTTdTR0lUZ240Y3pSUndzSlJjNC03d2dMTEFCeWNQQVQxcnJqWjc5bU04YWhTNjFwbk5VNzV5b1BONmlxaFlTUzczVzdQMlYzXzIyUGRoVVA3Y0RGRlQzVEpzc0dNRGVYbTJSN1FzOEd2T1VZWnFGcXdwdThxNGd3ZHU3YVlKc1IyRFlXdFdsdGVNRFYzVE1heUNJWm5kTU1SaXV5cUhKaER4ZjNEcQ?oc=5",
+   "data": "2026-11-30T16:35:34.000Z",
+   "cat": "Lançamento",
+   "empresa": "Anthropic",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "tnf3r7",
    "titulo": "Apple lança coleção especial de cinco produtos em parceria com Fundo Global contra a AIDS; veja itens e preços",
    "fonte": "Times Brasil | CNBC",
@@ -159,6 +267,18 @@
    "cat": "Lançamento",
    "empresa": "Amazon",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "o8anub",
+   "titulo": "Ouro derrete mais de 34% desde recorde e derruba ETF na B3",
+   "fonte": "Investidor10",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaXFEMU43MFM1djAxNmNXbXdJSmFIVHNCb3g4ZVkzS29WNnRYYUd1dTFIUmp3ZXcwMl92NE0yeVIzN2JRbGNpU2dTUk5IUjI1cy1sY2dib3JTUnNfdFU2ZmV6bThsaVRXVVhBcmtNTUlyOEU4UHoycTBxRS1LZEVha09iRExtam1QSEVVb29SZkphampwN0c0eGEtN2U0eTBuV1pPWE5IWmNqd9IBqgFBVV95cUxQaXFEMU43MFM1djAxNmNXbXdJSmFIVHNCb3g4ZVkzS29WNnRYYUd1dTFIUmp3ZXcwMl92NE0yeVIzN2JRbGNpU2dTUk5IUjI1cy1sY2dib3JTUnNfdFU2ZmV6bThsaVRXVVhBcmtNTUlyOEU4UHoycTBxRS1LZEVha09iRExtam1QSEVVb29SZkphampwN0c0eGEtN2U0eTBuV1pPWE5IWmNqdw?oc=5",
+   "data": "2026-11-30T16:19:35.000Z",
+   "cat": "Movimento",
+   "empresa": "B3",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1739,127 +1859,6 @@
    "cat": "Lançamento",
    "empresa": "Nvidia",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "12w9ak9",
-   "titulo": "A oferta pública inicial (IPO) da Freshworks vendeu ações a US$ 36; agora, suas ações são negociadas 64% mais baixas.",
-   "fonte": "FourWeekMBA",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSHY2NThRaVdDVEhaYUFMeEpXUmhfR05GTWNybk9sX0RNUEdrbEJVdzlTa2xhS0c3Q0x1X3RES1ptQjQ4cTJSRm9vYTZ4Z0dXM2VmWGozRjFVMFdtcEhFVFAtZHloUGYwT2w3WFFTbHd2WEh4bGdPRFByU0lBbTZMLWZsOHl3QzRBei1NUERwQQ?oc=5",
-   "data": "2026-11-28T22:09:36.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "30ivi9",
-   "titulo": "Jensen Huang voltou, mas investigação sobre o CEO da Nvidia continua; entenda os próximos passos",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYzlaZ1FmZVcydkRYRnByM05MR3hWT1d3ckxiNVVsWlktLVpLN1RuSDh0M0JOLTRBT2dRN1R6NmdjdVhjamdIMWlEVGEwczBJMTRfbHp0ekJobDdEZ1g5UkJXSC1Dbm9CazYxenNQQnF1ckxTZkxLTWdMMGVGUWpQcF9hMGQ0b21ndjdHSHcwR25hbC1CNFltQVZQM2x6ZFVzeVZRS2djNGFrVVZSNExIdTR6SWp0WGkxVHQ2cndPdEdmUl96TFhJ?oc=5",
-   "data": "2026-11-28T22:00:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1795905028508
-  },
-  {
-   "id": "1t2cks7",
-   "titulo": "Jensen Huang volta à Nvidia; investigação continua",
-   "fonte": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU01Qb3VGTEQ5anVEeE0ydEpyb2V0RzdLZDhibVVmZ2FxVWdPalZTTzdrUXBDdnlia0cxR3BJa09fNF94Mk50ZkhHQzByaF84d2pBM3VUWk9kS05PS3NhZ0E4ektlSFd1MGI2OUs3bE4tVXo0eV8xMXBpTkxYcEljV3RSN3JYdzJDMHU5WGJCZw?oc=5",
-   "data": "2026-11-28T21:40:21.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "fvxbgn",
-   "titulo": "Take-Two freia Leonida, um projeto que pretendia levar 'GTA VI' ao Windows a partir de uma versão vazada de Xbox",
-   "fonte": "Terra",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPS1FDU1hyYjBCVTk1SE11Y1RLb21rb3hibVVMY2VMaVNUUm5STnpIY0lLUWpOMzFvNmFpYTFZV3hZelpDSHE5VF9sTHllUldsT0JBLXowbXV5LVdGNzF6MDZheXJJaVlEa2Faa3JBVldJYy1ZcW1pSHhibUhNM25uMmlnUXFlSDJGZDV4UzFzaVdjS1BQVkFET1NMVWFCZ2JaU3BudjVnbmw5OXowSGxfcWN0RkNpVjRoQWJyM0RrN0NFRUtWMkNETG9PUW5jT3RqRjdmeUlHYXBoWXdkV0VETlZuQjZNTjFvZ1RESDRWYXNHMWNEOFBlYS1ibVQ2cXB2c0ViemxZdXRFcDZwVUg1ZE91WQ?oc=5",
-   "data": "2026-11-28T21:10:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "vo0r7q",
-   "titulo": "GTA VI – Review",
-   "fonte": "Portal do Nerd",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yTmZXSWw1REc5Y0g3WlZ6MWpkMGtkU3BoRnhRMTNIVUJUYjFKYzNXSTRVdjhEaF9ZYVRZRW5fV0dNb1k0eUlIaVhnRXZBc2JqV3NGUFppYnVhdw?oc=5",
-   "data": "2026-11-28T21:07:18.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "4vg9mk",
-   "titulo": "Maratona Gamer Pós GTA VI? Especialista Alerta Sobre os Perigos para Sua Saúde",
-   "fonte": "Gamerscore Brasil",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMmhQUGV0bVZJN2FqM0JDNUI2cU5BeEotMWVFWGxlSV9zZDVONWlYTDMyNVQ4TXZtbEh3dmxjU3Y0NlFRa3JmRkQ3eFBaTkZfb092RVBDdExMYkF4emVxQlY0U1BfdVlOYVJLU1hDN1k3N04yaEFfNndRRmdtdXM0Zmh3Y1VHU0ZFRWtXa3N0WjlLWDZDQmc3Z0NqOUlGcjE0OTNlX0xhalFvQkZi?oc=5",
-   "data": "2026-11-28T21:03:41.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1lucv0u",
-   "titulo": "Gemini 4 Neon estreia quebrando recorde de uso da API do Google",
-   "fonte": "Google Discovery",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVnVGN0FfbTRJQXA4Y2FEUmdhZzEzc25mc2pVSXdIeEJCaS11UTlweFNSTXBuOHZsQVZJRFBVanpmUE1UeHMxMzg0SkJiSmx2ODVfMHF2cWwxQkFDVGRHcFFRaVJ6SkNZZmY0UVZaczZxQjRhWFMtaHB0RlVTdGh6ZmdoS1FwYzc4WG9sUktUeWJKNEQ1UDdjaDVhZ3lIRUU4YktB?oc=5",
-   "data": "2026-11-28T21:03:39.000Z",
-   "cat": "Movimento",
-   "empresa": "Google",
-   "score": 5,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "16fmh14",
-   "titulo": "Como mudar o volume do rádio em GTA 6? Confira o tutorial",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY1hSMFd1UXhIMHRJQXc0X05SbTdiTjRycVhEWDBENjNYUmtrM2RoblJUektpTFVVdnFoazlOM0FaWFh5TnRFVTdGRGFMVkRRM0JxT3pET1lqbmxXQ2JYMHVwUFdTT0JMbFY2aVE3SkxTVWwzWkcxNXNuZ0lNSFJSZ1dUV2xyWm9fZVlZQ29Ub1FPZmUwN0ZlY1B3VGZkUmYy0gGmAUFVX3lxTE9salM3S2FEdVJZQjhFdk54aUlobG94UnVlbGVfQnV4alpBSnBLdjBZLVFBUzBGMzRFSDVBRTY0dFpWMTdaMFI1NTdUZW5KVGtsR3ZHVC1tbm5FWlJmekhzNnY3MTlfWWZwTDRKWjltWGtNTFpiZ0E1RXhaaWFVZzZlYVFfNVM5SlJJSmY5WGlHVVdySlNIbmhyX3NCcF9mOWtPWjVuakE?oc=5",
-   "data": "2026-11-28T20:15:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1cz0mj1",
-   "titulo": "Justiça do AP extingue ação sobre impactos do petróleo e MPF recorre pedindo suspensão da exploração",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNlNzekNkcHdDa1ZsdW5mUno4TnpFRERIeHZpNU12dUJtaUE1V184WW4zbUJBLWJ0V2JFVUZXNEhSbmJTVFlRcUdJZ3NZZFpsd1ZuSHZnUnF4QU1oN3ZqVzBVaHp3cHNrWkwxY2JQVGs4eW56RnZJb2Y0d01aSlZIQkxFcEFHZ29CRWNYS1dqTkxnVEd5NTlWVzJFM3QzMlVVbmtsMGlVanZqUzRfbVR6Y0k4aUo3alZWZUVYNzV0N0pVeTJIdHZnNHBaWTgzUU5OT0l4ZENISjBnbVppV0ZReElWZ3VNbDc4bmRNcnBranM2NGtITUpGeVBVbEhCakpVVy1FZ0hMdERLcVJmQ0HSAY4CQVVfeXFMUDZTc3pDZHB3Q2tWbHVuZlJ6OE56RURESHh2aTVNdnVCbWlBNVdfOFluM21CQS1idFdiRVVGVzRIUm5iU1RZUXFHSWdzWWRabHdWbkh2Z1JxeEFNaDd2alcwVWh6d3Bza1pMMWNiUFRrOHluekZ2SW9mNHdNWkpWSEJMRXBBR2dvQkVjWEtXak5MZ1RHeTU5VlcyRTN0MzJVVW5rbDBpVWp2alM0X21UemNJOGlKN2pWVmVFWDc1dDdKVXkySHR2ZzRwWlk4M1FOTk9JeGRDSEowZ21aaVdGUXhJVmd1TWw3OG5kTXJwa2pzNjRrSE1KRnlQVWxIQmpKVVctRWdITHRES3FSZkNB?oc=5",
-   "data": "2026-11-28T20:10:26.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "19eob2u",
-   "titulo": "Galaxy Z Fold6 5G despenca 42% na Amazon e bate menor preço da Black Friday 2026",
-   "fonte": "Canaltech",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX0dhNGJnbU13WnhTYnBQWG4zZlZuOTEtd0hoVGw5TTFud0N3SXRIeWVVRXQyaWlXMXpPMzhfekJFSXBlZmliQmtqYVJYLXJ6QkxxVmNSeVdpQjM1aEg4SVR0SFh2dWZVQ0JqTXFmSWVETXA5UlVHZWxtUmF1bTlsY2t4Q3hMd2ZJLTBCZk9SM211ZTVfenQxMjZPVGYwcjZ4U1R5Z3U3YVQyV3ZxdmFwd2l5SDVfbVE?oc=5",
-   "data": "2026-11-28T20:02:47.000Z",
-   "cat": "Movimento",
-   "empresa": "Amazon",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
