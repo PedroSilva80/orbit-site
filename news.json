@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T20:30:28.326Z",
+ "atualizado": "2026-11-30T21:00:34.897Z",
  "agendaCal": "2026-11-30T15:00:35.898Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -51,9 +51,53 @@
    "origem": "Terra",
    "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQOWhZdHR2c1ZEb1FCOGlrRTdnMXNhNlJoZXdpcGljYUt5WTZyTUh3ZTI5ekRteVlhYTB5RjdJbzRObmJCdjhDQUNTMnVtYXpjeG5xRWlseVdUT0szVGZKRUVrRWhNSUR2UkNBeVNCWnlBbXQtSUwtdlUtMkVPZWRnbklaVGtsRkZGSm54Q3VuemJOM2RRV1l4WnZUNkpySzAxbTkxM2JVbnZFVW5meGZYSG1xY0htb2l3SHZ3WTRXcDZmR29MNXFrMjBjS19BcS0yWUNJSEpyRGpmUjczd2FQNWFyT3Q3aExYMEZjWjFHR2treWh4UGxuNEhoak5iNENVbi1YNG1JRjZ4cFJQNkotaXppTVdfbUExRGdpeE0tQzNSR3hwNWRvUQ?oc=5",
    "manchete": "Netflix estreia RAULS em 9 de dezembro com os produtores de Sintonia e uma trama sobre golpes digitais"
+  },
+  {
+   "data": "2026-12-09",
+   "tipo": "Decisão de juros",
+   "empresa": "Copom",
+   "origem": "Opina News",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS293aUtIeGFreURhSnRnWHdoNF9teGRrT3pqTmFzQ2kyRFltUjFodHJzSHdRdzdELXVMX3Y4WDhsdjU1ZE1SZHQ0OS1sS01TSHNNOGxVVTc3UmlseVRna1JBR0JrZU41Z0lzdGpPOTQ5Z29uejZYdDRTLTRTbmVXVTJmQjFjT1VSbkZSSDMxQUEzLVM2WnRvUmdFYW1HR3h6STB0eE1CRWxxRXpLajRLT3JlbV9ETkdk?oc=5",
+   "manchete": "Copom de dezembro: Selic em 13,75% será decidida no dia 9; veja o que muda no bolso"
   }
  ],
  "itens": [
+  {
+   "id": "171s38p",
+   "titulo": "Apple lança 5 produtos vermelhos para apoiar combate ao HIV",
+   "fonte": "Canaltech",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZjVYb1lnX0hQenhETUVDcWVDMFR4VTFCSE9zLTVtUUxaUDdaZ0hHR1ZRcm1Bek9vZW1qMUwyM3hHM0pvWVJ5c2dCbXRHRzA4ajM0NkJZNXFPRUZnVDItVUtVeHBldDU0cnotQ2h4QWZnMnBoeXBzNTFVcE1tLVQyTURUbkJaOFFHS0RobF8xcVlXbnRCdHBGdUgwN2k?oc=5",
+   "data": "2026-11-30T20:56:09.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "kaz9jd",
+   "titulo": "Petrobras vai investir R$ 21 bilhões e perfurar 14 novos poços de petróleo no ES até 2031",
+   "fonte": "A Gazeta",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNX3FISEFtdjA2Nlo4d2t3ekRPOC1rYkJZMU4zQW5pazg5NXk5RzNoSUkxZE8yVDFCUEJiT1A2WTdhYzNZZkNHQkNkVEJrYkl5bHJ6bEQyVjJsQ3JyZldUaGJLU28zeU1QZzZRSlBQQ0N6dVdpSThtN25VYWI0SjdkWkE1NllIb2JNTDZVaENGR3M3VGNTcER1RUo0ZnRDcEVyWEZDR3BmLWdpdVJGVDZkVHBtWHk1TjJfQWR4bnFhZVFOSmVYRnc?oc=5",
+   "data": "2026-11-30T20:48:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Petrobras",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1jv4b2k",
+   "titulo": "GTA VI: o que dois adiamentos e um orçamento bilionário ensinam sobre megaprojetos de tecnologia",
+   "fonte": "Monitor Mercantil",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xT1R3R2ZqUlgwdUJnR1lIWS1NT3NrY05CcER6dnB5c1BfNGRkLVdtc0JKOGo5LTA5cVBxdnRIWGtGUlptbmpMNkJndXNUckhScndkZGR5VzR6QVNZRkVLeWlkdkVCUHZrVmJXbVhZQlJlc1pkT0JxVWIxS2xzdw?oc=5",
+   "data": "2026-11-30T20:32:29.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "878p8g",
    "titulo": "SpaceX e Tesla negociam fusão que pode sair até o fim do ano, diz jornal",
@@ -1357,6 +1401,18 @@
    "avisado": false
   },
   {
+   "id": "1gjww2r",
+   "titulo": "A oferta pública inicial (IPO) da PubMatic vendeu ações a US$ 20; US$ 1,000 agora valem US$ 1,006.",
+   "fonte": "FourWeekMBA",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX0cxNy01Q2Q0MWM2Z3k3bzlzZ2ZPQzh1REFJQ2lWa1B1bWNBckRuVU8yaVNrZVlfaGVtYm9qLVRTamlwTjJDRWtwMmNsMW1YRGc2bmlFVk9ta1R1WHZDR1NwcHBabEdmN0FwbXc1bkgzMC1PbW5QdnNlMmpQV0c3cnh1WFBOamhWZG1tcDJ0LU00OTlyczVGODJkOUhzV3pyLUp4aERBVk5jZWd2eUN4Ml9QOEJueFJx?oc=5",
+   "data": "2026-11-30T02:58:41.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "vev9wh",
    "titulo": "GTA VI: onde encontrar o melhor rifle lendário do jogo e uma pistola rara",
    "fonte": "Pizza Fria",
@@ -1806,55 +1862,6 @@
    "fonte": "mmorpgbr",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSVBmUUdmY3BlWjJnY3I4SlpMOVZ5YTNqVjFESEhqUmtLbWxUMXltYmZDQ3pjVENnQ2Z3TGN0ZnlFeFlBZDFUbFZ4OTFQcUtqWGNVb0VYaUhqU3g1WU56RTJKZGZZVmIwbS04bm8zT3hfSEU2YWFDc0RVWjY0Q2xiWXdmSHR0aUNWVURMbTZkWmNXNUFFVUM0MFN2RFE?oc=5",
    "data": "2026-11-29T11:05:23.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "10sazoq",
-   "titulo": "Vale a pena fazer staking de Ethereum? Rendimentos caem enquanto o staking bate recorde",
-   "fonte": "CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xSGdQVHBKLWRjdVcwbWZ1LTBtdnluVUJOVUFWNlgwU29SazFVblFvRHIyV2xRMEJHbzFiTDZlU0dqLU9jaGRqNnpjektRdG1ISkZZMnBnNkEwLXRiZjF1ZEt3NHA3UlZuRkFiTkhUNkZJVUZQVjRVeHl3?oc=5",
-   "data": "2026-11-29T10:30:52.000Z",
-   "cat": "Movimento",
-   "empresa": "Vale",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1bht7s2",
-   "titulo": "GTA VI e violência: como proteger crianças nos videogames",
-   "fonte": "Correio do Povo Penedo",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNW9DcTZSc3BMVW8tQktNOElodU40S2lldDBpTmtPZHRjU1YxRTZwci1NVzVIeVZOLXR4T2VlaG85Y3BSQVVHMTFEZzd2WEtEM2lIeXNuTExiV1NQcG5YNUVfX2ZtZWZydkFIN0VYTGFiTFpKNVMyano4Q1BKd2hJSDEyamRpSG9SZFR4UTVYZ3FJaU51RnNRTEg0ZF81MVNzbXcxX1VpQVotNDQ?oc=5",
-   "data": "2026-11-29T10:24:06.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3fco8l",
-   "titulo": "O que é o Artex? IA open-source acusada de ciberataques à CIA e à Microsoft",
-   "fonte": "Pplware",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWHh4bUZ0cF9ORGhhRDRKSWE3TC1hUy1ZMmRWRl80ODVqSVNhUUlsdk0wd1lMMThMMEhGT1RUMXBLSWh4TktHZk4wZUsxNWZ1cm5rT2JxSHNsM25LS3hGQWFPdm1Uc1Z1ejB4M2ZjZ1oxUEQ3azBUZHZ5ZUZmQUREaC10ME1hNzZEZVIyLWsweDZoaURHMFBzVjhmLVAyVzk4cjlEMldIY3J0NWJnX0FRdWJIcFRBX2VPdXRUZDZvWWdoMXY3dXN2RkJQTTBjeEJiQV9WblRVUzbSAd4BQVVfeXFMTkdnbGdiQ1Z2bGx3VGQtR21xekt4NzdZNGNoajR4d2pVSkY5S1NzRm1wR0tNa2Z1bGM3eGo1c1hObm1NR0FvUjJ1TjZmdHVTXzc3X3lFS0g0WFlGNUdRZXduT0tVcXZuNHlHQ1lRaEdaLUVaOEpnS2VuRGN0OWgwRWl5STVfNTVPaHF0NkV1c0VTbjVEZGptdTFRLUQ1bU1Na2VaM2UzM3NfVldySlZUZ3FyRy02a2pyMVdrMlUwMWczY3ZDblEtbnpSUjdBVkdBRW1lSUkyN2d1NXVmZElR?oc=5",
-   "data": "2026-11-29T10:00:31.000Z",
-   "cat": "Risco grave",
-   "empresa": "Microsoft",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1795948227233
-  },
-  {
-   "id": "15m7pxc",
-   "titulo": "A versão da vida real da casa de Jason em 'GTA VI' está à venda",
-   "fonte": "Hypebeast",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ1BHOTNvMVVJSmZ5UjRKdW9aWGF1QVJlS2M0akhhM2JXZHpoZkZtUnFDVFhrdWxJNTVQUTZaU0JjcU4tNzlBcGFST1FfZFVzSzQwVU1YY0RnMTZHbTB5VmJDOVZfYXNJR1ZIMjdqSlppVGZPNWlfYU9OaHZhRE9OcDJmRU9ULTlyTzRQbEVlcEp5allKUkNSOTNrZE1WZw?oc=5",
-   "data": "2026-11-29T09:00:28.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
