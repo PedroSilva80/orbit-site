@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T07:00:33.166Z",
+ "atualizado": "2026-12-01T07:30:27.852Z",
  "agendaCal": "2026-12-01T04:00:30.371Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -62,6 +62,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "8dfg13",
+   "titulo": "Reuters: Verizon discutia uma possível compra da Fidium por cerca de US$ 6 bi, incluindo dívida",
+   "fonte": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbG9JNmZIaVlhUkVhdlJZT3Q1NmRIMEl3SE5VcEQ3TC1URVJKSnNBdmJMcG5FT1plSlk2andTdUtCanloOWVBYlJYUWFPZVd0amtlaDRBc2FyU3VyRUVfd2NIV1BRaXZaalhJLUlVSDlnTTllVzdRWDRMbWFVT0VUWVFCelRZTVB4Mmc4aTg5WjgzRHdFamR3VUtJSEhUZGZmSW9TRTBsYy1CZVBxbkp4eFJMNTU5YW5DRUE?oc=5",
+   "data": "2026-12-01T07:04:56.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "156b3dh",
    "titulo": "Previsão do Preço das Ações da Anthropic: ANT dispara mais de 15% no intraday, pode romper o recorde de US$ 115 até 2027?",
@@ -1853,18 +1865,6 @@
    "cat": "Movimento",
    "empresa": "Ibovespa",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "l4ab4p",
-   "titulo": "Gigabyte investiga desvio de servidores com chips da Nvidia para a China",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbzhzRlRsaGE1VlNrUGFBNFMtRnlJbWQxMTl5RGtXWUc4T2tTdDl6T09SdmY3SXRfM2xvWmdaMHBIbm94ellwRGZXWTBJQXFhY2ZxT0hNVXhpb0E5NWRSSVZhMWtCdGdia2dHaVVSeWYxd0xJVkRHNXZxMDRZM0tabGlpdy1mNjVVU3pUZkxKM0tLTjdhQi14STFycW82Ui1rb3R2N1dNZllBczdyS25nVGhGN2tOM3BFOFVTUE1qbkthRDA4UDdyajBR0gHYAUFVX3lxTE1zNVZOLTdiZkpPd25DcXBpakRYdVpYZXFuUDRsX0NoZGpiUUR0NS1xM1FEb2ZPWXVaelNnQlBkV3VzVllMYWpOc1ZLNV80SU5JVzJWeWtlVkctaXhwYVVzRjRqM1hlMkFUQVowT0xkdVZhRlZoX0ptTGpUdUkyZ2pRM3ZnZmhKMHhPa2NCSVRNZ0lUazNEOWJyZjNMTUxlNnhDSklsTExhUDF1bERZXzJOS25fMWxCRGZvd0tiZWk1Nkg5RjBiMWlERlQxYm1ObS1BMWlweVVCMQ?oc=5",
-   "data": "2026-11-30T05:54:02.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 9,
    "marco": false,
    "avisado": false
   }
