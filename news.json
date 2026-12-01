@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-01T03:00:31.041Z",
- "agendaCal": "2026-11-30T21:30:28.485Z",
+ "atualizado": "2026-12-01T04:00:30.371Z",
+ "agendaCal": "2026-12-01T04:00:30.371Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -63,6 +63,30 @@
  ],
  "itens": [
   {
+   "id": "1gudq8p",
+   "titulo": "Fusão SpaceX e Tesla: o relato sobre as negociações",
+   "fonte": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwS1FsZndzbVpqTWFNSWh1Yk5UZExSdGxyMEF2MXFkQkRzV1VWaGNzcVlQMHBIVXp6UXpaTGFHd2VTRl9admhsYVI3RGw4N2xwYVNUMUVoUFJoUzNOVFgxY2NNdElLRDZvTGpXRTVtUmloMlB1Q1hETmVFXzZ4R1k?oc=5",
+   "data": "2026-12-01T03:11:51.000Z",
+   "cat": "Corporativo",
+   "empresa": "SpaceX",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "17yr3u6",
+   "titulo": "Ibovespa fecha novembro com 178 mil pontos com maior alta desde janeiro e dólar em R$ 5,57",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSVZWdnRKWFlnc1Y2X3V1UjF6WGdtRnlRaTg5eG1oelpNNzNUM2ExakhrR3RSV205N0RmeXhYSG9RZGUzNTZYRW8yQl9kSk9HMXp6MXZVT1k3ZnN3a0FwR2xaTlJRNTd2em5GbXBmYkxZMXdzWXEyLXdNdjRqTU5OclpIV1pHV1NmbTd5clNIcnYweFNkWkw3bGFYa20yb1pXRW0yOXVyUVEwV0VGSTFPZVdHOWY5cm9yaXZz?oc=5",
+   "data": "2026-12-01T03:10:15.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "jzheb0",
    "titulo": "GTA VI por menos de R$400! Jogo do momento para PS5 surge com desconto na Cyber Monday da Amazon",
    "fonte": "IGN Brasil",
@@ -70,6 +94,18 @@
    "data": "2026-12-01T02:25:31.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1bjln4i",
+   "titulo": "Suzano lança Plano Verão 2026-2027 com ações preventivas contra chuvas intensas e Super El Niño",
+   "fonte": "Vanguarda Alto Tietê",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX0FfMF91bVhpdjBGS0E2Y0pOalhCQjF3TUl0bzFnQVJzR3RiMHJBcVlGSENEejlOcW5nZjdZNFo0cXQxVkhBdWluQzNUb25KdjhSYjlDSUFhT3BRbDRRUDJjYzBxRHg4ZEIxaFdNNnZMQWxPTUZ1TDhlXzVFOTZYbFhZZjlTSlE4cjN0UEdLYWtKam5IWFh6STBWaklDeEVXZ19jNzZocVFudThmdHBFcW9TbXJkajQ5cFdWenpPZDRwNHBOU0hDMV9n?oc=5",
+   "data": "2026-12-01T01:53:10.000Z",
+   "cat": "Lançamento",
+   "empresa": "Suzano",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -95,6 +131,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "113eoz1",
+   "titulo": "Carly Rae Jepsen fala sobre sucesso de “Run Away With Me” no GTA VI",
+   "fonte": "Conexão POP",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQWlFdW1ySWxDUjdqaU5GbzQ3OGJ0QVFFaEhVSklueUVveHB1emxSQ2pmd2xKYktSQi1rVEFrajkydFhiMjNpX1hFZmF6YWk0Yi1vdzFsUnlWUTl1cW93WXF1VjNHZXNrLUFNU3JpUEMzT2ktVWNRVHRETzZZdWVldUYxaVVhVWNUVGJIbFh4enhMRGxYamc0?oc=5",
+   "data": "2026-12-01T01:18:11.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1816,54 +1864,6 @@
    "data": "2026-11-30T02:58:41.000Z",
    "cat": "IPO",
    "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "vev9wh",
-   "titulo": "GTA VI: onde encontrar o melhor rifle lendário do jogo e uma pistola rara",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa0k1VzcwUW5wSEdLZVF5NDRFQjF4Z3psREhxeGdVbXY2dFZyaGlKYnA5a003WGZyUWt1RXhBWkFVbEtEWmhzRzhzUTdncXU2YTI3OXI4X20xN1kwT19TSVN3Y1pDNXRYT3JtMVJicEhzUGd5RmdlRURFcm1DZWV2VUhxdEI?oc=5",
-   "data": "2026-11-30T02:30:10.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "127v3eg",
-   "titulo": "Troll: Netflix lança trailer de suspense baseado na lenda norueguesa",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa2N4STBYWk1pYTNtdG1HZHhEYk1weFNZaVFTSUM4YlFNSzNtTl9qR1RVWjFhbWVQVTdHRy1HYzRiTkNNYTBUX0lYVl80ak1DOEZZaHpoWVpCYW85NGVHemQ2a19FQjNiYlA2d1FRMkR1bktsc2U0bnBRVVFIVmVyal9vUXJ0ZWc2MmQtZWozcFdVWFZvdjlBQnVHdG9QWXZzbWgxblZvWWxBTzBkNWhfdEJUSdIBuAFBVV95cUxPM0VDTWRUcGRrem1uQzZ5bWZxX0MyWnJXZ3dzWFVwOVhJYjlOb0hYbUdrQWdTSk1WNUo0eEVZNVdrdmJfS3phUXE5MEhUZDZzUjNuTW04M0hKWXM0b1RyMVdqaDgwVlB5VWg4YktvQ1pxSkVzRi1IUlVhRmdIRTM5YTRHYTJpcG9UOEZ2OHF1UUFEZ2VsdF9uVG44UjFwd3RCYVNtT0JoZU04ZWJaSC1JNEpxRmR1ODFJ?oc=5",
-   "data": "2026-11-30T02:00:14.000Z",
-   "cat": "Lançamento",
-   "empresa": "Netflix",
-   "score": 7,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "110z9aa",
-   "titulo": "Os Altruístas: Conheça a história real por trás da nova minissérie da Netflix sobre fraude de US$ 8 bi",
-   "fonte": "tvlw.com.br",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUnl3aDNmZGRUUXVqdHRyODlTVEI2UWxmZnVSTHkxZ1dOTG9scGNqdHh6ZmxIRTdnT19aSGZjLVNPeHdQbjE5V2xkbkZKZ2dBYWR4eExfdEN3OTdZT2FnYmx0U0xVaFRDYkprNFhVcUljRHJMTHV1T0U5eFVwUFhObm1IRnZHa21vZmJFMnJCQUNqbzFadjN4NWFKNHA4cGpGYjJZUmZuNTYyY21BaVhGdkw3ZlNxQTBfWjFhanNNcjVmMWRsQnNnNlo2SWlOaFRMc2hRSVdHTlNldGxjeVZsNHoxNUp0dVdyQlgtUw?oc=5",
-   "data": "2026-11-29T23:28:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Netflix",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "qvx49m",
-   "titulo": "GTA VI e o 25 de Novembro: não havia botão de reiniciar",
-   "fonte": "Observador",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR0xIaWxWUFUwZGxTZl9UT1hHaGs5bEtORW43T2hVZlU3aGZ2Q09fT2pkRHpuRGN2M1BrWjlJR0lSa09tVkJJNFN3TDNma25PdkVCUFJYSlR3b2x0aklJelJlcTg3bHR0YXFwT2tJbkMtRjQwcGtlUzVzTW9oSDgtYUlsMVNnNy1EWEh5c1V3?oc=5",
-   "data": "2026-11-29T23:11:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
