@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T14:00:33.850Z",
+ "atualizado": "2026-12-01T14:30:32.208Z",
  "agendaCal": "2026-12-01T10:00:33.587Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -71,6 +71,67 @@
   }
  ],
  "itens": [
+  {
+   "id": "24i6y2",
+   "titulo": "Dangote Petroleum Refinery levanta US$ 2 bilhões na maior IPO da África",
+   "fonte": "boca.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd09zYWFPUDZRSVYzaDVvcUszQzBwN25JLVMxVUZzYWg3QWtMTkRBbnM1bndFOWk3ZjRqM2hPRG1JTWJwY043eDdLd2hrcjkxVmNVOTNYRGdtanl5dEcyZ3daZnFZS3NJQWdxWGVwalFPckpBdVN1OTRBYzZhSUJIVDln?oc=5",
+   "data": "2026-12-01T14:29:33.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "4467eu",
+   "titulo": "Nvidia lança novo modelo de IA aberta com Huang no comando",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaXY0M243ZmFqVlNrSmV1cHlvN2ZwRnAzSl9PZFdvRlZHWHRiSDZLQnBzXzFrRnc0RXpWMm5uTS1XNFJMMnVSQUZjT0l4QVgxbjA0cWppX3V6VnVyOU1YYTM4Z1dWc1B5cmhiM3hWdHBva2RUT1ZCb3QtWjQtMjNlSWZrMFA0S285REJtRlhaZDIycGo4dXhXbnMyYmx0SUV3RERDTHUxSUdmQQ?oc=5",
+   "data": "2026-12-01T14:17:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1acojrx",
+   "titulo": "Livelo lança espaço exclusivo para clientes The Platinum Card do Bradesco",
+   "fonte": "Passageiro de Primeira",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZVYyTmptWUNIX1VmTVF2ZzdQUmRVX2w2dExIWk05dHJHVnZTNTZzdmZ6S1dPQ3c2d2E0ajl1TDl0bDFnZWRnWHVQbGVoZWc5U3NxMGtrYkdIR1daelJPYUl1VGUxTkdZWWU1Nl9SY3EwMENkMDRNc3VSZGhONS1ablZhRjdzZ1pDZ2R4d0RSeURsSHdSMDdidjZtd1IzTmtrV0JDUVNiY0pHY1U?oc=5",
+   "data": "2026-12-01T14:16:25.000Z",
+   "cat": "Lançamento",
+   "empresa": "Bradesco",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1wkr8eq",
+   "titulo": "Alemanha adia IPO da Uniper, avaliada em € 12 bilhões, para abril",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT1V1SVBocXBfRzdjcnMyMmVmQkFIc0NVNlV4dFg1d0NBd3dHZjBORmFQYTNlVlN6NUYzRjZLOVBfMFRYdUNmWDFYYXRLbXdwUloxVkYtWDdLbDg0SVJYSVpXMXdGX2dqRk5JRDdGeUt5dEw5bW95RE51LWs3YzB1VjVqUjdIZUtYazN4YlFuaF9DcVB4X3c4Qm0wNmV6TWk0U3NmcEpBWmdSTHRHenNPa1NyM2wyYjRxQ0E?oc=5",
+   "data": "2026-12-01T14:04:00.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1w7uy1f",
+   "titulo": "Ações da refinaria Dangote, na Nigéria, disparam 30% em seu IPO",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWWF1R3h3cFRFdHhyb0x1cHhYdDQtV09zM1RHZFpJOFpXbmtDejQ4ZkdDOUdxRmIxaFRmXzRCNUk1YjBEZWMzdjhOZFFwdHkxaVZkanlheEZqX3FlRHRBR1ZzS1RoVFpuUVNJb2VMZ2lObUlfOVVpUW5lWUhVU3JBUmpDWjdBM0xwZ1lxX3Y4MDJiTERuc19zdVZWV2UtY2hSZUlucUJvVXFhQXNNdGZIbDhTRQ?oc=5",
+   "data": "2026-12-01T14:03:06.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 8,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1796135432208
+  },
   {
    "id": "1hn7nxe",
    "titulo": "Anthropic volta à máxima pós-IPO e traders apostam em alta",
@@ -1810,67 +1871,6 @@
    "data": "2026-11-30T14:02:14.000Z",
    "cat": "Lançamento",
    "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1x60gtt",
-   "titulo": "GTA VI e novos dispositivos devem impulsionar as vendas da Cyber Monday para mais de US$ 15 bilhões, segundo dados",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50RmNzYWo5el93MjBpOXF5a1paN2Q3ZTFGSUxZcnZId2c0dGM5anNZbGhxZ01vZEUwb2lJX25jclFyWFdQTlpIUTl5UmduSzg3X2VSSmZCRmZhaE9GaEkzS1F2S1dQU0t1SERRbUk1ZWVZcGRjN3NV?oc=5",
-   "data": "2026-11-30T13:50:08.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ln2h7b",
-   "titulo": "FIIs batem recorde de negociação na B3 em outubro; veja os mais negociados",
-   "fonte": "VEJA",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX3BYZEtuNEk4VjhLbGVMdkFLdzFHQzI5WnFYOEtLR0ZNUV9qSTU5TFhOeWJkYnU3dnMwZVo5YzJYdUd3ODhpeDVrSWNMNjR2bFpYaWNHSkVxSkF1dU5aaThXOHBIMGJ0X0ExaUh0LWJGeGxGejVFZno3STVWc0E5eDJ5VW1iSHFjWFBxX2NqTHVmWFhCNF9fY3FkLXY1bm5JbjZPaVRWQ1RoUE1nX0tuUXdGdWZSeEctVE5tWEVvSVl2dkEz?oc=5",
-   "data": "2026-11-30T13:49:04.000Z",
-   "cat": "Movimento",
-   "empresa": "B3",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3k6rps",
-   "titulo": "‘GTA VI’: trilha estreia em 1º lugar no Billboard 200 e bate recorde",
-   "fonte": "Billboard Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NVk5mVEp0M0pRMkViQnJXVmo1NGFCbVRleTlqRTRDR0NLZ3ZHS1lUY2dQRm1QRVVpTUJIY3lHLU1IdV9XSkRwRmVRMWZib0NWcy1GM0t2YlhUb1JnNUxjVW1hUWJKZFU?oc=5",
-   "data": "2026-11-30T13:34:53.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 8,
-   "marco": true,
-   "avisado": true,
-   "avisadoEm": 1796047233064
-  },
-  {
-   "id": "ei2q7j",
-   "titulo": "Mercado prevê crescimento abaixo de 1% em 2027 e inflação acima do teto da meta",
-   "fonte": "JBNEWS",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON0xxNnJXMDZYYVZsbVU5bWttV1R2OFN2X3Z3US1WWFgybDlKUGRqOVNDT3ZlZU1FZUFlYl9Vbnp4Wjd0eFVvaWJJVE9wa0hCalkxNEhNa0hJdy1TQ1hwQm16UWR2a2Z3WDB3aC14ZW1PN1RvZ25FT2QwWGMya29GZlJLZXBkYVlIdUhnOFZYaEZRb2hmMG1ZN01JQnl4Ulg0cl84?oc=5",
-   "data": "2026-11-30T13:34:33.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "18svmm6",
-   "titulo": "Diretor do IAF Sindical defende meta de inflação mais realista para favorecer a redução dos juros no Brasil",
-   "fonte": "Instituto dos Auditores Fiscais do Estado da Bahia",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSnZXeVU0M3Q5QkNxQ3JPZ184QzNaa3VGMUFFX0JvUzNsencyOUF1QkJCX3BJZnZMdzRqOEJCcEdPb29Jb0lrQ1dOUlNKYlhfaUhCdmgzM19MTE1SaGp0NU5TNWoxR05RTmRLSENTSE41MFJfa01XU3ZlWndJUFd5LVlvNktpekV3aTdCeXhCUjduVDg1RWNFcFlfUi1tajNac2t4T1QzQkJ5WGNVZjV3MmNXUHBxb3NSbmFQRW5MNm5OTTVLamlMNC1Ra2s2T19JMVZONFZkaFk?oc=5",
-   "data": "2026-11-30T13:30:37.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
    "score": 6,
    "marco": false,
    "avisado": false
