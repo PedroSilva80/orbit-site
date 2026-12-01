@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T11:00:37.479Z",
+ "atualizado": "2026-12-01T11:30:29.740Z",
  "agendaCal": "2026-12-01T10:00:33.587Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -64,6 +64,18 @@
  ],
  "itens": [
   {
+   "id": "1vmhqjg",
+   "titulo": "A NVIDIA apresenta cuPlasma para acelerar simulações de energia de fusão",
+   "fonte": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZU1GU0hpdVMtVmdwYlBjLUotaGQ0V19tUWktREdtVjkzQmpIMXZLRlBFNHVoaWc2ZnFObzk3VUMyb3oxUkxMc2hXbkNJT3E2aXNweDdJc3pVN3d4QkoxUktZRHZ2LTFrUTZPVW1oeTZLdnlTYm1iblUxZmdzQzYxVHlvWVNrTW5VV0JEb0pCQQ?oc=5",
+   "data": "2026-12-01T10:48:06.000Z",
+   "cat": "Corporativo",
+   "empresa": "Nvidia",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1m4dp8z",
    "titulo": "Nvidia lança supercomputador para centros de dados espaciais em meio ao escrutínio dos parlamentares sobre o presidente-executivo",
    "fonte": "TradingView",
@@ -120,6 +132,18 @@
    "cat": "Mercado",
    "empresa": "",
    "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "sgoz4w",
+   "titulo": "Netflix fecha o ciclo de “Evangelion” e abre nova fase da guerra pelo anime adulto",
+   "fonte": "Rádio Geek",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMHJJT0QxRXp5T0EzdlpLbmtobDRPRVpRb3VlQTFkX2paSG9PRU9peFpWOGVpU21DTHlyU044TG91dXNCOC1EYmtjNFpOVjJpY2NCYmhnYnJZUDhGeTJJdklBcnppV2RxTTluaWhlWWYwMUdONlNJTWdudkp0OTR0WnU1WUdzbFE?oc=5",
+   "data": "2026-12-01T07:43:39.000Z",
+   "cat": "Mercado",
+   "empresa": "Netflix",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1842,30 +1866,6 @@
    "cat": "Corporativo",
    "empresa": "SpaceX",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1en2x34",
-   "titulo": "Red Dead Redemption 2 bate recorde de jogadores no Steam à espera de GTA 6 no PC",
-   "fonte": "IGN Portugal",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa2xyWWxtVTl6djlERW5vcEJnSDI5ZTdFOTNKSDlBYVNqMVNldmRMY3dZaV9ueXJLS3p5MXRJV0JsUi1GdVZyWllnMEZBTUY5SWF3M3lnOWtOd0oxSnF4VF8xQXJVQWZFV3RVWGZfd3NXUXA4aThycVgwWjZpSGkzQlE1enY0ME1CdlA5Vlk5enJqNGN0YU5OekVGTmxnTUw3aVdpdkF0aE44bGNKU2IwejhlakYxZ2hnM1RZM091V2JkSlU4?oc=5",
-   "data": "2026-11-30T11:09:44.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hdokdi",
-   "titulo": "Corte em incentivo fiscal pode encarecer leilões e pressionar tarifas",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOFkySURZTlpnNVJtNVl0bk1KWkpDYUhZVFlwa0dGdkdPNW45UXdodXY4VlU1c21vTHU1UVVpeUNrTl8tTG5XRkw3aFJsWEN2S3hHT2VFT3ZPVkVSY3hGNXZYY1RqQzE3LWY1SVphMXJWY1FXemUtNnphOGdDX1FuZTZoOTZ4Q3Z1MGEzeFZDRDNSYnMyUk5EZ1V5RjU0c2pJQjczLUN3NWk?oc=5",
-   "data": "2026-11-30T10:00:09.000Z",
-   "cat": "Regulação",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
