@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T07:30:27.852Z",
+ "atualizado": "2026-12-01T08:00:30.577Z",
  "agendaCal": "2026-12-01T04:00:30.371Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -83,6 +83,18 @@
    "cat": "Movimento",
    "empresa": "Anthropic",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1aj7los",
+   "titulo": "Tata Sons avançará com IPO, apesar da oposição de seu principal acionista",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc1RLbmMxdFdlMWx1OVRsYVBOcFIwMGs0ajJGZ20tSU5YeC1kZnlDVjJKSi04US1wbGFEcGhiNVR2Zm1QcWNPSnVoRzBJNnZqVjhseEhOVTEzbHEwa0g3dGN4T3FzbThxWTRXOWxtaGh2dG85SGxuNld1X2ExTWpCUFFuVWoycm12R2VIQm9NMFp1R1lMWjgxaURVZjZPZUE1VFZ3NzlVODdwZVA3UnI3aHZVdWU2eURYSzhOZjNtenZsVEVaaU15ejdZNXVMSFlyQ0Jj0gHTAUFVX3lxTE5zVEtuYzF0V2UxbHU5VGxhUE5wUjAwazRqMkZnbS1JTlh4LWRmeUNWMkpKLThRLXBsYURwaGI1VHZmbVBxY09KdWhHMEk2dmpWOGx4SE5VMTNscTBrSDd0Y3hPcXNtOHFZNFc5bG1oaHZ0bzlIbG42V3VfYTFNakJQUW5VajJybXZHZUhCb00wWnVHWUxaODFpRFVmNk9lQTVUVnc3OVU4N3BlUDdScjdodlV1ZTZ5RFhLOE5mM216dmxURVppTXl6N1k1dUxIWXJDQmM?oc=5",
+   "data": "2026-12-01T05:36:15.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1853,18 +1865,6 @@
    "cat": "Lançamento",
    "empresa": "Disney",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xqdlad",
-   "titulo": "Dólar despenca 7% na semana e fecha a R$ 5,51; Ibovespa tem queda de 0,13%",
-   "fonte": "brasilagro.com.br",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeHlDNnpFNjVRalVyUEo1b090eHBuSTQzTUtHMDBPTEZOS1BEb0dLRGhObHFJTThkd2pDQVpfaXpLbV9aUzVEajlvWEN2NlhTRlRYaDNrdG8yN3ItbWFpX2t5cjNyeHdkM19jSUM5alVPWl9mVEhvUzZLRXVRb3lyMjJITEFJX0wzNlhleVN6c19OejgtZnBsdnotUmxJWEhlU09IODM3X3M0cW85cVk3UGxB?oc=5",
-   "data": "2026-11-30T06:29:19.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
