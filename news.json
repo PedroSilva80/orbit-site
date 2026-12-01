@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T21:30:28.522Z",
+ "atualizado": "2026-12-01T22:00:32.793Z",
  "agendaCal": "2026-12-01T16:00:33.733Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -71,6 +71,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "11no5bj",
+   "titulo": "Localiza (RENT3) desaba 6,83% após alerta do Goldman sobre depreciação da frota",
+   "fonte": "Guia do Investidor",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWE9iZWNnQjNrNHBVSGtDLWxBMXFJNlBfVXlzdm9fbE9QRVhoOHh6MkZhUTA1eEdhSVcxelhSM19nTFRJU0JIZGNoYXpIbzRvdzlRZHhZMTN6R3Q1Y1plOUgtRUIxM3RoUGgwTzdsUXFlamNmTUN6Z1dlTVRSdGM4elhfbWlUSjBibXlmNlphQkZZSGU2em41WWR5eG5yWUViOWhaZzRoajlpeXJ2WmJmaFhSbHR1cUU?oc=5",
+   "data": "2026-12-01T21:55:38.000Z",
+   "cat": "Movimento",
+   "empresa": "Localiza",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "uioejp",
+   "titulo": "Ibovespa despenca 2,08% após fala de Trabuco frustrar mercado; dólar sobe a R$ 5,58 com pressão dos EUA",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUWxaeklBb0FaNVJFVldNd0pTQWNURzVzVGYzSDc4aW43a1UtOE9IbTRiNTFCRFVVTHplMWdERzUzN3VqNThIZ2N1TFpraVh2QUtoRnZkb3kxWXFzb29kaU1QVkdEbTM0X2N4TFJ2UVZLalU5bHBZRWs3Z1BYM3lWYUJXSF9hYUR3Z0prSzVFRnlqZjFzblFlMXVwY01mM1Q0akNPWXJGZmdMM2VNY3N0a3ZiX1RkbDZWYTdVd3pzbFRaenVybG1rTU5HUGRyZW5mNVA3bUF1SlA1VmJtNFF3?oc=5",
+   "data": "2026-12-01T21:41:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1rmbnff",
+   "titulo": "GTA VI está levando o capitalismo a sério",
+   "fonte": "Jacobin Brasil",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HMHBmRDNNb1NiTDAtZFZ0Z042ZTlycmk4QVozX2MxRENaWHhFNC1GQzJYMVNoMC1oc3VmbExzaFhVLWZoMGRHVkVOam9TU2ZYU3ZUemVRcWpaSFN5RkZNZU5zWEZseUMyaDlPa0pFcUNrckI0YVc2NThkRUNMdw?oc=5",
+   "data": "2026-12-01T21:32:50.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "9cdooo",
    "titulo": "Produção de petróleo da Petrobras cai 7% em outubro, diz ANP",
@@ -235,6 +271,18 @@
    "data": "2026-12-01T18:53:42.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "2frtu",
+   "titulo": "Netflix lança novo selo de produção cinematográfica; meta é de cinco filmes por ano",
+   "fonte": "Portal Exibidor -",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSHphcXlSMEc1c056NnA3cWhDcUVoby12dnptZnJRMkhEVGlISTIyR05ZUW0wa1o3eDZRVHMtd2hpb296d1lQVjMwdzR2RUFGSHliRDNya2NSaDlnYlVTaW51TlBhbjZmTW1ib2ZodHlVdUJpbjRjYklUQXlCWHZoZFZ4NkFJSS11dUw1UFJ3U3FnUXFKajY4QUFNaUJzei1JMXl3UGtkVFJYN0VFY1ZIckNLQU80WDZpNFdNM0VaaU1QelpWZG9xR2lBWUZEQQ?oc=5",
+   "data": "2026-12-01T18:43:44.000Z",
+   "cat": "Lançamento",
+   "empresa": "Netflix",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1826,54 +1874,6 @@
    "cat": "Movimento",
    "empresa": "Ibovespa",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "12r35xs",
-   "titulo": "Ibovespa sobe 1%, recupera 178 mil pontos e tem 2ª maior alta mensal do ano, de 6,2%",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ScTFoZTFneXg4WThQM2Q5Q1VoNVBOVkFLZFZQMkh6MlZQeFBxYWdQSjJrTnRlc3dzOHBjWXZPT0hiM29RWGJBdFoxY1p0YTFCVU5VdWNucXVnUE55aUtqX2oyQ053VW5WekdZ?oc=5",
-   "data": "2026-11-30T21:36:46.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1arhbrz",
-   "titulo": "A transição energética da Petrobras começa pelo petróleo",
-   "fonte": "brazileconomy.com.br",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVDAyQ043Q0hXa0F3YnhjMEJDem9MQXlqdUVOQTYydUctWHNCUDJFMWFGYUJfUEl0QmZycEtNWFNOVlI0d1pCSkhuVU5WQy1KYWE5MTBnVG9IRUE5TWxxY1R2aFpUS082aXJKZWtNejg0Rjc0bUM3di1yQVpRdE5SdzJlQy00a2dlZ1VmRk91dGlSZnJIUkJYNUQtd2xzR3RVZ1JtM3hhQ3JGX3ds?oc=5",
-   "data": "2026-11-30T21:23:44.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1s4aepk",
-   "titulo": "GTA VI no Xbox One: acesso pela nuvem e passos",
-   "fonte": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sUlJTQzljWUgtUVJTbFVzaW43VF9ncHVOVktEOFhVUGExV3V4ajMtWDBHbWdhQTJwcXJTby1ld0FPT1JJS2ZwdWNpSkRzOUNnMGdVb2djWVg2eUtfUkhsQk40RWZRd0N6aUtfNWZOaDRyZk5l?oc=5",
-   "data": "2026-11-30T21:20:13.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "rxt51m",
-   "titulo": "Resumo da noite: Petróleo cai, negociações de fusão entre Tesla e SpaceX avançam",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KNDh1bHVyTnBkUXdGRENHYmtwSEtzdkFaSzUzbXVfMVJDd1Jqb1JZOF9EbUF6VTRzeG9DN2sxMURaVC05RWpKa3pYM3ZzNmd6b3Jwa1VGdUpaYUVQcUlmYjRHRllMQQ?oc=5",
-   "data": "2026-11-30T21:06:08.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
