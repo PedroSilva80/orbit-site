@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T00:00:34.302Z",
+ "atualizado": "2026-12-01T00:30:33.727Z",
  "agendaCal": "2026-11-30T21:30:28.485Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -37,6 +37,14 @@
    "manchete": "Nvidia (NVDC34) divulga resultados nesta terça; o que está em jogo para as ações?"
   },
   {
+   "data": "2026-12-01",
+   "tipo": "Lançamento",
+   "empresa": "Netflix",
+   "origem": "www.observo.com.br",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYU1CaklpblNXX1FpUFNQdjVNSlQybkdRSkdiQlJEMEJ5cnRLZTZ0WEJVcktzTFlGaWdXT0g0UThoZjNxb2otWlRnMEJyUnp1bUJUNERYM2xRNlV0Mzg1Z21mdG05MEhldkJZdVJ2YkRoTV9OcXBqc0hvYVdFOG00RXg3NHJtLXJrb0QxRi1rd296LUVrNklLR2hiM2FVdHJY?oc=5",
+   "manchete": "Suspense político e militar, \"Trinity\" estreia nesta terça-feira na Netflix"
+  },
+  {
    "data": "2026-12-03",
    "tipo": "Lançamento",
    "empresa": "Netflix",
@@ -62,6 +70,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1423nqr",
+   "titulo": "Efeito Trabuco leva Ibovespa à maior alta mensal desde janeiro; ajuste fiscal será o próximo teste",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONXE2OEQ2UF9Cc2V6MXI4YUV6MXpZQ2RyY29nZGR4bXNVRU9aOUVyb3p6TnhCcUF0VTlLTndlRU1kYlNEN0RjeWtzR0dTWGVpaXJzZUUyZ1k0MGNBZTU4NEZfOWdTdTlnRmtyNUhqTHJBZDJzTF80aDhzaDR4Y0V1Wi0wdlJxVDJKQWUzLXpmQ2J5TjdkekRTOWFMYjl5aG5HbHB6U2RqdlRfaEZ1b0Vnd2NmVjJmaF9sSHM5ekU1eEFHMkJFZjJEQTdoU2hXLWpNWU9lN0pTWDFPd0k4TEE?oc=5",
+   "data": "2026-12-01T00:00:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1cqbfj5",
    "titulo": "Netflix lança hub de Animes com recomendações personalizadas, ranking global e muito mais",
@@ -1853,18 +1873,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "kx7ezx",
-   "titulo": "Como conseguir o melhor final em GTA 6",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMXVJRnlvVlE1VW9JbDk0TnhRWXdXOWVNVkRFOW0tcm91YTJZNGRnS2JPV3NjSWVnTXFNM1JFbmlMMGcwYTl5SFp3cE9LSEVxSVJCd0NSWkhSUTR6bHZ6ZkxsbzRpZXZ1Y3RDWUU0eTNUWnJjWGROTVppUXVhZmNhVkZ1eXMzSmFM0gGOAUFVX3lxTFBOWUNoUTcxempkOWJKZE52RTJBcjh3LU16X3ZVLTQxMHhaeXJYcFRFdXNnVk5GYzhxWkkyRmtYZW9NSXZGQkJ4NWhMZXl1OGRZNGN4bVNiWUNRTFQ2Rl8zaGh4YlE3U0hNSWRzQXhYanhXZTNlMF9lMkhYRU9ZVG1mNVFhZGhpV1Z3eG9NbVE?oc=5",
-   "data": "2026-11-29T18:15:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
