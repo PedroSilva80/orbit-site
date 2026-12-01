@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T16:30:26.331Z",
+ "atualizado": "2026-12-01T17:00:41.765Z",
  "agendaCal": "2026-12-01T16:00:33.733Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -71,6 +71,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "13f108y",
+   "titulo": "Galípolo diz que inflação ficou fora da meta de 3% em todos os 22 meses do mandato no BC",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVVpQTW94NDI4cE5KSE1POVV4alJETFM0RWZxMHZPWU9SdkpVNlBNUjdfQXdzVHdDano5Y2VPMFp1Y1lVNFBRQWZVZk5GdXZ1U1I0MkNMNUVGUXlhRk9ZWkZxX3Q4anREZjVaZnlrT3otY1k4UDdsS1hrZk9tM2dxaWJNSnVmWWp6WmwzcWdsQTlpLU41Q1ZiRkZhaEtGaWlpclQ3UGhnTDB0cmdkU1E?oc=5",
+   "data": "2026-12-01T16:44:25.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "10e8dfn",
+   "titulo": "GTA VI: álbum oficial do game registra crescimento de 374% na Deezer",
+   "fonte": "Terra",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPUFRJeklZVWtOQ3dESmhRUXpRWFc5dUJyVkFFQzVaYVZBSk1tQzVJeUh0YWFmSEpMT01VcU1kaEM1ZXNtVVdRMUFwTnZGeTQ2b2R4WDJXd2JLeWV2cjJvbWtUQ1VDeUJQNmtNRmJwbVJSOTZDYVZEbkhOeVVGeTVNQ1kzT2NSeTV4V29OZFozQzZCLVhjZmRPbVgySXpTWW9lMkY1RG9icWJlRzkwYWpDSFN6YVBxLWxvc1YwanRWRGdHR0pOd01oRGpZSnFFZWhVNzlzVkFPLUN2NkQyMlBNUUJKV0c1UFZWRlZYWDJzT21aeGs5dFNpcXNZbEEzcGNmQnc2RDJ4d1VQR1R0MmZz?oc=5",
+   "data": "2026-12-01T16:42:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "172daku",
    "titulo": "Disney lança aplicativo unificado com conteúdo do Hulu",
@@ -456,6 +480,18 @@
    "cat": "Risco grave",
    "empresa": "",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1wwl48c",
+   "titulo": "Problemas de captação de US$20 bi da OpenAI pioram após IPO estrondoso da Anthropic: relatório",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByTFVOQlZwcWZlOWhSb0pfQk03R1dGVWthRHpGOGRydWF6ZXhNcmt6bUNZYTd0QnJaN1JKSFZWTjgxa2RkdHA3eGhnTnZkRGJ0QWM1X3VzSFBfdGVhZHpjdjJ2cXUtUQ?oc=5",
+   "data": "2026-12-01T13:31:18.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 9,
    "marco": false,
    "avisado": false
   },
@@ -1837,42 +1873,6 @@
    "data": "2026-11-30T16:34:00.000Z",
    "cat": "Lançamento",
    "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xkils",
-   "titulo": "Fim do reinado do Office e do Docs? Amazon lança pacote de escritório com IA",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZE9LMTBtM00zQkJrWXZpVl84TVQ1ZjV0SVVQX09jRGhzOG5ERjNjNVlYRFlvMUNNY3FGanZqMUk3aGUxZkctNEswck5uYmh0TlVRejFRMXpfTXdCV29qN1lUZWFBX2JieDNTcEFaS2tocmdSekl6UWJfX0w2N0RRckhoYkhLRktfSkVmVnR6U0drUEhRSzVfYm16Nk82Wm51bG9pdmNR?oc=5",
-   "data": "2026-11-30T16:24:06.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "o8anub",
-   "titulo": "Ouro derrete mais de 34% desde recorde e derruba ETF na B3",
-   "fonte": "Investidor10",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaXFEMU43MFM1djAxNmNXbXdJSmFIVHNCb3g4ZVkzS29WNnRYYUd1dTFIUmp3ZXcwMl92NE0yeVIzN2JRbGNpU2dTUk5IUjI1cy1sY2dib3JTUnNfdFU2ZmV6bThsaVRXVVhBcmtNTUlyOEU4UHoycTBxRS1LZEVha09iRExtam1QSEVVb29SZkphampwN0c0eGEtN2U0eTBuV1pPWE5IWmNqd9IBqgFBVV95cUxQaXFEMU43MFM1djAxNmNXbXdJSmFIVHNCb3g4ZVkzS29WNnRYYUd1dTFIUmp3ZXcwMl92NE0yeVIzN2JRbGNpU2dTUk5IUjI1cy1sY2dib3JTUnNfdFU2ZmV6bThsaVRXVVhBcmtNTUlyOEU4UHoycTBxRS1LZEVha09iRExtam1QSEVVb29SZkphampwN0c0eGEtN2U0eTBuV1pPWE5IWmNqdw?oc=5",
-   "data": "2026-11-30T16:19:35.000Z",
-   "cat": "Movimento",
-   "empresa": "B3",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1p4w37m",
-   "titulo": "GTA 6: Rockstar explica por que os casinos estão fechados e deixa pistas sobre futuras atualizações",
-   "fonte": "Xbox Power",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaTFYR2dPVHZEbEtzb0hUZEFPYkVRTmJWNHNncnFGRGUxUnNIdFlIZHBHanpFdVQyNFFlbzViNU9aTkV3S1FYY3ZqVzlwekFyWHNrUnAxR0hiQ2ZnMk1CVTlZYzNoQ1BiS0FnUDdSUGlkTm1SWHZiZWFaaDg5NFBURTVjS0hKcGl6THE3bmh5M2gycVYwbHNCQWhlSHY1T0NlZTZfNHhDTWZFNnJmM1psdEZFb045NVFoT0ZINUxMSlVGanh4VVhRdW5wTHU2LVpoSkkydnZR?oc=5",
-   "data": "2026-11-30T16:18:58.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
    "score": 6,
    "marco": false,
    "avisado": false
