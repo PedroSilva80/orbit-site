@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T08:00:30.577Z",
+ "atualizado": "2026-12-01T09:00:35.647Z",
  "agendaCal": "2026-12-01T04:00:30.371Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -62,6 +62,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1edy5fd",
+   "titulo": "Ações de IA perdem força no mercado global e petróleo sobe na primeira sessão do mês",
+   "fonte": "Bloomberg Línea Brasil",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLXM5VE1BNWJyWWY0c3V1MzJ4VTVOekVqUUtJVkxmekUtZzFHdkhIemNtQWFpZ2hNS202RFVxR25VUVdITE5QVTJCSkxSRHdKeVJQaFFMVjVsRGplbTdYS2NyTHk4dHZWbDRBLVVVYnR1amtTWEd6Vkx2YUwxNDduVk95V29HZGM0bHg4WmIzZVdSOGdfaHR1dEVBQmUteW5SdVdjaklzS19PUUtDWXdpaXlSSy1PYVhPeEtJWkd6OEVCRHR6V0dj0gHbAUFVX3lxTFBGc0txck9EeEZPUUpxUllqUTkwZXAxcW03VHlLRzJqelQ3R3ZmS1ZGcWozY2RuUmJRY3V4MEFIZmNUeDhBOFo2bzhDU0pQaVZvekU4Q0hGVkRNbm5fWlRQYWRDaWhPbVFxQXhSU3dwMmNqWS1rOVpEaTFyMDBGS2ZWeHIwUkx6YWNmV2wtamVWeHBMUE9EWVZacGp1ajFfNEQ2UjAwQWszdjlia3UyR1FQa1JDX2NwNE81Y3dnTmFkQVBHUmVkeENPWGVfZEJVYmwtZFd0ZFhfNENzbw?oc=5",
+   "data": "2026-12-01T08:21:45.000Z",
+   "cat": "Mercado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "8dfg13",
    "titulo": "Reuters: Verizon discutia uma possível compra da Fidium por cerca de US$ 6 bi, incluindo dívida",
@@ -1853,18 +1865,6 @@
    "cat": "Lançamento",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3p761r",
-   "titulo": "Disney+ enfrenta problemas técnicos e de login em seu lançamento",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc25NYWRHM3NZMkhSQzgwWm1SUGdWQkZ2SUtKRXZKLXB6TkJCREFpMmVQTngxVFc5OEo5TmZhQzJFTEZBbDVHR1NyQ3BLU3IwNC1QRXQtN3dKMG0ya2lzRmJCWUprZkVQeGZoSGh0cm5SZWpRdFdMQ0J6bTdBSkRyVzNTQ2ZiLUVma0x5Sjh2UzRGTjBFSU1iN1cxWWcxSUnSAaQBQVVfeXFMUFVkLUtLZ0wzTHZST0ZjVXVwUlhBUUtMdmVEWjFnRmlsem5iUnZmVmxmd185MnFrZ0dNV1pkbVBJNXVMd3llUnFjZ0dLVmMzS1JnRm95aHNRcmRuWm4yVndGZ2hXSWt6Y0VDajhzX2Rkbi1yNnU3SWwyRzg0YTh1RXRZSGY2bW9jakVTSGN0eml0SXgzX1N1dVdoMGlTMS1hYjM4MDk?oc=5",
-   "data": "2026-11-30T06:30:55.000Z",
-   "cat": "Lançamento",
-   "empresa": "Disney",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
