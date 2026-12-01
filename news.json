@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-01T09:30:27.136Z",
- "agendaCal": "2026-12-01T04:00:30.371Z",
+ "atualizado": "2026-12-01T10:00:33.587Z",
+ "agendaCal": "2026-12-01T10:00:33.587Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -17,7 +17,8 @@
   "dig|2026-11-27": 1795773634083,
   "dig|2026-11-28": 1795860032584,
   "dig|2026-11-29": 1795946430659,
-  "dig|2026-11-30": 1796032831076
+  "dig|2026-11-30": 1796032831076,
+  "dig|2026-12-01": 1796119233587
  },
  "agenda": [
   {
@@ -239,6 +240,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "15nnh7l",
+   "titulo": "Trilha sonora de GTA VI se torna a primeira de um videogame a alcançar o topo da Billboard 200",
+   "fonte": "Conexão POP",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa1hrb0RwdHBZRTR2VnlGMzhmSjRJNEZENWZzdWJwNkx6VERJWkhOUm5LNVZHTmR2YkgyVXd3aThvR0NrQThwaEpaazBYSi02bzlXNnIxb3F5SmF3dlQtb2VwWS05dnBybW5sX05maEVuRDA4QTFha0I0ZVk0ZWdsaXVud29tNDVuRGlSS0JEUG9vblRrMWUtS2JYbHh2dnFIbVB2MTg3VkVRdkFfa2ZfUENLMEdsdGdUOGpJY1l3?oc=5",
+   "data": "2026-12-01T01:12:11.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -610,6 +623,18 @@
    "data": "2026-11-30T20:04:03.000Z",
    "cat": "Lançamento",
    "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "10dn59c",
+   "titulo": "Bradesco Seguros lança novos episódios do Universeg Insights para capacitar corretores",
+   "fonte": "CQCS",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdTd4NGxzTnp5RlRPb1U4N3RHcnNUODNfNlVyN2Q0eUpRdEUxZ3Bpd3NuZ2YwTDQ2d1Vnamx1VUZRTERVVXpuTGJFRktoYnNhZVVaVVVWWW9xTEJOSWJ0RUs3TFVuakE3d1lIeVJ5ZjZSUVJTRml2eDZEeVB6d0E3MjVHTkRtU3V6WklURzI0R3BpcDVWQWdWUjctZEZOcnpWUnZnbkxiMVdiUmNic3NsckRZTkFidw?oc=5",
+   "data": "2026-11-30T19:57:54.000Z",
+   "cat": "Lançamento",
+   "empresa": "Bradesco",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1841,30 +1866,6 @@
    "cat": "IPO",
    "empresa": "",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1g0unt5",
-   "titulo": "CLSA eleva recomendação da Tesla Inc com perspectiva de fusão com SpaceX e preço-alvo de US$ 520",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUnRUOHdKZkNGMjRBbnZpcHVzX1pNM0M4ZHF1X1o5d3ZheXdHVHlxb2w5ckwzZHVPNEZvbzBuckxZczdVZWpvN2VTdV94T0I2UGxCZHR6TVdnSmhCN2gwdTdrOEg0NVZnUVRueUJGeE1kSnBfUElEdmRGaldKRmgwTW5KYVlQMkhkWWoweDlYUEhuejF2TTh2MFZpVFZpU0hTdXl5b0oxS1laNG9jUFNkanpkVlZ2M0cycmpfMFlOcTZkYnFrZEUyejZVbFJCV2tUS2VHRW4zVkNrWGxLb3l2U1JCMDh1cTho?oc=5",
-   "data": "2026-11-30T08:28:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "cjvyl9",
-   "titulo": "GTA 6: Guias, dicas, lista de códigos e tudo o que você precisa saber sobre o game da Rockstar",
-   "fonte": "IGN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRXFjeVBGV3dDcmJCNUNKaTg5RV9FUVpLSklKV1I5MUpPVlBqVWJxTE9PZUtUbGxZTzVnQTg4cjRKVHozVjZEd3FxdjkxYmI2YjFBVFJZb0ZGWEozNjJfMUdyRjNBVVBDckhkUTkzUlFFY21VcE1OOTF0SGREcVFoYzlDNm1VY0dkc3AxcWlMcEdLR0s2dTR3WXAtYTZWU0s4SnRuMGliN2FNNDlSQ0Iydy1NY20wSHBHREJOTVdnU1pLd0Y0NktLN25vMFlaWGZiREpB?oc=5",
-   "data": "2026-11-30T08:12:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
