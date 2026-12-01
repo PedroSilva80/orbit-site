@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T12:00:32.022Z",
+ "atualizado": "2026-12-01T12:30:36.180Z",
  "agendaCal": "2026-12-01T10:00:33.587Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -38,6 +38,14 @@
    "manchete": "Suspense político e militar, \"Trinity\" estreia nesta terça-feira na Netflix"
   },
   {
+   "data": "2026-12-01",
+   "tipo": "Lançamento",
+   "empresa": "Ibovespa",
+   "origem": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSmdPRVBpYi1GNW5DQ0wtcF9BLXRJOXdVdWxUYzJzNHJxMnFzalF4OVhOblhXMkZ1dmVvZ0JGWDRJT3hnX2U1cDNwUkFmYlREQ1UzTmRPNUQ0eDllbk8waTgwSFNDV0RReGdXRHBDdlZGYzZ2NkdKOC15WG1idHUybzhFZVh1R2JNRzdJeTU2OU5CY0lhOXU1N2x4SEZGSzZHT29UNGp2Y2g2UG41RHBhczkwOERXSFFmMGFnSWtHTG9UMWVI?oc=5",
+   "manchete": "Ibovespa e dólar hoje: estreia de Trabuco, Caged fraco e Nvidia no radar"
+  },
+  {
    "data": "2026-12-03",
    "tipo": "Lançamento",
    "empresa": "Netflix",
@@ -63,6 +71,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "137dc9x",
+   "titulo": "SpaceX e Tesla estão próximas de acordo de fusão",
+   "fonte": "Propmark",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT3JsZEJMdEQwMUFleHh1b2g1Y2ZyME93ZWhvQ2gyZGViNGx1eHcwWnFldEVYdW9SY0RYOWtyV3gtbndIRGRMUjEtYXhuLVVWdDd4QlJFTjlpMGNYVGlQR1M5QnhOMWNPUjNLRkRITUhqeEhaaWVjNWFaZ19fajNxMTNidFQ3UHpo?oc=5",
+   "data": "2026-12-01T12:11:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "SpaceX",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1rswh9z",
+   "titulo": "Nvidia, AMD e Broadcom sobem no pré-mercado; Rubrik despenca 20%",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTmsxRW1WTUdHU1EzUWJkOGozUUxDVXlhN3FkbnFzanZmWGV5UzdySUNYY0xiUG1NLWJnLTI1MVdnS184b0RQTTFhMUNINEVFVUpmcHRwQnR6YWtoaTl4VXl3bVRFUkl4MnVJMzdzQ2F1X1ZjczJOSGQzMzN0TjVHUFpHWWdHR29tSlRIcm12UVJZUVRhQ2d4alJ1Mmp0ZVE0eDZJNWp2QjZPMTc2dzZZdUdKZXY3bUU?oc=5",
+   "data": "2026-12-01T12:07:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Nvidia",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "12199rd",
+   "titulo": "Vendas da Tesla em novembro disparam na França e avançam na Europa",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdi1KQndIT0tWZElMRnNkUUFfQmV6U0tQckhOZ2JnTXZjUEU2WWRVSWtMYVdGTUJNZjl6NzU5TzlUTXhucWxOMnF4N1pFaHBjcWczNl9fNjVXNjgyLWdIamZpUGVHYlR5bjc4a3ItLWMxakxsNGhQNzBuWWZqZ0RfVUk1d3AwajdOSnNXU09MTXVpQld6SVZQU1AxUUpyYmxIN2VzQkRHSEQxMGNYbDhmWVBBTF91Mmh4dGdQQjFqYw?oc=5",
+   "data": "2026-12-01T12:05:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Tesla",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1c2v0rc",
    "titulo": "Cerebras dispara 22% após acordo de inferência de IA com a Nvidia",
@@ -1828,42 +1872,6 @@
    "data": "2026-11-30T11:44:56.000Z",
    "cat": "Lançamento",
    "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xuq89m",
-   "titulo": "GTA VI: a violência do jogo pode afetar os adolescentes?",
-   "fonte": "Gazeta do Povo",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaFBFaUk0bkJRN2JfRXNQdjVRLUlGTV9reTIwRGFkaHowVmdVRFQ1NGNvdFM0d01CbEFjanRBcFJRaVRpN004cml1ZTJoWDNqbXVEOW0zWXVJVkdPMkxjclZ4Z0NLSmRTdkpDUlFfREctckItV21JaEEtSlJRWUU4WnFiTkpscldiWGJYS2U5QXVyQVk3YWV3SG5B?oc=5",
-   "data": "2026-11-30T11:44:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "107c0k3",
-   "titulo": "SpaceX e Tesla negociam fusão histórica por meio de ações, diz jornal",
-   "fonte": "UOL",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUTVlUzBIV1RLWE1IYnBoWThqeHhCRkpOX3piamZRbkRrS19QLW1XSWk3a1RwOFFyZC1ZWUtOZ0cwSWQ5ZHVvTm5DNEVnYzZzaGZyRVNSMlpHcjBuRmZFZnZQYnZWZUluczZZcVMteU5kSTBTVmZkcmlJV01leHlRc0RDMTBkMG1sOXdpZlNkemhPelZLSTJPeTdsbFpqRkNMSUNxQU9YN3BKNkcycmdqVUpOQjVJVGZCdzMxbGxEVXJsbVdlYzdF?oc=5",
-   "data": "2026-11-30T11:43:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "SpaceX",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "19r8hdi",
-   "titulo": "Mod de GTA 6 na PS5 deixa jogar com o presidente da Rockstar, Sam Houser",
-   "fonte": "Eurogamer.pt",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa2VJTGtpR0F1Z1lkb0F3Q3M4eTJMVmNZMm5UZmdXRVhGcHc4ZUxIeFNTZTM5OUxhR0Fici1RMHFGal84QTBKdTRvWVUwMGMzNlVPVm5qb24xMlFTNmRPSk1aUlo4dUpDZmhjeXY4UEd2aEhTTlJBQjh6NTR0WGk1ZkJHbEhnWW9zWTFKR1pMLWlYY0xyaUg3UEZhSXQ?oc=5",
-   "data": "2026-11-30T11:42:20.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
    "score": 6,
    "marco": false,
    "avisado": false
