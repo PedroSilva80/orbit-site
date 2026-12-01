@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T17:30:29.929Z",
+ "atualizado": "2026-12-01T18:00:33.134Z",
  "agendaCal": "2026-12-01T16:00:33.733Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -72,6 +72,90 @@
  ],
  "itens": [
   {
+   "id": "7cvw5q",
+   "titulo": "GTA VI: suspeito de crimes nos EUA teria usado nome de protagonista",
+   "fonte": "Combo Infinito",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYjdzdGhMRmNuUlZxOHFkanRySHZzTEEyMlBZUE0tRzRNck9mMU1La1k1dFhzM0dqcUhXWTYxeDZDM29vRzUtaGtvajNRbDRpNjdKMldWUFFOWEN6ZWtGbFZUUlVqQUd4MG9wbFBqVVg5LXRFbnFkeVROLUoyU3UzWmdYMEh1cExSR3g0?oc=5",
+   "data": "2026-12-01T17:57:50.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "11v9n93",
+   "titulo": "Helton Simões Gomes: Amazon lança IA de código aberto e entra em tecnologia alvo da Casa Branca",
+   "fonte": "UOL",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQkM2Z2d3TEJJRWxxMURoYUxZZXE3elBQS25UaDFIY3M0V1ZydlVFSjI2cTYzN3NHa0VIVjdkSVFZSXdfbzdMbHUyT1BpOTNkS01DUUwwTml6ckZfNjRlWnB1dlhVTFJNVGRfeFdRMzZBbmVKWUMtTEk2OE5PdldOTDhOQm9Xek5iQmFwQXpQenVXUnJIUi05LVlGQjFvSGNMR0wzWnVNRGZwbjJwV2tDXzJ0ZHdoUnU3blBNUjNEZGZDRlZaTEVNbXZvSWRoeENvMHBqYTVLVFBCd1RKeXc?oc=5",
+   "data": "2026-12-01T17:45:17.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1hlry8i",
+   "titulo": "Anthropic supera a queda pós-IPO e ultrapassa o preço de abertura na estreia",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KNmx3LTRaYVBZNnAxUWswRWUxY2kwSWNnY1gyXzRhUzhNMmpuSkNRdml6S0NiMjB1SkxWOTF5SFEtRUt5S2RzanUzV2p5VDdUcnZ5c2JRRlNLYTBHYl9qSW04MFJZMlRWb2tEaWU4VnhCNl9HZUFr?oc=5",
+   "data": "2026-12-01T17:43:56.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 9,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "okoy7b",
+   "titulo": "Apple lança retrospectiva musical antes do Spotify Wrapped 2026",
+   "fonte": "Fast Company Brasil",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS21aTmc2cVZPa0oxZnFCc0pYcUVOazJKUFppOU45TmVNTE1ISFp6aXAtWGFWT1lkLTJ3M08zZlk3SWNkZUFuTEhmRHo2SUNUS1k5c3lkcUVZRHpsa0tmS2RCcUlMVUN5NXMzTWQxZlcxLWc2eWZjOS10VnJKcm5MYm1oLTlSY21FX3d0WndtZl96SFow?oc=5",
+   "data": "2026-12-01T17:41:07.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "lv5amf",
+   "titulo": "Juros a 13,75% e inflação acima da meta: o que esperar da economia?",
+   "fonte": "Canal MyNews",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVXQ4UjBYYVJaTDFrdTNFWjVOMTRmLVQ3WXdRLUtLQl9rcUFwN1lseVZPbVctWmQzYl9VQUZIeGg3N1Q3eFU4M1NWa1QzdzQxaWlvYUtqOUVReHZ5YkJLTXFjX0stXzlLdnRpUkpHUHpvUl9kQlZQQ3gwTlhmbVJRNGZhbWhKVGZGd2lnS0JIbHJDZWZQLXhBU1NrX0sxeHhWUjZXNzNQN0NKUQ?oc=5",
+   "data": "2026-12-01T17:41:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "13ciyp2",
+   "titulo": "GTA VI pode reduzir consideravelmente a autonomia do DualSense –...",
+   "fonte": "Combo Infinito",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYVFVRWZ4XzdlSk84UVBTWUxIV1d1eHlMdFdCenJpRDNldEttMGFBaS1leXpEUk12UHUwekpmUXNtVUd6VWJiNHdRZlltWExveVIxRTFkYnJDQUlTS2hvNWdudnBZVExJS1BUaDNmTHFwVm1oNm9pQ241YUI3TURLX1FiZGxNMHM?oc=5",
+   "data": "2026-12-01T17:38:47.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "c56ee2",
+   "titulo": "Visa conclui aquisição da BioCatch por US$ 2,4 bilhões",
+   "fonte": "Mobile Time",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT09VX19ReENfSU5GQXFlcHZLWDZEWVl5MVJETFRfTlpoc2ViUVJySnY0WndBOTkxbF90bm5zY05ldmZUeVg2ekF0U1ZON1ExSlhuVjRhRmtNMjBTdUVKQmp1eFZoLXl6ODZVbFNCWFVSa0YzZGRBQXVQSzRzakpxbA?oc=5",
+   "data": "2026-12-01T17:32:52.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "10xzndr",
    "titulo": "GTA VI: LANÇAMENTO DO GAME GERA OPORTUNIDADES PARA IMPULSIONAR MÚSICAS NO STREAMING",
    "fonte": "O Gonçalense",
@@ -80,6 +164,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "34jwg5",
+   "titulo": "Um bilhão de dólares em meio a um declínio estrutural: como GTA VI define o poder de marca em uma indústria em crise",
+   "fonte": "Promoview",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kRXF0RmQ1aGI3dkc5LWx4cDFUTGVjTmxRWXR5bnBLbHViZ1FZSGh1RDlRWTJIenlNbVRUZDc4aE9RbTNSUXFRWG1CVXE2a0ZMdFNDUUJLeVZDX2EtRXlvWFM2d2h4dGYzTVR6X3BaQjVCcnVlazh1S3BB?oc=5",
+   "data": "2026-12-01T17:19:20.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -260,6 +356,18 @@
    "cat": "Movimento",
    "empresa": "Magazine Luiza",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ixg722",
+   "titulo": "A metáfora da ‘formiga’ e o IPO da Anthropic",
+   "fonte": "OneBullEx",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzhncFVQWC1STmg0UHU4MldkazEwbmpYTjBtNW94UmtKcGtYSmRxTzRNUUR3YlRXcTZXOGhOb0FCYk5ZNHJwNHZwaXBYVWJNc012Wm1KYWo0VkxENzRvNzRrUzVnaVZLeVJwdjNNRnBCWlo4Q0ttd2U1ZmRwb3dJeGdNMjVSaG5vMmJfMWZadFhRdnZtV2c?oc=5",
+   "data": "2026-12-01T15:34:22.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 9,
    "marco": false,
    "avisado": false
   },
@@ -491,6 +599,18 @@
    "cat": "Resultado",
    "empresa": "Vale",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ehfcyc",
+   "titulo": "Truist reitera compra da Amentum após contrato de US$ 5,2 bilhões",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTGVBZThvejN4U3dwelpoQXNkT1VWVGUySmEwS1FSRFphRzVaMjhVdS1seHFVeGxnQWdtYnM0dFlCM24yNU1yc1BoWHIzaE5fa0d1VmI1WnBGWnlsYUZKSTRHSUJBVzZ2aVFpUHJBdGJ3TDhJb2dmTFprZ2g0Ymw1UmdmWkNRUU1aWVRGeWJOc3cwSE55SnhwV3gzWEVUQXF4YzNVSUJlZXNFRkhkVGNtZnhLWEVHN1ZPUHZyUTFLbw?oc=5",
+   "data": "2026-12-01T14:22:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1662,6 +1782,18 @@
    "avisado": false
   },
   {
+   "id": "1peiemy",
+   "titulo": "Por que as ações da Anthropic disparam 9% hoje?",
+   "fonte": "Invezz",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVFltM05MemFaOXpkRGpXTUJjZ0JKY2JYQy0yMXBWUmpqdVJwc2xBb19keDZaOXBieFlvSHkxcUtnTlZ3UHlBNklCX25VMXE0SmViLWRSUFB0QXhXSTZ4aVAwVVA5MnNLRVhuZDFDYnZaVGIxcHQ0SVU3TkZxQl8ya0dwOXNkR1BGdlJWWk8tVWxlcDQwLWprMFdoTQ?oc=5",
+   "data": "2026-11-30T18:28:58.000Z",
+   "cat": "Movimento",
+   "empresa": "Anthropic",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "12u5lrq",
    "titulo": "Netflix liga o modo “otaku” e lança hub que mira diretamente o trono da Crunchyroll",
    "fonte": "radiogeekbr.com.br",
@@ -1742,138 +1874,6 @@
    "cat": "Corporativo",
    "empresa": "Petrobras",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "btr30l",
-   "titulo": "Refinaria de petróleo na Nigéria arrecada US$ 2 bilhões na bolsa e planeja dobrar capacidade para se tornar a maior do mundo",
-   "fonte": "CPG Click Petróleo e Gás",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaVJBNEtjWWFMNUNENlh3TDJKc3J2RnBiQm8xeUZwVFNtOGwxRE5Kd2xHNkF3ank4SFZKTTVSWkZlakVvRmZweEJNeUxGZVZKY2w5bEt3Qi1Gd3UzQTNBUXZ0VVNVb0p5MmdvTExzQVQwOXQ0alNLVV94Rml1T0F6M3hrMlJQVHdVX042cGNmazVsVldUM2Z0TlQ2dnRuQWMtOWkycGd0cXBLOE4tUW9uZ0kyMHBjbnFPcDNSX0MtZ29DVDJJYk5EdW5hc3ZlajNFTHZ3RlpQaDhUSzhpN2RmR1ZHSmstWkNKN3BNZ2ZGVTlnT3FMcWc?oc=5",
-   "data": "2026-11-30T17:54:00.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "t5xajl",
-   "titulo": "Patch GTA VI: veja o que muda com atualização",
-   "fonte": "Administradores",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZlVubXY2UlVkTmVOb1dZeGtKWmdZSkxONDg4dTg5RkcxaVd5cHpLcjFicHJxUUtmY21GaWFkeHRDZ3IzTkJDcUZiWGdndm8zZ3NQN2thWkwtQ1ZwQVdGUG0xMDB2elJScU5xeGRUWnV3eVVPOV9jQm9HTFZDWEczdGlIMHk2LUI2ZnUyeXhJOHVCZw?oc=5",
-   "data": "2026-11-30T17:48:11.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1h8sl3d",
-   "titulo": "GTA 6 recebe grande atualização e Rockstar corrige bugs de missões, clima e FPS no Xbox",
-   "fonte": "Proddigital POP",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTGVfbjNuVUJGak1Ca2RZXzduWG5XWmtERUFNSFhIeU5GQl9xRFJZWXFrZGxjMlMzbllWay11czNsd3l3SkhJRjVGdmRCdWdUNzktZV9qVC16bE05Y3N0Z3Y0bWNSQWlLMEpkYkVjTmxTVXdZZnd2dW9KaHRud0FBRXNxNVlIaXNjbUJEd2E4QnpDVk5SUzVMQmVkRl9LNV9FZDZ5UlRRS1p5ZldNU0t3WEtGQ25qUFNOa2RuZTVOWWFGWHh1a2FXZFpSU21fcXZrX29seXEzdGlnQ01M?oc=5",
-   "data": "2026-11-30T17:45:18.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3fxnja",
-   "titulo": "Trilha sonora de GTA 6 bate recorde e chega ao topo da Billboard",
-   "fonte": "TechTudo",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObDZjYjBBQm1pb28xR0ZLZkFiWmxWbWZIQVBWQzZ2MmdmNG1Jb014eHo2TDBGeXFuX3lEQnoyOGpxV2ptSWQ3Vm9CUG5BbzlKLV9pbFcxb3prSU45alZCT3I5MUVuck10NEt4eng4N0tCRk1sMVpQajg4MGhsSXBJcVQzalhrNExESnNKQ0otejR0dHcxYjNBaF9iZzhaa2tlY1Z6MjlVY2VxaE5pY2ctemtpWGFuUThEOHp6NzFETFU1TDNfVngxSVpCZlp2MDDSAc8BQVVfeXFMTmw2Y2IwQUJtaW9vMUdGS2ZBYlpsVm1mSEFQVkM2djJnZjRtSW9NeHh6NkwwRnlxbl95REJ6MjhqcVdqbUlkN1ZvQlBuQW85Si1faWxXMW96a0lOOWpWQk9yOTFFbnJNdDRLeHp4ODdLQkZNbDFaUGo4ODBobElwSXFUM2pYazRMREpzSkNKLXo0dHR3MWIzQWhfYmc4WmtrZWNWejI5VWNlcWhOaWNnLXpraVhhblE4RDh6ejcxRExVNUwzX1Z4MUlaQmZadjAw?oc=5",
-   "data": "2026-11-30T17:44:57.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "sm7lfh",
-   "titulo": "GTA 6: Rockstar prepara estratégia para entregar novos conteúdos mais rápido",
-   "fonte": "Combo Infinito",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdlNBaWEwOTFvZjBNQ1dWUUdBdXZTcFY5c3NlRUpCUDJfbl9BV3Nta1NkTDczZjZPVkk2WkVGWnVSdmluZkVVVnlMcjlZU01wMF9xcmZXdThkX1dLMzA3Y2Vvc1hJLVVkZWNzQ0l0R3VnTkFubVdSNUxWSDFZem43SkxMaE1nSVdXaHBTeGVWVWs3VFZIVlE?oc=5",
-   "data": "2026-11-30T17:44:20.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1vm4d5n",
-   "titulo": "Amazon lança pacote de IA para competir com Word, Excel e PowerPoint",
-   "fonte": "Fast Company Brasil",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOExkbXdVSUJaRnpUSFV2Tnp3OUxVdVVLYjZIRTM1LU9LWHgybzFqV0JYU0lUanZZNmZlbkxHSUxId2ZfVHRqeHBJSXVZV0pNTEgwYjJNdjJoUmtVaHN3NGVWV3A4MFdtRHNFVGlRYTJ1QUZFQmdObndxekhfVUFrd204aUxwT3ZOVFFtZkZHbDE?oc=5",
-   "data": "2026-11-30T17:36:47.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1d2wswq",
-   "titulo": "SpaceX e Tesla discutem fusão que pode ser a maior operação corporativa da história",
-   "fonte": "www.radio96fmns.com.br",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZmtJaU1sQl80NDZOSjdDZU5Ickx6dnZldkhpT2JhckptQm1HQjdseUVCbnh6YVZzMW12NGdUcm50Zmc5bFZJT3Nvc3J1UTE2Q1lZSll3NHhwZkllUUhRT0tmWkIxZ3BRZXVha0I3czQtcHVIYjFoNGVFd3JZRU5SOUh6cjYybVRIcE1RR1FJcWU5UThDU2VadUQtVjZJQ2JKVE9KVV9qUjlOZUZjWnhsSEs2MlpQZ2pqcC1vLTZ4aFVhLVoxUHc?oc=5",
-   "data": "2026-11-30T17:34:35.000Z",
-   "cat": "Corporativo",
-   "empresa": "SpaceX",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1dejv7l",
-   "titulo": "Ausência de GTA VI no PC coincide com recorde de Red Dead Redemption 2",
-   "fonte": "Combo Infinito",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXY2b1pDcVdoRmpBVGJmLTNxNl9sRkdzUXpLRmpBcHdKYnZzeDFZWE5DQkVOdmdoelVCa1AtZkRLRWN5N2duQWtjeDFWekN3RVRnRmh3aVdMcTlvalRDZnAzTHdEWl9PRFpRU2ZyWWFSZm9vQXE5SHVub1pyallBdk14eHZBbDdKT1JOR2NnVFFLOG8?oc=5",
-   "data": "2026-11-30T17:32:17.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1yvy4lc",
-   "titulo": "Cyber ​​Monday: GTA VI e gadgets devem impulsionar vendas para US$ 15 bi",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcFgxcWZXd3BncDBfS2k4NW4xUmVycHlWNDh5QmQzLVBsZjRTeFh3dDRENkdrTmlfMXhLcU1EdEdHSV8xVkotRmdqWU1RVVhMNHFXbXhTVnhfNnpfalRndGlhOVZ2UDRkNEhmdWxkenNCMmgwMWJJVl9NVzE5N3djY1ZMMlF0bXJXaGJfQTBFRk5kMWxUTEY5SWhReWkzQkVGN0NXV3l3b0ROU0RyRGxTVWREZWR2eVlFMGRjRXl6ZUd0Zw?oc=5",
-   "data": "2026-11-30T17:28:39.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13qdlpc",
-   "titulo": "Apple comemora 20 anos da linha (RED) com lançamento de novos produtos",
-   "fonte": "Mundo Conectado",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb3NVWDk5a19fQ2o0RXVVSHlNOHhubXAzM0UxTTgxM1dKM3ZEaEFjQlRBanZqTjltRlVpckFNbHV0UDRLeUVXOC1YRGI2NHhhN1E1TWlVSWZvWWtJTnd5MHYtMHBJS1BCUVNrQ0Q2R1dlQXR4Z19CNEo2MzdEV0xhV19tb3lsbU5qcjlHTHQwU0ZkTjB4ZmU3aHNQRkFESVNGWW8wUTJoZXJUYW9ma3hQeDVCMWxYMVhEeF9hRTBzYmN5QQ?oc=5",
-   "data": "2026-11-30T17:28:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1cabj3d",
-   "titulo": "GTA VI: Max Verstappen está quase a acabar… mas não percebe a história",
-   "fonte": "Record",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTFJmbzlYcW91QlNXcDdzVXJWSjBYZzdSSkRmOUxOcTdMZHJVZHZEcnV4LW1oczNwVGdWR3VfUkFUQWpNQmFXV2EzcUhHcFBIMUg4aUhwdG50UXdOdy1OelVrTnk0dTZzSUp4SEk0RVQ3ZllWeHBtNEZ3RXI4TEp4dEx0SEdzT3VPb3A1bDFrM0hXWlN5OTItQ1p0T0NTUzVFWGNyQ2tWTFphZW1GZ1U3MHVfY1FNNExDTE4zOVBRWElza3g5ZXJJ0gHCAUFVX3lxTE9XbHBCYm5YOGdTOVlXNVE3WjBGNlJIZDYxSmZfR3M5MEMzaU5YYWJJRlJEYmR6eHVsOWVOUnRiTm02LXJPZHJId2djZVZsWndLZVk2Y0o4bHV4QXQ3azBUWGRzaWFBMndhS0ZxNkhqdGU4a0djTVpmNnJrVVREeTRUaDUyc1pSYXZDQ2ZONGg5OVpOVEpfNzdvZVNnV1Zta1pGQ09WUE9XSE9BRGY4ZjRGVUpPU2lNVEFVeG44WWxTYUNn?oc=5",
-   "data": "2026-11-30T17:25:13.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
