@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T06:30:32.173Z",
+ "atualizado": "2026-12-01T07:00:33.166Z",
  "agendaCal": "2026-12-01T04:00:30.371Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -63,6 +63,18 @@
  ],
  "itens": [
   {
+   "id": "156b3dh",
+   "titulo": "Previsão do Preço das Ações da Anthropic: ANT dispara mais de 15% no intraday, pode romper o recorde de US$ 115 até 2027?",
+   "fonte": "TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMUhGOS10cE1RTjR6a1ppQm92S1JSNjh1b0c3VDJtZEdHQXkwS1VpLXh1TWFrb093blhqOTJVWDM3aG4za3BxQmMwQ2xUbzBjUVRXanhYQzRHYXZCdzZsNTNrWkF5WllJRjYxZ09jOEJ3V0hiam9hTGd2cndyOXVmeGh0dVo3ZjNUb2dnR3AyZGxoSVdmQ1k1SVdlTUpTdk5BWFpnZkd2NmtzQkpGSVRxNGRkZWdDV1BYUEc0S1cxS01kTHZCMU93dA?oc=5",
+   "data": "2026-12-01T06:26:29.000Z",
+   "cat": "Movimento",
+   "empresa": "Anthropic",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "xorgw3",
    "titulo": "'GTA VI' se rendeu à militância? Entenda como jogo se adaptou sem perder DNA caótico e transgressor",
    "fonte": "G1",
@@ -71,6 +83,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "oc8xro",
+   "titulo": "GTA VI: quem são os brasileiros da Rockstar formados em universidades gaúchas",
+   "fonte": "GZH",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcGxZT2laN1pjcGp4Z0ZHNDVOcWhTbEFodTgzOGhyeDhSNkNGcEFKVFdHdllOY08zNG9aT2pTNHhSbk5KclQ3RDdZNk4taHFnMlBkSkE0WnFKeGx6Rm5zdS1hVEFhay1yOGxtTThGWm9wbFI5YTNxTnVaaUtzYUNXNEVZUF9mV2FDQVVWMVpWUmRlY2xRWFE2Rkh5dm56ampJWlBJQXRGYi1fbEVENmh4d01ORHNVVTlBSE40YlZ2dkFSOTJsa1VMTlpBSXQ5NlFpOTk1NDNKb1c0LUowSjRxQ2o1aGJrcGh4cTVFZWJiQTBLWGs?oc=5",
+   "data": "2026-12-01T04:11:34.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1841,30 +1865,6 @@
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1s0vhy8",
-   "titulo": "Rockstar revela inspirações reais de Jason, protagonista de GTA 6",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTldsdkZiQjFlZzh1MF9DVl9Cbzlic250eTBjZGFnVlN6eDFqX3QzTXRaMnY1Q1k2TFoxOC1Bclc1X1UtU0NhYTRnNjNrWUc1ZGRZOUdqem9GbWVwV09IcE16MzBFa3dGQkZjQ1BlQ2VWM2NYUk1nc0FYNGNWUUVVdTNCblhGZzA4S2dyMzNvbm5FaExNSnhheHM5UzVSUmdxQnpLMWJNTElRZnpJUDhiNTljWHdyQQ?oc=5",
-   "data": "2026-11-30T05:52:01.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "as6php",
-   "titulo": "As ações asiáticas subiram enquanto os investidores acompanhavam a Nvidia e o Fed.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMS1kaG16SzBUbzRSbng3ZkQ4RlF4Q2RCbEdqV2duY0pyZnFRTVA5X3RjdG53VW9lYVJWOE1wNVE4V2pBSHEyNF9xWllQR0xma2ZWRjNIb2VfTDJUbjhEQ0ZSYmNQTnNZLU03eXNMUzdXdE1tRFp3ZlZYNmNZbmNhSnEzTTNjLXNrWUEyTjFGeWc0dw?oc=5",
-   "data": "2026-11-30T05:09:06.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
