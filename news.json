@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T10:30:28.165Z",
+ "atualizado": "2026-12-01T11:00:37.479Z",
  "agendaCal": "2026-12-01T10:00:33.587Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -72,6 +72,18 @@
    "cat": "Lançamento",
    "empresa": "Nvidia",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "17z3wmf",
+   "titulo": "Fusão Tesla-SpaceX: acompanhe a razão TSLA/SPCX nos gráficos do Investing.com Por Investing.com",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON1JMZ1dkeGJscnc4MHlkQ2dxUHQ0S3ZIQlZEQW5jM2tHN010M053dFAwN3c4Tjc5NHJITU9Ba2JsSVhQOUF4OUFEZkRoVTdPaXhuQmFFeXhUaUh2S3I3UGdYNlFsak04cDJhYi1tTnItZGNzdUFUWjlJUkl0dHhBa0h3VHVYdzBmbXVZUE5ZcjY5ZWlzaEZvUEFTSFVxUlFpelVTZ1VpQWdBaUZjSVBLeUVEbDJEYU1xTjAyNVk2TGNiTHdmbWNSUA?oc=5",
+   "data": "2026-12-01T09:31:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1300,6 +1312,18 @@
    "avisado": false
   },
   {
+   "id": "14ialzo",
+   "titulo": "Empresas e Faria Lima se preparam para a volta do mercado de capitais e IPOs com Trabuco na Fazenda",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLW1jcldMcjRYQ1VTVFQtLTkxUndOY01JNHBCRlFWXzNvNm10UFl4Y1JzcUhqR1ZibldwQU5wRkZYcVk2NnY5SFMtTThKNUQtejhVUWVTOElCd2hrR0FZbFA1ejBnbV9HN1p6ajRxdUluMzZRSW0tRHFDMHpvLTFPOHlNSTZ2U2N0Z2ZYeGNyT2FSUjNhdTZFYmNiNmJva0xlVWNyblVNNmlNblpxel8teGw4QzdYSC1XX1BhS3FHcWw5SVpfVkRMeGl0MlhqaTlIM0Nj0gHYAUFVX3lxTE1BWEdzdnR5RTNQUzByMXpqWkkxUUE5Ym5JWWxoaElQNU9yWEt2UGg5MlQ1U0xZeTJlVk9wdVBwNE5ubl95QlJDeURieWJDVWY5LWhTck1FUjhaai1DQ2hMcW5ZcWVXVHFrSzZfdmdsYzhsQV9NMXhUd3FXRm41UmlHb2M1SloyMVRwR2hnWkxfWl9hRFZjclVYZ2pJT08zbzhueVN3dW5IQ3dVUFFfOEJvLUFUZUl4Ym51SUllN19HeGRMSEs5SWRqaW5GUFR2QXN3WDJ3WDN4aA?oc=5",
+   "data": "2026-11-30T14:59:00.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1yjz79e",
    "titulo": "Rockstar lança atualização 1.003.000 para GTA 6 com dezenas de correções no PS5 e Xbox Series X|S",
    "fonte": "Pinga Fogo Notícias",
@@ -1842,30 +1866,6 @@
    "cat": "Regulação",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "v7s4ot",
-   "titulo": "Valor Investimentos anuncia aquisição da Ville Capital e chega a R$ 20 bi sob gestão",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRWdMYkNDWkJpZTNfUm1MLVFHWDBoX0tZZDBJZXctUmMyZGdSTkRJMTFXanQ5QURnak44VzJwYVdKZndRcEREVWpBc1o5bWRycHVhVllwaDB1WV9yX205N2c3VGpJS1dPZmR5d1dUUzdxUG1Kbmt5TmQyZ3hud1Q1dWUyeEJyeEdiRkJYTmFBZmU5YjdPRnlKRXRUMV9yaUxvNU1XQVJnUnY2d1gyZV80NENLSldrVU9EeE80?oc=5",
-   "data": "2026-11-30T09:41:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "h66vf8",
-   "titulo": "Amazon lança seu próprio ‘Office’ com IA para editar textos, planilhas e slides",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbTV1UURuaVBFc1VDZ3hpSHlHcW1pQzJoelFiYmY2WWNkaGFHY1FqbjZpd0hPSXhyVzEyV2VXc0p0YzROYi1tU29FTTRhcW9NWFpmajlMYXlMeDUxLXRfblBFSTcxQnVwNHQxRlAybHR5R1NZTjkwMm9mdkd6RTBSQlViZjQ?oc=5",
-   "data": "2026-11-30T09:36:31.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
