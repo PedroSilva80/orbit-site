@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T00:30:33.727Z",
+ "atualizado": "2026-12-01T01:00:37.969Z",
  "agendaCal": "2026-11-30T21:30:28.485Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -71,6 +71,18 @@
  ],
  "itens": [
   {
+   "id": "1f6pab6",
+   "titulo": "XBOX “AJUDOU”! GTA VI JÁ RODA NO PC APÓS VAZAMENTO!",
+   "fonte": "Xboxers",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94cU1mWUNUUExYUWZCWEQ4bFRxSkpMMGU1d0ljeWpiZEJuaHZJVE80NTI4T0o2RDlFNWRFRUthdnV2UTlMeGtwdmtxaTRyMTBRSTY2UF82cTZiYTM3TjBBcGRyd2xWbVFRdzdNVlkwLXBWU09jOUZHWWNVbw?oc=5",
+   "data": "2026-12-01T00:24:33.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1423nqr",
    "titulo": "Efeito Trabuco leva Ibovespa à maior alta mensal desde janeiro; ajuste fiscal será o próximo teste",
    "fonte": "Times Brasil | CNBC",
@@ -91,6 +103,18 @@
    "cat": "Lançamento",
    "empresa": "Netflix",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "so5ccx",
+   "titulo": "Fato relevante Tecnisa: o destino das frações após o grupamento",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTXB1d3BYTU9NM3F3RnM2NHNrYzBsQmEyMjBlaVphYkZlbGdYZ3Q3WVliRUpIZlZtby1mel9ic29GaUgyRHRnYWtZeVVoZ2ZNM0k5bUQ0YU01MERmNEs3ZTRkckh3Z0IzcmNxaUJIWnJFNWVUdkRMeVBQRXkxMjhUekxOTFNJbmhDWG56TDJFcHQxNmtFalBSNjNidFBBRDkySS1KT3J2VWRoTTNZVUE?oc=5",
+   "data": "2026-11-30T23:17:31.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -391,6 +415,18 @@
    "cat": "Lançamento",
    "empresa": "Nvidia",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "13do1t4",
+   "titulo": "Morgan Stanley recebe a AnthropicAI para celebrar IPO de US$ 120 bilhões e colocação privada, enquanto as ações sobem 1,3%",
+   "fonte": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSVZtQi1Ccm1RN3FxLWQ3V29PSkdQUndZODdia3ZFRHRWcXVUUms2czJvX3dfU3RKNXluS3o2bDN5bDBoMG02ZjhlRklWUXFUQ1U1NGJELUdYaFNtb2FnVVNwZTlHekRreldPckYtY2lmSk41c05NSW9YY21wSlBEeC1qRV9lUjJSekRfcm1IRlBCQ0JlUzl6djJR?oc=5",
+   "data": "2026-11-30T19:35:44.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1088,6 +1124,18 @@
    "cat": "Lançamento",
    "empresa": "Bradesco",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "45y1j6",
+   "titulo": "Amazon lança Quick Docs em dezembro e aposta em IA",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa0l2VGFZSDV5Wi00bkF1NXFVOTg0QnZFUnUwNmZyMHJRVXF6OHRfNGFSaDB0dFVEeVlnZEUwaHlHUXF1MHF6SER3UWE2MWxVbGtrUU93OXcyOUpfZjlMb0FSMjZSVkg0X1c1anJPaDBGS2xmQmNCVGs1NzJrMVZZTWlVSkxJNXpucXZlV25jSlRHWHpJWklMVWI5c2tTQQ?oc=5",
+   "data": "2026-11-30T14:02:14.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1825,54 +1873,6 @@
    "cat": "Resultado",
    "empresa": "Apple",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "v7s4ot",
-   "titulo": "Valor Investimentos anuncia aquisição da Ville Capital e chega a R$ 20 bi sob gestão",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNS19RRHowZlZxSXpFclNLcmRzcGVxbjNhclJLbENzRC0wRFpncmlzajktbF9LZ3ZiSXhLSHVrX2thd19ZOVR0U1B3U0lXdzBJb2FWc0JUNFVlNXRqNWdJYUFKMkZLQ2RybksycHdiSGQwcHdtVWFPWW1vc3A1X2o5bnVCZ2UxQ1BWRTRRVC1LY2JoOUNmWlQ1dU5idDkycTV1TDRLSUdfYTRkNXZlMExPMFlvcUlIQjF6cEo1Qko1QUlKRnFwQjRoSEgzdHVHQTV6eEFoMGFWUURBMEFBNkNaUEhHbVROVFU?oc=5",
-   "data": "2026-11-29T20:59:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xgce5p",
-   "titulo": "Os Altruístas: a história real da fraude financeira que inspirou série da Netflix",
-   "fonte": "Aventuras na História",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcEZXbGZneU1hdmRJalFfTFJIdkd6MWpub0JQTmh1ZnFsWThmZVJSbFN1a01ITlE4Y1pWWEVmNHd0Y1R2RGV6RUNEYW1NY01YMkFoRDkzcVpmd043NVRkQ0VNOHA0WlRVbHgzUmNuRXJLMDJOMDhuXzZPTmpyMmFtQWFQT0JVX01pcGdKdjFsNmV1ZzdOckVzVTRUQ1lLekx1SGJZVGZUN2VtZFprZkY3VXQ5aTNlTGhIUDg0STFRel9VejNvbjRyeHlJSjMtVFNNUDIxUHNOWG9uZGpzNjJR?oc=5",
-   "data": "2026-11-29T20:00:29.000Z",
-   "cat": "Risco grave",
-   "empresa": "Netflix",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "dpz455",
-   "titulo": "De volta ao comando da Nvidia, Jensen Huang enfrenta um Congresso hostil",
-   "fonte": "InvestNews",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WRThHN1FWbzFVZXFJZkNqUk9NdnE0SFd3d0tnTjNXSEdHSE5QUmhUSWF0TDBCeVZLNDBKNEhzLWhMYWZqM0NhcjVkczExMEVXVUhGbGJWYzlUZExQRXQxS3dhRDZldFhSX25Oa1NBbUlXVW1keTBJd3NFQTTSAYIBQVVfeXFMT2JkZndFeTk5WGktalFuQXdXTFVIVlpPQzg5REdlTUZvb0RuVUhUbGNpazVNc3ZkWnRrN2VPRnMzOUc5MUdRQ0tKa01NLTNhLWlfWmZ1eTB5d2tYdFYyejB1YmtjWlRXYVY3OHBkSXFjc1A5OEVkaWxzWEdPWlJDdWp4dw?oc=5",
-   "data": "2026-11-29T19:59:32.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "tp9v4c",
-   "titulo": "‘Tá na Rede, Tá na Rios’ entra no mundo de GTA VI",
-   "fonte": "Portal - Rios de Notícias",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT04wekNuN2I3U2w0ZjRETlVSbHBEZHVDYWxfTGliRWhOSjBtOGJLOFRyZHJEUERCMTFRRldqVi00cFh6d1d3OEp1VjVkc3BjNGR3cDIxejNldEJyOXZoU1hkYlBRd2h1SmRJajh4U2NPVHlZemhzZEh6YmJyTjEza1NMOHpHYzBFUXNoUndKcER1NTFDVnJWczZWMi10TnAyYnFobUxhS2h0NTFTUXVaS3dZTHVqZWZSaWdYcG9KVkZ0MGFYRVE?oc=5",
-   "data": "2026-11-29T19:05:41.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
