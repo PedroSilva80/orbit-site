@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T23:30:28.351Z",
+ "atualizado": "2026-12-01T00:00:34.302Z",
  "agendaCal": "2026-11-30T21:30:28.485Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -358,6 +358,18 @@
    "data": "2026-11-30T20:04:03.000Z",
    "cat": "Lançamento",
    "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "88ghii",
+   "titulo": "ChatGPT faz 4 anos: essas 3 ações superaram a Nvidia desde o lançamento",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4Szd1d3NHSlFNdFZrbjYyQjI4SEs3QVVoYlE1WjhGbjN1OHB6eVV3Y01rM0pHOGNBaFZNVUFXNVl3Wnh5Wks0enRWOVl5akZkeUw1YXpvTGVGOFRxeGRHWFpQS1h4dw?oc=5",
+   "data": "2026-11-30T19:36:08.000Z",
+   "cat": "Lançamento",
+   "empresa": "Nvidia",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1853,18 +1865,6 @@
    "cat": "Lançamento",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1c6x4o2",
-   "titulo": "A Flywire realizou seu IPO vendendo ações a US$ 24; agora, suas ações são negociadas com uma queda de 1%.",
-   "fonte": "FourWeekMBA",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWi1kOVR4V0NhS3ZDbUhFWWNoNEFEM1JZWVNUUXl1UXNXYjJOZThhRWNfdUx1Zy02SGVyblQ3em45QldYRDg4bktyM0wxUy1TMkpaS2RiYjRnaTZRN0FmYzZETU9SaVEwTVNzWkdJaWlEUkdkNWYwb0Nad0FvQ0hmaTZtM0hHaXF4QWdjWXBmY2pVaFVxOXB1RmNyMVFnTmVVLTdFTnpIcFZSNzVmcnNOcGoyOGowTGV6R3Y0MGtSVjFhQ29ZaHJHbnM2dGxxbzROaVplUlNqakQ3dHRURmk3aEVfb3k?oc=5",
-   "data": "2026-11-29T17:46:57.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
