@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T16:00:33.733Z",
+ "atualizado": "2026-12-01T16:30:26.331Z",
  "agendaCal": "2026-12-01T16:00:33.733Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -72,6 +72,54 @@
  ],
  "itens": [
   {
+   "id": "172daku",
+   "titulo": "Disney lança aplicativo unificado com conteúdo do Hulu",
+   "fonte": "Jornal de Brasília",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbEI2QmdaZDlDYkVlUmYxblRtMWE1cFVLSGFUbzZKZmZ6OVpDNnF0MURZNEUxWVpJQlhMNXk1V0dYeUE3TXdjVjJpRzZ5ZVkwX2JJXzdFZ0VoNkhBQUNlYXNsa3VaTmh6emhfQkpzWS1Hdi10X2JPekhxNXIwOGkyVzk4WGRRZ1dRYk5BdnctVGlvb2phdHVpcExJd1JGdURlUmhJclk2N00yamZrdVRuTnQ1ZWpqNDRrVlE?oc=5",
+   "data": "2026-12-01T16:19:50.000Z",
+   "cat": "Lançamento",
+   "empresa": "Disney",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1f677cw",
+   "titulo": "Galípolo reforça busca da meta de inflação e diz que expectativa é de moderação da atividade Por Reuters",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWlYwRzhtQl8yNkhyNFlSQ2JtUWsta1FjeVBuVFd2VjB5bHpKWHFsQ196Wmh4R05NRHhMb0tJd1Y0UVdFQWVXYTh5UC1KaU85aEtEZDNqcmthS1RTd3NacXc5dG80di1qSmdxX1VCaUZmR0F2U1dmX21mMk1TeW02UG1RSDVmN054NTY4QnhRZmhaZndhT2NKaHVjM2tRV19lckdEMVg2a0xucGM1cldXay0tVlMyZmRpRDgwTEdNelExaW1zSEtqWUQtWXN5a3F2d01lT2x5amY?oc=5",
+   "data": "2026-12-01T16:03:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "17u4ick",
+   "titulo": "SM Entertainment amplia seu catálogo de artistas com compra da agência do STAYC e UNCHILD",
+   "fonte": "Portal K-Pop Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTER4SkN6eVRSd2VEdWhMU2Y3WVJFVEtaQXI4SWhLYWtnek9WX1pxNXQzRWtJVGF6Z3BhdFFPSm53M0VZR1R5cTdfRkRZMlRiRzhodUpqMnROLXB0T3kycVV2dlZMNU5YeEl6TVZ1N3BzZEhla0NXRWdGR0VyY2M1a05CYmZRQVg4LXVEY2hvVTAwZHhPNkdjYU9RUnNZdEJGbmJqX0JxcUkwTUVwc01NVVJTY2V6OHFYQUxV?oc=5",
+   "data": "2026-12-01T16:00:14.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "oxd149",
+   "titulo": "Prada vira 1913 Group após aquisição da Versace",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnQmVhTlhCQXpoSElZUDI5UDFSOW9HVzBzakdVWDZIUGZ2SGxLV0N3ejVzMVdmZ3RfWllDdEhsUUs1dDMwX0stM3EwUWRGZHFKQUxBR3VRWUZtT0pmU2Vzd0ZrTElycVFMeXFUa2wtbk5vSVZEZUdudVgwZlNXUQ?oc=5",
+   "data": "2026-12-01T15:49:55.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "hw0qo4",
    "titulo": "SM Entertainment compra a empresa responsável pelo STAYC e UNCHILD",
    "fonte": "Recreio",
@@ -80,6 +128,18 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "17leejg",
+   "titulo": "Magazine Luiza (MGLU3) dispara 127% em novembro e Citi mais que dobra preço-alvo para R$ 13",
+   "fonte": "Guia do Investidor",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWnV2MkFiVDkxa28yWnJoM25KTG9TaGlGNmJaZFd2VDQ4Ym5hejNEVmhzOU9TOTkzZkd1eWRjNGZkaWpRdG5Nc2VPc19GSUlzVTIteGNuN01SUEJwdmFvQ3pVN1pJNjBjOHVOWW9NaHo1ckFDZHNGdVNBOXV5T19GQnJWNHVMaGRoNm9Nc0lCanhqZUpXNlozV3p4aWU2OExBeHdpX2FRWWtGbzBWaVRISUhLc2pwYm4zenZzT2tiNzVFRzdfWFI0?oc=5",
+   "data": "2026-12-01T15:42:19.000Z",
+   "cat": "Movimento",
+   "empresa": "Magazine Luiza",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -239,7 +299,8 @@
    "empresa": "Petrobras",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796142626331
   },
   {
    "id": "1r5edzp",
@@ -1812,66 +1873,6 @@
    "data": "2026-11-30T16:18:58.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xyj0gh",
-   "titulo": "Ações da Take-Two miram melhor mês desde 2017 enquanto GTA 6 recebe correções",
-   "fonte": "Economic News Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX0dGM081Q3A0ejhPTlN2YV9WTW1SVzNXYlpnUk1jenhCZXVOVFVwaDB3ZDlpZ00wT3Jibm9sNkk5M3hVaGV4czV5S1FpY2pfX2tKeXRpcDMzZWtyQmlkT2xqZ2V1YURPXzBKY2xxdlhuSkRIa0NwbzY2dDBXMHczMTM5WTdWblVM?oc=5",
-   "data": "2026-11-30T16:18:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1l6pxpe",
-   "titulo": "Vale a pena comprar GTA 6 na Cyber Monday 2026?",
-   "fonte": "Quero Bolsa",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWWh2SG51MHd3cVE2UUNQUWUtMXNOWkNFMXUwS290SEZwNHB1OENGalU2azZ6RFhZWW1Ca2pvOEY4eXNNdDNLaHA5WkxTTDNxZGp2LUdHcDk4ODZaOVhaRTEzMnFsNnRxZDB4T0E0SjMwTFRWSDFzUHA2UlBxYkd0M3o3TQ?oc=5",
-   "data": "2026-11-30T16:11:15.000Z",
-   "cat": "Lançamento",
-   "empresa": "Vale",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "joj9c4",
-   "titulo": "Spider-Man, GTA VI e mais: selecionamos os melhores jogos de PS5 em promoção agora",
-   "fonte": "Olhar Digital",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVVMzcHBkbndPWFlwVzBuSVEwU1BCV21vc29xRFVkRnJvZUd2ZmpjeWZZNzJNZ3hyOWNrc0R0Nk5PTVliTzRKWWowUnVRVnNDZkNsdFVGandQY3E5aU1ITmZ5WS1EY1pHQnpjbEowRzhhWGtldjYzOGZHM1NXODJyTkpLSEtEcENyRVpNc1liQVRYOHhVUHNqV3Zlb01aSHNaYlVMVXB1eWNnZ194TE11MC1fY2JqdENVRk1sOTdkZzg1b0R5clFkUDdR?oc=5",
-   "data": "2026-11-30T15:59:30.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13hlqyd",
-   "titulo": "ANT fechou acima do preço do IPO em 27 de novembro",
-   "fonte": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX1Y4cXJfVzBaZVJxVFBZOTVWOWVrWHdSZXk0MDFYdjh1ejY5TjFRcnV2Qm5DQ09nNDlibWRXNjk5bTh2ZDFKUzlQaUNVTFFMZWtURTNkMHM0bjlTaVhWVlBqeGpKc1pJX0tIYXY5d1V2RV9yd3RlT3BBbkI1WEhrRlljNkdzZFRiSGlEbFJyZEZ6X3lVWnVn?oc=5",
-   "data": "2026-11-30T15:40:36.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "k3bnha",
-   "titulo": "Amazon lança 'Office com IA' e acirra disputa com Microsoft e Google",
-   "fonte": "UOL",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVXlHS0hzVDZMaFMtbHJ4SlhGUGVqMWk0TldzMXYzN1NrRDQ1LWpHb0VReTRGdlBHbTY0SWpRZTc0MF9MNmFyTHI0YkQ3clpjdmFsMEZxWUVHLTBIN0Y2aFRnUXFEejUxN2FsOEhFZkxtWmdzS2YzRTJZNFRhNGE2b2ZhSS04UXZ1NG4wR0dvcUt1NTh1cHNmbTVfU0hxYVkwalcyUGtTQ0RKOWJ0cmladDU1LXNaRE1VOWVVY0ZucDFqdw?oc=5",
-   "data": "2026-11-30T15:40:22.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
    "score": 6,
    "marco": false,
    "avisado": false
