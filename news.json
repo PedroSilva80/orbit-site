@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T20:30:29.462Z",
+ "atualizado": "2026-12-01T21:00:32.780Z",
  "agendaCal": "2026-12-01T16:00:33.733Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -71,6 +71,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1j2y41x",
+   "titulo": "GeForce RTX 60: NVIDIA já deve ter estabelecido cronograma de lançamento da nova geração de GPUs",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWmNDaHFEMlpkTjJyTVl4ckpSYUNSTDRKamNaNGxYV1J0WDFLam5pRlZvMWt0Y0VaanJmN2wwOGNldTZfd0Y0WVduVHZKOHlJd3h4Mk1iTTV6T1NoUXBRNG90bk84V3pDSkN1NExHeFJZSkdsWnRHcThRcXQ0WTM4a3JSZXlRUTNXUHM0bkNZeFZ3T2NIOTdJUFVaTGJHWlBQVGU4?oc=5",
+   "data": "2026-12-01T20:35:56.000Z",
+   "cat": "Lançamento",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1v2lu5g",
+   "titulo": "Sai Tarciana, volta Caffarelli? Governo pode recorrer a ex-CEO para tirar o Banco do Brasil da crise — e ele já tem mais torcida que o concorrente dentro de casa",
+   "fonte": "Seu Dinheiro",
+   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNQ19YMktLUlViOWM0QWFUNzFHOWdhQmFGSHE3QmRuSUJ2SGJtMHhKUjg5TmpyY1dtTE12LWlsdHdIYTlHVGRPRFZCTlZCQ2RaUUVIS2J6Q1VHRWRZcjhuZGlub0VMUGxqaHhaNGZMVnkwUXNGUHJ6MU9sRV9ySjBHMFBWZE1LZDc3cllxTE5HTU9YN29tYVFkcFJzbFlVNkZoZDBLdTNGN2ZnaFVsWndhVXBHTDNNSi1XWDlXRk0zQWVtM0Mzd3pNYXhRS3ZlbkVUQnVrczhwWUxaZ25IZmtUcTVvMjQwVy1fTER4N2NpYXl4TzkzLU84NElfSUZBQm5ObEZMdE1JQ3FBZkIwcmU0eUFvTXB0bjZtQ25JNDI5VEN5b0NpU1dndDBvazZRZw?oc=5",
+   "data": "2026-12-01T20:28:58.000Z",
+   "cat": "Liderança",
+   "empresa": "Banco do Brasil",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1dmgk3s",
    "titulo": "Meta lança \"Tamagotchi de IA\" com 5G grátis e bateria de 24 horas",
@@ -1849,30 +1873,6 @@
    "data": "2026-11-30T20:56:09.000Z",
    "cat": "Lançamento",
    "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "kaz9jd",
-   "titulo": "Petrobras vai investir R$ 21 bilhões e perfurar 14 novos poços de petróleo no ES até 2031",
-   "fonte": "A Gazeta",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNX3FISEFtdjA2Nlo4d2t3ekRPOC1rYkJZMU4zQW5pazg5NXk5RzNoSUkxZE8yVDFCUEJiT1A2WTdhYzNZZkNHQkNkVEJrYkl5bHJ6bEQyVjJsQ3JyZldUaGJLU28zeU1QZzZRSlBQQ0N6dVdpSThtN25VYWI0SjdkWkE1NllIb2JNTDZVaENGR3M3VGNTcER1RUo0ZnRDcEVyWEZDR3BmLWdpdVJGVDZkVHBtWHk1TjJfQWR4bnFhZVFOSmVYRnc?oc=5",
-   "data": "2026-11-30T20:48:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1jv4b2k",
-   "titulo": "GTA VI: o que dois adiamentos e um orçamento bilionário ensinam sobre megaprojetos de tecnologia",
-   "fonte": "Monitor Mercantil",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xT1R3R2ZqUlgwdUJnR1lIWS1NT3NrY05CcER6dnB5c1BfNGRkLVdtc0JKOGo5LTA5cVBxdnRIWGtGUlptbmpMNkJndXNUckhScndkZGR5VzR6QVNZRkVLeWlkdkVCUHZrVmJXbVhZQlJlc1pkT0JxVWIxS2xzdw?oc=5",
-   "data": "2026-11-30T20:32:29.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
