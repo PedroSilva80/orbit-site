@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T23:00:33.277Z",
+ "atualizado": "2026-12-01T23:30:32.029Z",
  "agendaCal": "2026-12-01T22:30:29.219Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -72,6 +72,30 @@
  ],
  "itens": [
   {
+   "id": "1jdd5cn",
+   "titulo": "Amazon lança pacote para concorrer com Microsoft",
+   "fonte": "Revista Oeste",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbG9xRGQzNzBJd2dpbmJnMUE4aGxIWHFKQjhGVGZfbVV1Qk1hdnAzRWZvcWNvalpnZlVULTUzdmdpeEdMSUI3S1ltaVpiTXVlU0RTd0N1YW9ydlV2MmlBVWVmMFB5MjM3eVR4VTQ0VHNjaHRZWTJjVHhodVFmenNEZjFZb2M5LWF5ZHpVQUNR?oc=5",
+   "data": "2026-12-01T23:00:04.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "g6l1yu",
+   "titulo": "Amazon lança Ergo, um novo modelo de IA aberto para tarefas complexas e automatizadas",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMWEzUmc0S093YzJERXYzZHc2eFpXM0pEX2gtdmZGOTc0cEZCSUtEckhaX0FRRC1xeTRmekkzLW5WUlZlcS1pMmltamFoYzlSYzA4a0hNeXV6Y1ZOZlhwNklScTJRNFVlMnVhMVB2UUlmSzdKalQwTXpyRFZzYkFiMmQwOWdzdlMyQ1dIMm1uTVhzOUlrSHg3MEtoWF91aW0tbGlnLWVzRDZ6VVA2NkVJdTZLMXh4S05lNUdHdVdvQXJlc09Nb2Jzc1o0SWhzT2NSWFhsVkVXZmlTMV9SMVHSAeMBQVVfeXFMUF9BaThpR3M1ZTFNcmhaWmR5bmxMSGxjN3k4RTQxOGxDNEJwbFJGSnQwN1FsbHY2Ulk3NzVxTWRzNGtVbGVjdGFFelJjUTZUT3NlNG9oYkNoSC1YQ0wtckdtemJHSTcxdGlFWl9nenZFVHAxY2tkTlF4Xy14R3NLU0djSjQ2TmF4c1Bqa3R1WkxvV0ZjZGhEaWgzeDNvMkdKbG0xS01lY1pSMDIwX1FzMnIzZy13NXhGVUowR0dDbXNYVF8wYVI4R3R5b2tXSmoxVjhfeGhxa20zS1loYnA2Y2dVbTg?oc=5",
+   "data": "2026-12-01T23:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "xitqq8",
    "titulo": "Crítica | 'The Mosquito Bowl' - Lançamento da NETFLIX explora a juventude perdida em campos de batalhas",
    "fonte": "CinePOP Cinema",
@@ -92,6 +116,18 @@
    "cat": "Lançamento",
    "empresa": "Amazon",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1tmw0m3",
+   "titulo": "QI Tech planeja investir mais R$ 3,5 bilhões em aquisições após compra da Finaxis",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNd2x0MnFGU2hNS2JNWUM0QU9zdnlyMWt1SUdBM0RkT2xqZTc3bUwySUo1UkpKZ3NrdTZZUllkZ3ctNU84NmR5WndRNDg3aWx2N3BuNVk5elI4ZUxTMWRpZk9oWDRnaUFmclpGc2FwVlhoakE0SnliYmxrR0drUWlzWFBVOWd0Mkl5bUZtZG1LdDZaMjBuTTlIenRmU1FyVUY2Vkdjbk5uUjE3eE83R1RzN2FmckMwcXJOODhmLWhZa2t2MHp2VFE?oc=5",
+   "data": "2026-12-01T22:26:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -596,6 +632,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "cae3mi",
+   "titulo": "Localiza e Movida desabam na B3. Queda nos preços dos carros usados ameaça lucros das locadoras",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPb2JkZDRFdEtiVmdHNklPT2M5Wk5XUnVDTWFldHYxQ3dBcVlPTFJqQURncUNJU2tNZmowd0JyNGNVSWFrOXNQN2gyeGYxS1ROZmN3amlGUXVZYzZjQkpRVjJud21ranB1MFROVTZ5RldZVWFZMWpQQ0J2YUZIdDduSnptQ2hqTmtRLXotcFhGWXNiaU1TckxoMUN6akxJSVg4MkROZWdmUWNkWWhYSC05bi05aXVicUhTRkRfUE5CVklnUUNFcVkwOWhB?oc=5",
+   "data": "2026-12-01T17:13:27.000Z",
+   "cat": "Movimento",
+   "empresa": "Localiza",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1826,54 +1874,6 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "19iii1g",
-   "titulo": "Marcio Garcia barra GTA VI para o filho de 13 anos e levanta alerta: \"Jovem não deve consumir\"",
-   "fonte": "Terra",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPeFFvbG5fTnVuMmNRSl9raV9ENVB0LV9tYXN1MXdhNzQwY2lNN09QN19vM1pnVzJ1dHZvMHFEcjQyY1ZKaUQyX21BMVkzckl3a3VkZUhQbkJfNW1Ld09ydTRzMm03cFVwcHU2c0RYdVBsMXBtc25VLUN4TkRwRF9zQlJjd3lrYTE0dTNTcGRFc2RGRnJIdW5Ga1FLV29OSVJSUG15b1oyTWVNbUI0MmxLempsYnppaFU3a2VMMllyRXhLYnRVS1p0S1ZqNDNPdWlEaW1hVC1UVGhwNkx5X2VEZ1IycWxtS2JnUXU3MTJWb21VTkVnbWVJbU9RSzVTenR3Qmg3Sm5zYw?oc=5",
-   "data": "2026-11-30T22:49:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "2995ma",
-   "titulo": "Toyota lança híbrido flex na Índia, onde capacidade para 7 bilhões de litros de etanol busca mercado",
-   "fonte": "Economic News Brasil",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMElMZDVVcHR6Rmw0Wmd1QUtEUnJBeWYyTnhxWkNtVWk0OC1wOVI3Z0pEdHk3Nk1wZC1YODFXemZpMF9qTDR0Z1U4dUVWWFFUT082SjRMN2pZbUpIaVhZZEFwb3JFWElKMzB1bXVIeE1adnFXQlltc2FEeHFnLTdBcWR3OEwzOHhacWNiQWZHTQ?oc=5",
-   "data": "2026-11-30T22:49:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1cuczzo",
-   "titulo": "Ibovespa sobe 6% e tem melhor mês desde janeiro; Magazine Luiza dispara 127%",
-   "fonte": "InvestNews",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkbnAxbkNxRWVRXzhUYmFRV1pQamNCWm53ZGdaX3ZBdURCYVRNZ3U0VnF4M0MyVWE4TTJZOXJwU2N3eVpxSmlfSWxLdnp5SzJoZm5jQ2lWVlBNSTlCQlA2Q2pKRG9XbEhSNFI1QlRxWl9udFhjNEM4UHVkONIBgAFBVV95cUxPcVdTMENOM3ZqblFmTjZqWWRvblRtUTBXNXczMFVUQVNYZWJlbG1BMHBjVTQ0NjZuMWhzQnF0VW9jbmNLRERrc2drU1FEZVJsTTJVTWlFSlVSenRQanFVSEFVUElqcXpfeEhXcS0xY1I3UVpKYjB2eEJmZUZfN1JGag?oc=5",
-   "data": "2026-11-30T22:48:25.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "16acfyu",
-   "titulo": "GTA 6 para PS5 em ofertaço na Amazon para quem quer aproveitar a Cyber Monday",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY3FES24xQi1qUk1tbzVLME5jRTlfNDlwdUtsbVR2Tkw2TjJwb2d5ZzJoWFdDaG1nNVY5RGItY1BZeTN0cGJWU3luRGlDRWhZcmt6a1pJSDN6eENveXNTdUFIcEF2ZEM3LUVhYkNzN19Nc3NBeW5QNHAxdUk0WDFXN2F0QnlTcWFjR2RSSQ?oc=5",
-   "data": "2026-11-30T22:48:17.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
