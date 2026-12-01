@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T12:30:36.180Z",
+ "atualizado": "2026-12-01T13:00:33.914Z",
  "agendaCal": "2026-12-01T10:00:33.587Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -72,6 +72,67 @@
  ],
  "itens": [
   {
+   "id": "1cfp42r",
+   "titulo": "GTA VI recebe atualização que corrige falhas capazes de travar missões",
+   "fonte": "Tribuna do Sertão",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMkJZd1p4R0VXelA4YVdtWGJlNG1TT0p0N3NSVDM0YVhqTDIzRE9zOGJQRkJtQ0JVSmgxeEM3MVFMNU1XZElQcndldkVKOFRnaEptY3hwNUtTd184eWtvRi1lWlA1SUtIYWJReEczS1hBMmViUlhxZTVtSktjMnF4SVRyLVU3UVEzS2FFRlhuNks3MFlCai1uMFBldVpJZ2NFQk5Va1ExM3NlTjVQT2lhcE5Wb0hWZURmR0Yxc2h6ZGlKMVhfNVFCLTAzQUY0NmVH?oc=5",
+   "data": "2026-12-01T12:54:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "14jk6ex",
+   "titulo": "Vale (VALE3) atualiza guidance e projeta produzir 1 milhão de toneladas de cobre em 2040; veja o que muda",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRUpKQ2NNUXpkTTZvZzk2SmJhYkdIUFQ5djNXTnB2eDJhQkZ2V1ZwNmJ6UEdtbXU2Rk5pRTlyUGIzYWFJQUhnUmhfMkJERlV2V19JeUZpYWUtSzhKbmQ4X1ctbmpwN25TY2ZZbWplMFZVSDZDa1JXSDd4Tm1qMnBySmtBWEdmcENMWlJLX2NFUzFyVHdmQ1R4bk8tX05kMVh2LWFCTjVYRF9pX2FYVkN0NmNFRUFGQ216eFZuMGJtdmFlWlU3anNObzZzZmJNNTZwNl9jSA?oc=5",
+   "data": "2026-12-01T12:47:00.000Z",
+   "cat": "Resultado",
+   "empresa": "Vale",
+   "score": 8,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1796130033914
+  },
+  {
+   "id": "65r6mm",
+   "titulo": "Rockstar revela que mapa de GTA 6 foi projetado com futuras atualizações em mente",
+   "fonte": "Portal do Nerd",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IZTBJZlU3WUZpQWo3U3NJSWlVdDBoaDNKQzRfVllranpQUWxiRVotc0dLMkF1bTVMRFNuVEVzN01xaG5rVlZTSXdWNXZycU1kZzRNdGdVZDZ4ZjFyMmE2UlNBTFFCSTR2S0RjYnlVOEtXTEM2Z1p6TjNhYVpFQUk?oc=5",
+   "data": "2026-12-01T12:45:10.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "tuv69z",
+   "titulo": "'GTA VI' às vezes parece mais 'The Sims' do que um 'GTA'. E é por isso mesmo que eu adoro",
+   "fonte": "Terra",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOHFKRDd4Mkw4ejF3WnNhWk1qMVpUVkJ2Zmp2X1puNktkaGdYNXgySmVKZ2FfSTN6OEJRTUZrZ2pDYTFGZXFvMmhSaUROamQ4dy0tZUNMOTNiaFRHREZibUFjSV9GNWlqWGVJeVlqY0d2QzgwQlExRUJkUW8zUlEyTWV2OFB5OFJCOGljMWh3RktfaGtDN284aVRMd1hfSnNEWHZWR2xXVFZ6U3VpS2JkOUxrYVZfcEFaUXVVS0FxbTNfc0RwaWs3UW0yVHF1R29vdE5UVm9rV0o1MXYwZDdKRjctUzRtNUtuRER2dFN1Zw?oc=5",
+   "data": "2026-12-01T12:39:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1u1dqaf",
+   "titulo": "Apple acusa OpenAI de obter 481 segredos comerciais em guerra por hardware",
+   "fonte": "UOL",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWGZMaGZqSWh0N1VXaExKRjZpeTBzT1FWdmtKWVRZVHgtRUpQMVdKczBJSDBXSjgyOUdjRFYyLXNhbmxxYWlpNW1kM0M3eHctR1c4Q3daOG9sQ18zU1VmTDBaNFlBMzJXbWM4UmlESGxrNEJ3bVRNWFBUM0N0QkZnY1c3ZDdGRm1UNTdBRlNlZEdscEpEQkdmNlNzRmkwWmVaOVZKX2lSa1RMeHVyRHN0cnYtbWV4ZGhSM01rRlo1Yw?oc=5",
+   "data": "2026-12-01T12:17:13.000Z",
+   "cat": "Mercado",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "137dc9x",
    "titulo": "SpaceX e Tesla estão próximas de acordo de fusão",
    "fonte": "Propmark",
@@ -116,6 +177,18 @@
    "cat": "Movimento",
    "empresa": "Nvidia",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1orca22",
+   "titulo": "Tudo sobre a SPCX: preço da ação, detalhes do IPO, fundamentos e como comprar",
+   "fonte": "Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoVVRpNXpzMU9YUVg1eUxvZGlyWmtGZUx5OEMtLV9MRmdQaElGSENnVktETlpvaUpVMG9QNG1xYmwzMmVoSG5iQmZRTk1MMGlxY2F1RXE4MWVjdHNrQTNKdEtvNTA?oc=5",
+   "data": "2026-12-01T11:18:52.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1800,78 +1873,6 @@
    "data": "2026-11-30T12:12:00.000Z",
    "cat": "Mercado",
    "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1os2a7y",
-   "titulo": "Galaxy A37 com IP68 despenca para R$ 1.203 e bate recorde de preço na Amazon",
-   "fonte": "Oficina da Net",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdHM0SVJaLUN1LVZfNTlmdDNCUzhWMlBMaUV2OE9IZ255WFZOMVNfT2xKX3FhV2duRFZDTF9MbElaZDc2N2VTVHpKNXRyNXBmdUdocXh5SVNwaUQwMEhUQmNFU1l2TjU1U3hFS2JXS0c2MUE2UHd1LWdGcEg3WVpHczRKaV9XdWRSZGdGc3BR0gGTAUFVX3lxTE42T2RWakgzSkppWUJtQ1dLa25fNFBzUnFYR1JBaGpuRnZoQWtrNTEtY3dzaWpLb3EwRDFQYUxuM1N4N0NBMS10ZzZWRFo0MnV1TGtUdjM1R3hzNWMtSmVyY0dqM1o2RDVjUnV3Q2VPM1lmVkx2cEpDVGM0TGttUkV6LVlYWW5QeFE2U0djX29hTWg4cw?oc=5",
-   "data": "2026-11-30T12:11:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Amazon",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1r03p53",
-   "titulo": "Piper Sandler eleva preço-alvo da Take-Two para US$ 305 com lançamento de GTA 6",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcWtJT0RjcWpkVHJaZTc1aml5aFc1cWxtMkUyVWJOdTJkWWRzWk0zd0UtNVBuRTBvbnFnZk51ZEJaSzBIc0R2ekxPb0I4aTUxb25HNklUbE9GX0lodUlraDJCaWtvX0FEUi16RHVveTFKYWpUaC1aejB6cWJqWEJxemtqNWFpRlFHcEd2VGw0TXlMNzFWX2xwNldpMnZXMnZsbWZKY2lXTXdrV0FkTlVJV3dBSkV0NjQxWDBlUHdZNnhoSlR5Ulh6dUVzSjh3bXdk?oc=5",
-   "data": "2026-11-30T12:10:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "dx3b93",
-   "titulo": "GTA 6: Trilha sonora atinge topo da Billboard 200 com marca inédita",
-   "fonte": "Última Ficha",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01cVlTR1oyWGE5YzZWYmgzaWhWMUxzeVdaUWV4TWZBTGdta0xna3dKVG1FVkF6bGZldGNwQm1OeVM0UWtVM3dKN1VZMHhvellORXpjR29uSldqb1R3NFJNX1ZZY2RybHFGdGc?oc=5",
-   "data": "2026-11-30T12:00:22.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1oadyz9",
-   "titulo": "SpaceX e Tesla podem fechar acordo de fusão antes do fim do ano, diz jornal",
-   "fonte": "O GLOBO",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMy1HQjV6TlY5YU9YbjY3VnFPeTJIYXRLTnlnOEo1Q3pLbkZHU3hCbTJNN25XWlRKT2cwTHBGOVc0YmRGTHhHRjhZYmp5bGVMUmhVcERtSTJKUGVqSl9uaGEtMXc4ZmNhZUQ0bTBLeE1aS0ctbUhaS0NwN1pEZkhZS0VhRzVXVmhSZDRQNkdYOFpMRUlEY0xmZERFaXVvS0JNaE9YMTVKNEhHWklvWWFNMTRqZDdwRkVxUThZWXloSTV0cnpENENET3RmbHFUZ9IB3AFBVV95cUxOU3BPR3I3eUZRX2NTVktGVmZCU1c0ZmZtbVVYQ3BXT2dHMWlKaXBmalFxajhJVEpxMnU2YUd4X0F4QmQ0NVZsQmRWQ20zZkpwQ1FrU2g3ZmhxcGNSUHdWdzRtWjdyTml2S0xkMnhaUjYwLVFlQjVyRGV2X2lBVGtpVnJTcmhtWFNJdW5Qa0cxTU9NbnBBRFRzbkFfVkFPaWJMMmt0amJxMWdGTmIxai1vRTVrenljMTR4OV9OMmNMeUtnSVdTV1V1ZER6MHBCcDloWkJma0YwYmw3VWky?oc=5",
-   "data": "2026-11-30T11:59:22.000Z",
-   "cat": "Corporativo",
-   "empresa": "SpaceX",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "k0fvfo",
-   "titulo": "Apostas em alta dos juros pelo Fed podem estimular realização de lucros com ações da Tesla",
-   "fonte": "Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYzdtUlpVZ2pYV0NIeDdPSzJ4bVJac084dWlHLUtGTm1DY1k0MGVGM0Y2ZkZPdzB2dlp4S0s5REp4ZzFBaWlDUmlBRzNWa29XeW01aF91T3pVdGd6Rm9qR2I5NDZOY2R4aDU5SFFnMVFTalhwQlNGSFNrZ3pYaUdsb25xWndkUQ?oc=5",
-   "data": "2026-11-30T11:49:55.000Z",
-   "cat": "Mercado",
-   "empresa": "Tesla",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1h6mwao",
-   "titulo": "Amazon (AMZN) lança rivais de Word e Docs com agentes de IA",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdE9MT1hJU2tTQVVWN0gtUEhUTWdnVlJ6ZDlnOXdyb280VTRZTGJNNFlCOFhlblFyelFvSXU2ZnVHZkhNeFY1MHJaMVFNRkUtVkhQVWtyWWlLU3IwY0JwN3FKRFNxVGYyaVJqUE1TejlEcnhiVTROR2t0M3BhZl81X0hPdkpVbUQw?oc=5",
-   "data": "2026-11-30T11:44:56.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
    "score": 6,
    "marco": false,
    "avisado": false
