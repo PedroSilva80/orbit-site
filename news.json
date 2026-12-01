@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T21:00:32.780Z",
+ "atualizado": "2026-12-01T21:30:28.522Z",
  "agendaCal": "2026-12-01T16:00:33.733Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -71,6 +71,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "9cdooo",
+   "titulo": "Produção de petróleo da Petrobras cai 7% em outubro, diz ANP",
+   "fonte": "Correio do Povo",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU1NvYm56SWJyb21pWHdVejVkdXQyaXZnVk4tcnR4dUpVSnZ5OFctWU5nTjRuTHpscWhQZ0N0TE41YjNpZW5LZC1MR2NHSW1YUUphN2x6ODJRc3JtbW1SeDNfR2VscmMyVlVVdndjYmMyd3Z3cmdxWWZNYjNyUXJSVFFUUzdPcnRNZlZpdmNaRE9pNGVtTGJLTnlxbGlzR3AwbFNFTjJ2NVhuWmEtcHlqVWpJcW1wa2pFb05vZlMwUTJWUQ?oc=5",
+   "data": "2026-12-01T21:18:35.000Z",
+   "cat": "Mercado",
+   "empresa": "Petrobras",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "103z1hi",
+   "titulo": "OpenAI adia IPO para 2027 e sofre para levantar US$ 20 bilhões após estreia da Anthropic",
+   "fonte": "Imprensa 24h",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM1M1SFNYcVliVTRoQnZ3NzFVaGxGV2JuZWRJbkRxZ25ZLWh1UERjSHNRWUp0ZzU0WWZUcjlFQ1Q5UmhJemR2dW9IbzI3bGtnN2tCX1NkUlVIRk4tV2tfZm5vQ2lFTG5DYzVSNVNfV0tHdHV0NTJvV3lFa01wb0ctRGpLRGlzZHZs?oc=5",
+   "data": "2026-12-01T21:11:16.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 10,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "1j2y41x",
    "titulo": "GeForce RTX 60: NVIDIA já deve ter estabelecido cronograma de lançamento da nova geração de GPUs",
@@ -1850,30 +1874,6 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1rzk5eb",
-   "titulo": "Previsão de preço do Ethereum: BitMine enfrenta prejuízo de US$ 10 bilhões enquanto saídas de ETFs de ETH superam US$ 3 bilhões",
-   "fonte": "www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQb1ZKeUx1WnVVUUVuTFUxQVNKSldsZVRjbG1TdFpnVzNrQ2lnNjh1bnpyc25wS2hPR3F4UmdfMkw4OGF4R2Nyck9WOUFvU2pnRy1aM0h6MkhQOE1FUVZNeF9SbldvVEtNMnpBYktxUHhFWG1LSjFtQVdPbFFseDBSa1Vwc0VWY09MN3JIT0hnUXd1UHlfZDRBUTFQZUlnaVBOSzc5VU9pTEFVTHJrbWJNeFdqT2JzNXpvejBNR18zalc5REs3bk9rWDhpQ25kMlN0Sm9EWjUycw?oc=5",
-   "data": "2026-11-30T20:59:40.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "171s38p",
-   "titulo": "Apple lança 5 produtos vermelhos para apoiar combate ao HIV",
-   "fonte": "Canaltech",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZjVYb1lnX0hQenhETUVDcWVDMFR4VTFCSE9zLTVtUUxaUDdaZ0hHR1ZRcm1Bek9vZW1qMUwyM3hHM0pvWVJ5c2dCbXRHRzA4ajM0NkJZNXFPRUZnVDItVUtVeHBldDU0cnotQ2h4QWZnMnBoeXBzNTFVcE1tLVQyTURUbkJaOFFHS0RobF8xcVlXbnRCdHBGdUgwN2k?oc=5",
-   "data": "2026-11-30T20:56:09.000Z",
-   "cat": "Lançamento",
-   "empresa": "Apple",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
