@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T18:30:29.245Z",
+ "atualizado": "2026-12-01T19:00:32.708Z",
  "agendaCal": "2026-12-01T16:00:33.733Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -72,6 +72,30 @@
  ],
  "itens": [
   {
+   "id": "6ooqla",
+   "titulo": "GTA VI: a banda sonora sobe ao n.º 1 do Billboard 200",
+   "fonte": "Instant Gaming News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON2FBbXR3dTFxOUxwUUdHX0xrQjZHRGVacWN0NmRuN2tERU1kR2haT2hMUS1oOWFlM05vaDVkU3dvd3Q3TmlRbGMwT3ZsdU11SUdhTk8zWDI4UFZLVXZFbkowd3VDUHBNZEJMaW1WX19iVWU0YWQteHk2eHVpY051V3IxTUtMOUprR1FuSDdlVy1nc2pFWHpvUnRqck4wV0YxZFA4?oc=5",
+   "data": "2026-12-01T18:53:42.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "bdkloe",
+   "titulo": "GTA VI: Luisa Mell defende punição no jogo para quem chutar cachorros",
+   "fonte": "tmc.com.br",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX1hURjhsUy1nNkhqZHFRR09OMWZ2RENQSGJuS3NfdXFSV0VnaVJYTWtVX3dFZVA1a0JiMFZPVkVoY2pkNVd5UjdmTWd0eUMzSTVoY2JEcGhGMmVpN2lTdW1WQ3N3aFAzOVdfZnBsLVUxZjlsbkFHR0Y0WWo3dmJuUWtBcUtyNjh3Z3c4TmlkamxJTnMzWHBCX1JsV0x2RDQyUU13TkNR?oc=5",
+   "data": "2026-12-01T18:39:14.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1x6jf69",
    "titulo": "Itaú nega invasão em sistemas após investigação da PF contra hackers",
    "fonte": "UOL Economia",
@@ -80,6 +104,18 @@
    "cat": "Risco grave",
    "empresa": "Itaú",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1m4bis3",
+   "titulo": "A Amazon lança o modelo Ergo de pesos abertos para programação com agentes",
+   "fonte": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQenc2Z1N4WmdPSHpWUG0tRFVYVDA2c2tEQmh6c21oVHR2dlF4UG9BZ0JoWHgzZGxnaXVvVEg4RG4wdE8zV014MWZOczY1TGE1VS05Y3owY2NZcVE4VHA4SWZBMzlfS0lENVZxeUNaMklXdmFGU3ZHMHlLbVp5SFpMZHA5WVkyYTRrNEE?oc=5",
+   "data": "2026-12-01T18:07:04.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -152,6 +188,18 @@
    "cat": "Mercado",
    "empresa": "Meta",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "pgauio",
+   "titulo": "Transocean conclui aquisição da Valaris e cria frota de perfuração offshore de 68 unidades",
+   "fonte": "IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNUNSZDBMcFlmb0NiNC1yVlFrX0ZCbWI4Y0FYbzV2bUdmVEdKNU5zdFg5TWc2eVJTZTc0ODNSMzdOcDZ0Q2RXTk9USjVRUl8wc1BFUXlNRndzZ1ZIZ2V0ZDhXcWNYaW8ya2lXWFZjOG5DNUdWNWpnaWpvSXVoWFAySklLTkwtNXhBYzZOdzFBdjhBNGxzMjRXTUVwTWNfTDNIM3M2STU3WVh1RWd5dFlIOUs5M0RGSW9G?oc=5",
+   "data": "2026-12-01T17:40:50.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1826,54 +1874,6 @@
    "cat": "Movimento",
    "empresa": "Alphabet",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1peiemy",
-   "titulo": "Por que as ações da Anthropic disparam 9% hoje?",
-   "fonte": "Invezz",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVFltM05MemFaOXpkRGpXTUJjZ0JKY2JYQy0yMXBWUmpqdVJwc2xBb19keDZaOXBieFlvSHkxcUtnTlZ3UHlBNklCX25VMXE0SmViLWRSUFB0QXhXSTZ4aVAwVVA5MnNLRVhuZDFDYnZaVGIxcHQ0SVU3TkZxQl8ya0dwOXNkR1BGdlJWWk8tVWxlcDQwLWprMFdoTQ?oc=5",
-   "data": "2026-11-30T18:28:58.000Z",
-   "cat": "Movimento",
-   "empresa": "Anthropic",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "12u5lrq",
-   "titulo": "Netflix liga o modo “otaku” e lança hub que mira diretamente o trono da Crunchyroll",
-   "fonte": "radiogeekbr.com.br",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kZk9yZWVvMkQ4NHZGVXdoWFFpSTVuTTMzVWRtYmJRVml4T3paRzd1aFBfMXg4c0t4MTFBNDFDME05VlhHTlZYTG43Q05TbmZPWUdXRmhVTjdPVTZYcVFoUlBwSk9uMk40UXFha29sZDZkN1N0RzdFVQ?oc=5",
-   "data": "2026-11-30T18:13:45.000Z",
-   "cat": "Lançamento",
-   "empresa": "Netflix",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1nohhsw",
-   "titulo": "Heróis ou bandidos: GTA VI e a inversão da realidade",
-   "fonte": "Gazeta do Povo",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2tYVXhJcW5rcFFBOWRMZ1N1XzBUZVF5NWZOZUxkbUpkWUNwN1lZN3l3RGp2cWxjNUVfY3A4UFp1TXFheHNPRGxNUWE5MXBQWW9renZPWjlLajJRazN6dVN4a3dueUdPdnRsOE9ScWdRWmJmcXpOSEFTTFpRZnY1OWtyaGRIcnNVWlUxb1dxQnc2dXlGSXduN2VscjNJR2JJTmJQLXZYQQ?oc=5",
-   "data": "2026-11-30T18:08:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "fhkrx",
-   "titulo": "GTA 6 no PC: projeto ScarlettPort avança com AMD FSR 3 e salta até 71% em FPS",
-   "fonte": "Canaltech",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ1p6R1NOMjdacEFPVngyaUtGdjBkb29TLW5ybG81dG9Lbi14WkxjaHNKM1FJWTNBREpQYkxmMWJaUjdld1N6OGd4ZG9NX1FBVHRXN2ZWRWNNWi11bnhOUUlSazNQQ195RW9kSzM0NUsxbW5fMmZ4eXQ1b1pTZUt3elpGdnZ5clBOU2xsSDlFM0NBTjNmT095RThjaHozbE5FdWxhR1BaTEFHaEk?oc=5",
-   "data": "2026-11-30T18:08:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "AMD",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
