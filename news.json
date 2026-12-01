@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T19:30:28.980Z",
+ "atualizado": "2026-12-01T20:00:39.248Z",
  "agendaCal": "2026-12-01T16:00:33.733Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -72,6 +72,66 @@
  ],
  "itens": [
   {
+   "id": "zn8o9p",
+   "titulo": "Petrobras lança novos produtos para o mercado de gás natural",
+   "fonte": "Agência iNFRA",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPclhlN3lwS2FlczVWNDhBZ3dsdzBiVHFsSmtFNnI4ejN3N0I4enRNeURWX2hxSDlxYkR1ZnpyS1JrR1FwcU0zVFNuZVkzVW1jMkJBVzVLSllEMFJyLTYzMXpVLW1Ea3UwYlE1UlVwbEprM1FDOGlBT2MyTTg5OEozMUVnTXAxWXVHaEF2a2Q0NXk4ZjBpZHc?oc=5",
+   "data": "2026-12-01T19:56:25.000Z",
+   "cat": "Lançamento",
+   "empresa": "Petrobras",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1xk43t1",
+   "titulo": "GTA VI impulsiona consumo de música e álbum cresce 374% na Deezer",
+   "fonte": "Creativosbr",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORHhHSWRqdzNVdnd5MUdIdGZNblN0ZFJFYWZuOEc4RlVQaHJ1a05ZMXdNb0l0UWwtUXN5VHR6ZEx4b3lvckZ3LXR0Qkh1MG1RdklHSkwtUk1VQ2hJUlZyc0lKRW51NjZTTHpUOHQ3LTdYVVA3b241eWVuZ3lCaWUwSktsNW1XbVM2ZDF4RFl4UUt1cml6WDFZ?oc=5",
+   "data": "2026-12-01T19:55:42.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "eqzc9r",
+   "titulo": "RENT3 hoje: Porque as ações da Localiza despencam no Ibovespa",
+   "fonte": "FiiBrasil",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMndNemF3SzRoay1ZNlJYblhmT2lyRmdIbFpxamc4QzJORlF5YTU0UzV4MHpsOEQ2andteWcxQ1dqYTVySlh3UjMxMmw5bVZMN0QzV2duUUJtU2ZkdG9oRWxLLTFCSTUyWE85bW9DTlZWZkwyeldESzlnRU1XeVVHcGlkUDk0NGc?oc=5",
+   "data": "2026-12-01T19:44:06.000Z",
+   "cat": "Movimento",
+   "empresa": "Localiza",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "rdgtl8",
+   "titulo": "Nem 22 meses foram suficientes para levar a inflação à meta: o diagnóstico de Galípolo e o que muda com Trabuco",
+   "fonte": "Seu Dinheiro",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRF9veFVBQ2JpLWIwbFB5UnE2TTFRX1Fhb3h5Y0wxdHRNSC1XMFFEYkJjempMS1M4OE1hUVVrV3hLQVMwX0xGWGRvZXVuYjVjalloRmlkWlVhRUsyZ2l6LVdjcWFYVlJyRVViUkR0cnItTDBFTGhuVjM0MloxME5GZXQxd2otSEhfYWdiVTBSQ2xtZVBzQTltLUY5MG44Uko1dEl2MW5GZUF1eVduTWhPOTRfT2tkOG5WNU1la1BaNjBHajN0RnJSYjlnd19zR1dRR3gxSGtYOVFlWVJXS3AwWEF1b2xlRVZZajJjU2hxdw?oc=5",
+   "data": "2026-12-01T19:43:19.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1v9q5zr",
+   "titulo": "Vale (VALE3): Custo menor salva guidance, mas produção de minério decepciona; o que dizem os analistas",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeTVSZWFzSTNvNS12Tmo3TlpDVndDdnZTYnA1QXM0X1lvekxBcjZMdlFNNUc0bE5qS1hKY3VVM0l1VDZhRVFNcmxDMmxSQ296UGJ3bE9NaVJpVUpnRjV5VXdGQnROaXFnaVlLQml2R0s1YUsxTV8xQVF2b3hXRTdUd1AtdXlDdExlajRzUTBaZnFwNGpRc1lkc2oxX0prQUFKSG9rV3hQY21iUHE2aUFGUVcxSlNoYkF5NkRRbFJYT01FRjAxaTd3?oc=5",
+   "data": "2026-12-01T19:30:00.000Z",
+   "cat": "Resultado",
+   "empresa": "Vale",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "6ooqla",
    "titulo": "GTA VI: a banda sonora sobe ao n.º 1 do Billboard 200",
    "fonte": "Instant Gaming News",
@@ -91,6 +151,18 @@
    "data": "2026-12-01T18:39:14.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "m359rp",
+   "titulo": "Petrobras lança nova carteira de comercialização de gás",
+   "fonte": "Editora Brasil Energia",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRDNnTWIxU2w0eFYybm9BdkVua3dnWjEwVDNaMWFZSldEOG9mYVNEdVkzQy1sbEZyY0EzMndCWEJaRUpURW9DcU9TaGdpdDdBLVRQa3p6TWpCRmthWTJjeWh2b1NSNEVXRzY4R2JoMW15ZUtSa2F3M0MxcTlQSm1pakM1ek5EQmhxN3E2OXppbFY4ZmpBR2lWX2ljLVotSmVyOW93?oc=5",
+   "data": "2026-12-01T18:13:40.000Z",
+   "cat": "Lançamento",
+   "empresa": "Petrobras",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -332,6 +404,18 @@
    "cat": "Movimento",
    "empresa": "Banco do Brasil",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "17c51vt",
+   "titulo": "Justiça determina que Apple entregue dados de Paulo Guedes à investigação da PF",
+   "fonte": "Vero Notícias",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObGJmTlVUTU5fZFZzZE1SV09ZbkdNaWpCcDh6YVF3dXd4aVJiMXltbmwtVEFuUWMtb3V4RzFNcGlpMVJQZ2pha2JGeVVKTHNGS3dkVFpRYjFQc1YxUlJvUzJMS1lLQ2RXYXBoTi1jQ0dxSGtOZzhLSFp6eTFhbnRINFdieFd6dlpxNTI4M2ZFamFnTjE4X3FqanRrMS1JRkVrbEk4bmFTU1FIRU9Rc0wyZHZrUFc?oc=5",
+   "data": "2026-12-01T16:50:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Apple",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -1790,90 +1874,6 @@
    "cat": "Lançamento",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "88ghii",
-   "titulo": "ChatGPT faz 4 anos: essas 3 ações superaram a Nvidia desde o lançamento",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4Szd1d3NHSlFNdFZrbjYyQjI4SEs3QVVoYlE1WjhGbjN1OHB6eVV3Y01rM0pHOGNBaFZNVUFXNVl3Wnh5Wks0enRWOVl5akZkeUw1YXpvTGVGOFRxeGRHWFpQS1h4dw?oc=5",
-   "data": "2026-11-30T19:36:08.000Z",
-   "cat": "Lançamento",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13do1t4",
-   "titulo": "Morgan Stanley recebe a AnthropicAI para celebrar IPO de US$ 120 bilhões e colocação privada, enquanto as ações sobem 1,3%",
-   "fonte": "Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSVZtQi1Ccm1RN3FxLWQ3V29PSkdQUndZODdia3ZFRHRWcXVUUms2czJvX3dfU3RKNXluS3o2bDN5bDBoMG02ZjhlRklWUXFUQ1U1NGJELUdYaFNtb2FnVVNwZTlHekRreldPckYtY2lmSk41c05NSW9YY21wSlBEeC1qRV9lUjJSekRfcm1IRlBCQ0JlUzl6djJR?oc=5",
-   "data": "2026-11-30T19:35:44.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1jstwei",
-   "titulo": "Tupy (TUPY3): presidente do conselho renuncia e vice assume comando imediatamente",
-   "fonte": "Guia do Investidor",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaFJxNFdueGtudDRJcGdTR1QyZ2R2eVdSNXNIQ1NzUUxrbEVFWnBKNmJ1THRKbkQ2SFNqUC1majhJUGJFWUVnYnZJaG4yNVk5emlMeXEzMTBfQ1FDeDNURTc5My1WUmViYWVnRHNrVW95eUdoRk1XMDdMaVFzVTI3THhDTi02RTZtM1B4ZUxwalNmWnJjM21qOWxKVjRITmpsb3BHOTZIQnYwSjVWZEdvVWl4LVZBVWhVRlRF?oc=5",
-   "data": "2026-11-30T19:20:24.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1sjwo8q",
-   "titulo": "‘GTA VI’ deve receber expansões para o modo história além do modo on-line, diz site",
-   "fonte": "Rolling Stone Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOWI4dXo3dTBNWGVScFAyXzhQeDBtOHJsNV9HSG5SZUJDY2Jsc0VScHc2UDZnR1BmN1puaVluTDJZSEdEaUpVYUVFaW9sWmEtbWphOGZIeTJsenFMRk9KSVFBeHZkZ19ndFg5VF95QWx4WXM3S1BuYldvWmFwMERnbE9oYmt4WTl4VDhWaVE2RWo2RnlDOHRjcjdRRkZ5UXVzMExaZDhZVVBtVVJrN2U1QlQtV1VCSTU1YkhJ?oc=5",
-   "data": "2026-11-30T19:18:38.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1d3c9em",
-   "titulo": "Atualização de GTA VI corrige progresso e travamentos",
-   "fonte": "Revista Empreende",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2xERnk4YTlyWlN2SFRuODdJM2VtQlpFWmNFOHM4YUdTdWVaQzFxVEE2R3h6dGRMTUp3eEpKVHNYNWc5WjBILW4ybWtjRjlDT0hUT0RyQWJxSVhuRUpzZHM5d0lIRUtuaVJRbU9UVktZdGloT0V0X0pqa3pTSzhxUEltc1RXVFdYMFBScnUzdkpPdXVibjBz?oc=5",
-   "data": "2026-11-30T19:18:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1uebzoj",
-   "titulo": "GTA 6 ganha atualização com melhorias e correção de mais de 120 bugs; veja notas do update",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0tqaEtRckVCWXB5Y1hfalF4VE4xZlRlLVBtcFZFOU43MzhKMFY4UHZ2TEhZdWZIVW9nLWNfUUxTWjdfMmRXdm9CUUdzamd4Xy1sQllUcERaZURLRnlLSnVzcnJSekN5aFJzZ2FSWmV6bkpRUVJfc0JJMWtQd2JKeUJBMlVIQmFYM2lET3FxX21ZOE8tYVJJcUkxZFZ5RW0yYklUckg3SUlTYnFLWjNSaWtUel8yemtRRnJIVEFtZmZrWGhJakdnUzY4METSAdIBQVVfeXFMT25jd1RCMzdPaktVMWVfSDRCNTdUOThaZWdDM2k0bGtGdHlwN1FOczRWXzBROWs4Ukx2WjRpQ2xOcTJMcnFhR29vMWVQNlZlanVkejRTM0I4RV9RR3dKV2pJc0V5V2I4Q2p6Nzk5Z25qaTJqWXB6bkxfa3hsRVZTbWkxdDBBaUo3UmxLRGdhdkQwSTI2aU4yNjZrRTA2YXUwXzYwb2ZacThsc1VGMVJ1SGJxbXc0VTdWU3dSQ1EyLUw5aHhYT0o5TGc4bUd3cGRkXzFR?oc=5",
-   "data": "2026-11-30T19:15:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "efgaxv",
-   "titulo": "Governo reúne cúpula do Banco do Brasil após queda de 66,5% no lucro",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRGkxM05OaE1BUDIza0lZdDJkLVpZTURwQW8yT20zcWpqSzhWbFpIOFo3RmtDZEY3Y20wUGFpNVBRSDd4SHNjZXo1SnktRW1KZ1ExTGk4OVNHZVlSZWp4bEE5emJxRDZPOGhkRnNHZDdGMzZlU2ZGLWVtTzZwbzdxMXNUa0hfaS12cHA5QnN1ekI1Sy1tVmRFRXhIamhYb1l0ZGNr?oc=5",
-   "data": "2026-11-30T19:00:00.000Z",
-   "cat": "Resultado",
-   "empresa": "Banco do Brasil",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
