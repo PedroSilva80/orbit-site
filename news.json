@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T13:30:29.121Z",
+ "atualizado": "2026-12-01T14:00:33.850Z",
  "agendaCal": "2026-12-01T10:00:33.587Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -72,6 +72,54 @@
  ],
  "itens": [
   {
+   "id": "1hn7nxe",
+   "titulo": "Anthropic volta à máxima pós-IPO e traders apostam em alta",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdDVTMnNfeUhMNjdpV29hTjhqUTBTamxpOUREUG82cERvaHI2TGxpQTRITFBIWG5SYVVDR0hlQnd4ZGk1cTFYeGJWZlVITnRmdFk1WEt3c1ZrNDVWeTN5YmJrMDhZUDNtaUlINHViN2RWT2RVby1sQzFsMDBiWFE5T1lWYjM?oc=5",
+   "data": "2026-12-01T13:49:25.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1lhnobk",
+   "titulo": "Amazon Music lança Entrega do Ano 2026, confira os artistas e músicas mais ouvidos no Brasil e no mundo",
+   "fonte": "jwave.com.br",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zR0pkMVRNU0xBS0FVNjQyN0U5ck4tYVJyVFJDYTYzUHdwSExMU2c0SlBFMHdLX0lzNVp1d0pEXzk4cXNIcGFUN2ZxZlJiY2tJWTJzblB4ZVRxYTFDc211M2Z0cDVMRmp5X1BYQzNyai1oMzlO?oc=5",
+   "data": "2026-12-01T13:40:23.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1d6oud",
+   "titulo": "PF investiga ataques cibernéticos a instituições financeiras",
+   "fonte": "Diário de Suzano",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeXhHSDVWNDRSODFKUm0xUzM1eXJNNnlQXzlhMzU1Z2JlaVRnWDA0Tk9RQWR2M0ZCZVFwMXlvdkJCSnFfdXYwVHoxeGVOak9JNTRYdlh3YXlMQVRNZjVkdGJKMVRMSnBBYldvTzdOdG9sZnlZTVNhTzhQTXIwemFVZm5hQ2NqS2RFWkJNWkpGX0xqc29TbUcybU02djdnbDhZbVdJOVdzTlR6T0JFbWVLVDBYeUN0dlpJLWc?oc=5",
+   "data": "2026-12-01T13:35:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "wctq9t",
+   "titulo": "GTA 6 foi feito para crescer: mapa tem áreas reservadas para o futuro, diz Rockstar",
+   "fonte": "Arkade",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZlFOZUxkQnJtVzdpVVEybi1FZ3Etc01uaVF3Z1NpWEEtVWlBU0F6R05YczRtT2hmRWlmNXR5N2x3ZGFQNHZEX2dEODFYMkRITk1MdHF5cXpucnRKalQxY1l3d0ZEVXZhTnlMNlNMVk91bjQxZWRpMTBobHNYNVM3QTdoLUE3dHpnd0ppT2w2TEMybnhtbk1WZmRodUNKT2hUajhlaDNONA?oc=5",
+   "data": "2026-12-01T13:30:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "ymj5wl",
    "titulo": "Ibovespa hoje: Caged e Trabuco ampliam chances de cortes na Selic e ativos brasileiros mostram melhoras nas perspectivas; veja destaques desta segunda (1)",
    "fonte": "Empiricus",
@@ -80,6 +128,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "un0zcf",
+   "titulo": "Ações da Cerebras disparam com parceria com Nvidia para acelerar agentes de IA",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fTlN1OWYzRzh2azY0djZjRzFuR1BrWXpfb0szX3F5RmpkeXQ2VHNUNy1zLTluZ3R3c0RzNl82UjJTNmRuWmJEWl9NeWZLRnNyaVZhQ3ZzMEhuTXczWFQ1OHJyMnZTY3J6d0pWa1NuRDVzUS1EcU9r?oc=5",
+   "data": "2026-12-01T13:27:41.000Z",
+   "cat": "Movimento",
+   "empresa": "Nvidia",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -104,6 +164,30 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "hkkwiy",
+   "titulo": "Morador de Santos compra controle de PS5 de GTA VI na Amazon e recebe pastas de dente Sorriso; VÍDEO",
+   "fonte": "A Tribuna",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTUlTM0FzN1ZYLTVYMWtrY0Z0d0dGWGJEVDVzeU1mXzhYdU5YZXQ0Y01USmUwcUdXNlpyaEgtc1gySWQ4Q2JrOHFNTEpzWXRuYUZncWZDd25MSWQ4ZW8wSmNTVmx0azd1eXQ5SjRleXptWkFmZFFFeklaZnN0NVBfMXpPTDRvWUN3Sk1SNklSR3ZJb3Z4c2FwbHJWT196dFduRWU4OUlyRk1sbjJlTkRDN0dRcHJudUI4a1E5dEhsWG1qMnVyS2hsY0ZQVFN4U2ZwdzEyd3NSZG9sTWFmNXlJajVtLW1Zdw?oc=5",
+   "data": "2026-12-01T13:19:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "17imemc",
+   "titulo": "Ações de funcionários no IPO da Anthropic: o que podia ser vendido",
+   "fonte": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU2JtYVVXUm5OSWxnSzhRTWp5RU1VTDZ4T1NSLWdJZDNMd3BYTTI0YkNuRUFTeU0xMWlsVnVBQWJJZzVFS2E2RTMxNGZhN0FHeFBDYXNLbEJlTUw3NkV1N0txaWZrdUxaU3FSdTlQbVFzRFdBZWpiS3I0dFRZOU45cHJOVE43cmxRdHFpOHR6NUxwSEZzdXc?oc=5",
+   "data": "2026-12-01T13:14:34.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 9,
    "marco": false,
    "avisado": false
   },
@@ -382,6 +466,18 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "k4e5ae",
+   "titulo": "Analistas esperam que a oferta de fusão entre Tesla e SpaceX alcance US$ 500 por ação",
+   "fonte": "KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeXl1VXhkT0dtSEdMbTItMTc2LVdmNEVQd3BTRzBYbjlaQVY1NnB2TjUzcm5oVG5HR1dlaXZUZ2Vsb2l4QnE4S3BzRlF4aWF5cDdZeWxQSk1oVmxLMHJkeFdWZzV5MDllSE9IUWxRT1d4QkxEMDloOU94V0Jxc0MyVW1WV05JMU1hRUU4RHdhV0pkaFNVRXhxSUthLVZfLXA0cEZr?oc=5",
+   "data": "2026-12-01T06:36:55.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1776,103 +1872,6 @@
    "cat": "Mercado",
    "empresa": "Meta",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "qiplhi",
-   "titulo": "Novo update de GTA VI corrige bloqueios de missões, crashes e framerate desbloqueada na Xbox",
-   "fonte": "Geekinout",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMndsUVREQW1RblZWS0t5dXNRYVMyZUk3RHVVYXl3TkVmTmR2Um9xdEFJd1BGbU4xbHBOS3pUU1JDS3E2ZmdPbE9iSTV0aGNTdmtJM3BFMWRlYlBrTWVtM1FNZ1pNQzJsWEZxMHNPa01KZUR1NFBJeTFadFBzWE83c2VRcjZWc041cU5LbW1jOVIyNVFfck1HTUg4ejZiU1lfMVJjMmdJZ2lNRVljYnIzUmMzcS1lb0tzRXI3dA?oc=5",
-   "data": "2026-11-30T13:29:59.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1gnoa5v",
-   "titulo": "Atualização GTA VI: veja as correções no PS5 e Xbox Copiar",
-   "fonte": "Sopa Cultural",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oZUNHSFFHeDAyVmhYX2RlamREWmNwR0xaVmg1SE1WS2xFWm9vY1NCYkhITEM1djlrakVzR1RjT0Juc1ZVY2hHLUpPdTI3UVdfcGo3QmlmNWNDOTk2M2E0WFRZYzNaYi1PUS1UaVRB?oc=5",
-   "data": "2026-11-30T13:28:45.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1w8dxtr",
-   "titulo": "Atualização de GTA VI corrige falhas nas missões, clima e desempenho no PS5 e Xbox",
-   "fonte": "Sopa Cultural",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oZUNHSFFHeDAyVmhYX2RlamREWmNwR0xaVmg1SE1WS2xFWm9vY1NCYkhITEM1djlrakVzR1RjT0Juc1ZVY2hHLUpPdTI3UVdfcGo3QmlmNWNDOTk2M2E0WFRZYzNaYi1PUS1UaVRB?oc=5",
-   "data": "2026-11-30T13:28:45.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1zmnhz",
-   "titulo": "Nem o PS5 Pro é ‘potente o bastante’ para rodar ‘GTA 6’ a 60 quadros, diz Rockstar",
-   "fonte": "Rolling Stone Brasil",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUVVwcTRxQjZMOVVxV2U4WTBCRE1PdVMwRUxGTFJ0TjZSWnAyYTkxb09kUW1jT1BWRjYwTC1uVDdGZjFxSzlvTXVTa01MQWpaNVh1blFXaGRlQmN5X1pkWkFpZHV1VE1qWWV0SFRXOEVzVVItWk5LT1BkZXFxUlpBTE9vNXpwQmFOck5QYTdpT2phaXd1RDUxTzFldGdCZWw5ZDhWcXhuNHJBdjYwNWFDUndaY0hnZnM?oc=5",
-   "data": "2026-11-30T13:25:53.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1cxek5x",
-   "titulo": "Drag queen de GTA 6 quase não respondeu convite da Rockstar por achar que era um golpe",
-   "fonte": "IGN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVjNQcnFMLWdXTFJFeTdYV0pyWWNlbThnSE41Z3hCb1Z5bTNQTS00RDlCN0I0akxDa19pN1BxTWIzME4zUzdIeDFxVHdWUnFPYzNqdC1ENTh6UGQyR0dVanFmbVpuWGxXYk40WTVjcXZ4ZFZFVk1ucGJhc0x4b1NsTEtYQ05TdHJnX1dXZmVXZkhFTzFLU0JWbkk1cVNmZXZIY19Xc2ZRanVtRVhWSzRWR1BPM3ZZRlRIb2FFZEtoRl8yTVd2X09UY2tTb2U?oc=5",
-   "data": "2026-11-30T13:00:29.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17h9vpz",
-   "titulo": "Tesla e SpaceX avançam em negociação de fusão de US$ 3,4 trilhões",
-   "fonte": "Money Report",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT2ZIc0JhTVRjbjVjbVhER0YweTVyUjJHc1ZBMkZFTno2NEwzUEl4S2xqR3lTT3FCNmp1WUt5elZtdnc1RmVPNmlNM3ZGdnpkVkEtMkU2aVBGZllJLVlJNW9QNkpHSWU3SWZYTmFBc2xpY2txaWFrcWgtRmpQQk0zZ1lHam43UkVpM1BBSlhvZ2o0ZmozQm5DZ0dnUGIxRVJuVnpBVmpOMA?oc=5",
-   "data": "2026-11-30T12:55:47.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796043638432
-  },
-  {
-   "id": "175ot9u",
-   "titulo": "M. Dias Branco lança promoção nacional “Sabor Que Vale Ouro\"",
-   "fonte": "Giro News",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc3RCNEltMTNGNG1yUk9FbFlnVlVkNm1OTmdYVFpRd2d1YWFTOTQyUC16N1VrM2dRTEFzREF4QWltWTM2bjcweUFyRFh5SDVhNzUxaVk3ZU91SENmQlRZQXFWTm9kUF9zZmthbHJrQWpaYzUzLVR5QldhSmRibS1JTENfMWVNZWcxaHN4TjF0eFNCVUVsOE1PV3VBaG9sY3ZVa05TTTBRQ3dsbUk?oc=5",
-   "data": "2026-11-30T12:48:32.000Z",
-   "cat": "Lançamento",
-   "empresa": "Vale",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "12uuyek",
-   "titulo": "JBL Boombox 3 despenca de preço na Amazon e surpreende com desconto de 16%",
-   "fonte": "Oficina da Net",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMGYyUzhuSTBrbUpNOEpYR1N3OXg4VXUwWFdMOVczb0cwYVZ2NC1jR2RSTHJRWjZLbFdJWTQ5RnA1clRiWldTclpFZEcxNGg4aEk3QUtmYTQ3V2h6ZXhPT0t1UW1kM1BjTE02bmViVDdkZmxNbXlnSnI2M3pieEZ1NG8ydS1feWNEV3BKZnJRT19qVFVYTHo5UzI3WHdIM3pJZC1CQUhIYWVjNmM5RVpDY1F0MlpRWW5RYUHSAb8BQVVfeXFMTkpRbUU2Z3Qwc1I3N29xLVNfdF9uUkM4WmktMjRrZzdGckQ4d3d0d2dFbVRxSExhb2JaS3MxWU42YUJJY29PdFE5cDIwTVkxUzAyTDQzdVRkd3FCaUZHdEg2YXdFZ2RUODJhVlRvYll0OHN4RFRvWk5JNXNrMkVrWG0xcUQ0OEtJVnphOXBad3d5SEVpYnlkWVR6Umx6cTRMcEZ4VklxRVZnZ19aYlRlVFNvY2Y0RGZ3UmJVN1dKNjg?oc=5",
-   "data": "2026-11-30T12:43:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Amazon",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
