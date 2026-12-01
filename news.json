@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T14:30:32.208Z",
+ "atualizado": "2026-12-01T15:00:34.470Z",
  "agendaCal": "2026-12-01T10:00:33.587Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -72,6 +72,30 @@
  ],
  "itens": [
   {
+   "id": "r33ley",
+   "titulo": "Netflix cria novo selo de cinema com ex-chefes da Warner demitidos após fusão",
+   "fonte": "Canaltech",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeG02bjZJUGpxVzF1d3R6MXBlVWZvMHF0ZFhNelQ1Z3lVX3NZZG1LTXJabTh2eFlFTVFqck90VWVFREd1V0Y2T002NXlEcEhmSy1iNWRPaktENmVBTWFNMmduWE93emNENjFIOHF5WGpkYjN5cWt6XzFKTm12RVlUMkthODVpeXpTVTdnY08tYWwtN21SZEZRYkJXc09LYm93aUR6dFQtcVJvNWpGN0V1N3NnZWdTWTQ3a0E?oc=5",
+   "data": "2026-12-01T14:35:04.000Z",
+   "cat": "Corporativo",
+   "empresa": "Netflix",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1vh1k5x",
+   "titulo": "PERDEMO! GTA VI PERDE O BUG DOS 60 FPS, MAS MELHORA OS GRÁFICOS NO SERIES S!",
+   "fonte": "Xboxers",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS2J0VVEyWUxLWjcwWkhtSzlTUk9JZjJmQzlSd0xZeUwtTy1HUEJtOWk0b3FvLVdSQ2V3ZUZxYlRMY216dU1EZHpCVDFXdFFFUHFpX2EzN0R3WUdxeVZlUjdsanhoLUNDZE95aEtITWdRbTd1M1RCVy1qS2R5b0NOZWtZanVWa05MRFpab3VJdFRmNFg1UkdVaDVYWW9xZw?oc=5",
+   "data": "2026-12-01T14:29:54.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "24i6y2",
    "titulo": "Dangote Petroleum Refinery levanta US$ 2 bilhões na maior IPO da África",
    "fonte": "boca.com.br",
@@ -79,6 +103,18 @@
    "data": "2026-12-01T14:29:33.000Z",
    "cat": "IPO",
    "empresa": "",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "lee3ct",
+   "titulo": "Balanço 2023-2026: Artesanato do Vale do Jequitinhonha movimenta mais de R$ 2,5 milhões com apoio do Governo de Minas",
+   "fonte": "Portal VV8",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTC1nMVlxU1I2c0R2c1YzTHBMVlZQdVltdUxnUGZIZzVmNEFXX3o4UEJiQXNiV0JKOVNJenFvbUQzemJCOFNDZGxXR0hobDYtZVhHeVlUckp1S3JUdVhCdWRmT3FnRUR0QmZUemxnVVNwLWs0aVlhRDB2b1d4QlFySmZPWERxZDJoUXpNYmNqNDdVN3RYWnRNbVhCajlrSktDOFRUVEJxdkphWW1DQ2FmdGt4R3JyX1VKMXJMd2c4aW9PRldpbWRBaTFkNWpjRG5teW1hb3FHU2FUMHdyZFREY1dmdDI2ZWY0ZWc?oc=5",
+   "data": "2026-12-01T14:25:08.000Z",
+   "cat": "Resultado",
+   "empresa": "Vale",
    "score": 7,
    "marco": false,
    "avisado": false
@@ -1407,6 +1443,18 @@
    "avisado": false
   },
   {
+   "id": "1yvy4lc",
+   "titulo": "Cyber ​​Monday: GTA VI e gadgets devem impulsionar vendas para US$ 15 bi",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcFgxcWZXd3BncDBfS2k4NW4xUmVycHlWNDh5QmQzLVBsZjRTeFh3dDRENkdrTmlfMXhLcU1EdEdHSV8xVkotRmdqWU1RVVhMNHFXbXhTVnhfNnpfalRndGlhOVZ2UDRkNEhmdWxkenNCMmgwMWJJVl9NVzE5N3djY1ZMMlF0bXJXaGJfQTBFRk5kMWxUTEY5SWhReWkzQkVGN0NXV3l3b0ROU0RyRGxTVWREZWR2eVlFMGRjRXl6ZUd0Zw?oc=5",
+   "data": "2026-11-30T17:28:39.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "13qdlpc",
    "titulo": "Apple comemora 20 anos da linha (RED) com lançamento de novos produtos",
    "fonte": "Mundo Conectado",
@@ -1823,54 +1871,6 @@
    "data": "2026-11-30T14:21:59.000Z",
    "cat": "Mercado",
    "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ewbc1a",
-   "titulo": "Consumo de carne de porco deve bater recorde este ano, com carne bovina mais cara, mostra relatório do Itaú",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOQmU1eGRQbEVhVmFmbFlDTHc0YnBLaElJWGxLRlVUUjRKZUR2Yk03aFFGUm4xbVdocVBlT1pxTmpaMW5qd0JOQW9mdTFJR1dacUloRHdSalVfbmdpREd6dFBwV3JpdVhzc19fTmpQeUtIbGhiRWNUQ2FXOUR5OVVfRWdsNWFMWktjR1dCb3N4ZW9UcTkyeDBvdFNoa2VSVE9DX2ZfU2JUbHNzZ25nMm9GYk5vRmZIYzBrQi1MYlhmc0hkQWFKdkNrZVRSY3dFSTQ4WGxTM00xVGZpLTZkbGcydHRZdVNMVTZ2a3hHeWtIbXBLVkYwR1F6RzJRSFRTQVg0TDA00gGSAkFVX3lxTFBxVWlOOGpvcHh3MUVYZTRFd19aanhYN3dfYVBESVN4ZS15RzdHNDNaVEQtUHhpTzhXMURuNDlnMmFSVktVUjc3VmFacHZ4czhUOGxfSjFuNkZ4NVRnbHhkLTZjSlBhOHdpb3dCclV1dmoyTHVBSHNFdS1XZVVybjIxSWV2QnY5Qjh6SWFOU0xiZVBrM3VPYlRmcFNTWnpqcWo5c0lCLV9OMlZVcEZwS19kT1V0aFlJbEJVT296V0ZMa0NpZFNzcVhmblZXSUtvNFdyLU54eE9rb1k2WGtwbF9LXzgwcTBUdDc1TVZVWE9sRlBSYmZJOGhCZGlSd0V1aEpzNW50MjFuVTQ3NVFYQXNEQ3c?oc=5",
-   "data": "2026-11-30T14:13:21.000Z",
-   "cat": "Movimento",
-   "empresa": "Itaú",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1vh02zg",
-   "titulo": "Banco do Brasil (BBAS3) tenta recuperar 21% de queda, mas precisa vencer resistência para disparar",
-   "fonte": "Guia do Investidor",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZHIzdDcxV2VuVWlDRnZ0bmhFTW5RMGVjVkxrdmhYYzM5bWV6NEJrM3ZYNDNVUmtEZVJtbkE2TVdmWmZQWUd6bC1zZ0NKd2N2ZTktV3JkTjBPU0c3eDNKVk55T0IzYXR2YWNxRktRUnJpdm0zU0xkY2d5X3ZPZHFpaTJHX3F2eUI0ZENvb3FHc0doYmtCTXNENmdoYTN5WDNoXzFFZEo2Mm1XWDJseFdPSlAyLUJOUVpzc2g2eXlNaThDZVBEdVh2c2s3Y0F3UG5M?oc=5",
-   "data": "2026-11-30T14:12:34.000Z",
-   "cat": "Movimento",
-   "empresa": "Banco do Brasil",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "93a8y8",
-   "titulo": "Bradesco Vida e Previdência lança campanha com Tadeu Schmidt",
-   "fonte": "O GLOBO",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPLTRIQVBxOUQ2b3prZzhrVHRyUFFhNWh6T01zRWV5MjZ0Q1BFMWw0elloU0Z5NkhrZnJMVlhudlN4VnFST1Z1NXUzUy04SG1aSXBuUXMyXzE4eGtvZTdzOE5FOGU1Y0sxYzN1M1BkbWs1Wm5TZnRldGh6WGVXT0xlWUFwcXhDcUlqTDA2UzFzUjAxWGpGdWl0bVBfckxFMWd6dTZBNTZVSElUMWx0M09OVklkNFpNd3JWcG9mSC0zdXQ0SFhQa1Rjd9IB1wFBVV95cUxPRmFOOURKd3VyNVJUYk12Y2x0enFEWTVQOXNiTUlvZ0NXYUpxSHJiT3d3Q1JTanNGbkNBazJldUlsM0N5ZWlKWE9kS0VhZFA2d2g3U3FwNjZybVVKM25Xak94NjRaaEMtckRpY3FYTkNrNVAwYXJnUnFwM0doanI3dkk4dWVFSXA0MWc4cjZfVm5PSTJad0dOendGU3RVY0tLVmo2dVYtdGRJZktHSmplbkh3Z2xaY2p2UjAyaDdnUjU4M2FXajZZalVvVGxLc0Z5aU1uOWpPbw?oc=5",
-   "data": "2026-11-30T14:07:16.000Z",
-   "cat": "Lançamento",
-   "empresa": "Bradesco",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "45y1j6",
-   "titulo": "Amazon lança Quick Docs em dezembro e aposta em IA",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa0l2VGFZSDV5Wi00bkF1NXFVOTg0QnZFUnUwNmZyMHJRVXF6OHRfNGFSaDB0dFVEeVlnZEUwaHlHUXF1MHF6SER3UWE2MWxVbGtrUU93OXcyOUpfZjlMb0FSMjZSVkg0X1c1anJPaDBGS2xmQmNCVGs1NzJrMVZZTWlVSkxJNXpucXZlV25jSlRHWHpJWklMVWI5c2tTQQ?oc=5",
-   "data": "2026-11-30T14:02:14.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
    "score": 6,
    "marco": false,
    "avisado": false
