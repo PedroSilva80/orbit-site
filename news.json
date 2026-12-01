@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T09:00:35.647Z",
+ "atualizado": "2026-12-01T09:30:27.136Z",
  "agendaCal": "2026-12-01T04:00:30.371Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -63,6 +63,18 @@
  ],
  "itens": [
   {
+   "id": "gmgb74",
+   "titulo": "Tempo real: Ibovespa acompanha inflação no Brasil e relatório Jolts nos EUA; veja os destaques desta terça-feira (1)",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HajF0cXd3aVpJQ3dVZUx5UkQwcjRxb2hzZ0Y4MEJuSTM4VXdrdGVBVFo5YUp4MzFoajVqRTFvLTRjTlFjc1l5cndOa0p0TGtBcmd5bEpMVjNvMWEyWXhseGFPVzQxbjlpQWFGaHZDQQ?oc=5",
+   "data": "2026-12-01T09:00:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1edy5fd",
    "titulo": "Ações de IA perdem força no mercado global e petróleo sobe na primeira sessão do mês",
    "fonte": "Bloomberg Línea Brasil",
@@ -106,6 +118,18 @@
    "data": "2026-12-01T05:36:15.000Z",
    "cat": "IPO",
    "empresa": "",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "oyzbpm",
+   "titulo": "Funcionários da Rockstar rejeitam criação de sindicato após lançamento de GTA 6",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX01mTVF3ci1Yc2tUam1jWTB1QkVOZkZXWlE2ekZQbF9DQ29SREtaQ0hmREg5dTZDU1dlR0RTV2hVTncyeWYtLXJhNGpCNmJVbG1pVjNRSUlmdjZYWFBoVk9VX3lnRnFjUm1fTHZnbmFrM0lDSHJMR3I4cC1zME5XM3Eyd3RlQWdvN3lOQWZQai1RcG5QUDhsMmFISnlMUjNXdHpHeFRwbG43N0tlZzExT0dKMVZndjN2X1BYY3dxN1lZbXV2SnMwOXJR?oc=5",
+   "data": "2026-12-01T05:23:31.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
    "score": 7,
    "marco": false,
    "avisado": false
@@ -1841,30 +1865,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "kevn2i",
-   "titulo": "‘GTA VI: The Album’ é a primeira trilha sonora de videogame a chegar ao topo da Billboard 200",
-   "fonte": "Hypebeast",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGtIR2tKaDdMNTZ6aFgyeTBkb01jQmxZZFdHLXhzUmRpV0hyRjNsTlMzZXlmNnVrUm84cGpGY2tVNnZaZV90MUdadXVDVXhVdkliTUlxU0RxdV95RlNOalBBTmJkNklMcjNGV0N5TFZTS3JRemFPQjJsbGFaWkZETGlpQjdiTW9LMTZmZFhlUk5jVnQ4SXlPVFU4dXRJZXNmdDdxUnhTamJnNmxDNTNMTUxkZFNjdE1fZ0x4TVVLd0phQ2FBV1pXcw?oc=5",
-   "data": "2026-11-30T07:10:44.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1dz6km3",
-   "titulo": "GTA 6 vende 53 milhões de cópias em uma semana e supera sucessos como Pokémon e Cyberpunk 2077",
-   "fonte": "O GLOBO",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPd19mdEtKdEZabTNHNHdCVG1zVi1OMFlJbGtkdWFEREx6NXdZTURHVFFkM3B6WDNnbXRQODVHUEIyb2d2aWpoS3lweF9Id0t4SHpKUGJyU2JZMU5YUDhublRiSVYtQW9Xbm9SeThILUJiMG1LY2NDaUJYTXUzRU9TQVVwVE5mMTlnQ1dPSmp2RTFieXQzTU5KYUljUXJVYjRXZmVOc3BBOUM2QkN4TWdOYUwyMHlHSmxoZUhGOXhiQTJrYUNHcXZLV29VMnR2QkhPTVJhcFFibk8tZFRpMXg5M3ZTMmJ5Y0XSAfYBQVVfeXFMTVVoNG1hVExPMWM5UEZyQ3dJNzBsRFN2RlRHUFB0YktDSUhjZVc2dVo5ZGdaMWtZQjAxRmpmX3puNm1BcFJMbngwUVI1Vng2V0tZZEsyTktHMGZJNXNXT2pRWC1Cc1dUNDhjWS1uRE5kamxrMnZlNGIzbGdRNHFDZFJoYXp2Nmwza3BHVEp1Q0pBb2pqUUxqZnF2M19LOXFjd1owcE9JT1V3LTkxVHhCRVhuMFBHWXVDaks0WExXQmUzQXNKc2d1WkdpRlJuVTZZcTdZZ1NjZFEtdjJwSl9fSEdxX1dYMTg0ZllDdTZON2lqd21pRmJR?oc=5",
-   "data": "2026-11-30T07:00:01.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
