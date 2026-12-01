@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T19:00:32.708Z",
+ "atualizado": "2026-12-01T19:30:28.980Z",
  "agendaCal": "2026-12-01T16:00:33.733Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -120,6 +120,18 @@
    "avisado": false
   },
   {
+   "id": "980l2o",
+   "titulo": "MPDFT investiga bloqueio remoto de iPhones alugados e aciona Apple",
+   "fonte": "Metrópoles",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRll0RUo3c2M4RFFxaUtfUDhHcUptc1lpYTcwVEVxMjRVT0NRbzRxTzFaTUZzRkM1cVNTNDBXREN5RXVQS2VOV0tIaDIxNmVuSWU4V19NbzhYMkFMVDNWbHlaZFJRRElIbWxqUHBpSzVhNzYweExrUXFrczdjQzlqODFlX3QtU3pFRVBkOVZDWXRGM3JnbThUVjlTZm1lY1pXWjhiMUVpNzZneVZyNE5jZzFzeTd6MUJVVVE?oc=5",
+   "data": "2026-12-01T18:00:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Apple",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1r8kmnv",
    "titulo": "Filme de Meirelles na Netflix com Pattinson ganha trailer e 'lembra' GTA 6; assista",
    "fonte": "UOL",
@@ -146,6 +158,18 @@
   {
    "id": "11v9n93",
    "titulo": "Helton Simões Gomes: Amazon lança IA de código aberto e entra em tecnologia alvo da Casa Branca",
+   "fonte": "UOL",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQkM2Z2d3TEJJRWxxMURoYUxZZXE3elBQS25UaDFIY3M0V1ZydlVFSjI2cTYzN3NHa0VIVjdkSVFZSXdfbzdMbHUyT1BpOTNkS01DUUwwTml6ckZfNjRlWnB1dlhVTFJNVGRfeFdRMzZBbmVKWUMtTEk2OE5PdldOTDhOQm9Xek5iQmFwQXpQenVXUnJIUi05LVlGQjFvSGNMR0wzWnVNRGZwbjJwV2tDXzJ0ZHdoUnU3blBNUjNEZGZDRlZaTEVNbXZvSWRoeENvMHBqYTVLVFBCd1RKeXc?oc=5",
+   "data": "2026-12-01T17:45:17.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ee3wpg",
+   "titulo": "Helton Simões Gomes: Amazon lança IA e novo chip para escantear modelo chinês de código aberto",
    "fonte": "UOL",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQkM2Z2d3TEJJRWxxMURoYUxZZXE3elBQS25UaDFIY3M0V1ZydlVFSjI2cTYzN3NHa0VIVjdkSVFZSXdfbzdMbHUyT1BpOTNkS01DUUwwTml6ckZfNjRlWnB1dlhVTFJNVGRfeFdRMzZBbmVKWUMtTEk2OE5PdldOTDhOQm9Xek5iQmFwQXpQenVXUnJIUi05LVlGQjFvSGNMR0wzWnVNRGZwbjJwV2tDXzJ0ZHdoUnU3blBNUjNEZGZDRlZaTEVNbXZvSWRoeENvMHBqYTVLVFBCd1RKeXc?oc=5",
    "data": "2026-12-01T17:45:17.000Z",
@@ -1398,6 +1422,18 @@
    "avisado": false
   },
   {
+   "id": "viw12b",
+   "titulo": "Amazon lança pacote de aplicativos com concorrentes do Word, Excel e PowerPoint",
+   "fonte": "Mundo Conectado",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaHVNR3Fub084S3pERVB3cnNJNVI3czhOOHdEeEdoZUFKLXZyMWNEVVRIUGd5NEw0d09KQk1IRTNQVUZsNUxtYTR0WV83dEp6T2F0QTF1NDVtT2lRc05BZDJKVm5vVDRzUHlIV3U3MUdNLVNNbkFuelctOS1wb2NKQW9MUjZEV1E4ZjBYZDNyV3F5NlIxNlFEanNiZmNneEstX09xazZmOGVzRkNLUG9FZFlkYnhFbDJtU3NVTVhIUW9zZw?oc=5",
+   "data": "2026-11-30T23:54:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1cqbfj5",
    "titulo": "Netflix lança hub de Animes com recomendações personalizadas, ranking global e muito mais",
    "fonte": "TudoCelular.com",
@@ -1838,42 +1874,6 @@
    "cat": "Resultado",
    "empresa": "Banco do Brasil",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "y3gkm8",
-   "titulo": "Panini anuncia coleção oficial de cards colecionáveis inspirados em GTA VI",
-   "fonte": "Conexão POP",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMGFKenBlRVBEeGpEY3g5cFlzOE1RUlkySHhlUndLdjIxUVozMWVnRGlYNHk5RFhXWjlTREhBV2VhNEw2NnFMODdtQU9fenAtMlRCc1NVMkRTdjRSTGVTOXluaXdxZ0tZQnJTX1o2aTJsQXh5d1h4ZHpZNDJ1NXhNdk9lVEd3UFVhd202WEkzbThLZEMzN21FYTlmci1FTWxxdGU4?oc=5",
-   "data": "2026-11-30T18:52:40.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "p9qzkz",
-   "titulo": "Fusão Tesla-SpaceX: sinergias, oportunidades e riscos para investidores",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSUFYLTVxY2pnQ0l3NXJvNEQ5VmRCMGstWVVFbEJEdFF5ZFJHNUZaT3NXUDVHdHhXSTl5a0RCaDBpWGFhSmlDeWVnZlZPZHNZb2hvWUNIbFRKQ3ZLcW1GS0Uwc1MycC1obXczSHVRcWNLWkFaNkZpT3lqdlpUYTB2ZC1lLVBUVTVCU2EyZDdIbldUbU9pWmJURnpZWE41NzVaTkprRVUxTWJRUzJFYldSbmVIaVVydlVva245U09hSmhHUQ?oc=5",
-   "data": "2026-11-30T18:48:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "wa3dn7",
-   "titulo": "Por que as ações do Alphabet estão disparando hoje?",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTE1pYzFGazViMV9FcmhHWW93NTlHcFUxVWVWRjNfdEFTZmhIc08wdzR0TkFCNFk3RzNOQWw0QUc5dmUtQXpESGpCS1RHR1lfNXllOENOLW9tY18wb21jYTlPVTh0ZS10b0haTG03Z21pUXE4ZDhGSkxhYXZ1TEpxV2QzTTJPUkFyQ19qbW9oMFdrM19sb29yOU5LN0RzUEZFTU5FNjk2ejVtb1VreWFGXw?oc=5",
-   "data": "2026-11-30T18:37:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Alphabet",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
