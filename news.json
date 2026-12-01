@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T18:00:33.134Z",
+ "atualizado": "2026-12-01T18:30:29.245Z",
  "agendaCal": "2026-12-01T16:00:33.733Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -71,6 +71,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1x6jf69",
+   "titulo": "Itaú nega invasão em sistemas após investigação da PF contra hackers",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX1F5VkdhUHN2cm1rTjVxWGdLQ19acVU5aVV1N08xclloMl94cy1OdGROdjQ1OV9pRk5XTlVLSHNibWZ5WUdIRUdSLXc3eWloOEM1alRGSVFYMDhuRjhxNzg0dFJCZTJ0c2FpcHFZS2h0QTRYc2tBM1NmdXdRYnhEaTgyS0gwWk9sYkVCRThrMA?oc=5",
+   "data": "2026-12-01T18:09:43.000Z",
+   "cat": "Risco grave",
+   "empresa": "Itaú",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1r8kmnv",
+   "titulo": "Filme de Meirelles na Netflix com Pattinson ganha trailer e 'lembra' GTA 6; assista",
+   "fonte": "UOL",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3R5d0VVSTBLZERXYjNKN1pxWXVOeWNhRXNaZnlNdjFoSFJoUmJNYTBJbXVaM2FtNmMwTXJyUEZRMVJsWnlMYktDM185Vl9JUXVmdkVjQzBiU0o3Q000TkZJLVhUZmZTQXdjQjlFcFl0dk9WSEpwV1Jid0hhemtjcXlfUkZEOVdsRWplMG9tMlg1Zkxsa2pqdUdDRHNGemFyS0dGbERqS05aOU1vWE1Odg?oc=5",
+   "data": "2026-12-01T17:59:39.000Z",
+   "cat": "Lançamento",
+   "empresa": "Netflix",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "7cvw5q",
    "titulo": "GTA VI: suspeito de crimes nos EUA teria usado nome de protagonista",
@@ -228,6 +252,18 @@
    "avisado": false
   },
   {
+   "id": "67vgt6",
+   "titulo": "Banco do Brasil (BBAS3) dispara 4% e ex-presidente volta ao radar; entenda",
+   "fonte": "Suno - Investimentos Inteligentes",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPanhlRXFKUEZ3VWpyN2VaZFR3dmRPR2VwRWt2dXJhZXdqOEJ0YzZtTlJxRzFHbzc3U1RxMUtaNWFXYTNIYkZ6eHItRThpMm51alJpTW12ZUtDQURjLUVXRlNvX0hpSHdqWGtJaUUyaE1FaklYd1ZLdzhPaGE0N0R4VXBHNXRVU09ma09j0gGQAUFVX3lxTFBJQ0k5RjJRVVZRQ2VKaF81R21WTTRnOEN6U2I1WFVpejk2ODFKcmc4VGU1c2ZxazlzUlJFX0hNWm5XczgxWWtYNkFYNDNSLUl2cmNVWm1rOVRMZFpJdnlWWmtDdUw5OGZBT2g5TlNsTGZuRVJBcy0zekNSU0owejZUU29wSkdndTNMcGVxRFUzXw?oc=5",
+   "data": "2026-12-01T16:55:14.000Z",
+   "cat": "Movimento",
+   "empresa": "Banco do Brasil",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1rjla3y",
    "titulo": "Casa dos Animes: Netflix lança novo espaço dedicado às animações japonesas",
    "fonte": "Fora do Plástico",
@@ -235,6 +271,18 @@
    "data": "2026-12-01T16:48:53.000Z",
    "cat": "Lançamento",
    "empresa": "Netflix",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1wz4ogb",
+   "titulo": "GTA VI: túnel secreto esconde Desert Eagle lendária e carro raro com nitro",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tTzZFUTV2Wkljb2h3WVZwTDV2Vm9uRXljTm9hRkNWQlh5VjlKN0VrV3pSWUVwVnNwUG5ZX3dTQjZpajNQTnVIS25qdVNybkJab01BMHl0eVdhTEFQVlBBQy1YTm4xZU10dUZ6NUstLWoyN0psbEpPTnV2dUNJdw?oc=5",
+   "data": "2026-12-01T16:47:17.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1825,54 +1873,6 @@
    "data": "2026-11-30T18:08:00.000Z",
    "cat": "Lançamento",
    "empresa": "AMD",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1wmuv3d",
-   "titulo": "Jefferies rebaixa Ashland após aquisição de US$ 4,7 bi pela Clariant",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb1JWRnNBVXhUaWVKRkxOanF5d3c0Z0NLQjBXVWd4eUdMTng1UDRqQ3pZY3NHbmJFWmNCbUUxcFdfVU5DX09tRTlPMTcxeGdTeWpaM1EtZTc3ZGJBYUp2MVR5TXpCT3M4a1AzelN4VFpNV2R2aTZiQl90UkQ4b2NLMDRMaXJieUlkWVR3Q2J3RkRUMFZzNVNOTXAyVjZScm9pQUJYM1ZZWmt4TFptSXJxMTN0RkVJbjA0RUdRbFBYZGFRS1E?oc=5",
-   "data": "2026-11-30T18:08:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1yzdw6w",
-   "titulo": "Fusão da SpaceX e Tesla vai gerar nova empresa com 30.221 Bitcoins em reservas",
-   "fonte": "BitNotícias",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ0x4U0k3YW5IUzJVZFZpUHgwa3pJZTFkbEE4bk1WTTlybng0UUFSdWF3ZGVWckRsdDk5QW4wSHdxbHA2VjlpU1dsLWc5WDdBWkUzZkNIZ0RrOVlxVFlmXzFZYkJsNHFhNVFtcmt1Y3lZUFdGM2lVY2xZSHgtRTdTUExZZHdqYms?oc=5",
-   "data": "2026-11-30T18:00:52.000Z",
-   "cat": "Corporativo",
-   "empresa": "SpaceX",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "aniwma",
-   "titulo": "Rockstar acaba com o glitch que desbloqueava o framerate de GTA 6 na Xbox",
-   "fonte": "IGN Portugal",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMjFpTXNGRmJ3VS1RcHR4Ul9uRFU5ZVRnczRydFNtdzNXNmhLZGJBdEtnOUhkemd6cE13amRiMmlRelg4blNsLWxMaVcxazJVSlRmRGlKOUlzdzBJU3JlVTNKYmgzckpGX0NkRXZtN1Bpamc0a0JYRld5dV9GWlRWMm5ldk5CeFJvLXV5eGRoZ21kWk9qOXYyd3M0M1AzNnJ6azYtVGdneGUySm5jWUQ0WmhVMkJ5UkJ0dkpV?oc=5",
-   "data": "2026-11-30T18:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1cd14d5",
-   "titulo": "Petrobras (PETR4) perde recomendação de compra do JP Morgan e afunda na B3",
-   "fonte": "Investidor10",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONWpobER2RlMzTzhrWVBZVlY3SE1pck9CN3hfVEFGLTR2b1BaZi1MdjdNZVpRc3d3QkdidWQ1ajZWZFZmemMteU42bEROcTNfaUg4Y1hVSEhNek9aRTJITlFzc20wRGJaUkxoaFJ3QjlPN3RkOTJuTHBzOUhCSEduZm9Gc0lzNGVvWjJUWVEtNkZ2SDVTOTJFMXRSTVViRFN2N1Z1bkFxQTVzcDVENXRjdWdnakFpekhZ0gG-AUFVX3lxTE9IdGsyVnF6d0tPQzB6eEtJSlQwUFUyRWFuY29rWVV3MTdmdmJweW9hc0RQWU4tV1RwR3RwUnVUOEx4UmozbzEzWjlkMjVleXdZdnFOQ3VyRzhLZFZGRlJrVzk3c1RyNjBpU0h1cjUwWDE4MFRPV0M3NGxwUlFETWU1cTFXUGpRMTd5eUY0ZVlzYmxTdUZTbjVEUjlUSDhYeVowcWhSd0dmd3VTOFBUWDJBNWtVdDZpMDFYcHhERWc?oc=5",
-   "data": "2026-11-30T17:59:57.000Z",
-   "cat": "Corporativo",
-   "empresa": "Petrobras",
    "score": 7,
    "marco": false,
    "avisado": false
