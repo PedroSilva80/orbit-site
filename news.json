@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T20:00:39.248Z",
+ "atualizado": "2026-12-01T20:30:29.462Z",
  "agendaCal": "2026-12-01T16:00:33.733Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -71,6 +71,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "1dmgk3s",
+   "titulo": "Meta lança \"Tamagotchi de IA\" com 5G grátis e bateria de 24 horas",
+   "fonte": "Canaltech",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTWpnY2p1N18xa1NDU0xWeEFMcU5XVktoQVQ3SWM4R1ByVXJzYzVHaTlUaHBoTWlDTEZ5LWNoalZLNmR0dHZLdlJacERmVldoR0FoZ3FGTkxSb19ISkJMOTlmaWZ6elE1c0JzMndheXdXeXNXdi1wMVc2aXlZYzJ2bENTUms2LVFlOGtMc194NzBTQVpKdHM5Uk41RkFNbzA?oc=5",
+   "data": "2026-12-01T20:18:40.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "13tl0o3",
+   "titulo": "Balanço do Setor de Bem-Estar Animal registra 2,5 mil castrações em 2026",
+   "fonte": "Diário de Suzano",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcTZjczh5OUhlekgzUl95bS03WEIwckFNUUNrS2o5elBvcl9YVUVubHVmMnQ1NFZzXzJRNC0xZDB3a19YRXhRbEsxdHBBbmVmam5TVmdDY1o0ZDEzTER2cldaNWdnSlk1LXhYcVdRUl9TdzYxSTk5NkJoLXMtLXRnRy00c1BmeWM4ejdkVE9GOXQ0djVKTzVKUV92S1l6cnN2U09rd3Y3QXN0VGdqUGVzanJkQzZ6WjJfRTdqSFFaZ3NaNnNnZ2JMSg?oc=5",
+   "data": "2026-12-01T20:06:00.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "10kwn8m",
+   "titulo": "Amazon lança modelo de IA com pesos abertos diante de possíveis restrições dos EUA à China",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcHUyaDVQcjEyWHpBLVA1VTA5Rmp4VVNlM1Nhc281S2dxdF9Hdzc3d2NHdUdqdExtQ3l5MXFmRDJ3YWM3TjRHblRUVzdFVFZWaEtRbTI1dFpMMldoc0ZDY0JyV3FTZ1IwNG5TaUNGWWFsc1BZYWhwckVyakhQM3RQQm5Xb1dWVWVXd25NZHFXdFYxay1XNy1KUDg5QnBGZVJfSm9WZ18zelhsX1BaTG53ZlItNUpYSUROVTV2TFlXVnBrYVBFaDVXaXZtNXo?oc=5",
+   "data": "2026-12-01T20:06:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "cx7nkr",
+   "titulo": "Altas do trigo e do petróleo sustentam recuperação do milho em Chicago nesta terça-feira, mas B3 segue pressionada",
+   "fonte": "Notícias Agrícolas",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNbExlTGlxaWhTVEgtelROR0VzMFZFLVJ2YnltOGRHNUVrSTNqdXFqZ0ptZUYzZVc2WW8xajZIQ3hhQ3daMGdSNnNuTGhmaXllYXBvWGstQWUtM2VRNy1PS1dwWDM4cUZKdnRydFZOdjV6NGxQUWExU3ROd1IyR1NaSDVxX0ZlbVRqZVFNbWpzb0Z0U2VjRXZURVh1QXlqRkpJWlYydVlxS0pHYVhDOFI1bF9DVVJfWlpKbXo2MWd6bjVhOWZqRVM5djhFNkIxejUzM01qNTQ3V1ZUQ3JtY3Uyc2FiNE05M0VxbEI3bmQ2UnlHUkgxRGFweGc2dVotSXZHdTdnYUNpaThWUdIBjwJBVV95cUxQRFNIRUZmVy04WWpuX3lQb09halNlc0VZY0xKX1VpQW9FM0phVy1pRXUwckFmVW9ZRTlaX2V4VFlTenQ2elp0WmhmWWpjbW9UdTlRcExzTVhJSTBZeXMxbFo5RlZrVGVJb194aVdab2J1WVBzcUV6bmpZWTcyMHBFcmFwV1lvNlIzMFR1Rl9RU2ticVBENFhHbGZLNzBXY3JDRTE5R3R3UTJRcnBjU09zVDlSeE80Q3ZnYzJpTTBLYTh2TFU3Sk9oZkxaRHUwbGQ1X3V4SWloMmxaMDdVeHBaY2tqLXU0U2F6dENhbm55MEk4RUZyeEYwT0pYei1VZzJTWGFka2M3al9jVllSQ3FJ?oc=5",
+   "data": "2026-12-01T19:57:52.000Z",
+   "cat": "Mercado",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "zn8o9p",
    "titulo": "Petrobras lança novos produtos para o mercado de gás natural",
@@ -464,6 +512,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "sile0h",
+   "titulo": "Ações da Infleqtion disparam graças à Nvidia",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Pc09qcThrV0J4aFFqMkNGc29OS3BHVm16UmdRcERFOTUtblBIMXdXMG52ajE1dldGN2RpU0YyWUtFWUx4dmFkcjh2ZjR3cERUN1Z4b2hnSEM5cUUwNzZ1N3hpLWxrZw?oc=5",
+   "data": "2026-12-01T16:41:02.000Z",
+   "cat": "Movimento",
+   "empresa": "Nvidia",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1814,66 +1874,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "878p8g",
-   "titulo": "SpaceX e Tesla negociam fusão que pode sair até o fim do ano, diz jornal",
-   "fonte": "Poder360",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZnRHeWMzeXZjaUN0QVROcXZuVHZBeHFRa2F1amVlRHZfQWVVOHNJVnlZWDhLSWktZTduWVBmcGtuTXFDT0NHblA2bGZJZG96TWstRk5abkFWdmRDd0Zrd0JYbUZnV2dncnlUd3NNalZvUU9CMGtzQm43RGJINzUxbW5rdS1CVHB4NEVaVExLd0FaMUF2N1BwZFBqdi1ZYnd3ZUkxaVZpZncxWHJEMC04WEotUE5uVllUcTVsTw?oc=5",
-   "data": "2026-11-30T20:16:15.000Z",
-   "cat": "Corporativo",
-   "empresa": "SpaceX",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ryvcfo",
-   "titulo": "Ministério Público abre investigação sobre decoração de Natal em SP",
-   "fonte": "Diário de Suzano",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMng0X2dwVWZCeDYydlJMeWpfSEtmZjRrZGNaa2w1VzJueTNzeHp2S3liV0FLT0tNWXdlU0hjVEVDZFZDc25SNFkzLUV2dW8tRzkxNjRlbnd3SS1XWUJ4SFRYZkgzVlZMdFc3UTdJXzNXUmxfdjVNNy1Yd3dMZmhkampwMEE5YXRZdFRVc2d3UTlnX29GcTZyUUM1RUI1Q3FqUVlMaGx3S0NkNmJvZF9CckdKVlRodnJnNTkzcTRRNkEzZw?oc=5",
-   "data": "2026-11-30T20:16:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1awx78e",
-   "titulo": "Apple lança coleção vermelha para apoiar combate à Aids",
-   "fonte": "Money Report",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRXE4UjRUQTNBZV9ocC1tWE9fY21oVUEwT3FkOF9lbnFpRHFRbVE2UFFUOUpjR2hQaVktNnVCOHVnTERGM19uR3dic21RS3VRYzRFZ0lDWnJMN054Zi1hM3dzNk4zUHQ3N1dZd2lzMEt0VTU2UFFJd3pLNjRkWWpYQ0xPcnNfMnMtM3gwSEtINW5FUEdFcnNJR2lvWnhjQQ?oc=5",
-   "data": "2026-11-30T20:04:03.000Z",
-   "cat": "Lançamento",
-   "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "10dn59c",
-   "titulo": "Bradesco Seguros lança novos episódios do Universeg Insights para capacitar corretores",
-   "fonte": "CQCS",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdTd4NGxzTnp5RlRPb1U4N3RHcnNUODNfNlVyN2Q0eUpRdEUxZ3Bpd3NuZ2YwTDQ2d1Vnamx1VUZRTERVVXpuTGJFRktoYnNhZVVaVVVWWW9xTEJOSWJ0RUs3TFVuakE3d1lIeVJ5ZjZSUVJTRml2eDZEeVB6d0E3MjVHTkRtU3V6WklURzI0R3BpcDVWQWdWUjctZEZOcnpWUnZnbkxiMVdiUmNic3NsckRZTkFidw?oc=5",
-   "data": "2026-11-30T19:57:54.000Z",
-   "cat": "Lançamento",
-   "empresa": "Bradesco",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1q6d6a4",
-   "titulo": "GTA 6 recebe segunda atualização com mais de 100 correções; veja o que mudou",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdXdMdWFWUldqeXRwOGFCZ1NCV3J0bFFBN3RtZ0tVZmZBbS1ILXNTdDk4UEh2MWVtYTR6dUJnejN4d3FmNjVGeDVKQkNOMWljUzRiUTNKVGRUZlZKREpOUGotZFVVbE4zaFVvbTRKWi1weXJrYkZ1WGJYMXNYSTd3SFBtZGJXNE5DSzlSMzFubmtpRlB6TlBSVHdkaGg3dVJ6TmktdDZ4MTBSZk43WGxNU0VZQ2dkcElkUXZTOW4tSk1kYUxxTW9xOHFCbWd3UdIB3AFBVV95cUxNTzluR2l5bU5ya1hmRVJVVVlXdUdaYmF3b05BdTJxYklRNUU4a3E4YlJxMEh6S0QxR0dZYlpNU2ZxaTB1cDFWdzdTVC1BUFZ4VWtBWWlfYnVXX2tISWVQczR1UjBNNnJFUFRCRWpnR2RLTXd0eDRoOWZkNFlwU0Z1MFRQQlBDVVk4U2tOUlhSbGVLV1NWUWpqcHNrNzF1R2tkck5LSzl6aGd0bG5lUHBnVTJZQ1dLX2tJSWxJS0JWY1dLWU1SOUxvYlJ4ckRCZEhmSG1UQTRWSmRYT0Ew?oc=5",
-   "data": "2026-11-30T19:44:02.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
