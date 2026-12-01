@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T02:00:30.939Z",
+ "atualizado": "2026-12-01T02:30:27.751Z",
  "agendaCal": "2026-11-30T21:30:28.485Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -70,6 +70,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "jzheb0",
+   "titulo": "GTA VI por menos de R$400! Jogo do momento para PS5 surge com desconto na Cyber Monday da Amazon",
+   "fonte": "IGN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcjczTjBEUHJlczlEMUxJZEJoYkI4VlhycGJNRDd1SDFvSWpwQnFIOGZDSWNqS2NNZ3k3aGI2WDAyMEdmUjhwa1Z3cmJMZ2tCV1BKV01BRTVLTFIxS0JPSGthX2JLRGpfZW85TjhSZkEtWXRxWV96VWVTUFR3SU1QN0VMUzZMSHdXUndkNkgxTldZejRMLWtSTC1OcU5yWnNOWll3MUFqS3BJUVBNWWstOHBjd0VyYlZyZnZTaFZPck1HMV9tX2RhUnpR?oc=5",
+   "data": "2026-12-01T02:25:31.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "18fz1nx",
    "titulo": "GTA VI: todos os carros da lista de Randy e onde encontrá-los",
@@ -1860,18 +1872,6 @@
    "data": "2026-11-29T23:10:55.000Z",
    "cat": "Mercado",
    "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "wt0vjq",
-   "titulo": "Google lança Gemini para o setor da saúde",
-   "fonte": "SAPO",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONmQyN2FCODlHX3h0VHZHN3Z0QU1wQjhpdFdic3lGM19pbDI3RmdxMmk5R2RsRERzMU9mMmctYU1aOUF0NE1WdFFISm9nVHlKdF9oRGx4U2h3M1FyVXRkZGtwbTN1eFRZSjlHTk1uS19LZTlseVZMVzZsOC1aek80N3h0VE9rei1PSGhTSTFwTk9xZEU?oc=5",
-   "data": "2026-11-29T23:05:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
    "score": 6,
    "marco": false,
    "avisado": false
