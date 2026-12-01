@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T13:00:33.914Z",
+ "atualizado": "2026-12-01T13:30:29.121Z",
  "agendaCal": "2026-12-01T10:00:33.587Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -72,6 +72,55 @@
  ],
  "itens": [
   {
+   "id": "ymj5wl",
+   "titulo": "Ibovespa hoje: Caged e Trabuco ampliam chances de cortes na Selic e ativos brasileiros mostram melhoras nas perspectivas; veja destaques desta segunda (1)",
+   "fonte": "Empiricus",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPakE3THFXajBTTElnYS1EVTlwbnFqQUc5eThsNHB2WHpqb0hoZzRqTHVKQW1OdEVId0pfUVZEYnJJbHNVck5Nbkg5ekp2ZnRXb0tGaDIwQWQ5UXZEbko3SUE2U20tcGV5V2h5bGJDMWswUTlMdGRZV3doSnlmSk82MkplN1JwOHY0akRLU2dDVnV0eVZNSllnOU9aZWd0dlFjaW0yRkRCY01lZ0l0cXM5UlVjQXFPYnNvekRVY1BvZDYtRWlzYXZ3Y0U4TkcyQmJKOXJCcEZEaTJtZFltSGEwcnVnRTlnQjFudk16TGJUbzJrRWVTTFNRanlKUzR1SkVSSmQ2Sy1sTGJOb09QT0xhZkxJX0NBODN4bEdJV3ZPWmZoSnZWSWEwNEM2WklPZUp4?oc=5",
+   "data": "2026-12-01T13:28:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1gesppu",
+   "titulo": "Itaú BBA projeta moagem recorde de 660 milhões de toneladas e produção de 43 milhões de toneladas de açúcar em 2027/28",
+   "fonte": "revistarpanews.com.br",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTXFwdWZOTWN4TGlXVUhJZGxhT05Ua1RnSGM1R2ZlTDZyUWRSOFM1eUswQk9JeHNEQ1NIcXNnVHctX3IwRzlkRzJTaUpRUkFuQkhCX1RQM0owZ215anZNeEpjUTBfNzczcmZYMUtmaXczUUlmd1RRSkYyT0pIczZySmhTdGgtT2ZEc3N6cGdFSGJoZXdhV1VfaFF5b09VMEZqMEJWS3lPNnQ4YXFUQXdHRTlEaUpOSXFKQms0WDJGZkZlU01Ub1BCa0dKaDBqNW90d1VPQkl0ZVVva0hqZF9iZF9MNA?oc=5",
+   "data": "2026-12-01T13:23:58.000Z",
+   "cat": "Movimento",
+   "empresa": "Itaú",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ertbzm",
+   "titulo": "QI Tech compra a Finaxis para crescer em administração e custódia",
+   "fonte": "Brazil Journal",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVmR5Smx1dVdvMFJsOWJTU055djdPZ29YV2xfSmlVbDVxcmRXaFBVcHJjbGZCeUxKRmRBeDR3cEo3dldSMEFfMGtLb2hlemw3SEhwaVFPVHN4aW9TNnZYMmRlUUJsU3FZM1B2M1RTc0FIeUUzcUdwcVE0V3o3c0J1Wm1kYzB4X0kzVWFSUGttZVFnLUFuRHc?oc=5",
+   "data": "2026-12-01T13:20:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "19899vv",
+   "titulo": "CEO da Nvidia depõe ao Congresso dos EUA em investigação sobre envio de chips à China",
+   "fonte": "Rádio Metrópole",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWGJFNjNZUVdNcHRXZDRURmFpZDd0WHBXOThtX1NCRmNFMGtTR1pNaXdjUnp5ZVhjQ0hQSldTOFBYRFEwQjFycEZUTFdMUkxFNng5dGF2TThVTU4tTFNXb1ZvVEhTLUFMUWJKWTdVbzZJTUthTkhHMUhPYURHMFh2dnRSNTE1VWo0aEdSbVVab3FUWVlzVllmV2Y0TmJHa2s5MnhrNGxyemx3cThKODQ3VE9SSVVabFdLSnk0ek0xU1VxSUZIWUNHNkxvNHpuUS0xWjJpWWVHVV8?oc=5",
+   "data": "2026-12-01T13:09:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1796131829121
+  },
+  {
    "id": "1cfp42r",
    "titulo": "GTA VI recebe atualização que corrige falhas capazes de travar missões",
    "fonte": "Tribuna do Sertão",
@@ -109,11 +158,35 @@
    "avisado": false
   },
   {
+   "id": "1xevqoq",
+   "titulo": "Empresa da B3 aprova grupamento de ações na proporção de 4 para 1",
+   "fonte": "Investidor10",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdkhma0hXWGU1d2RUZ3VDRG5jSFBZUzdKLUQ4Yy0zOU5vby15SXBZSlBUZkNNSGNTRklzcFV6SVd1Ni16OGhvbjVtSWFUc1JOQjZPUHpZTFpPNXNINjNjbFp1bXIwQVlxbUw4amczaFZ2Wmh5OGEwRWVONWN3TWdET0JnTy1sV084bHJCcEZDS3JJamRqS3hPN2JmVlprYzBOSmF1SmJTOHNZcHpiQ2JN0gG0AUFVX3lxTFA0b3I0bENWX0VHb3NURHlwQmlpalJKVW1uOU1wSEs2V214dnRBajhiUHBGTGNLc0NRa2VmbUJUdmkxY1YxcXJiU3ZOSUtiQTU3STdXVVhLeDZncWRrdk16OGtGY2RpRm1iNUtMV3FaV1VKWXFGbU9ZTzhwUE9xUXQ3dlZWVGpZRFN4R3JQZUpTcUt6eEZHQUtuYVVqYldScklvRWNPWUdjMzY1OW5GU2dwbmVSLQ?oc=5",
+   "data": "2026-12-01T12:41:02.000Z",
+   "cat": "Corporativo",
+   "empresa": "B3",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "tuv69z",
    "titulo": "'GTA VI' às vezes parece mais 'The Sims' do que um 'GTA'. E é por isso mesmo que eu adoro",
    "fonte": "Terra",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOHFKRDd4Mkw4ejF3WnNhWk1qMVpUVkJ2Zmp2X1puNktkaGdYNXgySmVKZ2FfSTN6OEJRTUZrZ2pDYTFGZXFvMmhSaUROamQ4dy0tZUNMOTNiaFRHREZibUFjSV9GNWlqWGVJeVlqY0d2QzgwQlExRUJkUW8zUlEyTWV2OFB5OFJCOGljMWh3RktfaGtDN284aVRMd1hfSnNEWHZWR2xXVFZ6U3VpS2JkOUxrYVZfcEFaUXVVS0FxbTNfc0RwaWs3UW0yVHF1R29vdE5UVm9rV0o1MXYwZDdKRjctUzRtNUtuRER2dFN1Zw?oc=5",
    "data": "2026-12-01T12:39:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "zb09sh",
+   "titulo": "GTA VI lidera Billboard 200 com álbum do jogo",
+   "fonte": "Webitcoin",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zbEFhbF9QR3VNaG0xZndaZUo1ZjR0Ul9sajBQTDBtWUIzZ05NMHZiUF9acVFNUzFUXzU3UjVxTUtVU2k1Z242SC13U2EwTG83blE3M1k1VjVFYVFvbTl5RU9XNEVPa1pEaXBnaDRwNzdLT19aZ09KWVp4Yw?oc=5",
+   "data": "2026-12-01T12:31:25.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
@@ -177,6 +250,18 @@
    "cat": "Movimento",
    "empresa": "Nvidia",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "y5s3u2",
+   "titulo": "WSJ: SpaceX e Tesla podem fechar fusão até o fim do ano",
+   "fonte": "Let's Money",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IMmZtdUdzZTJsczJIcG54WFRPckZIRXh2cE5YVFJXTkxnVGlZc3NVbS1oYmk4cy1INkswbXI1V0JScVRvM1Fya09lVmtYdHg5WEd3Z0FyWTZ6bFNpYjNFYzdIVmxYLWxlaXNncXFFUldDQ3dnbzhZ?oc=5",
+   "data": "2026-12-01T11:35:07.000Z",
+   "cat": "Corporativo",
+   "empresa": "SpaceX",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1574,6 +1659,18 @@
    "avisado": false
   },
   {
+   "id": "4osoet",
+   "titulo": "Meta real de inflação facilitará redução na taxa de Juros",
+   "fonte": "Instituto dos Auditores Fiscais do Estado da Bahia",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQl9FOXd3VTJxN3ltaDk2TEdKSUVnV1ZKdmxUV1l3aElxa01mUHkxVmJMSUNBS0k3RTFwbklLaTYtc2JyWkR0UjNSckFpZ1laZXBNVm43dzluaGZDZEVGb2FhSHdaVU4yd3NxU3VoTEo3X0J0bDM0NTFYN2locmpWNS1YRy12ZTl0bzNXdlpDd2F5NTF5WHc?oc=5",
+   "data": "2026-11-30T14:21:59.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1ewbc1a",
    "titulo": "Consumo de carne de porco deve bater recorde este ano, com carne bovina mais cara, mostra relatório do Itaú",
    "fonte": "G1",
@@ -1776,104 +1873,6 @@
    "cat": "Movimento",
    "empresa": "Amazon",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1k6d2hj",
-   "titulo": "Votos na CVM aproximam varejo de novos derivativos da B3",
-   "fonte": "Let's Money",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NeW5kcjVkZDUtS2hLYmtJNl81ZEt4VnBSX3lMQVp4T2lhc1Bnc0oyRHJ6eXpiRy1qdHVjQk1PVnNEQk00b0VMUk1rSnJlR2U0dy0tSGliS1hzU2tSTENDQ01mcWVLQkZDeGljX3gwLUl0Mm9wSEtxRWlB?oc=5",
-   "data": "2026-11-30T12:42:19.000Z",
-   "cat": "Regulação",
-   "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ucxc76",
-   "titulo": "Anthropic salta mais de 5% após inclusão oficial no índice MSCI, prestes a romper a marca de US$ 100 em dezembro",
-   "fonte": "TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbmpvejJBRmpPMXR1TTJPejV2emJWZXlXNWN0VUdWQU54dUpGNmp0NXN6eTlmakt2UlhsQWRRVXU4b0UtTktGa09KQVJ4UUpCRG9qSUx5WldwQ05BSnp4ekgwb3VvSWRBSXY3Zmlsd295bi1Lc0VNU2pRZDUxRkUwbGFiR3ZqaEFTQl85NDFoQlRUTjE0VmxiR0FERkNvcFQ1eXc0ZjNBWWNucnRCRXlENlhWZDE0cjNYa0xYbA?oc=5",
-   "data": "2026-11-30T12:32:29.000Z",
-   "cat": "Movimento",
-   "empresa": "Anthropic",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ysqnkz",
-   "titulo": "Com mais de 50 milhões de cópias comercializadas, 'GTA VI' se aproxima do top 10 de jogos mais vendidos da história",
-   "fonte": "CBN",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUE1BWDVKMXZ4VUF1TjU0VFBuT0FGdXRvMExJbldoN0k1ZUNCUTVXNUxFNGRZSUFXVVVmMzN0VGY4dDZCekFZYk9GR0xaZi1KN3ZlQlo5emxLbkU2N0c1OU1OY1VqYUJ0WG9JQ2xMUENCbElkajFFRlQzbjVHTVZ5Sl9OWGNob2Yyb3ZvMTJTaS1qZkg3RVRMUW9KTWIyamVUTTZaQmMyRHZ1Z1BXVnRuSHl3TlE3UDg1U196X2xkVE5iNVljM2oxbjhJNUh1bmQ4NVF0WDdYMzJtamlacjRDcEpOb05jUm0zX3hoWGZQcFoydWh6aHfSAYQCQVVfeXFMUEF6TGxZTW1FY0NXU0NBMnN3Nk5uMFA3V3ZONU9vU1FDOWlUdW41aS1mdm1NV3hTcGVwajQyb29IZkdmVlpNRnJaZ0FJWFNjNDVBTW1aU29EYjFiRmh4Vmp4VzY4MGdZNlpJLWlGX0FuUEdJdVhpOTkzUFBOWWl0LTZKVGlMZDdGbkk2b3JVcmhPZFdjNGVNMDVLU3dvTTl0QTMwZjFRVkwxUHlFdk9PazNVcEh0d2NCYW1iWVRFMlNqcWFjQ0FGRWJITjVxbi04bnBDQjB4N2FBZlFUa2lKd2h1cWtKUXRrRHNoSl8zYjRlOUxwVG5EMzJBUVk0d3Bkc2g5SFI?oc=5",
-   "data": "2026-11-30T12:31:48.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "pfewhl",
-   "titulo": "Oppenheimer eleva preço-alvo da Take-Two para US$ 300 com força do GTA VI",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS3pDa3JXdWxORnVCVkkweGtZMHBSYjNRT0RtOUgwZm1KQkVlNzY0SUdURzB1c3V6VFVLSFNfUU5hTWlPeWRHUmVQTnRHX3psSmZyQzhBMHgyWi1lT3JNZl8wNWlNWE9TS0YzWm1KQVdjRlBNV0ZSZTdBMEZMUnZCRnFZdkxseHd5U2xYVVAxZGpmQTBOaGp6V1dPLVFzbnJjZlpYU1UyS1VweTUxYVQtcWJrcF9qY2pKUUhrU2JGUG5hR1NUQWJDQw?oc=5",
-   "data": "2026-11-30T12:22:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1j701t1",
-   "titulo": "Fusão entre SpaceX e Tesla: entenda os planos de Elon Musk",
-   "fonte": "tmc.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51c1lVd1pOOW90Rk00TnlhcU1YRDF0NVU1UnJYV2RpV2tvRU9qZWpYWko2S1RURXdDTzYtdDVRYlNTRjduTEVXZ0c1aHBVMVlvb2RGbU9xQzdHR0lpeEZCVkYzSmswN2tI?oc=5",
-   "data": "2026-11-30T12:21:11.000Z",
-   "cat": "Corporativo",
-   "empresa": "SpaceX",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "rtb747",
-   "titulo": "A fusão de US$ 3,4 trilhões entre a SpaceX e a Tesla enfrenta um problema de US$ 480",
-   "fonte": "BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KSDJfTUFUamVNVmJWWDZOSkd0dEtfeERoVmpqZE1HYklsMmZ4S0dNNjBaS05ETkMxbkVKYnVQMGZsNGpjUjUxclhMLTNMbzdWR0RJcGNQT2ZQOFJ4U2NOMzR4OHZKSlRSM1E?oc=5",
-   "data": "2026-11-30T12:17:46.000Z",
-   "cat": "Corporativo",
-   "empresa": "SpaceX",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796041830853
-  },
-  {
-   "id": "12f0fe2",
-   "titulo": "Refinaria de Dangote capta US$ 2 bilhões em maior IPO da história da África",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaG9QVzNxLW5hZlhhMzFkVTNLOTZsYVk4WTNHQnZJX0xNaWZtejBZSGs4MWdSR0JYYlRUbnJkVmdtY2xPdG5TdjY0dG9NUU1DT1lOcFBIRHo4WFY1TGxwY0h1OGplOEcxVGtGXzYxbTBxUjY4UjU3LWVfMXhNN1RXaGFvMEtOeEdTTzN2bzNKZ3NrWm9MbzQwWUdINlF3RklILXBxckVncG1IS3c1NEE?oc=5",
-   "data": "2026-11-30T12:14:49.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796049028753
-  },
-  {
-   "id": "1psicbx",
-   "titulo": "A REALIDADE BATE À PORTA DE LULA: MERCADO PIORA PREVISÃO E INFLAÇÃO ESTOURA TETO DA META NO GOVERNO",
-   "fonte": "Diário 360 Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaC05dUJyY3VHTVMyRXd5c3pOOFpiem1nQ2lLbWF3RFVvWm9TbF9xc0NhT2cxWHUzenBrU0x6ZV9MUk5iVTdWNHNkdnNpalVHMDdNeUZGNER5ZEUteXJMdXBOOTFrX1ozYUFsMXZmMXczT00tc3lGNm43b0lxX2ZXbHFjX01GSFh4c2dfa1ZWLVV1Zm91dWZ3NGQ2U0dPSll3VHlrUDZKLVZob3FyZnlXWjNkRkVJYUQ2ejFobFg4MFpmVHA3ak55aHFIeDhfeEda?oc=5",
-   "data": "2026-11-30T12:12:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
