@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T19:30:31.374Z",
+ "atualizado": "2026-12-02T20:00:37.777Z",
  "agendaCal": "2026-12-02T17:00:36.243Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -56,6 +56,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1agfxu4",
+   "titulo": "GTA VI: como deixar a mira igual à de Red Dead Redemption 2",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdDBtVTg1dHUtZWNKSHNCQmEzMUtGeEFlUHM0b0tBVWFvOXRWRnRjV0Y3OTdHOWNaVW8wQXFkc1JPaHhwTmw5MHNKRTB6YjRtWktCcTBrRDl2Q29qQ2NQSEVodkEyQmZOSU9CRGNXcGZpRDExTHV0YVlseWcwRVVEQU5n?oc=5",
+   "data": "2026-12-02T19:42:24.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "12r3fws",
+   "titulo": "GTA 6 | Take-Two derruba mais ports não-oficiais e cita versão oficial de PC",
+   "fonte": "Omelete",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMFN2T2lIbERtc1lvRW5rUTg4VlU5MS1SVzZITGNHUllDSGNhaVhhZG1lOW1PWEhUbnJ2dTZ6OWtLOGZ3ZGNtWlJtNUhSdFRFQ2ROa2pheW85QVJSTWI5OC1PNFVRVDdGZEgtNzlHOUdHcUJBQlNzazFGVXlSaFhMSzRfTmdFT2NuTlp6YjVEVG8tZVc5TnUwc3ozcjhFQkoycVJGa0ZRMGY1Z3M?oc=5",
+   "data": "2026-12-02T19:32:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "lieyne",
    "titulo": "O Assalto: Netflix lança teaser do filme de Fernando Meirelles com Denzel Washington",
@@ -137,6 +161,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "gmvm6w",
+   "titulo": "Advogado da Nvidia depõe no Capitólio em investigação sobre suposto esquema de espionagem ligado a Huang",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdUF1SmNqUEl3TnBzMmxGbF93c1Rrbk8xSVR2QjhIT2psX1R6WXRPeWxWNHlQaTV5M0pLOWozMHFXTS1wMTA0MnVoN1hSQnh5elpmSzR5RGd3d1NIWXotWjBHMHltUFBEUEhSM1ZvNW5VRk1TUVlOS1F3RHAxREpTbEFhZnhPZHctUm53S1lZRFBxOEJrYXdUMlpnOENnWklGY1pDNU9KVERURGpxU1QwRC0tTGxZbkNneTY4YUxHV3dwNWx0cHhZR3YxWjBWQUhoS1VuWV92Ti0xRHB1UzhTemZOOHhlSVU?oc=5",
+   "data": "2026-12-02T17:46:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -547,6 +583,18 @@
    "data": "2026-12-02T13:05:00.000Z",
    "cat": "Lançamento",
    "empresa": "AMD",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ov0wza",
+   "titulo": "Amazon lança chip próprio e amplia frota Nvidia",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUVpOSXNiZk51ZElCTUo1TG54dU0xMzVLVWlDNDhBQUVJQVByeEZTTjNmSjJDeWhZdlp2NlRXaG1EY25xcVlNbEk2MDBOUk1wcHY4YlAybnNTWC1BdEwwUUJadmRGTDF2bGtUUTlTQ1hrM3JaSkNGNExXSFoydXN0VGNkUmN0d0pIV0hSakJad0Npakh1SFdnaWNB?oc=5",
+   "data": "2026-12-02T13:03:19.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1810,54 +1858,6 @@
    "empresa": "Nvidia",
    "score": 6,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "172daku",
-   "titulo": "Disney lança aplicativo unificado com conteúdo do Hulu",
-   "fonte": "Jornal de Brasília",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbEI2QmdaZDlDYkVlUmYxblRtMWE1cFVLSGFUbzZKZmZ6OVpDNnF0MURZNEUxWVpJQlhMNXk1V0dYeUE3TXdjVjJpRzZ5ZVkwX2JJXzdFZ0VoNkhBQUNlYXNsa3VaTmh6emhfQkpzWS1Hdi10X2JPekhxNXIwOGkyVzk4WGRRZ1dRYk5BdnctVGlvb2phdHVpcExJd1JGdURlUmhJclk2N00yamZrdVRuTnQ1ZWpqNDRrVlE?oc=5",
-   "data": "2026-12-01T16:19:50.000Z",
-   "cat": "Lançamento",
-   "empresa": "Disney",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1f677cw",
-   "titulo": "Galípolo reforça busca da meta de inflação e diz que expectativa é de moderação da atividade Por Reuters",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWlYwRzhtQl8yNkhyNFlSQ2JtUWsta1FjeVBuVFd2VjB5bHpKWHFsQ196Wmh4R05NRHhMb0tJd1Y0UVdFQWVXYTh5UC1KaU85aEtEZDNqcmthS1RTd3NacXc5dG80di1qSmdxX1VCaUZmR0F2U1dmX21mMk1TeW02UG1RSDVmN054NTY4QnhRZmhaZndhT2NKaHVjM2tRV19lckdEMVg2a0xucGM1cldXay0tVlMyZmRpRDgwTEdNelExaW1zSEtqWUQtWXN5a3F2d01lT2x5amY?oc=5",
-   "data": "2026-12-01T16:03:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17u4ick",
-   "titulo": "SM Entertainment amplia seu catálogo de artistas com compra da agência do STAYC e UNCHILD",
-   "fonte": "Portal K-Pop Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTER4SkN6eVRSd2VEdWhMU2Y3WVJFVEtaQXI4SWhLYWtnek9WX1pxNXQzRWtJVGF6Z3BhdFFPSm53M0VZR1R5cTdfRkRZMlRiRzhodUpqMnROLXB0T3kycVV2dlZMNU5YeEl6TVZ1N3BzZEhla0NXRWdGR0VyY2M1a05CYmZRQVg4LXVEY2hvVTAwZHhPNkdjYU9RUnNZdEJGbmJqX0JxcUkwTUVwc01NVVJTY2V6OHFYQUxV?oc=5",
-   "data": "2026-12-01T16:00:14.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "oxd149",
-   "titulo": "Prada vira 1913 Group após aquisição da Versace",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnQmVhTlhCQXpoSElZUDI5UDFSOW9HVzBzakdVWDZIUGZ2SGxLV0N3ejVzMVdmZ3RfWllDdEhsUUs1dDMwX0stM3EwUWRGZHFKQUxBR3VRWUZtT0pmU2Vzd0ZrTElycVFMeXFUa2wtbk5vSVZEZUdudVgwZlNXUQ?oc=5",
-   "data": "2026-12-01T15:49:55.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
    "avisado": false
   }
  ]
