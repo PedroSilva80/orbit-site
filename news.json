@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T17:30:27.415Z",
+ "atualizado": "2026-12-02T18:00:42.561Z",
  "agendaCal": "2026-12-02T17:00:36.243Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -57,6 +57,78 @@
  ],
  "itens": [
   {
+   "id": "1690f7f",
+   "titulo": "GTA VI pode receber conteúdos especiais de fim de ano",
+   "fonte": "Combo Infinito",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV3hNZlloSUtvSnRObGxtMDd5VmRZVjlRWnVDY1dFMFljLTZMZ3FDUzQ5cFNKeXVpTTlVY1BDZ2VCR19pT0JoUnVUeU9fbGFUZGp4Q0ZCb3l6alZLemdjQ3NNYzlVLWJqN1JiSGFJRjVxel94U1JuUGtvT2U5OXJka2kxMThmQ0FrTGhZaDlnTUk?oc=5",
+   "data": "2026-12-02T17:49:34.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "qvw5oi",
+   "titulo": "GTA VI no PC: Take-Two intensifica combate a versões não oficiais...",
+   "fonte": "Combo Infinito",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaGJRdEVKUC05ZFRPdGRtanJoNDBiZEszTHNfYkxtc3hpYlNmeGlNMTdMY3JIU29fMEV1d0JvYTdwTnU5UGNfNnp3aEx3M1Y1Q3VXNzBSMFE5TXhXR1lNSDBvOFlsaWF1RzdaWkE1ay1FNm04ZW5MTlFLejhxMEVrQkd1STZ0bURLLW5wS1hjUTNnZGl0QVE?oc=5",
+   "data": "2026-12-02T17:49:34.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1545nx8",
+   "titulo": "Take-Two derruba 7.800 ports de GTA 6 para PC que estavam no GitHub",
+   "fonte": "Canaltech",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbkZGY09SaXRHQk1NVVBwX0QtX3Y2Q2tueUFwcU01VFU0OVpJdHlfSVd3VWRmemhvZDV6OTBocnNUZmtMUGNVa182UjViVVBTc2tJZGI1V3BENGh6NnhSTHZscmNFMmNxbnBzcWlmNll1Vl8tbmZCeHE5QnVCMktGYUR6S1o2US1fR1NnZmRyeDc0YlNlWllPbm51UHV6dXM?oc=5",
+   "data": "2026-12-02T17:45:04.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "17g2xra",
+   "titulo": "GTA VI: Sony teria oferecido reembolso após falhas no PS5",
+   "fonte": "Combo Infinito",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVF8yMEs4NUlRQVlaRzFod2ktekJ4WHBkR3RoczYtaTEzWUFvMmxsQWJsWlV6X2pZT3NRTHZDSUN0akJVZmpjemhDT2RFUkFoS25iZFNmS3dFTlR4RDZIOXU5SGdmRnljeWpsSGRlZTB2VnNrQVE5amxYUjV5akFrcE1Oa04tSkY4?oc=5",
+   "data": "2026-12-02T17:44:34.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "e1tgei",
+   "titulo": "GTA VI: Professoras alertam pais sobre violência e riscos do novo jogo",
+   "fonte": "Gazeta do Povo",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY0pRdDhpMU1nM2xXU1pZZ1pfNG4tYTdIM3h1czQtbldRTERVVXZ0NDFoZFhSZWFLbGZ4RV9LWE1MUUxncFY2cVd2Ym5Jb2ZmWk1GVFBRdDRMT3lWYWpTQTQ4azhNQTZDZ015VXNvel9LTmJkMG5yVG05TFUwdVVlMDA2VXhSNnFCeXJHOUw4WmpaeW5DZ0p0ekRPU19wNHE4eF8wSDYwd2ZEYVV6?oc=5",
+   "data": "2026-12-02T17:37:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "18q2nfu",
+   "titulo": "Petrobras: Magda Chambriard sinaliza dividendos extraordinários em 2027, mas condiciona pagamentos ao excesso de caixa",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQc0pFSmcxZ2hyYTl4NjExeFZGWjZQYS1DNHpMMlp2cGtKWjhtc0xsRkdoc3FER3EyWndPLUtjVVdmbWF5UExZd0kwMGZ6UjlrNmZmSDhFa05mNFJ6OUpiLVNDOHhITE1PSkZuakRMYWE4U0wzQUI0QmNDZ1dsa0dBczhUcjNLQ2N5NldTdkRZQ1pOZjVORzVtQ0RBOS1FTlhGRjlRaGFKakhzN1JCeXEzZVlJS1c1WmVLaV9iWmlPLWI1MjRSM2Q3ZjI0VmxCT2lkYkxlTWdlVmpTLVRITGZfRFIxSTRzenM?oc=5",
+   "data": "2026-12-02T17:29:37.000Z",
+   "cat": "Corporativo",
+   "empresa": "Petrobras",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "lyf7re",
    "titulo": "Take-Two derruba milhares de cópias de projetos de GTA 6 no GitHub",
    "fonte": "SITEPD",
@@ -64,6 +136,18 @@
    "data": "2026-12-02T17:27:46.000Z",
    "cat": "Lançamento",
    "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "cuq2rl",
+   "titulo": "Anthropic lança aplicativo do Claude para Apple Watch",
+   "fonte": "Fast Company Brasil",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa2pXQ2lfWmNrMUN3TzZfNjgxTmprN2lWNEIyWGh2OE9LTW8yU3VNQ2tYVFlRU1VPc2JBbWJkMEdFVlJPTjB0d2VrblN6UEc3YjVKUXdLTDJBUzFoODFJQXNvOTlHV0s1MU8xSWtzX3hfX0k3V1lfTXZWcjZ5Wm1USnN1Y29SZw?oc=5",
+   "data": "2026-12-02T17:02:41.000Z",
+   "cat": "Lançamento",
+   "empresa": "Anthropic",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1773,91 +1857,6 @@
    "cat": "Mercado",
    "empresa": "PRIO",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "zwvtzf",
-   "titulo": "Petrobras lança novos produtos para o mercado de gás com opções mais flexíveis e contratos de longo prazo para indústrias",
-   "fonte": "agência eixos",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVEE3cXVyb2I5VTdfb1duLVFsNVFSOUMyQlk2SnBYbEh4SHh2VFUzeDRNVndIbUJrY2RDTGxWaElLdlluN0FJam1qTzdTMkszQUNMT2t5czFlZXEwVks5VEdSQ3lIUzZmM05nQnJVckdfeUoyUC01am5nLXEwZ1FIT0FzMklkekdNczNyUUJFbmRNUEFuM3hpZUFMUnRMS1ZGRDJpQ1BrSzZMbDNxQjZvd1BZM2JIdGZNajFqT1REaGFYWXBDWEpQYUJWU2tJd2p0Z2ZGMmlLd1lpckc1T2JobTFsdHhmT0JRSkRjT2VyZGFpN3RmTlVrTElMQ2JlNVk?oc=5",
-   "data": "2026-12-01T15:16:32.000Z",
-   "cat": "Lançamento",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1j0ulwa",
-   "titulo": "AWS reInvent 2026: Amazon lança ferramentas de IA agêntica e nova geração do Amplify",
-   "fonte": "Administradores",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNHpJTFVBcllSdXJSdjdiakNFNDVsSVl5bWZmSVJkRkFEQXdySjhvaHhOM0dZWXdFN3RpbzItSzBVV0U2QTI0QkhRbDlrMldIVDI2VTk5RDEyVUpxWldNZUs0Mlo5aDBCUWY4Yi1FWTNJbWNTVHVGUk5LbVc4T1lPem9xUVluQ2loT2VpOV84ZVlEQW5EbklRWA?oc=5",
-   "data": "2026-12-01T15:16:03.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1r88crv",
-   "titulo": "PS5 exige atualização obrigatória para jogar GTA VI",
-   "fonte": "Jornal de Brasília",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTVdhZVRfOXlsaFA4QVBaQXo1V2cwNFk5WmIyNW0zLVZYaXB4QTNWaGJycGVRVlVNOURBbUk2LVo5Nm9GM3JUTmxxX3NRZUlfeDdtbEZmdU1uVmVJcG4yZUlLak5UTE1tamphTjNXYnRlTGk5eGl6VVhZQklPb2Z2T3VTdzBKcXdYX3NiWGEwbTFvTEQtVTRFR3I0RFZfZTUxaGZpN1NNYnhRdEtINzlSVkhzcHVuZw?oc=5",
-   "data": "2026-12-01T15:15:45.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "yq7cyc",
-   "titulo": "IPO da Anthropic atinge recorde mundial com US$ 81,3 bilhões",
-   "fonte": "Jornal de Brasília",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOGVJSUVpNmZkbHVzV2lOQ0FyWThHQUp6SkRJck1QY2JsUTVtdGczdDZEenRwM1JXbmt4RlI5N3FlVDBiYUlKOTFUaDE2UjZVTXd6SjdPaWxSSGMzUWhrRGNvY1g1enNIemhlM3g1S05hYUlzdml4NFdlM19HU0VUN1BlN0ZNRlhOcU9Sd3hFVHRHb2FlU19IbTVaNE0tMTM3Q0FaN191djRUSjRxZU5Mc21DX3lBeDFrcmtmZzVPRQ?oc=5",
-   "data": "2026-12-01T15:13:35.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 11,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796139034501
-  },
-  {
-   "id": "5xiwy9",
-   "titulo": "Anthropic estreia na Nasdaq como a maior IPO da história",
-   "fonte": "Jornal de Brasília",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTXB2SzA3UlJrdlFzS0JmSE1YVDFQejkwWXV3XzE3ZkRXM05TZE1Qc2xhV1ItTlRuOHFVREdWZ2NIV3U1SXhSNFRNUXFpN2RlRUxZZEhKZUt4dlJDclJLaU9nT2hQdmpGUkJDc1l2eXBoVFZtRHR6U3hsLUhmZElsRl9ROXV1TWk4NENUREh0SjhHM0NWeHFjUUJ0NjZDOER0Ui1lMXY2UTJJUGdRV0o5ODNNc09wZVhYREliMA?oc=5",
-   "data": "2026-12-01T15:13:07.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 9,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1sk6uiy",
-   "titulo": "Novo patch de GTA 6: aqui estão as 117 mudanças na atualização da Rockstar para PS5 e Xbox Series",
-   "fonte": "Terra",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSTc1cFYxY2VaUHpxTTVXVW5RRVFHdVMtVVpnY2ZHV2RBQUJsbGVOM0xDaUdVb1lTSmNfSVBpZHhPdDhpMVcwWU5UUUpIOG5hSnFHN3lUUVhLV1daSWRWTHJRWTdac0pzYXY3bG9Udm5oNzkyM2w4WGx5RUFqMk5RbmVnMXdmR2QyNU1aUmZmRmdMdk4zVWpfaWVFMlZrVktCOFV2ZFplc0l0MlFaNktFVUlISzN6VlZId0t6eHRJVVNwZ3JreURoMnRDNnlCZ3pzNnZEVW1VcjBrcnpjYWZRODFDUEZQUGItR3FBN0hrWG1Wbkt1TUQ2RXRIMTVnZEhIeVE?oc=5",
-   "data": "2026-12-01T15:09:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1pjxva9",
-   "titulo": "Netflix amplia presença em Hollywood com compra do Radford Studio Centre",
-   "fonte": "naoseinada.com.br",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSjJBM2lwVUl0Ympib3lxZEpRZkJKaTVMVV9yY2pEY3BhRmJZcHhaYl9SUktJOWYyWTljTWU2TnkzRXRqaDN3d1JJcUFUeW5kTUF4dS1CU0NxODJwUHpTUEs1OFByZFkxdjZkWFNNajVRZGI5cUdfWlRpWU1JSjhKYllsY2JNSlhoNXRuTkRILVlCU3FDMmUxamZXVXBRSy1GRlI0cUZrRC05OXRqcUxr?oc=5",
-   "data": "2026-12-01T15:06:14.000Z",
-   "cat": "Corporativo",
-   "empresa": "Netflix",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
