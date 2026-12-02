@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-02T10:30:29.430Z",
- "agendaCal": "2026-12-02T05:00:32.016Z",
+ "atualizado": "2026-12-02T11:00:34.407Z",
+ "agendaCal": "2026-12-02T11:00:34.407Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -48,6 +48,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "q848ul",
+   "titulo": "Os dois nomes para recuperar o balanço do Banco do Brasil",
+   "fonte": "O GLOBO",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd1RhWGFDTDdWNFFxWG5XOUVBSy1ZbjNtMlc4cGRMX2JxM01fY0lNTmVLS21tX19QYWlmX0FaV3l1d3d1N1RZVkJJQzBjSlFmNWg5Tk05QWtCWmJoeERQQ2hFRWdZNy1ZS2E3eUdzeU1rZFF5eFdISF91djhOeFZHc3RkVGlhNGtpSFdpWEV4RURpSC0xMGJOYnc5Y1BrQzNrMnV1MTB3WVlYek53VnlXZV9TcTd6LWhFQzk1T9IBywFBVV95cUxNMEVXXzlBdExLVDN6cWR2TDlNU3lfQVRPQnM1bTFmcDBNWWZKdG1mQmhDcWRRZ0lGYnZQeS1DVTJXWDJHZExQMkp1YzlWemxtWE1ReUt5X3AwQ011cUlXLUg4c3RrU0VMTkpfUzNIRGk4V0U3Q2hRcFNmR3lLZ1dGcGJCbXhSbnA0REE3YjFJUEV4RnpPVjdBZm4tX05UQ3NOOW5kNUpTcGNLcUVRZHYyQ2RTTUQ0NnhxbC1sUmozSVZvVXhtdmpVOHgybw?oc=5",
+   "data": "2026-12-02T10:28:00.000Z",
+   "cat": "Resultado",
+   "empresa": "Banco do Brasil",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "6ss9va",
    "titulo": "Copa Feminina de 2027 busca lucro inédito com orçamento 40% maior que a receita de 2023",
@@ -1839,18 +1851,6 @@
    "cat": "Lançamento",
    "empresa": "Nvidia",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "iiaq1n",
-   "titulo": "Bolsa de Valores Brasileira Dispara em Novembro: Ibovespa Sobe 6,21% e Registra Melhor Desempenho Mensal Desde Janeiro, Dólar Avança e Petróleo Recua",
-   "fonte": "jornaldearuja.com",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWGs0aEJhTkhBYTd5TmQ5LWpFT01obUFqMWVRMEhZaXBoUXMtVW9sbnpfd3B4VGtlenBTQTc1SkJMM0t2QmE5Y09hdWdRblAtTGRVYkVjTXdkN1ZiTnA3Nkl4WUVmUTgyMDhpekpJMVlHTXc3YmwweW84TWQ3cFFmNnB0cFdpQUZyZHBTek42bS1ZWG10NTJyTjZ3ZHNtOGFsaGgtWWFpMGFNY0RrVVNESHkyNHpSS2I1MkdnS1lXTGZlb2tTdUdxRWRENmE4MC1SbVBjT3pCaF9yR3A3NlpIM0FPN2xnODkzQVh1VjlNa3BnYW1yN2gwMHk4U0lBcWh2Znc?oc=5",
-   "data": "2026-12-01T09:48:08.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
