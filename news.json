@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T19:00:34.462Z",
+ "atualizado": "2026-12-02T19:30:31.374Z",
  "agendaCal": "2026-12-02T17:00:36.243Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -57,6 +57,18 @@
  ],
  "itens": [
   {
+   "id": "lieyne",
+   "titulo": "O Assalto: Netflix lança teaser do filme de Fernando Meirelles com Denzel Washington",
+   "fonte": "Paranashop",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSHV4MnV1d2VHbS1fQmo5Q2tPQS1jaWl0X24zWWFsRzN1SUhxczRRU1JlbFRCNHBLdG53OVE4SnpSWFdKb1MzRTh6OW9ENGI3VTBEdnlNcVIyOURFUDdNMjlRUDhWd0ZsTkNqWnRnbU9fUncwRXNJRmI4Mi1FY0RFelpNNlM0OWVFNVZyTTZfdzBieGdZNnJpc3VQcw?oc=5",
+   "data": "2026-12-02T19:04:12.000Z",
+   "cat": "Lançamento",
+   "empresa": "Netflix",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1cepnz1",
    "titulo": "Google lança Tasks do Gemini de graça no Brasil para execução de tarefas complexas",
    "fonte": "TudoCelular.com",
@@ -89,6 +101,18 @@
    "cat": "Movimento",
    "empresa": "Meta",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "8cgbqv",
+   "titulo": "Nvidia lança plataforma de computação espacial em parceria com a SpaceX",
+   "fonte": "MundoGEO",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVWpNbENhTHZydTlVbGFmcEl4LVRuM2RYTlQ3RXRGYi01S2hFdXFkcy1GME1XVU5fWjdvdDd4N2V0Z1JJMEZ6aUdzaVdVR1FLUDBzQU9tRF9fWDZBMkZTcm12NVZvNXlTdkJueUNyelZKQnJTUDNGZTdOT0w2YWVqR1VQLUpSdE1EMFJkUXRhOUVQT01rMFB1ekVmRGd5U1NZdDdIVjJFd9IBrAFBVV95cUxPTGhQZEVTbUlQbDM2dV9jSDRRSUN2Y1NHOU91MVFseDFGUl9xUm0xQjluSmxUOUphMko2RUpDRDRqYzVWRUI1ZVZLTUNoYkU4OXkyNTVuaThUTmlWd3NrR2QyeTJFLTZuTmJseEV1cVhUWGNaUzJHMjh3WWYyek1ua1M3d3A0Yl9jWXRhUkw2LXJrcFVHOVBVZGtCSGJ0d3BUWmViVUVQMnE4c0tv?oc=5",
+   "data": "2026-12-02T17:57:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Nvidia",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1833,30 +1857,6 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hw0qo4",
-   "titulo": "SM Entertainment compra a empresa responsável pelo STAYC e UNCHILD",
-   "fonte": "Recreio",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQUdfSDNWV0ZWNWFMSHJKVmlWaDlEbS01QnNIeE1qV015WXFVWHkzU0RJTzF2LTA4ZG1ZV0c0TDBIa01FTktiem43U0UwVk9fYjY0WEhXcS01b0tHaGZCdVJ4Yk0zQ0ZsSm00VkxMVXRJckFSVDYySTZ0bzV4b1o3TnBTeXBKb1pSekZLTXkzR1RaZVpUa093bkxqY1RuWWhaWk1JNzRrb3BSdi1RcGtxNW11eFFlcU5md3h3?oc=5",
-   "data": "2026-12-01T15:47:18.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17leejg",
-   "titulo": "Magazine Luiza (MGLU3) dispara 127% em novembro e Citi mais que dobra preço-alvo para R$ 13",
-   "fonte": "Guia do Investidor",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWnV2MkFiVDkxa28yWnJoM25KTG9TaGlGNmJaZFd2VDQ4Ym5hejNEVmhzOU9TOTkzZkd1eWRjNGZkaWpRdG5Nc2VPc19GSUlzVTIteGNuN01SUEJwdmFvQ3pVN1pJNjBjOHVOWW9NaHo1ckFDZHNGdVNBOXV5T19GQnJWNHVMaGRoNm9Nc0lCanhqZUpXNlozV3p4aWU2OExBeHdpX2FRWWtGbzBWaVRISUhLc2pwYm4zenZzT2tiNzVFRzdfWFI0?oc=5",
-   "data": "2026-12-01T15:42:19.000Z",
-   "cat": "Movimento",
-   "empresa": "Magazine Luiza",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
