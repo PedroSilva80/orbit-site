@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T17:00:36.243Z",
+ "atualizado": "2026-12-02T17:30:27.415Z",
  "agendaCal": "2026-12-02T17:00:36.243Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -57,6 +57,18 @@
  ],
  "itens": [
   {
+   "id": "lyf7re",
+   "titulo": "Take-Two derruba milhares de cópias de projetos de GTA 6 no GitHub",
+   "fonte": "SITEPD",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUTctZDI0eDZXb2QzRVczWlVVaEpseXBaRFFXWDMycVVoNGlUVmNHOFNVczNKSi1DZUxCazlabV9nV3A4X1JVZ1diLUdDU1ZOOVh4UlZVTGVNbk0xeHF0OVNpY2lkNU9aRHR1T09JNzZGR242d1hIdkVuSWNLQWdDZHpjS1AtUFhhTUtMdmg5cmw1bGN2aFg1dE5kT2pDY1BJU2c?oc=5",
+   "data": "2026-12-02T17:27:46.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1352b1g",
    "titulo": "ASUS lança novo notebook ProArt P16 com chip NVIDIA RTX Spark no Brasil; veja preço",
    "fonte": "TudoCelular.com",
@@ -65,6 +77,18 @@
    "cat": "Lançamento",
    "empresa": "Nvidia",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "14uwi8w",
+   "titulo": "Tendo excesso de caixa, Petrobras pagará dividendos extraordinários em 2027, diz Magda",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMmx2Y1R1VTh1Q1JrektJejJlTmptX2g2NXluN1daZUVuTHVORVFMdmY1UDZmWTU0Vk85TzZRYWp4SVpmN2FuVUtvZWthcExaWHlzTTJFaWJrYTlRNFpYS0ZpTW5jV25KQ1FWd01uVmlXeFAzOXB2bW9RdWNBQjdhSjc4NlljdDVQSTgyZHpUNjN3d01TSU0zR0c1QmJlb05WTzFxNmNaci1WYS1fMjdGeVR2WTh0VXhIME40a0taSjRucjRCVFE1Yl9IT0xZWWlEUWZDanpjZmc1YVhkeUJtbVlaVndlR0xo?oc=5",
+   "data": "2026-12-02T16:52:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Petrobras",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -174,7 +198,8 @@
    "empresa": "Petrobras",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796232627415
   },
   {
    "id": "a59f9a",
@@ -230,6 +255,18 @@
    "fonte": "Money Times",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GcEhGczJ3bHU2TlprSTNEVlpOdTEtWVRLT1U2TFlrMGljQjhxUDF5eWtrcm4tb29lYk5YZ0FLRnF5aU9DVFZQY0duamdFbFUyZ3JKNTZsUmNaa192eUlSSVRqMkwxMVFBZnpob1JfNldIZw?oc=5",
    "data": "2026-12-02T14:51:13.000Z",
+   "cat": "Mercado",
+   "empresa": "Nvidia",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "8tbgak",
+   "titulo": "Dow Jones hoje sobe com petróleo, mas techs pressionam Nasdaq e Nvidia cai 2,4%",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU3R1QkRCbHlMRzZSd2ZqcURPZlJmNHFxZGpZS1NuVGJIYlZ3d0tESmZvWUVBQlpRd3NoZjlWanpES08yeEdtY1BIZ2dxR2JPejRnVzZ6djFFbWJ6aHdHNWpHZ3FSemZ2X2MxNnRRTjlzSG1yVllNbmROYzBCQXNuN1BlYlFjX0MzVUxnS2pPcmdrQXNlU2UxMlQ5VVZCTG12QVNtblBFVF82M2YtcWpqN181MkQxWmRDMllmZERqb2NEdkQtSkJuOGd2ZmbSAdIBQVVfeXFMT3dCeGZXMnd2cEluX1FfakRrYVNIcDZTTHE2RlJfRXV4MW9vOExZZHpQOTllQkJQM19VU1FGLTBLRFFEQ1dZRDZraTdZaGllNTJtanVtTzd3LWlNQnhwWXJuVFAzeWtPNFphS001SFdMYXRvbDY0QzBnOEV4dzdqd2pqWTNaMFhudWNSLUYzM2F3SjRMRTYzcHNMZlo4eHpudldtT0sxNnR1ZHZwRnNsZ05JMVRJelp5VFh6akh3SlBnSnp5WUpWQzhBUGl2S3VEU1Rn?oc=5",
+   "data": "2026-12-02T14:50:19.000Z",
    "cat": "Mercado",
    "empresa": "Nvidia",
    "score": 7,
@@ -560,6 +597,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1y5ej1b",
+   "titulo": "Ações da Marvell caem apesar de lucro acima das expectativas, com riscos de diluição ligados à Lumentum ofuscando forte crescimento em IA",
+   "fonte": "www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeDIyZ3llcm1EWTU3SFJReEoyTmNSVG9mSE1vOWhqOEhad3p5bkFwY0NyeGU3RWt3X1RGSlFKYXZOeHkzcTNsdVpBQjFCckw0ZEpQUkduRnktME1XVzFXaXlLZXEyMkhVSlJuZVZnN1BrRHpYWV85RjlZVDNHNnF4Qw?oc=5",
+   "data": "2026-12-02T08:13:42.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1811,56 +1860,6 @@
    "score": 7,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "10x999w",
-   "titulo": "Tesla e SpaceX negociam fusão avaliada em US$ 3,5 trilhões",
-   "fonte": "Jornal de Brasília",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS2hNMjcyWkY3aGEwN1lfUUNiNTRpN04xbHlqMl9CSGVMWjN1VEFhUklrZjhDSXlfSHdxdlh4MnlDQUxVNFlHVklHcHlNc1hleGMydFozOXZseHIyN25NUndLR0ZGMVRsVWxjMkpGdkJBZ0hqbWNtWFMxcnAxVU84ZkVId2dmdjlPd1FCVEdMTC02RlVsZnRJbzd6YThmcG5IZjJTN0VrdDJ4cjZTN2xBdkR2OU9KYnhDaDQ2Sg?oc=5",
-   "data": "2026-12-01T15:02:01.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796140833733
-  },
-  {
-   "id": "lxdcox",
-   "titulo": "Chances de IPO da OpenAI: o que a Kalshi indicava",
-   "fonte": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGUmJZYi1LZC1BcXlnTEQ3M3FuaUFzR05wVzJ4NDFqV2tORDBaWUhOZHgtZ29XeGhSTDFjVDg2dWNxNzRQVzBKU3ljN1VRa0JnaUhweDJoeXJXS0liSVdBc21vTk9iTnNfc0xpX3FiUTFxTGdGTVV4RGtyakhhcjg?oc=5",
-   "data": "2026-12-01T15:01:03.000Z",
-   "cat": "IPO",
-   "empresa": "OpenAI",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "slcuc3",
-   "titulo": "Amazon lança serviço de carros no Reino Unido em 2027",
-   "fonte": "Jornal de Brasília",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMm5UUzBLbmtjeHN2UXlTemxlbURuOVhKZkttTVMyejVhaVVRTHhBdjhkRUhxZlhEQVM0eVhINHZUMDEtTXR0S3BXaXlBSWkwWXVPSU5SMFdfSkIwS1pNMmlYLWp6LXA4bzJDQzBFcElCYmFPZGY1ZDdFXzdnUUE5aFFuc2t0QnVRb1VwNlNsNGtmNm0teE81NDNleE81bHZzOWdIQ3lTNjdCNnl6cnhVWGxKQk9palhx?oc=5",
-   "data": "2026-12-01T15:00:44.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "2hzcuu",
-   "titulo": "Rombo no bolso: Petrobras eleva preço do querosene de aviação e pode encarecer passagens em dezembro",
-   "fonte": "O Tempo",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeHUyWmllMlNhMWFUQzVhN3RlWTVHV1Z5MjZKZTFyRFl2RXFRLXltZHhmaG1IZTBVZ1YzY25va1d2ZWs0eEo5Wkl3ZW5ya1hJb2JZR00yMGlpMVhpN0ZPM2U5TTdaQnJtc1VwandEVGt2RTZrN2RBRlA3aE0xbDVzYlFVWXZPMVM3OElCdmM3cXdEYTF1N2k4QVh5ZmkxMXk0R2pOd2Nhbzl3bjlSZ005aUVpV1VHMG1abVREbEwyemNxOEZHNXlhVkR1MDNWOFFXNWR6clJ3Mzg3UXdH?oc=5",
-   "data": "2026-12-01T14:49:04.000Z",
-   "cat": "Risco grave",
-   "empresa": "Petrobras",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796142626331
   }
  ]
 }
