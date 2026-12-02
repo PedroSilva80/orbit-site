@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T15:00:32.887Z",
+ "atualizado": "2026-12-02T15:30:28.839Z",
  "agendaCal": "2026-12-02T11:00:34.407Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -56,6 +56,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "a59f9a",
+   "titulo": "ASUS lança primeiros PCs com NVIDIA RTX Spark no Brasil",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nRlpfVmIzbnFEelBYU3JTLTVpbzRoWFFva2pzeEU2RWpSX2tHeWhBNXFqbGQySVNnRVljMGdBa0tUR1FjMFMtaTQ1YjEteFpyd0d0bGpfRlM5dm1ENEJqNkdPaVZxd2JRdFhvcjNnUQ?oc=5",
+   "data": "2026-12-02T15:20:39.000Z",
+   "cat": "Lançamento",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1u8k7mo",
+   "titulo": "Vídeo: Homem paga quase R$ 600 em controle de GTA VI e recebe 'kit higiene' da Amazon - Acre Agora",
+   "fonte": "Acre Agora",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZHh5Ty05eVBHbEZVY0tRRWc0S2NrREYtQUM2di1kNC15T0I5Qk50VVBqLTAzNmV3d1dwaXE4S0t0ampaMDNjYkRIOXBZNTkxUDBaOUJrYlJCLUlRU2tyWGtvdmRjRWZreF9MUVFUMzZBR1AtQmxrYUk3NC1xbF9uZ3RrT0ZVZWVFdHlqSmRlcWxydlNGd2NzNFJBSmRmcnNsVGxWalByZ1dyQkV1QzJ4N3NmNEc3d9IBvgFBVV95cUxPTDJsdkkyTmQ3SDhwdUFZNVhzaEZCWHZ1OVh0TzlVSVZFbGxUYXN6WGIxZzFCSlJOY05wcUkweXVHZjAtRjlONF9LeGx3cHZwNXlnZW1MUkhoeE9hT1FoMWZVQlRud1gzQ0tpYzNPNXN4ZEJMTi0xUUNwU0ljMC1wZ210c2ZUdmdqUm9UUXJ0YlhuMEdHUGVqRmtQb0JuMFNIUGl0Q0RSUzF5Nnp6Mjl4dnJQRlZseHB2d0JTX3BR?oc=5",
+   "data": "2026-12-02T15:17:27.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "tdkd7r",
+   "titulo": "GTA 6 PC: Take-Two manda apagar cerca de 7,900 repositórios de ports não oficiais no GitHub",
+   "fonte": "IGN Portugal",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONEFQNVA3YjZCcTIwcGYwWklfTEVBdms4Y1hHUTZUQUIyVm1EaktoRVRvSFc3LW51bW40UHpwWVJwNFpza3JUb2prMEdET2dJNXA5bXJRNmZvYWI4emVjSVBxSV85cmdKV0N6LWdqVE1zeHMzbV9takZRRTBPSWtTZjQ4R2cyWm9HeDNKZzBUSjNvbDlpY0ZHLVBkWGQ3d2NBRVNIUFVEazkyeHpZdTBvQ2NuWlY4QnYxcVV5ZmVoU1czV0lYN0MzN1kxYmttSExI?oc=5",
+   "data": "2026-12-02T15:14:01.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1y7zrih",
+   "titulo": "Amazon Music lança \"Entrega do Ano 2026\", a retrospectiva de músicas, podcasts e audiolivros do ano",
+   "fonte": "Jbarretos-eventos",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNlhOZzJmWDBFMmx4UXlxbThpS3NNdTZheFRNcWJ1NlFrZjdWbFhReVpBZTAtMXpQYnNVMDFLV28wSmZzMFVma2RfQzBNS25sSDVTUTVRWkJTUURNOXQwYndaVHJicjc5NmVpZ3BBLXZVSG1XVExVZlMwZE82OVZtRnVmLVRJUS0zZWE0dzRJYkRaUVZOcmREdktnUEdka1otWGE0T1h1RmJhWE5tdVRjdmpZNDBLbUo4Z3Y3eHptcl9hQ0pEQWZaNHdiUmVMdFU?oc=5",
+   "data": "2026-12-02T15:13:08.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "10e73rk",
    "titulo": "OpenAI tem dificuldade para captar US$ 20 bi após IPO de rival",
@@ -127,6 +175,18 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1u0ita5",
+   "titulo": "Visa conclui compra da BioCatch, antifraude comportamental",
+   "fonte": "Let's Money",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNenYyRjB5UE1mRlItZXhqUkdTbHBia2lzYnowLUNjNkxqOWxKNHlvVVVURVYyUGNMQVBwTDFNV2xzR3lPazFLX0lEejRCNnJZYTNIRkI4Qi03ZVZ3bktRZ0RqbGY2WUpsYWlUM3lzbjM2bnZia1N0ZEdYS0cxSnBybktkTHQ?oc=5",
+   "data": "2026-12-02T13:26:44.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1800,66 +1860,6 @@
    "cat": "IPO",
    "empresa": "Anthropic",
    "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1lhnobk",
-   "titulo": "Amazon Music lança Entrega do Ano 2026, confira os artistas e músicas mais ouvidos no Brasil e no mundo",
-   "fonte": "jwave.com.br",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zR0pkMVRNU0xBS0FVNjQyN0U5ck4tYVJyVFJDYTYzUHdwSExMU2c0SlBFMHdLX0lzNVp1d0pEXzk4cXNIcGFUN2ZxZlJiY2tJWTJzblB4ZVRxYTFDc211M2Z0cDVMRmp5X1BYQzNyai1oMzlO?oc=5",
-   "data": "2026-12-01T13:40:23.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1d6oud",
-   "titulo": "PF investiga ataques cibernéticos a instituições financeiras",
-   "fonte": "Diário de Suzano",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeXhHSDVWNDRSODFKUm0xUzM1eXJNNnlQXzlhMzU1Z2JlaVRnWDA0Tk9RQWR2M0ZCZVFwMXlvdkJCSnFfdXYwVHoxeGVOak9JNTRYdlh3YXlMQVRNZjVkdGJKMVRMSnBBYldvTzdOdG9sZnlZTVNhTzhQTXIwemFVZm5hQ2NqS2RFWkJNWkpGX0xqc29TbUcybU02djdnbDhZbVdJOVdzTlR6T0JFbWVLVDBYeUN0dlpJLWc?oc=5",
-   "data": "2026-12-01T13:35:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1wwl48c",
-   "titulo": "Problemas de captação de US$20 bi da OpenAI pioram após IPO estrondoso da Anthropic: relatório",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByTFVOQlZwcWZlOWhSb0pfQk03R1dGVWthRHpGOGRydWF6ZXhNcmt6bUNZYTd0QnJaN1JKSFZWTjgxa2RkdHA3eGhnTnZkRGJ0QWM1X3VzSFBfdGVhZHpjdjJ2cXUtUQ?oc=5",
-   "data": "2026-12-01T13:31:18.000Z",
-   "cat": "IPO",
-   "empresa": "OpenAI",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "wctq9t",
-   "titulo": "GTA 6 foi feito para crescer: mapa tem áreas reservadas para o futuro, diz Rockstar",
-   "fonte": "Arkade",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZlFOZUxkQnJtVzdpVVEybi1FZ3Etc01uaVF3Z1NpWEEtVWlBU0F6R05YczRtT2hmRWlmNXR5N2x3ZGFQNHZEX2dEODFYMkRITk1MdHF5cXpucnRKalQxY1l3d0ZEVXZhTnlMNlNMVk91bjQxZWRpMTBobHNYNVM3QTdoLUE3dHpnd0ppT2w2TEMybnhtbk1WZmRodUNKT2hUajhlaDNONA?oc=5",
-   "data": "2026-12-01T13:30:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ymj5wl",
-   "titulo": "Ibovespa hoje: Caged e Trabuco ampliam chances de cortes na Selic e ativos brasileiros mostram melhoras nas perspectivas; veja destaques desta segunda (1)",
-   "fonte": "Empiricus",
-   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPakE3THFXajBTTElnYS1EVTlwbnFqQUc5eThsNHB2WHpqb0hoZzRqTHVKQW1OdEVId0pfUVZEYnJJbHNVck5Nbkg5ekp2ZnRXb0tGaDIwQWQ5UXZEbko3SUE2U20tcGV5V2h5bGJDMWswUTlMdGRZV3doSnlmSk82MkplN1JwOHY0akRLU2dDVnV0eVZNSllnOU9aZWd0dlFjaW0yRkRCY01lZ0l0cXM5UlVjQXFPYnNvekRVY1BvZDYtRWlzYXZ3Y0U4TkcyQmJKOXJCcEZEaTJtZFltSGEwcnVnRTlnQjFudk16TGJUbzJrRWVTTFNRanlKUzR1SkVSSmQ2Sy1sTGJOb09QT0xhZkxJX0NBODN4bEdJV3ZPWmZoSnZWSWEwNEM2WklPZUp4?oc=5",
-   "data": "2026-12-01T13:28:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
