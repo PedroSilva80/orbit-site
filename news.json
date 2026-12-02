@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T09:00:30.064Z",
+ "atualizado": "2026-12-02T09:30:26.631Z",
  "agendaCal": "2026-12-02T05:00:32.016Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -47,6 +47,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "a0xoij",
+   "titulo": "Amazon lança modelo aberto Ergo e chip Trainium3SR para brigar com a China no open-weight",
+   "fonte": "iMasters",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ3Q3QVBjWEVabzVPbXRRM09KTExRV3VraFo3YUcweDZ0VDV5eEdjdWNHT2Q2QTNxeUtkemtTOEpkVzNLNmJkWE1PUnRIX0NlSmt6Q3F2SEZGU2YtWExEcWNBbUh1blMwdkV0WEFvR3g1dFBKZnZld1U4NS1mU3pqRGR1MGJrZ1huSVJibFFIYkxfdDdHc2RCTWw4MElweUpXck5ReDBucFVONGNhajdrYWRR?oc=5",
+   "data": "2026-12-02T09:05:55.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1mx81ek",
+   "titulo": "Banco do Brasil lança conta global em parceria com Wise",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sczhXOGlkc1pMVE1rTjBsU0N1MnIzdFlZZE5ZaTM0ak0ySkhPRVI5NW1kTWliaGdRRWEwU0MxS1BwUUpYYzBnQlZiaThnTWVtQ25ublpXTldycWlLNUdwVUpIOHJpRzhrTEpoM3hfQnFZMXRNWXQ4?oc=5",
+   "data": "2026-12-02T09:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Banco do Brasil",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "txfdor",
    "titulo": "Homem compra controle de PS5 do GTA VI por R$ 599,90 e recebe três tubos de pasta de dente; VÍDEO",
@@ -1826,30 +1850,6 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "gmgb74",
-   "titulo": "Tempo real: Ibovespa acompanha inflação no Brasil e relatório Jolts nos EUA; veja os destaques desta terça-feira (1)",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HajF0cXd3aVpJQ3dVZUx5UkQwcjRxb2hzZ0Y4MEJuSTM4VXdrdGVBVFo5YUp4MzFoajVqRTFvLTRjTlFjc1l5cndOa0p0TGtBcmd5bEpMVjNvMWEyWXhseGFPVzQxbjlpQWFGaHZDQQ?oc=5",
-   "data": "2026-12-01T09:00:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1rvsprd",
-   "titulo": "Conselho da Tata Sons aprova IPO e enfrenta acionista",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMjhvT0IzTlhzcW9wV0J0UjIzaXBodWtteHFjV0U4ZFpScUU0WUdpLVBhc1k4MUFRRGIzYkRjcEZrQU45c254cUNfZS1SckFCMXJUM25XMGxQNW93Z0lXTFdpLU5vQkJla2JyM1ZXdDg3OUhLYjlGVjJuYUJPVXNIcUhIRHR4VmxxTGFyOTVQVTRUV2FKemhfNk1DQQ?oc=5",
-   "data": "2026-12-01T08:49:03.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
