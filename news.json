@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T05:30:28.041Z",
+ "atualizado": "2026-12-02T06:00:33.184Z",
  "agendaCal": "2026-12-02T05:00:32.016Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -47,6 +47,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1bph6st",
+   "titulo": "Repositórios de GTA VI e avisos da Take-Two no GitHub",
+   "fonte": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaHpVZ29NejdBYnFvcXNRWjhsMXF3cnBJUG9Jck5EdkdlWEM2YVQ4M3d0YVcwR3hEWnJCZUxyNlZXWEpaNWlpM0t5WjBaUV9kV2RsMFZPQkxLNGpJcGVSdDNwYWZGa28zTlI0OEZUY2FNWndFMW5EcVgyOHctOU9fTW93TWlBVzFvUk5XTW1KcEtCOEtjWDFOTTRoUlY?oc=5",
+   "data": "2026-12-02T05:38:03.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1r2wy1p",
    "titulo": "Amazon lança Discovery Labs com US$ 100 milhões para acelerar pesquisas",
@@ -188,6 +200,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "oyzbpm",
+   "titulo": "Funcionários da Rockstar rejeitam criação de sindicato após lançamento de GTA 6",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX01mTVF3ci1Yc2tUam1jWTB1QkVOZkZXWlE2ekZQbF9DQ29SREtaQ0hmREg5dTZDU1dlR0RTV2hVTncyeWYtLXJhNGpCNmJVbG1pVjNRSUlmdjZYWFBoVk9VX3lnRnFjUm1fTHZnbmFrM0lDSHJMR3I4cC1zME5XM3Eyd3RlQWdvN3lOQWZQai1RcG5QUDhsMmFISnlMUjNXdHpHeFRwbG43N0tlZzExT0dKMVZndjN2X1BYY3dxN1lZbXV2SnMwOXJR?oc=5",
+   "data": "2026-12-02T01:24:53.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1825,30 +1849,6 @@
    "data": "2026-12-01T06:36:55.000Z",
    "cat": "Corporativo",
    "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "156b3dh",
-   "titulo": "Previsão do Preço das Ações da Anthropic: ANT dispara mais de 15% no intraday, pode romper o recorde de US$ 115 até 2027?",
-   "fonte": "TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMUhGOS10cE1RTjR6a1ppQm92S1JSNjh1b0c3VDJtZEdHQXkwS1VpLXh1TWFrb093blhqOTJVWDM3aG4za3BxQmMwQ2xUbzBjUVRXanhYQzRHYXZCdzZsNTNrWkF5WllJRjYxZ09jOEJ3V0hiam9hTGd2cndyOXVmeGh0dVo3ZjNUb2dnR3AyZGxoSVdmQ1k1SVdlTUpTdk5BWFpnZkd2NmtzQkpGSVRxNGRkZWdDV1BYUEc0S1cxS01kTHZCMU93dA?oc=5",
-   "data": "2026-12-01T06:26:29.000Z",
-   "cat": "Movimento",
-   "empresa": "Anthropic",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1aj7los",
-   "titulo": "Tata Sons avançará com IPO, apesar da oposição de seu principal acionista",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc1RLbmMxdFdlMWx1OVRsYVBOcFIwMGs0ajJGZ20tSU5YeC1kZnlDVjJKSi04US1wbGFEcGhiNVR2Zm1QcWNPSnVoRzBJNnZqVjhseEhOVTEzbHEwa0g3dGN4T3FzbThxWTRXOWxtaGh2dG85SGxuNld1X2ExTWpCUFFuVWoycm12R2VIQm9NMFp1R1lMWjgxaURVZjZPZUE1VFZ3NzlVODdwZVA3UnI3aHZVdWU2eURYSzhOZjNtenZsVEVaaU15ejdZNXVMSFlyQ0Jj0gHTAUFVX3lxTE5zVEtuYzF0V2UxbHU5VGxhUE5wUjAwazRqMkZnbS1JTlh4LWRmeUNWMkpKLThRLXBsYURwaGI1VHZmbVBxY09KdWhHMEk2dmpWOGx4SE5VMTNscTBrSDd0Y3hPcXNtOHFZNFc5bG1oaHZ0bzlIbG42V3VfYTFNakJQUW5VajJybXZHZUhCb00wWnVHWUxaODFpRFVmNk9lQTVUVnc3OVU4N3BlUDdScjdodlV1ZTZ5RFhLOE5mM216dmxURVppTXl6N1k1dUxIWXJDQmM?oc=5",
-   "data": "2026-12-01T05:36:15.000Z",
-   "cat": "IPO",
-   "empresa": "",
    "score": 7,
    "marco": false,
    "avisado": false
