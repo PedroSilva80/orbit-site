@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T21:00:33.969Z",
+ "atualizado": "2026-12-02T21:30:29.600Z",
  "agendaCal": "2026-12-02T17:00:36.243Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -56,6 +56,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "1iz003d",
+   "titulo": "Más notícias para os fãs de Red Dead Redemption: ex-desenvolvedor da Rockstar não acredita que RDR 3 será lançado depois de GTA 6",
+   "fonte": "IGN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQjhCaXZpRUZ5N2lzRDdkRFptU3lheDlQU3pXRVdTaENWdlE3Ni1uakQzY0xndnJOSWY0YW50ZUxuWFBtdENVc1dRZXdJVDJTUF9QMHRHaTdwWVhYR0dGc1JBamtkaHh4SVFIajRGbk9sSkZob3ZGaVJTQmdULTVvMVFFY29haG1wLXYtZ3JUanlsRnpjaENmZ2VMZ0d6UktQRGhSZEhKdlJJdHl3eE5nbjFhYVlfRndodzNRTktiNERoeURLdm5HSjItdE9MUVFFZndjZmtXaTVIWkZMTlE?oc=5",
+   "data": "2026-12-02T21:02:04.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1gr1992",
+   "titulo": "NVIDIA lança GeForce 621.47 com correções para Nioh 3 e bug da tela preta em notebooks",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ3MwT0tQeFhFMENvaElKeFhhSVoxeDdsSWpKVWxMRzkxZmo4Qlh3STVIWi1yZHRza1paWXpDR2VQUnhsSlhkSUlSUkdUbnNfMzAzcmRmRnQzLUJBN0ZyTkYyc01jYWVDb0xGNmpkaTV3QWZCNXJIUTFWWko0VXJPa2FYWnZqWnV6czZsWldaX1Y4SnpqOE5DOXROcVVVREc1eDVCbl96U1AxcWU4?oc=5",
+   "data": "2026-12-02T21:01:36.000Z",
+   "cat": "Lançamento",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1q8vszl",
+   "titulo": "Twitch, Dan Clancy deixa o cargo de CEO. Quem assume?",
+   "fonte": "Meteora Web",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRnpzLXZtRmo0NEpVODU2c24yUXREbnVGVGVLbzFqX21scnhXa0E3YkNLUFE4WVBDcHZkOGpWM2Z3QVVyLVN6czNwOFlkTzB4b1U5Y1gyV29NSkhxWWVuRTVIWGNlLXpDQ1ZqRTBSa3BHbnA5cEZmc3VQaUhMR3NGVEdtTHRSa3Z2dE5hVUlXVEI5NmNaS3M4?oc=5",
+   "data": "2026-12-02T20:53:08.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "12y5j9q",
    "titulo": "Andre Inserra, ex-CEO da Zilor, assume o comando do Grupo Edson Queiroz em janeiro",
@@ -1821,42 +1857,6 @@
    "cat": "Movimento",
    "empresa": "Banco do Brasil",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17c51vt",
-   "titulo": "Justiça determina que Apple entregue dados de Paulo Guedes à investigação da PF",
-   "fonte": "Vero Notícias",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObGJmTlVUTU5fZFZzZE1SV09ZbkdNaWpCcDh6YVF3dXd4aVJiMXltbmwtVEFuUWMtb3V4RzFNcGlpMVJQZ2pha2JGeVVKTHNGS3dkVFpRYjFQc1YxUlJvUzJMS1lLQ2RXYXBoTi1jQ0dxSGtOZzhLSFp6eTFhbnRINFdieFd6dlpxNTI4M2ZFamFnTjE4X3FqanRrMS1JRkVrbEk4bmFTU1FIRU9Rc0wyZHZrUFc?oc=5",
-   "data": "2026-12-01T16:50:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Apple",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1rjla3y",
-   "titulo": "Casa dos Animes: Netflix lança novo espaço dedicado às animações japonesas",
-   "fonte": "Fora do Plástico",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUFpyc1Uwakl0aF9acVZYVnBJSXRuekVnSnZGYzgtMDR3N2dKdE81YVc2UnM1MjM3NjUyMzBkZm9hMXZVcGFQS0JIQ215TnM5RDJDQXg0cjlISDVkSTZnb3VTeVFWZnU0dmRpZm9QX1A0OWlwZFRLQnVUMzJWaDNaRW1oN0hFN2FQM280SndhdEV3dWFRRWhoNDFWMVdOQTJyeFVLZlNYWQ?oc=5",
-   "data": "2026-12-01T16:48:53.000Z",
-   "cat": "Lançamento",
-   "empresa": "Netflix",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1wz4ogb",
-   "titulo": "GTA VI: túnel secreto esconde Desert Eagle lendária e carro raro com nitro",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tTzZFUTV2Wkljb2h3WVZwTDV2Vm9uRXljTm9hRkNWQlh5VjlKN0VrV3pSWUVwVnNwUG5ZX3dTQjZpajNQTnVIS25qdVNybkJab01BMHl0eVdhTEFQVlBBQy1YTm4xZU10dUZ6NUstLWoyN0psbEpPTnV2dUNJdw?oc=5",
-   "data": "2026-12-01T16:47:17.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
