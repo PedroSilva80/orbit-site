@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T08:30:31.605Z",
+ "atualizado": "2026-12-02T09:00:30.064Z",
  "agendaCal": "2026-12-02T05:00:32.016Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -56,6 +56,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "14y9d97",
+   "titulo": "Após 3 anos e meio no cargo, Marcus Pestana deixa comando da IFI",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbE5TWTNqX3VCc1ZETlhJcjVaZTRFZnFjNEpaSG9lQVVxMEN5dlFrWnBpcERSdlU4VFh0dlFQb3UzUGMxYTZKaERweDNFbHhKNnhKUlA0SnNYUnNEeXZWZjlVSFB6MzFFaVNWNjVsc29TYlltcXE3ek56dURlSDE3MmpZMFBLLXRpVk9SWi1NdXBjX1I2MHAwWURrRlhROHFGbFhZOVJ4SHVxTE9uT0xqQVV3OHFEcHlRV2k40gHKAUFVX3lxTE9Cd1VSbEhRM0pVU1V3QWUxc2JoRWcyVm9YR0EtM2sxeUppQ2Q4a1o2UWVUbVU3eDRHaHN6dXZRQXFpc2l4OFpGUEVSRk5OM1VlQ0lyeGwtZ0lwTXdBa0hvZ0VSSy1qTlhMVHNVeTVXeWZsZ2hyZHdfTXQ3QlJ6RGZHV3lTUjFPYXNRM2NjOTdxbktQdEdZT3BsOTQtb0pINnNlbFNQSW1VdFRDWk5BeWl3aVFtVThmVGZYaU1nbzQtTVRiS0E3QUVOZEE?oc=5",
+   "data": "2026-12-02T08:00:00.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1838,18 +1850,6 @@
    "cat": "IPO",
    "empresa": "",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1edy5fd",
-   "titulo": "Ações de IA perdem força no mercado global e petróleo sobe na primeira sessão do mês",
-   "fonte": "Bloomberg Línea Brasil",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLXM5VE1BNWJyWWY0c3V1MzJ4VTVOekVqUUtJVkxmekUtZzFHdkhIemNtQWFpZ2hNS202RFVxR25VUVdITE5QVTJCSkxSRHdKeVJQaFFMVjVsRGplbTdYS2NyTHk4dHZWbDRBLVVVYnR1amtTWEd6Vkx2YUwxNDduVk95V29HZGM0bHg4WmIzZVdSOGdfaHR1dEVBQmUteW5SdVdjaklzS19PUUtDWXdpaXlSSy1PYVhPeEtJWkd6OEVCRHR6V0dj0gHbAUFVX3lxTFBGc0txck9EeEZPUUpxUllqUTkwZXAxcW03VHlLRzJqelQ3R3ZmS1ZGcWozY2RuUmJRY3V4MEFIZmNUeDhBOFo2bzhDU0pQaVZvekU4Q0hGVkRNbm5fWlRQYWRDaWhPbVFxQXhSU3dwMmNqWS1rOVpEaTFyMDBGS2ZWeHIwUkx6YWNmV2wtamVWeHBMUE9EWVZacGp1ajFfNEQ2UjAwQWszdjlia3UyR1FQa1JDX2NwNE81Y3dnTmFkQVBHUmVkeENPWGVfZEJVYmwtZFd0ZFhfNENzbw?oc=5",
-   "data": "2026-12-01T08:21:45.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
