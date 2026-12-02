@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T12:30:31.121Z",
+ "atualizado": "2026-12-02T13:00:36.490Z",
  "agendaCal": "2026-12-02T11:00:34.407Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -56,6 +56,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "aicezy",
+   "titulo": "GTA 6: anúncios secretos na rádio sugerem eventos sazonais escondidos pela Rockstar",
+   "fonte": "IGN Portugal",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOajBHUllyNzdNOTIzZ3NGajJSbUk5VE94dm9GWmVTemhINGQzVV8yMDhxa0QwZjJxd08zRHZ0bEdZQnhIVkM0eXVFNzZZcmp6NlFocXFTcU55emxPenVHaFB1cl9rUmFhY0NILV9IV2FLei1oYTNId1V5U0lIcjFUVlg2YWdrUmZQV3lHTmExWUdTTG5JQXJTXzdVeTFjSjRMV01XTG0yaGc1OGxyYWEwUnA2OVY?oc=5",
+   "data": "2026-12-02T12:47:03.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1xbh61f",
+   "titulo": "Estados Unidos: Amazon lança modelo de IA Ergo e aposta em estratégia empresarial",
+   "fonte": "Euronews.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQmZLamNwbXBwUHhBU1lxelBYRHJXV29ObkIwYnc4Z2NJdFJWbnVFc0lOTndJVkpLRHJqa1o5XzRBdUJIQVJCYU9qMU1uRUFYZEZzLXhjSFVzQUZQdFFPWlRpR01CblI3RmMtZ1E3VkxmV3ZNUGlfUk5RZ2txVnJtdGIyU3E3bWpGRUlNSWkwNGVoZ1R4Zm5GLVpkMU1NZnM0YTV5V0Z3SXZ3bEVCTVI0c3hUYUExQQ?oc=5",
+   "data": "2026-12-02T12:41:33.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1wl9yzd",
+   "titulo": "Nvidia cai, GitLab dispara e MongoDB afunda no pré-mercado",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT3h0RHJ4dG9yRGFjUE1ERENqbzhuY3VUMC1OemJCLXJKNEJNZkpZWmlOTWI3SWxaNWV1bFptYTF1TWFibXBIQ1RnQ0l2RUx0UWlWc0Y1N3FRUWpuSnFISUhBbndnM1pSbFdleC1kRFc0QndsaklKTnVtTTk1Qk14c3puWFdHcXkwd293c003LUlQU3dNRk9aOWl4Z3J2anJROWsza18zNlAyb2JBSFFLT0VB?oc=5",
+   "data": "2026-12-02T12:27:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Nvidia",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1c8tkwk",
+   "titulo": "Ações da Marvell caem 7% com risco regulatório na compra da Lumentum",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPejVDMnlwRXhJVHoyMkZhQUpOMDhmSTlGZlhCTkRyYUIwTVZ4SW1JUXRVT0Z3cnF5NHZCRUNVMlVEbTdDdllpcTdJRmhBMFNnRGlHTkNnQ2t5RUFUTUs4dW1WcDJCODB6UzVvcE04U0ZMTnlLRlpnQ0Q0bk9fR3dGM0pFV3ZBTGZNbTFwNXJiWlROUQ?oc=5",
+   "data": "2026-12-02T12:20:01.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1vvlbpm",
    "titulo": "PIB brasileiro, Nvidia e petróleo: o que movimenta os mercados nesta quarta-feira",
@@ -114,7 +162,8 @@
    "empresa": "Banco do Brasil",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796216436490
   },
   {
    "id": "6ss9va",
@@ -1810,54 +1859,6 @@
    "data": "2026-12-01T12:41:02.000Z",
    "cat": "Corporativo",
    "empresa": "B3",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "tuv69z",
-   "titulo": "'GTA VI' às vezes parece mais 'The Sims' do que um 'GTA'. E é por isso mesmo que eu adoro",
-   "fonte": "Terra",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOHFKRDd4Mkw4ejF3WnNhWk1qMVpUVkJ2Zmp2X1puNktkaGdYNXgySmVKZ2FfSTN6OEJRTUZrZ2pDYTFGZXFvMmhSaUROamQ4dy0tZUNMOTNiaFRHREZibUFjSV9GNWlqWGVJeVlqY0d2QzgwQlExRUJkUW8zUlEyTWV2OFB5OFJCOGljMWh3RktfaGtDN284aVRMd1hfSnNEWHZWR2xXVFZ6U3VpS2JkOUxrYVZfcEFaUXVVS0FxbTNfc0RwaWs3UW0yVHF1R29vdE5UVm9rV0o1MXYwZDdKRjctUzRtNUtuRER2dFN1Zw?oc=5",
-   "data": "2026-12-01T12:39:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "zb09sh",
-   "titulo": "GTA VI lidera Billboard 200 com álbum do jogo",
-   "fonte": "Webitcoin",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zbEFhbF9QR3VNaG0xZndaZUo1ZjR0Ul9sajBQTDBtWUIzZ05NMHZiUF9acVFNUzFUXzU3UjVxTUtVU2k1Z242SC13U2EwTG83blE3M1k1VjVFYVFvbTl5RU9XNEVPa1pEaXBnaDRwNzdLT19aZ09KWVp4Yw?oc=5",
-   "data": "2026-12-01T12:31:25.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1u1dqaf",
-   "titulo": "Apple acusa OpenAI de obter 481 segredos comerciais em guerra por hardware",
-   "fonte": "UOL",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWGZMaGZqSWh0N1VXaExKRjZpeTBzT1FWdmtKWVRZVHgtRUpQMVdKczBJSDBXSjgyOUdjRFYyLXNhbmxxYWlpNW1kM0M3eHctR1c4Q3daOG9sQ18zU1VmTDBaNFlBMzJXbWM4UmlESGxrNEJ3bVRNWFBUM0N0QkZnY1c3ZDdGRm1UNTdBRlNlZEdscEpEQkdmNlNzRmkwWmVaOVZKX2lSa1RMeHVyRHN0cnYtbWV4ZGhSM01rRlo1Yw?oc=5",
-   "data": "2026-12-01T12:17:13.000Z",
-   "cat": "Mercado",
-   "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "137dc9x",
-   "titulo": "SpaceX e Tesla estão próximas de acordo de fusão",
-   "fonte": "Propmark",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT3JsZEJMdEQwMUFleHh1b2g1Y2ZyME93ZWhvQ2gyZGViNGx1eHcwWnFldEVYdW9SY0RYOWtyV3gtbndIRGRMUjEtYXhuLVVWdDd4QlJFTjlpMGNYVGlQR1M5QnhOMWNPUjNLRkRITUhqeEhaaWVjNWFaZ19fajNxMTNidFQ3UHpo?oc=5",
-   "data": "2026-12-01T12:11:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "SpaceX",
    "score": 7,
    "marco": false,
    "avisado": false
