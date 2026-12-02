@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T10:00:31.589Z",
+ "atualizado": "2026-12-02T10:30:29.430Z",
  "agendaCal": "2026-12-02T05:00:32.016Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -48,6 +48,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "6ss9va",
+   "titulo": "Copa Feminina de 2027 busca lucro inédito com orçamento 40% maior que a receita de 2023",
+   "fonte": "Economic News Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU1Z3bkhEQ3htWEFQMUpmWFJ0VnVtNEpIOXBvdGVrU1pPQmJRSlZNV0dOUmxTcVdkV0cta2pucjlNNGlveW16R0VITkxZcFdzcjhkTE00TEd6eHRTZEh2c21URjdUWEN6QS13OVNSWTVMcjFuakJCZS1nc2JHbG83WUVHa1ZjbzYtOEdr?oc=5",
+   "data": "2026-12-02T09:31:00.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "a0xoij",
    "titulo": "Amazon lança modelo aberto Ergo e chip Trainium3SR para brigar com a China no open-weight",
@@ -1838,18 +1850,6 @@
    "data": "2026-12-01T09:48:08.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17z3wmf",
-   "titulo": "Fusão Tesla-SpaceX: acompanhe a razão TSLA/SPCX nos gráficos do Investing.com Por Investing.com",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON1JMZ1dkeGJscnc4MHlkQ2dxUHQ0S3ZIQlZEQW5jM2tHN010M053dFAwN3c4Tjc5NHJITU9Ba2JsSVhQOUF4OUFEZkRoVTdPaXhuQmFFeXhUaUh2S3I3UGdYNlFsak04cDJhYi1tTnItZGNzdUFUWjlJUkl0dHhBa0h3VHVYdzBmbXVZUE5ZcjY5ZWlzaEZvUEFTSFVxUlFpelVTZ1VpQWdBaUZjSVBLeUVEbDJEYU1xTjAyNVk2TGNiTHdmbWNSUA?oc=5",
-   "data": "2026-12-01T09:31:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
    "score": 7,
    "marco": false,
    "avisado": false
