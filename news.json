@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T04:00:37.075Z",
+ "atualizado": "2026-12-02T04:30:27.667Z",
  "agendaCal": "2026-12-01T22:30:29.219Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -47,6 +47,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1dclbm0",
+   "titulo": "Depoimento de Huang marca início de investigação \"robusta\" sobre a Nvidia",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOanFCejF6bm5JV3puUTQxdk02TV80QnFWZFBsd0poci14ZjJDaWZIWXowczRVX2YwVDJ1aFlCT0pURHZ2MUJXUHhJSGFnQUlKOV9KOGJqTWxxMGMxSWphaTIySW5HeFBqSzZHVk5QYTgzSkg2QU1Rd1ZjUTRnTE8zMHRiZ2UwMmhJeU9NVG15aWUyR0JkWHNkWGxlTjU3MGFrWnFXZkZpT3hoanczc0VqN2g1Y0ljcFBNVnoycVJMOV9UempKb1E?oc=5",
+   "data": "2026-12-02T04:11:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1dgmw9n",
    "titulo": "GTA VI reacende debate sobre classificação indicativa e segurança infantil nos games",
@@ -1837,18 +1849,6 @@
    "data": "2026-12-01T05:23:31.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xorgw3",
-   "titulo": "'GTA VI' se rendeu à militância? Entenda como jogo se adaptou sem perder DNA caótico e transgressor",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdDc4OFEtcVNrckFWN3RSYlEzREVlbzQza1l1SDVwYTctMjJpcV9lV01udW9oUGlTZTNkNGtJeHRWSnBoOU1NNUtUNkVSRDIwY2FXV3FzT2VObU9aeWJHMjQ4X0tfOUNWSnFiRnNOb0RrYXR5cFExUUpsazQyT3JsSE9ZQk45YXNmdXpxbnpwTFNkbGR1eG5KTXk2d09EUy1Ra0lGS2EyazFGX3V3S0Q3Yk5QQThJWktTU0dFX1ZoX2Vwd3ctUE5ibkprU3pvckJVYWp1MUl0TVZXUnE0elJPUW1MV2VBUdIB9AFBVV95cUxNZE5JR2liWHY0RkRwVFVFUkU2SHlCdGY2bndOSlBHclZoMndRcTNtUzdYR1ZpMXFmVHk5MkEyOXFVenJMY0tFWTVLaWtWUDZSWTlzcFRRVEhXbVBwRXM3S2dDLWI4YmtXNkZ6MzI1YUVmY1lGYmFtNi1fSmd0a1RUVkg5UVl3czRWUWM2ellKUUs2TVgxNkM1MjRnaTNoeTltT2h6ZXFkV2x6c1VLSGJUd0Y3SVpfcXg3LTFXbTFlemJRQXd2NWJubWFINHd3ZVpQNjQwZW9fLTFyaEhuZnNJam1IZ2xFVllCbzlyY0xZZXByRUtw?oc=5",
-   "data": "2026-12-01T05:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 7,
    "marco": false,
    "avisado": false
