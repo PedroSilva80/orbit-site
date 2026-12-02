@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T03:30:32.392Z",
+ "atualizado": "2026-12-02T04:00:37.075Z",
  "agendaCal": "2026-12-01T22:30:29.219Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -47,6 +47,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1dgmw9n",
+   "titulo": "GTA VI reacende debate sobre classificação indicativa e segurança infantil nos games",
+   "fonte": "jwave.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN0taenZRNGItYlJEN29JN1V4QVRNWGNyRWNMaGNUT04ta2hZYV9jVlN3Wnh5V09ranFLX2dwTDB3Y2dEZ1RmVVhwVVdVSzRVeEIzWjA1UW5Lajd0RHViQnEyRmRGTXlnak55MEpDY0cyeWVxNEZiendvSVhYZkpBajc0cEh6TklqZnRzYlJva3lkcXZ5Y3djaGNkTEFfLTRwOWxPMlgzd1FMRmFiVEI4empoUklQcHR2MGc?oc=5",
+   "data": "2026-12-02T03:30:15.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "16yizbs",
    "titulo": "Caso ainda não tenha comprado, GTA VI para PlayStation 5 aparece com 18% de desconto no Mercado Livre",
@@ -1838,18 +1850,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "oc8xro",
-   "titulo": "GTA VI: quem são os brasileiros da Rockstar formados em universidades gaúchas",
-   "fonte": "GZH",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcGxZT2laN1pjcGp4Z0ZHNDVOcWhTbEFodTgzOGhyeDhSNkNGcEFKVFdHdllOY08zNG9aT2pTNHhSbk5KclQ3RDdZNk4taHFnMlBkSkE0WnFKeGx6Rm5zdS1hVEFhay1yOGxtTThGWm9wbFI5YTNxTnVaaUtzYUNXNEVZUF9mV2FDQVVWMVpWUmRlY2xRWFE2Rkh5dm56ampJWlBJQXRGYi1fbEVENmh4d01ORHNVVTlBSE40YlZ2dkFSOTJsa1VMTlpBSXQ5NlFpOTk1NDNKb1c0LUowSjRxQ2o1aGJrcGh4cTVFZWJiQTBLWGs?oc=5",
-   "data": "2026-12-01T04:11:34.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
