@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T21:30:29.600Z",
+ "atualizado": "2026-12-02T22:00:37.324Z",
  "agendaCal": "2026-12-02T17:00:36.243Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -56,6 +56,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "ntchaf",
+   "titulo": "GTA VI gerou redução de vendas na Steam",
+   "fonte": "GameFoxHub",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd1RqRjVWY0xlTGlRNTBuSjd6UmR6TGVKUDBDUV9RcElyakVmTlp1Y0Q3OVZWNDJEUTl3M1JDNWlyUFYwNC1FamlrZnVsNGdqd2V6RHpVVHlxa2JDOERJdkxzRDlweUtra2wyTV94S2V3STRYaXBqcndWdnlpTjQ2aXlkRXVWUQ?oc=5",
+   "data": "2026-12-02T21:30:56.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1iz003d",
    "titulo": "Más notícias para os fãs de Red Dead Redemption: ex-desenvolvedor da Rockstar não acredita que RDR 3 será lançado depois de GTA 6",
@@ -1845,18 +1857,6 @@
    "cat": "IPO",
    "empresa": "Anthropic",
    "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "67vgt6",
-   "titulo": "Banco do Brasil (BBAS3) dispara 4% e ex-presidente volta ao radar; entenda",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPanhlRXFKUEZ3VWpyN2VaZFR3dmRPR2VwRWt2dXJhZXdqOEJ0YzZtTlJxRzFHbzc3U1RxMUtaNWFXYTNIYkZ6eHItRThpMm51alJpTW12ZUtDQURjLUVXRlNvX0hpSHdqWGtJaUUyaE1FaklYd1ZLdzhPaGE0N0R4VXBHNXRVU09ma09j0gGQAUFVX3lxTFBJQ0k5RjJRVVZRQ2VKaF81R21WTTRnOEN6U2I1WFVpejk2ODFKcmc4VGU1c2ZxazlzUlJFX0hNWm5XczgxWWtYNkFYNDNSLUl2cmNVWm1rOVRMZFpJdnlWWmtDdUw5OGZBT2g5TlNsTGZuRVJBcy0zekNSU0owejZUU29wSkdndTNMcGVxRFUzXw?oc=5",
-   "data": "2026-12-01T16:55:14.000Z",
-   "cat": "Movimento",
-   "empresa": "Banco do Brasil",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
