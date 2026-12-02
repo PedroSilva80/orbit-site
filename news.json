@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T15:30:28.839Z",
+ "atualizado": "2026-12-02T16:00:32.430Z",
  "agendaCal": "2026-12-02T11:00:34.407Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -56,6 +56,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "ig7ad7",
+   "titulo": "Se houver excesso de caixa, vamos tentar distribuir dividendos extraordinários, diz CEO da Petrobras",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRXVGWVhaRzJnSkZuUllBY05rY0VOSFhGRWQ3dXRWdjM5MnYxaXZpYkhGX2M0R01HV1QxMmRwNHFlb2xqamxLS2VXMFJ2dS1zbVNYdlVnTlpPMDJ0Wkswd1N2WTNUVnk5X0xwQlhfYzhFOThmeUlmOXlHRi12bzdxS1FleldVUDM1R3c4RTRSSEhSQnpNb1FxR1d5VFd5X3hydWlBR1dyNVhLUklvTjFGWUxNMWpKdHFkNld2ZFBlMF8wR0doRU1Ic0szNnYwVHpLUFZLNzNxV19yNE95aDA5a0JMSVRCUWpqNFpHedIB-wFBVV95cUxPTUdXdExSV2VyZVMzdndJWjhhVm9TRVMzZFBkMlc1QWJRUFp2UU1teUZJWEd6Z05qN0xGSURSQkFhYkgwT04tb0p0MTNmOHllREpaSFRhMm1EY2NFVHpQdE5ITGNCVDJoVjk5OENEanZEdWxPTjhvNTNoR3JUeTY5SHB0QXRsbXBIeWcxUURMWG1HNFFPbVE2NTRVME1vY1VxMnJpSGdmeHQxbENKTk5Jb2pURkdkSkJVXy1GUnNvamM1S1dTWEdVdWh4N3dxTGNmajVPcjA0UDRucmVMakYybzlpdllTcEZBZV91YmZOQktINUFTdlpRRzJjWQ?oc=5",
+   "data": "2026-12-02T15:42:36.000Z",
+   "cat": "Corporativo",
+   "empresa": "Petrobras",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "a59f9a",
    "titulo": "ASUS lança primeiros PCs com NVIDIA RTX Spark no Brasil",
@@ -295,6 +307,18 @@
    "cat": "Lançamento",
    "empresa": "Take-Two",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "48n70e",
+   "titulo": "PRÓXIMA ESTAÇÃO: VICE CITY – Aqui você pode ganhar um PlayStation 5 + GTA VI",
+   "fonte": "Mundo Livre FM",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOUZtZ1pkaTZsOW15RXozeFpKMUNkNS1pSXNzd3lua1JQYnUyZk5VMEFsVGd1WDJPUm1faDgwLVpON0VwYk9oX0lpRkV4RFQ0blNTWjdWLW0wd0ZCMTdEY2E3XzhUQllPdnpheTVlNGlhalQyX28wOW9jelZ6MmpySTF1MTZlUklmUXdGUGZYUjdtaDVYR2FCTmxheEtacmM3Si1CZVd0N3dmRVBE?oc=5",
+   "data": "2026-12-02T11:30:41.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1838,30 +1862,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796135432208
-  },
-  {
-   "id": "wl8qv9",
-   "titulo": "Ações da Cerebras disparam 21% com acordo com a Nvidia — podem continuar subindo?",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43eHcyTGlVZUNpaFJPTHpqUWhfSWZDX0o2MDNjN3Y3U0k4LXBSbGRrOXAybGcyN0hRYzdXRzd5VlhvcG9NR3ctZlN5Z3ZjTEp1cTdGUk5jaUlmbDlSd3dUNGctYy1pUQ?oc=5",
-   "data": "2026-12-01T13:55:06.000Z",
-   "cat": "Movimento",
-   "empresa": "Nvidia",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1hn7nxe",
-   "titulo": "Anthropic volta à máxima pós-IPO e traders apostam em alta",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdDVTMnNfeUhMNjdpV29hTjhqUTBTamxpOUREUG82cERvaHI2TGxpQTRITFBIWG5SYVVDR0hlQnd4ZGk1cTFYeGJWZlVITnRmdFk1WEt3c1ZrNDVWeTN5YmJrMDhZUDNtaUlINHViN2RWT2RVby1sQzFsMDBiWFE5T1lWYjM?oc=5",
-   "data": "2026-12-01T13:49:25.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 9,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
