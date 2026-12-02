@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T14:00:36.406Z",
+ "atualizado": "2026-12-02T14:30:29.719Z",
  "agendaCal": "2026-12-02T11:00:34.407Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -56,6 +56,55 @@
   }
  ],
  "itens": [
+  {
+   "id": "ulc76o",
+   "titulo": "Copa do Mundo, eleições e GTA VI marcam retrospectiva do YouTube em 2026",
+   "fonte": "Propmark",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLTV1c2xoMzhFZVJYVXFOY09xME9wa1JzYTV6bk0xWGIzWWZuV3AwVTJ6amlQRjZINWExWmpCbFZFcmZveHh6TWp0a0JWRTZHbFhFb3ItMExLSHJPU3JIYXBTeVo3aWJyZ09XMjI5d29kc3JEMjFieGdlY01BbVdydWJIM21xM3VoR2x0bkoyRDFydE9lTTZWajRjN2Z0X0J4ZHpFbm5JOA?oc=5",
+   "data": "2026-12-02T14:03:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "19hob8m",
+   "titulo": "Não vale nada? Abel estabelece recorde histórico como última meta do Palmeiras no Brasileirão",
+   "fonte": "ge",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbjBzZkJiSmJzV3Q3NURfQlZvM0hGNGpSb2Y2c2sxRkloVkR1UUVMN2YwYUtQR2YwYkZEWTd1dEVnV0dCYjFTeTN3NXRLS3RTOXpqTWVyalBReko0MkRXUWMzSTFQd3lIS3hvQ1ExQWpmQXp2RTZZOVFKaWFLWm1id2IzMW5lTUlGWXVHX2FBQWpBLVNzXzVLZEFUYnFkcDZlbDE5M21PeXBGVk9keUFhdDNUSlJpc1QycWxMb3ZFbEdVYWVpZ2ppV0hZcWdqbjk1Y2NKYTZGWWU3WGt2eHlQb3JwOEIxVDZoM0VkeFhXa21MVVRs0gGDAkFVX3lxTE5uLVZfN1JmbllyVXQ1ZkMyTENxbUdvNTlGQ3QzM2V4UWtXc2NSUFhCUERZNTN5ODlKdDBDLWRsZEZOUHphSHdXclR3aW5IOHZnNHllY3JDcGRWd0c4RmlueEJDXzBueDhEYUlwUG9BTUVScTNKQWhkMGV0UU1HMkFVVUJEbW1Nd0Fnb0stZ1FiQU5fOTZVY3pNbldLZUN1QjU4V25WcW1iZXRFZFNVZ2pqamRIeUpobzd6RTRYVjlCYlk1bERDT0NraThmZ2N1cm4tQUxUaEk4NFhYbWk4UTBnc1dKSXhPREtjcVR0ekhPMEZXQUgzT3pzUUswWE1oNzhjenM?oc=5",
+   "data": "2026-12-02T14:00:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Vale",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1dxft06",
+   "titulo": "Nvidia vai cooperar com investigações, afirma Rubio",
+   "fonte": "SBT News",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU2lQLVFWT0R3S3ZMeU1NQkpUOWpTR1lwYzdqRXJsekVDX2xHSWo2Q08wRG01eFVmZEYxbXROeDVkWlM3TVBLc0xHZDlDLTFDR1FBdWJWVFcybzF3X0diQzdUTHhMUjhnRHBISWpFZEZlc0pST2liSFNKNmMzdjRITjNmZ1U5Ukh4LUU5a0NCYTRUcE5CQmc?oc=5",
+   "data": "2026-12-02T13:54:37.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1796221829719
+  },
+  {
+   "id": "1dx9c71",
+   "titulo": "Transocean conclui compra da Valaris por US$ 5,8 bilhões e cria gigante offshore",
+   "fonte": "Data Portuaria",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZmpMMHVSWmxlYkRqQ0JsZjVkVy1ybWI1T3hXaVBnM1pDZy1wOVB3UmJ1ZmZ0aldDcHROekpydkJBYk5wYjFqdzBtSHRaVGFvbFYycVN0WW12U2ROTFB4el9ocDFDeVYxeTNaOWhrWHRyVGUtaEFRTTRKODQzTkFJT1FpUllrMXBURjZDdFVDSWZsRk5uQ2pZVGh3U1NJQmFBTFlpY2F3YlBrRkRKZnNIbkdmZEFNVjAzczB5VUl1YlhiQTY3?oc=5",
+   "data": "2026-12-02T13:35:36.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "r5dtpe",
    "titulo": "Antitruste da Itália aprova aquisição de banco mais antigo do mundo",
@@ -1812,55 +1861,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "ertbzm",
-   "titulo": "QI Tech compra a Finaxis para crescer em administração e custódia",
-   "fonte": "Brazil Journal",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVmR5Smx1dVdvMFJsOWJTU055djdPZ29YV2xfSmlVbDVxcmRXaFBVcHJjbGZCeUxKRmRBeDR3cEo3dldSMEFfMGtLb2hlemw3SEhwaVFPVHN4aW9TNnZYMmRlUUJsU3FZM1B2M1RTc0FIeUUzcUdwcVE0V3o3c0J1Wm1kYzB4X0kzVWFSUGttZVFnLUFuRHc?oc=5",
-   "data": "2026-12-01T13:20:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hkkwiy",
-   "titulo": "Morador de Santos compra controle de PS5 de GTA VI na Amazon e recebe pastas de dente Sorriso; VÍDEO",
-   "fonte": "A Tribuna",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTUlTM0FzN1ZYLTVYMWtrY0Z0d0dGWGJEVDVzeU1mXzhYdU5YZXQ0Y01USmUwcUdXNlpyaEgtc1gySWQ4Q2JrOHFNTEpzWXRuYUZncWZDd25MSWQ4ZW8wSmNTVmx0azd1eXQ5SjRleXptWkFmZFFFeklaZnN0NVBfMXpPTDRvWUN3Sk1SNklSR3ZJb3Z4c2FwbHJWT196dFduRWU4OUlyRk1sbjJlTkRDN0dRcHJudUI4a1E5dEhsWG1qMnVyS2hsY0ZQVFN4U2ZwdzEyd3NSZG9sTWFmNXlJajVtLW1Zdw?oc=5",
-   "data": "2026-12-01T13:19:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17imemc",
-   "titulo": "Ações de funcionários no IPO da Anthropic: o que podia ser vendido",
-   "fonte": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU2JtYVVXUm5OSWxnSzhRTWp5RU1VTDZ4T1NSLWdJZDNMd3BYTTI0YkNuRUFTeU0xMWlsVnVBQWJJZzVFS2E2RTMxNGZhN0FHeFBDYXNLbEJlTUw3NkV1N0txaWZrdUxaU3FSdTlQbVFzRFdBZWpiS3I0dFRZOU45cHJOVE43cmxRdHFpOHR6NUxwSEZzdXc?oc=5",
-   "data": "2026-12-01T13:14:34.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "19899vv",
-   "titulo": "CEO da Nvidia depõe ao Congresso dos EUA em investigação sobre envio de chips à China",
-   "fonte": "Rádio Metrópole",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWGJFNjNZUVdNcHRXZDRURmFpZDd0WHBXOThtX1NCRmNFMGtTR1pNaXdjUnp5ZVhjQ0hQSldTOFBYRFEwQjFycEZUTFdMUkxFNng5dGF2TThVTU4tTFNXb1ZvVEhTLUFMUWJKWTdVbzZJTUthTkhHMUhPYURHMFh2dnRSNTE1VWo0aEdSbVVab3FUWVlzVllmV2Y0TmJHa2s5MnhrNGxyemx3cThKODQ3VE9SSVVabFdLSnk0ek0xU1VxSUZIWUNHNkxvNHpuUS0xWjJpWWVHVV8?oc=5",
-   "data": "2026-12-01T13:09:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796131829121
   }
  ]
 }
