@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T11:00:34.407Z",
+ "atualizado": "2026-12-02T11:30:27.982Z",
  "agendaCal": "2026-12-02T11:00:34.407Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -49,6 +49,18 @@
  ],
  "itens": [
   {
+   "id": "lg0huy",
+   "titulo": "Nvidia disse ao governo dos EUA que cooperará com investigações, afirma Rubio Por Reuters",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONkc1dnl1aXBRcUI0TXBFbWhwWjJ4UHJrMnctbEtnUzFSQ01sQkV5QXJaSFY1dFFDeTNDb1l0TUdxR1V1amd0OWQxRVdnY3VCZGVxejMtNU1GQVRiaXZxUHl4d28zME1IeXpuckRfek9FclcyRG1ZdXZmWWlwNlpZa3R1a3dIUG95elpJaElJcnRSemcwTkJtT3BlTWtpX19hd0VIT1lBQzU1U2cybHRBenFUTzZ0SlBfcGhNbDE2djlZUDZnS0paSjNNRFU?oc=5",
+   "data": "2026-12-02T11:05:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "q848ul",
    "titulo": "Os dois nomes para recuperar o balanço do Banco do Brasil",
    "fonte": "O GLOBO",
@@ -93,6 +105,18 @@
    "cat": "Lançamento",
    "empresa": "Banco do Brasil",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ndgv8v",
+   "titulo": "Trabuco, Nvidia e o ativo que não aparece no balanço",
+   "fonte": "Meio e Mensagem",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaG41Q3FYcnQ4Z3Eya0F3QjJQQ1B6MVBQYVZfSTV4LVh3d2pLbUtJcDExV3Q5QVRJUjJaSHFVT2wtYWhTLXhrNkZZbmVYblZxUUFKQWxEVnZGa1RBVWlUb1g5N1BMQzlBNVpwTzNpYnVwX1BPa2RLSngzUXBpS29PWEZMRTJtVkpjUm5wUnlKRS1EVGZTYXJR?oc=5",
+   "data": "2026-12-02T09:00:00.000Z",
+   "cat": "Resultado",
+   "empresa": "Nvidia",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1826,30 +1850,6 @@
    "data": "2026-12-01T11:18:52.000Z",
    "cat": "IPO",
    "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1vmhqjg",
-   "titulo": "A NVIDIA apresenta cuPlasma para acelerar simulações de energia de fusão",
-   "fonte": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZU1GU0hpdVMtVmdwYlBjLUotaGQ0V19tUWktREdtVjkzQmpIMXZLRlBFNHVoaWc2ZnFObzk3VUMyb3oxUkxMc2hXbkNJT3E2aXNweDdJc3pVN3d4QkoxUktZRHZ2LTFrUTZPVW1oeTZLdnlTYm1iblUxZmdzQzYxVHlvWVNrTW5VV0JEb0pCQQ?oc=5",
-   "data": "2026-12-01T10:48:06.000Z",
-   "cat": "Corporativo",
-   "empresa": "Nvidia",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1m4dp8z",
-   "titulo": "Nvidia lança supercomputador para centros de dados espaciais em meio ao escrutínio dos parlamentares sobre o presidente-executivo",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tTXY3d0JMQUdfWndlOVBOOXJQNV85WlhMM2JScEp4R2dzY0tFWTBieGhJY3RiRjR4Zld1aE83MnJPb2NMeHBNZng2cl9aQVIwZ0xlYWxrU29rbUVLRkZOd0I3RTI2WkhXSm9abnhzNmdPZ1A0eUxv?oc=5",
-   "data": "2026-12-01T10:00:37.000Z",
-   "cat": "Lançamento",
-   "empresa": "Nvidia",
    "score": 6,
    "marco": false,
    "avisado": false
