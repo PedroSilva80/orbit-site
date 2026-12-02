@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T01:00:33.130Z",
+ "atualizado": "2026-12-02T01:30:28.700Z",
  "agendaCal": "2026-12-01T22:30:29.219Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -71,6 +71,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "11oht2o",
+   "titulo": "GTA VI: como encontrar, vencer Satan e ter aumento permanente de vida",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YdUtjVW9TLWZjUVBQWjc1U01PdWItRVRmbVRLNXJXZ1MzTkJWNkg1Q1VtZ3JNbThVYU1na3ozSUxGY2k5MzRuZW1CRjlwcnFRNmYwUXhMZGdtSWdTRGdxYlI3RXZiX2Y1OEV6LVJjQlV2WUdoQUwwQkhOT1U?oc=5",
+   "data": "2026-12-02T01:23:38.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1btn59h",
    "titulo": "GTA VI: onde encontrar todas as efígies nas árvores na missão de Kirk",
@@ -1336,6 +1348,18 @@
    "avisado": false
   },
   {
+   "id": "1oblhis",
+   "titulo": "Netflix lança hub Casa dos Animes, com recomendações personalizadas e ranking global",
+   "fonte": "TELA VIVA News",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ0Q5MVJDWTdHcVRjX1B1OGlFWTQzc01CdmlGNWM3dnRWcUc2WFBVRkxrNzdlSWRNd1lpUm5hamdMZVpVdjBXRHgzRmdEMGQyb0dqcWp6c2V4bmhCRFFJSHVPdllTdWVjNG52MzVfS29Ha0RRT05KRm91dGd5ZGZNYk01TUpLc2NzeXNIY1V5UDQ4d0dqcGgwQ0FtaGxrX0FLZzNWYnpyM2tzUmduYzZvTVBYQ2Q2azhMYzFz?oc=5",
+   "data": "2026-12-01T13:23:16.000Z",
+   "cat": "Lançamento",
+   "empresa": "Netflix",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "ertbzm",
    "titulo": "QI Tech compra a Finaxis para crescer em administração e custódia",
    "fonte": "Brazil Journal",
@@ -1849,30 +1873,6 @@
    "data": "2026-12-01T00:22:04.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1423nqr",
-   "titulo": "Efeito Trabuco leva Ibovespa à maior alta mensal desde janeiro; ajuste fiscal será o próximo teste",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONXE2OEQ2UF9Cc2V6MXI4YUV6MXpZQ2RyY29nZGR4bXNVRU9aOUVyb3p6TnhCcUF0VTlLTndlRU1kYlNEN0RjeWtzR0dTWGVpaXJzZUUyZ1k0MGNBZTU4NEZfOWdTdTlnRmtyNUhqTHJBZDJzTF80aDhzaDR4Y0V1Wi0wdlJxVDJKQWUzLXpmQ2J5TjdkekRTOWFMYjl5aG5HbHB6U2RqdlRfaEZ1b0Vnd2NmVjJmaF9sSHM5ekU1eEFHMkJFZjJEQTdoU2hXLWpNWU9lN0pTWDFPd0k4TEE?oc=5",
-   "data": "2026-12-01T00:00:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "viw12b",
-   "titulo": "Amazon lança pacote de aplicativos com concorrentes do Word, Excel e PowerPoint",
-   "fonte": "Mundo Conectado",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaHVNR3Fub084S3pERVB3cnNJNVI3czhOOHdEeEdoZUFKLXZyMWNEVVRIUGd5NEw0d09KQk1IRTNQVUZsNUxtYTR0WV83dEp6T2F0QTF1NDVtT2lRc05BZDJKVm5vVDRzUHlIV3U3MUdNLVNNbkFuelctOS1wb2NKQW9MUjZEV1E4ZjBYZDNyV3F5NlIxNlFEanNiZmNneEstX09xazZmOGVzRkNLUG9FZFlkYnhFbDJtU3NVTVhIUW9zZw?oc=5",
-   "data": "2026-11-30T23:54:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
    "score": 6,
    "marco": false,
    "avisado": false
