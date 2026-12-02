@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T03:00:31.015Z",
+ "atualizado": "2026-12-02T03:30:32.392Z",
  "agendaCal": "2026-12-01T22:30:29.219Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -48,6 +48,42 @@
  ],
  "itens": [
   {
+   "id": "16yizbs",
+   "titulo": "Caso ainda não tenha comprado, GTA VI para PlayStation 5 aparece com 18% de desconto no Mercado Livre",
+   "fonte": "mmorpgbr",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOGZCRlVOOERpd0cyX0h4eTVDWDdXMXdMU2E4RUhyU29UY3FjR0MyYVpDOGNudmxJblgtYVVVUWpxMFdleEF2bGY5SEs0UWh4LWVSc3lObWtjRnp1aS15cHZLTElOWXlfR0NlTFpGVm1zN2pMaUZ6NHZlYnNyT2dHeURyS2ppdXVnbmdvRmloQ0dXMkJGRDJtZ3I2R19RVTNjNEprNktqNDJoTFZHN1czVkVVclJQQVdZeThaY1dua1phUQ?oc=5",
+   "data": "2026-12-02T03:19:03.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "sezyff",
+   "titulo": "Marca chinesa lança laptops leves com processadores AMD, até 96 GB de RAM e SSD de até 8 TB",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlGY25QZGctMjZMcjJXclo1clVtT3BoTzBKUlhpdmwwUF9tUy1PZllXMktkdEk3MXd5TXFDWlduNXpKODN2eG0taDBpS2dyaks1OVF1Z2JYelM1Y1VMa3lpOHFfZlBYVVFZbEhfamhVekRtakVnVUcwWmxJNWk5MXNHRE9icHI2YzZESUptczlpZFh4eG1waE5zZEU4bFJBdzZQdXJaSW5KeTBOZ3dURzhIdjhHNElfWThSRHVGZU9aZnFYYjJZMVplN1VkSEdVclE?oc=5",
+   "data": "2026-12-02T03:08:24.000Z",
+   "cat": "Lançamento",
+   "empresa": "AMD",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "2717eu",
+   "titulo": "7.800 repositórios no GitHub de versões de GTA 6 para PC somem após a maior ação de remoção da Take-Two com base na DMCA até hoje",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNLXVodDVCVUJiaEFjSk1lZkh0bXlNYy14bkY4ckxsNExMeVhOWi1pTmhsdFdYajhvRkY5WHYySW5Cay04dlBFcEdxRGtKa0R6dzhlWVF0aE1Hc3FTdUF5Q0VvUU9iVGJkeFJ0R2NyUVpBZy1peDFiN25iVXAyWkFhWTJrTkZiZ0FwaE5NT2U3Q0tuelBiSS1DbWhaMWJtT3VRS2F2ZXpGOVY1WFlyaTR1U0FXdmtucERzdXQ5Q1k3SERVazdjWjVsVVFsakQ0Y3ViczgyS1FySjl1bDUwNVNaNnRmSTBzZ1lONXpFRVl6ZTAwTTJzeEtEcUIxaHhXcWtGOVVYTjN3?oc=5",
+   "data": "2026-12-02T03:08:10.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "ua0j4e",
    "titulo": "Lançamento do Meta Muse Charm: pedidos nos EUA",
    "fonte": "NeoTeo",
@@ -68,6 +104,18 @@
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "5k08jb",
+   "titulo": "Dólar encerra em R$ 5,586 e Ibovespa recua 2,08% após discurso fiscal de Trabuco e alta do petróleo",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNelRIbk00eFZsOW9mMXFuaFNqTWh4ODBFZDl2c0oxMmREMXl6TnFCNGFfSjJwa1NDUGViNUZzRmdQRlhUYUZjRjNNbFFSTFVCRmJONjJwMXhwU0NQekdzVkdwV1R0dUl3QWszZVE2MVNuQm8xemVTZGVVa3MwWlVKbTBsYUpnVU4zYy1qY19DaE5lSFNtZ2l5eEIyeVptVWpBLWlkXzVBSF9JMjNDSXU3cFdod1pSRE4ydVBGcm80dFphVzJF?oc=5",
+   "data": "2026-12-02T02:36:50.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1801,54 +1849,6 @@
    "data": "2026-12-01T04:11:34.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1gudq8p",
-   "titulo": "Fusão SpaceX e Tesla: o relato sobre as negociações",
-   "fonte": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwS1FsZndzbVpqTWFNSWh1Yk5UZExSdGxyMEF2MXFkQkRzV1VWaGNzcVlQMHBIVXp6UXpaTGFHd2VTRl9admhsYVI3RGw4N2xwYVNUMUVoUFJoUzNOVFgxY2NNdElLRDZvTGpXRTVtUmloMlB1Q1hETmVFXzZ4R1k?oc=5",
-   "data": "2026-12-01T03:11:51.000Z",
-   "cat": "Corporativo",
-   "empresa": "SpaceX",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17yr3u6",
-   "titulo": "Ibovespa fecha novembro com 178 mil pontos com maior alta desde janeiro e dólar em R$ 5,57",
-   "fonte": "Brasil Inovador",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSVZWdnRKWFlnc1Y2X3V1UjF6WGdtRnlRaTg5eG1oelpNNzNUM2ExakhrR3RSV205N0RmeXhYSG9RZGUzNTZYRW8yQl9kSk9HMXp6MXZVT1k3ZnN3a0FwR2xaTlJRNTd2em5GbXBmYkxZMXdzWXEyLXdNdjRqTU5OclpIV1pHV1NmbTd5clNIcnYweFNkWkw3bGFYa20yb1pXRW0yOXVyUVEwV0VGSTFPZVdHOWY5cm9yaXZz?oc=5",
-   "data": "2026-12-01T03:10:15.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "jzheb0",
-   "titulo": "GTA VI por menos de R$400! Jogo do momento para PS5 surge com desconto na Cyber Monday da Amazon",
-   "fonte": "IGN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcjczTjBEUHJlczlEMUxJZEJoYkI4VlhycGJNRDd1SDFvSWpwQnFIOGZDSWNqS2NNZ3k3aGI2WDAyMEdmUjhwa1Z3cmJMZ2tCV1BKV01BRTVLTFIxS0JPSGthX2JLRGpfZW85TjhSZkEtWXRxWV96VWVTUFR3SU1QN0VMUzZMSHdXUndkNkgxTldZejRMLWtSTC1OcU5yWnNOWll3MUFqS3BJUVBNWWstOHBjd0VyYlZyZnZTaFZPck1HMV9tX2RhUnpR?oc=5",
-   "data": "2026-12-01T02:25:31.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1bjln4i",
-   "titulo": "Suzano lança Plano Verão 2026-2027 com ações preventivas contra chuvas intensas e Super El Niño",
-   "fonte": "Vanguarda Alto Tietê",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX0FfMF91bVhpdjBGS0E2Y0pOalhCQjF3TUl0bzFnQVJzR3RiMHJBcVlGSENEejlOcW5nZjdZNFo0cXQxVkhBdWluQzNUb25KdjhSYjlDSUFhT3BRbDRRUDJjYzBxRHg4ZEIxaFdNNnZMQWxPTUZ1TDhlXzVFOTZYbFhZZjlTSlE4cjN0UEdLYWtKam5IWFh6STBWaklDeEVXZ19jNzZocVFudThmdHBFcW9TbXJkajQ5cFdWenpPZDRwNHBOU0hDMV9n?oc=5",
-   "data": "2026-12-01T01:53:10.000Z",
-   "cat": "Lançamento",
-   "empresa": "Suzano",
    "score": 6,
    "marco": false,
    "avisado": false
