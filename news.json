@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-02T16:30:28.054Z",
- "agendaCal": "2026-12-02T11:00:34.407Z",
+ "atualizado": "2026-12-02T17:00:36.243Z",
+ "agendaCal": "2026-12-02T17:00:36.243Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -56,6 +56,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "1352b1g",
+   "titulo": "ASUS lança novo notebook ProArt P16 com chip NVIDIA RTX Spark no Brasil; veja preço",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMlQ4X0pqNUc0XzJJX1hDQ013UTRfZFExRFRmdXBmeTZKSGtiVW9fZGtQSEsyT1BWOVIxRnVVR1A0QXh4LUozdXJ0U0hHdTl6MFJaeEd4Ti1HR0hETWRTVXBwUDBBMHEwT3FUOXU1d3BYdHA2cmJkd05DZXg1ZE84OEpxc3hRWXNkWThEc0N3ZWVMcm1ia1otNkxGMEV3d3NJSk5EcEJQVQ?oc=5",
+   "data": "2026-12-02T16:55:57.000Z",
+   "cat": "Lançamento",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "b5vdo2",
+   "titulo": "Amazon lança IA Ergo com pesos abertos que supera GPT-6 e Claude Opus em testes",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMUVKVXliX1lIREZRaUhhQ3M1NUVQZzhjZE5fRjBQblhmZHk1TXE1dExYTjYtbTZxdzFKRzNFZTVrRnM4T2dIRUJQb19qMEVacy1nY1QyZjlucVVHb2FaT2JNZFVDd3pzdTJNOC1fYmZDUXI1VDg4MFcweVpaQmtGclB3RGpRZ0VhdEJzLXpXV081N2FUWXN0QWdmZnpuaFhqZUQ4?oc=5",
+   "data": "2026-12-02T16:42:01.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "12j2xub",
+   "titulo": "Vice dos EUA convenceu conselho da Nvidia a reconduzir Huang, diz deputado",
+   "fonte": "UOL Notícias",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPanNjNUxNR2ZMVHU4RGJzZ2RjbHg3SVUwTUViYWVDVVNaVzdxQ3V2R2hEdFppbWNrMTNVWjI3N2R2STRXWmc0NVY0VW5Kb0U1MDI0V1dyWVhqTjhMZDNhUGNWRGtFNXFPMklZb241TVFqSzZES0ZDZV8tazhWMTF1UGdiaE0tb0JaUG1ueU4zVWNVOTd5dDhEd2RCemRncHc3Y1pKZGp0dnVRY3FrODB3YkJyaUttWkp6VHBwOUEtY3RrV2FXZHh2ZTREMi0wY0xMa0VTQklBSnhXUHd3MFE?oc=5",
+   "data": "2026-12-02T16:38:03.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "opgknc",
+   "titulo": "Warren Buffett morre aos 96 anos após lucrar com compra da Activision",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLUlsemU5RzdpeXdsN01WZFRRMkYtYmdDcjhmZ1BIOG51WDJJNUlaQkhrdFFqSk5yZzB2X1NFUGp0NjlJOW9kZjBIVnI1SUJpcTQwdk1sTEhiN2did01FVlpEWFNteF9JTF9MUkxYUExMWTJDT3VpQ1dIX0M5OHZweUFfN2pYN0cyRTBWMDhTZUQyMzhQVkpfSmRXXzFqMVVMbTcwOVdTNA?oc=5",
+   "data": "2026-12-02T16:35:15.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "qp8kxc",
    "titulo": "The One Piece | Netflix lança trailer oficial da nova versão do anime",
@@ -1813,54 +1861,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796142626331
-  },
-  {
-   "id": "1r5edzp",
-   "titulo": "StoneX reitera recomendação de compra da People Inc. com parceria Apple AI",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS0FyNEd4bFlCcE44aWgwUXFrY21JUjMwOXRWZkRkS0FETHFvNlVYbjh1Y3A0ZmRLUTZQRTU2c1NfZ2VCdW9RNlEzcFZUUExzUThhSkVWcGJmdHhwQlhCSFZzeTM3anRrbHRVMDZQRGtvTVZxQVh6SlJNNGt1SVRna1lnb2lGYVN0OUxJWVpKYm5sNkIzZVdpa1pTVldRT0lDdC1ZQlBXWGxaS25teWtrMi1RcTUxXzJBbVNaY0FwVGFPQ2U3b3lZXzA3X0U?oc=5",
-   "data": "2026-12-01T14:42:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Apple",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "r33ley",
-   "titulo": "Netflix cria novo selo de cinema com ex-chefes da Warner demitidos após fusão",
-   "fonte": "Canaltech",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeG02bjZJUGpxVzF1d3R6MXBlVWZvMHF0ZFhNelQ1Z3lVX3NZZG1LTXJabTh2eFlFTVFqck90VWVFREd1V0Y2T002NXlEcEhmSy1iNWRPaktENmVBTWFNMmduWE93emNENjFIOHF5WGpkYjN5cWt6XzFKTm12RVlUMkthODVpeXpTVTdnY08tYWwtN21SZEZRYkJXc09LYm93aUR6dFQtcVJvNWpGN0V1N3NnZWdTWTQ3a0E?oc=5",
-   "data": "2026-12-01T14:35:04.000Z",
-   "cat": "Corporativo",
-   "empresa": "Netflix",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1vh1k5x",
-   "titulo": "PERDEMO! GTA VI PERDE O BUG DOS 60 FPS, MAS MELHORA OS GRÁFICOS NO SERIES S!",
-   "fonte": "Xboxers",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS2J0VVEyWUxLWjcwWkhtSzlTUk9JZjJmQzlSd0xZeUwtTy1HUEJtOWk0b3FvLVdSQ2V3ZUZxYlRMY216dU1EZHpCVDFXdFFFUHFpX2EzN0R3WUdxeVZlUjdsanhoLUNDZE95aEtITWdRbTd1M1RCVy1qS2R5b0NOZWtZanVWa05MRFpab3VJdFRmNFg1UkdVaDVYWW9xZw?oc=5",
-   "data": "2026-12-01T14:29:54.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "24i6y2",
-   "titulo": "Dangote Petroleum Refinery levanta US$ 2 bilhões na maior IPO da África",
-   "fonte": "boca.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd09zYWFPUDZRSVYzaDVvcUszQzBwN25JLVMxVUZzYWg3QWtMTkRBbnM1bndFOWk3ZjRqM2hPRG1JTWJwY043eDdLd2hrcjkxVmNVOTNYRGdtanl5dEcyZ3daZnFZS3NJQWdxWGVwalFPckpBdVN1OTRBYzZhSUJIVDln?oc=5",
-   "data": "2026-12-01T14:29:33.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 7,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
