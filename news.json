@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T02:30:28.541Z",
+ "atualizado": "2026-12-02T03:00:31.015Z",
  "agendaCal": "2026-12-01T22:30:29.219Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -21,30 +21,6 @@
   "dig|2026-12-01": 1796119233587
  },
  "agenda": [
-  {
-   "data": "2026-12-01",
-   "tipo": "Balanço",
-   "empresa": "Nvidia",
-   "origem": "Acionista.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxX1BGOGd5dTE2SmVOVnhGNmVWMnpFMVotdEJOYmFZQk96VlFSVWtZNnF3eHVKcEdLTHZGbXpkUWc0Q01DNkVEWWZhTW04ZUZWZDRNeDdPRlA5SFU?oc=5",
-   "manchete": "Nvidia (NVDC34) divulga resultados nesta terça; o que está em jogo para as ações?"
-  },
-  {
-   "data": "2026-12-01",
-   "tipo": "Lançamento",
-   "empresa": "Netflix",
-   "origem": "www.observo.com.br",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYU1CaklpblNXX1FpUFNQdjVNSlQybkdRSkdiQlJEMEJ5cnRLZTZ0WEJVcktzTFlGaWdXT0g0UThoZjNxb2otWlRnMEJyUnp1bUJUNERYM2xRNlV0Mzg1Z21mdG05MEhldkJZdVJ2YkRoTV9OcXBqc0hvYVdFOG00RXg3NHJtLXJrb0QxRi1rd296LUVrNklLR2hiM2FVdHJY?oc=5",
-   "manchete": "Suspense político e militar, \"Trinity\" estreia nesta terça-feira na Netflix"
-  },
-  {
-   "data": "2026-12-01",
-   "tipo": "Lançamento",
-   "empresa": "Ibovespa",
-   "origem": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSmdPRVBpYi1GNW5DQ0wtcF9BLXRJOXdVdWxUYzJzNHJxMnFzalF4OVhOblhXMkZ1dmVvZ0JGWDRJT3hnX2U1cDNwUkFmYlREQ1UzTmRPNUQ0eDllbk8waTgwSFNDV0RReGdXRHBDdlZGYzZ2NkdKOC15WG1idHUybzhFZVh1R2JNRzdJeTU2OU5CY0lhOXU1N2x4SEZGSzZHT29UNGp2Y2g2UG41RHBhczkwOERXSFFmMGFnSWtHTG9UMWVI?oc=5",
-   "manchete": "Ibovespa e dólar hoje: estreia de Trabuco, Caged fraco e Nvidia no radar"
-  },
   {
    "data": "2026-12-03",
    "tipo": "Lançamento",
@@ -71,6 +47,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "ua0j4e",
+   "titulo": "Lançamento do Meta Muse Charm: pedidos nos EUA",
+   "fonte": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYk9wRXJ0aUpvRUplRUZKNU54dExTSlc1MjgtX0ZXVUZFSFlzUlJxTExOQ2l4eElmcDNjLU1jY1c5OGg0cDltRmNlNkkzTjVJclJyRFpreUZxOE5aWExnNV9RcG9JSHJTNF9NWDA3emRnWkd6bk83VHRseENUamdLX1hB?oc=5",
+   "data": "2026-12-02T02:49:13.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "cui5vs",
+   "titulo": "Departamento de Justiça dos EUA envia intimações à Nvidia para obter ajuda em investigações sobre contrabando de chips, segundo Bloomberg News",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByMnJUcTNUQ3FwbG5OLU1BTHhGSGNDYTdUOXAxRGhweXktMnFqZWhjUkhxbjhiZ1c1bkV0eU5SSDJEenQydTRQaWh0al96Z2wyYlVUQXJWZDUwdTdJbjN1Y3JldWNmTjRGWE1lZlFoZi15RUctakVZ?oc=5",
+   "data": "2026-12-02T02:37:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1q0e8bx",
+   "titulo": "Depoimento do presidente da Nvidia a parlamentares dos EUA é apenas o início de uma longa investigação, afirma parlamentar",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52TXRiSHNXRmtyU3VJYTctU0VFaWl2NUxNaWdNVmVTQVdlQXFyMnhoR19qdk44Qkx5THozcE9UdWdRNkI4dmtNUjRST1VmbXBWWlh3d1c4RTVsVFJQVGlYY2hWR2xMSkhDbkYzZERCczljYlhUMEZ3?oc=5",
+   "data": "2026-12-02T02:25:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1mo09ot",
    "titulo": "GTA VI: como desbloquear o furacão e conseguir um carro exclusivo",
@@ -1837,42 +1849,6 @@
    "data": "2026-12-01T01:53:10.000Z",
    "cat": "Lançamento",
    "empresa": "Suzano",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "18fz1nx",
-   "titulo": "GTA VI: todos os carros da lista de Randy e onde encontrá-los",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOakdtdEkyVDdWOFRkcl95VzdrNmlEYTJkV0ZqU3RZckpLa2dCNGZBeTZTSm16Q3BBTUVickY5MGxSOUlJQU5GRnVUaEc0NF95c2VRRW1vdEsydjVwb0JwWDhoSi1ZcTF0Wjk0bG9FbXoxRGVmcHMwOVBacm01WE5JeQ?oc=5",
-   "data": "2026-12-01T01:34:10.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "105015k",
-   "titulo": "Trilha sonora de GTA VI bate recorde de vendas de vinil nos EUA",
-   "fonte": "Conexão POP",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUHROd2RfcFhUS05JSldROG5ZbWdfaUxEenowLWlLMFpLSmRDNzMzMExpSVZfV0o2amllUTZDVkhXM3pKNG9MbDVtc1hRTHNQT0ZvTWZKOWMyaGRhTEc5eTI5aXhoOUxEU2ZBZG9oTER5OXVMaDJoZWhIVkV0NzdzME9UcE1Tek9KVE5xWWtxMlEybEU2?oc=5",
-   "data": "2026-12-01T01:33:57.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "113eoz1",
-   "titulo": "Carly Rae Jepsen fala sobre sucesso de “Run Away With Me” no GTA VI",
-   "fonte": "Conexão POP",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQWlFdW1ySWxDUjdqaU5GbzQ3OGJ0QVFFaEhVSklueUVveHB1emxSQ2pmd2xKYktSQi1rVEFrajkydFhiMjNpX1hFZmF6YWk0Yi1vdzFsUnlWUTl1cW93WXF1VjNHZXNrLUFNU3JpUEMzT2ktVWNRVHRETzZZdWVldUYxaVVhVWNUVGJIbFh4enhMRGxYamc0?oc=5",
-   "data": "2026-12-01T01:18:11.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
