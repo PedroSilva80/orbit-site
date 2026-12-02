@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T18:30:28.571Z",
+ "atualizado": "2026-12-02T19:00:34.462Z",
  "agendaCal": "2026-12-02T17:00:36.243Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -56,6 +56,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1cepnz1",
+   "titulo": "Google lança Tasks do Gemini de graça no Brasil para execução de tarefas complexas",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN1gzWTV6ZUZNVDhCb2cyTnJ3emZrUzlFanMyUmxSTkdxT3hOWHJ2bU1UWk5TS1JTWENBVW1KYmdzY1hsNVFZQTRKZ2NkWmhqbjQySENNalJqY1d0VUZXOVRyOTFJTDNWQjF5VzRBb1Y3cXFjZU5admtaVXBNMklhcGZFSkxwNHE3TDhIRnZBb1U0VGd5M0hnRDJXcEpKM2VxeERCY2J1Z2xqUQ?oc=5",
+   "data": "2026-12-02T18:42:12.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "90bd54",
+   "titulo": "Autoridades dos EUA pedem apoio da Nvidia em investigação sobre contrabando para a China",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSlRsSVpOTEsxc1lYSDVSMlRXUWlOVXcxQ19ESl93V1BYZFNRNnc5UmVidjkzMmM2Q09TTUNmV195RGVNb1pIaG1iSHZyQ0xZVTBBOGl0YkNJaUNQMjYzMmJxYlV1Wnl3eVRkNzl2MlpVaGR1b3FhWXJVZzJEQ2dmNlNpaHAyOU5LX2s1T0trMDI4QzhXQ0tncllXc1BUYU14dmVoYTUzaTZHLVY0dFR2VE1GVTNPTlFYRWo0LWxwZ0pMZ2Jia2N1czdjWUYtYTlhSF9hZDU2MHFsUdIB6AFBVV95cUxNREowTkJ5WXhtUzdycTIwWWJkYXBuRnJTTmxpV1pZTGQtNWI4VkRmdmVYRlRhdGV5bmhaeTZLSXV6OVVUemVqVl83cXNHR0UtblAtZmxzc2RSY2lnckpHcWhLendKUHJjTDR5dDRDMi1TbUtmSlo5N3BfREFWMFNubzlvdzNxTXF4WUxQbjlaUnhCRl9LYWNkdWlBYml0dW92REp5ek1JZGpwZGlVOU1lRFpHUW5oYWx3djBhYzhseHRaSnRYVWlvMmpMOHdLYV9NZzhvZHpHNm02MlBqNW1RWlhMSlhsSUxI?oc=5",
+   "data": "2026-12-02T18:30:21.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "ds7k81",
    "titulo": "Airbus enfrenta meta recorde de entregas em dezembro para atingir a meta de 2026",
@@ -1833,30 +1857,6 @@
    "cat": "Movimento",
    "empresa": "Magazine Luiza",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ixg722",
-   "titulo": "A metáfora da ‘formiga’ e o IPO da Anthropic",
-   "fonte": "OneBullEx",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzhncFVQWC1STmg0UHU4MldkazEwbmpYTjBtNW94UmtKcGtYSmRxTzRNUUR3YlRXcTZXOGhOb0FCYk5ZNHJwNHZwaXBYVWJNc012Wm1KYWo0VkxENzRvNzRrUzVnaVZLeVJwdjNNRnBCWlo4Q0ttd2U1ZmRwb3dJeGdNMjVSaG5vMmJfMWZadFhRdnZtV2c?oc=5",
-   "data": "2026-12-01T15:34:22.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17n46wi",
-   "titulo": "Jão lança documentário na Netflix e reflete sobre dor e exposição",
-   "fonte": "Terra",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMjNUUXR4VW9mZ2xMZ1lTbmo0allhVUs2TUV5X1JJb1BVVGJWWms3ajNQeW9SQTZVTjdndTJGSFozZE9ZcWRoRm9Cd21qY1RjdEM2VEtmV0JIRXhQcnFuaUhMUXpNZmhBZ1M5bHBjcGxjemZXNWhwWHpCeGo0WkI2Z09XOGxCUy1Xd0ppUl9Bel95dXJaeHg3M052bnlBN1NMMkJadHg3U0NUWHY1RTRtQXpOV2JoMmprSDZyN2M4dkRFX3BfV0hlejRKZHNpUEwyTWxQY29TSmRfQy1WV3c?oc=5",
-   "data": "2026-12-01T15:31:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Netflix",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
