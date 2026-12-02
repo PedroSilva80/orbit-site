@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T05:00:32.016Z",
+ "atualizado": "2026-12-02T05:30:28.041Z",
  "agendaCal": "2026-12-02T05:00:32.016Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -47,6 +47,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1r2wy1p",
+   "titulo": "Amazon lança Discovery Labs com US$ 100 milhões para acelerar pesquisas",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSWpZYVQ2aTRVWEpsVU11WGhZUHZOZlhrTFNUZVR6U3JsSVZfT3BrOG1OM2txVF9IWnY5TlVZQV9SYlo0Vm9vTXM5TGhISkJlellXZnN2Skc2UkdlYXZhNkI5TmxaZ09JTC1WZGZZeWtLelVlNzVGbVpaZURlM2p3djQtMG5xZ0RPVmJMbjNKbEFxNE5mZVh2RExoQVVoaEY5MWhTQ0NoeE14T2ZubGppRjFuTy1BYU9XYzJEMXFVNmIybU1pTGM1dmZTaw?oc=5",
+   "data": "2026-12-02T05:20:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1dclbm0",
    "titulo": "Depoimento de Huang marca início de investigação \"robusta\" sobre a Nvidia",
@@ -1837,18 +1849,6 @@
    "data": "2026-12-01T05:36:15.000Z",
    "cat": "IPO",
    "empresa": "",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "oyzbpm",
-   "titulo": "Funcionários da Rockstar rejeitam criação de sindicato após lançamento de GTA 6",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX01mTVF3ci1Yc2tUam1jWTB1QkVOZkZXWlE2ekZQbF9DQ29SREtaQ0hmREg5dTZDU1dlR0RTV2hVTncyeWYtLXJhNGpCNmJVbG1pVjNRSUlmdjZYWFBoVk9VX3lnRnFjUm1fTHZnbmFrM0lDSHJMR3I4cC1zME5XM3Eyd3RlQWdvN3lOQWZQai1RcG5QUDhsMmFISnlMUjNXdHpHeFRwbG43N0tlZzExT0dKMVZndjN2X1BYY3dxN1lZbXV2SnMwOXJR?oc=5",
-   "data": "2026-12-01T05:23:31.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
    "score": 7,
    "marco": false,
    "avisado": false
