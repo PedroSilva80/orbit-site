@@ -616,17 +616,33 @@
   function reqGet() { try { var r = JSON.parse(localStorage.getItem('painelReq_v1')); if (r && r.m === mesKey()) return r; } catch (e) {} return { m:mesKey(), n:0 }; }
   function reqInc() { var r = reqGet(); r.n++; try { localStorage.setItem('painelReq_v1', JSON.stringify(r)); } catch (e) {} }
 
+  // Cotacoes que o servidor ja buscou (arquivo cotacoes.json no GitHub). Ler daqui nao gasta a cota da brapi.
+  var SRVCOT = { em:0, dados:null };
+  async function lerSrvCot() {
+    if (!S.ghTok) return null;
+    if (SRVCOT.dados && Date.now() - SRVCOT.em < 4 * 60e3) return SRVCOT.dados;
+    try {
+      var r = await fetch('https://api.github.com/repos/' + ghDono() + '/' + (S.ghRepo || 'orbit-alertas') + '/contents/cotacoes.json', { headers:Object.assign({}, ghH(), { 'Accept':'application/vnd.github.raw+json' }), cache:'no-store' });
+      if (!r.ok) return SRVCOT.dados;
+      SRVCOT = { em:Date.now(), dados:await r.json() };
+    } catch (e) {}
+    return SRVCOT.dados;
+  }
   async function atualizar(force, soPos) {
     if (ocupado) return;
     ocupado = true;
     try {
-      var tk = {};
+      var tk = {}, posT = {};
       if (!soPos) S.watch.forEach(function (t) { tk[t] = 1; });
-      S.pos.forEach(function (p) { tk[p.t] = 1; });
+      S.pos.forEach(function (p) { tk[p.t] = 1; posT[p.t] = 1; });
       var lista = Object.keys(tk), faltam = [], errs = {}, parar = false;
+      var srv = await lerSrvCot(), aberto = mercadoAberto();
       lista.forEach(function (t) {
+        var e = srv && srv.cot && (srv.cot[t] || srv.cot[baseT(t)]);
+        var lim = !aberto ? 20 * 36e5 : force ? 20 * 60e3 : posT[t] ? 35 * 60e3 : 100 * 60e3;
+        if (e && e.d && e.d.closes && Date.now() - e.ts < lim && (!disk[t] || e.ts >= disk[t].ts)) { cache[t] = e.d; disk[t] = { ts:e.ts, d:e.d }; return; }
         var dk = disk[t];
-        if (!force && dk && dk.d && dk.d.closes && Date.now() - dk.ts < TTL) cache[t] = dk.d; else faltam.push(t);
+        if (!force && dk && dk.d && dk.d.closes && Date.now() - dk.ts < (aberto ? TTL : 20 * 36e5)) cache[t] = dk.d; else faltam.push(t);
       });
       for (var i = 0; i < faltam.length; i++) {
         var tt = faltam[i];
@@ -634,9 +650,13 @@
         if (parar) { errs[tt] = 429; }
         else {
           try { reqInc(); cache[tt] = await cotacao(tt); disk[tt] = { ts:Date.now(), d:cache[tt] }; }
-          catch (e) { errs[tt] = e.code; if (e.code === 429) parar = true; }
+          catch (e) { errs[tt] = e.code; if (e.code === 429 || e.code === 402) parar = true; }
         }
-        if (errs[tt] !== undefined) { var dk2 = disk[tt]; if (dk2 && Date.now() - dk2.ts < 864e5) cache[tt] = dk2.d; else delete cache[tt]; }
+        if (errs[tt] !== undefined) {
+          var es = srv && srv.cot && (srv.cot[tt] || srv.cot[baseT(tt)]), dk2 = disk[tt];
+          if (es && es.d && Date.now() - es.ts < 3 * 864e5) { cache[tt] = es.d; disk[tt] = { ts:es.ts, d:es.d }; delete errs[tt]; }
+          else if (dk2 && Date.now() - dk2.ts < 864e5) cache[tt] = dk2.d; else delete cache[tt];
+        }
         if (i % 3 === 2) render();
       }
       saveDisk();
@@ -654,7 +674,7 @@
 
   function motivo(code) {
     if (code === 401 || code === 403) return 'A chave da brapi foi recusada. Confira em Config.';
-    if (code === 429) return 'Limite de consultas da brapi atingido. Aguarde alguns minutos.';
+    if (code === 429 || code === 402) return 'Limite de consultas da brapi atingido. Uso as cotações do servidor; o limite renova no dia 1º.';
     if (code === 'net') return 'Sem conexão com a internet ou acesso bloqueado.';
     if (code === 'nodata') return 'Código não encontrado. Confira a grafia, como NVDC34.';
     return 'Erro ' + code + ' ao consultar a brapi.';
@@ -1236,8 +1256,8 @@
   setInterval(function () {
     if (!mercadoAberto()) return;
     tick++;
-    if (S.aOpp && tick % 4 === 0 && reqGet().n < 6000) atualizar(true, false);
-    else if (S.pos.length) atualizar(true, true);
+    if (S.aOpp && tick % 4 === 0 && reqGet().n < 6000) atualizar(false, false);
+    else if (S.pos.length) atualizar(false, true);
   }, 15 * 60 * 1000);
   $('btnFalar').onclick = function () { if (falando) parar(); else falar(ultimoResumo); };
   $('btnMot').onclick = function () { falar('Frase do dia. ' + $('frase').textContent.replace(/["()]/g, '') + ' Você sabia? ' + $('caso').textContent); };
