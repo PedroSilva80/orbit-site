@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T06:00:33.184Z",
+ "atualizado": "2026-12-02T06:30:26.388Z",
  "agendaCal": "2026-12-02T05:00:32.016Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -177,6 +177,18 @@
    "empresa": "Nvidia",
    "score": 8,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1hk12ab",
+   "titulo": "Ações de refinaria Aliko Dangote disparam em estreia na bolsa",
+   "fonte": "Diário Carioca",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWW5KN2VGMEJWRHBFUlN4aElCUi1UUWxXdldEWkZ6VEpjdGZIdEp4WTcwQmRUOWxwdWZ2UmZTMVd6aDJnOXJvSm1EZThFZ1g0dTFyVlFpNm5ucEQyMlo5MzFHSy14Zjl3aTlKS2VFNXFmVmNRNS1DT09BTV9PcUswckFVZ0ROTWRyZEJHZnF6RUhUS2s?oc=5",
+   "data": "2026-12-02T02:11:11.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
+   "marco": true,
    "avisado": false
   },
   {
@@ -1838,18 +1850,6 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "k4e5ae",
-   "titulo": "Analistas esperam que a oferta de fusão entre Tesla e SpaceX alcance US$ 500 por ação",
-   "fonte": "KuCoin",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeXl1VXhkT0dtSEdMbTItMTc2LVdmNEVQd3BTRzBYbjlaQVY1NnB2TjUzcm5oVG5HR1dlaXZUZ2Vsb2l4QnE4S3BzRlF4aWF5cDdZeWxQSk1oVmxLMHJkeFdWZzV5MDllSE9IUWxRT1d4QkxEMDloOU94V0Jxc0MyVW1WV05JMU1hRUU4RHdhV0pkaFNVRXhxSUthLVZfLXA0cEZr?oc=5",
-   "data": "2026-12-01T06:36:55.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
