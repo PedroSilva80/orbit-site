@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T20:00:37.777Z",
+ "atualizado": "2026-12-02T20:30:28.451Z",
  "agendaCal": "2026-12-02T17:00:36.243Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -56,6 +56,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "uyq5lj",
+   "titulo": "FalconX avalia captar recursos antes de possível IPO",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZi1MdzRrS3hmRTFPTDA4YXlVNWNyVkxSaHAyZ2xkdjRWV3J5VVMtTWFQWlBqY01Cb24zUlRLdV9ZbHRWNjFEVXFicnB1MVpxYlI3RDJLbVBiY3JQemVZQVNWQmpoUFlCc3pnd0dhU1RVRDBxQy1DY2JnQzJYS2F1UUM3NlFzNFE3d1FzSWVaVG9rUWdodk5BV2s3cWpid0w0UldrM2ctOFNvSk4wSDZ5cy1ycXlYVmx3RHlF?oc=5",
+   "data": "2026-12-02T20:17:55.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "11btx95",
+   "titulo": "Debate econômico avalia se a meta de inflação de 3% no Brasil constitui um obstáculo para os juros",
+   "fonte": "Jornal Metropolitan",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55S0ZRbUNjeXJIaWJHV3RpOTJQV1lhb2V5VDktY2hkNHk3VlVSc00wU3BROWhFQzdBWjBrcHhRcG9FcExLcGRxamt4dEhEQVNjbWQ3RmxfdFcxOTdETXliaFZxOUR6UVYtNWFscEttTnl5SjI4TUpFNTh5a1U?oc=5",
+   "data": "2026-12-02T20:15:26.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "dinr9o",
+   "titulo": "Vale (VALE3) | Flash: Guidance do Vale Day Abaixo do Anterior; Negativo",
+   "fonte": "Genial Analisa",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSWNWbXlidUZ4eVZ4cnBhYUhub1BBQjZjU3MyUHgyaWhXQkR5QThkNkFyd1pDWnZBekZNMDQ5S2ZnRmhBRFZsYVFjMzZQZHJXMnRsNGZXUDJjZHBIaXhsMmdBeDhqd0RhcFQzVGlSaTI0MlJyY0g5aGhSeXJuRDFScEhJSllVZ0g5SFRqVjVzby05aUFNdzJ3eDl6ZDZzam9ZNmtwNlI0MDFMRTFaRmU4T3JYNmNITHJzZlNxWmd3?oc=5",
+   "data": "2026-12-02T19:50:39.000Z",
+   "cat": "Resultado",
+   "empresa": "Vale",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1agfxu4",
    "titulo": "GTA VI: como deixar a mira igual à de Red Dead Redemption 2",
@@ -1822,42 +1858,6 @@
    "empresa": "GTA VI",
    "score": 6,
    "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "sile0h",
-   "titulo": "Ações da Infleqtion disparam graças à Nvidia",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Pc09qcThrV0J4aFFqMkNGc29OS3BHVm16UmdRcERFOTUtblBIMXdXMG52ajE1dldGN2RpU0YyWUtFWUx4dmFkcjh2ZjR3cERUN1Z4b2hnSEM5cUUwNzZ1N3hpLWxrZw?oc=5",
-   "data": "2026-12-01T16:41:02.000Z",
-   "cat": "Movimento",
-   "empresa": "Nvidia",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "bhl0s5",
-   "titulo": "Vale revê meta de minério para a década e projeta gastos maiores com alta do petróleo",
-   "fonte": "Jornal de Brasília",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORXZhdGE0OUpaMmdkVVl0NmVydDltY01peUFyMFVNaERJMnI2bGNxc0phb0o5WHFwcTRhSnBrZzk3dTRSU2lxQzZ0djlSVGM5WVhIMjFFd2EyY2hGSElQSHdyc010Rnk4eWZLMHRBV283ZTkyaDJESms0NDFoN1p1TzlYOGpYUnB6WFMwdGpTckJBdUttejY4SUUyMUF2OVgtZkdwTWJ5clVWREpuODZ6c3VsM0FyTWNGVHBfRm1ZcXU4dHBTSjFYMGx5MUs2Z3M0OUE?oc=5",
-   "data": "2026-12-01T16:39:43.000Z",
-   "cat": "Mercado",
-   "empresa": "Vale",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "sp56n5",
-   "titulo": "Nvidia apresenta supercomputador compacto para data centers em órbita e mira lançamento em 2027",
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV0stVklQaFdtdXItZXhSczZVUkkxY2NYdEpvLUVmTEdDVXhBVVY4cXUtdjFhT2dMbnJjWjVzbm9oUGdObWdQaG5RYl9IQkZIUENsdVZpdjMtYW9vVk02LXNWSmE1NlBtVDJNc2dya3F3MFp5WFJaR0pOV3k4dXgySy1BLWk0MDFTVG0wZndnUzh3RjFLYVVTalN4NmdMRF9jZVE?oc=5",
-   "data": "2026-12-01T16:35:59.000Z",
-   "cat": "Lançamento",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": true,
    "avisado": false
   }
  ]
