@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T06:30:26.388Z",
+ "atualizado": "2026-12-02T07:00:32.159Z",
  "agendaCal": "2026-12-02T05:00:32.016Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -47,6 +47,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1w2iixq",
+   "titulo": "HSBC lança Apple Pay para clientes de cartão de crédito na Índia",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zdmViUGx6dlNybjJZX3ktY1dteWlOUnJrVGlnS1JzTGJPSURIUkx6LTgxMHQwLTVfeXN4QjhFNlFIRnl1YlhOSk9kY3FrRUNlYlpzUnFYc0ViakxQelJZZTkyOVZLOC1vQk52Q2xlTjJ2a1Zwckkw?oc=5",
+   "data": "2026-12-02T06:28:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1bph6st",
    "titulo": "Repositórios de GTA VI e avisos da Take-Two no GitHub",
@@ -1838,18 +1850,6 @@
    "cat": "Mercado",
    "empresa": "Netflix",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "8dfg13",
-   "titulo": "Reuters: Verizon discutia uma possível compra da Fidium por cerca de US$ 6 bi, incluindo dívida",
-   "fonte": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbG9JNmZIaVlhUkVhdlJZT3Q1NmRIMEl3SE5VcEQ3TC1URVJKSnNBdmJMcG5FT1plSlk2andTdUtCanloOWVBYlJYUWFPZVd0amtlaDRBc2FyU3VyRUVfd2NIV1BRaXZaalhJLUlVSDlnTTllVzdRWDRMbWFVT0VUWVFCelRZTVB4Mmc4aTg5WjgzRHdFamR3VUtJSEhUZGZmSW9TRTBsYy1CZVBxbkp4eFJMNTU5YW5DRUE?oc=5",
-   "data": "2026-12-01T07:04:56.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
