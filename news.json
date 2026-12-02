@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T23:30:32.029Z",
+ "atualizado": "2026-12-02T00:30:27.234Z",
  "agendaCal": "2026-12-01T22:30:29.219Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -71,6 +71,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "y05ws2",
+   "titulo": "Amazon.com lança laboratório de US$ 100 mi com foco em IA e robótica",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb1gyaGR5cm13aVhsYUxLbFYtZjBKTkVOVkdMTW1KXzBKUW5xRHE2V0t4VUdSZzRNeHU1Rm5WelYyd3BudUl5emtlb0c1WFk5YXk2bW01TlA4UngwdEtwT1JvcURlZkxBUVM2dHNqcDc1dFJOM2JYc0pMTW52cnFWWU9QekZleXBzeG9FeFVyT0RkemFEakN3N1RxYWJxaVBwU0JSRHNGVWM5cC1FT2FCdHdVNk14S1FZQ3NsOHRydw?oc=5",
+   "data": "2026-12-01T23:49:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1jdd5cn",
    "titulo": "Amazon lança pacote para concorrer com Microsoft",
@@ -440,6 +452,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1dzms1b",
+   "titulo": "Telecom Argentina obtém aval final para compra da Movistar por US$1,245bi",
+   "fonte": "BNamericas",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN050alFXemZZSjZOMHlNd3RyU0t5RkVOeFVUUlBWTjROdjk3WUlxN1ZiazhRLVYwSkdZQzd1WVg0azNMeFNmN1FPOGNkdEhWeW8zb0RXRklzeU9uSDZjcGlVQ3NBcDMzLUdMeWlJOEJqdS1vMmR0LWVmdE5yS0ZRRHUxbkhwNnNnTzVndXBySDBFQ2FJOHBuOGZ3SlZoM05lSUJxSGVwQXllemR5cDFN?oc=5",
+   "data": "2026-12-01T18:25:39.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1847,30 +1871,6 @@
    "fonte": "ativovirtual.com.br",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTXB1d3BYTU9NM3F3RnM2NHNrYzBsQmEyMjBlaVphYkZlbGdYZ3Q3WVliRUpIZlZtby1mel9ic29GaUgyRHRnYWtZeVVoZ2ZNM0k5bUQ0YU01MERmNEs3ZTRkckh3Z0IzcmNxaUJIWnJFNWVUdkRMeVBQRXkxMjhUekxOTFNJbmhDWG56TDJFcHQxNmtFalBSNjNidFBBRDkySS1KT3J2VWRoTTNZVUE?oc=5",
    "data": "2026-11-30T23:17:31.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1byxd3y",
-   "titulo": "Red Dead Redemption 2 bate recorde de jogadores na Steam após lançamento de GTA 6",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMXRVeHBEWHB1bFFlOHkyZTJSNFl1Y1k5Uk1uUllFYV9tSE9MOEJMLWJBMUZLUlNneElhUDNjR1QxQjRKNzdyYmk2cUNyZmMzVmFITXE0VjhPWWNMcHZPVGE4SEQyTHc0cDM4NWZ0QVNuNWVnYl85Qk1tYk81SlNKNE9zN2hTWktpa09VLUZMQnVtdktlMXpOVkdRRTZ0cEI3VHpRR1ljcTFiWFNCQl9jSGlUR04xR1QwSUVzTUczUkZaUdIBxwFBVV95cUxPOGxhMmpCeDc5RGZTWENtZGRtQjdNUG16YmZYV2JVSWZHcGtFZWY2NzE3UUlKWklqVTBiYm9GOWxxMTBiR1hCNnYteGdqeGVzVHlGWGRnODNfUFUzS1d1VS1iSXh2bkdpX1NWTzhXZjNYd0ZPT3AxeU5uc2xXSzN6bFcxSy1YRTJwSGFMaVdoOG5Jb1B4ZlZZemxfZzAwTV9yUF9fRUdZenJzYl92R1RnRTJOams1LUtvcUZJMkI5eHprVzZISC1j?oc=5",
-   "data": "2026-11-30T23:15:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "pfnsax",
-   "titulo": "Clariant reforça sua divisão Consumer Solutions com a aquisição da Ashland",
-   "fonte": "Brazil Beauty News",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSlUyVnNia0dMbTZCa205bDhNbWxiZHA1WUtnNVBGdU1VU0NFMmJnVXdwcXg4QXJDMkZtdV96V2Q2alc1dWhXd05CV1ZGWVJZTWVTaTl4OTM1NGVwNnZ0dzUyXzJHRkJnWjBOS0tNTUxGR3l6a29MTW1pbFRMdjhiVEhmdDM1Ujk1WEVMa0dR?oc=5",
-   "data": "2026-11-30T22:49:13.000Z",
    "cat": "Corporativo",
    "empresa": "",
    "score": 4,
