@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T21:30:29.531Z",
+ "atualizado": "2026-12-03T22:00:34.763Z",
  "agendaCal": "2026-12-03T17:30:33.503Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -65,6 +65,90 @@
   }
  ],
  "itens": [
+  {
+   "id": "2yykqd",
+   "titulo": "Fusão Tesla-SpaceX de Elon Musk estaria próxima; US$ 1,6 bi em bitcoin",
+   "fonte": "Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMU5qeWgzeVdKSExjelNfazhlVlNYeXVpVDFLWEE3cFlJWmZWTmM0MXJ5RmN3bk44dE00MXloMDdrWmVtZGJvRE45aXM4bGFrWHN0SURMVmNWMnFtT24yYzZKMEV6N1pTLXhVVzU2Y1BLbm5mTUpvTjlIZ0hKbVBUd2RWdklyTlFCWmFIc1FRX01HQ1k4NVdycTQtSFR1bEwtdWhDdlM3ejlMTi1G?oc=5",
+   "data": "2026-12-03T21:55:31.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "riuc3c",
+   "titulo": "Ibovespa cai 1,11% com temor fiscal; dólar dispara e chega a R$ 5,68",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNzdCRnB5dHpERVd0MHdjMURPNFRzVXFrcEFYUkZpQ2wzbUREVVhMWVlGMHNIcGZXLXlhTHFkX1FXdTQyTG54U3ppaXhGMDdScmN5ZGR3eWhyejBCUkNlMElJRmxRVXgyOXJfM3oyX3dvNmhNNzFITi1PeUNIY1drZDh1dEdUczBQNzExb1oxNFVVM1VraFNhR21oUm05V0o0LTlHajJmS0QyNFh5RElBZQ?oc=5",
+   "data": "2026-12-03T21:53:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "dko3fg",
+   "titulo": "Tesla ainda não chegou a acordo sobre possível fusão com a SpaceX",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMjlaUXB6UUJkQUl1SU1Md2h2bzRmZGhLYWJSUVRjMGtORGd1dmYxNzBueFpJLTJTWFdEYnRLc0plaUNUeFB1cmVLZkcxaGZQX3kzUVZBd2tfWGJRdmJRMmlhcEpvOXU4QldiYVBDWkNYSmRpRHFOakE4UmhOME9qQ2xYbnlKdW44bEZoZmFZUC11X1lqZmV4eTlCZlJqanZyV2V0cnEyb9IBrAFBVV95cUxPWEx4TDk3anNoLTJmYktRbThIMXQ3MmZQOV9Za3MzYzRZekpMQ3Vva2VrUlpHYlAxT2ZueXEtWlU4QTZfekh2ZTZTZ3dWcEE2b1hSMDROZjRNN2dfTkFOTGhyUThoMVQzNTQ1N2Z1Z3hVUlBGcGxobDUwNWxCZGVoRHA0OV9ndllDcEp2TXFHLWxveHZPQU04THRkS2hIMF96U3NQcUxHWFlSNnBY?oc=5",
+   "data": "2026-12-03T21:50:47.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ooszx9",
+   "titulo": "Anthropic sobe 8% e supera preço de estreia na Nasdaq",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUp1LXhlb3oyZ01PQWJWTy12SkcyRER2XzdNbGx2by1sZ3otTkxuaWRtdHQ3cU45M3p4bFp2Wk9GdW9wWWE0QlB1a09WOUhHVXZZTmo5S3lsNEdCdVhrTFRqeHA0ZjQwdFp4TXBXT3JUY1FQVUd5eS1ScHpsNDlwMDhodHZ0dVF5emRYY1VVWlBpMDA?oc=5",
+   "data": "2026-12-03T21:49:10.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 9,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "bwlwqb",
+   "titulo": "Ibovespa perde os 171 mil pontos e dólar dispara após governo descartar cortes na saúde e educação",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4ZnVaalVheUFnVmwwS3Y0ZS1tbkdGbXVQeERpellLQTBGMk5rUWd0V2M0UnlaZ0NMbVdOejdnS2l3Mk5xT21jME4tbXNfZXhZem9ILVBVbll1bHRjZ1JWYUZuOGQwUURfX0d3?oc=5",
+   "data": "2026-12-03T21:29:13.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1j4wjod",
+   "titulo": "UE acusa Meta de falhar no combate a anúncios com fraude por IA",
+   "fonte": "UOL Notícias",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd0UtbDVycEJIMzZZdk5BT0dPdGNENURKY3JmX256LUVPUlZMYkRVaUU0M1BVckR5YlczaXhOT0J4T3NNemVGbnZrWTBrMEQzSHY2TzZUcEt2RUp1QlF6TXNreVFNR2paSzNTUEl2QkIxWHRla0pzb0VfaVJNdmtMYUd4SVpKTExSOHB1X2pWcmltWS0xdUZyLWFsSDFOUGE3cG1QNkhnNjlvM3U1Q0tEZW8teHBxT1hkNEdIbFh4TXYwaFl6Rm9qcEFtaGFaQVpjVmlv?oc=5",
+   "data": "2026-12-03T21:26:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Meta",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1m8eovw",
+   "titulo": "Walt Disney nomeia ex-CEO da Walmart McMillon para seu conselho",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN1ZxSTZIQVR4UFBaRXdIZnhvcGw2RzFsNzVaNG9HX0JfRm41bTdaVGlSNzc4bGFTekFSRlNobUpSdmJnQ3UxZ1l3aWM1bHZWQTZmM0FBclNxUnJpTDhKVk5zSnl2QjIyeWo2aW1HR2gzS3JaVzNucHFtVlc5Y0M2c2Zlc2NjYjd0eVV5LVBuVUJ3OGtNbGtIclRzV2pwaVZYblh5VlRCU29oS3RSVGtFQkJSamNTM3lES2c?oc=5",
+   "data": "2026-12-03T21:23:00.000Z",
+   "cat": "Liderança",
+   "empresa": "Disney",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1xhqi07",
    "titulo": "Disney (DIS) elege Doug McMillon, ex-CEO do Walmart, para o conselho",
@@ -662,6 +746,18 @@
    "data": "2026-12-03T15:17:47.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "rvrp3k",
+   "titulo": "Cautela com novo pacote fiscal do governo faz Ibovespa cair mais 1,1%; dólar dispara a R$ 5,68",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNXzNGQzgySG50RS1wVUJLSWRvdHlGbF9WOGl2aG9RcVJrT0ZoRnRSb2tTZWU4Z0JYdFhWYllfRnVVay1qN0YwNEdGMkQ4TnZ1WEZlMk1UR2RIUlFFcTZZckxwVTMwNzVvM2pibEVmMjlTSnVJQ01RN0RxbkN5TDRXemk4LWx4STJmUDlJMnpib3JhcDI4YXJPS1RtbEt4U1R2VkJzbG1QYi01WkhSR2xtcXY0eFdpall6QWZNUHJpejk4OHA5ZnBfVU94UHl6VDdZdEtDejZqRUtyRFZ5TXZSRjF2SVHSAeoBQVVfeXFMTTVWZ3ZsZ3R3MFZfOGNSbTBUVHZ5bHpuVTVQU0pmeGRoX2M4aDZ0MHdEb3QtVnQ1X3BfMTVlU1RTRjVYTmFPNHBWUXNaZk5SbVdnT09DcWNpWFRxS0U5VVZoSU5zbExSZzZoUlEzWTNranhZaHh6WE1FZUVJM3UtNWVzb2t3MWwwdFJVaExmdXZOR2RsbExZbUV6bkkzU2tiRzVfdk94dC1MX1FpdTRqQTNBVERfN3NoOXNGWFc3cEN3QkF6bXJPczMxaEZRS2haeER5REQ3N1hVajdJZGNsQklKblBYTmNtQlJB?oc=5",
+   "data": "2026-12-03T15:17:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1772,102 +1868,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1gr1992",
-   "titulo": "NVIDIA lança GeForce 621.47 com correções para Nioh 3 e bug da tela preta em notebooks",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ3MwT0tQeFhFMENvaElKeFhhSVoxeDdsSWpKVWxMRzkxZmo4Qlh3STVIWi1yZHRza1paWXpDR2VQUnhsSlhkSUlSUkdUbnNfMzAzcmRmRnQzLUJBN0ZyTkYyc01jYWVDb0xGNmpkaTV3QWZCNXJIUTFWWko0VXJPa2FYWnZqWnV6czZsWldaX1Y4SnpqOE5DOXROcVVVREc1eDVCbl96U1AxcWU4?oc=5",
-   "data": "2026-12-02T21:01:36.000Z",
-   "cat": "Lançamento",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1dqhgib",
-   "titulo": "Bradesco Seguros lança condição especial para seguro de equipamentos",
-   "fonte": "CQCS",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMnVkTUNqQnBVdmtnUmNFd3JIMHY2bEdQV1dZSXBuNFB6b19VemdHZ05MVGtmN21fX3hEUXF0b3dZU0FRaHlEV29xbUNDOUllNVZWYzJ2dGgyb2VJSmlXLXBwUFhJTWNNcGd0alRubktTaEJva19OYUlOTG1QbVJVcEZlX25hTWpPQVduY3RIaVY3SzlhcWxLNHFVbmwwdw?oc=5",
-   "data": "2026-12-02T20:54:02.000Z",
-   "cat": "Lançamento",
-   "empresa": "Bradesco",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1q8vszl",
-   "titulo": "Twitch, Dan Clancy deixa o cargo de CEO. Quem assume?",
-   "fonte": "Meteora Web",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRnpzLXZtRmo0NEpVODU2c24yUXREbnVGVGVLbzFqX21scnhXa0E3YkNLUFE4WVBDcHZkOGpWM2Z3QVVyLVN6czNwOFlkTzB4b1U5Y1gyV29NSkhxWWVuRTVIWGNlLXpDQ1ZqRTBSa3BHbnA5cEZmc3VQaUhMR3NGVEdtTHRSa3Z2dE5hVUlXVEI5NmNaS3M4?oc=5",
-   "data": "2026-12-02T20:53:08.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "12y5j9q",
-   "titulo": "Andre Inserra, ex-CEO da Zilor, assume o comando do Grupo Edson Queiroz em janeiro",
-   "fonte": "Movimento Econômico",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTHVfcG5Fck9jYlh4RkdpVWNaNl9LQU9hTU54WHUxcHRUSURZLUx4WVZMRTZwbjdsNUlkZ3I3OTRydlhpSHRWb0g0ZmU0ZzM4QnB4am1PXzR1QTY5TE10MEdUX3BnX0ZjZmdaWVhWcXlHTWJZYnhMTXJxMGNETUxJSG03Z2ZIYmk5NFlnajR3eUphb0pDd3JTV19ybjVqcGJHcDhJNXhVWDg3RjR6T185ZFZtTlNfbzFuS1hRdF91MElnLTF3MVpVMg?oc=5",
-   "data": "2026-12-02T20:34:37.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ki5q6l",
-   "titulo": "JBS conclui compra da Flora, dona das marcas Minuano, Neutrox e Francis, por R$ 3 bilhões",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNjdMY0FTSGhwd2IyOUk2TzZhOWZxMnJkUUYtLUZnd2owQURUa1pOeVV1UlZGXzRtdk1JSTJBSy1NYW0wVDhwZXVrWGlnRGRsaV9XTGNteFhVOWZRWTJBVFdwcGtERTNfWWx3YVRZVTBUMHJIZHZPX1prRHl3bk1RVzlnc3VLZTdhM0R3eVhveWtpX0NGaWc?oc=5",
-   "data": "2026-12-02T20:30:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "uyq5lj",
-   "titulo": "FalconX avalia captar recursos antes de possível IPO",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZi1MdzRrS3hmRTFPTDA4YXlVNWNyVkxSaHAyZ2xkdjRWV3J5VVMtTWFQWlBqY01Cb24zUlRLdV9ZbHRWNjFEVXFicnB1MVpxYlI3RDJLbVBiY3JQemVZQVNWQmpoUFlCc3pnd0dhU1RVRDBxQy1DY2JnQzJYS2F1UUM3NlFzNFE3d1FzSWVaVG9rUWdodk5BV2s3cWpid0w0UldrM2ctOFNvSk4wSDZ5cy1ycXlYVmx3RHlF?oc=5",
-   "data": "2026-12-02T20:17:55.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "11btx95",
-   "titulo": "Debate econômico avalia se a meta de inflação de 3% no Brasil constitui um obstáculo para os juros",
-   "fonte": "Jornal Metropolitan",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55S0ZRbUNjeXJIaWJHV3RpOTJQV1lhb2V5VDktY2hkNHk3VlVSc00wU3BROWhFQzdBWjBrcHhRcG9FcExLcGRxamt4dEhEQVNjbWQ3RmxfdFcxOTdETXliaFZxOUR6UVYtNWFscEttTnl5SjI4TUpFNTh5a1U?oc=5",
-   "data": "2026-12-02T20:15:26.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "dinr9o",
-   "titulo": "Vale (VALE3) | Flash: Guidance do Vale Day Abaixo do Anterior; Negativo",
-   "fonte": "Genial Analisa",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSWNWbXlidUZ4eVZ4cnBhYUhub1BBQjZjU3MyUHgyaWhXQkR5QThkNkFyd1pDWnZBekZNMDQ5S2ZnRmhBRFZsYVFjMzZQZHJXMnRsNGZXUDJjZHBIaXhsMmdBeDhqd0RhcFQzVGlSaTI0MlJyY0g5aGhSeXJuRDFScEhJSllVZ0g5SFRqVjVzby05aUFNdzJ3eDl6ZDZzam9ZNmtwNlI0MDFMRTFaRmU4T3JYNmNITHJzZlNxWmd3?oc=5",
-   "data": "2026-12-02T19:50:39.000Z",
-   "cat": "Resultado",
-   "empresa": "Vale",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
