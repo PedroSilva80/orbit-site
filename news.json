@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T09:00:32.817Z",
+ "atualizado": "2026-12-03T10:00:33.073Z",
  "agendaCal": "2026-12-03T05:30:27.531Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -19,7 +19,8 @@
   "dig|2026-11-29": 1795946430659,
   "dig|2026-11-30": 1796032831076,
   "dig|2026-12-01": 1796119233587,
-  "dig|2026-12-02": 1796205631589
+  "dig|2026-12-02": 1796205631589,
+  "dig|2026-12-03": 1796292033073
  },
  "agenda": [
   {
@@ -48,6 +49,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "bke7qx",
+   "titulo": "Mercados asiáticos fecharam sem direção única, enquanto investidores acompanharam investigação sobre a Nvidia",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSThjRFd0WG9Fb3U1VUJsOEZhRHRBemczbmNYQmMzelFoZFNVb2NoTUhBWm9pZGZtb3pSR3JXdWJhbUx4OUxpWmN6ZGlYVUhBbnJFQ19YVGIxN0Y2VTBmN01rYUpQOGZadzljRmFUOE1rY1pFdTRGRjhjWHBXSG1qaXhfS1lDSUJab1FsOGE4aFp4MFBIMERSNEdLV0lpSVg3UkNLZV9Ja3YtWFhGVk1BcURTaHFHOFlPdHk1alhaUXNpQjAwM0J3blc4aE5GeUtuREJJUlJxTDJOYU5r?oc=5",
+   "data": "2026-12-03T09:25:30.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1yoqzw6",
    "titulo": "Twitch vai trocar de CEO: Dan Clancy deixa o comando sem sucessor anunciado",
@@ -154,7 +167,8 @@
    "empresa": "Walmart",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796292033073
   },
   {
    "id": "hs61dj",
@@ -1837,18 +1851,6 @@
    "data": "2026-12-01T18:43:44.000Z",
    "cat": "Lançamento",
    "empresa": "Netflix",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "bdkloe",
-   "titulo": "GTA VI: Luisa Mell defende punição no jogo para quem chutar cachorros",
-   "fonte": "tmc.com.br",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX1hURjhsUy1nNkhqZHFRR09OMWZ2RENQSGJuS3NfdXFSV0VnaVJYTWtVX3dFZVA1a0JiMFZPVkVoY2pkNVd5UjdmTWd0eUMzSTVoY2JEcGhGMmVpN2lTdW1WQ3N3aFAzOVdfZnBsLVUxZjlsbkFHR0Y0WWo3dmJuUWtBcUtyNjh3Z3c4TmlkamxJTnMzWHBCX1JsV0x2RDQyUU13TkNR?oc=5",
-   "data": "2026-12-01T18:39:14.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
