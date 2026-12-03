@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-03T11:00:37.616Z",
- "agendaCal": "2026-12-03T05:30:27.531Z",
+ "atualizado": "2026-12-03T11:30:28.117Z",
+ "agendaCal": "2026-12-03T11:30:28.117Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -49,6 +49,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "bmylx3",
+   "titulo": "Novo ajuste fiscal, petróleo, BYD, dólar, Ibovespa, mais agenda e pílulas da economia 03.12",
+   "fonte": "GZH",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPUnBmNTRPaHQtOHN1ekhqYUp6bWtsN0IzdU1MeTZJRHR4dGhVTDdqLTY3emtJNElYd2ZHcW8zTTAxR2RkVjQ4aGMyb0NSUXg0RjY1M0FZc3Z4WWZMX2VJckVtem1XdVlnSEpiY0FrcGtubkFoUzYzeFZnM0ttRTFQMW5DSVlMM3EtLUlLR1NMNE5lNWRsXzNnUUFodk9SZTRPVWxnaWtsN2Z6emlUVnVWRzdpTWJuUTdHVi1iYkNUOVh6U1EwdnVkYmNBOVZnZlJKQmhjUU5haV9ITlV2TUk0M3EzNTc1QmE2UHlpdEtWWDI1NWNwa184WlE1N0o5emxteHR1OEtqUTlCVjN3Q1QxcW1Td29ZMnRQ?oc=5",
+   "data": "2026-12-03T11:03:45.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "ymnlmg",
    "titulo": "CEO da Take-Two confirma que GTA 6 é desenvolvido sem...",
@@ -1839,18 +1851,6 @@
    "data": "2026-12-01T19:57:52.000Z",
    "cat": "Mercado",
    "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "zn8o9p",
-   "titulo": "Petrobras lança novos produtos para o mercado de gás natural",
-   "fonte": "Agência iNFRA",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPclhlN3lwS2FlczVWNDhBZ3dsdzBiVHFsSmtFNnI4ejN3N0I4enRNeURWX2hxSDlxYkR1ZnpyS1JrR1FwcU0zVFNuZVkzVW1jMkJBVzVLSllEMFJyLTYzMXpVLW1Ea3UwYlE1UlVwbEprM1FDOGlBT2MyTTg5OEozMUVnTXAxWXVHaEF2a2Q0NXk4ZjBpZHc?oc=5",
-   "data": "2026-12-01T19:56:25.000Z",
-   "cat": "Lançamento",
-   "empresa": "Petrobras",
    "score": 6,
    "marco": false,
    "avisado": false
