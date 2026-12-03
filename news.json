@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T22:00:34.763Z",
+ "atualizado": "2026-12-03T22:30:27.576Z",
  "agendaCal": "2026-12-03T17:30:33.503Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -65,6 +65,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "1gbd15u",
+   "titulo": "Arquivo de GTA VI na BnF: conteúdo e acesso à pesquisa",
+   "fonte": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX0RwbEFxUGxPYmpCUFhlbF9Td1FiWUFqcGJ3ZzBVTmJuQUZIclZ2bXFVRWh4RTFDTU5vbVB5WWZaS1F5QjhXWkU4RDlZd2N4bEJKWWpKOGtaVEVZWlYxNFJLYTZPOWE0SVhQTVpHRUtfZ0ZKZmpraE9fcFU3MUlNdGtTUlhPNm5XSFE?oc=5",
+   "data": "2026-12-03T22:18:08.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1deh2a2",
+   "titulo": "Google lança ferramenta para medir quantos cliques vêm de buscas feitas com inteligência artificial",
+   "fonte": "O GLOBO",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQc2lUMF9mUmM2ZkJCSms4UGktMlY4WFZqbFZyeFFVdkx3TVZxbHlTNnhvWEg5eHFEVHJKX2hQeE4wSFpGdU5EcDZ2NkxKNDVDQTNTOWdWSG95RWpzNjNXY2pUS2l4OVZqMHlTb1pnUmFPUjNodXRBLUJ1cHpEZDBRVEtCLVAwTFlVbGZYQVN1MUtOaEc5MFYwOHV5R08wR2tJOUZYRklId3A3Sl9nQXpkOFpZZ2JBSFhuZExCR0RGaVFFNHBpZUc1TkQtejJDRXIzWDNOQmo0cm5DWEtybjBiOXl5ZUpnUFBCV3hsRzkyeGwwYXA0TmZWRS1xa18zd9IBjAJBVV95cUxNUDNIN3dKTEJnZFJBRkRXZHNtT3pibUctdWFVX1lfcEJhaHJzTFNKa2w3OXJuSkdGWXpBZ0NoU3A3Z2FRSUoxci1ITG4zQ1V1bVVmZUNnbGJaS1JISDRpaEpHN0JfcldVV0dkeU9fdl9SQl9abEhxTzkxT2JCcDA0SG11TzNMRTYyZzBONDhYTEFuQkNpUkdiVkJ4a3ZTRC1zN2lmbFduU2x5dVNkbnZDWEJfQU5GT1ZXMnp0Qi1qTGNGU2Z6Zm9reTgwRWVuWnp6VWxfV0ktSHFEQjVaNE5lQURVUjJCSFJOXzh5TVpnWE5JdjlBbG5NZ3lwT2ZiU2RNQ3I1RjFJcjlQc1JN?oc=5",
+   "data": "2026-12-03T22:15:54.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ih99c0",
+   "titulo": "Meta pode receber multa bilionária da UE por falhas no combate a golpes no Facebook e Instagram",
+   "fonte": "Expressão Rondônia",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONWFzMFI5dXVCUG1GdmVpYXJJNDFTcWlQdFFWdldOVHFFVXJsb2g4azFQWklFbHprLXRhYjFrc09VeVNHYjFwdnF5Q2RQVHdLMkwtcDJITVJQUFV6OFNYSkpFVFpkM01VWlA1UW5HTE1GWTJvZmxYMGRSclkxNDJsVEVaeHMxV0s0b0p4SDcxMmpHbFdDdm1zY1Bjb2lNbkl6Z283bUhOZlh6dVQ0RUVlaHJUcmtjNVRIcG5MbjgxWGFBQ3RLNDRBTQ?oc=5",
+   "data": "2026-12-03T22:03:06.000Z",
+   "cat": "Risco grave",
+   "empresa": "Meta",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "2yykqd",
    "titulo": "Fusão Tesla-SpaceX de Elon Musk estaria próxima; US$ 1,6 bi em bitcoin",
@@ -1341,6 +1377,18 @@
    "avisado": false
   },
   {
+   "id": "1dqhgib",
+   "titulo": "Bradesco Seguros lança condição especial para seguro de equipamentos",
+   "fonte": "CQCS",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMnVkTUNqQnBVdmtnUmNFd3JIMHY2bEdQV1dZSXBuNFB6b19VemdHZ05MVGtmN21fX3hEUXF0b3dZU0FRaHlEV29xbUNDOUllNVZWYzJ2dGgyb2VJSmlXLXBwUFhJTWNNcGd0alRubktTaEJva19OYUlOTG1QbVJVcEZlX25hTWpPQVduY3RIaVY3SzlhcWxLNHFVbmwwdw?oc=5",
+   "data": "2026-12-03T11:30:16.000Z",
+   "cat": "Lançamento",
+   "empresa": "Bradesco",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "8f3apj",
    "titulo": "Petróleo a US$ 95 reacende pressão para Petrobras reajustar o diesel",
    "fonte": "TV Sim Brasil",
@@ -1820,54 +1868,6 @@
    "cat": "Resultado",
    "empresa": "",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "k6aiya",
-   "titulo": "União Europeia proíbe apps de IA que criam nudez falsa e cobra explicações de Apple, Google e Meta",
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdVhqSmdoNHIxNzlHS2QxT0ZEbE1vMVZnVnp5WWN4VXpoNFpiWUc2S0Y3U1Z2RjhQU2Utek1DUGpiazRpRDlxdU4tM1pNRzZXc0NVOUhxYVEwel9odmp2Vmo0RDNHaV9ETEpmVDVDUVAxeV8zcUZHYmhkeDhJNm0zUUlwengwYzZ3VFBTaVgxaWJ3TnBNMl9DZDlQVkVzY0dxdUU4cV9Ud2ZCVFNyLVR1LQ?oc=5",
-   "data": "2026-12-02T22:00:00.000Z",
-   "cat": "Regulação",
-   "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ombr50",
-   "titulo": "Ibovespa cai 1,15% após PIB decepcionar; MGLU3 despenca 11% e bancos pressionam a B3",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWmZmV0ROT3lRaW1sTEN0alR3b0NlbF9vX3JOMVJ2aWRxX083SUQxTWRCN3hFVFU3MEtkanNyS0h1NkFQQ25HV1c2ekZZSWxLMTJWVDRUdUR1SFZHN044UGxfQzh4R3R5OTUzdFFxWndvMjBmT2RSdktEUjlWTUZvZnQ2THFkQQ?oc=5",
-   "data": "2026-12-02T21:54:49.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ntchaf",
-   "titulo": "GTA VI gerou redução de vendas na Steam",
-   "fonte": "GameFoxHub",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd1RqRjVWY0xlTGlRNTBuSjd6UmR6TGVKUDBDUV9RcElyakVmTlp1Y0Q3OVZWNDJEUTl3M1JDNWlyUFYwNC1FamlrZnVsNGdqd2V6RHpVVHlxa2JDOERJdkxzRDlweUtra2wyTV94S2V3STRYaXBqcndWdnlpTjQ2aXlkRXVWUQ?oc=5",
-   "data": "2026-12-02T21:30:56.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1iz003d",
-   "titulo": "Más notícias para os fãs de Red Dead Redemption: ex-desenvolvedor da Rockstar não acredita que RDR 3 será lançado depois de GTA 6",
-   "fonte": "IGN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQjhCaXZpRUZ5N2lzRDdkRFptU3lheDlQU3pXRVdTaENWdlE3Ni1uakQzY0xndnJOSWY0YW50ZUxuWFBtdENVc1dRZXdJVDJTUF9QMHRHaTdwWVhYR0dGc1JBamtkaHh4SVFIajRGbk9sSkZob3ZGaVJTQmdULTVvMVFFY29haG1wLXYtZ3JUanlsRnpjaENmZ2VMZ0d6UktQRGhSZEhKdlJJdHl3eE5nbjFhYVlfRndodzNRTktiNERoeURLdm5HSjItdE9MUVFFZndjZmtXaTVIWkZMTlE?oc=5",
-   "data": "2026-12-02T21:02:04.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
