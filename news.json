@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-03T17:00:34.873Z",
- "agendaCal": "2026-12-03T11:30:28.117Z",
+ "atualizado": "2026-12-03T17:30:33.503Z",
+ "agendaCal": "2026-12-03T17:30:33.503Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -66,6 +66,102 @@
  ],
  "itens": [
   {
+   "id": "1kdejgd",
+   "titulo": "Rockstar intensifica ação contra versões de GTA 6 para PC: Take-Two força a remoção de 7.900 repositórios do GitHub",
+   "fonte": "IGN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWmRoY05JYzh2aTI1Z1plVTdTU1NTekdXRGc0MTlQNmxtYnl2d3haYm1CVXJIY3Y1bmYxMmtkbmJkOHRKV2JxNktpdS1YLThpVlZSay1lTHk0NjZDaW53dTNFNTlnajluVXM1TGtCRTZhSlJzNkRnVE9XbHZQeHNoaWUwQ0JFNlc2UHFZSGcwaWctR2Etd0NGdi1DbXV5bF9Sekpzcmo5ck1kdEV2OFZYSjFpWUZKYW1CQlVwUGgxbEVZdl9ETDBNeUd6QWxROG5qTzM4cjdBWXhOMWhBUjlR?oc=5",
+   "data": "2026-12-03T17:19:39.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1uqu8x2",
+   "titulo": "França: documentos de conceção de “GTA VI” entram na Biblioteca Nacional",
+   "fonte": "Euronews.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcXhaa0g0cjRSQ2JySlI2elAzOVF5Y2F6a1JoX0QyN1JuM05fUWRYTmY4aGVqSFljbm8xSjE2YTNrSmI3TmtkSXdQc01vbm1nOXRhMG9NQ1dpdm5ma3A3RERwa1kybnlKQV80U0VzTWg1dVpQRUVYZnhuYkNodnVsZzB5a3Vkb1h4NWh2ZE1OX3dXRlcwU3daV05nMFJOcjJtRlFYUXBwRQ?oc=5",
+   "data": "2026-12-03T17:15:45.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "dslkxz",
+   "titulo": "Microsoft amplia formação em IA para educadores e lança comunidade dedicada no Brasil",
+   "fonte": "Microsoft Source",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOGVqSmpBQkNabUxDQmN6UExYSm9YaC0yWXhvMy1PdmRoWXhnNURFWHJ1d3cwVDRZYi1rcndYUDVyaU80M1VhdE9uWGUyYlRHb0ZERWlidFRIQmFiQzNmMDBLV1h0VEUxUGZHc3JpbS1mazVpTkRlT2VyOVBlZnlVekdQbjdKdXY4azUwamVsZlBEVy1MR05GUmI1dnRlN1hTVDU2Vy1kREdRNDB1WUxWWmZMa04zbEIxWXk1dmo0aVdXbXNvMVdObWJHSkZRM1kxbFpLU1dRamNTMXV1c0RkYWYzQWNSampVRW1FVXMzZUY?oc=5",
+   "data": "2026-12-03T17:15:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Microsoft",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "15semv0",
+   "titulo": "AMD lança Ryzen 5 7525U e leva o chip do Steam Deck para os notebooks",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONkZzOHVSQTRHam1Pc3VhWGRIRnZESVIteFJrOWZ0YmhXaVBHQUFjQXAyQm00OUt3SFkwanRiMGo5cmlfZHV3NkNLM2txeU1QOFg4Tm5TQk5hZWtiQjYtbTQyTmVRRDloSmtlcGV4bEdRbE1oMFdqWDlJN3NBVkJPUUFCU2E4QmNQNU1XNU5IU0sxTm1GeW1iMVhhWnU0c1NTQ0U2ZU1XU05MRGg1cWY2eFdYOFc?oc=5",
+   "data": "2026-12-03T17:14:41.000Z",
+   "cat": "Lançamento",
+   "empresa": "AMD",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "11kunem",
+   "titulo": "Mercado do boi derrete na B3 enquanto físico tenta se apoiar na retomada das demandas para voltar a subir",
+   "fonte": "Notícias Agrícolas",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSHdLcTJEejJJMTJteER5NkJzdVpZUTR1VjZMdm4wMWhmZHNkT2JmVXduQTBLS05ucndJVEIzSDdOOGs1eVlRU2xZS1YyOV9IRnV0TXZFNTIwWHhMRjVWN1pLSzVGTXJFLWVHSllNWUwzSUZDOW1RcFNrYUdDaUprajE5Q3oyUVFoQzRxdUk5cDIzZno5SXJROGI5WmItZC1xVV90c09MazI4ZEU?oc=5",
+   "data": "2026-12-03T16:58:56.000Z",
+   "cat": "Movimento",
+   "empresa": "B3",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "xwh58t",
+   "titulo": "UE aponta falhas da Meta na proteção contra fraudes",
+   "fonte": "Jornal Correio do Brasil",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObExzLWZFVTFMREhwc2NkNGxwNzc4X19qQzVyTDgxTEhtWUhtNkVmU25oN094eG8yUjJxUkU5LWpycHE1bGN5d0RwLXJKV2xwMVZ0NHRXWWRQemhHMHp1MjZsMlhJbUdtekI0YzY1SUVlOWVvM2lzbENVV0g2OFRUbXBvNDI?oc=5",
+   "data": "2026-12-03T16:57:09.000Z",
+   "cat": "Risco grave",
+   "empresa": "Meta",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "13zwi72",
+   "titulo": "Itaú lança ferramenta para proteger empresas de golpes no Pix",
+   "fonte": "Pequenas Empresas & Grandes Negócios",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQkM3QUVld1BLeExheHctLVFEbVhIdkVRd1FPRDVKOVEtMmJHUzc4MHphZk5WaVZCWWtFNHNwSk9fOTJFT2w2UklfSGhPMW9UQldheHY1NDJFZlp1SXIxcmFLMVJwU0k3NmV5bmhLeWpSN2RhbW1SV2xFWGNnSEliVmQyaDJIVFE2cnE2NHB2OG9PQU5nMjc5X29feUZlamkybWJacm5aRU5mZHRQRDRFRTl5dVZIX3VDSjc4VHh5d19JREVGOVJiS0pwNNIB2gFBVV95cUxQZTFaZFFBVERPQjhVNHM2V29FNF8wQXFqNEgwa1h5T0Ftd0ZsbWdDeDJqeDdjcXhIM0d5WUlIOVhyU1djcUdudmp2ZUtNX1RKQ2cySzNfd1c4cktKQU1ZLTIzYzRFSVp6WVJQZGZnZUI5MnZfczZEMXVwZWNfVmVpZi1EYjF2ZW1jZGRicDdTYVdxU2U5WHVpcjBSR1VvRXhfRk5OU2hGN3lfcFRmSmpXNTUzNkNKX25WY3ZFcGZsel9uaXlOSW05U2NiMkVUT2VDWkgwdmJIOEZWQQ?oc=5",
+   "data": "2026-12-03T16:55:22.000Z",
+   "cat": "Lançamento",
+   "empresa": "Itaú",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "abzj25",
+   "titulo": "CEO da Nvidia diz que conversou com Trump duas vezes após renunciar Por Reuters",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUy1LRGlpelJqU2Z6bElfOG1jNzNzTmVOVVBZS2lFU0ZIcGpfQndmVEFxWHZkUnJPVDY5RHVRUWJTR0FfdS1seV95Q2pLYXd4VUhaQjZSTXI1U3VfY29Ma2xMTXpmaE1pcDRiVHZMQllrdERrS0ZmMml4OWZscFNIZlN6SGdCdC1GQjFCOTZnQnFTXzJUUW9RVU5ib1k5MlppV1l1cUhfUDVUZWJhLTJsT0hlcHVnbXZ6cHowWDVOUmg?oc=5",
+   "data": "2026-12-03T16:54:00.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": true,
+   "avisado": false
+  },
+  {
    "id": "10iy9g2",
    "titulo": "Anthropic atinge alta recorde com queda pós-IPO perdendo força",
    "fonte": "TradingView",
@@ -75,7 +171,8 @@
    "empresa": "Anthropic",
    "score": 10,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796319033503
   },
   {
    "id": "8tnbku",
@@ -1138,6 +1235,18 @@
    "avisado": false
   },
   {
+   "id": "f1jov1",
+   "titulo": "Magazine Luiza vai da maior alta para a maior baixa do Ibovespa após eliminar “poison pill” de estatuto social",
+   "fonte": "Bom Dia Mercado",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONVM5OHRZYVhmd2RQaWdvb1pWRE1kcXA5Y2RIaHE2MVcwR2xsdW9qRVI5dWY2b0lGdm1OMFYtUDgyeTZZSy1Sckxwb1NqSEFBSUdEdWQxV3U5TkZkNWJNd2FsYkxqUUZDV3JmakFmZnRLbzVsV1RhYkVYX3RHRVNtckVnUHZiMFVyemtmR3RkZ2I2WXZRUTRzRHY0dHRzclBpbHY1dHJvQWR2ZmJOZmR4bjRsZWRveDRGbkFwZmhhdmhoclRKdHVYSWhkLXdyOWlzSTZUeEMxblpOSkFSTkNfTS1wVDdrQnBHNTRVaEZ0YnB0S0lzZ21ORkZoT3duQjQ?oc=5",
+   "data": "2026-12-03T03:05:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Magazine Luiza",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "hfbepr",
    "titulo": "Google lança Gemini 4 Live com respostas em 0,39 segundo e tradução quase 2x mais rápida",
    "fonte": "TudoCelular.com",
@@ -1760,116 +1869,6 @@
    "cat": "Lançamento",
    "empresa": "Amazon",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15co195",
-   "titulo": "Wall Street tem direção mista com dados de emprego e Fed no radar; Nasdaq cai quase 1% puxado por Nvidia",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GcEhGczJ3bHU2TlprSTNEVlpOdTEtWVRLT1U2TFlrMGljQjhxUDF5eWtrcm4tb29lYk5YZ0FLRnF5aU9DVFZQY0duamdFbFUyZ3JKNTZsUmNaa192eUlSSVRqMkwxMVFBZnpob1JfNldIZw?oc=5",
-   "data": "2026-12-02T14:51:13.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "8tbgak",
-   "titulo": "Dow Jones hoje sobe com petróleo, mas techs pressionam Nasdaq e Nvidia cai 2,4%",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU3R1QkRCbHlMRzZSd2ZqcURPZlJmNHFxZGpZS1NuVGJIYlZ3d0tESmZvWUVBQlpRd3NoZjlWanpES08yeEdtY1BIZ2dxR2JPejRnVzZ6djFFbWJ6aHdHNWpHZ3FSemZ2X2MxNnRRTjlzSG1yVllNbmROYzBCQXNuN1BlYlFjX0MzVUxnS2pPcmdrQXNlU2UxMlQ5VVZCTG12QVNtblBFVF82M2YtcWpqN181MkQxWmRDMllmZERqb2NEdkQtSkJuOGd2ZmbSAdIBQVVfeXFMT3dCeGZXMnd2cEluX1FfakRrYVNIcDZTTHE2RlJfRXV4MW9vOExZZHpQOTllQkJQM19VU1FGLTBLRFFEQ1dZRDZraTdZaGllNTJtanVtTzd3LWlNQnhwWXJuVFAzeWtPNFphS001SFdMYXRvbDY0QzBnOEV4dzdqd2pqWTNaMFhudWNSLUYzM2F3SjRMRTYzcHNMZlo4eHpudldtT0sxNnR1ZHZwRnNsZ05JMVRJelp5VFh6akh3SlBnSnp5WUpWQzhBUGl2S3VEU1Rn?oc=5",
-   "data": "2026-12-02T14:50:19.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "10e73rk",
-   "titulo": "OpenAI tem dificuldade para captar US$ 20 bi após IPO de rival",
-   "fonte": "Portal iG",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUURHZEtoUjNlX2pHdFh5Q0JQbVlpTThSWFd3N3RmenV4d0xXMGM3VDVKMjdiN0p5VGpPOGVPaFpjRm5Pal9ZU0t4NWxuRjdGT3ZUeG9nM1c3NWg3a0lNd0Nwb29FSm1xQ0NNQ2pqbElsVURVS0hMdWdtTTFkZHRiWHVmTHUyVTZhSFl6UDVVSGJUWHF2dTZtaVRTV05FQdIBowFBVV95cUxOUmpMa0lZTTducE9XZEJCTzdqUUo4UTRFOWUzY1pkOW93Y2tReV9MWnZrSlpiRHYtbmV4cDJMVWw0UDlWVG85Sm82eVlXc21QSWtlTkVQX1V6bTVoSHFNMEdxdUthbnZack5CaHhwVmNGYVBoZ3lmci1hVzVpMHo2Rk1SQ093MDFvRVpDMUtpNUMtT1lUWGVBbGpHZks0OGpqMXAw?oc=5",
-   "data": "2026-12-02T14:48:00.000Z",
-   "cat": "IPO",
-   "empresa": "OpenAI",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796223632887
-  },
-  {
-   "id": "t6g0g8",
-   "titulo": "GTA VI: consertos de consoles disparam na Modibox",
-   "fonte": "games.gg",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVVJNZnJIcGJfTkdOZmtpV1lxUm1TNFBpaXhja3V5dURuWnE5eDMtZVFUZko1aG01a2hqdzhfZnhwLTBIaktrZTRMUFZpVDFHRlBhUzJiN04zY1pDcFVzRVl2emIzdXF3aEdjdWRqVTZMRXJXMkhmWEEtS215NHd4UHVmQThMMVFrLWdmVkNCMG9oZHZo?oc=5",
-   "data": "2026-12-02T14:10:11.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ulc76o",
-   "titulo": "Copa do Mundo, eleições e GTA VI marcam retrospectiva do YouTube em 2026",
-   "fonte": "Propmark",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLTV1c2xoMzhFZVJYVXFOY09xME9wa1JzYTV6bk0xWGIzWWZuV3AwVTJ6amlQRjZINWExWmpCbFZFcmZveHh6TWp0a0JWRTZHbFhFb3ItMExLSHJPU3JIYXBTeVo3aWJyZ09XMjI5d29kc3JEMjFieGdlY01BbVdydWJIM21xM3VoR2x0bkoyRDFydE9lTTZWajRjN2Z0X0J4ZHpFbm5JOA?oc=5",
-   "data": "2026-12-02T14:03:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "19hob8m",
-   "titulo": "Não vale nada? Abel estabelece recorde histórico como última meta do Palmeiras no Brasileirão",
-   "fonte": "ge",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbjBzZkJiSmJzV3Q3NURfQlZvM0hGNGpSb2Y2c2sxRkloVkR1UUVMN2YwYUtQR2YwYkZEWTd1dEVnV0dCYjFTeTN3NXRLS3RTOXpqTWVyalBReko0MkRXUWMzSTFQd3lIS3hvQ1ExQWpmQXp2RTZZOVFKaWFLWm1id2IzMW5lTUlGWXVHX2FBQWpBLVNzXzVLZEFUYnFkcDZlbDE5M21PeXBGVk9keUFhdDNUSlJpc1QycWxMb3ZFbEdVYWVpZ2ppV0hZcWdqbjk1Y2NKYTZGWWU3WGt2eHlQb3JwOEIxVDZoM0VkeFhXa21MVVRs0gGDAkFVX3lxTE5uLVZfN1JmbllyVXQ1ZkMyTENxbUdvNTlGQ3QzM2V4UWtXc2NSUFhCUERZNTN5ODlKdDBDLWRsZEZOUHphSHdXclR3aW5IOHZnNHllY3JDcGRWd0c4RmlueEJDXzBueDhEYUlwUG9BTUVScTNKQWhkMGV0UU1HMkFVVUJEbW1Nd0Fnb0stZ1FiQU5fOTZVY3pNbldLZUN1QjU4V25WcW1iZXRFZFNVZ2pqamRIeUpobzd6RTRYVjlCYlk1bERDT0NraThmZ2N1cm4tQUxUaEk4NFhYbWk4UTBnc1dKSXhPREtjcVR0ekhPMEZXQUgzT3pzUUswWE1oNzhjenM?oc=5",
-   "data": "2026-12-02T14:00:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Vale",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1dxft06",
-   "titulo": "Nvidia vai cooperar com investigações, afirma Rubio",
-   "fonte": "SBT News",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU2lQLVFWT0R3S3ZMeU1NQkpUOWpTR1lwYzdqRXJsekVDX2xHSWo2Q08wRG01eFVmZEYxbXROeDVkWlM3TVBLc0xHZDlDLTFDR1FBdWJWVFcybzF3X0diQzdUTHhMUjhnRHBISWpFZEZlc0pST2liSFNKNmMzdjRITjNmZ1U5Ukh4LUU5a0NCYTRUcE5CQmc?oc=5",
-   "data": "2026-12-02T13:54:37.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796221829719
-  },
-  {
-   "id": "1dx9c71",
-   "titulo": "Transocean conclui compra da Valaris por US$ 5,8 bilhões e cria gigante offshore",
-   "fonte": "Data Portuaria",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZmpMMHVSWmxlYkRqQ0JsZjVkVy1ybWI1T3hXaVBnM1pDZy1wOVB3UmJ1ZmZ0aldDcHROekpydkJBYk5wYjFqdzBtSHRaVGFvbFYycVN0WW12U2ROTFB4el9ocDFDeVYxeTNaOWhrWHRyVGUtaEFRTTRKODQzTkFJT1FpUllrMXBURjZDdFVDSWZsRk5uQ2pZVGh3U1NJQmFBTFlpY2F3YlBrRkRKZnNIbkdmZEFNVjAzczB5VUl1YlhiQTY3?oc=5",
-   "data": "2026-12-02T13:35:36.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1u0ita5",
-   "titulo": "Visa conclui compra da BioCatch, antifraude comportamental",
-   "fonte": "Let's Money",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNenYyRjB5UE1mRlItZXhqUkdTbHBia2lzYnowLUNjNkxqOWxKNHlvVVVURVYyUGNMQVBwTDFNV2xzR3lPazFLX0lEejRCNnJZYTNIRkI4Qi03ZVZ3bktRZ0RqbGY2WUpsYWlUM3lzbjM2bnZia1N0ZEdYS0cxSnBybktkTHQ?oc=5",
-   "data": "2026-12-02T13:26:44.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
