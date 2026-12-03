@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T20:30:34.629Z",
+ "atualizado": "2026-12-03T21:00:34.114Z",
  "agendaCal": "2026-12-03T17:30:33.503Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -65,6 +65,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "ehr7t6",
+   "titulo": "Ketchup de GTA VI: Heinz recria garrafa GORGE",
+   "fonte": "Acontecendo Aqui",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVzROUDUwYTVEQkFBTldMMUFDYjNrak5PSmJoOW8ySEN6d1YtT1pUN3VnWlpOUUhYVkNxa2hjZGppRGhBMzRtRkhPWDUxZ19vSVZCZHdqVTg5ZWVaNGtfOW5CUUo5MWlCWjNJRElnZE10MllFeXpVR0dlalpSV0lyVzdUSHNLUmlfWmFiaHB0MXYtZkMyVzBJN1dhV0ZadU1iRE9vZ0Z0RQ?oc=5",
+   "data": "2026-12-03T20:58:52.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1b1xxoq",
+   "titulo": "Trump demonstra abertura para novas investigações sobre CEO da Nvidia",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMXVndVJ6VWpIeEx3TEw3WkZib0pxYmppRUZwRFpIUEh1NE12VkVyYnNHSlF4Vm5ucjVqd3FlOWlhcmhhazNxV3ZaUXRXNlhtSTlkZHQwSXNXMFc2VHZ5clRLSnNTbkF6NjEybVhIRHZPV3JBSmEzY24wbDVOMkU4Y252Zk4zUWZwZGQ0NHJnbXRPWk52RkRnNUJoNzExVEF4OHRtRU5LY25jTXp1TFd6NWpfVQ?oc=5",
+   "data": "2026-12-03T20:47:07.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "10y6cy4",
    "titulo": "Justice lança duas versões instrumentais de ‘GTA VI’ antes do lançamento da trilha sonora",
@@ -1053,6 +1077,18 @@
    "avisado": false
   },
   {
+   "id": "1r8pvu2",
+   "titulo": "Petrobras condiciona dividendos extraordinários em 2027 ao excesso de caixa",
+   "fonte": "Portal BE News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb3VacTVCY1p4bS1xNC16bXc2NjUwdm9XbklJVzVWc3llZTNoUl9nVUJNSjB0eDFyMXNKQ1pJcS10YVotbzBfTmJMU0d2V3k0N2luUmt1SEFqRmgxVFBpblZFZHdPMDFUZ01KS2duVjNGaGpIbDNHbEhCTlNPN0Z1WFJZWThZaWVqU1BTR1U5WGpfd3N1aGxEOXBHdWNWSGpLaE00UjZSQQ?oc=5",
+   "data": "2026-12-03T12:54:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Petrobras",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1ia0ibc",
    "titulo": "Google lança novos recursos para ajudar sites a ranquearem na busca por IA",
    "fonte": "Estadão",
@@ -1831,42 +1867,6 @@
    "data": "2026-12-02T18:42:12.000Z",
    "cat": "Lançamento",
    "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "90bd54",
-   "titulo": "Autoridades dos EUA pedem apoio da Nvidia em investigação sobre contrabando para a China",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSlRsSVpOTEsxc1lYSDVSMlRXUWlOVXcxQ19ESl93V1BYZFNRNnc5UmVidjkzMmM2Q09TTUNmV195RGVNb1pIaG1iSHZyQ0xZVTBBOGl0YkNJaUNQMjYzMmJxYlV1Wnl3eVRkNzl2MlpVaGR1b3FhWXJVZzJEQ2dmNlNpaHAyOU5LX2s1T0trMDI4QzhXQ0tncllXc1BUYU14dmVoYTUzaTZHLVY0dFR2VE1GVTNPTlFYRWo0LWxwZ0pMZ2Jia2N1czdjWUYtYTlhSF9hZDU2MHFsUdIB6AFBVV95cUxNREowTkJ5WXhtUzdycTIwWWJkYXBuRnJTTmxpV1pZTGQtNWI4VkRmdmVYRlRhdGV5bmhaeTZLSXV6OVVUemVqVl83cXNHR0UtblAtZmxzc2RSY2lnckpHcWhLendKUHJjTDR5dDRDMi1TbUtmSlo5N3BfREFWMFNubzlvdzNxTXF4WUxQbjlaUnhCRl9LYWNkdWlBYml0dW92REp5ek1JZGpwZGlVOU1lRFpHUW5oYWx3djBhYzhseHRaSnRYVWlvMmpMOHdLYV9NZzhvZHpHNm02MlBqNW1RWlhMSlhsSUxI?oc=5",
-   "data": "2026-12-02T18:30:21.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ds7k81",
-   "titulo": "Airbus enfrenta meta recorde de entregas em dezembro para atingir a meta de 2026",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NNFVMQ0phYUR3N0lGeWs2SnRLRmpwWDJSWnBKbkQyWEVTbEl2ODFiV3Z1dmxySS16UjJxOTJxZWJEOENpMm0wRnpsdjE1TlJIOHZ1eURjdTJxVG8zQUYxN3lDWHRIMzFYZFNnekxWTzFjbFlnMHlN?oc=5",
-   "data": "2026-12-02T18:05:07.000Z",
-   "cat": "Movimento",
-   "empresa": "Meta",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "8cgbqv",
-   "titulo": "Nvidia lança plataforma de computação espacial em parceria com a SpaceX",
-   "fonte": "MundoGEO",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVWpNbENhTHZydTlVbGFmcEl4LVRuM2RYTlQ3RXRGYi01S2hFdXFkcy1GME1XVU5fWjdvdDd4N2V0Z1JJMEZ6aUdzaVdVR1FLUDBzQU9tRF9fWDZBMkZTcm12NVZvNXlTdkJueUNyelZKQnJTUDNGZTdOT0w2YWVqR1VQLUpSdE1EMFJkUXRhOUVQT01rMFB1ekVmRGd5U1NZdDdIVjJFd9IBrAFBVV95cUxPTGhQZEVTbUlQbDM2dV9jSDRRSUN2Y1NHOU91MVFseDFGUl9xUm0xQjluSmxUOUphMko2RUpDRDRqYzVWRUI1ZVZLTUNoYkU4OXkyNTVuaThUTmlWd3NrR2QyeTJFLTZuTmJseEV1cVhUWGNaUzJHMjh3WWYyek1ua1M3d3A0Yl9jWXRhUkw2LXJrcFVHOVBVZGtCSGJ0d3BUWmViVUVQMnE4c0tv?oc=5",
-   "data": "2026-12-02T17:57:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Nvidia",
    "score": 6,
    "marco": false,
    "avisado": false
