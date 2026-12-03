@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T19:00:37.914Z",
+ "atualizado": "2026-12-03T19:30:28.972Z",
  "agendaCal": "2026-12-03T17:30:33.503Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -66,6 +66,54 @@
  ],
  "itens": [
   {
+   "id": "11tjr0r",
+   "titulo": "Banco Central Europeu (BCE) avança na preparação do euro digital e mantém meta de lançamento para 2029",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaUt2bHNSOFY3b3YwaVdPWGt3SVZjQnJZMUVtSkp4cThoejYtZ3dBMWFWNmdxTVhULWUxWTFQODJMQnJVSWg0OGpiVnlRNVphZkw1S0hSWEVZdmw4S2txVEd6TzVPelRLck84LWZXSkxGQ2RaYjU3ZFQ1QWtkQkVYRjM3Um5vdjkwR1NTLXJOT0RmclYyM2w0R3pIcU5KS0hkMmNxVjlieTF4QWxqSFIwTHhaeEZURzdRSzBqSERWZXVuaVIxWlhJT2U1WGduVmdwN0E?oc=5",
+   "data": "2026-12-03T19:16:42.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1uwi63e",
+   "titulo": "Rockstar derruba quase 8 mil ports não oficiais de GTA 6 para PC",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS3RIcTlKcVpScU9wQjFYQVFBdVhnYVdUcU9fRGw1eU1uQWZDTU1FaTV0YWlVLWFzOUpHS1dWVHdnX2RoYmlUdUJGZzVBUG1GXzJuZDZDX0VLODdtcFMzSXdVZTBpOGFTMHNPeENKVTVXd2ZMcVVXa1ZhU1VucHZfNzU0T0dQdlgxYXI3M3NwUEVaa0I5MUM3TG9BYmg2YktUNGhSUko4QnE5c2RTY2lVZWJVSUl0a2NL0gG-AUFVX3lxTE5xaW54VHkzck11UGRZTllpZ2ZyVXVPMzI3MzNSZXgxSjB1VldUVjMtLTNtMWJLaU41dmNfei1LUGN5bGt4NWpJbTFxLTVkdF9zZG9yVnlBLXFHaE1pckpGdHpqTGNsR2hUM255RUdyZUdlMWZBdVNnUm5UOUJkTk1Kb1Y3RGl6czI1NGY3cExEZENuSU5Sa2hFTmhoVHpnckdFU3RzbDZLRUlsbkxhTjZlcFhTTXZkeFVmZG5iWWc?oc=5",
+   "data": "2026-12-03T19:15:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "142hodz",
+   "titulo": "Cade pede condenação de BB, Bradesco, Caixa e Santander por barrar Nubank",
+   "fonte": "Brasil 247",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUDJhcmFsSXAxWllPY0tkM0xfR0NOOG9DdzNBUEpwYTJXclVPd2FVRUk4SXhOZTNtbzI5SEUtWFFqdHU4TUVEc1FYME5TLWVtYkNGYWQ5TWxkcmxYUU55bnNmSjZXZ1pnQlVBV1Q3X01jclY5M0o0NlFlTUJTcS1Hc2FoLThzZE9rcDJzSDBFdkJnYnVLUzVMNXZaZS1VeEtGMkJ6X0hrTUxIaTg?oc=5",
+   "data": "2026-12-03T19:01:52.000Z",
+   "cat": "Regulação",
+   "empresa": "Bradesco",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "yognif",
+   "titulo": "Trump declara apoio ao CEO da Nvidia e pede fim de investigações se não houver irregularidades",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQazRwZXRzb2FESGljNHhDMUZKVnlXLWxoSmhhYVpaMlV0OWlCYnItMlNyd3BoVl9ZOWdEQUhidFN4SVNWMTJIcmhFeUFXb0IzM1dUaGxHNHZMQ0hEb1BhSHlhajhVT0RZbzIzSTBxTXFvb1J1MFNHZHJRaXFub0FvMXl5YVA1OHpiSUJjNGhmdlpUNWR4dUlHNEttZXBoZ01HaWJKN3lkOWxNZ2NHNGZyX085RG4wYzV1cUxRVWFZVzdHcy1CbnY1b2ZqR0sxR3dEWk16ampGb01xSXF5WTNOMEhmdzNEMzk0anhfemRsTWxxSm4wOXln?oc=5",
+   "data": "2026-12-03T18:50:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1ru2asg",
    "titulo": "Fictor: FASA (FASA3) tem ações suspensas e enfrenta pedido de falência",
    "fonte": "Suno - Investimentos Inteligentes",
@@ -122,6 +170,18 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "vxswj6",
+   "titulo": "Lucro do Banco do Brasil (BBAS3) despenca -40% no 4T25",
+   "fonte": "Nord Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObEJDbmMyMmFkb1ktTjJhdjJDeG1ReVAtYlJDSWsxZlI2blJRdVlieWstdzZaM3NEMTVoM3V1aEplajQySFpwanU0UVRDRVFTN3VVRVh2WFdLSmlrSFFKSXBiS3VPakZWa3NjRVNPNE9ISUc1TlpacHBZLVRsWmw3endtSjdUbU3SAYwBQVVfeXFMTlV0aHJhdjczQ2xpcWNfUTVKRFN1cVNsSVdJa1NPRklUQWFOQ3IwRHlwRnFPQ2FfdkpxT0czbE45N3hHUjZiWVR5dmtmbWdXZ0RJcTFSSGh6OUtja0NUQWF5QlMtWU5haFVUREZIY3FUZ0pXMnhkWmlxYlVTSGxmdDQ5c3BQVlFDV2FOYjE?oc=5",
+   "data": "2026-12-03T17:53:24.000Z",
+   "cat": "Resultado",
+   "empresa": "Banco do Brasil",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -1808,66 +1868,6 @@
    "cat": "Lançamento",
    "empresa": "Anthropic",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1352b1g",
-   "titulo": "ASUS lança novo notebook ProArt P16 com chip NVIDIA RTX Spark no Brasil; veja preço",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMlQ4X0pqNUc0XzJJX1hDQ013UTRfZFExRFRmdXBmeTZKSGtiVW9fZGtQSEsyT1BWOVIxRnVVR1A0QXh4LUozdXJ0U0hHdTl6MFJaeEd4Ti1HR0hETWRTVXBwUDBBMHEwT3FUOXU1d3BYdHA2cmJkd05DZXg1ZE84OEpxc3hRWXNkWThEc0N3ZWVMcm1ia1otNkxGMEV3d3NJSk5EcEJQVQ?oc=5",
-   "data": "2026-12-02T16:55:57.000Z",
-   "cat": "Lançamento",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "14uwi8w",
-   "titulo": "Tendo excesso de caixa, Petrobras pagará dividendos extraordinários em 2027, diz Magda",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMmx2Y1R1VTh1Q1JrektJejJlTmptX2g2NXluN1daZUVuTHVORVFMdmY1UDZmWTU0Vk85TzZRYWp4SVpmN2FuVUtvZWthcExaWHlzTTJFaWJrYTlRNFpYS0ZpTW5jV25KQ1FWd01uVmlXeFAzOXB2bW9RdWNBQjdhSjc4NlljdDVQSTgyZHpUNjN3d01TSU0zR0c1QmJlb05WTzFxNmNaci1WYS1fMjdGeVR2WTh0VXhIME40a0taSjRucjRCVFE1Yl9IT0xZWWlEUWZDanpjZmc1YVhkeUJtbVlaVndlR0xo?oc=5",
-   "data": "2026-12-02T16:52:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Petrobras",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "b5vdo2",
-   "titulo": "Amazon lança IA Ergo com pesos abertos que supera GPT-6 e Claude Opus em testes",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMUVKVXliX1lIREZRaUhhQ3M1NUVQZzhjZE5fRjBQblhmZHk1TXE1dExYTjYtbTZxdzFKRzNFZTVrRnM4T2dIRUJQb19qMEVacy1nY1QyZjlucVVHb2FaT2JNZFVDd3pzdTJNOC1fYmZDUXI1VDg4MFcweVpaQmtGclB3RGpRZ0VhdEJzLXpXV081N2FUWXN0QWdmZnpuaFhqZUQ4?oc=5",
-   "data": "2026-12-02T16:42:01.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "12j2xub",
-   "titulo": "Vice dos EUA convenceu conselho da Nvidia a reconduzir Huang, diz deputado",
-   "fonte": "UOL Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPanNjNUxNR2ZMVHU4RGJzZ2RjbHg3SVUwTUViYWVDVVNaVzdxQ3V2R2hEdFppbWNrMTNVWjI3N2R2STRXWmc0NVY0VW5Kb0U1MDI0V1dyWVhqTjhMZDNhUGNWRGtFNXFPMklZb241TVFqSzZES0ZDZV8tazhWMTF1UGdiaE0tb0JaUG1ueU4zVWNVOTd5dDhEd2RCemRncHc3Y1pKZGp0dnVRY3FrODB3YkJyaUttWkp6VHBwOUEtY3RrV2FXZHh2ZTREMi0wY0xMa0VTQklBSnhXUHd3MFE?oc=5",
-   "data": "2026-12-02T16:38:03.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "opgknc",
-   "titulo": "Warren Buffett morre aos 96 anos após lucrar com compra da Activision",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLUlsemU5RzdpeXdsN01WZFRRMkYtYmdDcjhmZ1BIOG51WDJJNUlaQkhrdFFqSk5yZzB2X1NFUGp0NjlJOW9kZjBIVnI1SUJpcTQwdk1sTEhiN2did01FVlpEWFNteF9JTF9MUkxYUExMWTJDT3VpQ1dIX0M5OHZweUFfN2pYN0cyRTBWMDhTZUQyMzhQVkpfSmRXXzFqMVVMbTcwOVdTNA?oc=5",
-   "data": "2026-12-02T16:35:15.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
