@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T23:30:27.039Z",
+ "atualizado": "2026-12-03T00:30:27.213Z",
  "agendaCal": "2026-12-02T23:30:27.039Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -776,6 +776,18 @@
    "data": "2026-12-02T13:03:19.000Z",
    "cat": "Lançamento",
    "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "whng0a",
+   "titulo": "Meta lança dispositivo de IA com método de compra incomum",
+   "fonte": "CartaCapital",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTUN3NzlsZWdnNVdkZnpoYU1xMW9OM2dkamdkdnNObGs1dWZld1cwTGoxZ3E2ZlJ0WmFmR1J4Z1R2SWFMa3ZvYlA1THY1NHFvSzcycWVJZHBpbHpIN3VoNzgweHpGSFhXMEw3aE5pdnphNVQwUS05MzNkTThmMnJncnIxU1hnTlAtNGhDOGZpQ3BDRWtSZlpiM3pabmxOTXRI?oc=5",
+   "data": "2026-12-02T13:01:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1846,18 +1858,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "34jwg5",
-   "titulo": "Um bilhão de dólares em meio a um declínio estrutural: como GTA VI define o poder de marca em uma indústria em crise",
-   "fonte": "Promoview",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kRXF0RmQ1aGI3dkc5LWx4cDFUTGVjTmxRWXR5bnBLbHViZ1FZSGh1RDlRWTJIenlNbVRUZDc4aE9RbTNSUXFRWG1CVXE2a0ZMdFNDUUJLeVZDX2EtRXlvWFM2d2h4dGYzTVR6X3BaQjVCcnVlazh1S3BB?oc=5",
-   "data": "2026-12-01T17:19:20.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
