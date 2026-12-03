@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T06:30:26.872Z",
+ "atualizado": "2026-12-03T07:00:33.516Z",
  "agendaCal": "2026-12-03T05:30:27.531Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -48,6 +48,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1t8kwo",
+   "titulo": "QI Tech anuncia aquisição da Finaxis CTVM e projeta carteira superior a R$ 219 bilhões em administração fiduciária",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNallnZ3VVNnpXbXFOb2VPLXZrZ0RyaFlNY19PdVc0eDBlMzhCWGFXcTN1QVZxdHdzUUF5UE1PNXJtVU5rbm9vVnIxSTZqRHB4azZtZ1oxa3E2bzVjNlJQSjBqOHBUM3VzbUVxX3VFRllFMF9yRWlxWEcwMHFma2JMS3hLVzF6b2I2dzlkQi1BY29JcGJYWHlWMnZlbjNaWTBnUjBKTE1od3p2TGM2cWROYTZHcEhhSDJ5bUg3RkxlSVVrTGpZcDVXcEhUNDg3b0RZNkNibF9qR3BPWHNF?oc=5",
+   "data": "2026-12-03T06:35:03.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "pz06qa",
+   "titulo": "Ações sobem pelo sexto dia consecutivo, mas preocupações com a Nvidia e o Fed moderam o ânimo do mercado",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GVzFsQm5PN1hCZHFrbWlCSGFyU3FEV3lTMU1IZG1TSlN1aDJGS1ctR1p1YktyQWJkQmIzWTRUYkRmcXI2aHpDdzBuNWV0T1VOcHBHZkd1cXc1R25OUU1CQzhoYlplVllmTG5MMElsR19oaTV0NUxN?oc=5",
+   "data": "2026-12-03T06:24:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1kgmnw0",
    "titulo": "Amazon Leo Gen 3: roteiro futuro sem data de lançamento",
@@ -1825,30 +1849,6 @@
    "data": "2026-12-01T18:07:04.000Z",
    "cat": "Lançamento",
    "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "980l2o",
-   "titulo": "MPDFT investiga bloqueio remoto de iPhones alugados e aciona Apple",
-   "fonte": "Metrópoles",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRll0RUo3c2M4RFFxaUtfUDhHcUptc1lpYTcwVEVxMjRVT0NRbzRxTzFaTUZzRkM1cVNTNDBXREN5RXVQS2VOV0tIaDIxNmVuSWU4V19NbzhYMkFMVDNWbHlaZFJRRElIbWxqUHBpSzVhNzYweExrUXFrczdjQzlqODFlX3QtU3pFRVBkOVZDWXRGM3JnbThUVjlTZm1lY1pXWjhiMUVpNzZneVZyNE5jZzFzeTd6MUJVVVE?oc=5",
-   "data": "2026-12-01T18:00:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Apple",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1r8kmnv",
-   "titulo": "Filme de Meirelles na Netflix com Pattinson ganha trailer e 'lembra' GTA 6; assista",
-   "fonte": "UOL",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3R5d0VVSTBLZERXYjNKN1pxWXVOeWNhRXNaZnlNdjFoSFJoUmJNYTBJbXVaM2FtNmMwTXJyUEZRMVJsWnlMYktDM185Vl9JUXVmdkVjQzBiU0o3Q000TkZJLVhUZmZTQXdjQjlFcFl0dk9WSEpwV1Jid0hhemtjcXlfUkZEOVdsRWplMG9tMlg1Zkxsa2pqdUdDRHNGemFyS0dGbERqS05aOU1vWE1Odg?oc=5",
-   "data": "2026-12-01T17:59:39.000Z",
-   "cat": "Lançamento",
-   "empresa": "Netflix",
    "score": 6,
    "marco": false,
    "avisado": false
