@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-03T05:00:31.651Z",
- "agendaCal": "2026-12-02T23:30:27.039Z",
+ "atualizado": "2026-12-03T05:30:27.531Z",
+ "agendaCal": "2026-12-03T05:30:27.531Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -49,6 +49,30 @@
  ],
  "itens": [
   {
+   "id": "1v0ao7b",
+   "titulo": "NVIDIA apresenta biblioteca cuPlasma e amplia investimentos em fusão nuclear pela Missão Genesis",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWXdRWHVYa3RpeXp0QVdSYS1MUzJoSXg2MGs0OXcybWFXdWx2Vk9TV1Z4bHdaTmtVWDRBb3VWRGRLZkpSYnBLeG1PRGhxT0dSdThPcjgwaHlSV1hOVjlXbHpXaEQwemFkMk9ybmdGbWxkcktyakxnZVZ1MGhNVDR3SVMzOFg0MzJxdzRUUXdYYXZvT1k2SklFWHhMTWRUTkpYaDQ0dEhtOHFtcU5IekhxVzZldW1YLS1PZWlYVDM3Qk16MEpZWnc?oc=5",
+   "data": "2026-12-03T05:20:07.000Z",
+   "cat": "Corporativo",
+   "empresa": "Nvidia",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1p672ok",
+   "titulo": "Flipkart, do Walmart, nomeia ex-executivo da BlackRock como novo presidente-executivo",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYMnRPNmFocUo5eGliVDZodEdiVGdPbU1jRktxX2s0Nk9LSG91NVczdWRPdG1MSGFIc3ZvODloSW13Y2xXRmQxTDltejhxa3V2TGRtRGdrUmk1M3JZVlpkZHNQcHZha1l1OUlmZ0JCdno4ZlVjSHFR?oc=5",
+   "data": "2026-12-03T05:02:00.000Z",
+   "cat": "Liderança",
+   "empresa": "Walmart",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "hs61dj",
    "titulo": "CEO da Twitch, Dan Clancy, renuncia após quatro anos no comando",
    "fonte": "gamepad.com.br",
@@ -85,6 +109,18 @@
    "avisado": false
   },
   {
+   "id": "19p7eu",
+   "titulo": "PETR4 despenca quase 30%: ação da Petrobras ficou barata ou pode cair ainda mais?",
+   "fonte": "O Petróleo",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMkR3blFyV0Mxb1JvcWxTWWdMOEdxdHgwNVNRbkVDSHhzaEJBR3NlblN1cE1peG00WE5MZU5jZHVYalpjZHB5RE5aR1dOeHZaNTVNMWlScGZnZzVDU2NBeUtrcXNaZWJBbzQ2VUQ4c3R4M1BZNE1rQlBuVXd2X0pCamp3NjYtVTJweU9zNE9MVk04MXFKZ0NVN1VTNnBWTVMwRkgtNzVLZw?oc=5",
+   "data": "2026-12-03T03:46:07.000Z",
+   "cat": "Movimento",
+   "empresa": "Petrobras",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "hfbepr",
    "titulo": "Google lança Gemini 4 Live com respostas em 0,39 segundo e tradução quase 2x mais rápida",
    "fonte": "TudoCelular.com",
@@ -93,6 +129,18 @@
    "cat": "Lançamento",
    "empresa": "Google",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1tffsrm",
+   "titulo": "Por que todos dançam antes de um casamento que acaba em investigação na Netflix?",
+   "fonte": "Revista Bula",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WX3IzbnpvUE5laUh2bTBpYU9mdWltT3M2bGFab1ViQXhnaDIxckcwbW9TQjNOdDBRZWFtZWFpOFRDcWVKVkNnUVBqVXFrMzhtOFZtbnJwaDFQcWszWFNiaVRjcndwS0t4RmxkQg?oc=5",
+   "data": "2026-12-03T01:04:19.000Z",
+   "cat": "Risco grave",
+   "empresa": "Netflix",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -1801,54 +1849,6 @@
    "data": "2026-12-01T17:57:50.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "11v9n93",
-   "titulo": "Helton Simões Gomes: Amazon lança IA de código aberto e entra em tecnologia alvo da Casa Branca",
-   "fonte": "UOL",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQkM2Z2d3TEJJRWxxMURoYUxZZXE3elBQS25UaDFIY3M0V1ZydlVFSjI2cTYzN3NHa0VIVjdkSVFZSXdfbzdMbHUyT1BpOTNkS01DUUwwTml6ckZfNjRlWnB1dlhVTFJNVGRfeFdRMzZBbmVKWUMtTEk2OE5PdldOTDhOQm9Xek5iQmFwQXpQenVXUnJIUi05LVlGQjFvSGNMR0wzWnVNRGZwbjJwV2tDXzJ0ZHdoUnU3blBNUjNEZGZDRlZaTEVNbXZvSWRoeENvMHBqYTVLVFBCd1RKeXc?oc=5",
-   "data": "2026-12-01T17:45:17.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ee3wpg",
-   "titulo": "Helton Simões Gomes: Amazon lança IA e novo chip para escantear modelo chinês de código aberto",
-   "fonte": "UOL",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQkM2Z2d3TEJJRWxxMURoYUxZZXE3elBQS25UaDFIY3M0V1ZydlVFSjI2cTYzN3NHa0VIVjdkSVFZSXdfbzdMbHUyT1BpOTNkS01DUUwwTml6ckZfNjRlWnB1dlhVTFJNVGRfeFdRMzZBbmVKWUMtTEk2OE5PdldOTDhOQm9Xek5iQmFwQXpQenVXUnJIUi05LVlGQjFvSGNMR0wzWnVNRGZwbjJwV2tDXzJ0ZHdoUnU3blBNUjNEZGZDRlZaTEVNbXZvSWRoeENvMHBqYTVLVFBCd1RKeXc?oc=5",
-   "data": "2026-12-01T17:45:17.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1hlry8i",
-   "titulo": "Anthropic supera a queda pós-IPO e ultrapassa o preço de abertura na estreia",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KNmx3LTRaYVBZNnAxUWswRWUxY2kwSWNnY1gyXzRhUzhNMmpuSkNRdml6S0NiMjB1SkxWOTF5SFEtRUt5S2RzanUzV2p5VDdUcnZ5c2JRRlNLYTBHYl9qSW04MFJZMlRWb2tEaWU4VnhCNl9HZUFr?oc=5",
-   "data": "2026-12-01T17:43:56.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 9,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "okoy7b",
-   "titulo": "Apple lança retrospectiva musical antes do Spotify Wrapped 2026",
-   "fonte": "Fast Company Brasil",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS21aTmc2cVZPa0oxZnFCc0pYcUVOazJKUFppOU45TmVNTE1ISFp6aXAtWGFWT1lkLTJ3M08zZlk3SWNkZUFuTEhmRHo2SUNUS1k5c3lkcUVZRHpsa0tmS2RCcUlMVUN5NXMzTWQxZlcxLWc2eWZjOS10VnJKcm5MYm1oLTlSY21FX3d0WndtZl96SFow?oc=5",
-   "data": "2026-12-01T17:41:07.000Z",
-   "cat": "Lançamento",
-   "empresa": "Apple",
    "score": 6,
    "marco": false,
    "avisado": false
