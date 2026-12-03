@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T23:00:34.191Z",
+ "atualizado": "2026-12-03T23:30:27.722Z",
  "agendaCal": "2026-12-03T17:30:33.503Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -65,6 +65,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "c950m6",
+   "titulo": "Vazamento revela quanto a Rockstar pagou por música nas rádios de GTA 6",
+   "fonte": "Canaltech",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWmlhczh0Q0dXTlM1eHB4OHdua0NpdWZHOTJ0bGZxSmhZdElyV21icU9USTZQd281allaMzBBVkZ4NGdEM1JuOXZnM1RXbjFUOXJ6bUpxanVBV0hHLWJjVHl5d2RWMzNvblRJWHpTZm5yajNwNUVXZUFrczRxU1pra0t6cjVLd282TVZrZkdoVEJMS05UMnBzTGV6YjNJWjdlOTUyNFFn?oc=5",
+   "data": "2026-12-03T23:20:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1bj79ju",
+   "titulo": "Rockstar usa Natal de GTA Online para segurar jogadores até GTA 6: neve, Baller ST-D grátis e caçada ao Yeti",
+   "fonte": "radiogeekbr.com.br",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wNVN0aUk4UXExNXFtLVp3MHpwSUNEWkpYX2Y3NXFHQlc4cnlTamo0Q1pxLW5IYUVkOGJaSmNTbFBlejRMajRMUmtyY0RlcTdRemNGa1dtRUJIVkdETFo2ZF9MbnBodTdWMkZOeHU0SFRpaURoZm9wbEpGTFhCdw?oc=5",
+   "data": "2026-12-03T23:13:36.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "f9426w",
    "titulo": "É boato: Banco do Brasil não levou calote de CPF falso com 112 fazendas fantasmas",
@@ -1844,30 +1868,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "k2y832",
-   "titulo": "Ibovespa perde 5,7 mil pontos em dois dias e Magalu (MGLU3) desaba 11%",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONWgyV0tYaFV5WWJ0SllsY243YzllMTdmaXpLdjVMNGpldURJaHdLdUtQS2tqNE05ZnloQk1Mc1RZVGxvUktOWkhwUnpnOUFJMzVuWUFQWGlVYWU0a2pkRkhvV0ZlVnNoZHcxbzFqclBBeXBTelpYcDV4WDZLRnVoaNIBhgFBVV95cUxQRFNhbjZBVnp0SmFWS2d3MnJGZHQzSV80UWtlWWF3TUo1ajNnY3oxRkNYSW9UT3hSREZlZWgzZkJkZnRZU1FoVWJyLTN3NjdpamZpaDV0b3ZTeFNvdlB0ajUxckpFY2J5VWRtVWFNQkxYOHpveDZocHlTanNWMThpZThtWkFmQQ?oc=5",
-   "data": "2026-12-02T22:50:21.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "2x6zq9",
-   "titulo": "Take-Two fala pela primeira vez de GTA 6 no PC e elimina quase 8 mil projetos não autorizados",
-   "fonte": "Eurogamer.pt",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORzdNdV9wV3RISkt2bzlIb3pmSmd5WWFidXAtRFZGX1hZeGdQeXA1TlA2V1l0SVBXVjhGQWoyNzNGb3N0MS1uMlNYeVFPOHNiQWRHSnQ0SVdmbE1taGNNa1dVMkRjem1vWVQxNEZod19hb0xPUlpaM3MzYkdBcm93MDI2QzByRF83RVBQbmltd2tIb25mNmVkMDlPZzRHMUZ1SjBNc2pYclkyZUotQUZIamdoeU95RENuRFE?oc=5",
-   "data": "2026-12-02T22:27:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
