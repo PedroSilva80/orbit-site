@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T03:00:38.057Z",
+ "atualizado": "2026-12-03T03:30:28.578Z",
  "agendaCal": "2026-12-02T23:30:27.039Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -69,6 +69,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "13y3la5",
+   "titulo": "G1 em 1 minuto - Santos: Homem compra controle de PS5 do GTA VI e recebe pastas de dente",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPREMyLUZjOFlmSVhnZExkbnloZjVEQ1RUT3VQRHB4WTRmdWIwVzFWQ2VBR0lyTllfVUwtekFDWFlobGhfUjR4NmFqa0wzWGh3ZGRiaEFFZ3dxalZGdGJFUzBGMGItM2RBdGVFTU5qVHZzX2JpY0tjYlVLMUxKaFphWmJYUzF3UkpZQllhQVRZRTcxclZoZTgzbTQ3UmRFeHlya3dOYzM4b0dod3lPa25qa1ZCTjd6eGJYTURRQng2TnFpLWh3NmJfV2hxY3FlOVo3QkowS3FCNXIxT184dUdscDMwSTF1TlZGdlkw0gHrAUFVX3lxTE9EQzItRmM4WWZJWGdkTGRueWhmNURDVFRPdVBEcHhZNGZ1YjBXMVZDZUFHSXJOWV9VTC16QUNYWWhsaF9SNHg2YWprTDNYaHdkZGJoQUVnd3FqVkZ0YkVTMEYwYi0zZEF0ZUVNTmpUdnNfYmljS2NiVUsxTEpoWmFaYlhTMXdSSllCWWFBVFlFNzFyVmhlODNtNDdSZEV4eXJrd05jMzhvR2h3eU9rbmprVkJON3p4YlhNRFFCeDZOcWktaHc2Yl9XaHFjcWU5WjdCSjBLcUI1cjFPXzh1R2xwMzBJMXVOVkZ2WTA?oc=5",
+   "data": "2026-12-03T00:04:32.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1838,18 +1850,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "c56ee2",
-   "titulo": "Visa conclui aquisição da BioCatch por US$ 2,4 bilhões",
-   "fonte": "Mobile Time",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT09VX19ReENfSU5GQXFlcHZLWDZEWVl5MVJETFRfTlpoc2ViUVJySnY0WndBOTkxbF90bm5zY05ldmZUeVg2ekF0U1ZON1ExSlhuVjRhRmtNMjBTdUVKQmp1eFZoLXl6ODZVbFNCWFVSa0YzZGRBQXVQSzRzakpxbA?oc=5",
-   "data": "2026-12-01T17:32:52.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
