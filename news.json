@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T16:00:36.223Z",
+ "atualizado": "2026-12-03T16:30:31.075Z",
  "agendaCal": "2026-12-03T11:30:28.117Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -65,6 +65,66 @@
   }
  ],
  "itens": [
+  {
+   "id": "104dqnj",
+   "titulo": "Itaú Unibanco lança alerta com IA para prevenir golpes via Pix em empresas",
+   "fonte": "Folha PE",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOXQybzJoQXBmNzdueVFQRE43WVhLV3J2dU5QakQyX0ZPMlprVnFQbnZBdVB0TWstU3hxdl9Od3hxYnRkdVhMMUN0NWQzenAxU0dnSWVMRmFxeWw3dTlkalBPcVkxWXZvUVNCSGRQRkxoOGR4aFZ1UHM0VU42YWtRNUpCUDl4QzQyVmFlRE43QVRDQ1g1aUdoY2FLYXVKdzZJTVdrZ3RwRnhxeUNTMDFFM0I3YWNaQ2NCM2tKSExxX0xKclZhR1YyRQ?oc=5",
+   "data": "2026-12-03T16:17:24.000Z",
+   "cat": "Lançamento",
+   "empresa": "Itaú",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1hmxa4k",
+   "titulo": "Meta pode sofrer multa bilionária na UE por anúncios golpistas no Instagram",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUTRRZ2Z6UUhYdjdVckwyOU05TWNORWJsTUg3am0wZ24weElCQnkzSWlKd1dXZ0Ywbms0bU1TM0w4ODJBTUxSODRFS3FyZHdnNHhLSUVhVTl2RXBNcEM4ZDRfcE1vSXRpcGhWNDBDMU8ySnFYc001QjhuYWFwT1hXcXdHeGVsajA4YndQcWJyMmF0Nm9hazAxc2M5eS0xZXUyZXFiQU5PR3k1YWk5SDVZMDl3TlBQY01kdkdsdGtvLXY2RG5SUkVUdkJQMA?oc=5",
+   "data": "2026-12-03T16:01:49.000Z",
+   "cat": "Risco grave",
+   "empresa": "Meta",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1aq7qwi",
+   "titulo": "Surpresas na inflação afastam expectativas da meta e prolongam pressão sobre os preços, diz Itaú",
+   "fonte": "Folha de S.Paulo",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTTdZWU94NW1EbGRMRGpPOURnbjl0Yno1eDJRMlZuXy1UY1VqZGJ4U0QzcXFiWHJWTEtRY29XaEx5YUJ5NFNJRGE4ZS1PWmh6QWpZa0hJNU16N183WUZCekQ2dG10T0NnSVNCengxalNoaFVwQlhhbkJFOWxXUjV3R0pLYXJGcUJuUzRsckhUdm5sR2sxZXROQ2RnTW9TZVBoYlRFWHlGSVk1LTIxZlVLYU1Gb1NlN09TcXdJRnRBSWpybDY5alUxdEhXLXpveG0zWEFaWDE4c3ZPb2l3M2IwZg?oc=5",
+   "data": "2026-12-03T16:00:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "8nvk1y",
+   "titulo": "POLÍCIA SUL-COREANA INVESTIGA AMEAÇA CONTRA ANTHROPIC",
+   "fonte": "24Horas.pt",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRDB1NG5ZemM2em1tRWlhNHlyT1hnemxFTmxsallkX25zYngwZkl5VDdGSjFDWHJSX2M3Y3JrQmVfRTl1bjN1TElhdkl3ZXZuNmE3bS1CVHNYdVJIRnFBQ1FkVFd6RTZMSjdvbnBOREZsdHg0OEdvdmVULVpveS1RMmlLRkZyTFU?oc=5",
+   "data": "2026-12-03T16:00:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Anthropic",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "z1tk8s",
+   "titulo": "Acionistas da Tesla devem se reunir em meio a especulações sobre uma possível fusão com a SpaceX",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwaVZISEZQTzJFM2JmSFY3MFBEQ0VZQUo2VS04WGphVGc4UG5pUFp3Vk54Y1VQWC1EN1I4WUlhajFqN0phdGg2M3ZLZmt4QnZoLVUtZHduM1VIdDdMRDl3dHV3eGc4blplbWZOQVFvLTgxSmg1c204?oc=5",
+   "data": "2026-12-03T15:58:50.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1dc6g97",
    "titulo": "Nscale adia IPO enquanto desafio de financiamento de US$ 30 bilhões cresce",
@@ -440,6 +500,18 @@
    "avisado": false
   },
   {
+   "id": "s7wg5i",
+   "titulo": "Ações da SpaceX e fusão com a Tesla: por que a troca quase dobraria o número de ações",
+   "fonte": "FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UeVJvM0dJNVVYZ0Z5Z3hSbDhITThIbTMwdnM4RGVSTUhRc3FFS3lDOHBoZGFFZEJDdkZkTEI3ajRWZThhLTVaLVFxekhpSENfMGUxa1AyU0gzMkFKUlU1d2JfcTBlbjItY0hQZmprT2xfMU1pNDNv?oc=5",
+   "data": "2026-12-03T13:25:39.000Z",
+   "cat": "Corporativo",
+   "empresa": "SpaceX",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1egi8vu",
    "titulo": "Após fusão bilionária, Warner pode perder metade de seus funcionários nos EUA e no Canadá",
    "fonte": "NaTelinha",
@@ -639,6 +711,18 @@
    "data": "2026-12-03T11:37:17.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "da7z8e",
+   "titulo": "Banco do Brasil lança conta global em 13 moedas com tecnologia da Wise",
+   "fonte": "Business Moment",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ET2JfM0ZsSmRoTXRsTWx6cUVWZW81Nm1GWm9LZWEtTU5DcEVSZm5jWi1KTTk5SjBjR2xabzU4NFpqbUxQZnlMeDlCOEllazZ6cGxvYkRvNno4cEFrY00zVG12aENSWEZpNFdPVXhnQVFmWHc0WFHSAX5BVV95cUxPMWM3Z09qRnoyc193c0hmWHY3RlphaENYMmNqZDNud0I0SlRLMjlzQ3Z4ei1hOEd2X3N3VVBMaDZUUlkxUlNkVVRyemlGS19MUjNvN0ZkZmFLRGtZeEp4bFl5VWxVVGdMZEFXdF9RZUFhclViemRodVpETVhhckE?oc=5",
+   "data": "2026-12-03T11:35:50.000Z",
+   "cat": "Lançamento",
+   "empresa": "Banco do Brasil",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1786,90 +1870,6 @@
    "cat": "Lançamento",
    "empresa": "Amazon",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "whng0a",
-   "titulo": "Meta lança dispositivo de IA com método de compra incomum",
-   "fonte": "CartaCapital",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTUN3NzlsZWdnNVdkZnpoYU1xMW9OM2dkamdkdnNObGs1dWZld1cwTGoxZ3E2ZlJ0WmFmR1J4Z1R2SWFMa3ZvYlA1THY1NHFvSzcycWVJZHBpbHpIN3VoNzgweHpGSFhXMEw3aE5pdnphNVQwUS05MzNkTThmMnJncnIxU1hnTlAtNGhDOGZpQ3BDRWtSZlpiM3pabmxOTXRI?oc=5",
-   "data": "2026-12-02T13:01:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "aicezy",
-   "titulo": "GTA 6: anúncios secretos na rádio sugerem eventos sazonais escondidos pela Rockstar",
-   "fonte": "IGN Portugal",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOajBHUllyNzdNOTIzZ3NGajJSbUk5VE94dm9GWmVTemhINGQzVV8yMDhxa0QwZjJxd08zRHZ0bEdZQnhIVkM0eXVFNzZZcmp6NlFocXFTcU55emxPenVHaFB1cl9rUmFhY0NILV9IV2FLei1oYTNId1V5U0lIcjFUVlg2YWdrUmZQV3lHTmExWUdTTG5JQXJTXzdVeTFjSjRMV01XTG0yaGc1OGxyYWEwUnA2OVY?oc=5",
-   "data": "2026-12-02T12:47:03.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xbh61f",
-   "titulo": "Estados Unidos: Amazon lança modelo de IA Ergo e aposta em estratégia empresarial",
-   "fonte": "Euronews.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQmZLamNwbXBwUHhBU1lxelBYRHJXV29ObkIwYnc4Z2NJdFJWbnVFc0lOTndJVkpLRHJqa1o5XzRBdUJIQVJCYU9qMU1uRUFYZEZzLXhjSFVzQUZQdFFPWlRpR01CblI3RmMtZ1E3VkxmV3ZNUGlfUk5RZ2txVnJtdGIyU3E3bWpGRUlNSWkwNGVoZ1R4Zm5GLVpkMU1NZnM0YTV5V0Z3SXZ3bEVCTVI0c3hUYUExQQ?oc=5",
-   "data": "2026-12-02T12:41:33.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1wl9yzd",
-   "titulo": "Nvidia cai, GitLab dispara e MongoDB afunda no pré-mercado",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT3h0RHJ4dG9yRGFjUE1ERENqbzhuY3VUMC1OemJCLXJKNEJNZkpZWmlOTWI3SWxaNWV1bFptYTF1TWFibXBIQ1RnQ0l2RUx0UWlWc0Y1N3FRUWpuSnFISUhBbndnM1pSbFdleC1kRFc0QndsaklKTnVtTTk1Qk14c3puWFdHcXkwd293c003LUlQU3dNRk9aOWl4Z3J2anJROWsza18zNlAyb2JBSFFLT0VB?oc=5",
-   "data": "2026-12-02T12:27:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Nvidia",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1c8tkwk",
-   "titulo": "Ações da Marvell caem 7% com risco regulatório na compra da Lumentum",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPejVDMnlwRXhJVHoyMkZhQUpOMDhmSTlGZlhCTkRyYUIwTVZ4SW1JUXRVT0Z3cnF5NHZCRUNVMlVEbTdDdllpcTdJRmhBMFNnRGlHTkNnQ2t5RUFUTUs4dW1WcDJCODB6UzVvcE04U0ZMTnlLRlpnQ0Q0bk9fR3dGM0pFV3ZBTGZNbTFwNXJiWlROUQ?oc=5",
-   "data": "2026-12-02T12:20:01.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1vvlbpm",
-   "titulo": "PIB brasileiro, Nvidia e petróleo: o que movimenta os mercados nesta quarta-feira",
-   "fonte": "VEJA",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWVVQb1hNQUhjSGQwQVZaNHl4eEhnendhVUdmaTBFVV9nZFlkT3B0VGpWUWJqUXNwWEJCRTVlUW4xU29zTFp0b2RQT3cxdjJaOUZPUnNaVlcxT0dRYmwyaHktcDF5UnpRM3ROdnRvNVNnRUNhdUlYcTZKYVFQNWtyVDV1U3hiRDdoM2hWNmx4M0l3WjNJa1lHWVJ0VXRKdVpiR2xZSndZX1Z1Zy1ZQUZtejRZSmtSYkxlcVZqM3lRRTR0VExzaF93d3BhaTY?oc=5",
-   "data": "2026-12-02T12:13:47.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "190iyq2",
-   "titulo": "Take-Two declara guerra aos ports de GTA 6 para PC e derruba 7,8 mil repositórios",
-   "fonte": "Hardware.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iQVVaSGlLZEJnR0VISGRCeEcxR0t5SWRNcDdJY0dhelVzUnU3YWFPTVJwUEdDRkdIRXpLSU1IX0lkUGZWOFA2RWtvWl96UmRDSm9DMk1MWENtUnJaTXltR3NTZ3ZBWjNkaDFwR3ktZ0NiWUtIT2ZFb01n?oc=5",
-   "data": "2026-12-02T11:53:08.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
