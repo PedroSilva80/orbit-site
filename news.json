@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T05:30:27.531Z",
+ "atualizado": "2026-12-03T06:30:26.872Z",
  "agendaCal": "2026-12-03T05:30:27.531Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -48,6 +48,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1kgmnw0",
+   "titulo": "Amazon Leo Gen 3: roteiro futuro sem data de lançamento",
+   "fonte": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU2taSTVVNGdSXzRVU3ZGbUJ5WVBMNnk5QXdaNjB6SUVjWGtOQWhsVlhsZndmYlBsU2pfTE9QVmxxcnJHa3lwYU4yX1pKa215V2hhZWszMGxjWm5ZYmpoLTZPajlNMTI1dFdNWUV0b2phSlRybTJkbzI1S1Y3NTc4Wm1GV2FEVnpMQjFR?oc=5",
+   "data": "2026-12-03T06:21:18.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "1v0ao7b",
    "titulo": "NVIDIA apresenta biblioteca cuPlasma e amplia investimentos em fusão nuclear pela Missão Genesis",
@@ -1837,18 +1849,6 @@
    "data": "2026-12-01T17:59:39.000Z",
    "cat": "Lançamento",
    "empresa": "Netflix",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "7cvw5q",
-   "titulo": "GTA VI: suspeito de crimes nos EUA teria usado nome de protagonista",
-   "fonte": "Combo Infinito",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYjdzdGhMRmNuUlZxOHFkanRySHZzTEEyMlBZUE0tRzRNck9mMU1La1k1dFhzM0dqcUhXWTYxeDZDM29vRzUtaGtvajNRbDRpNjdKMldWUFFOWEN6ZWtGbFZUUlVqQUd4MG9wbFBqVVg5LXRFbnFkeVROLUoyU3UzWmdYMEh1cExSR3g0?oc=5",
-   "data": "2026-12-01T17:57:50.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
