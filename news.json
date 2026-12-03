@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T13:30:27.787Z",
+ "atualizado": "2026-12-03T13:49:18.500Z",
  "agendaCal": "2026-12-03T11:30:28.117Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -40,6 +40,14 @@
    "manchete": "Dow Jones hoje tem futuros mistos com Nvidia e serviços no radar antes do payroll"
   },
   {
+   "data": "2026-12-03",
+   "tipo": "Indicador",
+   "empresa": "Ibovespa",
+   "origem": "Empiricus",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQc0hCYW92SDIwOUxnbEZlSmNtVk0zOUY3Q256VTdZZDNaNWstbzk3cXFzTklaUjd0dnM0SDdQS3NUSk1IbXFsRVB4by14QkN4WUJqdGhicDl5aHJ5ejBWZ1IxZXl1TW43Z1ZBZDJJeHJIeUYxZVAzNUgxTzc5RnlvMi1xNEY4VGo3TmtXTDRvMnpPak1Od3hPV0g5SE1jX0RrOVVfN1FLRTJNajZxbHBob2JIaTUwTnYtTFl6a1dwMENxa0xEZFFjcWVLZDdYbjJDelJOVXpwYS11UEhvelZXUkdSTkJYMTdIano1Q2l5dzg?oc=5",
+   "manchete": "Ibovespa hoje: PIB abaixo das expectativas e derrocada do Bitcoin (BTC) entre os destaques desta quinta (3)"
+  },
+  {
    "data": "2026-12-09",
    "tipo": "Lançamento",
    "empresa": "Netflix",
@@ -57,6 +65,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "ok5atm",
+   "titulo": "Rockstar deu dica sobre grande reviravolta no início de GTA 6 sem que ninguém percebesse",
+   "fonte": "IGN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYVpzNjNGd2xKUnJqTWQwOEhPTlBuMm8waGxhREV6ZVB4ZnhRREF3QlY1SF9IZ253NWVQdFpucndJNXYzbUZVUDBOa0M4ZHh1bnJ4RDBucW8zSzVzQUowU3BDZEhSYjllaWRqR3E0dS01QlZVd1g2NnJmWG1YdVFjVEhuZHBMTHUxYjVTS2F4RENxT29FLUNvdU01TWUzNmRBYTR1WG1HN2hROEJRbFBodFFUWFFNRm9EVE1FWjZ3RzIyR2ZxREJYZTkyVWlUR00?oc=5",
+   "data": "2026-12-03T13:47:34.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "126m2s6",
+   "titulo": "UE acusa Meta de falhar contra golpes em anúncios e ameaça multa bilionária",
+   "fonte": "UOL",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSFMzYmpPV3V3Mk9nYkFFUlVwVmc4VzRsQVU2eXg2RVpCcXlJVjM1TExlQXh0S1p3ZFBCcmoyUk00MGt0cE5MQTF1T3ZjZjJzbnZJeWp4czNJVy1vX21pRnBXbncybTRjRTdWV19RdGJQaXdlVE1Fcno0UllYNW5yMUpNbzhxaWNVZVhyYzF5MFlyYWpqWXJNU0Zadm5CREFSdTFXZk9xWFE0QkxCQTFtV0Q1bVJ4MkVWcjdjMUVLeFBkWF9IZFdJSnlsbjBONFZucmc?oc=5",
+   "data": "2026-12-03T13:35:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Meta",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "4k2ors",
+   "titulo": "Motorola Moto G67 despenca de preço e ganha cupom exclusivo na Amazon",
+   "fonte": "Oficina da Net",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM3ZFN0VWb3g1WnZ0RzZmVUVWVGVHdjNlLWdrdTZ5aUhqODdLWkV0RktldUtpdFZoaTFhYnpxcFU1ZjNyM3JIZ0NoR1ZjVWE4RVktUnVfYUotZTFPWTRJbzNhOHhYSzM4bGRUd29HWXFkd2xwVTEtVVgzdkNsVDNxWnBycmxTTGFwVkFyQmZ5MVBKOUwtY1Y4N0dZU1dkVUxncmFv?oc=5",
+   "data": "2026-12-03T13:31:17.000Z",
+   "cat": "Movimento",
+   "empresa": "Amazon",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1egi8vu",
    "titulo": "Após fusão bilionária, Warner pode perder metade de seus funcionários nos EUA e no Canadá",
@@ -1824,42 +1868,6 @@
    "data": "2026-12-02T00:31:17.000Z",
    "cat": "IPO",
    "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "jr7kef",
-   "titulo": "Vote em GTA VI no Players’ Voice do The Game Awards",
-   "fonte": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ0NWcFlkLXI4bVVpWm1MbDhsMmxjVDhlZ1RyNjRUYVk0TlltUWJwWE4wR2lybkc5dFVUQmZnMkVvSi1UR2FTeWZFdC0yTGVGXzBCVktQdFNyWDhBTUhOQzlzQVQzR1pmQUZKeUYxMXI5cUtKSklua0hJeGFZNG1CT01R?oc=5",
-   "data": "2026-12-02T00:26:24.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "y05ws2",
-   "titulo": "Amazon.com lança laboratório de US$ 100 mi com foco em IA e robótica",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb1gyaGR5cm13aVhsYUxLbFYtZjBKTkVOVkdMTW1KXzBKUW5xRHE2V0t4VUdSZzRNeHU1Rm5WelYyd3BudUl5emtlb0c1WFk5YXk2bW01TlA4UngwdEtwT1JvcURlZkxBUVM2dHNqcDc1dFJOM2JYc0pMTW52cnFWWU9QekZleXBzeG9FeFVyT0RkemFEakN3N1RxYWJxaVBwU0JSRHNGVWM5cC1FT2FCdHdVNk14S1FZQ3NsOHRydw?oc=5",
-   "data": "2026-12-01T23:49:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1jdd5cn",
-   "titulo": "Amazon lança pacote para concorrer com Microsoft",
-   "fonte": "Revista Oeste",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbG9xRGQzNzBJd2dpbmJnMUE4aGxIWHFKQjhGVGZfbVV1Qk1hdnAzRWZvcWNvalpnZlVULTUzdmdpeEdMSUI3S1ltaVpiTXVlU0RTd0N1YW9ydlV2MmlBVWVmMFB5MjM3eVR4VTQ0VHNjaHRZWTJjVHhodVFmenNEZjFZb2M5LWF5ZHpVQUNR?oc=5",
-   "data": "2026-12-01T23:00:04.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
    "score": 6,
    "marco": false,
    "avisado": false
