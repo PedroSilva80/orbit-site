@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T01:00:32.453Z",
+ "atualizado": "2026-12-03T02:30:28.027Z",
  "agendaCal": "2026-12-02T23:30:27.039Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -56,6 +56,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "hfbepr",
+   "titulo": "Google lança Gemini 4 Live com respostas em 0,39 segundo e tradução quase 2x mais rápida",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNckZMQnJsdjdYMzczalpieEZhQXNPVndxVEhVeE5JNk5qemNyZ3lMelBnODVWTGk4a0dGTndhU0QzUHpkTTF6X3Eta3NyV1M0aE1ZZVBlbjBGd3E0d3VjMUpGZXlEeUZtM1BVZmRFQ2NBTXFpVlRYVzVSd2ZWVXRESTd5c283bWRNR0NQWjFJeVpxdTkzN0JkTDdJOEFrQ2JTVGhGYzJHOHc?oc=5",
+   "data": "2026-12-03T02:15:57.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "16t8trc",
    "titulo": "Dólar fecha a R$ 5,586, Ibovespa cai 2,08% e petróleo sobe quase 5% com tensão no Oriente Médio",
@@ -1846,18 +1858,6 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "10xzndr",
-   "titulo": "GTA VI: LANÇAMENTO DO GAME GERA OPORTUNIDADES PARA IMPULSIONAR MÚSICAS NO STREAMING",
-   "fonte": "O Gonçalense",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdG54ZjhuMVo5VTZlZW9Ub0o4QkJsOVhQdGY4dU81TG55Uk9uRVY5WDFSN0FZaTlSal9HLV9OVm5jMUppRjZod09WTWJoemdaam1OWWRnNmhTenhCNXdpVU80VEtVT1hGNUFrYnBhUmRQY3V1UzZJd3g0alEyOE5YS2xoS0k3Y050NlZJZHR4dGI2RFRxN2VVNnFfLXRWdFg2dE40YUV6LTJkYjl5NGZLcjZCTGdQOUk?oc=5",
-   "data": "2026-12-01T17:27:43.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
