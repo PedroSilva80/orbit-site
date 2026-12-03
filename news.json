@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T10:30:32.529Z",
+ "atualizado": "2026-12-03T11:00:37.616Z",
  "agendaCal": "2026-12-03T05:30:27.531Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -62,6 +62,30 @@
    "avisado": false
   },
   {
+   "id": "1xwseu6",
+   "titulo": "Ações dos Estados Unidos recuam antes do retorno de Jensen Huang ao Congresso",
+   "fonte": "Bloomberg Línea Brasil",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM1NaS0RNNVpwdEhuTFJYdVRPYURpZkJPYl9BTUN4eVNvZTlsem55R3RqNlYyWDhEWTB3eHU2Qi13aEZQMnZ2QXFBb0x0VXNNYWMwR3JuUGRkNVJvMEZMc3FSNUZVaXVRRi00SmxGUVAzbXRfai02X2hlc1dOeXRrVk1pdGpqaTV6U3NJSDdjNGlqRVpjb2JUejZEQ1Y0Rzl4elhNV2RsU0NocXd4VFB5TGJqVE02TEhrb3VwdVRB0gHSAUFVX3lxTE05X3VoOWVFYVo0cloxb0p6akJ3NUp2UExSQUNxUkJCSzk3alZIaFRLVml4cjRMWDBQcEw5M2pIb2UwcU9tSXIxYlZQS015c0NDOEJOLWpoTnNFNVBQcXdJNG9tR2xjeU00NlJqT3FkbUF0QzVBZHM4UHhoS1FRZ28zS0t4Q09lZlBINlRvTjlkUWd5SkNYMXpQbWJSXzhKdVdwZC15TTczOGpTWlYxNHNsM3Nlcm9xV1RjcDg1SG5QRm43R21IcG9DazVrV2JvbFRzQQ?oc=5",
+   "data": "2026-12-03T10:21:54.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "48bmfu",
+   "titulo": "Bolsas asiáticas fecham sem direção única, com alta de tecnologia e investigação sobre Nvidia no radar",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSlUtYlVxaExBOVg0enJmcGphY0MxMG04ODFhOXlJQ1BfYUFCSk9wWEhEc1dpWG5EeXByUVdJdWFiclRzbjJyMGkzRHlQSzBEUkRmamtRMHRLbGh4VG5sSE4tai1pM2IyLS14TEpVTFNEZjlNZTJVdVFXTlpZZmNORWwySGRsY2h1V0U5N2c2MG5Vd2JxZkRLVWM5YV9QUHlyU1JHN3FCMDMwVFdSTWFzQWEtRFBXdnVETEZMZkFIVWtGRXRoSGd0UXBDOG1tNVJF?oc=5",
+   "data": "2026-12-03T10:21:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "254xov",
    "titulo": "Bom dia ADVFN – Investigação sobre a Nvidia, Bitcoin desaba, produção industrial no Brasil e mais",
    "fonte": "ADVFN",
@@ -94,6 +118,18 @@
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "11498jw",
+   "titulo": "Retrospectiva 2026: o ano das mega-IPOs, de SpaceX a Anthropic",
+   "fonte": "Invezz",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV0pOaXNqR0NsbmZFakhmUko5SzBZcGpFdzZFUUE5cEF5TW5NRkN2VnNpZjBmZURLQWp6M2VNdVdFTU9MeWZaM0JuaFFFUzd6WkdjQXlvUmZJU0dmMi1ORlRWQ2Nnem1PZDJhamIxM09kVW9VcnBCZS1PcGZieEU4bllxaV8yd1dLRXBWTXFHNnRTRlFzWExrZ3J5Q2RnVlBEWWpWU0d3?oc=5",
+   "data": "2026-12-03T09:09:19.000Z",
+   "cat": "IPO",
+   "empresa": "SpaceX",
+   "score": 9,
    "marco": false,
    "avisado": false
   },
@@ -217,6 +253,18 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796292033073
+  },
+  {
+   "id": "m05oc",
+   "titulo": "Biografia do bicampeão olímpico Robert Scheidt lidera ranking da Amazon desde o lançamento",
+   "fonte": "Gazeta da Semana",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOEQzX2hQOGxFbllZTVhUY2Z3a0VVdG5wdVl2RW1TUE1VUWt2WGVkOXp0ZjhpcDBDWjNsZ1loQmJ5ZzlmOGVyRHdIR28yNkNyT3J0UFFzT2xKWHB5RDcyNEtUdG9nSU9BRHlhTzVobl8ya3g1ZklKdVJJMDJnc0I2eVBvRS0wbXpDaFVjdHc3b2RQcThWeU9RdWpUMWVuaXgwd01yUmZ6d1FfREE4QTZReWZ4MFNyNW5qMjlrTW1MYXV4VzlFbWh3MXFwS090MnR4U1N3ajhB?oc=5",
+   "data": "2026-12-03T04:20:14.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
   },
   {
    "id": "hs61dj",
@@ -1804,54 +1852,6 @@
    "cat": "Lançamento",
    "empresa": "Petrobras",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xk43t1",
-   "titulo": "GTA VI impulsiona consumo de música e álbum cresce 374% na Deezer",
-   "fonte": "Creativosbr",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORHhHSWRqdzNVdnd5MUdIdGZNblN0ZFJFYWZuOEc4RlVQaHJ1a05ZMXdNb0l0UWwtUXN5VHR6ZEx4b3lvckZ3LXR0Qkh1MG1RdklHSkwtUk1VQ2hJUlZyc0lKRW51NjZTTHpUOHQ3LTdYVVA3b241eWVuZ3lCaWUwSktsNW1XbVM2ZDF4RFl4UUt1cml6WDFZ?oc=5",
-   "data": "2026-12-01T19:55:42.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "eqzc9r",
-   "titulo": "RENT3 hoje: Porque as ações da Localiza despencam no Ibovespa",
-   "fonte": "FiiBrasil",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMndNemF3SzRoay1ZNlJYblhmT2lyRmdIbFpxamc4QzJORlF5YTU0UzV4MHpsOEQ2andteWcxQ1dqYTVySlh3UjMxMmw5bVZMN0QzV2duUUJtU2ZkdG9oRWxLLTFCSTUyWE85bW9DTlZWZkwyeldESzlnRU1XeVVHcGlkUDk0NGc?oc=5",
-   "data": "2026-12-01T19:44:06.000Z",
-   "cat": "Movimento",
-   "empresa": "Localiza",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "rdgtl8",
-   "titulo": "Nem 22 meses foram suficientes para levar a inflação à meta: o diagnóstico de Galípolo e o que muda com Trabuco",
-   "fonte": "Seu Dinheiro",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRF9veFVBQ2JpLWIwbFB5UnE2TTFRX1Fhb3h5Y0wxdHRNSC1XMFFEYkJjempMS1M4OE1hUVVrV3hLQVMwX0xGWGRvZXVuYjVjalloRmlkWlVhRUsyZ2l6LVdjcWFYVlJyRVViUkR0cnItTDBFTGhuVjM0MloxME5GZXQxd2otSEhfYWdiVTBSQ2xtZVBzQTltLUY5MG44Uko1dEl2MW5GZUF1eVduTWhPOTRfT2tkOG5WNU1la1BaNjBHajN0RnJSYjlnd19zR1dRR3gxSGtYOVFlWVJXS3AwWEF1b2xlRVZZajJjU2hxdw?oc=5",
-   "data": "2026-12-01T19:43:19.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1v9q5zr",
-   "titulo": "Vale (VALE3): Custo menor salva guidance, mas produção de minério decepciona; o que dizem os analistas",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeTVSZWFzSTNvNS12Tmo3TlpDVndDdnZTYnA1QXM0X1lvekxBcjZMdlFNNUc0bE5qS1hKY3VVM0l1VDZhRVFNcmxDMmxSQ296UGJ3bE9NaVJpVUpnRjV5VXdGQnROaXFnaVlLQml2R0s1YUsxTV8xQVF2b3hXRTdUd1AtdXlDdExlajRzUTBaZnFwNGpRc1lkc2oxX0prQUFKSG9rV3hQY21iUHE2aUFGUVcxSlNoYkF5NkRRbFJYT01FRjAxaTd3?oc=5",
-   "data": "2026-12-01T19:30:00.000Z",
-   "cat": "Resultado",
-   "empresa": "Vale",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
