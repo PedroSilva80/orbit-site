@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T22:30:27.576Z",
+ "atualizado": "2026-12-03T23:00:34.191Z",
  "agendaCal": "2026-12-03T17:30:33.503Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -65,6 +65,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "f9426w",
+   "titulo": "É boato: Banco do Brasil não levou calote de CPF falso com 112 fazendas fantasmas",
+   "fonte": "Extra online",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQU0Y1SWV4alRfTmNIdWNkRUM0Y01xSEhzTUczV0lwZGFHdnFPNWpGam9OT2RiVG85SURpeWZFckRnTWI4TVhOR3FxVVBYQmpXcGJQek5NdU02LVgyOGRuYncyVXcyUWdYSHVpS1QtT1FWZnZKVk5WM1VIVHoxbjRVbEFncXVKeGZubmFGWHFnN0FXMjdRWk54U0hFcG5tbGFPdy1iemdqaXNTM3RMY2ZDOU5vRW1vTHVkWGpUSmZmUkNhY1NfOEl4MXhZTjFxMFdC0gHfAUFVX3lxTFBQZzhRU0hNZ3hGb29DNjNXT2lTcU9VTDA1Q3VLWkctdERGWHc0eW9pUUZkNy1CUzdWSVVvOXJWcUVxLVdtb0RCNDlvY1l6TjQ1VHZ1NFlwMVNfb3phYUtycjVJUnEzN2xZSzF6Yml3T1MzNHZGYnpLQnJzOENjUzRvUGRJRF9FZEFCRDRFN1RBYTB2M24yM09ZYlNuOW9UdGZNZ2J5bUhiSFJhZndaZnFBUXZQS0Vmc2NWb3dOems1MFZoYWxSaDR3cGp1ZnhieFhkTnhsSjJFTENkbGpYY2s?oc=5",
+   "data": "2026-12-03T22:40:53.000Z",
+   "cat": "Risco grave",
+   "empresa": "Banco do Brasil",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1o34cyx",
+   "titulo": "Nubank discriminado? Entenda a resolução do Cade que pode punir Banco do Brasil, Bradesco, Caixa e Santander",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcjA0QTJFSEZROUtranRKbUJyalFXbFl5TDZyOVIzVHduMHk1MHhiZjR5R1FCS1VZMFNTOWVMRlJtSzd1ZlIxdUFkcDJtRi1MVW5tTW9hV0xnS0gtaFJ2R2F5dVBLbXNKNXdWX21kZUM1alpTaHlIUlNDdjdFRF9wSUF5dHNlYjlWcmRrdUJKVnBZQUJVQXAxVGVhQzlNY2lKSEVodDl6M0gxeVpKZ2hGVmNidU11SEIyak5MYnBucDdlM3J4OGNJTk1tMmd0X2JxS2c?oc=5",
+   "data": "2026-12-03T22:32:00.000Z",
+   "cat": "Regulação",
+   "empresa": "Banco do Brasil",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1gbd15u",
    "titulo": "Arquivo de GTA VI na BnF: conteúdo e acesso à pesquisa",
@@ -219,7 +243,8 @@
    "empresa": "Nvidia",
    "score": 9,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796338834191
   },
   {
    "id": "10y6cy4",
@@ -1843,31 +1868,6 @@
    "cat": "Lançamento",
    "empresa": "Take-Two",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xnujtt",
-   "titulo": "Pedido de falência da Fasa leva B3 a suspender negociação das ações por tempo indeterminado",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWjYwQ19EZVdfOW5hdkIzeTI0TW1vNEd0T2x4TU9LLXdZci1lRndNZGZYRldFNmczSDhmRDJKQnFiY3NuVDFoMEFLY0stdkwzYTJUZE1DQ1J3ZU1wRThLSzNlQUJWQ2J6YVJkTTU4X0d6bXBmWENpbWJNS0FnOHVGTzR6REg0RE5lOGVwT2t2M3MyZHJqVXVaZHlwQ0FmaVJ0NE54bzNnSFVsMC1uVE94MkJTZXpVWm5jUk1fZVZSS0FiSDVvYndTTTdocnVRdGEzTDVsWkc5Z3d5clRlM1JRaHA3ZnNXLXhKTUlOTENGNA?oc=5",
-   "data": "2026-12-02T22:03:55.000Z",
-   "cat": "Risco grave",
-   "empresa": "B3",
-   "score": 9,
-   "marco": true,
-   "avisado": true,
-   "avisadoEm": 1796250627885
-  },
-  {
-   "id": "j4yywe",
-   "titulo": "Salesforce supera expectativas de lucro, mas projeção frustra em meio a preocupações com crescimento orgânico",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeGM1dHJNZHRUbENYQUVtblc4aUJBU0VsTllBMzZTS181T29lU0xQSkJjNHBRSHYxbFhIZDhtcWs1V3dCdVVHUWEyUGpVU3E3R1RobnVfUWhkQmVfS19yalcwQklEWG5ESUk5VjJLalAyaXpmeUg0c0NMZGM2QlNjY1pCSEoyUURyWmJGa0FHdnJoU3ZlOXgzMTdsdUUxRmRoc0NObXZuNDZKWlRWZkQ0a0c2bUVUMi04VzA4QVJSaVpWUnVUMXlwWmxkVGVaOEp3RDdJcUp5c0c3X1lFaWRuTkFsaFBoZ2p0X0lwYWduYm5WWTjSAYICQVVfeXFMUGF5TkFqQk1XelZrS2ZWTjgxMXNxeXctd0otV3NjLUZ1azcxRlBHNXVpV0dDVU01b09aaVFMWlhESzBaWXc0RmVuVWw0YjJFYTNhLWJYSS1fbUcyMWVEeFhBQjBxNElpdVFvbVVWMWNORUtlYTRVNVpnMUhHZ1ZMVEJDSTNKaUh6TWNXa1FDMS1Pcm9wNTBXa1BGRkRlLXdDRTlid2s3ZjlWNjdVdHd2VjE5M0xrUzY5UlNFMFhwRlFfcXhMd0tGclN3cWVRc3JnQ1F1TnY1UGo2TGtYX2Q3TkRNdFhWZHBxSmZOdEFjOTRsQ0JVRVdidnBENnl6aU5NV2Nn?oc=5",
-   "data": "2026-12-02T22:00:30.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
