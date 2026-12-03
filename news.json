@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T10:00:33.073Z",
+ "atualizado": "2026-12-03T10:30:32.529Z",
  "agendaCal": "2026-12-03T05:30:27.531Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -50,6 +50,42 @@
  ],
  "itens": [
   {
+   "id": "ymnlmg",
+   "titulo": "CEO da Take-Two confirma que GTA 6 é desenvolvido sem...",
+   "fonte": "Pinga Fogo Notícias",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQzdhUFZwb3VtTWRnT1MtSXFYTlhFNEg0TS05VjJJSUZNLXpKYnp0ajhSUEppV2NsMDYyMC04bW1qVUpWaGx6SmpGN0M3WlU0Vms0ZFFsQlBpc05ieWRNUHpvbE1iQ0pFTFFRQmVkSzJxX0oxZzRDbHZESWxvYURuNHhlU1Y2eG5iaVlHMW1UT1ljS3RBQUdwVTFyUXFWbWdxZ2ZzMXVjanlNaS1FWDNJak9RMHQ5MTIzMWNtYXhCM0QwcnF5V1B6UmcyUVJfRDA1azlfWWw1WXpFR3QxcWtob0dhdFNHVHV0bDlnbA?oc=5",
+   "data": "2026-12-03T10:25:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "254xov",
+   "titulo": "Bom dia ADVFN – Investigação sobre a Nvidia, Bitcoin desaba, produção industrial no Brasil e mais",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRlZkdUFYUTlYaVRCVlNMd19xekg5VFJPaF9pcHJxZ3NrdnNpeXQtQXk5eTRRaEI3Q1U0aW9lRXJUb2RkRnFCT252UGdzdy0tSE1CSDl3VXJtNDl4ODZMbGFKd1hqOWlvNVBZTVBxX2dxTnVrRGhHQXZYRWZ5aXJiM2ZvVGdIWVNDZ1pZSnJpMzNMVnNwNmpxczVrWklmSGZHYVc4aUM5Slk0dVktWVdUQzUwYmNSWllNelEtZmJRbjhmMUNRZEZaTQ?oc=5",
+   "data": "2026-12-03T10:17:14.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1xnyjts",
+   "titulo": "IPO da Dangote levanta US$ 2,05 bi na Nigéria",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSTMwT2hSbWRkSFdLZmY1SWUxUXEydXFsVjZVQjBpcnR0UzRfUTk1QWJ1c2wwTk1hdEdmTEtTZ3BwelhRanBrT1JIaW80eXB2T2d3VmtTYUFGNW9NYUs5NzFfWmhFbENTX242eFVYS2xHTFVsQUFCUkN2NURadVRMZ2l3WTJfdGVkazM1cVRtRmpnRE4zSnZ4dWUxWQ?oc=5",
+   "data": "2026-12-03T10:13:16.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "bke7qx",
    "titulo": "Mercados asiáticos fecharam sem direção única, enquanto investidores acompanharam investigação sobre a Nvidia",
    "fonte": "ADVFN",
@@ -58,6 +94,18 @@
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "djrbbv",
+   "titulo": "Take-Two tenta conter vazamento de GTA 6 no PC, mas grupo famoso cria novo problema",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVp4VERhUWhtYnZ4WXRyWm5oYlRZTDJ1SWU0aFhWVHA5TlNOZC1VcUpXUjlxbElEV1ZlS1Zmbmh3d1ltbUJPUGE0T19XbmY2dkRCekVYOGxJOS1sdm1acHFqNWMzaDZqWnJuei1iXzBlT2Y0YjhmOWdTMWJ4S1RrQjVySFJaUjBqVHJ4S01HaTV6LThocVBlTEs1UjFnXzVONHc?oc=5",
+   "data": "2026-12-03T08:51:01.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1804,54 +1852,6 @@
    "cat": "Resultado",
    "empresa": "Vale",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "6ooqla",
-   "titulo": "GTA VI: a banda sonora sobe ao n.º 1 do Billboard 200",
-   "fonte": "Instant Gaming News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON2FBbXR3dTFxOUxwUUdHX0xrQjZHRGVacWN0NmRuN2tERU1kR2haT2hMUS1oOWFlM05vaDVkU3dvd3Q3TmlRbGMwT3ZsdU11SUdhTk8zWDI4UFZLVXZFbkowd3VDUHBNZEJMaW1WX19iVWU0YWQteHk2eHVpY051V3IxTUtMOUprR1FuSDdlVy1nc2pFWHpvUnRqck4wV0YxZFA4?oc=5",
-   "data": "2026-12-01T18:53:42.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1mjzmol",
-   "titulo": "Amazon lança Ergo, sua primeira IA de pesos abertos e chips próprios",
-   "fonte": "Olhar Digital",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWVo5QkVsZUFIME5aUGtoUEJwQWNiSHhPN3VfNDh3c2JIM0RqUTN3ZGJmWldvNlVwUENHRU54OEcxY1hHbUF0ZS1lWFd6al9Hc2dLVndkZ1I0U3NQSmt5YjNULXp6M2lveE1DZWUxUTBqNnBIS0VHZFJyTTBtZWd3OWtrUEgxaFRIT3VuZVlLY2tSR3J3MHg2bU5nU2ptX0dWS0Jrb2pZTHFpbTdHV2hPeGpqeVppQ3hkYWRsem9XMWx4enkzRFRWeTFSSQ?oc=5",
-   "data": "2026-12-01T18:53:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "m05oc",
-   "titulo": "Biografia do bicampeão olímpico Robert Scheidt lidera ranking da Amazon desde o lançamento",
-   "fonte": "zdl.pressroom.com.br",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMmFhOThjTXg2NDRZQzVBTnJPTnp4dThxdGVNRlIybFRCcnRtay1ZbkJoLXJjbXZtMVFTb01uUFpTcWIwZXl2TFZQNEJVclQyRml1S09JdG9FX1VpVW1xVVhyVXhzLUxxV0h1ZXpLenVvallFWFBQRjhKU2ZFdWRhM1EyZS1GMnZ1WUIxWWZoZVZNUHR3WnY0ZGFtUkx2Z2tDQzQ3NzRMVDZVUVdKajhOTGxncFNCb1h1TkNKNDBtdkRUYkZkaTJuM0xING95a0Ff?oc=5",
-   "data": "2026-12-01T18:52:24.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "2frtu",
-   "titulo": "Netflix lança novo selo de produção cinematográfica; meta é de cinco filmes por ano",
-   "fonte": "Portal Exibidor -",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSHphcXlSMEc1c056NnA3cWhDcUVoby12dnptZnJRMkhEVGlISTIyR05ZUW0wa1o3eDZRVHMtd2hpb296d1lQVjMwdzR2RUFGSHliRDNya2NSaDlnYlVTaW51TlBhbjZmTW1ib2ZodHlVdUJpbjRjYklUQXlCWHZoZFZ4NkFJSS11dUw1UFJ3U3FnUXFKajY4QUFNaUJzei1JMXl3UGtkVFJYN0VFY1ZIckNLQU80WDZpNFdNM0VaaU1QelpWZG9xR2lBWUZEQQ?oc=5",
-   "data": "2026-12-01T18:43:44.000Z",
-   "cat": "Lançamento",
-   "empresa": "Netflix",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
