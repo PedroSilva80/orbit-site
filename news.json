@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T12:00:32.638Z",
+ "atualizado": "2026-12-03T12:30:27.057Z",
  "agendaCal": "2026-12-03T11:30:28.117Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -50,6 +50,30 @@
  ],
  "itens": [
   {
+   "id": "1xj2w57",
+   "titulo": "Polícia prende envolvido com port não oficial de GTA VI para PC",
+   "fonte": "GameFoxHub",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZFc3LU1OM21hOEVOTXA3MEVrb0M5WkhVNHR1UTFBN1I1U29tSGxEVUJ2RnR3YmZPa2tDazVOSnpqcFRhZi1rSFZIc09MVkxkbjdyMUVMTUZkN29Rdm51cHdUdVg5YjR3MDFxU0ljbUNROWVSOTkxLW1jV1JTTEg0WllpNTR4MWVoWlE?oc=5",
+   "data": "2026-12-03T12:29:52.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "z0jwvs",
+   "titulo": "Meta lança agente de IA pessoal Muse no Brasil com uso grátis",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGxaX1ZnN0IxaC1VMFdNLWJ4dUlWTHJZV2xXdmRNTG1BMjJNaC1vM1ZpWFNLS3pEaWV3Z2RRN2EyWWU4RXdDYkdUZHZjVlZoMGVrZ3A0aXJfUUthVkdkSDZpYVJQd2tHSzNTcXUzRFF4RFF5ekZEdTlLTTV5elZIeXZxUkREME5Ya25pX2pOcUpucGZvU0HSAZsBQVVfeXFMTkhIZXhVNXJMQXU0RmNJaldBRUFhazZJbnQzZ2VZcUk3d1M1ODJSX1EzcUQ5elo2WEZrNVQxa21QRmhZM2RzTUlJVTlUNE9oR2E0SlQxUHIzeUpHUWkwSTlsY2Q1YUJpVGJoUDNhaWh3dWY2VWZ2RTZJY0FGalNPT29aQTZCUW1sVHkxdXNuUEhGY2N0RFpOeENoTlE?oc=5",
+   "data": "2026-12-03T12:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "u9dw63",
    "titulo": "Rockstar terá gasto até 16 milhões de dólares para licenciar músicas em GTA 6",
    "fonte": "IGN Portugal",
@@ -82,6 +106,18 @@
    "cat": "Corporativo",
    "empresa": "Suzano",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "14ukh3q",
+   "titulo": "Emergent lança agente de IA para automatizar campanhas do Google Ads",
+   "fonte": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeVhDb0VzYUJGamhyd1FDUzZqUmYzOWVuZ3dyUDdLRU9JR3ZUbENIZ19QczhNS2x4X1Jsc09VWVNSc0RIMnlSWktUQnRSbG1weWtLT0s0S19UU0UzU3luLU5TMmZWVFJhdTYtZmFza0ZrMTFNS2lUeHczUU4wUzVNVXNPblZPRjVzNEw0OA?oc=5",
+   "data": "2026-12-03T11:45:04.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -214,6 +250,18 @@
    "cat": "Lançamento",
    "empresa": "Take-Two",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ggm975",
+   "titulo": "Polymarket lança perp pré-IPO da Databricks",
+   "fonte": "FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xTE1Pbk10SDEyLXRYY3I0a0xvNkRXRTFnSGFvVVNpRml1N0ZSWTRTWndxNlo0cDRrWkM2UVdYUHB5UjZ5Q3VJTzV0akZ4dDhreEFLTGRwYkU0ODBkSkxzd1lfWWZJZTBjWktTZ3I2OHQ5VjVfRm5hWjVTRTY0UQ?oc=5",
+   "data": "2026-12-03T08:50:10.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1804,54 +1852,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "9cdooo",
-   "titulo": "Produção de petróleo da Petrobras cai 7% em outubro, diz ANP",
-   "fonte": "Correio do Povo",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU1NvYm56SWJyb21pWHdVejVkdXQyaXZnVk4tcnR4dUpVSnZ5OFctWU5nTjRuTHpscWhQZ0N0TE41YjNpZW5LZC1MR2NHSW1YUUphN2x6ODJRc3JtbW1SeDNfR2VscmMyVlVVdndjYmMyd3Z3cmdxWWZNYjNyUXJSVFFUUzdPcnRNZlZpdmNaRE9pNGVtTGJLTnlxbGlzR3AwbFNFTjJ2NVhuWmEtcHlqVWpJcW1wa2pFb05vZlMwUTJWUQ?oc=5",
-   "data": "2026-12-01T21:18:35.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "103z1hi",
-   "titulo": "OpenAI adia IPO para 2027 e sofre para levantar US$ 20 bilhões após estreia da Anthropic",
-   "fonte": "Imprensa 24h",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM1M1SFNYcVliVTRoQnZ3NzFVaGxGV2JuZWRJbkRxZ25ZLWh1UERjSHNRWUp0ZzU0WWZUcjlFQ1Q5UmhJemR2dW9IbzI3bGtnN2tCX1NkUlVIRk4tV2tfZm5vQ2lFTG5DYzVSNVNfV0tHdHV0NTJvV3lFa01wb0ctRGpLRGlzZHZs?oc=5",
-   "data": "2026-12-01T21:11:16.000Z",
-   "cat": "IPO",
-   "empresa": "OpenAI",
-   "score": 10,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1j2y41x",
-   "titulo": "GeForce RTX 60: NVIDIA já deve ter estabelecido cronograma de lançamento da nova geração de GPUs",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWmNDaHFEMlpkTjJyTVl4ckpSYUNSTDRKamNaNGxYV1J0WDFLam5pRlZvMWt0Y0VaanJmN2wwOGNldTZfd0Y0WVduVHZKOHlJd3h4Mk1iTTV6T1NoUXBRNG90bk84V3pDSkN1NExHeFJZSkdsWnRHcThRcXQ0WTM4a3JSZXlRUTNXUHM0bkNZeFZ3T2NIOTdJUFVaTGJHWlBQVGU4?oc=5",
-   "data": "2026-12-01T20:35:56.000Z",
-   "cat": "Lançamento",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1v2lu5g",
-   "titulo": "Sai Tarciana, volta Caffarelli? Governo pode recorrer a ex-CEO para tirar o Banco do Brasil da crise — e ele já tem mais torcida que o concorrente dentro de casa",
-   "fonte": "Seu Dinheiro",
-   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNQ19YMktLUlViOWM0QWFUNzFHOWdhQmFGSHE3QmRuSUJ2SGJtMHhKUjg5TmpyY1dtTE12LWlsdHdIYTlHVGRPRFZCTlZCQ2RaUUVIS2J6Q1VHRWRZcjhuZGlub0VMUGxqaHhaNGZMVnkwUXNGUHJ6MU9sRV9ySjBHMFBWZE1LZDc3cllxTE5HTU9YN29tYVFkcFJzbFlVNkZoZDBLdTNGN2ZnaFVsWndhVXBHTDNNSi1XWDlXRk0zQWVtM0Mzd3pNYXhRS3ZlbkVUQnVrczhwWUxaZ25IZmtUcTVvMjQwVy1fTER4N2NpYXl4TzkzLU84NElfSUZBQm5ObEZMdE1JQ3FBZkIwcmU0eUFvTXB0bjZtQ25JNDI5VEN5b0NpU1dndDBvazZRZw?oc=5",
-   "data": "2026-12-01T20:28:58.000Z",
-   "cat": "Liderança",
-   "empresa": "Banco do Brasil",
-   "score": 9,
    "marco": false,
    "avisado": false
   }
