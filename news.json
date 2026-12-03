@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T12:30:27.057Z",
+ "atualizado": "2026-12-03T13:00:33.426Z",
  "agendaCal": "2026-12-03T11:30:28.117Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -49,6 +49,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ia0ibc",
+   "titulo": "Google lança novos recursos para ajudar sites a ranquearem na busca por IA",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV2ZDZG1WcWhrd3hyTzlwSG0wOC1sUm9Ddy1HZEdNdWlBN2RkOHR3T0N4Nkd3VGxIZTFjTVdsaGI1b05XTkJ6RXI4Z21HbFNkSGpIQjMxTWlBdFlaczVhMEFmakRNTlZyVy04anUtZFFPVXhYT1RWQmx1UmhXcUd1S3NYSTVTUW5mV1RtaFpkRktIVUdENVlFbTJaMDFPUW1GRVdhZ0g2NGlJNHdXS09hX1pVelBMMlEzWlpGQmFaY0lhM2hUb2NzUUhQTlJ5LTE2VzVCRDFOMWlQb3VMdll1NVNqVVFxQQ?oc=5",
+   "data": "2026-12-03T12:46:26.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1x9fcf9",
+   "titulo": "Take-Two cita “lançamento comercial” de GTA 6 para PC ao derrubar mais de 7 mil projetos não oficiais",
+   "fonte": "Arkade",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcExMQXhnSTJ2ZVkyeWtBdUVGVzVPLTNvQ1k4X2NVUTJxaGVLR1o1ZUdPQTc0NXdjRDJVUDFjSHJvbFI1S3BDSU9aRy1iRnAyMVU1QlNZRnhjeEN4ZzJWakNlTTBNdTFDZEc0US0zNXFCbThQUXdCQmJtMXZwQkRoZ0dzQVo2VjU0dVl0N3IwcUJYZWhQOTR1MmtMT0hIMVNSYzk5VEdOZ0piczFXZ1NZNXJTYlBEUnpTcFpHNHR4NA?oc=5",
+   "data": "2026-12-03T12:30:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1xj2w57",
    "titulo": "Polícia prende envolvido com port não oficial de GTA VI para PC",
@@ -211,6 +235,18 @@
    "fonte": "SpaceMoney",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSTMwT2hSbWRkSFdLZmY1SWUxUXEydXFsVjZVQjBpcnR0UzRfUTk1QWJ1c2wwTk1hdEdmTEtTZ3BwelhRanBrT1JIaW80eXB2T2d3VmtTYUFGNW9NYUs5NzFfWmhFbENTX242eFVYS2xHTFVsQUFCUkN2NURadVRMZ2l3WTJfdGVkazM1cVRtRmpnRE4zSnZ4dWUxWQ?oc=5",
    "data": "2026-12-03T10:13:16.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "vb96lv",
+   "titulo": "IPO do Porto está a marcar biópsias a doentes com suspeitas de cancro da mama para fevereiro",
+   "fonte": "RTP",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM1JMeXBSRUNGbXpoQjRKM3prazV2QlNqR0FraWJ2R1RwT002TmxfOEJqVGFfV2kwb3NFd3hzalpTMlAxTmNOd0Z3d2FUemJ5TmJRb2oxcUR0dFpWR1dvcUNGaG9XeFpfYUJkRTF4bGFFY2FSd2E4WjJUNU9IQUU0UkM0cGlUMmFNMlBSNGlDQmNGQ3NyWGJGTU5jUkhXbnNVdGZjc3o5bkEyS21nZ1dCM0p1blJlTmVCV0x2a2VtY1lyV3dWaHJGTnlybEhCMms?oc=5",
+   "data": "2026-12-03T09:48:23.000Z",
    "cat": "IPO",
    "empresa": "",
    "score": 6,
@@ -1816,42 +1852,6 @@
    "cat": "Movimento",
    "empresa": "Localiza",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "uioejp",
-   "titulo": "Ibovespa despenca 2,08% após fala de Trabuco frustrar mercado; dólar sobe a R$ 5,58 com pressão dos EUA",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUWxaeklBb0FaNVJFVldNd0pTQWNURzVzVGYzSDc4aW43a1UtOE9IbTRiNTFCRFVVTHplMWdERzUzN3VqNThIZ2N1TFpraVh2QUtoRnZkb3kxWXFzb29kaU1QVkdEbTM0X2N4TFJ2UVZLalU5bHBZRWs3Z1BYM3lWYUJXSF9hYUR3Z0prSzVFRnlqZjFzblFlMXVwY01mM1Q0akNPWXJGZmdMM2VNY3N0a3ZiX1RkbDZWYTdVd3pzbFRaenVybG1rTU5HUGRyZW5mNVA3bUF1SlA1VmJtNFF3?oc=5",
-   "data": "2026-12-01T21:41:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hlsb64",
-   "titulo": "Wall Street fecha em alta enquanto petróleo dispara 5%; Nasdaq salta com Nvidia em dia de depoimento",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80ZW9YWnZhUTRXYWFubF96M1RZSTE5U01MakhKZjF2dllMc3pjT3Nfd3N1UzNRQWg0LWZmMUNDNEdUVG0wcE1pZG9Yd01YLUstbkxRWmJpQktuM2RzRHY5WE1uNmJwbzZVT3hKYy0xMmg?oc=5",
-   "data": "2026-12-01T21:34:48.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1rmbnff",
-   "titulo": "GTA VI está levando o capitalismo a sério",
-   "fonte": "Jacobin Brasil",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HMHBmRDNNb1NiTDAtZFZ0Z042ZTlycmk4QVozX2MxRENaWHhFNC1GQzJYMVNoMC1oc3VmbExzaFhVLWZoMGRHVkVOam9TU2ZYU3ZUemVRcWpaSFN5RkZNZU5zWEZseUMyaDlPa0pFcUNrckI0YVc2NThkRUNMdw?oc=5",
-   "data": "2026-12-01T21:32:50.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
