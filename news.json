@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T00:30:27.213Z",
+ "atualizado": "2026-12-03T01:00:32.453Z",
  "agendaCal": "2026-12-02T23:30:27.039Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -56,6 +56,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "16t8trc",
+   "titulo": "Dólar fecha a R$ 5,586, Ibovespa cai 2,08% e petróleo sobe quase 5% com tensão no Oriente Médio",
+   "fonte": "Jornal Grande Bahia",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcjRnaktVMHBEUnZmc1VmVG5Xa0QwZ2Vpc0pJa0hsV3lFM2lnZmNuWm1oVFZjSTA3LVJsb3VTekl3djBjVjd4VUgwcVpxTDhac210VDhJeHZJbkRycFh3R1FMQnI3cmxXUXV2cEllODFjWEV2ODRabEZVank2NVVQTlp5QTFKSWlfZ21NNmw5WEdPbXM5X3JOQVJkSTBkN0kzZndidXM2dmprbk9vVWNoWW5JUEFOY1V1cWVWMGlfV0ZJcEZBUXNqbjdvbw?oc=5",
+   "data": "2026-12-03T00:30:13.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "k2y832",
    "titulo": "Ibovespa perde 5,7 mil pontos em dois dias e Magalu (MGLU3) desaba 11%",
@@ -1845,18 +1857,6 @@
    "data": "2026-12-01T17:27:43.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1v4ea8w",
-   "titulo": "Rockstar confirma que GTA 6 foi desenvolvido com atualizações futuras em mente",
-   "fonte": "IGN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaE1Tc2g1VGkwWjlwQWRWSDNTdmQtSlVlM05rSXJLUF9rZzlTVGN0Y0JGcUdSd3NFM09rZWl1SGdfTFNSdWRnOG01bGNSNFF1YlZaVFFQUVZNMHVsQVdzSUhNNG4zcUFiUWtRZXJ5eWN0U0pTN1ROQ3d5Qm1vdGpuVmtnbFk3OS1Ic05iQm5fWTFfb0Y5djNiWDlzSUFqcWIzMU5tc0dJSTMzdTZaWERrOVZZYm5fY2UyTkVQYWhkR1dudw?oc=5",
-   "data": "2026-12-01T17:25:55.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
    "score": 6,
    "marco": false,
    "avisado": false
