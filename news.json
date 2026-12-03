@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T04:30:26.417Z",
+ "atualizado": "2026-12-03T05:00:31.651Z",
  "agendaCal": "2026-12-02T23:30:27.039Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -69,6 +69,18 @@
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ljcj0w",
+   "titulo": "CEO da Twitch deixa o cargo após quase quatro anos e pretende voltar a fazer lives",
+   "fonte": "soulsgamer.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNk5KekRFd0xHQllkZEFoNWtYVHB0X2kyZU5WWWh0OElQRVVhT3RFQUdWTzJSRC1qSURzT0JqVDM2dllIMjR0SUJEcDkteW9TQWZwYTIyVGdYWXB5RFZOOGYzTGxOWnAwalpCRlY5Y2p1UTd5b0laMERPaXExaDJNNXF5eVl6Z2ZpRGJUX0hpMmxuTENZdTBPUWpFNFcxVWM3Si1XZ2RpWDBKUWZpRjdUbXBOcEp4VERK?oc=5",
+   "data": "2026-12-03T03:47:58.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1837,18 +1849,6 @@
    "data": "2026-12-01T17:41:07.000Z",
    "cat": "Lançamento",
    "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "lv5amf",
-   "titulo": "Juros a 13,75% e inflação acima da meta: o que esperar da economia?",
-   "fonte": "Canal MyNews",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVXQ4UjBYYVJaTDFrdTNFWjVOMTRmLVQ3WXdRLUtLQl9rcUFwN1lseVZPbVctWmQzYl9VQUZIeGg3N1Q3eFU4M1NWa1QzdzQxaWlvYUtqOUVReHZ5YkJLTXFjX0stXzlLdnRpUkpHUHpvUl9kQlZQQ3gwTlhmbVJRNGZhbWhKVGZGd2lnS0JIbHJDZWZQLXhBU1NrX0sxeHhWUjZXNzNQN0NKUQ?oc=5",
-   "data": "2026-12-01T17:41:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
    "score": 6,
    "marco": false,
    "avisado": false
