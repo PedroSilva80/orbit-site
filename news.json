@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T13:49:18.500Z",
+ "atualizado": "2026-12-03T14:00:37.474Z",
  "agendaCal": "2026-12-03T11:30:28.117Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -66,6 +66,42 @@
  ],
  "itens": [
   {
+   "id": "1dbvtal",
+   "titulo": "Famitsu — 23/11 a 29/11, 2026 | GTA VI no topo das vendas no varejo japonês enquanto o jogo de Expelled from Paradise estreia no Top 10 – NintendoBoy",
+   "fonte": "NintendoBoy",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZlhsOVJkT3BJa1ZEcE1vN0FndUlVSXdhZDJIQXlWbjZNQnYxeXhLWjN4blR5VjVpZ201V2VaZjVwRG9qSUx1aEhWUG9pMUUydENvSE95QnlwWUxkajRnWXhpLVo5UEhleHRVY0t6VktRSDVkVXNpMk1CbXB0b0dXT3ZiM3p5WUEwU19HN0JrTk0xSjRJQkdPMFFHcDhCRDAtWTEwRG9ORmVORnB2Z3VHcTl1aTVZLTN1UVlpSi1HMWltUFEzaG9DWGRiOFpPalpPX3dUdGx0eVpRcGtmNXdWR2tZWmdsR1dwRnY5aFhSWE5yMFdBSVhyYVpR?oc=5",
+   "data": "2026-12-03T13:55:26.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "1urrs9n",
+   "titulo": "GTA 6: Rockstar confirma 33 mil NPCs únicos em Leonida",
+   "fonte": "Última Ficha",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uNUFGdDRHV2thalZwbDFWbnpQTmptVjAwZjhWdW4yTGI1bElqTGdXaDFmUEdDNklhdlFXMllrN0dEVnk5amM0U2pRUUpaWUtOMUdxTmZaTEl2T3k4cU1hcUVLTXM3UTA?oc=5",
+   "data": "2026-12-03T13:54:36.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "4e057k",
+   "titulo": "Rockstar derruba bases de GTA 6 para PC após vazamento",
+   "fonte": "tmc.com.br",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GaDhMRWd4RFBUZU00NlhJYkVXUk1ndkpNdjI1X05rR01MUVp4RW9GREVJOVQzTUJQMDV1ZzdGSDBJWmtZSWRId2Y0MU5xaTBwVzJjUjNUZ0oxdVd2WWdLNDQ1cHJqZUQ2SXluQnZDLXdfb29X?oc=5",
+   "data": "2026-12-03T13:47:49.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "ok5atm",
    "titulo": "Rockstar deu dica sobre grande reviravolta no início de GTA 6 sem que ninguém percebesse",
    "fonte": "IGN Brasil",
@@ -86,6 +122,18 @@
    "cat": "Risco grave",
    "empresa": "Meta",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "afvxr",
+   "titulo": "Luis Enrique sur GTA VI : “Je l’ai déjà fini ce jeu !”",
+   "fonte": "OneFootball",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSUpvcEh2MFU3MDZyVWZacTZ5NnB5R3VHV3MxRkZzN3ZEbUlXOEwwR2stWVVScnJRRzNxVmx1UldURC1TUk9ucHhBSmZGNk91clBlYk9KbnZCay1tNlgxUERyMlFMMDJRLVNfNV9ycjRYS2FFUmdEX1lVOW1NaTBNQ0UtNm1yVG5RcE5iVmlJZ1JBaDgwS2pF?oc=5",
+   "data": "2026-12-03T13:33:19.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1821,54 +1869,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "11oht2o",
-   "titulo": "GTA VI: como encontrar, vencer Satan e ter aumento permanente de vida",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YdUtjVW9TLWZjUVBQWjc1U01PdWItRVRmbVRLNXJXZ1MzTkJWNkg1Q1VtZ3JNbThVYU1na3ozSUxGY2k5MzRuZW1CRjlwcnFRNmYwUXhMZGdtSWdTRGdxYlI3RXZiX2Y1OEV6LVJjQlV2WUdoQUwwQkhOT1U?oc=5",
-   "data": "2026-12-02T01:23:38.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1btn59h",
-   "titulo": "GTA VI: onde encontrar todas as efígies nas árvores na missão de Kirk",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaWJIUmNmTzBrS2lkeG81MUN0WTliTW5PQ2w4Y1o0SnFvN2hveHZ0SnZHNWtJRkE5SDBXSTVhR0FUWEdoeEg1S05iNEYzYVdSS0NhRDJsNTJjcGJUMGhWd0RGRjh0aUNxNkhHZXpnOFVzVll1cjFEeTFsSURjOXNrU25XUQ?oc=5",
-   "data": "2026-12-02T00:52:21.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "4hscn3",
-   "titulo": "AMD lança novos processadores Ryzen 8000 para soquete AM5 com NPU para IA e mais",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNjhpYkh6WEpaOGVaU0JPcHZuM0plTTE4UnhGVGt5ZTNkU0ZFTGFyUzlhZF9fQm1rVWhaaTZiZ1RGTnNCcXhBTTlzV1lkd2pyYUNkOERJa0VBRHdNZ1JVUXFaazdWT0FnNHdVbXdtMVN0U1ZhTTBqdVRqcTJKU2E5eE9icmdGaEZmbmVteGtQblNkZ3pxRXdkY0xycGkyOTBRRkE?oc=5",
-   "data": "2026-12-02T00:41:23.000Z",
-   "cat": "Lançamento",
-   "empresa": "AMD",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "5jn1v9",
-   "titulo": "Uma oferta pública inicial (IPO) cria 7 bilionários.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtQ0FVZGt1YUJsQ1h0NVFydmF5SThKTmhoZFc2MGFkQmZuaks4N3R6TVVHR3NaY0swZ3pxbHJHQ3NWUDZpcFJFa2dUUTN5b08zNXpyMUZsQmFOUDdHaTVxMWVVREJQVDFhODZZWEd1clFMQQ?oc=5",
-   "data": "2026-12-02T00:31:17.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
