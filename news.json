@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T08:30:26.706Z",
+ "atualizado": "2026-12-03T09:00:32.817Z",
  "agendaCal": "2026-12-03T05:30:27.531Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -48,6 +48,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1yoqzw6",
+   "titulo": "Twitch vai trocar de CEO: Dan Clancy deixa o comando sem sucessor anunciado",
+   "fonte": "TugaTech",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORnQyN25KMmhPbUtlN1RKWkw3QXgtZGlSYmR2M0VwMlNSYy1fa3NHMExRbzk3M29paV9tMzlXVzFiaGttN3dMN1F2Z1ZPbVZ6d0pjUFYtX205V2RxNXhLb25ZZklnSjl5bV9NczVKb0dRdjJlbWllQmtYU3RYNk5jUHRKdFpzb1dPWjB0aE1wRkpyemlWWUx2bmdlNk9PY2V3ZEtHSW8wSXI?oc=5",
+   "data": "2026-12-03T08:30:02.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1k5ep5v",
    "titulo": "É #FAKE que Banco do Brasil tomou calote de CPF fantasma dono de 112 fazendas inexistentes; caso envolveu Banco da Amazônia",
@@ -1838,18 +1850,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1dzms1b",
-   "titulo": "Telecom Argentina obtém aval final para compra da Movistar por US$1,245bi",
-   "fonte": "BNamericas",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN050alFXemZZSjZOMHlNd3RyU0t5RkVOeFVUUlBWTjROdjk3WUlxN1ZiazhRLVYwSkdZQzd1WVg0azNMeFNmN1FPOGNkdEhWeW8zb0RXRklzeU9uSDZjcGlVQ3NBcDMzLUdMeWlJOEJqdS1vMmR0LWVmdE5yS0ZRRHUxbkhwNnNnTzVndXBySDBFQ2FJOHBuOGZ3SlZoM05lSUJxSGVwQXllemR5cDFN?oc=5",
-   "data": "2026-12-01T18:25:39.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
