@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T08:00:35.720Z",
+ "atualizado": "2026-12-03T08:30:26.706Z",
  "agendaCal": "2026-12-03T05:30:27.531Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -48,6 +48,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1k5ep5v",
+   "titulo": "É #FAKE que Banco do Brasil tomou calote de CPF fantasma dono de 112 fazendas inexistentes; caso envolveu Banco da Amazônia",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTHNIeGlTbHgxa1pmWl91b0J6dWZuSmhhcVVobHNqV0RYM2hVbVJlVkpXVTdVa1oyZTFEcklPOEZIMDhkY2VjQXNOR1FITVR2cmRvVGp4WDdpOVE2b1E5TXYydXVXTnV1NlJiN19OYUNIMDd6S3NtYXBubGJ3b1J6bFBEOWhHMl9GT0xRX1h5eDNsMkNvLWNGTGRGY1hybFB6czVWaTdYSTc2eUI2OW5PYWQ1S1pRMko1Q0JQdGFxbGFCdk1UZVZ0ZmR0cmV2WlNRaFY0ZUhlTG9ZMk1Oa1hHbHRGR0VhTmpqTTM2MFQ2VHU5RWx1SGV2MllMRURLSlBjZW1FU0hFUmJJNTA00gGbAkFVX3lxTFAyTG1jZ05zRmc1RHJXb2ItNkpUNnBSLXNwU09RblNobVZ0U1JFZG1jcFVUeUUxSzlVTFVVTWtPSXg3MnZUYnNjWWZGYXRIdDk5cnRlYWlLbExnSnJBaThXLXFRSDdaWC1uN3NHSVdXdE04S1FhcVBtNXBBejRlY2dpUndHemdQdDZmZGtiQ1hzYllveW1zR1pGbTVxQ3dmSWthTzNOLWJzRXZSMFZnNUtFNzVBZXVBbDZkbHBYeldxa3pXSkJtd2VtVFVsU3g4TU5nckt3Zk5HckdHSnZXa1M3c0wyUkQzU3V2bUhEbHdDdzRfSzd2elhFMkFXMF8yXzRUTFUtWGVRcHF2VHRNRlZ5a1NIZTZycDVXaW8?oc=5",
+   "data": "2026-12-03T08:00:03.000Z",
+   "cat": "Risco grave",
+   "empresa": "Banco do Brasil",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1k5ncco",
    "titulo": "Receita e lucro por ação da Salesforce no 3º trimestre superam estimativas, mas ações caem após o fechamento com projeções para o 4º trimestre alimentando preocupações com a demanda",
@@ -1838,18 +1850,6 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "m359rp",
-   "titulo": "Petrobras lança nova carteira de comercialização de gás",
-   "fonte": "Editora Brasil Energia",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRDNnTWIxU2w0eFYybm9BdkVua3dnWjEwVDNaMWFZSldEOG9mYVNEdVkzQy1sbEZyY0EzMndCWEJaRUpURW9DcU9TaGdpdDdBLVRQa3p6TWpCRmthWTJjeWh2b1NSNEVXRzY4R2JoMW15ZUtSa2F3M0MxcTlQSm1pakM1ek5EQmhxN3E2OXppbFY4ZmpBR2lWX2ljLVotSmVyOW93?oc=5",
-   "data": "2026-12-01T18:13:40.000Z",
-   "cat": "Lançamento",
-   "empresa": "Petrobras",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
