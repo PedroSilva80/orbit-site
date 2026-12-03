@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T03:30:28.578Z",
+ "atualizado": "2026-12-03T04:30:26.417Z",
  "agendaCal": "2026-12-02T23:30:27.039Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -48,6 +48,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "hs61dj",
+   "titulo": "CEO da Twitch, Dan Clancy, renuncia após quatro anos no comando",
+   "fonte": "gamepad.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5qZDV6SlpkVWpnb1BaWG1jWC1ZaWdnMnhJLW0zNGREemRablpEaTQ4SEprQkQwaFdIQ0VUb2htMEM4NDk2aGc?oc=5",
+   "data": "2026-12-03T04:10:23.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "im8usn",
+   "titulo": "Bolsas asiáticas sobem com Coreia e Taiwan em alta; investigação à Nvidia pesa sobre IA",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTXo0MjVNSVlnXy1DX2wyampIQzQ1WUl2MFhPc1hxb2lEejc0UWtmSTBPOTJGZzZsQWNvTktJTGRWb3VGQVlhU3haZmlWRDh4NmZIZ2RmRzFFdmFNT0Z6bURpdXZkcDRhMHRWQkRSeEc2d1hnZGJtTklXQXBrQVlaS0lTeXllNmhNa1pIT2ZFX1BWZTRRWTZlR25nbzk1THpHMF9YSkt5NE5xbUk2c2U5WHNSdUEzRUY0ZWk5ZXVEdU5JNEl1TW9aVlBRd0trNDdkeng2STBpN2RJdw?oc=5",
+   "data": "2026-12-03T04:02:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "hfbepr",
    "titulo": "Google lança Gemini 4 Live com respostas em 0,39 segundo e tradução quase 2x mais rápida",
@@ -1825,30 +1849,6 @@
    "data": "2026-12-01T17:41:00.000Z",
    "cat": "Mercado",
    "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "pgauio",
-   "titulo": "Transocean conclui aquisição da Valaris e cria frota de perfuração offshore de 68 unidades",
-   "fonte": "IndexBox",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNUNSZDBMcFlmb0NiNC1yVlFrX0ZCbWI4Y0FYbzV2bUdmVEdKNU5zdFg5TWc2eVJTZTc0ODNSMzdOcDZ0Q2RXTk9USjVRUl8wc1BFUXlNRndzZ1ZIZ2V0ZDhXcWNYaW8ya2lXWFZjOG5DNUdWNWpnaWpvSXVoWFAySklLTkwtNXhBYzZOdzFBdjhBNGxzMjRXTUVwTWNfTDNIM3M2STU3WVh1RWd5dFlIOUs5M0RGSW9G?oc=5",
-   "data": "2026-12-01T17:40:50.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13ciyp2",
-   "titulo": "GTA VI pode reduzir consideravelmente a autonomia do DualSense –...",
-   "fonte": "Combo Infinito",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYVFVRWZ4XzdlSk84UVBTWUxIV1d1eHlMdFdCenJpRDNldEttMGFBaS1leXpEUk12UHUwekpmUXNtVUd6VWJiNHdRZlltWExveVIxRTFkYnJDQUlTS2hvNWdudnBZVExJS1BUaDNmTHFwVm1oNm9pQ241YUI3TURLX1FiZGxNMHM?oc=5",
-   "data": "2026-12-01T17:38:47.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
