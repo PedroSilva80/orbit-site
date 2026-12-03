@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T17:30:33.503Z",
+ "atualizado": "2026-12-03T18:00:34.314Z",
  "agendaCal": "2026-12-03T17:30:33.503Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -65,6 +65,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "wugfwl",
+   "titulo": "O que o GTA 6 tem a ver com Victor Hugo e Marcel Proust?",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZkVoQkNFZmJ2dWJvN0lSM3FkdTFVQjJQamhadkNVZ1N5dTUybmlSX0xvT3FYMzkyNjQwSnFzbjhWZUdOdFJkYUN2RloybXZIWGRHa3VtZDlrOS1RX1h4ZW1mbVBnMHpBTHdBNGx2M0pVTFRnQjdBc21PNWZEZi1nS1hKTU1nNFdEZzFHNnlBRE05anhxZ2c2cTEtU0xpbFpxVnJyRThlZmpHc0JZZzNfYnc4czdIR1NGS1RPbDlyaEVqeXp3TTJWVEY2WEXSAdIBQVVfeXFMUGZpV1ZpYU5OekYtaWlQdUZxNmJCaFZKNjAxS3I5ZVRMOUFxTF9Kall6dHFPazVhSDV3d25TdTBETUN2azRGY2h3MzN2VmFfMS1qVW5LbDVweC16NWQ0Z0lQdkNYWk1ja01QYlQtbUN3eHVUTlF1LUkwU1VrSWpzY05BcTJWLTQ4RVJYd0ZGQVVwYkF5REkweUZsODYwLUFTdW1lM1RUZnY0MEdRMXdqUGNKSTd4RU8wVWEwX0RHZzZMRXBuR0JmMTBKWms0bXJWeDBR?oc=5",
+   "data": "2026-12-03T17:52:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "13le2n3",
+   "titulo": "A Victoria's Secret reduz meta de lucro operacional anual em meio ao aumento dos custos; ações despencam",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15TVBYX25TMFBxS1FSOUtuRW5fU2owa3N1dzczTzJWRVYwSDZmbXdyQlZTVlBFU3c4d0NWVmktNWFPeTVkQ1A1WFRvcThjTy1MQ0dneTlyTDZFSjNFTEx2TEJyZ2VxQWVMNTZSQXl3eTBaSVF4UTJv?oc=5",
+   "data": "2026-12-03T17:38:10.000Z",
+   "cat": "Resultado",
+   "empresa": "Meta",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "19fi50n",
+   "titulo": "GTA 6 tem mais de 33 mil NPCs únicos e mil edifícios acessíveis, revela produtor",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ2I4NG5Jbm91eGtPcXRQTlMxZXE0ZVZqLUlvWno1QzFnMGkwcHcyTU1oVnZLdlJITUJzdUZDYmVCYU5qMkprcW8tdUxfT3FsOU9Ra3JxUWxxcHRIQXR3cjJtXzB4RzBEeF93a2p2Tkx4NThhc3lCaUNneVp4R3BFaFFzZzF2Zl9Lc0ZKaGhRUDJDT0VtZDMyVmNWMjZYOWNsOEppUzg4LWhkRUdIY0UxYzFjYXpKMWlaTk9mSll5NnFwbHJrdjFQR0JSWlNSUdIB0wFBVV95cUxQam05MEs2WjF5aU8wU1ViYnl1YlRIYUgwbXZNVHZXaHpfUFVJQzhqckdPdHdjVnZ5aXNoUTZhNXFvcjJxS1hSeG5WbXlmVUhZVUw4dE1mcFd2SE1rcjAwLWotMTFjU3duU3JNOUJ0bjd3U3VOSktKQWMyZ0NFZUlLUnNfRFVrNHNhQVVBSnNodG1jYlVYTnZLUUk3a0VpempJc2RiaFhHUWE2SDlKdlZlSzFsNDNvakJCdHhmcks2U0dnejIyOThIWm0ySGRKYmpVOTJj?oc=5",
+   "data": "2026-12-03T17:30:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1hkw4r7",
+   "titulo": "Trump defende CEO da Nvidia e pede fim de investigação caso nada relevante seja encontrado",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQT3dEdWhaQ1UxcU9BQXFFOWt6blAwUHk0STg5N0RjTk14ZGwyQ2M5SkhaM1R1dVQ4NS1TWWFmN2hMYVJ5SUQ5NTBYcUhUbUtXeWJsclowNUt0YnVNSkdBMi1QV2UxNTdZS2dNeXVWS255Tkd5VjVyYlhpV1Bwdlp1aXdJdXNaN2ZMNktxNTVQMDUwek1jNzFWVzduMXpGZExMM05rWDNtTDBsZ0dPSFhIWkZ5NTd1SG1KNS1XQTRzeXFDcHQxdHFBZ0V3NEJCQ29YMlhaWFBJWVRiem9oc0owNWY4Wk55allNWWp1Zjh2RF8?oc=5",
+   "data": "2026-12-03T17:21:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1kdejgd",
    "titulo": "Rockstar intensifica ação contra versões de GTA 6 para PC: Take-Two força a remoção de 7.900 repositórios do GitHub",
@@ -1823,54 +1871,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796232627415
-  },
-  {
-   "id": "a59f9a",
-   "titulo": "ASUS lança primeiros PCs com NVIDIA RTX Spark no Brasil",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nRlpfVmIzbnFEelBYU3JTLTVpbzRoWFFva2pzeEU2RWpSX2tHeWhBNXFqbGQySVNnRVljMGdBa0tUR1FjMFMtaTQ1YjEteFpyd0d0bGpfRlM5dm1ENEJqNkdPaVZxd2JRdFhvcjNnUQ?oc=5",
-   "data": "2026-12-02T15:20:39.000Z",
-   "cat": "Lançamento",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1u8k7mo",
-   "titulo": "Vídeo: Homem paga quase R$ 600 em controle de GTA VI e recebe 'kit higiene' da Amazon - Acre Agora",
-   "fonte": "Acre Agora",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZHh5Ty05eVBHbEZVY0tRRWc0S2NrREYtQUM2di1kNC15T0I5Qk50VVBqLTAzNmV3d1dwaXE4S0t0ampaMDNjYkRIOXBZNTkxUDBaOUJrYlJCLUlRU2tyWGtvdmRjRWZreF9MUVFUMzZBR1AtQmxrYUk3NC1xbF9uZ3RrT0ZVZWVFdHlqSmRlcWxydlNGd2NzNFJBSmRmcnNsVGxWalByZ1dyQkV1QzJ4N3NmNEc3d9IBvgFBVV95cUxPTDJsdkkyTmQ3SDhwdUFZNVhzaEZCWHZ1OVh0TzlVSVZFbGxUYXN6WGIxZzFCSlJOY05wcUkweXVHZjAtRjlONF9LeGx3cHZwNXlnZW1MUkhoeE9hT1FoMWZVQlRud1gzQ0tpYzNPNXN4ZEJMTi0xUUNwU0ljMC1wZ210c2ZUdmdqUm9UUXJ0YlhuMEdHUGVqRmtQb0JuMFNIUGl0Q0RSUzF5Nnp6Mjl4dnJQRlZseHB2d0JTX3BR?oc=5",
-   "data": "2026-12-02T15:17:27.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "tdkd7r",
-   "titulo": "GTA 6 PC: Take-Two manda apagar cerca de 7,900 repositórios de ports não oficiais no GitHub",
-   "fonte": "IGN Portugal",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONEFQNVA3YjZCcTIwcGYwWklfTEVBdms4Y1hHUTZUQUIyVm1EaktoRVRvSFc3LW51bW40UHpwWVJwNFpza3JUb2prMEdET2dJNXA5bXJRNmZvYWI4emVjSVBxSV85cmdKV0N6LWdqVE1zeHMzbV9takZRRTBPSWtTZjQ4R2cyWm9HeDNKZzBUSjNvbDlpY0ZHLVBkWGQ3d2NBRVNIUFVEazkyeHpZdTBvQ2NuWlY4QnYxcVV5ZmVoU1czV0lYN0MzN1kxYmttSExI?oc=5",
-   "data": "2026-12-02T15:14:01.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1y7zrih",
-   "titulo": "Amazon Music lança \"Entrega do Ano 2026\", a retrospectiva de músicas, podcasts e audiolivros do ano",
-   "fonte": "Jbarretos-eventos",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNlhOZzJmWDBFMmx4UXlxbThpS3NNdTZheFRNcWJ1NlFrZjdWbFhReVpBZTAtMXpQYnNVMDFLV28wSmZzMFVma2RfQzBNS25sSDVTUTVRWkJTUURNOXQwYndaVHJicjc5NmVpZ3BBLXZVSG1XVExVZlMwZE82OVZtRnVmLVRJUS0zZWE0dzRJYkRaUVZOcmREdktnUEdka1otWGE0T1h1RmJhWE5tdVRjdmpZNDBLbUo4Z3Y3eHptcl9hQ0pEQWZaNHdiUmVMdFU?oc=5",
-   "data": "2026-12-02T15:13:08.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
