@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T07:30:26.600Z",
+ "atualizado": "2026-12-03T08:00:35.720Z",
  "agendaCal": "2026-12-03T05:30:27.531Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -94,6 +94,18 @@
    "empresa": "Amazon",
    "score": 6,
    "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "1cj7mxu",
+   "titulo": "Grande grupo de pirataria lança versão de GTA 6 para PC com tamanho reduzido, em nova ameaça à Rockstar",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd0NpYk16eGs0ZDNrelI1TEtuX1U3cEdualFWRnJ2emw1VE5ac2hhd0dtQzhSWVQ4cXZ3QmEzdzlkNDFPdHRCQ3pVV0dSTHFweXgzUDhUamVRdXpfMFV5RGFwZUJSczZpZWxnUXhFcmVzbUp2NEx1ZHRONzZoOVhHRVdJYmFhSURCeFpFR09veXBMd2tLNTRqbGFFS1Y3a0QxSFVsT2N1V0xaXzYtTmpodUEtNEgzZFMyc2xLS0Z1S0pNUnVaMFpVODBGalNCaW03eXpEaEVDNXhNc0duT000U0l3?oc=5",
+   "data": "2026-12-03T05:23:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
    "avisado": false
   },
   {
@@ -1838,18 +1850,6 @@
    "cat": "Lançamento",
    "empresa": "Petrobras",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1x6jf69",
-   "titulo": "Itaú nega invasão em sistemas após investigação da PF contra hackers",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX1F5VkdhUHN2cm1rTjVxWGdLQ19acVU5aVV1N08xclloMl94cy1OdGROdjQ1OV9pRk5XTlVLSHNibWZ5WUdIRUdSLXc3eWloOEM1alRGSVFYMDhuRjhxNzg0dFJCZTJ0c2FpcHFZS2h0QTRYc2tBM1NmdXdRYnhEaTgyS0gwWk9sYkVCRThrMA?oc=5",
-   "data": "2026-12-01T18:09:43.000Z",
-   "cat": "Risco grave",
-   "empresa": "Itaú",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
