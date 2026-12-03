@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T07:00:33.516Z",
+ "atualizado": "2026-12-03T07:30:26.600Z",
  "agendaCal": "2026-12-03T05:30:27.531Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -48,6 +48,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1k5ncco",
+   "titulo": "Receita e lucro por ação da Salesforce no 3º trimestre superam estimativas, mas ações caem após o fechamento com projeções para o 4º trimestre alimentando preocupações com a demanda",
+   "fonte": "www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVjgtX3RxaGg2c2hsUkVOQllTZXJ4aTNlQTBDd3AzMy1RcHotTnRhczN0YXBhNENDT0dNTTYzYjNYWmt6UUlVdmEzREkxTm51dUpYd2dSLVdSWEh2VjhiUV9hMExOelU0UW5kd3Z4Ui1BVS0zNE05bGp1WmR6RzBxWks4TUxvcGs?oc=5",
+   "data": "2026-12-03T07:00:58.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1t8kwo",
    "titulo": "QI Tech anuncia aquisição da Finaxis CTVM e projeta carteira superior a R$ 219 bilhões em administração fiduciária",
@@ -1838,18 +1850,6 @@
    "cat": "Risco grave",
    "empresa": "Itaú",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1m4bis3",
-   "titulo": "A Amazon lança o modelo Ergo de pesos abertos para programação com agentes",
-   "fonte": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQenc2Z1N4WmdPSHpWUG0tRFVYVDA2c2tEQmh6c21oVHR2dlF4UG9BZ0JoWHgzZGxnaXVvVEg4RG4wdE8zV014MWZOczY1TGE1VS05Y3owY2NZcVE4VHA4SWZBMzlfS0lENVZxeUNaMklXdmFGU3ZHMHlLbVp5SFpMZHA5WVkyYTRrNEE?oc=5",
-   "data": "2026-12-01T18:07:04.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
