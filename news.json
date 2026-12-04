@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T21:30:30.978Z",
+ "atualizado": "2026-12-04T22:00:36.873Z",
  "agendaCal": "2026-12-04T18:00:36.352Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -50,6 +50,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1tdra6y",
+   "titulo": "Ibovespa engata 4ª queda seguida e fecha aos 170.284 pontos; POMO4 e BRAV3 despencam",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSXNpcWljOG9KX3h2Z3plWV9OR3h3LWdsU1phZS14dFc4X2xSajctRE5DWklScWZ4cHluN0l0aE53Q01xREtuWV9LcDdna2lKUGRqSG5ZQ3dfRWphVVRidnlxbXJSQ1hCbkY2NE5vMVdzVmkxZndTMVRmWUZzekM5OEVEMFk0d1pNdTBndU1rdXQ?oc=5",
+   "data": "2026-12-04T21:46:38.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1u152yl",
+   "titulo": "Nvidia derruba Wall Street com notícia de relatório adiado",
+   "fonte": "tmc.com.br",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM0JoSFlZWGc4eTJIaFFLNVF6MENEQzVvYWxZckJOMi1XSm94MHdmTXpNYzVOS3BNNWt5QWJhaUFSNnJFMXNOczAyc3JRSWlTaTA2UFEzYkNPMkN1MHgzb3F1ekJWaDNZVTJZQ3Y2aWhrRUtMeXhnOXdqOGIzMU54Q2tIX1Z0UE0?oc=5",
+   "data": "2026-12-04T21:41:41.000Z",
+   "cat": "Lançamento",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "pep4a2",
    "titulo": "Nasdaq despenca com liquidação de posições em Nvidia e outras ‘techs’",
@@ -1829,30 +1853,6 @@
    "cat": "Mercado",
    "empresa": "Itaú",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "14atsd3",
-   "titulo": "Microsoft lança formação gratuita em IA para professores: ‘O Brasil vive uma crise de aprendizagem’",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdTA5UmxSSURPUWJFVmg2aHhrRVlLbmxfQUJzLVRrMkdqU2JMT2ZvNlRkNm1GdnJaQnFaLUIxdVVEeW1lcHEtWlFEd1Njd3h6a0lab2pfVDFhT1A0ZFNockx1NlpoNmx4dEtHMzZ4R29ZMzhQSFg2SlBtXzQ3eGRkX0MyNlZYUTZaUmk3SE9PcnNmcmFXeFM3ZGF4TGpTMmVrR3dMdHZQdEVhQjFzNkFPNkFJNi0tV2FWNWd5MWJ4Z1BpcEpsSUVxd2l0N2VUTlBQNkwwUW5B?oc=5",
-   "data": "2026-12-03T19:55:13.000Z",
-   "cat": "Lançamento",
-   "empresa": "Microsoft",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1dbppk6",
-   "titulo": "Meta Lança no Brasil o Muse, Agente de IA Que Executa Tarefas Pelo Usuário",
-   "fonte": "Forbes Brasil",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdUo0eVhiUDlFOHpzakFtb2pscllkNDk5SnhkOW9ubmJ3WjVtZGtlX004djVsdEFDN1JKa1VaYTBuZHZSTHJUeVc3WXo4dnRXOTlBcXNCbzdPNVBKeDJVX2lIV0lmVTVkMFhYUkFwZnpISGREMVBMczEzTkdRcUVaVTI4ZGpGYWxJaUJZRnhjandlU1RwUXZkSmdDdWczYjl4cThWSGFja2N2ZS1WcU9hV1JieE94T2s?oc=5",
-   "data": "2026-12-03T19:37:37.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
