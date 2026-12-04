@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T03:00:31.042Z",
+ "atualizado": "2026-12-04T03:30:28.226Z",
  "agendaCal": "2026-12-04T00:00:31.491Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -42,6 +42,18 @@
  ],
  "itens": [
   {
+   "id": "66ykz0",
+   "titulo": "Cheiro de esgoto, lama e atletas com febre: os pontos ainda sob investigação após corrida em Atibaia",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPUzdxb3VTX0JvNWV1SkhDenlVWXRfMFJLYk14ZTNmaF9LZ2ktTGV4U195ZFBIbHFSN3BKNk9RNUZveHJPcHhIZURJSnRZSnBPSmVET2poQkpzQXZ2aDFlb3QwTUZJeEVQdFFtczFjbVRoaTJoek9PbEJHWnlGSmxEVkZTNktVQzFRc3F4dDJLMC1YenhSREpZSVBZcGtqSXVFczlSZVp2djRYeUhGU3pUTlhncnA1UHRVR3NQT21lQllISDE2blNMYlllMk93RlN0VGZZSmljUGQwRFg3akJWMlg2dnJueXhnQXprQ0lpRkVrSWFrQnc4VDFMbV9yT0XSAY4CQVVfeXFMUGVMSkNPd21SUDRRRkpWUDJQVXhhaFRmRkxvUmtMbWVZaEJaS3FTaE9ONUh1M0JmaFZyeHBubnZzZFJIbFM5S3BQMWY0QlNYVVBpMDdBLWxoTExvaUFGc1I3aGVaUDJmLVpQX2dmb0hodi11WVliT3oxUk9kVEN1bEg5cUF1STFBUEItTHBGbVQ0U1JJTHR6RmRkdWRRSHRrM0JSc0U5LUk1UGE4eHREbzM1YVpLTXFVODdPdnlLakF4bThFX05Xb0RPU1ZHcjNESEVvbzJxeFRzTjljcFNxcUwzY0R5V2NoQ3dxdjFKVmxYazBkZjNuOVk0T1VCSDlRdzlyWHRoMUVpR3Qwc3hn?oc=5",
+   "data": "2026-12-04T03:00:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1mu9nwz",
    "titulo": "Ricardo Vale lança “Patrulha das Feiras” para fiscalizar demandas e fortalecer o comércio popular no Distrito Federal",
    "fonte": "egnews.com.br",
@@ -62,6 +74,18 @@
    "cat": "IPO",
    "empresa": "Anthropic",
    "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "bjwvgy",
+   "titulo": "Ações da empresa criadora do GTA VI disparam 6% no dia do lançamento",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbFpZNTBVN2JzUjNYX1VQaE5XUl9vNUhKbV9vajh2ejhIUUJFamxJaGlicC04cGdZbkRhSjY0eDlYSUlkVUNTSlZXNmtOTjVLbndhem1fRERJWmFRVHZUal9kTHBac0dxcW1HaGhjaGVEQUEtMTNOMTE5TGpvVE5NVWw1SjBpaTBqSFQwOWVyZnVhdlEtR1l2WWdUdHIyV3FOUlJYeEdXY25RcENUaFNONW03OWVUMklzeThfZWxnOE_SAc8BQVVfeXFMTjVwbGVLNzF2THd1c1ZoSm5sVWcwRXdabV9JTTZhdzBwLTdCM2EtaXpDN3luYVZMNjRUTnNOdzVSVjJINTdMYkNhNnBUbXlvQVVnX2RGeWxBWlNBR2hOc05xc1N0ckx4SFU5Q095U01kZURqbzczN1lKbW9iWEJrd0Q1blUyaHNmRFJIRnBaOEtEbTA0azF6MDlUTmNNOTVVU3JrOWZabzBqWHVvbXNBb1k4dGgtRjQ4eWdEemw4eC0zVkhMVW1DVUVqTWg4ekpV?oc=5",
+   "data": "2026-12-04T01:12:19.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -1818,30 +1842,6 @@
    "data": "2026-12-03T06:24:00.000Z",
    "cat": "Mercado",
    "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1kgmnw0",
-   "titulo": "Amazon Leo Gen 3: roteiro futuro sem data de lançamento",
-   "fonte": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU2taSTVVNGdSXzRVU3ZGbUJ5WVBMNnk5QXdaNjB6SUVjWGtOQWhsVlhsZndmYlBsU2pfTE9QVmxxcnJHa3lwYU4yX1pKa215V2hhZWszMGxjWm5ZYmpoLTZPajlNMTI1dFdNWUV0b2phSlRybTJkbzI1S1Y3NTc4Wm1GV2FEVnpMQjFR?oc=5",
-   "data": "2026-12-03T06:21:18.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 6,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1cj7mxu",
-   "titulo": "Grande grupo de pirataria lança versão de GTA 6 para PC com tamanho reduzido, em nova ameaça à Rockstar",
-   "fonte": "Notebookcheck.info",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd0NpYk16eGs0ZDNrelI1TEtuX1U3cEdualFWRnJ2emw1VE5ac2hhd0dtQzhSWVQ4cXZ3QmEzdzlkNDFPdHRCQ3pVV0dSTHFweXgzUDhUamVRdXpfMFV5RGFwZUJSczZpZWxnUXhFcmVzbUp2NEx1ZHRONzZoOVhHRVdJYmFhSURCeFpFR09veXBMd2tLNTRqbGFFS1Y3a0QxSFVsT2N1V0xaXzYtTmpodUEtNEgzZFMyc2xLS0Z1S0pNUnVaMFpVODBGalNCaW03eXpEaEVDNXhNc0duT000U0l3?oc=5",
-   "data": "2026-12-03T05:23:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
    "score": 6,
    "marco": false,
    "avisado": false
