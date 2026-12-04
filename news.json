@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T19:00:35.719Z",
+ "atualizado": "2026-12-04T19:30:29.230Z",
  "agendaCal": "2026-12-04T18:00:36.352Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -50,6 +50,66 @@
   }
  ],
  "itens": [
+  {
+   "id": "1am1icg",
+   "titulo": "Wall Street despenca enquanto a Nvidia alimenta novos temores em relação à IA",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vZmI3QjdvYXNnTF9FcTlhV2wxYUJHc1NsZ3FORDFvakN3ZjQ5SVAwOG9oT1RGWkhiNVBFcFczRHp0Nzlxa2ZPVE1mbTNFT29sc3p4UHRzOElfQmtNUm9XZ2w0TzRMQU9tYXZkOGNPTHpwckVob3Y0?oc=5",
+   "data": "2026-12-04T19:07:22.000Z",
+   "cat": "Movimento",
+   "empresa": "Nvidia",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "136uosm",
+   "titulo": "Nvidia tem Jensen Huang de volta ao comando e um mercado de US$ 50 bilhões em jogo na China",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYUpSX3VtS3BJenVUUzVWY0s4N1lNblZDeGZKdXZKVmUyX0dKQk1aWWNsNTg4RTQ3UHdGT0h6djl1NE5MaV9mODZWQVNSeGlrdXpPOVRseWhOTEVsZ3ZyYmtEdW42bVZWTXlUVWRTSmpqUHJqSnpHMERUaVQzZ0NxYS05c1dJS2NvbTB2dzAwS3VSTzVoS1pWZEZmdEpuSkZFNEVxM2Q3VEJyYUE2M1ppVVhMSlRKZU92Y2Zxb2UydE1tRFltM0c0NnJUOGFmNHI0TlRoaHhwbjZ6VW5EU3FHYUZucXVpdE5EM0xqaDF3?oc=5",
+   "data": "2026-12-04T19:05:51.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 10,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "fbaq8l",
+   "titulo": "Polícia investiga suspeita de que ex-funcionário tenha deixado falso explosivo no Parque Tecnológico de São José dos Campos",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxORkNKYzVIaEtWMFo2azhRMDl0OVpObTJYNWFjQVJkeWtWTHF2dTQ5TjRyMVF5bFBGWHp2Vzlqb1BlX1Voa3YxQ05nV3I2ZHNRbzVtMG1xbEFKUTRQbFRQQXZnTXVxeFFQZXEzZzd4OTNfWHBFZjJlaElpMG5KeTAyU1d3YWZGYXhsQ3Z2dEw2NHJfQzAxUFlnT1Z1S3Itei1ORGZrMXdfQVJsVjRUQnlvUFhLVkI4b1lWTkRscmhWdWgxVVQyRFpfdE54NHcxeWFRajdzdklLcGlYNGI3S0V5VE1MX1U2MmFhdTZKdHE3SlUyYVRzcmEyd3l6bDdGYVcxU1ZqU3F0eEZESlE3MXhCVjR2QVk5LUJralozVFk2dDfSAa8CQVVfeXFMTlJKRzBONjVCV0ZnWlAtOTRJdTdsYVdGckR1aVo2eGhfc2lYUzVVbFV2Zm9CalFZOEttclItOF9BWFdnQmJkYU9fWEQ2SG1QaEUtZWhJb0l1WHVTTlZnOTlxaXN5Q0t4WFpUTVRrT1lGeTNlVnJCRVZZWkpxQjl4SmZZVnlGWG91T2JXTWhEZFIxWjBDZndNQ3c3UzdYanFRLUx0MExORUx6ZFBUX3hGV2FqbHpmdjdyQXJsT2JXTnFXM2Jxa3pJb09la0ozOVQxNU5rNHZfOFhMeVVnbDJGcFFNOEJKTFNub3dnYWNqM1FjUnhYOGhnQUVZbXBYc2VLUE1CWGVZdEgtcG9nd3oxYzB0S1BtV0pQN1VBWURMaWFPWll5Y2tmU2VjendEVGVj?oc=5",
+   "data": "2026-12-04T19:05:34.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "5ybpph",
+   "titulo": "Tesla e SpaceX avaliam fusão de empresas de Musk",
+   "fonte": "Jornal de Brasília",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeXlrTm9xeVFFS1MzTTBncTJHX2ZPYjU0Y1pjcHJEZ2tTM3hoYzI5SnA1a2EtRE40ZWZkR3ZmajN0eTB5SGduVHREU1lNcURQbmxUeU44WFNQNHRWRlJRWmN2TFlTQ3k1a1VSRUVFWkJmQmIxandBTEJRNldYR3RFVWVkbGtXZXB1VU1RUkMybEgycjh0OEpRYmhBaHp0dDdCc3hzZG9Ra2wxSW1qaVc3WjZR?oc=5",
+   "data": "2026-12-04T19:01:04.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "15gyfe",
+   "titulo": "Visitamos Vice City: confira as principais inspirações para GTA 6 na cidade de Miami",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HRDcwYjZFQ3BNN3AxRU13YzJic0ZOWm9sX3RhaDgtRk5oMVlpaVNMbE5vVk9NdXFtaGhHWUJXQkJyVFdVMEprUDFGTlpvZldXNmZzcS1KamE4MkRXNEVzeEl6aTU0LUFqWkJMSHF6TWpvYkgt0gF6QVVfeXFMUEZpYlJvRjk0S2MwV3B3elZod1N4SXJKSXVkRkhDWE43SlRIT3VaU0QyZDI3M2JIRExFMXRhbW9WXzQ0WW5ZTDBzalVXTHgxY2JnakJnREdvRG1UWmVEdk9jdWI3NVRmSm9qd25qb00ySV9scHJ4VVpvM3c?oc=5",
+   "data": "2026-12-04T19:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "19vv9w7",
    "titulo": "Google lança IA que cria jogos 2D e 3D sem precisar programar",
@@ -131,6 +191,18 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "11snfe5",
+   "titulo": "Skydance prepara demissões em massa para pagar compra da Warner",
+   "fonte": "A TARDE",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNekpWeThxVDBFb1JkTE5oVlBlX2lzUm5yYXg1b3E0eDNTb3JDemZXUEZ0enhEYkgwR2pZVndieHRYalkzWDNpbEQ3NG5qMDdRbUdkandSRFJiakVwakgtaHhwRmZyWUtCMFlfZ0NMV3dMb2NIUHdmT0dneGpJVllhel9xM0lEVUhrNGhZR0cxakoxV3AwZnVpd1pIaDRKOHN2VlV1YTJlUdIBrwFBVV95cUxNYlhVWWdONE9Yc0F1MlF1c1ZkZjZ5Z1RJdFpmLVZpcG9yZFNHYTF0U3BnU2thaF92OVNESllRcnJ2S2hrXzQ2bWR4UTBfY29EelMzRVB3a0t1aVN6Tnd1RE81Mms5UVotcFcyNzhKSUJ4YXRpYko4TTFxQTNYSUwyWHBRNXE5dkNlTWQzcHFnVk5rMnBMRkw2cGk0cUhpYlNveUtPUGdudV9mcXZRWk5N?oc=5",
+   "data": "2026-12-04T17:23:41.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -302,6 +374,18 @@
    "marco": true,
    "avisado": true,
    "avisadoEm": 1796405450475
+  },
+  {
+   "id": "rt7hid",
+   "titulo": "Nvidia despenca e puxa Nasdaq após notícia sobre atraso de balanço",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaDV0NHA4UTZoNU9CT0hNbkdQRE9xMjdZOU9JRDJ4ekhrR3FTSU8yQk5Nb0VSRERub3NDX3F6Y2N3RE9zN25VcjUzNWgyeWViNEJpdTJtWkdGbUFfOXI1VWxBaG9nNE5Id3BoWW1BTVJlaHQ0OVVmeE5tbmE0aXZXYmdudi0wcnlQWEN4dzJpVjVTTEVqdWN3NW8ybVhubkJlQ2p5M3JmWWEwaE13SHZteXBpaGdBeDNE0gG-AUFVX3lxTE50WFN0emd0YnRia1V1cFdUZWh1d25oamxzeWlYSld2SEpQSEVjNUdkRHhpZGdhRXV2ZFc4allNNGVPYzZ6U19uRlMxYk1kODRFYmpEWVBTSk5RR2ZaS3lkU0d3emtZeVB3Mmt1SUtPcWV4RFVncEN6bTYtX2hzQ1FsMjNlakJqbjRVeG5xV21fTDlUWHRFZ0Jrc1NmOEhxa3NDNUhKQmdfdERRVUFkY0EtWFlndGE1dFVHWGZSdEE?oc=5",
+   "data": "2026-12-04T15:53:07.000Z",
+   "cat": "Resultado",
+   "empresa": "Nvidia",
+   "score": 9,
+   "marco": false,
+   "avisado": false
   },
   {
    "id": "ems05q",
@@ -1232,6 +1316,18 @@
    "avisado": false
   },
   {
+   "id": "1am4t09",
+   "titulo": "AMD lança Ryzen 5 7525U e leva APU do Steam Deck para notebooks",
+   "fonte": "Pichau Arena",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5odWFNWUVsSWVrWHE2V1l5bDVORnhsOXNiOHB4bkhDTm10alRFaXZnSVdVU2c3UVRpU0FyWDBqQ1VpcDRHSmsxLW9hOG1PSUotSlI3WVBwV3VxQ2NJR2l2M1cwX2xQZkxGcjhkYm9GeENSdw?oc=5",
+   "data": "2026-12-03T23:03:04.000Z",
+   "cat": "Lançamento",
+   "empresa": "AMD",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "19q37hv",
    "titulo": "Fusão Tesla-SpaceX: o voto que decide US$ 3,5 tri",
    "fonte": "ativovirtual.com.br",
@@ -1757,102 +1853,6 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "vxswj6",
-   "titulo": "Lucro do Banco do Brasil (BBAS3) despenca -40% no 4T25",
-   "fonte": "Nord Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObEJDbmMyMmFkb1ktTjJhdjJDeG1ReVAtYlJDSWsxZlI2blJRdVlieWstdzZaM3NEMTVoM3V1aEplajQySFpwanU0UVRDRVFTN3VVRVh2WFdLSmlrSFFKSXBiS3VPakZWa3NjRVNPNE9ISUc1TlpacHBZLVRsWmw3endtSjdUbU3SAYwBQVVfeXFMTlV0aHJhdjczQ2xpcWNfUTVKRFN1cVNsSVdJa1NPRklUQWFOQ3IwRHlwRnFPQ2FfdkpxT0czbE45N3hHUjZiWVR5dmtmbWdXZ0RJcTFSSGh6OUtja0NUQWF5QlMtWU5haFVUREZIY3FUZ0pXMnhkWmlxYlVTSGxmdDQ5c3BQVlFDV2FOYjE?oc=5",
-   "data": "2026-12-03T17:53:24.000Z",
-   "cat": "Resultado",
-   "empresa": "Banco do Brasil",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "wugfwl",
-   "titulo": "O que o GTA 6 tem a ver com Victor Hugo e Marcel Proust?",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZkVoQkNFZmJ2dWJvN0lSM3FkdTFVQjJQamhadkNVZ1N5dTUybmlSX0xvT3FYMzkyNjQwSnFzbjhWZUdOdFJkYUN2RloybXZIWGRHa3VtZDlrOS1RX1h4ZW1mbVBnMHpBTHdBNGx2M0pVTFRnQjdBc21PNWZEZi1nS1hKTU1nNFdEZzFHNnlBRE05anhxZ2c2cTEtU0xpbFpxVnJyRThlZmpHc0JZZzNfYnc4czdIR1NGS1RPbDlyaEVqeXp3TTJWVEY2WEXSAdIBQVVfeXFMUGZpV1ZpYU5OekYtaWlQdUZxNmJCaFZKNjAxS3I5ZVRMOUFxTF9Kall6dHFPazVhSDV3d25TdTBETUN2azRGY2h3MzN2VmFfMS1qVW5LbDVweC16NWQ0Z0lQdkNYWk1ja01QYlQtbUN3eHVUTlF1LUkwU1VrSWpzY05BcTJWLTQ4RVJYd0ZGQVVwYkF5REkweUZsODYwLUFTdW1lM1RUZnY0MEdRMXdqUGNKSTd4RU8wVWEwX0RHZzZMRXBuR0JmMTBKWms0bXJWeDBR?oc=5",
-   "data": "2026-12-03T17:52:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13le2n3",
-   "titulo": "A Victoria's Secret reduz meta de lucro operacional anual em meio ao aumento dos custos; ações despencam",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15TVBYX25TMFBxS1FSOUtuRW5fU2owa3N1dzczTzJWRVYwSDZmbXdyQlZTVlBFU3c4d0NWVmktNWFPeTVkQ1A1WFRvcThjTy1MQ0dneTlyTDZFSjNFTEx2TEJyZ2VxQWVMNTZSQXl3eTBaSVF4UTJv?oc=5",
-   "data": "2026-12-03T17:38:10.000Z",
-   "cat": "Resultado",
-   "empresa": "Meta",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "19fi50n",
-   "titulo": "GTA 6 tem mais de 33 mil NPCs únicos e mil edifícios acessíveis, revela produtor",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ2I4NG5Jbm91eGtPcXRQTlMxZXE0ZVZqLUlvWno1QzFnMGkwcHcyTU1oVnZLdlJITUJzdUZDYmVCYU5qMkprcW8tdUxfT3FsOU9Ra3JxUWxxcHRIQXR3cjJtXzB4RzBEeF93a2p2Tkx4NThhc3lCaUNneVp4R3BFaFFzZzF2Zl9Lc0ZKaGhRUDJDT0VtZDMyVmNWMjZYOWNsOEppUzg4LWhkRUdIY0UxYzFjYXpKMWlaTk9mSll5NnFwbHJrdjFQR0JSWlNSUdIB0wFBVV95cUxQam05MEs2WjF5aU8wU1ViYnl1YlRIYUgwbXZNVHZXaHpfUFVJQzhqckdPdHdjVnZ5aXNoUTZhNXFvcjJxS1hSeG5WbXlmVUhZVUw4dE1mcFd2SE1rcjAwLWotMTFjU3duU3JNOUJ0bjd3U3VOSktKQWMyZ0NFZUlLUnNfRFVrNHNhQVVBSnNodG1jYlVYTnZLUUk3a0VpempJc2RiaFhHUWE2SDlKdlZlSzFsNDNvakJCdHhmcks2U0dnejIyOThIWm0ySGRKYmpVOTJj?oc=5",
-   "data": "2026-12-03T17:30:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1hkw4r7",
-   "titulo": "Trump defende CEO da Nvidia e pede fim de investigação caso nada relevante seja encontrado",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQT3dEdWhaQ1UxcU9BQXFFOWt6blAwUHk0STg5N0RjTk14ZGwyQ2M5SkhaM1R1dVQ4NS1TWWFmN2hMYVJ5SUQ5NTBYcUhUbUtXeWJsclowNUt0YnVNSkdBMi1QV2UxNTdZS2dNeXVWS255Tkd5VjVyYlhpV1Bwdlp1aXdJdXNaN2ZMNktxNTVQMDUwek1jNzFWVzduMXpGZExMM05rWDNtTDBsZ0dPSFhIWkZ5NTd1SG1KNS1XQTRzeXFDcHQxdHFBZ0V3NEJCQ29YMlhaWFBJWVRiem9oc0owNWY4Wk55allNWWp1Zjh2RF8?oc=5",
-   "data": "2026-12-03T17:21:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1kdejgd",
-   "titulo": "Rockstar intensifica ação contra versões de GTA 6 para PC: Take-Two força a remoção de 7.900 repositórios do GitHub",
-   "fonte": "IGN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWmRoY05JYzh2aTI1Z1plVTdTU1NTekdXRGc0MTlQNmxtYnl2d3haYm1CVXJIY3Y1bmYxMmtkbmJkOHRKV2JxNktpdS1YLThpVlZSay1lTHk0NjZDaW53dTNFNTlnajluVXM1TGtCRTZhSlJzNkRnVE9XbHZQeHNoaWUwQ0JFNlc2UHFZSGcwaWctR2Etd0NGdi1DbXV5bF9Sekpzcmo5ck1kdEV2OFZYSjFpWUZKYW1CQlVwUGgxbEVZdl9ETDBNeUd6QWxROG5qTzM4cjdBWXhOMWhBUjlR?oc=5",
-   "data": "2026-12-03T17:19:39.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "f1jov1",
-   "titulo": "Magazine Luiza vai da maior alta para a maior baixa do Ibovespa após eliminar “poison pill” de estatuto social",
-   "fonte": "Bom Dia Mercado",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONVM5OHRZYVhmd2RQaWdvb1pWRE1kcXA5Y2RIaHE2MVcwR2xsdW9qRVI5dWY2b0lGdm1OMFYtUDgyeTZZSy1Sckxwb1NqSEFBSUdEdWQxV3U5TkZkNWJNd2FsYkxqUUZDV3JmakFmZnRLbzVsV1RhYkVYX3RHRVNtckVnUHZiMFVyemtmR3RkZ2I2WXZRUTRzRHY0dHRzclBpbHY1dHJvQWR2ZmJOZmR4bjRsZWRveDRGbkFwZmhhdmhoclRKdHVYSWhkLXdyOWlzSTZUeEMxblpOSkFSTkNfTS1wVDdrQnBHNTRVaEZ0YnB0S0lzZ21ORkZoT3duQjQ?oc=5",
-   "data": "2026-12-03T17:16:59.000Z",
-   "cat": "Movimento",
-   "empresa": "Magazine Luiza",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1uqu8x2",
-   "titulo": "França: documentos de conceção de “GTA VI” entram na Biblioteca Nacional",
-   "fonte": "Euronews.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcXhaa0g0cjRSQ2JySlI2elAzOVF5Y2F6a1JoX0QyN1JuM05fUWRYTmY4aGVqSFljbm8xSjE2YTNrSmI3TmtkSXdQc01vbm1nOXRhMG9NQ1dpdm5ma3A3RERwa1kybnlKQV80U0VzTWg1dVpQRUVYZnhuYkNodnVsZzB5a3Vkb1h4NWh2ZE1OX3dXRlcwU3daV05nMFJOcjJtRlFYUXBwRQ?oc=5",
-   "data": "2026-12-03T17:15:45.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
