@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T18:00:36.352Z",
+ "atualizado": "2026-12-04T18:30:27.878Z",
  "agendaCal": "2026-12-04T18:00:36.352Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -50,6 +50,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "8fh7zf",
+   "titulo": "Rockstar Games doa arquivos de GTA 6 à Biblioteca Nacional da França",
+   "fonte": "Jornal de Brasília",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa2t1QjEtbWNYdHBmQWRXdEIxOTFzRE05QU9Pd1U1dXhTMkZtLUd1bUZMUGw2aFBzSmdDNXE1UjJNYWZwbWZqdHhBdmhKZkpEWG5TZl96MHN3alNlbkw5eVU4T2YyNlhVb3NuVjFmWVhtZzFTMUtpTkpiM3RRNVh5U1JpeHo5WlRQamJXNW9WMXZjYjZCZlNsMVJtT3p2amlzdXRlRHlhSjlIY1dGYm0ydXdNajNzTFVDZllOa2JzTG95QmRsTGdlZHJqT0s?oc=5",
+   "data": "2026-12-04T18:15:23.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "jwpqfy",
+   "titulo": "Tesla e SpaceX avaliam fusão que reuniria Starlink e negócios de IA",
+   "fonte": "TeleSíntese",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbnZDdlN0UEV2WUliVENyUE93Nmk4ZkVtekRNWkw0V1EyRHBNR3pnWDBPaDFpV3hxclJ3RXA4aUJjNW1wVDBtZUJaV1NBclNIeEZtYnotVjlXbEdQMlBxZDVNOUlkLTcxNnQxWm5YM3c3XzRzTFRBMnlXZ21MbVhONXhENVJhRUJzdVg5X2xqXzc1b2JRX2VzeFFadw?oc=5",
+   "data": "2026-12-04T18:07:23.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1mepqxv",
+   "titulo": "The Game Awards 2026 terá apresentação musical especial de GTA VI...",
+   "fonte": "Combo Infinito",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUUs5SWpvSEVENXFpSVIxZHVaTXpiZW15WFBCY0RCY3FjM0dzQUNCcFNyWlJ5MGVzN09Lem1YZkVQRTQyNTJweHVSSHRfZVZ4djRSeTFZYldmdEtXLTRLc0NIcm9TVldaRjVOOEYwcVB1aG5kcTlQd2Jnc1VvbUV5a0FGZC1xZDFaNUVMYW5wTTJWVEM3?oc=5",
+   "data": "2026-12-04T18:02:14.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "cxvdmo",
    "titulo": "Skydance pode demitir 50% de suas equipes após fusão com a Warner, diz jornal",
@@ -1816,42 +1852,6 @@
    "data": "2026-12-03T17:07:54.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "11kunem",
-   "titulo": "Mercado do boi derrete na B3 enquanto físico tenta se apoiar na retomada das demandas para voltar a subir",
-   "fonte": "Notícias Agrícolas",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSHdLcTJEejJJMTJteER5NkJzdVpZUTR1VjZMdm4wMWhmZHNkT2JmVXduQTBLS05ucndJVEIzSDdOOGs1eVlRU2xZS1YyOV9IRnV0TXZFNTIwWHhMRjVWN1pLSzVGTXJFLWVHSllNWUwzSUZDOW1RcFNrYUdDaUprajE5Q3oyUVFoQzRxdUk5cDIzZno5SXJROGI5WmItZC1xVV90c09MazI4ZEU?oc=5",
-   "data": "2026-12-03T16:58:56.000Z",
-   "cat": "Movimento",
-   "empresa": "B3",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xwh58t",
-   "titulo": "UE aponta falhas da Meta na proteção contra fraudes",
-   "fonte": "Jornal Correio do Brasil",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObExzLWZFVTFMREhwc2NkNGxwNzc4X19qQzVyTDgxTEhtWUhtNkVmU25oN094eG8yUjJxUkU5LWpycHE1bGN5d0RwLXJKV2xwMVZ0NHRXWWRQemhHMHp1MjZsMlhJbUdtekI0YzY1SUVlOWVvM2lzbENVV0g2OFRUbXBvNDI?oc=5",
-   "data": "2026-12-03T16:57:09.000Z",
-   "cat": "Risco grave",
-   "empresa": "Meta",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13zwi72",
-   "titulo": "Itaú lança ferramenta para proteger empresas de golpes no Pix",
-   "fonte": "Pequenas Empresas & Grandes Negócios",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQkM3QUVld1BLeExheHctLVFEbVhIdkVRd1FPRDVKOVEtMmJHUzc4MHphZk5WaVZCWWtFNHNwSk9fOTJFT2w2UklfSGhPMW9UQldheHY1NDJFZlp1SXIxcmFLMVJwU0k3NmV5bmhLeWpSN2RhbW1SV2xFWGNnSEliVmQyaDJIVFE2cnE2NHB2OG9PQU5nMjc5X29feUZlamkybWJacm5aRU5mZHRQRDRFRTl5dVZIX3VDSjc4VHh5d19JREVGOVJiS0pwNNIB2gFBVV95cUxQZTFaZFFBVERPQjhVNHM2V29FNF8wQXFqNEgwa1h5T0Ftd0ZsbWdDeDJqeDdjcXhIM0d5WUlIOVhyU1djcUdudmp2ZUtNX1RKQ2cySzNfd1c4cktKQU1ZLTIzYzRFSVp6WVJQZGZnZUI5MnZfczZEMXVwZWNfVmVpZi1EYjF2ZW1jZGRicDdTYVdxU2U5WHVpcjBSR1VvRXhfRk5OU2hGN3lfcFRmSmpXNTUzNkNKX25WY3ZFcGZsel9uaXlOSW05U2NiMkVUT2VDWkgwdmJIOEZWQQ?oc=5",
-   "data": "2026-12-03T16:55:22.000Z",
-   "cat": "Lançamento",
-   "empresa": "Itaú",
    "score": 6,
    "marco": false,
    "avisado": false
