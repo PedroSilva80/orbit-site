@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T22:30:32.658Z",
+ "atualizado": "2026-12-04T23:00:32.719Z",
  "agendaCal": "2026-12-04T18:00:36.352Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -51,6 +51,42 @@
  ],
  "itens": [
   {
+   "id": "1quq8wm",
+   "titulo": "Vale (VALE3) com desconto de 35%: BB-BI volta a recomendar a compra da mineradora. Vem dividendo aí?",
+   "fonte": "Seu Dinheiro",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUTNQOWl5enBOUy0xam5Hdl84Rzd3Q2RNQXhJU3hLNUFxSFNGOG96cC1UeTlTRWNjaXRYaHVNU01CS2JsSFBxMl9jTTMta0ZzSEEwTlFiREc0bFVtdzZlZ2dZSmtOR2VmeGR4MGhCbVVHb1dTMnZDSDdrdjBzY0tURFpWcWluV2x5YndmMWVNQ1VfVVkySi1lMGhzUi1BODk5emRNcDUxUEhUVVAwUVJOaEY5ODBSS3pwdjA3by1CdGRpVXg4ZEVXYTFuaFZNOVJpeUt6R2Exc2E0dw?oc=5",
+   "data": "2026-12-04T22:45:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Vale",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "czvuks",
+   "titulo": "Fraudes no INSS têm primeira denúncia da PGR e União busca recuperar bilhões pagos aos aposentados",
+   "fonte": "Economic News Brasil",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObDhtVUxpUEdYY3JYTVZCX0E0TGN4Q0xrSUIzbkJFR2cxUm5yUzFKRVZ3ZFJYUWVxYzVTaDNURzhHZ0Y3WEM3dnFUUjNkVVdtTEVyMldseFhicjlrcm1RXzdFWnM1cndjekdHT0hzVkx0bDdjREFBZDRUZEdWQWMtU3VxWmcwdE9tSDVmWEVsbWVWVGFQMjY5V3hPUQ?oc=5",
+   "data": "2026-12-04T22:45:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1x6gjxf",
+   "titulo": "Nem payroll, nem Fed: o vilão que derrubou Wall Street foi outro — e também pressionou o Ibovespa",
+   "fonte": "Seu Dinheiro",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NZ2Q5Yk1nNTREME9oTmc3OHVqS0Jab1RqT21NUFdlOTNOUXFkYlRVMnY0S1NhZjliREQybG1nRHZuM19aZ09vbk1wcVNNeVhNNk5yMDdsRTIxQzlVRWZuZFgzdWRmN21RMHhGOXBDLUFGQzI0UzZYa0xR?oc=5",
+   "data": "2026-12-04T22:33:50.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "17yxav4",
    "titulo": "Nvidia atrasa relatório trimestral em meio a investigação sobre Jensen Huang",
    "fonte": "Exame",
@@ -59,6 +95,18 @@
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "5wqcao",
+   "titulo": "CVM, Fazenda e B3 avançam na estruturação do mercado de carbono no Brasil",
+   "fonte": "Valor Investe",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSC0xTGxtZUZRVE9pSjNLdkpFN2N2MkFEUUdSd21lM0Npa21MeGtDLU9OT2NYb3Q5cHJPdzhnM2NrU2Y3V1QwU3llaUxOYUFsdVFDX0NiWGF3eFM1VUFoZHc3SnBhcU90RlJkS1hFNWlEZ1pMcUhVcUozZ1ROVkh6aUZVdDdwMFVmakgtRTZfQ241TW1MOGxQbklCMDdfcUtRVVJieFcwMUlqc3FyOEkyS2VDaXoyNnJTS19SZG5wYkpiZDFBM0p2UEdyVlVwYkZOUEVz0gHiAUFVX3lxTE1KVjluTFpxdmNSeTgyLUJoOVVVa1pYbkN1R1FwNlpQSUIxZnpaWFUxRzdtb0M4OE56VE9JbjhGNHJScDRGY3hFX3FIbHZrdHdJZm45T2dFWnhyZnk5OUZjYTVXSmh4OFh3QTg4eFNacHc1LWJvQkh2ZDRnbkc5V1F6NkczZVpDT18wcWtvVHplMmdSTFlRZEVmNDNYUVAyZkM2VWNFV2dJdW10T013TWhrNG1WYk1TdzFjNWJJcGxXMk5kTm5PQ200NkxqUkxuYXNicGZITFRZWkY0MkRUVnFmN3c?oc=5",
+   "data": "2026-12-04T22:02:07.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1807,54 +1855,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796338834191
-  },
-  {
-   "id": "fxwwhm",
-   "titulo": "Rockstar entrega material inédito de\n'GTA VI' à Biblioteca Nacional da França",
-   "fonte": "O GLOBO",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVENRYUJjWGQwS294cmdobXpQVFBnREtSNGxETFgwbElETmdQVVp0YmV4R2N3TDZrR0haU3dqMS1lS2JGNmxZem1WWURlWmc4eHBBVFRKM1RJQzd6a3hBaEF3YzEtWXYxcTBybVJGZnN6Q25ISDgxNkNlVXpsVTZfNUtEUHFrckZxNjNHc0gxNjUyU0U4VV93N1FTdTNmSEl4eDBEOXB3WF9KNjhGODk2MEwwb25Ed2VpakJlVk9rTWhmUUR2d0VRUUxnVHo4UdIB3AFBVV95cUxNeUdGWEp3aHZXeHYzZFNya1A5aUlWOUZXYUo4M1R1UWVXRjJsSGRhOTV5WG9nR1Vad2UzT0NxcW1sVkNrVTlvX00zZG9mWF9vVlh4UHZiQW9TbllfYmpsU1NkWDhjZm9CTUxHQmljSFpzWE1LT1RPUVdXOWxVOWF0M3lDOWFtY2xHWDVJQ20xTWRpblVWYzF5R1o1anlXYkdMRjBsXzNPOEFvNlhyQk4tdlFWQXJPZjcwZk1YbmMzaHpCNlhnZ0U1dVh1ZDFObUZsZVF1dHBwQWxLYTk0?oc=5",
-   "data": "2026-12-03T20:29:10.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "10y6cy4",
-   "titulo": "Justice lança duas versões instrumentais de ‘GTA VI’ antes do lançamento da trilha sonora",
-   "fonte": "Rolling Stone Brasil",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLUlVZV9zbVJQSG9hSERkcGctM1JWVlZNOG9WeFFoZUp6ZEtWTTZSdkVRSzhRUWV0NkVqUHEtUUxOamhXNjdYOXY3cDg3VFg0OVBkWnhobHk1OWt0eWRfWTlTUmlwY0xMMlpLOW42MzZrWVBOcVppbVdsaWI1M2NZR0J1MUREeWxQRWtnd21OdF9ESElobG1rMExkLWF2eUxrUGRUeHFudDRXZ016SnRHeUhwOWdLSG1sV0l0V0Z0ZEJaNGF4?oc=5",
-   "data": "2026-12-03T20:26:29.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "11ce04g",
-   "titulo": "‘GTA 6’: Quanto a Rockstar gastou para licenciar mais de 800 músicas para a trilha sonora?",
-   "fonte": "Rolling Stone Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLUpHSVZaUHZicmdEVmJfSWdwWUVPMUxhaFVXWl84OTRRVnZEVWhncFV3LWNrdU5SNG5NZ3dwUFM5R2RyZVYwTnJ6OGh5Wld2ZHZWNTFrSHBRaWd1RzVOOXh3ZHd4eUtuU21EY3NWOFpUbWgzYVlXby1wWl9YV0sxaEFZZkdaTS1tWnVpZU84b1ZLRmVSSFZCZFp2bWV2YlFyczBRUk44cl9UUmVDZWo5cUpjUG0yM3hPMFdzbWdPdXI2MkE?oc=5",
-   "data": "2026-12-03T20:26:28.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1c4wkil",
-   "titulo": "Milho perde mais de 1% na B3 mesmo com disparada do dólar; excesso de oferta e Argentina pressionam mercado",
-   "fonte": "Notícias Agrícolas",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVW9nLU5WTG9SY3U5YWRNSkJJNWpmekY3LVpQdkhwUGdwMTlKelhhSEpyWGFlVmlyRGJrNUgzUWRoYkhTbEJmOUZHOXNLa2d1WXNjLVlkQVQ0N1QzMHM0QThoNDZLVVpBajNPUkxCN0FlT3RPZndHQVJobWFPZk5Fb3JkU2wtUlEyWVZ2ZmpjcFNDVktacVlYTWdsSzdEeFptZEVndWM4c0cxdkpWc2R1SlZiYlFtQjY0Z2EtQmlIY08ybkhKX1RCSktVNy01LUhfQjgwTXdJSHNlS0ZTR1gyN1paTUt2LWNuX3ZXYXItR3J1VFNhZWdiY3lqZ215UnPSAYQCQVVfeXFMTUpQYjA2d3VsWDBoekF0aUZoTXVURlZ1TDJZcHlzNmRld3BrSm9RNEI3ZUtTSU1WODlnVnBOVUhlTGNCX1lHYnJjY2VPSkxhcjVEbDNzcGtBV3lsVGIyNEVSUVJaMHFpM29yQkV2R2Y2T3NNbUVuaExBdWdhWGNaWVRfNGh0V05WdlREblhGak1hVmtQRlNncWZRRWpvQXJ2eVFhRWtUOGtxbHhMNGdLZDVMejZvQndXOGozZGlBdThvR01MSEg1R3lQNUMzYWNvZUFqRHVKNmthTG5IM1F5SzdGUjJneE1RbkJCQWxfQWZqMkJsS3c0LVMyRWNVa3pkc1p1dGU?oc=5",
-   "data": "2026-12-03T20:19:41.000Z",
-   "cat": "Movimento",
-   "empresa": "B3",
-   "score": 5,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
