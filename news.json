@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T15:30:27.810Z",
+ "atualizado": "2026-12-04T16:00:41.273Z",
  "agendaCal": "2026-12-04T12:00:35.775Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -51,6 +51,66 @@
  ],
  "itens": [
   {
+   "id": "ems05q",
+   "titulo": "Brava (BRAV3) despenca 6% após produzir menos em novembro; Bradesco BBI pede calma",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZERkOTA3bDNtUkpFR19Vb0xUYU9remtHWDVTQnRlOUdnN0tnaVh1ZXo4OWdfTklabFM0MFFGbTNMQUJwUGswdU0zT2ZGRzFjQzZiUTNpaHVFUENBemRvMEp0eTRTSTNRR0lqNDRrSVp0eWpnbW9BblU5TGdERmZTUGFIUFF0SWp2QjkwRDdfWDVFX3l2YkVjQjAwSlhnZ25OTm1jTUpnYlpYbzhMSURWYmo1cUg?oc=5",
+   "data": "2026-12-04T15:52:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Bradesco",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "c6b04a",
+   "titulo": "Nvidia (NVDC34) pode atrasar balanço e ações despencam mais de 6%",
+   "fonte": "Investidor10",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXREaElRQXZZWlhhMDd4Wmt4b09JNmRGdS1Db3pUVUpMdEJrRXVOeEFhUjc2TTJxQnNHZlZHaVhNdzRCVVRuMjdmRlVzTUFDUHgxa0ZZMS02bjdZZ3hTRGxIRkxLUFNmcEw3cjdOQ0N4T0x0ODZhVlVocVBnVWlhTVM5X2hPUDUzYUJnYlg1Tkx4VmhubkNWVDdqUmZUQzR6QXVDUFE1dllicTjSAbABQVVfeXFMUDlRVFJBWFpvRkVFbWR3a1RRWkg5MDBrSDVTbDl2aGJZVF9FUlREVjhiUGsxMHNlSEhlSXhQbHdtdUhQLU9IYVJLR2xNYUwyOTRDblVINHdOMU5obmp0bkZjVS1QZXhXVk1mbnZmSFBCUXhkcGdqMHlQVjBmYTdTeXJ2MjZZODJaS1M3UWVGSDR6T2RINnpPU3hyZUZ3SHExemJtRklGZmVUVnZIbGlub3E?oc=5",
+   "data": "2026-12-04T15:50:29.000Z",
+   "cat": "Resultado",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "17nlom8",
+   "titulo": "Kraken lança perps de ações da Tesla, Nvidia e SpaceX com alavancagem de até 6,5x",
+   "fonte": "CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORlNuWk5XcGVVQjBXOW9HLWhEUlVIdVFmOWpxN3V6b1dXWjJhWDFHTHZqTG1UTWJRTVVIMjNaYmJEOElDTmtpZ3FaOUVxZWR6dnNPLVRHTFhLbGh2bGNNYUtsUE9vOUdFbGZxMFIxeW1OSndZbHowenJzS1Vhc2dLb01sZGM3cndQZ2s0?oc=5",
+   "data": "2026-12-04T15:42:21.000Z",
+   "cat": "Lançamento",
+   "empresa": "Tesla",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "jzfibl",
+   "titulo": "Meta lança no Brasil o agente pessoal de inteligência artificial Muse com integração ao WhatsApp",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTzZOZnRCQVQ4MVMwZmRZX2hRSjNQcWY5Vk13Ym8zWUUxdlNJQ2tITlo1MjJFYnNlbWRYeVd2aGRSbWN2cVlRMWFFUVN0aTczVUhjWlpNTThHSmJaWGVVSW9DQW5Vd1hKOU9KQWNRMGpSX09JazhfcEkxY3UzV1ZCdG9CT2ludWRqem9HNFlhUWx5WVFDU3lITjAzZl9TTEwxNXY1QlpfVGQxM28zNnFucE9YaDZ5anoyZnVrNGlKTjBQczFYcGc?oc=5",
+   "data": "2026-12-04T15:20:15.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1xkfzd1",
+   "titulo": "GTA VI já está disponível para PC? Veja cuidados para não cair em golpes",
+   "fonte": "Administradores",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTVhTekpWc0dzR0Q0X0pwM3FMQUoxLWlpSjF5RE42Z3YzUzdJdzdMNWxZNUxfaXcydGU3VGVTNEQ4LVlibzBDSzdMb0NFQnFRT3JsZGUwZ21tcVI4S0lNaFlQeU8wLWV1M21EX3Y0UXlhZDV1TEdnYnMzdFdIS0ExMGFreUhfLUVUTldLbEhSTGtIN2cwVGNGR1ktRS1qLWFfaTJwVTM5a0N0YUdFRTR3WmFpcjRQUQ?oc=5",
+   "data": "2026-12-04T15:07:19.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "14uwl3j",
    "titulo": "GTA VI: há previsão de lançamento para PC? Veja o que se sabe",
    "fonte": "Administradores",
@@ -58,6 +118,18 @@
    "data": "2026-12-04T15:02:44.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "kivw9c",
+   "titulo": "Versão compacta do vazamento do GTA 6 circula em torrents após ofensiva da Take-Two",
+   "fonte": "Espaço do Povo",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uOFQ1MlNTbEY3Ykd3Umx2dkhISGNWRE9vcjlPaUJaTkZjRk9QdE9scHduOHpJcjJabjd1LVlTZ3dUUWpOZU9GMFh4ZW0zMm5ON2dzTFotQ0pKdTFFdkpJd095TEM4ODBjVjZF?oc=5",
+   "data": "2026-12-04T15:01:49.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1184,6 +1256,18 @@
    "avisado": false
   },
   {
+   "id": "1dbppk6",
+   "titulo": "Meta Lança no Brasil o Muse, Agente de IA Que Executa Tarefas Pelo Usuário",
+   "fonte": "Forbes Brasil",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdUo0eVhiUDlFOHpzakFtb2pscllkNDk5SnhkOW9ubmJ3WjVtZGtlX004djVsdEFDN1JKa1VaYTBuZHZSTHJUeVc3WXo4dnRXOTlBcXNCbzdPNVBKeDJVX2lIV0lmVTVkMFhYUkFwZnpISGREMVBMczEzTkdRcUVaVTI4ZGpGYWxJaUJZRnhjandlU1RwUXZkSmdDdWczYjl4cThWSGFja2N2ZS1WcU9hV1JieE94T2s?oc=5",
+   "data": "2026-12-03T19:37:37.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "hbwrb8",
    "titulo": "Meta lança Muse no Brasil e entra na briga pelos agentes proativos",
    "fonte": "GZH",
@@ -1772,90 +1856,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796310033198
-  },
-  {
-   "id": "1nrs60o",
-   "titulo": "Meta lança Muse no Brasil; conheça agente de IA e o que ele pode fazer",
-   "fonte": "TechTudo",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVlJ2S211ZGJEa0lwV0pYbVhuQjFfV25VbVpRa0RZdlowUFdhTEt0WmpETDNOeE02YVd1b3hwTTNZbzdKQkRUOTJVdGd2RmxtSEZCa0V5b2E0OS03MFBVZVpwS3NHT05XSG0ySV92WUZycEZhRmJhYnlnbzhGcW9NeWJyMENVV3k5M0JxM2NBNFdDelpfdWsxNXRVRElZVUxtRTdMTVZ1UVd0YUQ1ZzJDV2ttbWFhb0pHNTNtQWhaSVZNVXFxckHSAdQBQVVfeXFMTk9pWHhFYnhNVXhOMFRfaFRvTW1jeUR1RjE4TjB6ZWZ5SGVDMV8zNVNHdVRRUTN5YklxcEFQRVl3Y1ZiTngyVk5XdXBHQ0Y2aEZRMW0ya0YydlEyQXQtVE4zZ2JweGtaOWZvTzBjZlFVdV9iY0ZUdWVaU1FyWUdoZGg0VFRxUkJIeS1BTUlTNE5MRVlTTjZIb3FFbmdSTGc1NFA5c3FHa0FobTRzUEt6UkZ1U2MyU2Q2TDg5MGZSYXluNzBGZ3JqQk8xSHZPQVVWU05oZTA?oc=5",
-   "data": "2026-12-03T14:44:32.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "134z131",
-   "titulo": "Volta, Caffarelli? Possível retorno ao comando do Banco do Brasil (BBAS3) ganha torcida de peso: “Seria fantástico”, diz ex-CEO",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcDB0c19XUUZ2cWJZREtsSUVKN0g4VkhjMENJZm1NVWZScThzbXBvT1AwclFMWjNVd3Y3VzAyZExHdWRYUGJvdzVGOENFanFBX2hIQVJSWUY3SHZwbjZVbDc4RDE4bWdsdEJTOVBBc2xpQ2otVDZEcWFiM18xSVBjMmdUWHpzXzJOMnBET1pQeHUxRnY5UUlLVlVfRnJEM1N4Vmt3akNZT1M5U1YxblM4LWxCUTVNeThBb2FFRldCaV9WRTk1TGVRN3VLZFpxVWowMlQ3VmVhME13SEdITzlOT1pvRFllT0k1NHJPMkdqNUhFNEE?oc=5",
-   "data": "2026-12-03T14:42:00.000Z",
-   "cat": "Liderança",
-   "empresa": "Banco do Brasil",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xnetii",
-   "titulo": "GTA VI: onde encontrar a McLaren Senna de $2 milhões em Ocean Beach",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80T3d2WmJFdU5YSmJrc2l4Ry1rTFd0YmZEd0JLNVNjWXQyV0FiSEVTMldPbWIzYV9RNEYxMzBWN091MUR4Wld3enE2eE5lWW1UbC02WGJBQktCbDNPNXJ2M2JibTMydGhUU0tmSHJkdVY5dFZoZXNyeQ?oc=5",
-   "data": "2026-12-03T14:38:58.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "h8uepu",
-   "titulo": "Grupo famoso de pirataria lança versão compacta de GTA 6 para PC e desafia Rockstar",
-   "fonte": "Canaltech",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObXZsNVRYRHhDYWtCbG5pZzVSN0lQTEhmNjZ6VzIzdXFkYVE2cVI2TC1HVnFGa1cxZW83UWM3aUVJc1MxQktrOTJHNTFLNmlSeWZHM2tUYnFGVm5MNlBNSmFaYkd0VFV0d1IwdkJrMnJzNFg4YXluekJVaS1LOUt1M0Y4dXVyRGdjZFNkMmZuc3lYWC1KSG1XbDM5QVZzVEw3ZW45VEJYMEhlY3BCc0xMQWZIc2Jjdw?oc=5",
-   "data": "2026-12-03T14:37:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3wp24q",
-   "titulo": "Relatório preliminar da UE conclui que Meta não protege usuários contra fraudes",
-   "fonte": "Terra",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQa09xTm5PQUtja3VyUTJuT3BHLTRQRV9qM3NCcVBITzJlWHNyVF90LXR2WGdsWkJFc0VPNUIyOTl5RU9iRzVUUEdPY3JLQThJZ2JyRFdCZUlNWVRGMHJ4RXh6MHZNN0o1V0YyRnRvSjJabm5FcjNUM24wLTRhSHR5Qkc0V3BGenN0MjlrTThoZXN1c2RxaWZhVFQwcTFHd0h5aF9jbHhhU1U5VzlsU055VHJtNXIzNFg1bTJvTDlSaU50WnI4ZGM1VUdjLWRhQ1phWFJudV9pX2xWRFNRZ3hpVnZMY1BQek1NR3RnS0dmUG8tSUh2TWt0cA?oc=5",
-   "data": "2026-12-03T14:36:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Meta",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1olnnf4",
-   "titulo": "Com golpistas mirando cada vez mais empresas, Itaú lança alerta de segurança para PJ",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWTRFZzdUaU1xeC1ZaDhUN1NfV2k3R2locXVXRXBTWVl3dmtPdXJGVktienoxcVBBV3JoTU4xVDhvRkpqcWVfZFo0NVM5cmExdWdVNkYxVlJrUGw3am1BTWU1RGZSa0NLS2tyVFBXTVlHblNwby1lTEZkb2JKRjU3WU0wU0lhRVIxUGdwVVJFbWJyNVAxbXpYZXFjdk1CNTAwX1pRRDNGbXJtcHR0VVhTUXRxTG5HVU5Ua18wVkhIblMzQWV0S2QwRXpxLUtJaTYteTdDb9IB4wFBVV95cUxQZWVORVdlVWNLZ1JfUW9PUUxJLTRmVGZpYXBKOG1ZSm9NU0JsSUJqXzJUNUhHd2dQNU5wbHFIQjlHRkdfZm02TGhuSThPTWFXamtBVDBLNk5fRHEwRXpwT3lKOWVIV25jdEd5dHE4MFd4NkdEcmxONmVYbF9lbTdPRElieGtzUVEtT3Nzb0hfUFI2WF9XeXhBV1FrNDdKSXFBNVo0UkhSVGRsRHhBbFFkN3paUllqdWpncXVEaEhhM3A3Q01qdndOczFSQnJFMmxITkxLVzVHaHBDRzBjMlV1QlpUOA?oc=5",
-   "data": "2026-12-03T14:32:26.000Z",
-   "cat": "Lançamento",
-   "empresa": "Itaú",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hshryo",
-   "titulo": "O que Musk pretende alcançar com fusão da Tesla e SpaceX",
-   "fonte": "UOL Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZWdrZE1Bb0JkeDV0VzFyRHQ1c1BDTEV1bDNuWWJ2VEt0TWFDTURSMmtGbFdSbVZxNFpJUnZkWm1PNUw2Um5DcEdnakctenZPZEhXOGZRTU55S00zb083Wnk4dm5Dekl2TTF2Y3lYZlA1dEVPYXY3N2hrZ2NhUGIwU1ZVWjZGakVYTmlUeEhTSjNBWHJ0RE5WZm1sUUtlNjdIU0sySE5SeWtSOXNaeUVia0FsckhQczJFS3hPbzh1RERiamtYSGtCdThR?oc=5",
-   "data": "2026-12-03T14:29:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
