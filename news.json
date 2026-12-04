@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T08:00:34.302Z",
+ "atualizado": "2026-12-04T08:30:28.136Z",
  "agendaCal": "2026-12-04T06:00:32.582Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -41,6 +41,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1prkydb",
+   "titulo": "Enquanto o GTA VI fatura bilhões, quem paga para estudar seus riscos?",
+   "fonte": "O GLOBO",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS04wZWxybGoxdVdqcWNyLXhLY1dBWU9vTWxzNEk0M2pQVV9aMEhTRG1meWJOMFZiZzNSd1RYdVV5eUNhblgybzlMbUVlTGUwSEFvSy1rUGNZdUtpWkswbnlwclNIS0lwNTUyb3FHUDlCdWhIalFmN2dkSG0xRjJ3eDRzcUl5dDFJYjhYaEhXZzhZWUlONDB6aGVxWGRhSnNNRUdaT254WVNBZWpZc3Q2cmprVmlUaDluZXBOd2hVblZZTUU?oc=5",
+   "data": "2026-12-04T08:05:44.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "dlyhow",
+   "titulo": "Muitas startups de IA não vão sobreviver ao IPO da Anthropic — e isso é bom",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa0h6NmhfYnFkZXdDMVhPWHBEZE9ETXVCQ3QwLWdkX2k4bnNydVZKbVpReDRheTFPbHoydmEyZlYtWjV4Mk5MRDdSLVZueGFvSXhDWnRwRzM2aXQyZFIta3RjR3IwNGtTb3FDNm85b0EwOWd4cVFEXzgtS05wMkVnTjQ5bGMxYXRsRjk1a3kxTlRJN0s4dUpfUE16RGZPUGlBdnZUQ21IUWctUmRvSzBhcGZjWGg5ZlHSAbwBQVVfeXFMUFdkQzBfUGc3UDUzaFN0NVctN1V1Qk16Q3NGRzh0RFkzanRBUXE2Q2FvLWNEeEdmR1NTTXhmYzNrUldtWGlVM2VCUEtQWTJEcUUzYWU5cHhQejlRekQySk96OThRTjBEOF9NazFaOE13QWxlN2FiUmg5b1lLNThweU9DWERwRF8xN0RsYk1QRjVhdEhQTlR2WTh5dml1Sms4TU1pTldvNHBiMFNvZEpZaTJaOE1OeDY2Rjl3RTU?oc=5",
+   "data": "2026-12-04T08:00:00.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 10,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1nrpfsz",
    "titulo": "Meta lança o Muse Charm e inicia vendas de dispositivo de inteligência artificial nos Estados Unidos",
@@ -1818,30 +1842,6 @@
    "cat": "Liderança",
    "empresa": "",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "48bmfu",
-   "titulo": "Bolsas asiáticas fecham sem direção única, com alta de tecnologia e investigação sobre Nvidia no radar",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSlUtYlVxaExBOVg0enJmcGphY0MxMG04ODFhOXlJQ1BfYUFCSk9wWEhEc1dpWG5EeXByUVdJdWFiclRzbjJyMGkzRHlQSzBEUkRmamtRMHRLbGh4VG5sSE4tai1pM2IyLS14TEpVTFNEZjlNZTJVdVFXTlpZZmNORWwySGRsY2h1V0U5N2c2MG5Vd2JxZkRLVWM5YV9QUHlyU1JHN3FCMDMwVFdSTWFzQWEtRFBXdnVETEZMZkFIVWtGRXRoSGd0UXBDOG1tNVJF?oc=5",
-   "data": "2026-12-03T10:21:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "254xov",
-   "titulo": "Bom dia ADVFN – Investigação sobre a Nvidia, Bitcoin desaba, produção industrial no Brasil e mais",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRlZkdUFYUTlYaVRCVlNMd19xekg5VFJPaF9pcHJxZ3NrdnNpeXQtQXk5eTRRaEI3Q1U0aW9lRXJUb2RkRnFCT252UGdzdy0tSE1CSDl3VXJtNDl4ODZMbGFKd1hqOWlvNVBZTVBxX2dxTnVrRGhHQXZYRWZ5aXJiM2ZvVGdIWVNDZ1pZSnJpMzNMVnNwNmpxczVrWklmSGZHYVc4aUM5Slk0dVktWVdUQzUwYmNSWllNelEtZmJRbjhmMUNRZEZaTQ?oc=5",
-   "data": "2026-12-03T10:17:14.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 9,
    "marco": false,
    "avisado": false
   }
