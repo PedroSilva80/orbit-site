@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T04:30:26.511Z",
+ "atualizado": "2026-12-04T05:00:33.189Z",
  "agendaCal": "2026-12-04T00:00:31.491Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -98,6 +98,18 @@
    "cat": "IPO",
    "empresa": "Anthropic",
    "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "10iqu5h",
+   "titulo": "NVIDIA lança Model Risk Bench com Microsoft e parceiros para mitigar vulnerabilidades em inteligência artificial",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbnlyVkxFd1o2aEo3U19MaFIyWjBEa3kxX1NjRlY0QTFGX0ZPMmdlWVJJazhJbkk5YXpDYjR1ZF9YV1Bid3dBOHZEZzZJYUh5QU1rN1BweEFkTjlTS2xSWUtxaFBJQmYzYjNRM0M0SWxMcExmcjhvUXl0clFQdnJlSUVsXzhiVWdZUHAzY005LWVPQy1qSkNWT3hlV2s0R0Y3Zm4yVzVmM2Z5Ujh2TFk5djB1d2RDMzBnUzBpVk1DRDZOcGJtZEo0dFB1cUdVdlJaNUVkQ213NGtvRHc?oc=5",
+   "data": "2026-12-04T01:35:11.000Z",
+   "cat": "Lançamento",
+   "empresa": "Nvidia",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1831,18 +1843,6 @@
    "cat": "Risco grave",
    "empresa": "Banco do Brasil",
    "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1k5ncco",
-   "titulo": "Receita e lucro por ação da Salesforce no 3º trimestre superam estimativas, mas ações caem após o fechamento com projeções para o 4º trimestre alimentando preocupações com a demanda",
-   "fonte": "www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVjgtX3RxaGg2c2hsUkVOQllTZXJ4aTNlQTBDd3AzMy1RcHotTnRhczN0YXBhNENDT0dNTTYzYjNYWmt6UUlVdmEzREkxTm51dUpYd2dSLVdSWEh2VjhiUV9hMExOelU0UW5kd3Z4Ui1BVS0zNE05bGp1WmR6RzBxWks4TUxvcGs?oc=5",
-   "data": "2026-12-03T07:00:58.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
