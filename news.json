@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T17:24:43.540Z",
+ "atualizado": "2026-12-04T17:30:50.475Z",
  "agendaCal": "2026-12-04T12:00:35.775Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -181,6 +181,19 @@
    "score": 7,
    "marco": false,
    "avisado": false
+  },
+  {
+   "id": "xnujtt",
+   "titulo": "Pedido de falência da Fasa leva B3 a suspender negociação das ações por tempo indeterminado",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWjYwQ19EZVdfOW5hdkIzeTI0TW1vNEd0T2x4TU9LLXdZci1lRndNZGZYRldFNmczSDhmRDJKQnFiY3NuVDFoMEFLY0stdkwzYTJUZE1DQ1J3ZU1wRThLSzNlQUJWQ2J6YVJkTTU4X0d6bXBmWENpbWJNS0FnOHVGTzR6REg0RE5lOGVwT2t2M3MyZHJqVXVaZHlwQ0FmaVJ0NE54bzNnSFVsMC1uVE94MkJTZXpVWm5jUk1fZVZSS0FiSDVvYndTTTdocnVRdGEzTDVsWkc5Z3d5clRlM1JRaHA3ZnNXLXhKTUlOTENGNA?oc=5",
+   "data": "2026-12-04T15:55:49.000Z",
+   "cat": "Risco grave",
+   "empresa": "B3",
+   "score": 9,
+   "marco": true,
+   "avisado": true,
+   "avisadoEm": 1796405450475
   },
   {
    "id": "ems05q",
@@ -1841,18 +1854,6 @@
    "cat": "Lançamento",
    "empresa": "Vale",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "104dqnj",
-   "titulo": "Itaú Unibanco lança alerta com IA para prevenir golpes via Pix em empresas",
-   "fonte": "Folha PE",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOXQybzJoQXBmNzdueVFQRE43WVhLV3J2dU5QakQyX0ZPMlprVnFQbnZBdVB0TWstU3hxdl9Od3hxYnRkdVhMMUN0NWQzenAxU0dnSWVMRmFxeWw3dTlkalBPcVkxWXZvUVNCSGRQRkxoOGR4aFZ1UHM0VU42YWtRNUpCUDl4QzQyVmFlRE43QVRDQ1g1aUdoY2FLYXVKdzZJTVdrZ3RwRnhxeUNTMDFFM0I3YWNaQ2NCM2tKSExxX0xKclZhR1YyRQ?oc=5",
-   "data": "2026-12-03T16:17:24.000Z",
-   "cat": "Lançamento",
-   "empresa": "Itaú",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
