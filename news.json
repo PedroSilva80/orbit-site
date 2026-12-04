@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T14:00:37.344Z",
+ "atualizado": "2026-12-04T14:30:31.619Z",
  "agendaCal": "2026-12-04T12:00:35.775Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -50,6 +50,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "ck5wd5",
+   "titulo": "GTA 6 pode ter tido um terceiro protagonista excluído pela Rockstar",
+   "fonte": "Metrópoles",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNFJWaDV6ZFRqZDRRcGw3bjRWcWt1YUtXblA4YUtjSHllNEFVNC1zSWppM2ZyX0U3dzdrZ282WUpIVjY1djZ2cVcwaUlDNnRYZkZqTlg0QXU2RmxQcXMyNm5KR2pRZDF4TzNKRm1lRHBHdlZTU0hqYkZjSkVad2tjNkFqM0x0NzZaZ3VDbmVUVU5reHFiSFI4WTJZMGJGRHhRdnE3ZlhKQkVfVlc4U2s5RnJ2YmlqNzdUek5z?oc=5",
+   "data": "2026-12-04T14:23:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ombr50",
+   "titulo": "Ibovespa cai 1,15% após PIB decepcionar; MGLU3 despenca 11% e bancos pressionam a B3",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQXptc3B2YlRYZFdzblRuTmpYREpVQ2IxYVNpYnBMUFF6dGV6M3RsOUxxN0gyYzR3NVlmRnZuSkhMdk5HMkZwaGtTUzJTMi0wQk15Qkdqd3FxNVg3ZU5ZSmYtRU5MTTFhLXlBcmpOZUNIQjNZX215XzNNWFYyVTNlNEh5dm5ybXk2M3hKYkJDb0gtb2M?oc=5",
+   "data": "2026-12-04T14:21:57.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "140rxje",
+   "titulo": "Google lança Gemini 4 Live com sotaque brasileiro e resposta 3x mais rápida",
+   "fonte": "Canaltech",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUjVLY0dsbGlwbWVBaTJtckctMWREOTllTC1EdHVySy12R0VaUXBwdXdXWjRjZnhMOWFJUjdlUWpDQ1llQjFDelhMSmRTYmpjTDBmdzM3ZEdJVFlyalZrcm15Rkgtd3RDd0JHWGhoeER6LWRrcG1oVUJ0NjdVdVNoYlhKWjBXT3FpSjQ5TlY5UXgxa2NHSEQ4ZUxrUXZGNWpFTG5XUmJZbUZLeVZHM1dlOUtzNFhuOVNiVElFM2w5WXJFaGM?oc=5",
+   "data": "2026-12-04T14:08:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1mopv00",
    "titulo": "IPO da Anthropic: datas, ações e valores da oferta",
@@ -1818,42 +1854,6 @@
    "empresa": "Suzano",
    "score": 7,
    "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "187rn2q",
-   "titulo": "Take-Two finalmente cita GTA 6 no PC, mas faz isso derrubando 8 mil mods de uma vez",
-   "fonte": "radiogeekbr.com.br",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nR1dWR1hYM2RMWHJKbnM2SzNzMUE1YnhmZGVzOHNhay1UWUEzT0RxNXBPM012WTVRei1iek5WMUNLdWREOUlnMzFQUVV5VjA0a0RLYl93LXM4VlF2UURtOGtrSGdxWi0yamhBMDM5RmdpWVFiNGVlNlBYaw?oc=5",
-   "data": "2026-12-03T13:59:15.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "swdnnd",
-   "titulo": "Patria conclui compra da Banmédica no Chile e na Colômbia em maior investimento de sua história em saúde",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMnU3TmR5OHhScVlyRTJId01nM2NzREp3WVVybkpIQ01OQm5hTWdzVm1Nd2JyS1dXWllpRGJIdHpHQTkycHh4QzNpdnRfOEFEcDVsNW84TzR6SDRURUVpX0RNOHBsV1Z4OGFVcTNGTUxMWThCWFMtY1hGUkI0OTl0ZTY4U1VxNmRrN05XV3ZVTXVJb3BtMTd6eG8tS1NNRDBqTnZnNQ?oc=5",
-   "data": "2026-12-03T13:59:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1dbvtal",
-   "titulo": "Famitsu — 23/11 a 29/11, 2026 | GTA VI no topo das vendas no varejo japonês enquanto o jogo de Expelled from Paradise estreia no Top 10 – NintendoBoy",
-   "fonte": "NintendoBoy",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZlhsOVJkT3BJa1ZEcE1vN0FndUlVSXdhZDJIQXlWbjZNQnYxeXhLWjN4blR5VjVpZ201V2VaZjVwRG9qSUx1aEhWUG9pMUUydENvSE95QnlwWUxkajRnWXhpLVo5UEhleHRVY0t6VktRSDVkVXNpMk1CbXB0b0dXT3ZiM3p5WUEwU19HN0JrTk0xSjRJQkdPMFFHcDhCRDAtWTEwRG9ORmVORnB2Z3VHcTl1aTVZLTN1UVlpSi1HMWltUFEzaG9DWGRiOFpPalpPX3dUdGx0eVpRcGtmNXdWR2tZWmdsR1dwRnY5aFhSWE5yMFdBSVhyYVpR?oc=5",
-   "data": "2026-12-03T13:55:26.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": true,
    "avisado": false
   }
  ]
