@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T02:00:33.290Z",
+ "atualizado": "2026-12-04T02:30:32.880Z",
  "agendaCal": "2026-12-04T00:00:31.491Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -65,6 +65,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1mu9nwz",
+   "titulo": "Ricardo Vale lança “Patrulha das Feiras” para fiscalizar demandas e fortalecer o comércio popular no Distrito Federal",
+   "fonte": "egnews.com.br",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSm1xY0tPcXkwZnpxd1h6dTdldjM3cDFrLU80bHJlMlB5Zm1hNHZseENqQ3BrUHF4Qjg3dHhybFBZbUp1TjJ1SVBwZ0xFdndnOVhOQVVHbmJfWno0bU1ZbVpUcG9KcTFMby1nMm5Kai1RNl9pVlNSVjIxNGlZdWNmRUFSN1Y5MXo4LUJUR3V4Y3BnNWVKSEJHV3ZwdVdPdTRCS25jY1NOU0oyZ0VyTzVuaThyTkY?oc=5",
+   "data": "2026-12-04T02:16:13.000Z",
+   "cat": "Lançamento",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1l8z0x7",
    "titulo": "Anthropic garante vaga no Nasdaq 100 após um percurso volátil pós-IPO",
@@ -1855,18 +1867,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1v0ao7b",
-   "titulo": "NVIDIA apresenta biblioteca cuPlasma e amplia investimentos em fusão nuclear pela Missão Genesis",
-   "fonte": "Brasil Inovador",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWXdRWHVYa3RpeXp0QVdSYS1MUzJoSXg2MGs0OXcybWFXdWx2Vk9TV1Z4bHdaTmtVWDRBb3VWRGRLZkpSYnBLeG1PRGhxT0dSdThPcjgwaHlSV1hOVjlXbHpXaEQwemFkMk9ybmdGbWxkcktyakxnZVZ1MGhNVDR3SVMzOFg0MzJxdzRUUXdYYXZvT1k2SklFWHhMTWRUTkpYaDQ0dEhtOHFtcU5IekhxVzZldW1YLS1PZWlYVDM3Qk16MEpZWnc?oc=5",
-   "data": "2026-12-03T05:20:07.000Z",
-   "cat": "Corporativo",
-   "empresa": "Nvidia",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
