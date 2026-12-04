@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T17:00:34.836Z",
+ "atualizado": "2026-12-04T17:24:43.540Z",
  "agendaCal": "2026-12-04T12:00:35.775Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -50,6 +50,66 @@
   }
  ],
  "itens": [
+  {
+   "id": "1846o7g",
+   "titulo": "GTA 6: Take-Two dá nova esperança aos jogadores de PC",
+   "fonte": "Combo Infinito",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV2ZIN2RrbnMxREJ4N3ZUQ1NMQXZaZHlYNmd4TW1hMmF5Z0Z3bFA5T2taQ2JwdURPUkNTVk5zamtZOWRSS1FkX21KbzM2R3FhcXR6UmtDZ3FLSjdFVVRmX01RV0JtM2dpQm01MHVIS21HTC1uSEtRLWhqa09BeThzM3d5YTFOVXM?oc=5",
+   "data": "2026-12-04T17:12:12.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "m6jh1o",
+   "titulo": "GTA VI: onde encontrar o easter egg de Scarface e conseguir a arma Little Friend",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOGxFaGdteXBtdW5GbVRYUFk4NWdrUFBIa3JqTElsaFZpS0hPVzZDaUl1U1lvM2NoRHFPM3gyUjNlQUhkTExBamZNeTlleWNDWXl1R1ZPR3hqNG96VkFlLTZmcGtyNUU5TS1Nb2FzY0RaSndyV0RlaExKbEZ0OHJ5a21Caw?oc=5",
+   "data": "2026-12-04T17:12:11.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1lz6fmt",
+   "titulo": "Rockstar inicia venda do mapa físico de GTA 6, mas detalhe revolta os fãs",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMnBmQjBmdXc3ZDd4SF9FRlBWYlRHbm1Vbk9JQmIwRF9YczR4MThETzMtQl82enZfcncwdlVKMVQ1ajBPcWQwVWxOZmpwRmUzeHBFSTVnMjRsM3dxYnBTbTg3aDhZVFA0bjZmeFFKNWN3cUQxTWhwb205YVQtQ2xtX19WOF8ySTNLbFNBYlRhSWJ6czAycWFobXhPdHJOaXc3RlE?oc=5",
+   "data": "2026-12-04T17:06:15.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1car6l5",
+   "titulo": "GTA VI: onde encontrar o iate naufragado com relógio de luxo e dinheiro",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWC1yNF9NNkRwNDh0YXprcXBvSzdnempyVTc3STRRdXY0bFhfVHAxM1JNNU1NR2c5ODc4VTVOQ2lJRjUyX1ZYMWkxaTRvV0U3ZnRLRmJ0NnZOdTBWTm9HT0dTa1BoZ2ZZVGh0cXd3S3RObnNIWGQ1LW1rdExOT0hmWjBiWQ?oc=5",
+   "data": "2026-12-04T17:05:40.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "17x1nbd",
+   "titulo": "GTA VI: onde encontrar três carros raros em apenas uma única garagem",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MM1pHS1lfazVrMnZQMWZaZERxc0tDcmVpU0Y0b3pEOUFXZU9SdVdyUjNUdnZMMDRlNXFBbVpnQjFveVdVYl9BRmxiU1NMTEZ0LXZrMzNxckV4NGRidTZpb05UYWJYMU1MNVU0czEtd2dUVG5mc2MweVF4TQ?oc=5",
+   "data": "2026-12-04T17:01:47.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "aiwbfr",
    "titulo": "Ações da Nvidia despencam mais de 8% em dia de queda das empresas de IA",
@@ -111,6 +171,18 @@
    "avisado": false
   },
   {
+   "id": "s3t06e",
+   "titulo": "Ações caem com atraso na apresentação do resultado trimestral da Nvidia",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41RGNDR016alBhLXFjbVpTNVl6MUgyMy1ULTFlbTBpYXpTQTk1Sm5rMFlMZHdWb1FYOVZiUUF1MzYxTXg2U2l5Y2JHaFBvb3lINnQ4NmRYX09pUml6SFNkeGR2dkRDYTN6eVN4RUdYdjRiQ3ZDczJF?oc=5",
+   "data": "2026-12-04T16:00:36.000Z",
+   "cat": "Resultado",
+   "empresa": "Nvidia",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "ems05q",
    "titulo": "Brava (BRAV3) despenca 6% após produzir menos em novembro; Bradesco BBI pede calma",
    "fonte": "Money Times",
@@ -142,6 +214,18 @@
    "data": "2026-12-04T15:42:21.000Z",
    "cat": "Lançamento",
    "empresa": "Tesla",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "6baycn",
+   "titulo": "GTA 6 para PC: Take-Two fala pela primeira vez sobre versão oficial",
+   "fonte": "O Tempo",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMHNOdERqTVBKZlVBVWVpRURvRGJkeDRGN1ZfUE95SXlWa0hzOEVpSFlqSHROX0l0THZFOE1uYnZHcVg0UGdmRGlLdFNUaFlNbE10TW5jVC1FZjhaNFdIdG9LNm1KY1ctaUprMGJtOVZSSFJlQko3T0dSTDA3Tk5ibjF6dy13V2ZwNHJxNG1UR3N2RUNrVEFMRE1DRFZZTFJPWHdoVkNONTJOMEVjOHM5NDdHSjllRHBDT2dWRXN3?oc=5",
+   "data": "2026-12-04T15:32:19.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1768,90 +1852,6 @@
    "data": "2026-12-03T16:17:24.000Z",
    "cat": "Lançamento",
    "empresa": "Itaú",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1hmxa4k",
-   "titulo": "Meta pode sofrer multa bilionária na UE por anúncios golpistas no Instagram",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUTRRZ2Z6UUhYdjdVckwyOU05TWNORWJsTUg3am0wZ24weElCQnkzSWlKd1dXZ0Ywbms0bU1TM0w4ODJBTUxSODRFS3FyZHdnNHhLSUVhVTl2RXBNcEM4ZDRfcE1vSXRpcGhWNDBDMU8ySnFYc001QjhuYWFwT1hXcXdHeGVsajA4YndQcWJyMmF0Nm9hazAxc2M5eS0xZXUyZXFiQU5PR3k1YWk5SDVZMDl3TlBQY01kdkdsdGtvLXY2RG5SUkVUdkJQMA?oc=5",
-   "data": "2026-12-03T16:01:49.000Z",
-   "cat": "Risco grave",
-   "empresa": "Meta",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1aq7qwi",
-   "titulo": "Surpresas na inflação afastam expectativas da meta e prolongam pressão sobre os preços, diz Itaú",
-   "fonte": "Folha de S.Paulo",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTTdZWU94NW1EbGRMRGpPOURnbjl0Yno1eDJRMlZuXy1UY1VqZGJ4U0QzcXFiWHJWTEtRY29XaEx5YUJ5NFNJRGE4ZS1PWmh6QWpZa0hJNU16N183WUZCekQ2dG10T0NnSVNCengxalNoaFVwQlhhbkJFOWxXUjV3R0pLYXJGcUJuUzRsckhUdm5sR2sxZXROQ2RnTW9TZVBoYlRFWHlGSVk1LTIxZlVLYU1Gb1NlN09TcXdJRnRBSWpybDY5alUxdEhXLXpveG0zWEFaWDE4c3ZPb2l3M2IwZg?oc=5",
-   "data": "2026-12-03T16:00:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "8nvk1y",
-   "titulo": "POLÍCIA SUL-COREANA INVESTIGA AMEAÇA CONTRA ANTHROPIC",
-   "fonte": "24Horas.pt",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRDB1NG5ZemM2em1tRWlhNHlyT1hnemxFTmxsallkX25zYngwZkl5VDdGSjFDWHJSX2M3Y3JrQmVfRTl1bjN1TElhdkl3ZXZuNmE3bS1CVHNYdVJIRnFBQ1FkVFd6RTZMSjdvbnBOREZsdHg0OEdvdmVULVpveS1RMmlLRkZyTFU?oc=5",
-   "data": "2026-12-03T16:00:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Anthropic",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "z1tk8s",
-   "titulo": "Acionistas da Tesla devem se reunir em meio a especulações sobre uma possível fusão com a SpaceX",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwaVZISEZQTzJFM2JmSFY3MFBEQ0VZQUo2VS04WGphVGc4UG5pUFp3Vk54Y1VQWC1EN1I4WUlhajFqN0phdGg2M3ZLZmt4QnZoLVUtZHduM1VIdDdMRDl3dHV3eGc4blplbWZOQVFvLTgxSmg1c204?oc=5",
-   "data": "2026-12-03T15:58:50.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "12ovy23",
-   "titulo": "O fenômeno ‘GTA VI’: faturamento recorde e 1ª trilha de games no Top 1 na Billboard",
-   "fonte": "Music Non Stop",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWDRLSXhRSzNLMDBLcXFoRkRodXBpQjhHQzBVNjc1bkZ5UFFpakROYzgwRG9XOEtyZTJTOWFtZ3BZQWtReXlfQ1g2Ukdzcm5KZUJnRkN6R0pBVFpaQU1kOVo0MWNjNzBOdUdfRzJkbC13N3JKS09qalphdmFDT3ZvQm12STJtNS0zTTNjNlM4bEYyd1ZKMWszR3p0Y1ZjNV9JMWJuczdtSlluMGJKYzlXM21wVdIBuAFBVV95cUxQVDBDc3JpQU5nbUQ5R0dEZjVyNHNXeWtQUlo4WnNxZ19GM05hQjRPUE5YX3AzQXdLcWVib19rNW1nT1ltSXctWjZaQ1pXRTBhLUx0cXVnaUVSd1BFYWRKUVB1RjV0WGVxcFlzbWl6bVlxcjIzVXBqZGFXUlFRSjdYZUwyRGhhZ2ZGOWxqRjlRZFEzNVFYYnRPOUE0U2hzeUdnb0x3NWh1b3A2NDF6bzktVkN3b204a2Zf?oc=5",
-   "data": "2026-12-03T15:48:55.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "yku83g",
-   "titulo": "Itaú Unibanco lança alerta de segurança para empresas no APP",
-   "fonte": "TI INSIDE Online",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUXJiOEhjUk9MNXRVRGR5bmcxdEd0SnJJTUxrcWR0TGhTSlpVa2dsbXV5cXZLRXpXOG9jYWtoTDhtZGpCTmwwNS1XRGVKZGZ4X1FVckhEQVRaTGFvU0gxRjN4UEZ4RWx0MEtYS05lUTJrdmpodUYySy1qUUNYbW1VVWptcHpEUUFRNGhCODlfYzRaMnc?oc=5",
-   "data": "2026-12-03T15:39:26.000Z",
-   "cat": "Lançamento",
-   "empresa": "Itaú",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1dc6g97",
-   "titulo": "Nscale adia IPO enquanto desafio de financiamento de US$ 30 bilhões cresce",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQTBlOXdRemR6TEY1aHFZU2w2YzRKYWRCY19DcUxUSTZ4Nk1UNHNqY2cxUnVHcWdvcW1GOGMxLXQ3NklLS0dvWGJfRGFIQ1k1VmVjVVhCR2FzSnV4R0x5aEpZdS1LQWhPakk5RlEyM2h2b09OUXNkMjJpWEJZaFQ0SUFpalNYYVBkOThBWEZXNXZya1R3U0FTbVVkT29XVzdqc09GbTM3NkxPbE5CeVFGbEw5NzVPVkhhUTNRVnV2M3hpWWktSTJTTw?oc=5",
-   "data": "2026-12-03T15:36:00.000Z",
-   "cat": "IPO",
-   "empresa": "",
    "score": 7,
    "marco": false,
    "avisado": false
