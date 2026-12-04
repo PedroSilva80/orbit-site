@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-04T17:30:50.475Z",
- "agendaCal": "2026-12-04T12:00:35.775Z",
+ "atualizado": "2026-12-04T18:00:36.352Z",
+ "agendaCal": "2026-12-04T18:00:36.352Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -50,6 +50,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "cxvdmo",
+   "titulo": "Skydance pode demitir 50% de suas equipes após fusão com a Warner, diz jornal",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX1lKWFZuNGlVQTZ0M21wdnlPMEM2M1V6QmJQUUgxTFFYZHVVOHpVcURSek02YjhCV0tlZG95RzktNzNONGx6NW01aTFzLUpVQ3lfNW1GWVlkNWh0NnhjVDJ1SUFiQTlTVDFMelphdUhzSVBkeVd4NVBsZ09LbDBmWGFocU9QSVQtUVNMNW1TSFNzQWo1c0U1c3R2SzlucklSVjc0N1NxYmRRVVdSM1VNR0lkYVVOcFgzMHFtRndXWjY4bHPSAcgBQVVfeXFMTURhMEtFdlQyWlZSa2l6UFg4QXdtdDdPbG9iVVpDTHhZeW5PUHpUbENWTjZCaUtnZzNGei1PZmpQQUo5b0Z5U0Yxak9IUkU5ZXo3aGVvSE1xdW1USnppR2toYzBGZ0NqemI1Tmk5UFV4elNTVWMzczF0R2hiZ2FQLU1Yb19CSXoxSWxqUjdPQkJpcnotZ3M4b2hROThXcm9PajdJTDBLU25JMG9ZQ1prNnBGX1dXaDBQRC1vLTlHck1zbWpLSDlLNXE?oc=5",
+   "data": "2026-12-04T17:31:59.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1846o7g",
    "titulo": "GTA 6: Take-Two dá nova esperança aos jogadores de PC",
@@ -108,6 +120,30 @@
    "empresa": "GTA VI",
    "score": 6,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "187oa1",
+   "titulo": "Notícia - Engenharia de Software da Udesc Alto Vale registra recorde de apresentações de TCC",
+   "fonte": "Universidade do Estado de Santa Catarina (Udesc)",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkFGY1dXYXdOajhXZEFIU0dfMTVIZ3dMNElfUzhQVmhFXzMzcWNHdHlVa3dJRjJxVWhyVnQ0Wm1WM1ktYlhJV2ZseHk1b3pzVXJpWjdMOGhGSW9YdUhMVHZMR1B3YlRnNkU2bkZSc3NMWVhnZHYwSTNPQVY4dUxIWFZKM09mLVlvYm5INlRELWpOeS1VQW9xWGdKRjlUNG1OVEpDZ0stTW1QR1FubXhqcQ?oc=5",
+   "data": "2026-12-04T17:01:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Vale",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "mnmbmi",
+   "titulo": "Efeito Huang e relatório operacional adiado: conheça os três fatores que fazem a Nvidia cair 10% no pregão de hoje",
+   "fonte": "Seu Dinheiro",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNN29GRkVfOHVSTnk4UHRzMnZ2ajNiS09MQzlmYkNIa2lpc0RtUlNHUElia2FrYjVFc1k1X29vOVJkc1JXbnVZS3Z1R3RkS2syaVhHNTMxTEE0blJueExkbHhBbWI4X1kyY1FPVi1tb3NGMkpkQU1MWTB2MGEwbmt1bDhJR21fUGhxajVYbVZUU0tYTjFGZllSemVKXzNOMWVIdGtKVjR5UG5TWjNVQUxmNTA4SWNTWEdJUVBYMy12MkN4cE5vWlNnUkRPd1pUeWU2eE5VOUhLRnJLXzdvTnNueno2U2hiSzcydVNEQ2oxWWRsZGZDNWw0SA?oc=5",
+   "data": "2026-12-04T16:51:56.000Z",
+   "cat": "Lançamento",
+   "empresa": "Nvidia",
+   "score": 7,
+   "marco": true,
    "avisado": false
   },
   {
@@ -521,6 +557,18 @@
    "avisado": false
   },
   {
+   "id": "mw5ag6",
+   "titulo": "Itaú Unibanco lança Alerta de Segurança para empresas",
+   "fonte": "CryptoID",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTzFPQzhtV0VNOWowdng5X29zOEFtdFFtT0xLaEtKZ2NPbm8wQWxMM2J2bWxRTWRhQi1fMUtfaDRlTTd6emVhc2xvTWM4TzlJMFNibTNlY1d3MjZiTXE3WDVIRWJ6T1A5WVd1SnliN3BlRFBNYThWalpBTW1FMmo3a1piVGVoV3BzbGZQQi1QdXk2dnVi?oc=5",
+   "data": "2026-12-04T12:59:42.000Z",
+   "cat": "Lançamento",
+   "empresa": "Itaú",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1x1eq1y",
    "titulo": "Petrobras lança jogo sobre transição energética",
    "fonte": "Acontecendo Aqui",
@@ -806,6 +854,18 @@
    "data": "2026-12-04T07:38:47.000Z",
    "cat": "Lançamento",
    "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1s72ldg",
+   "titulo": "Itaú lança alerta com inteligência artificial contra golpes via Pix em empresas",
+   "fonte": "Acia Araçatuba",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM2JwdWFnbDRWcnM2dktEd0hhUmtYU0FuU2Jjam15b3kzQ0VOU1VQRThXWWsyNHBjN0RQc1hHMG00U2p4NVdtWUJnYWROTHFLZWN0Sm1JcjMxUWxlNk9PcHY1NUFHVUtlNHVuSGh4aFpwRFdCcnNCcjVsQlh2dy05aVRnaEFiS1BhSTN1WWU2cExYei1kVW5jVlBLTmQ3dzFzaDRRVQ?oc=5",
+   "data": "2026-12-04T07:07:15.000Z",
+   "cat": "Lançamento",
+   "empresa": "Itaú",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1792,67 +1852,6 @@
    "data": "2026-12-03T16:55:22.000Z",
    "cat": "Lançamento",
    "empresa": "Itaú",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "abzj25",
-   "titulo": "CEO da Nvidia diz que conversou com Trump duas vezes após renunciar Por Reuters",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUy1LRGlpelJqU2Z6bElfOG1jNzNzTmVOVVBZS2lFU0ZIcGpfQndmVEFxWHZkUnJPVDY5RHVRUWJTR0FfdS1seV95Q2pLYXd4VUhaQjZSTXI1U3VfY29Ma2xMTXpmaE1pcDRiVHZMQllrdERrS0ZmMml4OWZscFNIZlN6SGdCdC1GQjFCOTZnQnFTXzJUUW9RVU5ib1k5MlppV1l1cUhfUDVUZWJhLTJsT0hlcHVnbXZ6cHowWDVOUmg?oc=5",
-   "data": "2026-12-03T16:54:00.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "10iy9g2",
-   "titulo": "Anthropic atinge alta recorde com queda pós-IPO perdendo força",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WSnpobHhHbjE1V3NkUUo3ejV4M0JJaUJxTmJxVEFvdWF6M1lta2cxaTJOMUdvWjh3SlpfZFFHNDJmY2dSekRHU0t1ektPNVVmSEk4U3ZLd0Fnb1c0SXRPYmdDbW5lUnBOaXE4bkJQMENaZ3RWN0Jj?oc=5",
-   "data": "2026-12-03T16:43:12.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 10,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796319033503
-  },
-  {
-   "id": "8tnbku",
-   "titulo": "Petrobras e CNOOC vão desenvolver tecnologias para exploração de petróleo em águas profundas",
-   "fonte": "China 2 Brazil",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTWhtcjVWcmdidWVDcEhJQ1BsSW1lVllZWjB3R29icXhJTEZDZmdXRDFnZ2dKUUtUX3QwS1RZUHp3QUJ3Wk8xQm54MEU2R1JtbmpPTVpVYWdvWVo0MVlVZmYzVVF3bkRQZ3BSU21TMkJzRmg5YXc0X0o1RXFBc1lIczA1Vy1DRzZQMnVwTk1YUlNNX2w4QUQ0ajloS1JxZnphd05QTlNlUURjdGNkM3F0OGlsQ2N1N2NxbnhTMQ?oc=5",
-   "data": "2026-12-03T16:34:37.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1eizyny",
-   "titulo": "Trump afirma que Huang, da Nvidia, deve continuar desenvolvendo chips avançados após o término da investigação",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05cVloWUZoOTgxNzRpQmE3NkpDNnJ6eWVYa1llYXJmaUl6amFSUndiNndNLVpjZlBDQVllaHVNNkFnclpkNWhxVTFFejdWcHdRZ1VEeWFIYjY2emE4TGszU1JWdFpZWko3dlJrMDJlNEs2czVFZkd3?oc=5",
-   "data": "2026-12-03T16:34:24.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "igcx3a",
-   "titulo": "Parque Shopping Maia lança campanha de Natal com sorteio de prêmios e vale-presentes",
-   "fonte": "Click Guarulhos",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSi1Fakw5Z0Z1OWdhdnBJZ3AzaGVzQVVKQXJjX3g3LWI4X3VOWFRXMGJTcFNsOFRZa3h0QklpeXFTQ3R6S2xOSjAyN2tiU2ZUeGFfU2ZBZnhDR004X016UHB6VlJ1cUVPZVppSC1xdnZISmZWb0tzN0NOV1hxd3BXaTUtdHM1R2lxTktXTk1wQURFeXpZbUpzUVU2TGpoMWtibXdJMFdSUExyNXpKZkZqeHN5NG9Ld0I3NThDRElxWjlMazVsUVJJMFpR?oc=5",
-   "data": "2026-12-03T16:27:58.000Z",
-   "cat": "Lançamento",
-   "empresa": "Vale",
    "score": 6,
    "marco": false,
    "avisado": false
