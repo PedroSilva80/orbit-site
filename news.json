@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T18:30:27.878Z",
+ "atualizado": "2026-12-04T19:00:35.719Z",
  "agendaCal": "2026-12-04T18:00:36.352Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -50,6 +50,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "19vv9w7",
+   "titulo": "Google lança IA que cria jogos 2D e 3D sem precisar programar",
+   "fonte": "Fast Company Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQVVBNEFPNDFKVXBKMTJZaWoteVpJZVNqTC1wQXlyLXdKdld2RVEwQ2dPcU9HR05hZU5Uby01XzBYclIyWERxMTBMaWJ5X1YycVQyNU5XeTd6MjJYR1RuVXJyenQ3NS1YOUh6QUIwTEx5OTBnLVUxa3ZEbjFtcXl0YnQtQjE3OXdkODNB?oc=5",
+   "data": "2026-12-04T18:57:22.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1b6u9cc",
+   "titulo": "Indicações de GTA VI: avanço no Players’ Voice",
+   "fonte": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcEtzX1YwemlPSDVzNmVLdE1LOTROdWFPdF9NTDRZZ1NIeTN5QzBZWlN1NE54QTNzSUUxMXNjcDJrWkhrU0JiU2ZuUkhseDE3ZGE1d2lCM0F3MEx2TTU5bGZzQVdBUUlUaWRGWEpoOGlfVWs4aU5BaXh0STZRRFQ3MHI0OGk?oc=5",
+   "data": "2026-12-04T18:53:15.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "49iml8",
+   "titulo": "Amazon Music lança retrospectiva 2026 com músicas, podcasts e audiolivros",
+   "fonte": "Fast Company Brasil",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdUxLNnpMMWR4NEVZYzVhdnJWYnljLTNlRDM5R2hES3ZnUkdsU2VrTkUtX2FwcFZnUEdoT1pIVDBpcXp6WklRZENodHZ2cVdIWklTb2FmZEhaSy1NWTVBVlZva1Ztay1HWmJhWmxZSnN3MjEyM1kxdHRWbzlfTTdvZTRQOUZYSjZXT0hpWFF4NkVmb0FpOS00T2UxQy0?oc=5",
+   "data": "2026-12-04T18:37:22.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "8fh7zf",
    "titulo": "Rockstar Games doa arquivos de GTA 6 à Biblioteca Nacional da França",
@@ -1814,42 +1850,6 @@
    "fonte": "Euronews.com",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcXhaa0g0cjRSQ2JySlI2elAzOVF5Y2F6a1JoX0QyN1JuM05fUWRYTmY4aGVqSFljbm8xSjE2YTNrSmI3TmtkSXdQc01vbm1nOXRhMG9NQ1dpdm5ma3A3RERwa1kybnlKQV80U0VzTWg1dVpQRUVYZnhuYkNodnVsZzB5a3Vkb1h4NWh2ZE1OX3dXRlcwU3daV05nMFJOcjJtRlFYUXBwRQ?oc=5",
    "data": "2026-12-03T17:15:45.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "dslkxz",
-   "titulo": "Microsoft amplia formação em IA para educadores e lança comunidade dedicada no Brasil",
-   "fonte": "Microsoft Source",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOGVqSmpBQkNabUxDQmN6UExYSm9YaC0yWXhvMy1PdmRoWXhnNURFWHJ1d3cwVDRZYi1rcndYUDVyaU80M1VhdE9uWGUyYlRHb0ZERWlidFRIQmFiQzNmMDBLV1h0VEUxUGZHc3JpbS1mazVpTkRlT2VyOVBlZnlVekdQbjdKdXY4azUwamVsZlBEVy1MR05GUmI1dnRlN1hTVDU2Vy1kREdRNDB1WUxWWmZMa04zbEIxWXk1dmo0aVdXbXNvMVdObWJHSkZRM1kxbFpLU1dRamNTMXV1c0RkYWYzQWNSampVRW1FVXMzZUY?oc=5",
-   "data": "2026-12-03T17:15:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Microsoft",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15semv0",
-   "titulo": "AMD lança Ryzen 5 7525U e leva o chip do Steam Deck para os notebooks",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONkZzOHVSQTRHam1Pc3VhWGRIRnZESVIteFJrOWZ0YmhXaVBHQUFjQXAyQm00OUt3SFkwanRiMGo5cmlfZHV3NkNLM2txeU1QOFg4Tm5TQk5hZWtiQjYtbTQyTmVRRDloSmtlcGV4bEdRbE1oMFdqWDlJN3NBVkJPUUFCU2E4QmNQNU1XNU5IU0sxTm1GeW1iMVhhWnU0c1NTQ0U2ZU1XU05MRGg1cWY2eFdYOFc?oc=5",
-   "data": "2026-12-03T17:14:41.000Z",
-   "cat": "Lançamento",
-   "empresa": "AMD",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "5q0611",
-   "titulo": "Importância do dinheiro em GTA VI foi influenciada por Red Dead Redemption II",
-   "fonte": "O Vício",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYWFoeVRlRFVlNFpJODMyNWlGcjRQUDZXMndXY01KRC1ERzNlYkE3NzdRRTYwV1VkOTZSZ2xDQ3FaeUlfeHlDbmFac1lNUktPdnBJTHgzZ21OOFNoQUpXcy1NNHRsRmJrR0k3Mzc2MjVaeDJ0dkdNWWJOb3BiN05RSzFic0UxVzZWR0FSeWRVbXlhUWRUeUtua0pYVTRaUTlPVEHSAacBQVVfeXFMTzJ1RFJpVnZLdVV5eHhnbS05eU5iZTB0UmJRS1MwTmp2T0FFMVBvQXBiclVUbnZTdF9FRTBPLWJRRHJDOEc5eVE1ZlBmTUNvZUZ0cDVOTjYyZFBjU19zMDJHMF9uaURCeHBlYm1KZ1FreGZlbmptaURwb0lEbWQ5ZlhRa2dPZFpoNkNmbThvNjkwT2tKY2VPVGdWRXppRXRlRVV3RlNvU3M?oc=5",
-   "data": "2026-12-03T17:07:54.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
