@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T10:00:32.731Z",
+ "atualizado": "2026-12-04T10:30:27.396Z",
  "agendaCal": "2026-12-04T06:00:32.582Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -25,6 +25,14 @@
  },
  "agenda": [
   {
+   "data": "2026-12-04",
+   "tipo": "Indicador",
+   "empresa": "Ibovespa",
+   "origem": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ1NBeWcyWFRhcHdYOExDQkNJUDlrc0NuTzMtdWlfS2ZoVzYwelo5d2dIZmE5THFBU2ZBVmkwSjBrbzg4MWhPRVhxem5Xd292ZUg5QlhHd3pLSms3bDZHdkVjcWQ2dzVjanA4bmZ0SERFQVBlci1iRm1uZDV1dDFiOFZYVnJWVTlK0gGOAUFVX3lxTFB5WU9jRkJwZ3NOMjRwbUI4Q0xYSzNzLXpvYVUzcmlzM3l5M1NLbUhwX3Axa1AyYjRKYXVVZVA1WGF4LW9rbnpyYko5TXlJNzJHZEg5dml5QUdvZk0tOTlMcHFBR0pwa2tvb2ZBaFlvT090dlFXRjlpQ3lJRkJ3SVBCUG9ZLU13RHJhcnJSUUE?oc=5",
+   "manchete": "Day Trade hoje (4): Ibovespa ameaça suportes e dólar ganha força antes do payroll"
+  },
+  {
    "data": "2026-12-09",
    "tipo": "Lançamento",
    "empresa": "Netflix",
@@ -42,6 +50,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ftd0hd",
+   "titulo": "Take-Two deixa escapar lançamento de GTA 6 para PC ao derrubar projetos no GitHub",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQmd2MXhLZ21sM2toSWR6M3FvcmRhRjUyRm8ycEp0OXpLRjJjNDFWSmVjay1URkotT0lpUk55VXB4MERIbVJsaGh5MEdPUnNWNVphVUlTVGIyZnVsaDVJLWhhNkVEcFNYSVBvYy1Ubmh2LTRKWnhiTlkwZmpSUXY3RUYxRTItM0NXWU9QRFRuTlVQRnI0bmUxTg?oc=5",
+   "data": "2026-12-04T10:11:15.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "qgsnv",
    "titulo": "Cade recomenda condenação de Banco do Brasil, Bradesco, Santander e Caixa por práticas contra o Nubank",
@@ -113,7 +133,8 @@
    "empresa": "Tesla",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796380227396
   },
   {
    "id": "1v08y2z",
@@ -436,6 +457,18 @@
    "cat": "Movimento",
    "empresa": "Ibovespa",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "afgr7z",
+   "titulo": "Rockstar vende mapa físico de GTA 6 por US$ 0,99",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWS02Q3hvZU9kWEF0cWpfUGZ4c2hoOWNuTTkwdWplUG5weGJ2STU3Ml9RNVBDVFJUVnFpZF9vcmlYampGZHZJcEZpa194b09Vd19LNkpMajBGeklEWUVuaFh3WUdIRDdET2pEVjhWT2JpRmRieWFfYnRFbmtjY25RcVIzN1FFNF9R?oc=5",
+   "data": "2026-12-03T22:09:39.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -957,6 +990,18 @@
    "avisado": false
   },
   {
+   "id": "5q0611",
+   "titulo": "Importância do dinheiro em GTA VI foi influenciada por Red Dead Redemption II",
+   "fonte": "O Vício",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYWFoeVRlRFVlNFpJODMyNWlGcjRQUDZXMndXY01KRC1ERzNlYkE3NzdRRTYwV1VkOTZSZ2xDQ3FaeUlfeHlDbmFac1lNUktPdnBJTHgzZ21OOFNoQUpXcy1NNHRsRmJrR0k3Mzc2MjVaeDJ0dkdNWWJOb3BiN05RSzFic0UxVzZWR0FSeWRVbXlhUWRUeUtua0pYVTRaUTlPVEHSAacBQVVfeXFMTzJ1RFJpVnZLdVV5eHhnbS05eU5iZTB0UmJRS1MwTmp2T0FFMVBvQXBiclVUbnZTdF9FRTBPLWJRRHJDOEc5eVE1ZlBmTUNvZUZ0cDVOTjYyZFBjU19zMDJHMF9uaURCeHBlYm1KZ1FreGZlbmptaURwb0lEbWQ5ZlhRa2dPZFpoNkNmbThvNjkwT2tKY2VPVGdWRXppRXRlRVV3RlNvU3M?oc=5",
+   "data": "2026-12-03T17:07:54.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "11kunem",
    "titulo": "Mercado do boi derrete na B3 enquanto físico tenta se apoiar na retomada das demandas para voltar a subir",
    "fonte": "Notícias Agrícolas",
@@ -1146,6 +1191,18 @@
    "cat": "IPO",
    "empresa": "",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "13nudfb",
+   "titulo": "Mesmo sem disco, GTA VI agora é o jogo físico mais vendido dos EUA em 2026",
+   "fonte": "O Vício",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbmpNeVhNeTZ1VF91a0RyX1lyRXdhSlJwVExzN3A2cTU2MG9Kaml6czUtZlBMM2o5LV93c1RTaE9tSWpxVEJVM2pHSlMyOW9tb3FQN01WdkpuUkQ5cDdGTzIzRVpRMlpWWDJNUVJuN0E4TGFWbE9manIwYmFPbU1mNmlQaDNQTU1jQ3V1aldaVGRUT1hhVDMyeGs1S0PSAaIBQVVfeXFMTVVLLU00YmlnbGkxRGowcFFMd0huSEt4SHU1Q1pVQ3RhdUw4UGw2SHdIcVJNWkstNVlUeGdEdFhaaWlackpKTEFySjZLc01QWTJDT0lpVDAxc3dteTVMdkY5ZV83cmdRNVRiYVVwdjZXcnJMVlZ5ZTJHT2wxQ3BEVTUyczlweTRLM180bGRvU0xyUVRuZFptWXNiVjVXOUs4b25n?oc=5",
+   "data": "2026-12-03T15:32:19.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1795,54 +1852,6 @@
    "data": "2026-12-03T11:03:45.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1gfu39z",
-   "titulo": "GTA VI: treze anos de espera por um lugar do qual não queremos mais sair",
-   "fonte": "GameHall",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOekhqS2JRRng0NEp4V0YzQ295SjE3c29meGo4ekR4SWV3d0NiemVOazRFUFB2TzdYYWxxcUk4MWxkZUUyXzRLbmNnbXgyVGxUWEV3S1lGelUwSjdGR0xVc25SUmhCZmxhMGZWVF9TcFQxNVlOalNCTllyemNWX1hSUmNBWF80NGRCOWNKS0xyNHhJdjBxZTJEbGwzR0_SAaQBQVVfeXFMTU05STVUOGQtcHdnY05fVUstUlNFSE1RNU1CMGhOc3loMGFhdDJNb05ORmRBaHU3SllvX2lJZUpBQVBjQXdGZjVYT1lFRTJoUGM3NmVVMHFtam1vWGRjZ0FUWEh4OVctZ1R6QXc4aGRmRlRYRzlmS2FDdkRkejh5dkNncGFXNWxzR0lFQ3NaUDhKRDRIa0U3U0FONHM3SFFkZXA5ZDI?oc=5",
-   "data": "2026-12-03T10:46:30.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "fg6jv9",
-   "titulo": "De GTA 6 a iPhone 17: Google revela os 100 produtos mais buscados do ano no Brasil",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObmtIN0NOc19LM2xjNFRUUUZJME40SDlselBZSXVFMFRsN2Nod3FDRXJKUFN3Um9Bdk1wUFRiMmVkQVItLWZ2UHZEbFhsdEpmb2tVUmQ3ZXNvdlB2WnBtRF9qWThELTNXbXEyNlBib3BlaEFMSVVSWmN2SGVuako0amF6WTV1YXVkaTVwd1VwSEtGT1p4d1JfdTNoS3lVZUZnUklPWGd6MHZtbDZy?oc=5",
-   "data": "2026-12-03T10:26:03.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hxy12a",
-   "titulo": "Amazon lança pacote de aplicativos com IA para disputar mercado com Microsoft e Google",
-   "fonte": "VEJA",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSWV2eEhkQU5pVUdDVkpValVDMjJSRHNxYTVoWFdLSTNlQl9KZ3pjTFI1MTlCZEJUWDVTM0NXcXQyOTdvV2YwWHVhY1FzVXVzVnRkc2loZFQyd0dwVEpfMWwwZUI4QXF5OWNWM0NGb3hsRmZPbTVOU0xGaC1USHNQSGNiYXBRYng2b29rQWpZSXo4RDZWdk5nNHA0TngxZ1ZGbWNPV0NPTHIzS1Z4bEdqQ0lIS29TLXdmQWYxWmpXS3FPUQ?oc=5",
-   "data": "2026-12-03T10:25:25.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ymnlmg",
-   "titulo": "CEO da Take-Two confirma que GTA 6 é desenvolvido sem...",
-   "fonte": "Pinga Fogo Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQzdhUFZwb3VtTWRnT1MtSXFYTlhFNEg0TS05VjJJSUZNLXpKYnp0ajhSUEppV2NsMDYyMC04bW1qVUpWaGx6SmpGN0M3WlU0Vms0ZFFsQlBpc05ieWRNUHpvbE1iQ0pFTFFRQmVkSzJxX0oxZzRDbHZESWxvYURuNHhlU1Y2eG5iaVlHMW1UT1ljS3RBQUdwVTFyUXFWbWdxZ2ZzMXVjanlNaS1FWDNJak9RMHQ5MTIzMWNtYXhCM0QwcnF5V1B6UmcyUVJfRDA1azlfWWw1WXpFR3QxcWtob0dhdFNHVHV0bDlnbA?oc=5",
-   "data": "2026-12-03T10:25:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
    "score": 6,
    "marco": false,
    "avisado": false
