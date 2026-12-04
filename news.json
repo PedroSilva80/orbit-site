@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T19:30:29.230Z",
+ "atualizado": "2026-12-04T20:00:35.478Z",
  "agendaCal": "2026-12-04T18:00:36.352Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -432,6 +432,18 @@
    "cat": "Lançamento",
    "empresa": "Take-Two",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "15g4u1",
+   "titulo": "Nvidia provavelmente adiará divulgação de resultado trimestral, diz Semafor",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92OUhqNE5vbDB3OFRPcmtxVnJDTE56dkRQcFJ6TDBNUEVmV19QbHEwRnd0dzNtdEFrLXgtMGFVbmlHNlJYa2N6NTk2LXQ4RmVDeEhjMUNwRC1kX2szYUhObW9WV0hSeVYwLWQyMFZjUXhwYlBNQ3N3?oc=5",
+   "data": "2026-12-04T15:30:18.000Z",
+   "cat": "Resultado",
+   "empresa": "Nvidia",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1835,18 +1847,6 @@
   {
    "id": "1prpc2c",
    "titulo": "Tesla e SpaceX negociam fusão com anúncio previsto até o Natal",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1yUjFseEdqXzI4b3g0UTNkYUpjWF92Ukd3OUFXNEdMWXR1LTJhOHRrZXROX2JyaG1WX1liMHBvVHduLXpoVEtnTkFnQ1hCR0hRR244RzVGRTdEbnY0QjNsU3RaSU1kZUJXVFo0OWlpc3JNOUcwWHhFSzBIZGw?oc=5",
-   "data": "2026-12-03T18:02:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "juscgw",
-   "titulo": "Tesla e SpaceX negociam fusão bilionária e querem anunciar acordo até o Natal, diz CNBC",
    "fonte": "Times Brasil | CNBC",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1yUjFseEdqXzI4b3g0UTNkYUpjWF92Ukd3OUFXNEdMWXR1LTJhOHRrZXROX2JyaG1WX1liMHBvVHduLXpoVEtnTkFnQ1hCR0hRR244RzVGRTdEbnY0QjNsU3RaSU1kZUJXVFo0OWlpc3JNOUcwWHhFSzBIZGw?oc=5",
    "data": "2026-12-03T18:02:00.000Z",
