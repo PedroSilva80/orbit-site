@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T06:00:32.582Z",
+ "atualizado": "2026-12-04T06:30:27.276Z",
  "agendaCal": "2026-12-04T06:00:32.582Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -41,6 +41,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "1thzhc8",
+   "titulo": "Swiss Re define meta de LPA de US$ 15 para 2027 e lança recompra de US$ 1 bilhão",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOekJTb3R6Zkg0cjc2eUJ3b1BfemNmN3V0MUpzYWxSOGZHd3JsWFlxLUV3bm1jSHREWjZDckZQRDJVUVRKLTdKSFhBZlY5ZkFoQjN0SHVHRFBkbzNTbnhHUTQxY1NsX0htZzhmSEo4MWRTMlNST2JIWkUtLTNaTXY1enMtdWEwaUlOa3Z4QVBlSW12aTFRbl81TTVLa3hmTHIwLXZ1dFZCS3RqRm1XOG1zZ05ha1ZQSEVzSGt6MW1KdkEzWjEzTnlDeG50N2ZwM1BJYzQ5RHlR?oc=5",
+   "data": "2026-12-04T06:09:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "g2gmmp",
+   "titulo": "De conflitos de interesse à resistência da China: o que pode barrar a fusão entre Tesla e SpaceX",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUmFzb3hONG9NZ1E4U0w5aGs5QU1TVWNzS29sRHRVcl9fN3JWTFFBZmJ3cWEzWm1yOXRKR2F3NnU4TUF0MUQtNEhUVExGQ2JVTGNDa0xLZ0xXU3RCVC1OU1pqNTZWWC1kUDZoRW1pcDdHOGpENUtXQU84YXVKWnNsQ05senZxd0hRLXVPTzd2SGRhcFpmWl9CdnJ0bl9TM1JpUjVjOHBPelFxOFFzTExxUDl3U0hJNXhSZDcxZGFCQ2thYTAtYWdTbWtYcExPRnpKWFpvTEsteTFvNFY0QUVlTVh3NEPSAfMBQVVfeXFMT0lsOVNrVXFibUppcjZENzNCWklnQnFSTGFfa0RUUU13YkUtd3BqVWVKeU5RY1YteUpRa1NSVXE5ZlptSDFLUkdjWHJmUC1EbUQ1VUJzb0taam1tMGc4eTdWTXQ0bnRXWHNhUTdMdzJGWi1kT0JDaF9handfWTF0UmhobmN5VC02TlpGeE12X1FnRWhVcjdLVGNQdk9uLU5MV3VXNTVEZWhzbmJ4SGczTGV4dmhSSmxUVEJveDRfaEJWT2E5MHZUV3lGOWRHNE41ZDREMGg1TXBBVXJ3MklsYmlYOXNucEs1QUhLR0t3clJmRGNV?oc=5",
+   "data": "2026-12-04T06:00:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1v08y2z",
+   "titulo": "As notificações de remoção da própria Take-Two praticamente confirmam que GTA VI chegará ao PC",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSWd2Rkh4V1kxRVpNU1Z2MDFnM0FCWDNyR2k4RkJrLV95cWVIZmdCRmFXMmZEcHhaWUNPQlJ5d0Q0Y3dDZHRPLWRqOVJnbzFlUmJMQmpuU2ZURGl0TE9fZElzU05hcUhSeXVnaEswT2dLNXlRMjZCYjA3RTlCYlZNS09tWVNOXzRDMW1lUEdnMFBVRmNZRWVabDhoSkgtRm9vNnpOUERRN3kxTTNQcjJIcGZiQkg4OWR3TFltWmd5aEUzT1RZcFZ6aVR4ZkEzOHgyRnlGUUtyWQ?oc=5",
+   "data": "2026-12-04T06:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "dmjwd8",
    "titulo": "Nvidia segue sob escrutínio bipartidário enquanto Trump apoia Jensen Huang e pede ao Congresso que conclua a investigação",
@@ -1805,43 +1841,6 @@
    "data": "2026-12-03T09:48:23.000Z",
    "cat": "IPO",
    "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "bke7qx",
-   "titulo": "Mercados asiáticos fecharam sem direção única, enquanto investidores acompanharam investigação sobre a Nvidia",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSThjRFd0WG9Fb3U1VUJsOEZhRHRBemczbmNYQmMzelFoZFNVb2NoTUhBWm9pZGZtb3pSR3JXdWJhbUx4OUxpWmN6ZGlYVUhBbnJFQ19YVGIxN0Y2VTBmN01rYUpQOGZadzljRmFUOE1rY1pFdTRGRjhjWHBXSG1qaXhfS1lDSUJab1FsOGE4aFp4MFBIMERSNEdLV0lpSVg3UkNLZV9Ja3YtWFhGVk1BcURTaHFHOFlPdHk1alhaUXNpQjAwM0J3blc4aE5GeUtuREJJUlJxTDJOYU5r?oc=5",
-   "data": "2026-12-03T09:25:30.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "11498jw",
-   "titulo": "Retrospectiva 2026: o ano das mega-IPOs, de SpaceX a Anthropic",
-   "fonte": "Invezz",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV0pOaXNqR0NsbmZFakhmUko5SzBZcGpFdzZFUUE5cEF5TW5NRkN2VnNpZjBmZURLQWp6M2VNdVdFTU9MeWZaM0JuaFFFUzd6WkdjQXlvUmZJU0dmMi1ORlRWQ2Nnem1PZDJhamIxM09kVW9VcnBCZS1PcGZieEU4bllxaV8yd1dLRXBWTXFHNnRTRlFzWExrZ3J5Q2RnVlBEWWpWU0d3?oc=5",
-   "data": "2026-12-03T09:09:19.000Z",
-   "cat": "IPO",
-   "empresa": "SpaceX",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796304627787
-  },
-  {
-   "id": "djrbbv",
-   "titulo": "Take-Two tenta conter vazamento de GTA 6 no PC, mas grupo famoso cria novo problema",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVp4VERhUWhtYnZ4WXRyWm5oYlRZTDJ1SWU0aFhWVHA5TlNOZC1VcUpXUjlxbElEV1ZlS1Zmbmh3d1ltbUJPUGE0T19XbmY2dkRCekVYOGxJOS1sdm1acHFqNWMzaDZqWnJuei1iXzBlT2Y0YjhmOWdTMWJ4S1RrQjVySFJaUjBqVHJ4S01HaTV6LThocVBlTEs1UjFnXzVONHc?oc=5",
-   "data": "2026-12-03T08:51:01.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
    "score": 6,
    "marco": false,
    "avisado": false
