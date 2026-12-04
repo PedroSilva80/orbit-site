@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T03:30:28.226Z",
+ "atualizado": "2026-12-04T04:00:32.531Z",
  "agendaCal": "2026-12-04T00:00:31.491Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -41,6 +41,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "18py77h",
+   "titulo": "O escândalo da Nvidia e a guerra tecnológica entre Estados Unidos e China - O Assunto #1859",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaGhrY0hzM2RGTVV0UEdQMkVHbzFHVG5OVUhmRk1yRmszbk9oM0tJbTEwNHhtLWYzbTcxTUotTkVyYUp3eXpzbzJzSzI2UWExYzctOTFPMGJockhyUHBhdHhFcFpmT1VXRHZsYjdLTVdkVW9BdGxDWVJfMmRHMzkwdGN5c0xOZ1VyWjFOTDMwSlh6NEJUS1dfb1Y4M0tRNzM4YlNsSkMyTnN4Wnh0ODlrUGNqVmhybno4dzB6ZkNzSEE5dWF1amtsWlI5Nm5jdkh6WWxuS0sxMlJkY3Q2c29sT3YtRUVaaHPSAfYBQVVfeXFMTTZqUFg4NWhCLXRSRmVwcDAwRHJCN0V2TW9YSXJKSW5KbEpjcmlhSzcyRDRqT0ZaSl93VE9lY0tLRVdSZi1CaGhyRHR4N3M0SnZxWXBsVDRVU0ZaNm5qNjI1SjNLUkcycGk5UmFrQ1pEV01vLUtFX19qVU1NWG5IZWI5WW9LZlJRRXBWbUJGNHgycy15dDZLekVVRlhoZG85S1dtVUcwLVZ3cm9UUXJTR0ZoU1RpNWR1ek5keFlqdC16aEZTU2ZpZ0UtU1NidEpydzhHZUI0YnhuVHluZ2l4WEU5cjBBTHJ6TGlKbjRSMnpLNks1SVln?oc=5",
+   "data": "2026-12-04T03:30:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Nvidia",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "66ykz0",
    "titulo": "Cheiro de esgoto, lama e atletas com febre: os pontos ainda sob investigação após corrida em Atibaia",
@@ -1831,18 +1843,6 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "pz06qa",
-   "titulo": "Ações sobem pelo sexto dia consecutivo, mas preocupações com a Nvidia e o Fed moderam o ânimo do mercado",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GVzFsQm5PN1hCZHFrbWlCSGFyU3FEV3lTMU1IZG1TSlN1aDJGS1ctR1p1YktyQWJkQmIzWTRUYkRmcXI2aHpDdzBuNWV0T1VOcHBHZkd1cXc1R25OUU1CQzhoYlplVllmTG5MMElsR19oaTV0NUxN?oc=5",
-   "data": "2026-12-03T06:24:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
