@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T23:00:32.719Z",
+ "atualizado": "2026-12-04T23:30:28.138Z",
  "agendaCal": "2026-12-04T18:00:36.352Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -50,6 +50,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1jp846q",
+   "titulo": "18 empresas que NUNCA deram prejuízo e estão sendo dadas de graça",
+   "fonte": "Investidor Sardinha",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZEQ1WU1RZldVaWxWeXlyeERpV29EZkpjSE9WSVZRQ0Z3TE5xcWZMeFpLN2ZwVjg2ZlBMZ3BMY1pfYi1MQ0NucmtlY0hSZDJHVXViT0JsQVNSWjN0dW1pMjJJbnRaTmdiOV9QemFOSHNZemhRdFRwX3N0NFpIbVRsWXR0WXRpYmZ0SzB0VWdaZk9zSndqZEJ5NXZPYUYwcUZpNm40eVQzX0ppaGJi?oc=5",
+   "data": "2026-12-04T23:16:19.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "jch379",
+   "titulo": "Vivo lança o Vale Saúde Pet com valor promocional e benefícios extra",
+   "fonte": "Minha Operadora",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQTZOc1VsVXFZeW5YMmV5b1AyS09meXhERHZ1SVQtX2gxWE9lVmpLWTdxQ0d5bHFJdDVlRjhaMkJ2YmRHQk1uQTduRmNMSEhZU3VsU0pELTFfQlJiVVRYRXRBVkozNzVqLXlGMVpjSTRzWHFaU2FtcExTNldLNU5ZYy1oNEdtQ19BbUpwREhKOVZHbHo0ZVdnb2xuU1dNNzVpc0FuNENob0lhRDJuUFZIV0cwejZfdw?oc=5",
+   "data": "2026-12-04T22:59:25.000Z",
+   "cat": "Lançamento",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1quq8wm",
    "titulo": "Vale (VALE3) com desconto de 35%: BB-BI volta a recomendar a compra da mineradora. Vem dividendo aí?",
@@ -132,6 +156,18 @@
    "empresa": "Nvidia",
    "score": 8,
    "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "1s7jeew",
+   "titulo": "A Nvidia adia a apresentação do formulário 10-Q enquanto o conselho investiga o presidente-executivo Jensen Huang",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TUnZrLW9WRS1ETUZJZ0VnOEJtb00wSnBlamNaeXoyMjZLUFd1YjlncXBsX1Q1b2sxQm1pYnpzX1hMWG9Ma1p5emoydDIyTEJ6bW9jNUhwVzc2Qmp4QjVNTnc2Q1VIcndlMmtYdTMteUZTX2lYQllR?oc=5",
+   "data": "2026-12-04T21:49:21.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
    "avisado": false
   },
   {
@@ -312,7 +348,8 @@
    "empresa": "Nvidia",
    "score": 10,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796427028138
   },
   {
    "id": "fbaq8l",
@@ -660,6 +697,18 @@
    "cat": "Resultado",
    "empresa": "Nvidia",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "nprvlu",
+   "titulo": "Descubra quanto a Rockstar gastou para licenciar músicas do GTA 6",
+   "fonte": "Conexão POP",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSGM5cWFQdl9JZEp2bkJIdGZJVXlBOVdGMzBkTDlDMmhBU3F3TFBUcnNPcTRGZk9RSTZLNU5VckdFNWx3N2ZUWm1BTmgweXd1TzB5emNiWFpWTkI0NDczXzZMalF6Mk9Pd0IyRjBKQ3Q2emFMNzVKQjRWRnhtWFpuQ3pWamZwWGZrNHctSXJ2Q2ZOZTBKNzJV?oc=5",
+   "data": "2026-12-04T15:49:58.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1806,55 +1855,6 @@
    "score": 8,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "1xhqi07",
-   "titulo": "Disney (DIS) elege Doug McMillon, ex-CEO do Walmart, para o conselho",
-   "fonte": "Visno Invest",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZk1pbEJTbl9Wal9obC1WY250bFFGQ0NHNWhJX3lTYVg5YWl1c3RGQk5RV1U4MUFYU1hUYy1Ba25OVEpnRk5JVW9ZQWdIRHpqR01JOGpJVU05alhrLTNZZVlMdnBJMkx5SlpGUGxyM1FUeThDZ3lwQlZRUU9jUEJSd2pGeF8zX21fcEZac3l4cVN4ZVFOcWJ4bWdoZW42NS12MzhLTQ?oc=5",
-   "data": "2026-12-03T21:20:36.000Z",
-   "cat": "Liderança",
-   "empresa": "Disney",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ehr7t6",
-   "titulo": "Ketchup de GTA VI: Heinz recria garrafa GORGE",
-   "fonte": "Acontecendo Aqui",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVzROUDUwYTVEQkFBTldMMUFDYjNrak5PSmJoOW8ySEN6d1YtT1pUN3VnWlpOUUhYVkNxa2hjZGppRGhBMzRtRkhPWDUxZ19vSVZCZHdqVTg5ZWVaNGtfOW5CUUo5MWlCWjNJRElnZE10MllFeXpVR0dlalpSV0lyVzdUSHNLUmlfWmFiaHB0MXYtZkMyVzBJN1dhV0ZadU1iRE9vZ0Z0RQ?oc=5",
-   "data": "2026-12-03T20:58:52.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "8f3apj",
-   "titulo": "Petróleo a US$ 95 reacende pressão para Petrobras reajustar o diesel",
-   "fonte": "TAGD Advogados",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMTg3b0o1eVpRMTlnMVZuaGpEM1RxMnBlZHZNcENMM0JBTVlmLVQxeWQ2WmhsRi1oWEgteHhqRHcyVFdIT1gyZjRiVUhPbnNBYllDd08yVnlCbW95eWZhVjYtMk93Y0RTRGlfYk5MTGFWUnR0Q2VIYWJBRjBZSDJ6SUdTVjZ3UzNBUFJIOGExNFN2MzltdXc?oc=5",
-   "data": "2026-12-03T20:50:54.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1b1xxoq",
-   "titulo": "Trump demonstra abertura para novas investigações sobre CEO da Nvidia",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMXVndVJ6VWpIeEx3TEw3WkZib0pxYmppRUZwRFpIUEh1NE12VkVyYnNHSlF4Vm5ucjVqd3FlOWlhcmhhazNxV3ZaUXRXNlhtSTlkZHQwSXNXMFc2VHZ5clRLSnNTbkF6NjEybVhIRHZPV3JBSmEzY24wbDVOMkU4Y252Zk4zUWZwZGQ0NHJnbXRPWk52RkRnNUJoNzExVEF4OHRtRU5LY25jTXp1TFd6NWpfVQ?oc=5",
-   "data": "2026-12-03T20:47:07.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796338834191
   }
  ]
 }
