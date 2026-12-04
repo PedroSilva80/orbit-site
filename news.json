@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T13:00:34.560Z",
+ "atualizado": "2026-12-04T13:30:28.454Z",
  "agendaCal": "2026-12-04T12:00:35.775Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -51,6 +51,54 @@
  ],
  "itens": [
   {
+   "id": "13t1qu6",
+   "titulo": "Vai ter GTA 6 para PC? Grupo de pirataria desafia Rockstar com versão não oficial",
+   "fonte": "VEJA",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNGtyWHZDWlVnQmo5dEtKRVFFUXZsOU1XQlF0dEpweGUyYWJwczFhVkQ0THBDc20tRTdmLVBiX0ZLWXd2Ukd2aEwxWFVsbEp0bjlaU0pFLTJfZnFxcDBSNDMxV2hQQWU2SXVkTlJVY2NCVUZjQlJzLWY0bElUT21mOW5vZHJyWXpnQjVNTHg3b05Nb1daTUc0MWNSbHpTMlV3Smd5YUF2cEZwNXRhYk1sdTNJT3k5djRQaVE?oc=5",
+   "data": "2026-12-04T13:26:31.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "4cv9jo",
+   "titulo": "Best-seller na Amazon, jornalista Bruna Bârbosa lança livro no Rio Preto Shopping",
+   "fonte": "Gazeta de Rio Preto",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXJydFY2UmNTVDJmQlpmUENTNjVySlpEcFc2aDJwOTVTbEszcnpkWG9paS1tTDdZSjhJVjNlQXRENDJPMnNkMzFsTEk1Sk9COFp4RVZOemVjWXlmVGFsLS1rVE5DbTd4RUtNdFNsVmpVVVdvUXBkSy1Od1FtMlFnMThNVzdSQ3ZJM1pQR1paNVl1dXpkNlYyaFRTa3hPTVRORU5XekplV2d2c1pYLVJpUEtOc0RnTktY?oc=5",
+   "data": "2026-12-04T13:22:16.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1i83v3i",
+   "titulo": "PRIO: produção de petróleo recua em novembro, mas novo poço em Frade começa a operar",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX181VGZheFQ5SVVQNnh4ZXpRNkwwbjlBQzQ2bGJQNW00dkJoWEpjWGZpSzRIamhiSlVvT2FOal9KMVRwa2dvMnJmMk81LVltYlRqMVBvVV91MXQ1Mm1wNVZMSlI3YmF3UUhSQVEzQzdJWk1oTnhQMHlWblRSemQ5NVdMaW5nVHA2dlQ2U3pnNU5VWG5PODUxSk5VT09pWlZWYnRlcThTZ29jelYtTWtKa2tPdndnRzkzUGc?oc=5",
+   "data": "2026-12-04T13:20:07.000Z",
+   "cat": "Mercado",
+   "empresa": "PRIO",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1xh1myn",
+   "titulo": "Selic em 13,75% e inflação em 6%: Itaú BBA revisa projeções para 2027",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHpMcDBGR2I1dW9DNVV5aVFNRm8yQmp6aFFQaWVfVmw4UzlnYnFJbmk5WmpJUWt5MExGWGRReUctV1JScUEtVURfNDh5WHV0WjJBaHFRSWxnbkFwa05zSUpFRnMxMmJwX2xKWlNSeHJKMFp4TUNOWm1zOTFjMjBRbGRkN1l3MTNCTFpkYUo4ZzJLNVk5djBJVTNkRnduZlJnZWZr?oc=5",
+   "data": "2026-12-04T13:20:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Itaú",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1x1eq1y",
    "titulo": "Petrobras lança jogo sobre transição energética",
    "fonte": "Acontecendo Aqui",
@@ -87,6 +135,18 @@
    "avisado": false
   },
   {
+   "id": "542k7o",
+   "titulo": "Ciberataques contra sistemas de IA aumentaram 800% em 2026, revela pesquisa",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGRLUU1RVHN6cUIwdk1SeklZbGtWZGVrQWhRcDItUG02SG5uTG5XdzR6cDRPZlE4b3BrVmJaakhjeW5MOWxtSWJ0aHN1WjZfX24xSEcxM0VGVVJ5QzdIVlpZMXZDR2I0MmFsdGxkVDZRVzB1T3dXSS1uZURhdTJZSnhPVjh3eEItTFRQa28yTUlfRG82M2hhUTRxQ2NWZHBLN2YzLXJWc1VNUWRCYVdPeEs4ckRMVTV3eGNlRV9WSkNFT3fSAcgBQVVfeXFMTnBMRjZuN29wbUkzOTVVSVB6eW1UZXlsS0EwOThjaERYaUdWRUtuUWsyS1lGa1FZYXhqSjNNcnVHRzRxempSbjJQVTNRellmTElLTzk2T0pxRHYyZjMtYnVDRWRFR0N1QXloVWhrbDZLVzBrTlpRd0VKWjh4ckZVX3l5T2FKMmVDaWtTSHFSTk9ZSDc0c3QyQlJiUVZ2cm55LWVBMWttTEdrTkRMbXQ1MDRuajRnSmowYTU1QkxxSFQ5djNQVGx0SWk?oc=5",
+   "data": "2026-12-04T12:30:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "10z27gg",
    "titulo": "Itaú lança alerta com IA contra golpes para clientes PJ",
    "fonte": "Let's Money",
@@ -116,6 +176,30 @@
    "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOXd2SW8xdjdVR250UU5VUWU2N3ZjUjJkbFBvandONEdxcnVNV1ZBOEJoZ1Vkemt3SnBfVGdoU0k0Z05wM1c1SDUtbmJLOF91Zm5BaEY1em1hWXhySVRRZEVEOU12eEtEczAzMjg5YjBXZzQycEFVV1RJb1g2eXNkM0NmRTF0V01ValdZa1drakhKNGw2aHo4V2dIdnMzUDRqTkU1dV9RZ2ExQVNNejFLVnVhNWtGRTZmQVFBTk1zYnpybm4zOHJoMDU2dnU2b01CZ3NTMWMyYWo?oc=5",
    "data": "2026-12-04T12:11:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ivn7zm",
+   "titulo": "Mulher devolve compra da Amazon sem perceber que enviou o próprio gato; animal viaja 965 km",
+   "fonte": "ND Mais",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90VzF2YmZPU0J0cURxdFNQRkZtR1hvWk1JZzJvMG9USTN1U3J3Z2QxU0pCNmUxM0lYcUZVemNFOFBRdWZvQkljV0l6RUhKMV9PWThSb2lFNkFHV0lDLXZwcmFqWmppWDdsVFNuZTI5TlF5Y3VmSUxn?oc=5",
+   "data": "2026-12-04T12:04:46.000Z",
+   "cat": "Corporativo",
+   "empresa": "Amazon",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "5ni923",
+   "titulo": "Take-Two acaba confirmando GTA 6 para PC ao derrubar milhares de projetos não oficiais",
+   "fonte": "Hardware.com.br",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzcVF6cFZMMUtwVVhpQXFULXlqUDVvWTZ2TV9QNGFVTzZhVi1ET3VldUhjQ1JYNEEwRl9PUzZCV1B0Ri13TkVHUVNRa0drVTVvWlBFVWpqQTFZOFcwX3dmenF0QmZ2SGl3X1Y2M2l0RzA5TUhGQjhtTw?oc=5",
+   "data": "2026-12-04T12:01:06.000Z",
    "cat": "Lançamento",
    "empresa": "Take-Two",
    "score": 6,
@@ -1769,90 +1853,6 @@
    "cat": "Movimento",
    "empresa": "Amazon",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "s7wg5i",
-   "titulo": "Ações da SpaceX e fusão com a Tesla: por que a troca quase dobraria o número de ações",
-   "fonte": "FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UeVJvM0dJNVVYZ0Z5Z3hSbDhITThIbTMwdnM4RGVSTUhRc3FFS3lDOHBoZGFFZEJDdkZkTEI3ajRWZThhLTVaLVFxekhpSENfMGUxa1AyU0gzMkFKUlU1d2JfcTBlbjItY0hQZmprT2xfMU1pNDNv?oc=5",
-   "data": "2026-12-03T13:25:39.000Z",
-   "cat": "Corporativo",
-   "empresa": "SpaceX",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1egi8vu",
-   "titulo": "Após fusão bilionária, Warner pode perder metade de seus funcionários nos EUA e no Canadá",
-   "fonte": "NaTelinha",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaGdIcVV1YmMzcnlYSmpxb0xoVUIybk9lSzBwWmV6OHJTVWgzbU93RURUVk9YNU9ORWxERHBsU1dZRll0QWRYeUpfYThBZlZFejktQ2JTMndkWm43d2hZU2kwUTU1bkZVaGlrNnVHQjU4Vm9weFZRcHJWalJwck5RSW5zQ1FnSHp5a2tXS1VOek4wSTZINlVuTHlGNHA4Rl96MW9WUVNWdHZJTFRMQ09fUnhrLXhhaFhRYXphRzBqY04wM0NZZkxnX1JJS1M4N3lOYVd0TjNHeDFvandZQ2FJRtIB5gFBVV95cUxQLUMxeXVUQjJPc3d5MU5ITVBxdzRKRnJFdmJHNWVhcVR0X3BPV0tNUTlEbWtIb3RqUWZoNnhBMWpsMVZJb1RUSjl0X1lGTlkxM2RiY1FWWUJDZVJTZlFZT1BoWnFscFlzUVd5SnJPSUc0X2RGMmYwb1FzMFZWZDQ0akRBMGd4WHZ1cVRVYmhrQk9aQ1JKdGdPcDFhS0xYakhWLW9neWF6Q2IyUFRQcWtjajZUZ0pfWnB4YzhSN1FFT1lKMGVmYXZWdkttZEVlQzZzVmVNS2hNM1dEQWRRbDhnZGltQ05yZw?oc=5",
-   "data": "2026-12-03T13:23:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "kgagwu",
-   "titulo": "Administração do IPO do Porto garante que espera para realizar biópsias mamárias é de 28 dias",
-   "fonte": "RTP",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNlFvTFZCdFo2STk1ZVJMT3Exanh1VzV2em8teGFlaW9GVUtISV80Z2RFOUdTdU5DYkZabUZrVTFMTHdvRVZtemdGQ1kwZGZFd1VpVDVjNTdrbl9UQ2E4N2NiY3JhY3NNVlhvMTA0cm1aREZubWZGTVR1c2g2dkkxeC1CY0ZUNTlTT2gxRUwtcW5qX3R0bUJFS1hVRURKbjdIZmJoTkU5bVBIVWhzQkVZYV9EM055dWZOblVYd2hRNjdQbzlxOHpIU1dkVzhaa2Ja?oc=5",
-   "data": "2026-12-03T13:22:23.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "kb8s44",
-   "titulo": "Meta lança Muse no Brasil, IA que envia e-mails e reserva viagens e ingressos",
-   "fonte": "Alô Alô Bahia",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZVhTUFdITGRma3pPUXdWVk4zWk01MXd4MzFNd3VGb0RCMGdGbFBLOWNidmtDWHhhTk4zcGxKSl95cDdsb2JLNDFHWGx2R3E4dFhUTWhQZmRTTjZJSm9sa3JBRzNHcl9qcUdWUnFUcW5FMFYyb3FUaWdrbGlGWUZhYTBsOFdHblJNVV9VYkxrZTdVeFkxeTlMM0g1RnZ5SENJcjNudE1fTFRaWGZrZXlhSm10Q0htVEo4ZGc?oc=5",
-   "data": "2026-12-03T13:19:10.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1d8not1",
-   "titulo": "Avaliado em US$ 3,2 bilhões, Strava ganha investidor com histórico de pré-IPO",
-   "fonte": "NeoFeed",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORlhPUTRPandqYml0M1lNQXF5TmR4MWg3Nnk1MVFVVEJGZzJkSkdwZkx1Yl8ycGp0dUZnd3BxeXBUYUEwdm1HaWdHSjhyMV8wV2g1RU1TZ0MySVRKalpvb2hubmwtZmJYNlluYlVocGpuY1Y0azRmMk9Da29RRU5qaWlrOUZjZjFFQXBISlpfUnVfRFZSV0tOMTZNQzhLcEJ5NGhFTE05XzI5aVk?oc=5",
-   "data": "2026-12-03T13:18:00.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "9kocsq",
-   "titulo": "Revap aumenta processamento de petróleo e deve produzir mais diesel e querosene de aviação",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVksxYnNpMnlzWEsxQUZCRWthWGV2b3NQWWhDY1Y0ZmVIUl9HM1VLM25JX3dEQjdrM0d6Zlh3ZkltNURtUVp5b0tRZGFiQUdfU3lWc1RwSFRBU2x2M1Y0OHd6WXloTUthV1dNTWxINEgtWWJSMFhXOUlwdXpvdklMcEpFTjhia2NnVHJ2MC1IYjlRODFIS3AxY281U1lWMjJiQXcwN3pfSUR4b0MyT3R5TGh5V0RvQUJ5UjFRWEwwemxzUGJ6MEVIbkU0RWFsY2tBQ2xVcFNfSUh0dGFoRGtVU3V1WU9Yc3J2NFFpc0E0RVExQ0FZ0gGDAkFVX3lxTE84QnFIaUtwdEQydzlDanNoVHZvMGc1UVAtNDk0clg2SjFRZk5xNEhGZ1ZaQjlaU3hLa1ZCeW94TzJ2aG1uOUNVNF93OEQwUmxwMUdkNE1SSFFiY05JcS1pdHJEaVhpeW45M0UyZnZqV21YWjRHblJoUWFZSWFwc3FfdXpnVTFCblQ5cTlQS2VtT1djdXdSbnFYaHVkal9ONGxWZ0w2ZktURTBVU3A3em56Y2xSUEp2NGdGazlJV2tpdGVjSUtuei02MThpTE9MSmxnVmlfalk2b2c4bS03ZjljM1FIYnlNVElaU3N5dXlNUGpYNUxmdUE4RE9Vb3lHTGd2UGs?oc=5",
-   "data": "2026-12-03T13:10:51.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ftbrv",
-   "titulo": "Rockstar teria usado bônus de GTA 6 para pressionar trabalhadores contra votação sindical",
-   "fonte": "gamepad.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9xT3RoXzN6QUs2NXVWVi1oSmN4aDBsaDh2U21ya2pocVk1NVFHQ2JHV2N5OGVfNTRxbFo2THNWX3c3RXhyNVE?oc=5",
-   "data": "2026-12-03T13:10:15.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
