@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T13:30:28.454Z",
+ "atualizado": "2026-12-04T14:00:37.344Z",
  "agendaCal": "2026-12-04T12:00:35.775Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -50,6 +50,78 @@
   }
  ],
  "itens": [
+  {
+   "id": "1mopv00",
+   "titulo": "IPO da Anthropic: datas, ações e valores da oferta",
+   "fonte": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeGtKblB5X2prZGtKb0ZFYUtleEVjNVpPSWJlMEsyempnTzRqdnV3WVpDTnBrRXVBSlllX2xaQjV4bzAyb0sxYzFrdjRfajZoZF83UE9aVmdrLVp6cjgwRXJpVnNmcGdpUXdKclQ2bDhuTFljWVI3QWY3TXJRU3hac253MTJXU2hFUEV0NW0wN3JzU2MwYlhOaA?oc=5",
+   "data": "2026-12-04T13:51:58.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1bn3fzq",
+   "titulo": "Itaú vê características de estagflação em 2027 e Selic parada em 13,75%",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZjdXUnJUbjZkSHNYc0daZ1VRNG1ac002RVg5VzBPZVJtSmYtUE9qeDA1OXljTDlFZU00Zmh3eW5OU1N3R1dSdmNWSHZRUEYweDNvQ1lZbTMtcFJLNzRxZ2tWVmtRNS1TUFN1ZVFGMDFmZ0lLeGJOa3JtSVF6VHpETjlQOHVMSGpoNHRRaXY4S3hkZw?oc=5",
+   "data": "2026-12-04T13:49:35.000Z",
+   "cat": "Mercado",
+   "empresa": "Itaú",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "11iwdmb",
+   "titulo": "Luis Enrique diz que “já zerou” GTA VI ao falar sobre os hábitos dos jogadores do PSG com videogames",
+   "fonte": "Goal.com",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcElrVkRZd01GZVRHTzVXWEVMWXh6UnJHQ0FGSDY0NlVfbDVrNDdtRzZWcU8xSUtDU2Z5OXdGaVJhb0x5UllCMDZ5Z1FxZ09la2tNMGdJUHJQaXNnNjFuM1lBdXZaaWJURU1JVVFJaUxscjNTNTNLeGlLdUlKVnlSRXdfUXM1UUd6RXd5YlB5V3hBc0xWUloxd0NJRkl6Q29PZERyYVhXNUgxbWlQLWp2Y0VPWUJuVjFaUnJEaWo0N0NoTHhadFFzTHZVek01QWJVVmhYbDhBbHdIR2g0TldyNUxsanVWdHdzVmdpdA?oc=5",
+   "data": "2026-12-04T13:47:30.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1yop5y5",
+   "titulo": "Como buscar lucros com o GTA 6? Entenda como investir na Take-Two Interactive (T1TW34), a empresa do jogo",
+   "fonte": "Empiricus",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTU9UbV94c1JmX3JES1dJYjhiYnc0ZkxyaHJ1SUo0aUtkaWxIUzQyaXhkYk0zeDlfbkt2T2VGOG5xdWx6eVhmQnVLaTFuQnIzczVOa2dtNXA5M1ZHS1BnQ2Z1Wl9wRnU3Q3NVUmh4cmhDVEtNMktQYmMtWUlfVUFtVkNQVDlnM0ZKVGxITU9EbjczQm1fcEVwdjdzNVF6SjY0OEp1ZVRwalRlT3BVNGhhOVZzcmxkdW5OQUhLQXY0dDRHNkdYdE1ZZ180ZWlNbEx5eUJSRjBna3lXQkNmSVllaDE2ZTlVX08zSmpJY0sxbkpWNlF0NXc?oc=5",
+   "data": "2026-12-04T13:47:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ero8j1",
+   "titulo": "Após realizar maior IPO da história, Anthropic será incluída no Nasdaq 100",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY2JScHhGVVR6VzVPMklHWFRhWFVlekFCWXlHak5sTmdYSjN2Nk9rSEhHX1U3WS1wNXlkY0lHVG1UcEtQS0tFWW9HdGJzTzMzUjY4amU2bUhoa3Q0dzh0QVI2QWw0bjZYYjBQcWlMZ040TVB2bk1hWkFnNXIzZzdNNFBqWDlWaW5MSDlWeUFkYWg2dmVLeDR1TF9CRDl2cGYzUk9NMi1xOUNscjNYX1NJTUgxeGZXZnE1WlpacDlmTDM4VF8zS09tYnhWdWfSAdIBQVVfeXFMTlhhMHN5cVpVcU0zdXNPVkQtay10VTRMcUJMTU5qWDJyNjJhS3Q5eU1vTzNFdGoyazlheWtpSjQwTzlySkNSMG5aNzFzRzhlcmFWY2loUmhXMm5QVEJBZUFVU1FOcENmWmV6T3JUaWwwNEVacG5RUlYzaVMxbW94UEFwcU9iOHJ4WDNlNGN6Z3VaMU1CbUNVMldWOTYweDR6TGF0MHVOLVNvMlVGRF9wS2hMZnl6YTFaU2xfTjhScDhaZEhRMlJJT1VkUEdvWnNmYmVR?oc=5",
+   "data": "2026-12-04T13:41:42.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 10,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1lsbrwz",
+   "titulo": "Quando a tarefa adiada cansa mais do que o próprio trabalho, vale o conselho de William James, filósofo e psicólogo americano: “Nada tão cansativo quanto o eterno arrastar de uma tarefa inacabada”",
+   "fonte": "Brasil 247",
+   "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOU21NeUV5SmlaVnQzQjkyNlNvTW91QnNVRl9NNWtoSDhxaFA0RTNPd2pobE1EWUFueFNFZ3lhVFlSUTF5STJlTE1WQ0NrRlRNV3FvXzJTZnRHUnV2S0pXcUVqSG13dlVOXzFaWU5GT05QT2RXUlBqMUpEb1c5X08xU3JUUzZ0aGItS1kyenFoQ1lvSTR3b05QMTN2ZDRpVU43S1ZtSksyQ0R6c19rT3IxYk1uS2JnazM5Y19MdzRvXzJfdGp3YzJMdmJBeHZPNDBUZy1KQjljTU1SZnFTWFJRRTAyb05YOHdlQVVlVjZuQjBWamFKNE05akZyVHBBZUcxTWd1UEh3eEk4NU8xNEY1TUt1UDZHYVhjaHhxbW1sWTVQck9EQ1QwaE12N0pVVWpLZ2l2MTlHM0t6OEdaZlNneFF5ZEJZYmp3Q204aGlvck5QUkR6N1pYUUF4TUU?oc=5",
+   "data": "2026-12-04T13:35:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "13t1qu6",
    "titulo": "Vai ter GTA 6 para PC? Grupo de pirataria desafia Rockstar com versão não oficial",
@@ -132,7 +204,8 @@
    "empresa": "OpenAI",
    "score": 9,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796392837344
   },
   {
    "id": "542k7o",
@@ -1781,79 +1854,6 @@
    "empresa": "GTA VI",
    "score": 6,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1urrs9n",
-   "titulo": "GTA 6: Rockstar confirma 33 mil NPCs únicos em Leonida",
-   "fonte": "Última Ficha",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uNUFGdDRHV2thalZwbDFWbnpQTmptVjAwZjhWdW4yTGI1bElqTGdXaDFmUEdDNklhdlFXMllrN0dEVnk5amM0U2pRUUpaWUtOMUdxTmZaTEl2T3k4cU1hcUVLTXM3UTA?oc=5",
-   "data": "2026-12-03T13:54:36.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "4e057k",
-   "titulo": "Rockstar derruba bases de GTA 6 para PC após vazamento",
-   "fonte": "tmc.com.br",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GaDhMRWd4RFBUZU00NlhJYkVXUk1ndkpNdjI1X05rR01MUVp4RW9GREVJOVQzTUJQMDV1ZzdGSDBJWmtZSWRId2Y0MU5xaTBwVzJjUjNUZ0oxdVd2WWdLNDQ1cHJqZUQ2SXluQnZDLXdfb29X?oc=5",
-   "data": "2026-12-03T13:47:49.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ok5atm",
-   "titulo": "Rockstar deu dica sobre grande reviravolta no início de GTA 6 sem que ninguém percebesse",
-   "fonte": "IGN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYVpzNjNGd2xKUnJqTWQwOEhPTlBuMm8waGxhREV6ZVB4ZnhRREF3QlY1SF9IZ253NWVQdFpucndJNXYzbUZVUDBOa0M4ZHh1bnJ4RDBucW8zSzVzQUowU3BDZEhSYjllaWRqR3E0dS01QlZVd1g2NnJmWG1YdVFjVEhuZHBMTHUxYjVTS2F4RENxT29FLUNvdU01TWUzNmRBYTR1WG1HN2hROEJRbFBodFFUWFFNRm9EVE1FWjZ3RzIyR2ZxREJYZTkyVWlUR00?oc=5",
-   "data": "2026-12-03T13:47:34.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "126m2s6",
-   "titulo": "UE acusa Meta de falhar contra golpes em anúncios e ameaça multa bilionária",
-   "fonte": "UOL",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSFMzYmpPV3V3Mk9nYkFFUlVwVmc4VzRsQVU2eXg2RVpCcXlJVjM1TExlQXh0S1p3ZFBCcmoyUk00MGt0cE5MQTF1T3ZjZjJzbnZJeWp4czNJVy1vX21pRnBXbncybTRjRTdWV19RdGJQaXdlVE1Fcno0UllYNW5yMUpNbzhxaWNVZVhyYzF5MFlyYWpqWXJNU0Zadm5CREFSdTFXZk9xWFE0QkxCQTFtV0Q1bVJ4MkVWcjdjMUVLeFBkWF9IZFdJSnlsbjBONFZucmc?oc=5",
-   "data": "2026-12-03T13:35:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Meta",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796308231030
-  },
-  {
-   "id": "afvxr",
-   "titulo": "Luis Enrique sur GTA VI : “Je l’ai déjà fini ce jeu !”",
-   "fonte": "OneFootball",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSUpvcEh2MFU3MDZyVWZacTZ5NnB5R3VHV3MxRkZzN3ZEbUlXOEwwR2stWVVScnJRRzNxVmx1UldURC1TUk9ucHhBSmZGNk91clBlYk9KbnZCay1tNlgxUERyMlFMMDJRLVNfNV9ycjRYS2FFUmdEX1lVOW1NaTBNQ0UtNm1yVG5RcE5iVmlJZ1JBaDgwS2pF?oc=5",
-   "data": "2026-12-03T13:33:19.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "4k2ors",
-   "titulo": "Motorola Moto G67 despenca de preço e ganha cupom exclusivo na Amazon",
-   "fonte": "Oficina da Net",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM3ZFN0VWb3g1WnZ0RzZmVUVWVGVHdjNlLWdrdTZ5aUhqODdLWkV0RktldUtpdFZoaTFhYnpxcFU1ZjNyM3JIZ0NoR1ZjVWE4RVktUnVfYUotZTFPWTRJbzNhOHhYSzM4bGRUd29HWXFkd2xwVTEtVVgzdkNsVDNxWnBycmxTTGFwVkFyQmZ5MVBKOUwtY1Y4N0dZU1dkVUxncmFv?oc=5",
-   "data": "2026-12-03T13:31:17.000Z",
-   "cat": "Movimento",
-   "empresa": "Amazon",
-   "score": 5,
-   "marco": false,
    "avisado": false
   }
  ]
