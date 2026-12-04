@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T10:30:27.396Z",
+ "atualizado": "2026-12-04T11:00:33.048Z",
  "agendaCal": "2026-12-04T06:00:32.582Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -71,6 +71,18 @@
    "cat": "Regulação",
    "empresa": "Banco do Brasil",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "843ox7",
+   "titulo": "Anthropic bate novo recorde e desafia tese da bolha da IA",
+   "fonte": "Brasil 247",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYjJ2TXBZaTNINWdvbmhEZGFMWWtZTXJEUmdxR2NnQkhGb3Nmb1otUG14YS0taS1zVVlnT1QxRWdjTnlzeFpXcmVwZkhZVlczWnBscUd3dUI0X2pyS2Qyak5mRTNEZ3Iybk41MVZCY2FLUTFkVC02ejE0ZWFXdlRUM2dlSlNibzZLLWg3R2cyRkJPQXlsUGRpVUpNLTZMclJSdWc?oc=5",
+   "data": "2026-12-04T08:57:09.000Z",
+   "cat": "Movimento",
+   "empresa": "Anthropic",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1840,18 +1852,6 @@
    "data": "2026-12-03T11:12:12.000Z",
    "cat": "Mercado",
    "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "bmylx3",
-   "titulo": "Novo ajuste fiscal, petróleo, BYD, dólar, Ibovespa, mais agenda e pílulas da economia 03.12",
-   "fonte": "GZH",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPUnBmNTRPaHQtOHN1ekhqYUp6bWtsN0IzdU1MeTZJRHR4dGhVTDdqLTY3emtJNElYd2ZHcW8zTTAxR2RkVjQ4aGMyb0NSUXg0RjY1M0FZc3Z4WWZMX2VJckVtem1XdVlnSEpiY0FrcGtubkFoUzYzeFZnM0ttRTFQMW5DSVlMM3EtLUlLR1NMNE5lNWRsXzNnUUFodk9SZTRPVWxnaWtsN2Z6emlUVnVWRzdpTWJuUTdHVi1iYkNUOVh6U1EwdnVkYmNBOVZnZlJKQmhjUU5haV9ITlV2TUk0M3EzNTc1QmE2UHlpdEtWWDI1NWNwa184WlE1N0o5emxteHR1OEtqUTlCVjN3Q1QxcW1Td29ZMnRQ?oc=5",
-   "data": "2026-12-03T11:03:45.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
    "avisado": false
