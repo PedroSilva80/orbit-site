@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T11:00:33.048Z",
+ "atualizado": "2026-12-04T11:30:25.750Z",
  "agendaCal": "2026-12-04T06:00:32.582Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -50,6 +50,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1p01xc3",
+   "titulo": "Estagnação no 4º trimestre ameaça abertura de capital da OpenAI, diz jornal",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ1lXV0FabklVd3JyU2l3V1BrTXhST21xNWxleGpJcnhwX3l4WUZDRlNqaVNQTVhUenZaVUxPSWplakFwNFZLalh5VG1Wd3ZSRDR5S1FyN1dqWlN3bzdMSGxvMjNnak5lLUx0blZUb3JIazN1dHVIUTNrY3NscUpJMG9vUW5MLTUxc2ZGckQ2a2tSUi16d3g4YW1YNE9ZRHlrV3V5eUt5Y09aa1NjOG9YRmhEQTRWbmdhLThr?oc=5",
+   "data": "2026-12-04T11:09:55.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1mtdvk",
+   "titulo": "Resumo de notícias da tecnologia traz chegada de IA da Meta e avanço do Cade",
+   "fonte": "Agora Litoral",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTWJiaXNtWmkyZDRKMHhZakFPeTh0M3VFNjU4c3dFV3RjUloxRlZvc1ZDWTJnaU81X0tWUTdtbFdqWWQ3SVp1UUdwVVJyWXJPODBzMk9sdTVERmRmdWlacEpLRDdjaU1mUUh0M3VKRU9fZWEza3ozblJQRzdFOUx6d1ctWWg2emhIQXNQZVFHQ2EtcG03?oc=5",
+   "data": "2026-12-04T11:03:57.000Z",
+   "cat": "Regulação",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1ftd0hd",
    "titulo": "Take-Two deixa escapar lançamento de GTA 6 para PC ao derrubar projetos no GitHub",
@@ -1828,30 +1852,6 @@
    "data": "2026-12-03T11:35:50.000Z",
    "cat": "Lançamento",
    "empresa": "Banco do Brasil",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1dqhgib",
-   "titulo": "Bradesco Seguros lança condição especial para seguro de equipamentos",
-   "fonte": "CQCS",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMnVkTUNqQnBVdmtnUmNFd3JIMHY2bEdQV1dZSXBuNFB6b19VemdHZ05MVGtmN21fX3hEUXF0b3dZU0FRaHlEV29xbUNDOUllNVZWYzJ2dGgyb2VJSmlXLXBwUFhJTWNNcGd0alRubktTaEJva19OYUlOTG1QbVJVcEZlX25hTWpPQVduY3RIaVY3SzlhcWxLNHFVbmwwdw?oc=5",
-   "data": "2026-12-03T11:30:16.000Z",
-   "cat": "Lançamento",
-   "empresa": "Bradesco",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "8f3apj",
-   "titulo": "Petróleo a US$ 95 reacende pressão para Petrobras reajustar o diesel",
-   "fonte": "TV Sim Brasil",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMFMtSWVzN3o4N2NVdl9QakVuSzQwQUpNemtITmpVeHRTSlg3d29neUJiVWNNNTdkV0g2SFdsT0lGTEgtSXRHLVY0N0NGV093ejJ5TGRydnN3MmlTWlA2OE1zT0RkRzJTRS1BUUFtSjFLQ2ozQ21KSTRvOUNzaUpYRzB2SFQ0WjRRMkdQRlhNZ2c3RlNjcmtTU1BTRF82YllnVUZyMklzalJOWm9tZVZoRg?oc=5",
-   "data": "2026-12-03T11:12:12.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
    "score": 6,
    "marco": false,
    "avisado": false
