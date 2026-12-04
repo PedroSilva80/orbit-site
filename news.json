@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T00:00:31.491Z",
+ "atualizado": "2026-12-04T00:30:43.690Z",
  "agendaCal": "2026-12-04T00:00:31.491Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -66,6 +66,42 @@
  ],
  "itens": [
   {
+   "id": "lxyj9n",
+   "titulo": "Rafael Guanaes deixa o comando do Mirassol após permanência no Brasileirão",
+   "fonte": "ESPN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSVJEbC14S21VTHM5b2d3UVE5UjMwaFFraHotQkFYTUdjbU1TZ09kZmFmcFhlUzkyNThfOFlHQzRXbjJjbVhWeTNueUZGWTFMOUpFMHVhWl9Wb2ZnU3plc214Wko5OEtzLUVMMXZPanBoSkVNelZkQmxSQVcwallkUE1IMU9SQ2NCajFTUy1LOW14Zkh5ZnkwTmEyVk9uNnE1MEJPN2lhSnZyTGg4NjA0WnRXNHFIM1ZfNEpPand1bGIyRlNsWUwtRU10RQ?oc=5",
+   "data": "2026-12-04T00:20:11.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1pi81u7",
+   "titulo": "Hurst lança operação com exposição a ações da Anduril antes de eventual IPO",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVnpXendjMVVjbFlkQUM5ZUxIZHFueUFnYWk4TDc1eWpTNEQtcF9XY2xUek1RNlFBaDRDT0Q2U2Q4c1FBYWRrVUxpdEpuTWZnVHZsQ3FKNlNla2RhUTcwbHFiUWloT3N6X0tDS0w0WkxjMXhoUGRHTXhveU10Q2t2VDdfdmNsNlJzdEExYjA3T0ppR1NaYzZLclBkWE1ycXh2cEpFMjlnQXl6cFNLUGJtZy1LT2R3WkNOSVB5NzU1RE1JakJJ0gHTAUFVX3lxTE5BbWdKUmk1SmV2ZjFDVVdtcFJKOWxRc3lYVERTOGdIVXZ4U04xaU04TVJGaDlJQy1lMGptU29WUW5ZVmtLSENNMS03R2JGdTZYS2ZJelhLNDNoVmp4cjlxdFNZaUdTLW9nUFQwemgyRS1Sa3hVYWdmZ3JpanBPdnBneE11dWJwOWlrRGZJOEo4bWhBekNOeFZ2eUlsYU1pVTRCa21tVFo4OVVnQndKQVRaNlNNS1J4U01OZmR4OUE1ZzB2TkZqci1lTmRaMUFvTzZhb2c?oc=5",
+   "data": "2026-12-04T00:06:33.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "mzp16j",
+   "titulo": "GTA 6: pistas revelam 3º protagonista descartado e Rockstar confirma",
+   "fonte": "Flow Games",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSjMwQ1I0azdzUG1iZmItdlhmRG9XSUp2VC1oR0JjdWkwam9hcmdfVHRnbXNQVmV5VHk5aE1lWWUxZzZleXd0cF9PblNoblJ4WndKWHZuNG1xTDNDZzk4RzJYdWZlSklhdjJlbXBNU2gwSzJhdGdPdnVmTUx0V0Z6Wg?oc=5",
+   "data": "2026-12-03T23:21:25.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "c950m6",
    "titulo": "Vazamento revela quanto a Rockstar pagou por música nas rádios de GTA 6",
    "fonte": "Canaltech",
@@ -83,6 +119,18 @@
    "fonte": "radiogeekbr.com.br",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wNVN0aUk4UXExNXFtLVp3MHpwSUNEWkpYX2Y3NXFHQlc4cnlTamo0Q1pxLW5IYUVkOGJaSmNTbFBlejRMajRMUmtyY0RlcTdRemNGa1dtRUJIVkdETFo2ZF9MbnBodTdWMkZOeHU0SFRpaURoZm9wbEpGTFhCdw?oc=5",
    "data": "2026-12-03T23:13:36.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "b6z1vb",
+   "titulo": "GTA 6: Hideo Kojima recebe PS5 Pro da Rockstar",
+   "fonte": "Webitcoin",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3QzYyNUFaUXlLUU9iVWd1LVRZZGFlX1lHRmlhekxDaGh5bV85RzdXRE4xdC04LWx1UWtFdnFCNmFyczZzNkxjUVhmMXphQ3dQZnE0MVFGM3V5MERfOXBuUzFvS3pRQkVWN2RWdlpFRkYxQV9iZlByYk5POA?oc=5",
+   "data": "2026-12-03T23:13:05.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
@@ -109,6 +157,18 @@
    "data": "2026-12-03T22:32:00.000Z",
    "cat": "Regulação",
    "empresa": "Banco do Brasil",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "smaspk",
+   "titulo": "Fusão Tesla-SpaceX segue sem acordo, diz conselho",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYldSM3ZpSEJ0UnJ6U2FMMHhTTEh6c2NZSi1CVnE2THpod0pkSkx6YTZqV0Y2b2VzVG9FZ19ZTXlWVUZsME1YbTFvejNJWkRtVzRtbEU0V3BLR2NPdXNaZHY2WUEtRHpWTXFuUzFtSTNLX1gzRGRZaVowQ3hMNWhYcnk2YlMzUlJYeUEzYzdENHZicXRjbGVLTWJaUQ?oc=5",
+   "data": "2026-12-03T22:18:13.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
    "score": 7,
    "marco": false,
    "avisado": false
@@ -808,6 +868,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "yku83g",
+   "titulo": "Itaú Unibanco lança alerta de segurança para empresas no APP",
+   "fonte": "TI INSIDE Online",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUXJiOEhjUk9MNXRVRGR5bmcxdEd0SnJJTUxrcWR0TGhTSlpVa2dsbXV5cXZLRXpXOG9jYWtoTDhtZGpCTmwwNS1XRGVKZGZ4X1FVckhEQVRaTGFvU0gxRjN4UEZ4RWx0MEtYS05lUTJrdmpodUYySy1qUUNYbW1VVWptcHpEUUFRNGhCODlfYzRaMnc?oc=5",
+   "data": "2026-12-03T15:39:26.000Z",
+   "cat": "Lançamento",
+   "empresa": "Itaú",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1796,78 +1868,6 @@
    "cat": "Movimento",
    "empresa": "Petrobras",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1kjmbgv",
-   "titulo": "Jason Schreier: Funcionários da Rockstar rejeitam sindicato com lançamento do GTA 6",
-   "fonte": "Drops de Jogos",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc0FRRXhSN0FLNG00a1Z0dklXWk4yaHpmQlp2bDg0SExjb2dKdkxIQkprVk5VSFdLc0g4MzA1YTdvZ0tVYW5fMG9HcGUxUjlKbVZydWU0ekZwTEtZVDJZenlJWWo1N2gwTW5DU3JMdFdvZi12WXpYZHVYdUFwOXgzZFRuSlFXakl1dllWUXQxYWJQQ29HbHNVTFlzaWtpX0RQbTNRYUFMTnBVOVBzUDI5T1JMLUNrX1YyOHNneXpWdTVhU1FwdzVxcmFIaUhFM2s?oc=5",
-   "data": "2026-12-03T03:10:57.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "f1jov1",
-   "titulo": "Magazine Luiza vai da maior alta para a maior baixa do Ibovespa após eliminar “poison pill” de estatuto social",
-   "fonte": "Bom Dia Mercado",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONVM5OHRZYVhmd2RQaWdvb1pWRE1kcXA5Y2RIaHE2MVcwR2xsdW9qRVI5dWY2b0lGdm1OMFYtUDgyeTZZSy1Sckxwb1NqSEFBSUdEdWQxV3U5TkZkNWJNd2FsYkxqUUZDV3JmakFmZnRLbzVsV1RhYkVYX3RHRVNtckVnUHZiMFVyemtmR3RkZ2I2WXZRUTRzRHY0dHRzclBpbHY1dHJvQWR2ZmJOZmR4bjRsZWRveDRGbkFwZmhhdmhoclRKdHVYSWhkLXdyOWlzSTZUeEMxblpOSkFSTkNfTS1wVDdrQnBHNTRVaEZ0YnB0S0lzZ21ORkZoT3duQjQ?oc=5",
-   "data": "2026-12-03T03:05:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Magazine Luiza",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hfbepr",
-   "titulo": "Google lança Gemini 4 Live com respostas em 0,39 segundo e tradução quase 2x mais rápida",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNckZMQnJsdjdYMzczalpieEZhQXNPVndxVEhVeE5JNk5qemNyZ3lMelBnODVWTGk4a0dGTndhU0QzUHpkTTF6X3Eta3NyV1M0aE1ZZVBlbjBGd3E0d3VjMUpGZXlEeUZtM1BVZmRFQ2NBTXFpVlRYVzVSd2ZWVXRESTd5c283bWRNR0NQWjFJeVpxdTkzN0JkTDdJOEFrQ2JTVGhGYzJHOHc?oc=5",
-   "data": "2026-12-03T02:15:57.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1tffsrm",
-   "titulo": "Por que todos dançam antes de um casamento que acaba em investigação na Netflix?",
-   "fonte": "Revista Bula",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WX3IzbnpvUE5laUh2bTBpYU9mdWltT3M2bGFab1ViQXhnaDIxckcwbW9TQjNOdDBRZWFtZWFpOFRDcWVKVkNnUVBqVXFrMzhtOFZtbnJwaDFQcWszWFNiaVRjcndwS0t4RmxkQg?oc=5",
-   "data": "2026-12-03T01:04:19.000Z",
-   "cat": "Risco grave",
-   "empresa": "Netflix",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1sqpisz",
-   "titulo": "Positivo avalia aquisição para crescer em cibersegurança",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMU5adjBORTRFVkhabFEzOHFUZmJrQUFZX1ExMEdaRzVtUGNLRFpXZE5MaTNsVXF0Q1JRTm8tOExWV1lYd3hMSjBZYWtRX1hjVGN5ajNOX09qaFlqRTF2SnRVc0JtQ0ZhOHA2VUpYbE83WW5wMkdNVlR6bFVsNVdoVmxkRWtnYnY0Q1ZDWTZfVjZFaVJWX2MwYTN2SmozT0tOdzFNd2RNSEhPemMzVGfSAbMBQVVfeXFMTV9RTFVqVVozdzk3VjdQbm0zcGg2Zlh2Y1dldVIzUlRibVUyQ1AxWVNxVktjZ2p1RDhxQU50UkR5azVlbmFYd1c5Y3BTUkhINzlHbjUySlpWdU9XUTE0Si02bGdYN1N2VUNONFprSEYzRVRuVExjV1FZUVQ4WFAyajJLazVJN3RtaWVmc0VKTDVobzhBNEN0a2s5QkNxcWJpU3RYUnZ5RWN1TzdHdFh3alprQ2M?oc=5",
-   "data": "2026-12-03T00:59:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "16t8trc",
-   "titulo": "Dólar fecha a R$ 5,586, Ibovespa cai 2,08% e petróleo sobe quase 5% com tensão no Oriente Médio",
-   "fonte": "Jornal Grande Bahia",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcjRnaktVMHBEUnZmc1VmVG5Xa0QwZ2Vpc0pJa0hsV3lFM2lnZmNuWm1oVFZjSTA3LVJsb3VTekl3djBjVjd4VUgwcVpxTDhac210VDhJeHZJbkRycFh3R1FMQnI3cmxXUXV2cEllODFjWEV2ODRabEZVank2NVVQTlp5QTFKSWlfZ21NNmw5WEdPbXM5X3JOQVJkSTBkN0kzZndidXM2dmprbk9vVWNoWW5JUEFOY1V1cWVWMGlfV0ZJcEZBUXNqbjdvbw?oc=5",
-   "data": "2026-12-03T00:30:13.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
