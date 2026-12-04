@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T21:00:34.492Z",
+ "atualizado": "2026-12-04T21:30:30.978Z",
  "agendaCal": "2026-12-04T18:00:36.352Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -50,6 +50,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "pep4a2",
+   "titulo": "Nasdaq despenca com liquidação de posições em Nvidia e outras ‘techs’",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSFI3SnYwUUZjXzJrdEgtQ0Z1ZHphdndrUmZWaFRVMEZnMUNIM1JHWFZ5SWVQMk9QS1g5LWZ2YVhpdVNKSGlOQWlJVEwxQWFjQXdBdUZ0SFRrT1BJYU5XY3pwbXc0ZVp5LU9EWjNNRm15MUxjVFFMR3M1YlJ6M2dVazZNVkxjY2NfeUdZcnBCN3ZhUnZOU0l6UTZ1LXdFN3BHTEZ6RElPOFJZYl9Oa1hkaTRVRHgzOEhfNUl3bHlTMjNsRGfSAdIBQVVfeXFMTVZJODFRVVN5ODR3c2pPU0hEOE56Uno2ZXR3MkFHTTBFZ1FObjNnWFJzTVE0dHJoLTdaQ1llM2xvV205MXY5QmhONnBqLTJZMF9YRlJLc3dfeFFwNWVNNzhrSWhKOWlaSnpSSHNjUGNFNWUxdXd5dl9PQVlqZzY3UmFLVUxkUlU0akJhQ0JrUS05LTJkNVJJdlV5V0dwU2VNWmJvN2MzYjR3Um5vOXZheTNKTkZyejlKaHFaZWRLWERFcEctdUVHUWNuWkRCRW0zTXFn?oc=5",
+   "data": "2026-12-04T21:12:46.000Z",
+   "cat": "Movimento",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "12ti5rt",
+   "titulo": "B3, CVM e Fazenda iniciam estudos para estruturar leilões e negociação de créditos de carbono no país",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaE1oZi15RWtGTWFFNjZmN3V3OV9xanhQS3Q5cjhBeXN0QTJieEUtZHBISkFIS3RlNXQ0Ny1TV2d2My1aSUp1REFSWExEekJwLWxUTG9OSVRjVks2RFA1RUdPemI2cFUwd09wbk5MbzFMdy1RSWEwOEpMYl91M0ZQdFNZS0REeXNwSmc4cEZOWlNxalB2RE9QeWxESUR2VXJxelFIUlVIcXVWMGc3X3JOdzNUZ2txMWlGa3ZFb2c5LW1hNUNrWmp5QmR4QVFZVzlma3lhT3h5ZTZUbVp0Q09qZmU1YzVQUVd00gH3AUFVX3lxTFBza21WWkJnYU9uLUh3MXlVdTRRVlFmYzBWaHM0NkNObVJfdElNeFNNUURLcDBFVXZQT1doZVFoT1E3Z1l0S3BjR2szSkltc05oZThwdk5kOHNIWFdXVXZLVHpGWklpQmEwZF9iWGVpY3lRckRGcHY2cGVsVEUtdndFNDYxc1RMeGx3T3FmazlGVmh1N2xZa0daWVNBRFRpSkN4ZndYRHltR0pDQ3N3T2JrNXNiLS1YUGFUbDFQQlg4dS1CQ3ptZjBxVXMyZ2pKMVpRYk5uaWpHb0NLMnhGZWxxWHZJWHE4blNwdUY2NWFmUExaV3ItNGs?oc=5",
+   "data": "2026-12-04T21:06:00.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "ooj6u2",
    "titulo": "GTA 6 para PC é confirmado em processo da Take-Two para derrubar ports piratas",
@@ -238,6 +262,18 @@
    "data": "2026-12-04T18:37:22.000Z",
    "cat": "Lançamento",
    "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "u0ynxf",
+   "titulo": "Rockstar derruba quase 8 mil ports não oficiais de GTA 6 para PC em ofensiva contra pirataria",
+   "fonte": "Paraíba Total",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUDF1WmFVaVpYZHpvZk5KWFNUem9HWl9NNlpWNmI0ZV9iXzkwWHM4TS10Wkl0NUY5cFZjM0Jwb2JqbVNaTEJOVkc2X1dwN2xnZk5fQWJKbFQwMTBTblE4VktEVkVnU2pISmhobkU3b1NHbXBfel84RlNUQWpYekk2LUVXMHJaajA2Z181ZFYwdHplaGJqd2pFeFlUbHhiclpaQm5FTlJtRHF3dVhBZEw3Q09zeUFIQ29oQnNFekFha3Njdm1ZVERBN2hxYzNIQQ?oc=5",
+   "data": "2026-12-04T18:33:34.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1817,42 +1853,6 @@
    "cat": "Lançamento",
    "empresa": "Meta",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hbwrb8",
-   "titulo": "Meta lança Muse no Brasil e entra na briga pelos agentes proativos",
-   "fonte": "GZH",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZDVTMXRvUUg1bGpkcmR3eDdobzhKWmFDQXNDR2VaVlpVd2pzUVdvbm1IQmZ2OEJkSTA1ak5mU0F4OTFoNEdWTEE2QjV0bThScFVLNlgyRUJ3dzZLY3hMT194QlRWVFlFU215bld2NFc1NkJNdzRmanE0c05zaDJjWXlBQjY3UjNzbjAyTEthQlZiN1pzX1EtRHFFWEZpY0ZRa0V4c0hsNGxfNE9BYUJDMVllc0piVU9XaVNsZ2hQN010Vmk2anlTVzNLWnJicG5yelJrVk5lUGY3LWtsMUs1cmRZQkwzOXMzSHNvdlctcFFPOFZrcTBMV2hBRFl2QzFp?oc=5",
-   "data": "2026-12-03T19:29:38.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "11tjr0r",
-   "titulo": "Banco Central Europeu (BCE) avança na preparação do euro digital e mantém meta de lançamento para 2029",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaUt2bHNSOFY3b3YwaVdPWGt3SVZjQnJZMUVtSkp4cThoejYtZ3dBMWFWNmdxTVhULWUxWTFQODJMQnJVSWg0OGpiVnlRNVphZkw1S0hSWEVZdmw4S2txVEd6TzVPelRLck84LWZXSkxGQ2RaYjU3ZFQ1QWtkQkVYRjM3Um5vdjkwR1NTLXJOT0RmclYyM2w0R3pIcU5KS0hkMmNxVjlieTF4QWxqSFIwTHhaeEZURzdRSzBqSERWZXVuaVIxWlhJT2U1WGduVmdwN0E?oc=5",
-   "data": "2026-12-03T19:16:42.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "f31hqw",
-   "titulo": "CCXP 2026: \"Marvel Day\" domina primeiro dia e prepara fãs para lançamento",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaTJTTXZiM3owQmRfYXRZWmp6ZDdJZkJHd1RzTjZDRmxFNWwyYkNtUUtHZGQzenozcVJWcEZhbFBScXdVNWktcllIYmttdGNpczlRal81bVQyWnJZRnk5ZURYalhwa3FIcnhvbmEzaFdMMlFMVFQzeEpTcTBBYnBjelg2TFNQSHhtTDZrU3FNS1VObEk5cm1sUVVoaGk3OW9jaEx5NFFkRQ?oc=5",
-   "data": "2026-12-03T19:15:17.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
