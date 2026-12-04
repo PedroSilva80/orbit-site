@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T20:00:35.478Z",
+ "atualizado": "2026-12-04T20:30:27.132Z",
  "agendaCal": "2026-12-04T18:00:36.352Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -50,6 +50,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "92bwnq",
+   "titulo": "GTA 6: Rockstar anuncia ‘Vice City Dreamin’, disco com músicas eletrônicas",
+   "fonte": "Rolling Stone Brasil",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVlgycmo2SzFkNnJmai1YZkZiODFCVUxQS0EtMWRTNEIyV2FoVGwtWGNBRVpxLUxSZXdqOTVUV1BIYUVWTmpPRER5UGR6dFlfcFFQaEZsQTBVYkhNLThFOFpscGNlQkJaenhLNzdvVk9tenIzVGFibGYyVlhCa2pJQlRsOUtsTVp2OU5kbmFVV2Vfc1ZzNTdnSkwyYWg5OXNiQnhfVkNCRDJuemx5bmc?oc=5",
+   "data": "2026-12-04T20:14:07.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "xf0qkn",
+   "titulo": "Tesla e SpaceX avançam em conversas, mas seguem sem acordo de fusão; entenda o impasse",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPakdQdWhSSWVZX0lXTTVMbG4wRU9yZ1k2SjNtMGRrSGRJMjNqR1daZFlENXc2alNYN3dkcEVFcjdPazA1ZDhIenN2Q1V1ZU9meXhTTEc0UHB0RnRudlpweU8zdmQ1dV93R2owUkVlU1lUcFZkdHhNYzNIZFlaZ1pJRXNqSnA1NGJYUE1sVE0wUHgxVFY5RXpTYlU4LTBJOEg0d1EwdjRqNVVkQQ?oc=5",
+   "data": "2026-12-04T20:03:15.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "9q45k9",
+   "titulo": "Rockstar Games dá pistas de GTA 6 para PC após derrubar versões de fãs",
+   "fonte": "TechTudo",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVlBDSm9iSUZ2T25lcmdoWXNDS1diVXpRWnhING5QUUtwWnZvZElDTENsYUJuR3pxN1d1dHdYQ3pFeS1iOHpsbWF6Z2MzQXJoZWtleHlzVDljN0cxcGlZVGZ4THZtTjhvZkh4cHZuVjZFb2NRYjhkbHhnQ3g5Sk5iSFdRcHBBTWlMbFRHOERaYUdiMG80dEh0TVZDeERUVm1vZEl2SjZ3b01haHd3dkFROGVDT3Z3Q3gzcnItNnpHZTJkVW5WU0swQtIB1wFBVV95cUxQX3BoV0lLV2RFTUlNM2dCS2R1YThad2FFM2JGSjVIak56VjVNYllLZ2hZbmotdEV6T0JmaWVJc1hmUTdfZ3FKcm9LWDZEazBaX2FJWTN1UldEUkNjVDFXNlRUSTdhX3hrUVNLczNrT25SUFQ2dk5TWENQS3g2TE9uUU05N1V4cnpEY2RoRnVra1QtekdELWllWExibC1ELUpLNHR2WkpRTDQySXBpdVhFekRSQXRxU0JHV0xUeXd4Vkc0SEhTTHYwWk9sQ2tBVUl0cVdvY1Vadw?oc=5",
+   "data": "2026-12-04T19:11:39.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1am1icg",
    "titulo": "Wall Street despenca enquanto a Nvidia alimenta novos temores em relação à IA",
@@ -1817,42 +1853,6 @@
    "cat": "Movimento",
    "empresa": "Ibovespa",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "gp5nqf",
-   "titulo": "GTA VI: 10 mecânicas escondidas que você provavelmente ainda não conhece",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TUjRzR2xjbVZWZ3ZVNVdMeXpIT05WN01oblBMaFZBcDVndWZIei11VXFkNjZic2k0b3VLem5JVGdsVjg0LTZoaThLcUVGeTdnR0F3ek1XektWQzE4MTRMcTdTbXBwRGpxVDU5MERlSWs2SzJK?oc=5",
-   "data": "2026-12-03T18:04:12.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "mv5dyb",
-   "titulo": "Lançamento do Meta Muse Charm: preço e oferta nos EUA",
-   "fonte": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEhJS0VlYjRvNVNHUUI3TVZSTTVMRHNtYXlZd1FTYnlvbWZ2d1ZMY01rOVF4b3FOV3RvcURpWUpSX25ET1dORHBBT2hyMFZIWkFlUXpGM0NSd2pZM1BIVlZBaWE5MnlHWTJWd1BWSzh3Tl8tV1FoWnd3dk9GNi05dXJ2dFNWZUhCdnNQbS1B?oc=5",
-   "data": "2026-12-03T18:03:15.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1prpc2c",
-   "titulo": "Tesla e SpaceX negociam fusão com anúncio previsto até o Natal",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1yUjFseEdqXzI4b3g0UTNkYUpjWF92Ukd3OUFXNEdMWXR1LTJhOHRrZXROX2JyaG1WX1liMHBvVHduLXpoVEtnTkFnQ1hCR0hRR244RzVGRTdEbnY0QjNsU3RaSU1kZUJXVFo0OWlpc3JNOUcwWHhFSzBIZGw?oc=5",
-   "data": "2026-12-03T18:02:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
