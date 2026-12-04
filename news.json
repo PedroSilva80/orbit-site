@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T00:30:43.690Z",
+ "atualizado": "2026-12-04T01:30:28.078Z",
  "agendaCal": "2026-12-04T00:00:31.491Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -65,6 +65,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "2kf6i7",
+   "titulo": "Arquitetura digital da NTT DATA sustenta embarque recorde de celulose da Suzano para a China",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRW9QQVBlalBzYmFlVVNacTdvM1VsRW9zdFNVYTF2Mm5kSllOb0YxSVB6M2o0SzgxYmJtTGlkcXJTczhPT0l6NXctT1BMcEtVSll0TWQtZWJDRmROUnhBeGNoM08zSkgxYjd4Sm5IeldLc29YaUFfc2hQSkduVkRPdUEtMnBERmlOSFNiT05hR3EtQVA4REo4TzZBYlJXRzhvZHVWZU9xbkNoaEs0ZjZRRmxSSHpkc0xzTF82VENtbkk?oc=5",
+   "data": "2026-12-04T01:05:07.000Z",
+   "cat": "Movimento",
+   "empresa": "Suzano",
+   "score": 5,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "1mkpbtg",
+   "titulo": "Tesla e SpaceX avançam nas negociações, mas ainda não acertam fusão",
+   "fonte": "Poder360",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPel9HMUo3cXdZRWJ3SHpkX2k5YWZydzh3d05nREVtVF93YV9GOGVwY3dMNFZnSjk5WXF5aHN6M3FtdEdWRnBmaFJHSEdKRmRtMmNqc0hIR2ZJVk5UQTlnbTRSMkNJRnV2NkJlb0Z2TUZwQVNvdWFCbi1DdGNvWGhTYW5wMk1oVmZ2YmhXT1lBMFJiSWJxVUpiVjhpaVp1LVB1cTI1cEVaTVJYS2JXQVh3aElaMXdZQQ?oc=5",
+   "data": "2026-12-04T00:58:43.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1w1vka7",
+   "titulo": "Ações da Anthropic atingem recorde enquanto o preço do Bitcoin cai à mínima de 2024",
+   "fonte": "CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMnZpVHlpUzZKcXpMcmdqVjNOVlR2Y2N5T1N2MW9vQ2I3ZzBPekhLamhjbEx2MEdROWFfRFFUM2VPdUNQWWZoOWhkd0ZvZ2YzNFhYSTJlcUUzMHBsM200TENfSFFkX29OVGM2NUFKZmZPTExjTGJFLXRYRnNWR3JsMVJjWko?oc=5",
+   "data": "2026-12-04T00:32:38.000Z",
+   "cat": "Movimento",
+   "empresa": "Anthropic",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "lxyj9n",
    "titulo": "Rafael Guanaes deixa o comando do Mirassol após permanência no Brasileirão",
@@ -134,6 +170,18 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "19q37hv",
+   "titulo": "Fusão Tesla-SpaceX: o voto que decide US$ 3,5 tri",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQU5JTjlRSHRqdUMxTF93UVRWdUcyTmRpTWxQdDlMZEFUT3lkaHVHcGV0MlVLMTEtYW1KYUstNVhCdXZWaVpGRkpuQVVJZ2pGV1o1M3JtcW5zQzlHY21zT2RmaXdVdjVCMlVlZkY0b3h2T0xJTmNNUFpuZG1GdDQ1b1ZkTFRTSnV0bU0wOUYxZDdIWXVodDJBQw?oc=5",
+   "data": "2026-12-03T22:49:13.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1820,54 +1868,6 @@
    "cat": "Lançamento",
    "empresa": "Amazon",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hs61dj",
-   "titulo": "CEO da Twitch, Dan Clancy, renuncia após quatro anos no comando",
-   "fonte": "gamepad.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5qZDV6SlpkVWpnb1BaWG1jWC1ZaWdnMnhJLW0zNGREemRablpEaTQ4SEprQkQwaFdIQ0VUb2htMEM4NDk2aGc?oc=5",
-   "data": "2026-12-03T04:10:23.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "im8usn",
-   "titulo": "Bolsas asiáticas sobem com Coreia e Taiwan em alta; investigação à Nvidia pesa sobre IA",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTXo0MjVNSVlnXy1DX2wyampIQzQ1WUl2MFhPc1hxb2lEejc0UWtmSTBPOTJGZzZsQWNvTktJTGRWb3VGQVlhU3haZmlWRDh4NmZIZ2RmRzFFdmFNT0Z6bURpdXZkcDRhMHRWQkRSeEc2d1hnZGJtTklXQXBrQVlaS0lTeXllNmhNa1pIT2ZFX1BWZTRRWTZlR25nbzk1THpHMF9YSkt5NE5xbUk2c2U5WHNSdUEzRUY0ZWk5ZXVEdU5JNEl1TW9aVlBRd0trNDdkeng2STBpN2RJdw?oc=5",
-   "data": "2026-12-03T04:02:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ljcj0w",
-   "titulo": "CEO da Twitch deixa o cargo após quase quatro anos e pretende voltar a fazer lives",
-   "fonte": "soulsgamer.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNk5KekRFd0xHQllkZEFoNWtYVHB0X2kyZU5WWWh0OElQRVVhT3RFQUdWTzJSRC1qSURzT0JqVDM2dllIMjR0SUJEcDkteW9TQWZwYTIyVGdYWXB5RFZOOGYzTGxOWnAwalpCRlY5Y2p1UTd5b0laMERPaXExaDJNNXF5eVl6Z2ZpRGJUX0hpMmxuTENZdTBPUWpFNFcxVWM3Si1XZ2RpWDBKUWZpRjdUbXBOcEp4VERK?oc=5",
-   "data": "2026-12-03T03:47:58.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "19p7eu",
-   "titulo": "PETR4 despenca quase 30%: ação da Petrobras ficou barata ou pode cair ainda mais?",
-   "fonte": "O Petróleo",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMkR3blFyV0Mxb1JvcWxTWWdMOEdxdHgwNVNRbkVDSHhzaEJBR3NlblN1cE1peG00WE5MZU5jZHVYalpjZHB5RE5aR1dOeHZaNTVNMWlScGZnZzVDU2NBeUtrcXNaZWJBbzQ2VUQ4c3R4M1BZNE1rQlBuVXd2X0pCamp3NjYtVTJweU9zNE9MVk04MXFKZ0NVN1VTNnBWTVMwRkgtNzVLZw?oc=5",
-   "data": "2026-12-03T03:46:07.000Z",
-   "cat": "Movimento",
-   "empresa": "Petrobras",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
