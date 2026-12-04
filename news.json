@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T16:00:41.273Z",
+ "atualizado": "2026-12-04T16:30:27.820Z",
  "agendaCal": "2026-12-04T12:00:35.775Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -51,6 +51,54 @@
  ],
  "itens": [
   {
+   "id": "slm40v",
+   "titulo": "Nvidia (NVDA) desaba 10% após rumor de adiamento de relatório trimestral à SEC",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLWFqcEVYSG1QUVFRRzl6REhJd1k5LWt2QXJQeVhrSkdpeGVXeVpiTHhpZHFtVUhJNm96SkxhWW0tZ1JTRFJka3FrazlhRktqcDZoenR6OEJLSngtUnZqbm5lY1loUXFMVjJRRlpmVThZdTBFQ2JQa01kcXc4eVFBYkhibDFHYjdpSkFfeXFhYVp5TXpYX0g0REV4NDRWbDZQMUdn?oc=5",
+   "data": "2026-12-04T16:23:14.000Z",
+   "cat": "Lançamento",
+   "empresa": "Nvidia",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1bp5co5",
+   "titulo": "Nvidia despenca quase 9% em meio a incertezas regulatórias e temores sobre investimentos em IA",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSDlwWFE2YUNUX2tiWENpVUdhUk5oUVZOaVExQXE2WWJOMHh4S0tDLTUzanZpZ3NibHVwRkR4UHR4VlFTanBwRjVBV1V4VURUbGpUTnlWWlZxdURuSFBJOWxkSER5NWVtVHdWaW5MNERVeEJUZTNLNXFmRC1kNjFZeHBQbDl4ejdYVU5rZzhMQnZqMUF4Tm9qbzU0MlFUWGdWZFVQX0s5aTNpcHlpSmlXVTVEN08yM1NMYmdpVjdTLTBLTzBYbEtWVFRIbmhyQUlvSXVUQXBDZGM?oc=5",
+   "data": "2026-12-04T16:22:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Nvidia",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "hfzvlk",
+   "titulo": "Itaú BBA vê Selic travada em 13,75% e inflação de 6% ao longo de todo o ano de 2027",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQjMybGJHRmI1b2pBS0ppSERNUkdMc2ppa2hBd0xWQlVaZXFNS3JUUDdPalZTaVllWjBTdFNJN205LTcwNnc2TFdwT0o3RjFCVWRFWWNXWTBkd21oSWxyN2JfdDlSNU90RkR1ZkZFQlY2eG1iRGZDbE1kMG92WlNPY3JPVzM?oc=5",
+   "data": "2026-12-04T16:14:54.000Z",
+   "cat": "Mercado",
+   "empresa": "Itaú",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1pm4i5u",
+   "titulo": "Grupo libera pacote de GTA 6 para PC e aumenta pressão sobre Take-Two",
+   "fonte": "Quero Bolsa",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM09EekJjSm1jLTFuWDMwY0hvSTYyTjMtRU1DWGFoLVcyUmNiWTEyVzJXNktwZ3MwaVY3RWdZRDNlcVEyekdDNmJpa21mb1cxeEdfRWdTYTA4dHkyWDR0VUpaYm1HOWNmOWVoRVFLb3RMbW9LVV9DUmlqQ2xsVTVhWjVDTHNMYy1Ubm9JOW5IOVlxeVZIdzFqMXNteWdwT2VtTThnMUd5Q1A3MWxa?oc=5",
+   "data": "2026-12-04T16:09:56.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "ems05q",
    "titulo": "Brava (BRAV3) despenca 6% após produzir menos em novembro; Bradesco BBI pede calma",
    "fonte": "Money Times",
@@ -83,6 +131,18 @@
    "cat": "Lançamento",
    "empresa": "Tesla",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1351rbm",
+   "titulo": "Decisões do novo CEO da Apple podem estar atrasando a produção do iPhone 18",
+   "fonte": "Blog do iPhone",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCTlBGOFFmUE93bW5oak1PV0FfRmJEVGlYZkFhMC14UUJKTXlwQ09oVFBtVVZSWXhzUTduZXd1TnlqWnBNWXpnSEJ3blR4V0UydjUxOS1FZlNwZ19MWTIxS05JMUdXeVUybWN3b01DRVBqT1BrM2dBYw?oc=5",
+   "data": "2026-12-04T15:25:22.000Z",
+   "cat": "Liderança",
+   "empresa": "Apple",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -577,6 +637,18 @@
    "cat": "Movimento",
    "empresa": "Anthropic",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "5bafy3",
+   "titulo": "Nscale adia IPO para 2027 em meio à queda da confiança dos investidores em IA",
+   "fonte": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQci04WVpMX1pKWDlqUVRhdHoxV1Y5V1ZKdDZ2eEpXQ083di13ZC1SSDB5eFhIMV8tQzZXTVh1OEpMNFVQZU9kbFBHSzlkZDdwNDdpMTQydDI1N3lIRXBYWU4tTmNiN2NZSENaQ29SZy1iUzd1ZVRmaDBoWWtGc0NFNGlaVnpZNzRqaXcyQS1B?oc=5",
+   "data": "2026-12-04T08:40:09.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1783,79 +1855,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "rvrp3k",
-   "titulo": "Cautela com novo pacote fiscal do governo faz Ibovespa cair mais 1,1%; dólar dispara a R$ 5,68",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNXzNGQzgySG50RS1wVUJLSWRvdHlGbF9WOGl2aG9RcVJrT0ZoRnRSb2tTZWU4Z0JYdFhWYllfRnVVay1qN0YwNEdGMkQ4TnZ1WEZlMk1UR2RIUlFFcTZZckxwVTMwNzVvM2pibEVmMjlTSnVJQ01RN0RxbkN5TDRXemk4LWx4STJmUDlJMnpib3JhcDI4YXJPS1RtbEt4U1R2VkJzbG1QYi01WkhSR2xtcXY0eFdpall6QWZNUHJpejk4OHA5ZnBfVU94UHl6VDdZdEtDejZqRUtyRFZ5TXZSRjF2SVHSAeoBQVVfeXFMTTVWZ3ZsZ3R3MFZfOGNSbTBUVHZ5bHpuVTVQU0pmeGRoX2M4aDZ0MHdEb3QtVnQ1X3BfMTVlU1RTRjVYTmFPNHBWUXNaZk5SbVdnT09DcWNpWFRxS0U5VVZoSU5zbExSZzZoUlEzWTNranhZaHh6WE1FZUVJM3UtNWVzb2t3MWwwdFJVaExmdXZOR2RsbExZbUV6bkkzU2tiRzVfdk94dC1MX1FpdTRqQTNBVERfN3NoOXNGWFc3cEN3QkF6bXJPczMxaEZRS2haeER5REQ3N1hVajdJZGNsQklKblBYTmNtQlJB?oc=5",
-   "data": "2026-12-03T15:17:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ansf8w",
-   "titulo": "Rockstar entrega material inédito de \"GTA VI\" à Biblioteca Nacional da França",
-   "fonte": "UOL Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVlJndW9BRHIzVjVWaWYyNU9zVXFPdk5vWjVmeDhXZ0R0TWJTT1hkYVFnMVdSS01jSFBEeGdhUTlaQkFSV0xXbUZKbFpiN29kWlAtYlVWTHNIS29qZzA3U3JQdmJpQXN0OXUzLTdIRjdoeXJUQkVqeUNraDNka1REc0NERmVydDhWNnNOLUZGRVl6dzhjMkdhRWhtRjZDdk9QZnJCbnZpMm1tWWZPQWpqTm55OUpiWHQtOTlwbmlKTU9KUWtuaWYwYWJPMmJhS3V0akRHbFlR?oc=5",
-   "data": "2026-12-03T15:08:11.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "40lueg",
-   "titulo": "GTA VI: 4 mistérios que estão intrigando a comunidade; saiba onde encontrá-los",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV0I1azUwVFZzRzFQS1ZzQkF6Tlc5VGE4Q2t3N25iRWxkeUdhUEhyLTFzYlJTYTA5UDB3T3NIRVowN2JJQWsyQ0xSUFhFZ3djTVRIal83OUNNbGJ4Nk9mNDNOb2M3RjlEZFFldW1ETlRyQXJVdWg4azI5ZlprbFNZb1dn?oc=5",
-   "data": "2026-12-03T15:08:10.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1rqp6bc",
-   "titulo": "Muse, da Meta, chega ao Brasil após estreia recorde nos EUA",
-   "fonte": "Startups",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRTd3cHg3STVsTmdlTDhoZ2FScndMenRwMTRJSzRvLW9NMjlMak5yTy16N2p5Yk04dmFQRnpNbFVrX3hkclowbVc4OXUtRjN6bENqc0RQcjZNZDZiRnlaSkR0RURPZ21RN19UanZxWlctMk55YkI4d1NOQ2ZXY2RkRDJ4T29CUHNWRTBSRUZVcVNyb0lGLWtLNjBmWDNCMkE?oc=5",
-   "data": "2026-12-03T14:56:04.000Z",
-   "cat": "Movimento",
-   "empresa": "Meta",
-   "score": 5,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "o41woc",
-   "titulo": "GTA VI: Árvore do Amor pode fortalecer o relacionamento de Jason e Lucia",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05UnM5Rl9xQ3BvNF92X29MSUFuazNoc2VITHBhT3E1SU1ybXlobTVnS0dzX3EyOE1jU09mcXNEZjFOMlg3VE9kQzlsa0syVjdTX08yR3M3eGlyM0RMTlAyY1NLNzVUYlcteFJ3ZE4xTTM1NFJXLTNpZ0tB?oc=5",
-   "data": "2026-12-03T14:49:01.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1uslq8n",
-   "titulo": "Quatro cidades do Vale e Litoral Norte aparecem em investigação de fraude tributária de R$ 2,5 milhões",
-   "fonte": "T7news",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR01NOTJKZmFBam5Id2YzOU5sbEZGZ1dQMk1pSk1QaGRFUnNBd200WkxqRTFVVnpIcFRWcXVyM3N0YTRNTnhnZHNOMG05X1BGaEoxbjJ4LTBUajN5bV9LaVk1WDU3RDBoT1gxV2hKOFBRTEloWVpzeVh1TVZqMFBWWG4zQXUwX0JmbVNpNER3YnEwS2NyZ2ZkOGFscUg3aFRQMjhaWGlTWU9kekx2TTNXYVNPdWZrUWFkMGctS3hGVHk4Ui1ESXhDdmxB?oc=5",
-   "data": "2026-12-03T14:49:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Vale",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796310033198
   }
  ]
 }
