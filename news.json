@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T08:30:28.136Z",
+ "atualizado": "2026-12-04T10:00:32.731Z",
  "agendaCal": "2026-12-04T06:00:32.582Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -20,7 +20,8 @@
   "dig|2026-11-30": 1796032831076,
   "dig|2026-12-01": 1796119233587,
   "dig|2026-12-02": 1796205631589,
-  "dig|2026-12-03": 1796292033073
+  "dig|2026-12-03": 1796292033073,
+  "dig|2026-12-04": 1796378432731
  },
  "agenda": [
   {
@@ -42,6 +43,18 @@
  ],
  "itens": [
   {
+   "id": "qgsnv",
+   "titulo": "Cade recomenda condenação de Banco do Brasil, Bradesco, Santander e Caixa por práticas contra o Nubank",
+   "fonte": "www.radio96fmns.com.br",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbHJNbS0tYmg5UTJkSjF0Ui1NcTVyUkVjS0tRWGVZaGpGSXhfTE1QRDVTWms1NGZxbGFOYXBobUNmTDhucEx5Tk43Vm03SXZROVBKMU9ST2Y5UlMtdUNRQTdQMnV5R2xqdEZNZ1c1dEF0S0pwc3piWXlqRGhMVHdfWkpFc2pyQXVqeVJiYVFZdWhwQlFhYmlMcnBqUHF1TGJNcFFORmc1LS12eF9BZmI1NE56dlF2VHZfQjB4Wkdub1B2ZHc5amc?oc=5",
+   "data": "2026-12-04T09:27:55.000Z",
+   "cat": "Regulação",
+   "empresa": "Banco do Brasil",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1prkydb",
    "titulo": "Enquanto o GTA VI fatura bilhões, quem paga para estudar seus riscos?",
    "fonte": "O GLOBO",
@@ -51,7 +64,8 @@
    "empresa": "GTA VI",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796378432731
   },
   {
    "id": "dlyhow",
@@ -1829,18 +1843,6 @@
    "data": "2026-12-03T10:25:00.000Z",
    "cat": "Lançamento",
    "empresa": "Take-Two",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xwseu6",
-   "titulo": "Ações dos Estados Unidos recuam antes do retorno de Jensen Huang ao Congresso",
-   "fonte": "Bloomberg Línea Brasil",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM1NaS0RNNVpwdEhuTFJYdVRPYURpZkJPYl9BTUN4eVNvZTlsem55R3RqNlYyWDhEWTB3eHU2Qi13aEZQMnZ2QXFBb0x0VXNNYWMwR3JuUGRkNVJvMEZMc3FSNUZVaXVRRi00SmxGUVAzbXRfai02X2hlc1dOeXRrVk1pdGpqaTV6U3NJSDdjNGlqRVpjb2JUejZEQ1Y0Rzl4elhNV2RsU0NocXd4VFB5TGJqVE02TEhrb3VwdVRB0gHSAUFVX3lxTE05X3VoOWVFYVo0cloxb0p6akJ3NUp2UExSQUNxUkJCSzk3alZIaFRLVml4cjRMWDBQcEw5M2pIb2UwcU9tSXIxYlZQS015c0NDOEJOLWpoTnNFNVBQcXdJNG9tR2xjeU00NlJqT3FkbUF0QzVBZHM4UHhoS1FRZ28zS0t4Q09lZlBINlRvTjlkUWd5SkNYMXpQbWJSXzhKdVdwZC15TTczOGpTWlYxNHNsM3Nlcm9xV1RjcDg1SG5QRm43R21IcG9DazVrV2JvbFRzQQ?oc=5",
-   "data": "2026-12-03T10:21:54.000Z",
-   "cat": "Liderança",
-   "empresa": "",
    "score": 6,
    "marco": false,
    "avisado": false
