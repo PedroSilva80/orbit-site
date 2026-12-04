@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T04:00:32.531Z",
+ "atualizado": "2026-12-04T04:30:26.511Z",
  "agendaCal": "2026-12-04T00:00:31.491Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -41,6 +41,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1wm164w",
+   "titulo": "inVista Real Estate anuncia aquisição do complexo The Assembly no Vale do Silício por US$ 300 milhões",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMUVwYm52T05HRDBHM1BLN3BBZU1KeDVaV1dfMlJDRElwczM3TTlvTnJHNXR4clhaQkJRUFJfempKTWdfcWtQNHVzZlBnbWI5MHF3ZWFENjVRZ20xZUtCTmNpZm1CNmNmd0owc0NXQnJ2Y196VnJVZFdNa3NkcVlUckdwMklXcnhnT0R1QTdGeElhNnFGUHFGMkZsNUZHa0p5cU1oRklIa1dieU9xQWs0WGJpTmNsS21tcE8wcW11RnFiVEVxOWxqb0F1aw?oc=5",
+   "data": "2026-12-04T03:50:06.000Z",
+   "cat": "Corporativo",
+   "empresa": "Vale",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "18py77h",
    "titulo": "O escândalo da Nvidia e a guerra tecnológica entre Estados Unidos e China - O Assunto #1859",
@@ -1831,18 +1843,6 @@
    "cat": "Resultado",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1t8kwo",
-   "titulo": "QI Tech anuncia aquisição da Finaxis CTVM e projeta carteira superior a R$ 219 bilhões em administração fiduciária",
-   "fonte": "Brasil Inovador",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNallnZ3VVNnpXbXFOb2VPLXZrZ0RyaFlNY19PdVc0eDBlMzhCWGFXcTN1QVZxdHdzUUF5UE1PNXJtVU5rbm9vVnIxSTZqRHB4azZtZ1oxa3E2bzVjNlJQSjBqOHBUM3VzbUVxX3VFRllFMF9yRWlxWEcwMHFma2JMS3hLVzF6b2I2dzlkQi1BY29JcGJYWHlWMnZlbjNaWTBnUjBKTE1od3p2TGM2cWROYTZHcEhhSDJ5bUg3RkxlSVVrTGpZcDVXcEhUNDg3b0RZNkNibF9qR3BPWHNF?oc=5",
-   "data": "2026-12-03T06:35:03.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
