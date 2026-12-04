@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T22:00:36.873Z",
+ "atualizado": "2026-12-04T22:30:32.658Z",
  "agendaCal": "2026-12-04T18:00:36.352Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -50,6 +50,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "17yxav4",
+   "titulo": "Nvidia atrasa relatório trimestral em meio a investigação sobre Jensen Huang",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2tHODh4TUl2bDd2Z05xMVVXUFdoMlNsdUp4RVVwdG9NRkxMenhZU3JzeVFETmhEY0liYTVna1N3TU1oWHgwUFRmT1RnTkhibWhPZjJSbmVwb0tCRGZVT2plQUZJVjVGUFJDbjN3Z0RTUEdCWDRpanh0WldSNjFCUkNxUk9NaGh1eUlkeC1xYUZfUUpjZXNLWVJIU2dJLWxtUF9OVF9XTkhlb3M3dHhPSA?oc=5",
+   "data": "2026-12-04T22:24:51.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ivj5ml",
+   "titulo": "Brasil pode virar a 'Arábia Saudita do carbono'? B3, Fazenda e CVM se unem para tirar mercado do papel",
+   "fonte": "Seu Dinheiro",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRXRkQjhycmdRbjBXb1hUQVltamduSGd5MjJYQUZ3bml0R1BIMmJKSXB3SXNYcVFra2hwTlVQdjdmeDBRNUZpdkdfMktua3ZOdjRnZFNYZkNESHdLSWFKUkNnMV9DZHJiUGZmRW9nMFVBNGNVd3hWZ0FUdGVIeW5PbUdXU3UxMC03STVEeERHdzROY21WTXNlRTB2UHhKQjFUUWNCWjZpR1lobWhmSmxnS1JNRURIZFoyZkpiUllFd01aRzZtTDdwSm9rVWd6V2lYT1RxRzYtdWk2LTlQ?oc=5",
+   "data": "2026-12-04T22:01:00.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "r94wdv",
+   "titulo": "Nvidia anuncia que a divulgação dos resultados trimestrais será adiada",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMkVja09rTHBCdkVTOXNfR1drOHVEWVBzYXRHc1h2ZE8yaFZlSDBSMmhjb2dYQlVwSWlaUkJYQ0lhTXBhNVJXSlJzYXRRS1hnRTRUZUt3NDYzdTduQWJSQWl4dDc1LU1BcGRhQmlCRVNUSGxncEMtXzhJRjJVM3dQenZXYWUwWXJFaWZZZzU3VFAtbVVHRi1FNkhCSThrdE5iOEgtb1dNdkZWZ1RWMExHZFZBUHhFOGNRcVE?oc=5",
+   "data": "2026-12-04T21:57:00.000Z",
+   "cat": "Resultado",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "1tdra6y",
    "titulo": "Ibovespa engata 4ª queda seguida e fecha aos 170.284 pontos; POMO4 e BRAV3 despencam",
@@ -167,6 +203,18 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1du9i5s",
+   "titulo": "GTA 6: Rockstar tomou cuidado para não deixar o jogo tedioso",
+   "fonte": "Flow Games",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OMjJtazV5Y0R6Y2ZEY25faHgxTHR6VmNTYWhjaS1ISmxfX0tYcUJPdGVETDA4Z3JVRHVKZWJBc3JBcWd4OFRGZXB6MXVzaVJIcld1RWprNHZZXzNGRjQtM3lucE1LLUxaYmJPQWJrNzJ2UWM?oc=5",
+   "data": "2026-12-04T19:26:06.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -576,6 +624,18 @@
    "cat": "Lançamento",
    "empresa": "Tesla",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ft0yd1",
+   "titulo": "The Game Awards terá show exclusivo da trilha de GTA VI",
+   "fonte": "MeuPlayStation",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTWEtdndvRDVEZmduU1NobVluMFYtYTFucWpuMURwdnZhZ1pPZkJPVjRGcXBmZTV0NTlMSW16WVVDZmdyc2lxVDFlbFRTQkdSR3F1QVJaVzlycEpveHpSZXNyYjlSczBiVnRUblVIMjZRdFg2d25JRHJxNUVieWdoM1hZZTRRSGNSbTR3OWJWbw?oc=5",
+   "data": "2026-12-04T15:38:33.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1793,66 +1853,6 @@
    "cat": "Movimento",
    "empresa": "B3",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ujdivc",
-   "titulo": "Google Meet lança novo indicador de Captura de áudio e vídeo para reuniões",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUnAxaWxCSGl6WkhsdzhUMmtnTDBSS1hSU3h3NjNlazhFN2JJT0V2RUxSYVk4MzgzaFlLY3hkTzlIYXlFcUcxMXVUOGNoMHVpYTh4Yzk2dHJsSk9RenB4Tm0wYlp6S2NqWWg5MF9wQnFGckkwWnVTM1lIVDd4QThyT3NlVzl3bjNzV1g0REx4bVFFRV83QkVPTGwtdWRuLWcwNGc?oc=5",
-   "data": "2026-12-03T20:17:34.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "tjf4n8",
-   "titulo": "Banco do Brasil fecha parceria com a Wise e lança conta multimoedas",
-   "fonte": "Metrópoles",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOHVlTE9jMHEzSC13b3U0QThRUnUxVWlWUEVOZ0pTd3AzTlBXQUtBdmF2aU5yM2JBS2hGQkZmSkRhQk9UazVTVU45S2hlQXhOcTJiN0xGOWNtV3UtLWdHb0s1Ylc4RHBRMnhRWmQ0TU45Vmdtck80NXdpWS1NZUZJbkttZlJzakE1SlR6NHpicmNfV3BlOXc4NjctNlRldVBHN1NQTGxYb2xFRVVRTExIOW9BMW5ucTV5cmRZYzB4MA?oc=5",
-   "data": "2026-12-03T20:11:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Banco do Brasil",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "n3b6t1",
-   "titulo": "Trump pressiona para encerrar investigação do Congresso sobre CEO da Nvidia",
-   "fonte": "Monitor Mercantil",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV0kwdXJiWWRRMUtqZ0hPLWpmcVNHNEJscGJ5ZFl1Uk5QbDlTWlRZdzdQTkM1d3dRZmZRdEFpUHhMbzUzQ2RQQW9GUzAwdTVhMEsteGZEUmFMTDIyQkxmMm5rOHFUY3ROWVV0WTJ5aEUwbkE3SjBsLTRGMlVvZUIxVlY2Vk1ibXc4NjdPNDV2WjZ0aExNb3BWejBHc0drZGV4dTF3bVJQak1mSEEw?oc=5",
-   "data": "2026-12-03T20:03:55.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "6t0yxe",
-   "titulo": "Microsoft lança o MAI Transcribe 2.5, IA que transcreve uma hora de áudio em menos de seis segundos",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOLXB2WWNPa2IxeC1FNmhwY21fY2xweVJyb0NrMnBLTEdiS2c2bVI5MW5IUm03Yms0N25lRXcybENlaWFxaTRDV3VPN1RTaVFmSmJkajgxQk5WMXdnazlIRmFxOEE3anJwN1NfUFZ4U1NSckQ1MEpiOEkzd2xINXVjZ1djb19rNHZWNlQ5MjBnMlRFNVFBb3BjODN2UENvNjRRa05mVV95ZTZ2R3JnV0o4bkZtQTJEZTlGbGRkOEdtTmFOdHdIbnhtVGlVbXZxOUE1Yk9jNXRJY2tHQnRkWGktUGwyNC1UVWxUcUt6dXdSckU0cnJtS2VlY0RoeDQ?oc=5",
-   "data": "2026-12-03T20:03:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Microsoft",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "11sir41",
-   "titulo": "Itaú defende criação de infraestrutura nacional para ativos tokenizados nos moldes do Selic",
-   "fonte": "BitNotícias",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNEJaUDU5Nmp2OUVnSUpQWExmVE9tZW1mRHdqQ1VqanZTdW1wS01iQjEtNDgyTkZOYnJyWUs0cGtmSzVaVk1lOFRUd0drREo5cmlneFhRbzBXbGczSXg0ME9TLVB1NU5Yd05BMDQ0SVkta2stOHFNNWRzb1BFOFZrUA?oc=5",
-   "data": "2026-12-03T20:00:48.000Z",
-   "cat": "Mercado",
-   "empresa": "Itaú",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
