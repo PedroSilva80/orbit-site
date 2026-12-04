@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-04T11:30:25.750Z",
- "agendaCal": "2026-12-04T06:00:32.582Z",
+ "atualizado": "2026-12-04T12:00:35.775Z",
+ "agendaCal": "2026-12-04T12:00:35.775Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -50,6 +50,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1i6x2wl",
+   "titulo": "Netflix confirma lançamento da 4ª, 5ª e 6ª parte de JoJo's Bizarre Adventure: Steel Ball Run",
+   "fonte": "IGN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOThKSS10WGxJdzNkenV3RUdTME1FdW9fRkhlWjZablFLWVVpWjFMYjFzZS03OG84elRBclVJQkZzS2hIenh6R3dYR2c2MHFXaTBYMm1adk1qaTBWXzNCNDJFZ1NvU0p6UG56VWJEczhtZzE4cE9mdUlPTnIyQW1OOW9FVFZwRGd0dkRxelNQWnBMM0x6dnhFWGZLX3VrTGFqMEN2RXdCOWZjQUo1MTBHUVk1MWZlRm1LX1V6WEx4cVBRc3c5bmFpR0M4MzliczJCNjI1WHd3?oc=5",
+   "data": "2026-12-04T11:57:29.000Z",
+   "cat": "Lançamento",
+   "empresa": "Netflix",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "mo2d69",
+   "titulo": "Take-Two confirma versão PC de GTA 6 em meio a pedidos de derrubada",
+   "fonte": "Adrenaline",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZjluWlNFQzFHMVhSMlFNdFRVczhtZE51aVRtQ25IMy0td0t1S0NRZ2xZUmJ5UmJuY29McmFUaXAyU25sVTU1Y0RHcHpCeTEwWWlfS2xxN2hFNjFOOFlZTVkxa0ZlX2p2b2Q3LWtaVk14MnYtTWxSdDFHNnhyWWNKZnltQy1EZERCd25kel8tNHI5OWFvenk3N2FiMGhPY0l2NThuY3ZTMA?oc=5",
+   "data": "2026-12-04T11:34:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1p01xc3",
    "titulo": "Estagnação no 4º trimestre ameaça abertura de capital da OpenAI, diz jornal",
@@ -624,6 +648,18 @@
    "data": "2026-12-03T20:58:52.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "8f3apj",
+   "titulo": "Petróleo a US$ 95 reacende pressão para Petrobras reajustar o diesel",
+   "fonte": "TAGD Advogados",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMTg3b0o1eVpRMTlnMVZuaGpEM1RxMnBlZHZNcENMM0JBTVlmLVQxeWQ2WmhsRi1oWEgteHhqRHcyVFdIT1gyZjRiVUhPbnNBYllDd08yVnlCbW95eWZhVjYtMk93Y0RTRGlfYk5MTGFWUnR0Q2VIYWJBRjBZSDJ6SUdTVjZ3UzNBUFJIOGExNFN2MzltdXc?oc=5",
+   "data": "2026-12-03T20:50:54.000Z",
+   "cat": "Mercado",
+   "empresa": "Petrobras",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1817,42 +1853,6 @@
    "cat": "Corporativo",
    "empresa": "Suzano",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "14ukh3q",
-   "titulo": "Emergent lança agente de IA para automatizar campanhas do Google Ads",
-   "fonte": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeVhDb0VzYUJGamhyd1FDUzZqUmYzOWVuZ3dyUDdLRU9JR3ZUbENIZ19QczhNS2x4X1Jsc09VWVNSc0RIMnlSWktUQnRSbG1weWtLT0s0S19UU0UzU3luLU5TMmZWVFJhdTYtZmFza0ZrMTFNS2lUeHczUU4wUzVNVXNPblZPRjVzNEw0OA?oc=5",
-   "data": "2026-12-03T11:45:04.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1rqq0n4",
-   "titulo": "Rockstar Games considerou a possibilidade de incluir terceiro protagonista em GTA 6, e fãs aparentemente descobriram referências a isso",
-   "fonte": "IGN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdzk4ZWNWdVpLYjVyNlZhMmlBdFRIa2NvVEprb1hJWmRqb2hRSV9PSHpYeWVRR2VxSE94NXNRNnROR2VQRFE1OWRORWVSZEVYSERBV3hkaDBEUmUySXcwdXRxbTdaZi1DM2tLRzNNX0pDakY2WklwenZheF8tVFpHM0dMRXFmUlNGNDltOENHZV9GQkNtQk9yTWJ3c0hWQUFEZlBKaEJjbWVIdHFaekRLa0o2MzB1dl9WNG9qUVZMWERYeDlzaGVkc3VpeE0wdlRfdVBmRFZYTS1IRjNsMTBZ?oc=5",
-   "data": "2026-12-03T11:37:17.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "da7z8e",
-   "titulo": "Banco do Brasil lança conta global em 13 moedas com tecnologia da Wise",
-   "fonte": "Business Moment",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ET2JfM0ZsSmRoTXRsTWx6cUVWZW81Nm1GWm9LZWEtTU5DcEVSZm5jWi1KTTk5SjBjR2xabzU4NFpqbUxQZnlMeDlCOEllazZ6cGxvYkRvNno4cEFrY00zVG12aENSWEZpNFdPVXhnQVFmWHc0WFHSAX5BVV95cUxPMWM3Z09qRnoyc193c0hmWHY3RlphaENYMmNqZDNud0I0SlRLMjlzQ3Z4ei1hOEd2X3N3VVBMaDZUUlkxUlNkVVRyemlGS19MUjNvN0ZkZmFLRGtZeEp4bFl5VWxVVGdMZEFXdF9RZUFhclViemRodVpETVhhckE?oc=5",
-   "data": "2026-12-03T11:35:50.000Z",
-   "cat": "Lançamento",
-   "empresa": "Banco do Brasil",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
