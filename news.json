@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T12:30:36.823Z",
+ "atualizado": "2026-12-04T13:00:34.560Z",
  "agendaCal": "2026-12-04T12:00:35.775Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -50,6 +50,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "1x1eq1y",
+   "titulo": "Petrobras lança jogo sobre transição energética",
+   "fonte": "Acontecendo Aqui",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcFNmMkhaZWJrbmxVVDhxMks0cG9JTUI0X25HU1hobUxFZVRiSVlPY3lqcDhQWWdmRW1Ea2YwZVkwRXhnTFJNaUZ4Y1J1NEVTWl9RbEZiNkRFSGllZWFvNlJ3LUtGNGxmTUtReXI4Rzh5Q3FRSFlNX1EyRDIySmZreUpjSXZoVWlyWnBtb3M5bm9GNDA?oc=5",
+   "data": "2026-12-04T12:54:04.000Z",
+   "cat": "Lançamento",
+   "empresa": "Petrobras",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1f8gpjn",
+   "titulo": "Meta lança agente de IA no Brasil que compra, negocia e planeja viagens",
+   "fonte": "Mercado e Eventos",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX3Zub2ZrY2hnTWh4b1g3UUNzSWRDbHRSaGhIcU9NZ3JSVmJyWk5Tdi1BNG92a09adDBfcGJtNk1fWkhDWGRLdUxnSEV3NVQ1Nl9xNU9jU0dTb0NTQmZqYnkzc0NrSzN6WU9zSGpSbEV2NmxmMV9fNVlDbTVhNWJnUXA3Y0pKUXN4U2plb09fSGxiNndPZ0pfOGgwcmd2MTd5dFhGbk8tVlVGc1hVZTRVMnhVLUhVaW9Cb3FvTWJEUkdUTVdabGtN?oc=5",
+   "data": "2026-12-04T12:39:27.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1kwnmss",
+   "titulo": "OpenAI enfrenta receita 20% abaixo das expectativas e pressão da Anthropic antes de possível IPO",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSUxfNDJDSkdXclJyMTAtUkkyRnRoQVVlYzZSb0ZGa29tWTJpWUlHLXU1cDA0WDBEYkFsYXpyVm9WWFl4SU00S2MtLW9QVkZRQTZjMmc2aGZnSEpnQTlqeU5naWFsZjdoYldVNjNwV3Y3cnFrd2pkUlp0U1AwTVF6cmkta2ZDWHg1dkZKZURrcjhLazg?oc=5",
+   "data": "2026-12-04T12:30:06.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "10z27gg",
+   "titulo": "Itaú lança alerta com IA contra golpes para clientes PJ",
+   "fonte": "Let's Money",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yQVpVTll3eGNJUE94ZUVhYVJCa0VJbUpVSDhHdUprUldJOWJVUlNaLVppUFZMYjlIdkNheDBOdTg3ZkZMRW1RNXphNE1rb3ZZeUdESmJfZVhaQWpYY2pXMWxKaTV1a2FKSkJfTGd4TDd3dk4wWlhRWGlVeDJWQQ?oc=5",
+   "data": "2026-12-04T12:26:56.000Z",
+   "cat": "Lançamento",
+   "empresa": "Itaú",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1qe7mpp",
    "titulo": "Bandeira de Taiwan em GTA VI provoca reação na China e leva a pedidos de boicote",
@@ -118,6 +166,18 @@
    "data": "2026-12-04T11:03:57.000Z",
    "cat": "Regulação",
    "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1kugp73",
+   "titulo": "Mercados nesta sexta, minério, petróleo, JCP da Suzano, produção da Prio, notícia da Randoncorp, Itaú e de outras companhias",
+   "fonte": "Finance News",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONHltbjFQSUEzakE3ZzRkd2JkdENPOXpaRHhNNGRzbDBhajA3ekwtS1prWXNvY1E1S1dTbFhxbnBWQnVOel9Ta2FjczNFdmJVeHRoQ3luRzlVZ1JBTFhiWFAyR1duNm1IZkJ5b2dLTjdUNS1wNXhocEpmUTlkd1FHUWNsc3NHRHhuSmY5WWZTNlZ5UjBmUTFnSzJjd3dwYXJoMVFBS1ctMDRscUZjSFVibHA1WjJyRGpIcVota21iQXRoUTAxMmpkSVRDOV9LQUZpSlROaXZhRDdlLWNyWjhqOWc2dnBBWmRPcnc?oc=5",
+   "data": "2026-12-04T10:53:05.000Z",
+   "cat": "Mercado",
+   "empresa": "Suzano",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1592,6 +1652,18 @@
    "avisado": false
   },
   {
+   "id": "1ga6mux",
+   "titulo": "SUZB3: Suzano conclui aquisição de 10% da Imetame Porto",
+   "fonte": "Suno - Investimentos Inteligentes",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPazNEMDRaV2llQ1VXNllNZ3ktbnBQTThXNE5sbEQ4REZFWUt5MmgwaVhDNmotZjgwaWZ4WEV2MDhxMF82UGtrc0oyLU5WWktHWTRPR0RsT3VtS05XTDBPb3lWNk4td3E4U1kyRm55MEhjVl9XY0RUV09yUzlFdGxSUdIBhgFBVV95cUxNTHcwYmN2Y1FrY29IUDdQWkZvWVl0d29RcXY3VDZLR3NaMEFPX01xQUxRbjkzUHIxSVo0czZsRW12YlJFdjBuTGpyajAtcDFrMjFDdzZIR3VxcnRfQ0VNdDNsY3MwV2VSbjEwdUw5WUhEZWtqaU84Q1ZzZV9UUmZrUnlwRGRTUQ?oc=5",
+   "data": "2026-12-03T14:00:13.000Z",
+   "cat": "Corporativo",
+   "empresa": "Suzano",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "187rn2q",
    "titulo": "Take-Two finalmente cita GTA 6 no PC, mas faz isso derrubando 8 mil mods de uma vez",
    "fonte": "radiogeekbr.com.br",
@@ -1780,78 +1852,6 @@
    "data": "2026-12-03T13:10:15.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xcvcij",
-   "titulo": "Suzano conclui aquisição de 10% de projeto portuário no Espírito Santo",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT0E1dno2R21XU1k2eUZhT1RUMFczb3BsblY2dHplT3hLcWpGSXlNMFNlaFVsdmVZZFdCdzV2QnhGOUVNN1A3aGxiLXNHRl9aX2ZYdnUtZVR4YzllSWVOeUVxYVlaRy1Lekx0OTl3U0luM3hKejQyU0JVVU50bjRjdGt2X0lzN2JtdnFFQ3NSNERHak1Ib1FSWTJTUzFsOEpSMVF1OGhlMEk?oc=5",
-   "data": "2026-12-03T13:09:27.000Z",
-   "cat": "Corporativo",
-   "empresa": "Suzano",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "r3ngc3",
-   "titulo": "Vitrine do turismo: 365 Vezes no Vale lança novas funcionalidades no portal",
-   "fonte": "Grupo A Hora",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMHZQUWxDOVZTckJFanV6Si0zWXd6VUV0Sl9Qd3M3VVh4NUNCMVlBVXpCMU1VTlh4WG5CaDRGTlQ0N0phTUdNb2FlZ0FfYzlINTdsbGZYUHYwS0Rzek1kVExjSnc2UGdaZEZBbDFHbWlaM1diQmRSWXd2cm13MTduOUxZRlNZMzZuc3NJZlE2Nkp4bFhsTk1hbjB4ZUVDQXpvR0NCSFA4d3Vya19nQlhMVFhzS0pJcE5JUGJZWU8zcw?oc=5",
-   "data": "2026-12-03T13:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Vale",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1r8pvu2",
-   "titulo": "Petrobras condiciona dividendos extraordinários em 2027 ao excesso de caixa",
-   "fonte": "Portal BE News",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb3VacTVCY1p4bS1xNC16bXc2NjUwdm9XbklJVzVWc3llZTNoUl9nVUJNSjB0eDFyMXNKQ1pJcS10YVotbzBfTmJMU0d2V3k0N2luUmt1SEFqRmgxVFBpblZFZHdPMDFUZ01KS2duVjNGaGpIbDNHbEhCTlNPN0Z1WFJZWThZaWVqU1BTR1U5WGpfd3N1aGxEOXBHdWNWSGpLaE00UjZSQQ?oc=5",
-   "data": "2026-12-03T12:54:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Petrobras",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ia0ibc",
-   "titulo": "Google lança novos recursos para ajudar sites a ranquearem na busca por IA",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV2ZDZG1WcWhrd3hyTzlwSG0wOC1sUm9Ddy1HZEdNdWlBN2RkOHR3T0N4Nkd3VGxIZTFjTVdsaGI1b05XTkJ6RXI4Z21HbFNkSGpIQjMxTWlBdFlaczVhMEFmakRNTlZyVy04anUtZFFPVXhYT1RWQmx1UmhXcUd1S3NYSTVTUW5mV1RtaFpkRktIVUdENVlFbTJaMDFPUW1GRVdhZ0g2NGlJNHdXS09hX1pVelBMMlEzWlpGQmFaY0lhM2hUb2NzUUhQTlJ5LTE2VzVCRDFOMWlQb3VMdll1NVNqVVFxQQ?oc=5",
-   "data": "2026-12-03T12:46:26.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1x9fcf9",
-   "titulo": "Take-Two cita “lançamento comercial” de GTA 6 para PC ao derrubar mais de 7 mil projetos não oficiais",
-   "fonte": "Arkade",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcExMQXhnSTJ2ZVkyeWtBdUVGVzVPLTNvQ1k4X2NVUTJxaGVLR1o1ZUdPQTc0NXdjRDJVUDFjSHJvbFI1S3BDSU9aRy1iRnAyMVU1QlNZRnhjeEN4ZzJWakNlTTBNdTFDZEc0US0zNXFCbThQUXdCQmJtMXZwQkRoZ0dzQVo2VjU0dVl0N3IwcUJYZWhQOTR1MmtMT0hIMVNSYzk5VEdOZ0piczFXZ1NZNXJTYlBEUnpTcFpHNHR4NA?oc=5",
-   "data": "2026-12-03T12:30:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xj2w57",
-   "titulo": "Polícia prende envolvido com port não oficial de GTA VI para PC",
-   "fonte": "GameFoxHub",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZFc3LU1OM21hOEVOTXA3MEVrb0M5WkhVNHR1UTFBN1I1U29tSGxEVUJ2RnR3YmZPa2tDazVOSnpqcFRhZi1rSFZIc09MVkxkbjdyMUVMTUZkN29Rdm51cHdUdVg5YjR3MDFxU0ljbUNROWVSOTkxLW1jV1JTTEg0WllpNTR4MWVoWlE?oc=5",
-   "data": "2026-12-03T12:29:52.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
