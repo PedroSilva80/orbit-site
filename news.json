@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T20:30:27.132Z",
+ "atualizado": "2026-12-04T21:00:34.492Z",
  "agendaCal": "2026-12-04T18:00:36.352Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -51,6 +51,54 @@
  ],
  "itens": [
   {
+   "id": "ooj6u2",
+   "titulo": "GTA 6 para PC é confirmado em processo da Take-Two para derrubar ports piratas",
+   "fonte": "Canaltech",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbXFPMm9ybXBxWWUtaXBuTXpNRlNtaEo1SnBKZTc0VUljOWpUeEVlQ3RBMEdnc0JfVTNlOFdQdFRzeWlqVUdBVUpKOVBlbGJKdFZPeGtFSDlJeGtDYlZBZ185YWZWaHYzbkl2LUU4Sk9MMld1eU1hV3lkMXN4SThFaHd1NXZXNUxLMXlCU0NmVFFUZTFEa1o4RGpuUXBpMnZRSXhVV19NYVZfbEVIaWFV?oc=5",
+   "data": "2026-12-04T20:56:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1xxt37z",
+   "titulo": "GTA VI já roda no PC em 1400p e até 40 FPS numa RTX 5080",
+   "fonte": "GameFoxHub",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM1ZjeWZReWRJcThrdTJpSDJvTDNUc19VUUVSQUxCdWhxRTdfeFo5cnYwbXIxcURFdXpwSG5ITDBGS1dOWFBHNFNST0hrelUyaG9rdWlMWlB4RlVYLWx2SGFYMmViSmFwMkxkSkdxTkliRmhvWVBqYmtrcmV2dThyR2hZSmY4T1VWSEdnQUJuWkZJSUNxc0tfTEJhQ05ZbFU0?oc=5",
+   "data": "2026-12-04T20:50:14.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "gmsb5n",
+   "titulo": "Memorando da OpenAI prioriza receita em vez do crescimento de usuários antes de possível IPO",
+   "fonte": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUnF3UnkzYTN2TENTWWRKcW1Ba0hXQ1Q0NC1mdUdzN1JuRjBmUWIwT3JVc19BeWlTVFoybGZmZmpEN3VnOFJNTmRRaVJvbmI3UzFaTndBajVvRkQ5UE9FclZHNGx0TWlFMXFGdHM5MGlCQ3JBY0RPcXE2UGcxTDJLWGp1QUpkMGV6a1N4cjdvbS03U1BVbTFZMg?oc=5",
+   "data": "2026-12-04T20:45:02.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "jabrpy",
+   "titulo": "Quando o dono está dos dois lados da mesa: a lição de governança da fusão Tesla-SpaceX",
+   "fonte": "StartSe",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbVVwbkIxRTVoNGdWeGZidkFVQUxUaEl6aVVqajc0OS13T2JEQnRkM0o5Rnl2dFAyZWpRN0ktNW0teTdmZzFtNXZQYi13RDFGUDVSODBNakprSjBueGhpVU1DZ3gyUWhvTGkta2lUV01vbjhQN2lyNHdFckt3eGd4aDM2azJkX21ZWHRDd1BNRjNNd1h5eUlCcmN1NGFUTVV0ODZJYnprLV9uNWUxcHJYN3R3aVpuNEVKWnc?oc=5",
+   "data": "2026-12-04T20:28:33.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "92bwnq",
    "titulo": "GTA 6: Rockstar anuncia ‘Vice City Dreamin’, disco com músicas eletrônicas",
    "fonte": "Rolling Stone Brasil",
@@ -71,6 +119,18 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "s7zbdi",
+   "titulo": "GTA 6 quase teve três protagonistas, revela a Rockstar",
+   "fonte": "Rap Mídia",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yT2hPSFZqUWEtVUZRYVNhQ051OHVTdnBYNzRNNEFxQVBvZm9ucDlRREpEYllYZVhXcHVPNlNxRnE2d3VzdWdKRTVfYXZ2NTF1dWE0azdMdFFsQ29EanVWaTdQNjN4YThZdU9TOXRn?oc=5",
+   "data": "2026-12-04T19:12:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1051,6 +1111,18 @@
    "avisado": false
   },
   {
+   "id": "1n0488k",
+   "titulo": "Tesla e SpaceX visam anúncio de fusão antes do Natal",
+   "fonte": "IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVjZZR25DYmswbkJnbGJSS1MtTVVpMzB1Um1Ic2FQNGw5bG5qdm5BWDRiUWI0T1daUTc0WUdZWDNSY1ZIc1pJLUlvTlJFblZhS1NzTE15OWZaQkdzT1FsVHJZNFMyS3dWblZ2QkU0eENacE9aTEpyb0Q0MTdkME94Nk90YUZ6aWpsaVE2X2FUVXU0Z3hSSTVFSkRiV0dKWnpOc3NuVS1SWmg1dw?oc=5",
+   "data": "2026-12-04T07:40:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1nrpfsz",
    "titulo": "Meta lança o Muse Charm e inicia vendas de dispositivo de inteligência artificial nos Estados Unidos",
    "fonte": "Jornal Metropolitan",
@@ -1781,78 +1853,6 @@
    "cat": "Lançamento",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1uwi63e",
-   "titulo": "Rockstar derruba quase 8 mil ports não oficiais de GTA 6 para PC",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS3RIcTlKcVpScU9wQjFYQVFBdVhnYVdUcU9fRGw1eU1uQWZDTU1FaTV0YWlVLWFzOUpHS1dWVHdnX2RoYmlUdUJGZzVBUG1GXzJuZDZDX0VLODdtcFMzSXdVZTBpOGFTMHNPeENKVTVXd2ZMcVVXa1ZhU1VucHZfNzU0T0dQdlgxYXI3M3NwUEVaa0I5MUM3TG9BYmg2YktUNGhSUko4QnE5c2RTY2lVZWJVSUl0a2NL0gG-AUFVX3lxTE5xaW54VHkzck11UGRZTllpZ2ZyVXVPMzI3MzNSZXgxSjB1VldUVjMtLTNtMWJLaU41dmNfei1LUGN5bGt4NWpJbTFxLTVkdF9zZG9yVnlBLXFHaE1pckpGdHpqTGNsR2hUM255RUdyZUdlMWZBdVNnUm5UOUJkTk1Kb1Y3RGl6czI1NGY3cExEZENuSU5Sa2hFTmhoVHpnckdFU3RzbDZLRUlsbkxhTjZlcFhTTXZkeFVmZG5iWWc?oc=5",
-   "data": "2026-12-03T19:15:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "142hodz",
-   "titulo": "Cade pede condenação de BB, Bradesco, Caixa e Santander por barrar Nubank",
-   "fonte": "Brasil 247",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUDJhcmFsSXAxWllPY0tkM0xfR0NOOG9DdzNBUEpwYTJXclVPd2FVRUk4SXhOZTNtbzI5SEUtWFFqdHU4TUVEc1FYME5TLWVtYkNGYWQ5TWxkcmxYUU55bnNmSjZXZ1pnQlVBV1Q3X01jclY5M0o0NlFlTUJTcS1Hc2FoLThzZE9rcDJzSDBFdkJnYnVLUzVMNXZaZS1VeEtGMkJ6X0hrTUxIaTg?oc=5",
-   "data": "2026-12-03T19:01:52.000Z",
-   "cat": "Regulação",
-   "empresa": "Bradesco",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "yognif",
-   "titulo": "Trump declara apoio ao CEO da Nvidia e pede fim de investigações se não houver irregularidades",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQazRwZXRzb2FESGljNHhDMUZKVnlXLWxoSmhhYVpaMlV0OWlCYnItMlNyd3BoVl9ZOWdEQUhidFN4SVNWMTJIcmhFeUFXb0IzM1dUaGxHNHZMQ0hEb1BhSHlhajhVT0RZbzIzSTBxTXFvb1J1MFNHZHJRaXFub0FvMXl5YVA1OHpiSUJjNGhmdlpUNWR4dUlHNEttZXBoZ01HaWJKN3lkOWxNZ2NHNGZyX085RG4wYzV1cUxRVWFZVzdHcy1CbnY1b2ZqR0sxR3dEWk16ampGb01xSXF5WTNOMEhmdzNEMzk0anhfemRsTWxxSm4wOXln?oc=5",
-   "data": "2026-12-03T18:50:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ru2asg",
-   "titulo": "Fictor: FASA (FASA3) tem ações suspensas e enfrenta pedido de falência",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNkkxV1FqcDRKN0xtTUZyRjN0aUtrcVFjMHNWR0JwS0d2WkNWamtoWVAxRWtsRDI5SkVBUXFPMkZTXzZzU1NJTTJPc1B2T0lWYm5mVmNxYW5hb3hLcjhMVEZBdDIwMEtqWURRY3FnT20wZkpzWDZob3JuWUs4dVFqdjZjSm9vcXNrQmdB0gGQAUFVX3lxTE9sNGJ4Qk1kVXptV1hTYzlsWVVfT3VFNU5Zamp0Y0xFV1lXSzA5WWZXSHBuMl9ERVFIZE4zNmIzYlhDbWtUS3dkLXdEbnhTanF3UjlwNW9Mcmw3TUZ5WFdtb1pqQXlvb2RHNkkycFNnTGhOOHRQQU9zYzl6SGZuMW1wc0pZMTdmNGF4TzA1UmoxXw?oc=5",
-   "data": "2026-12-03T18:43:16.000Z",
-   "cat": "Risco grave",
-   "empresa": "",
-   "score": 5,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "epcc80",
-   "titulo": "A ação da Anthropic sobe mais de 8% com forte demanda no IPO e parcerias empresariais impulsionando a alta",
-   "fonte": "Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOenhCMmVnUk1OUUNUNGliamM2YThzMlFUT1N6bFJBUEtLVTJIZ3pndnhLQS15ekNXa1l3amQxYmFxWXBfR2pSSThMVi0yLWdhQzRsQ2JRSU1lRm9nQnYxQ0xGUzdLUnVhejdBMXVvcWxKaG5HWlRsWVpkYTZwbTNvbDAyanFEY2w1cVI4LWpKRnB6S2cwenRaYkhtOA?oc=5",
-   "data": "2026-12-03T18:38:47.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1abfi18",
-   "titulo": "Ibovespa Hoje Ao Vivo: Bolsa recua com novas preocupações com o fiscal; dólar dispara",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMGhMLTY2emdZRWxaemdPcGNOdW9ZS1dVNEo4bGRFUnA4UVN6a3hVMERfVG5MQzdXWFFhbE5tdERkNjBvczJzeGFXdEwyX3FVVUpsZFBJWEh5aGp3a3N1eHdyenJnM0VKbUpJdVFybFdxODRHeFItR215VEVJcG9zMENLSEFaVHBCQk1IWVJ3SQ?oc=5",
-   "data": "2026-12-03T18:31:59.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
