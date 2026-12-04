@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T02:30:32.880Z",
+ "atualizado": "2026-12-04T03:00:31.042Z",
  "agendaCal": "2026-12-04T00:00:31.491Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -23,30 +23,6 @@
   "dig|2026-12-03": 1796292033073
  },
  "agenda": [
-  {
-   "data": "2026-12-03",
-   "tipo": "Lançamento",
-   "empresa": "Netflix",
-   "origem": "Terra",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdXk5RkJybzZaUEQ4cVQ4bmRjSllFNTU4T1daWXpGeWJtX2VZWWIzQldnLUNJNnRSb3p1TXZoNHRsekc1czJRenFjLUNIaUozNmF2VTA4UnF3ZXItYWV2SUN5WXRZTHZIYVk4Y2tPak96T3pRcU0zRnJoZWZQaFM4dGJxbmRDbUxSMkdNNC1KdjMyNW5kVVdnNV9EWVl2R2FUSkJaZVVJQWdGd3A5WmRiNlJBemZVQ1ljS19LQXBSV3lWR3VXX2FnYTh6dnNaX25tSVdwR0pIT0ZHOUdYd3pId2h4Y3gyQVlfQjU0cW9lcGJPVW12dGl2UWM5ajhEb3dtU0xfajZCRHlnX00?oc=5",
-   "manchete": "Netflix estreia documentário de Jão em 3/12 e revela bastidores da pausa e da volta aos palcos"
-  },
-  {
-   "data": "2026-12-03",
-   "tipo": "Indicador",
-   "empresa": "Nvidia",
-   "origem": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYkNtV3ZqMDJPWE1pMksyR2Z0Z3cwc0RSVTVNdTBKTVg5UlVYenp6VUxmbGJXSFppNnpSS25ZOUJvbDVRY011STJhVEE2VWNKRkVkUVpfZUk5Q2o3SG9WVG5pS2g0a1N2LVRrOTZCeFdjbUxSR3RiaUMtay1fdW9vQVdEOTNaaUoxc290M0JMNUdqdXNvS0xJQmVWZ3haeXQxU3BhNzJfWTQ2aEx0T0Q3VVc1cXZfeThudng3UXR5TjNVRlQwWnfSAcsBQVVfeXFMTVgxWWt3SDFrSUlyek12OThXUEdfSGwtLVpFY0FuTW9hMWRjYUYwZE9xNEw1Ujg3LUVyNDdoOE9jNW9MbjNMTWdWZUFCV0NRNGxOT2Y2R21HdnhMQ2lXOXZJeTk3M0VIbTBHTEpEQ044amhNaTBRdFZOM0RNSk9DbEh4NnAzQXdsU3MyNW92T1FTN09XMGFHWWljUkl0YVRsbVg3Qk5sSThmV0xZYnNYWmpaSGtiMzFGbEd6QVVGaWUzS0lIaUFiQzc5RDQ?oc=5",
-   "manchete": "Dow Jones hoje tem futuros mistos com Nvidia e serviços no radar antes do payroll"
-  },
-  {
-   "data": "2026-12-03",
-   "tipo": "Indicador",
-   "empresa": "Ibovespa",
-   "origem": "Empiricus",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQc0hCYW92SDIwOUxnbEZlSmNtVk0zOUY3Q256VTdZZDNaNWstbzk3cXFzTklaUjd0dnM0SDdQS3NUSk1IbXFsRVB4by14QkN4WUJqdGhicDl5aHJ5ejBWZ1IxZXl1TW43Z1ZBZDJJeHJIeUYxZVAzNUgxTzc5RnlvMi1xNEY4VGo3TmtXTDRvMnpPak1Od3hPV0g5SE1jX0RrOVVfN1FLRTJNajZxbHBob2JIaTUwTnYtTFl6a1dwMENxa0xEZFFjcWVLZDdYbjJDelJOVXpwYS11UEhvelZXUkdSTkJYMTdIano1Q2l5dzg?oc=5",
-   "manchete": "Ibovespa hoje: PIB abaixo das expectativas e derrocada do Bitcoin (BTC) entre os destaques desta quinta (3)"
-  },
   {
    "data": "2026-12-09",
    "tipo": "Lançamento",
