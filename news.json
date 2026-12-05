@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T06:30:26.159Z",
+ "atualizado": "2026-12-05T08:22:50.730Z",
  "agendaCal": "2026-12-05T06:30:26.159Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1lugy4r",
+   "titulo": "Balanço do Setor de Bem-Estar",
+   "fonte": "Diário de Suzano",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNclh6MnkxcG9Sc2dreUhFWEh2a3JWTkF4TEZaeC1CLUQwbDJ3b1ZhTUNrQkU3R29hWkNISklqZ0NNdWJabDRQX3JVVGFKcU1LWDlPZXJ4a2d1Qndzb2QtcmtxU2RHdkktajdpSjU4bEluZVVubWxKQWk3TkVQXzZTU3hRMzdtckVZZmg1QzFnQUlOZw?oc=5",
+   "data": "2026-12-05T08:00:00.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "112zg0i",
    "titulo": "Nvidia adia balanço trimestral e admite falhas em investigação sobre CEO",
@@ -1319,6 +1331,18 @@
    "avisado": false
   },
   {
+   "id": "reemrp",
+   "titulo": "Fusão entre Tesla e SpaceX deve ser concluída até o Natal: CNBC",
+   "fonte": "FourWeekMBA",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzV5NWJrRFdYM25XNkYxZE9Dc1hWWWtzWGY4WHdGRkN2S0U0TFYyUGx5c0Znc1d5d1VqM2NQQjI1bUlxVl9xRzZaUngzbkRhZk9McE55Nm84N0xTMVJOMVM3a1piTXA0cjFJRHllR1EzM1dHTE1NVzJfcnlyRDJsRG1nX0JjN2hCd0ZBS3lwMFlHZjZsMS1meWhlLUFwSFFLcTg0T2l6VHJhTTUtNVFNQ1BDWUVkLThQaVlYblg1S0ZjY1ZPQUxfRDc4RQ?oc=5",
+   "data": "2026-12-04T11:57:40.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1i6x2wl",
    "titulo": "Netflix confirma lançamento da 4ª, 5ª e 6ª parte de JoJo's Bizarre Adventure: Steel Ball Run",
    "fonte": "IGN Brasil",
@@ -1820,30 +1844,6 @@
    "data": "2026-12-03T22:49:13.000Z",
    "cat": "Corporativo",
    "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "f9426w",
-   "titulo": "É boato: Banco do Brasil não levou calote de CPF falso com 112 fazendas fantasmas",
-   "fonte": "Extra online",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQU0Y1SWV4alRfTmNIdWNkRUM0Y01xSEhzTUczV0lwZGFHdnFPNWpGam9OT2RiVG85SURpeWZFckRnTWI4TVhOR3FxVVBYQmpXcGJQek5NdU02LVgyOGRuYncyVXcyUWdYSHVpS1QtT1FWZnZKVk5WM1VIVHoxbjRVbEFncXVKeGZubmFGWHFnN0FXMjdRWk54U0hFcG5tbGFPdy1iemdqaXNTM3RMY2ZDOU5vRW1vTHVkWGpUSmZmUkNhY1NfOEl4MXhZTjFxMFdC0gHfAUFVX3lxTFBQZzhRU0hNZ3hGb29DNjNXT2lTcU9VTDA1Q3VLWkctdERGWHc0eW9pUUZkNy1CUzdWSVVvOXJWcUVxLVdtb0RCNDlvY1l6TjQ1VHZ1NFlwMVNfb3phYUtycjVJUnEzN2xZSzF6Yml3T1MzNHZGYnpLQnJzOENjUzRvUGRJRF9FZEFCRDRFN1RBYTB2M24yM09ZYlNuOW9UdGZNZ2J5bUhiSFJhZndaZnFBUXZQS0Vmc2NWb3dOems1MFZoYWxSaDR3cGp1ZnhieFhkTnhsSjJFTENkbGpYY2s?oc=5",
-   "data": "2026-12-03T22:40:53.000Z",
-   "cat": "Risco grave",
-   "empresa": "Banco do Brasil",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1o34cyx",
-   "titulo": "Nubank discriminado? Entenda a resolução do Cade que pode punir Banco do Brasil, Bradesco, Caixa e Santander",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcjA0QTJFSEZROUtranRKbUJyalFXbFl5TDZyOVIzVHduMHk1MHhiZjR5R1FCS1VZMFNTOWVMRlJtSzd1ZlIxdUFkcDJtRi1MVW5tTW9hV0xnS0gtaFJ2R2F5dVBLbXNKNXdWX21kZUM1alpTaHlIUlNDdjdFRF9wSUF5dHNlYjlWcmRrdUJKVnBZQUJVQXAxVGVhQzlNY2lKSEVodDl6M0gxeVpKZ2hGVmNidU11SEIyak5MYnBucDdlM3J4OGNJTk1tMmd0X2JxS2c?oc=5",
-   "data": "2026-12-03T22:32:00.000Z",
-   "cat": "Regulação",
-   "empresa": "Banco do Brasil",
    "score": 7,
    "marco": false,
    "avisado": false
