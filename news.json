@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T01:00:38.369Z",
+ "atualizado": "2026-12-05T01:30:26.090Z",
  "agendaCal": "2026-12-05T00:09:02.634Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -464,6 +464,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "rhemrg",
+   "titulo": "Tesla e SpaceX, de Elon Musk, ainda não chegaram a acordo sobre fusão",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdlEza1lXWGN1LTlFcURKcjQ3a1hhZ2swcW04VFFYMVZuSFZEUGx0YUoyT1pCMjdaRG5lSHRzQUp4ZjhCbEtpeE15aWotbkp5LThEMGxXV1pYVHNSNHhRQzVOc3dxU1pYcHB0OEtHRk81aXRkaElIcHVzYy1xZ1l0czJsZWhIc3hJQUJic1lfdTQ1M2Z2WV9zcjJfdDZRMGlCZ3FCc3lQU2JUcG1mZEF0WXZYeTZtNGdYSmlTRjR3?oc=5",
+   "data": "2026-12-04T18:51:36.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -1849,18 +1861,6 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "riuc3c",
-   "titulo": "Ibovespa cai 1,11% com temor fiscal; dólar dispara e chega a R$ 5,68",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNzdCRnB5dHpERVd0MHdjMURPNFRzVXFrcEFYUkZpQ2wzbUREVVhMWVlGMHNIcGZXLXlhTHFkX1FXdTQyTG54U3ppaXhGMDdScmN5ZGR3eWhyejBCUkNlMElJRmxRVXgyOXJfM3oyX3dvNmhNNzFITi1PeUNIY1drZDh1dEdUczBQNzExb1oxNFVVM1VraFNhR21oUm05V0o0LTlHajJmS0QyNFh5RElBZQ?oc=5",
-   "data": "2026-12-03T21:53:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
