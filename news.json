@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T04:30:30.559Z",
+ "atualizado": "2026-12-05T05:00:33.565Z",
  "agendaCal": "2026-12-05T00:09:02.634Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -171,6 +171,18 @@
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ubxzmp",
+   "titulo": "Posição do Cofecon sobre meta de inflação repercute na CartaCapital",
+   "fonte": "Conselho Federal de Economia",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91blVjei1PWHZpTmRoMHl2UDNOOVBHT3Y2X0JuOXhsdTRCd0NpYkxfaWNhX3ZscVlVM3pxQTE4THJoeUtybUYwYjM2QkdLd1Zu?oc=5",
+   "data": "2026-12-04T22:22:36.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1832,18 +1844,6 @@
    "data": "2026-12-03T22:32:00.000Z",
    "cat": "Regulação",
    "empresa": "Banco do Brasil",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "smaspk",
-   "titulo": "Fusão Tesla-SpaceX segue sem acordo, diz conselho",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYldSM3ZpSEJ0UnJ6U2FMMHhTTEh6c2NZSi1CVnE2THpod0pkSkx6YTZqV0Y2b2VzVG9FZ19ZTXlWVUZsME1YbTFvejNJWkRtVzRtbEU0V3BLR2NPdXNaZHY2WUEtRHpWTXFuUzFtSTNLX1gzRGRZaVowQ3hMNWhYcnk2YlMzUlJYeUEzYzdENHZicXRjbGVLTWJaUQ?oc=5",
-   "data": "2026-12-03T22:18:13.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
    "score": 7,
    "marco": false,
    "avisado": false
