@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T20:00:31.637Z",
+ "atualizado": "2026-12-05T20:30:29.289Z",
  "agendaCal": "2026-12-05T18:30:26.548Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -51,6 +51,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1y64hin",
+   "titulo": "Meta lança Muse no Brasil e integra Decolar, CVC, Localiza e Movida",
+   "fonte": "Paraíba Business",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMFMyZmY5OHRSTk83TUt4LXVuT1BzZlRWNUNYM3JGZWxaMDBZQmMwSnAyQ2V2YlV5WXBiMXNfWUtNT290UXppbVZSYUktR3VqYjluSm1hRXpYU1JQSzg0VTVBWE90WHFIN043am9iLVZIVXFOaHh1elBmRmwzZXZnVkp3WjVqLVBDT2l0c3Q5dzhxQ0RuU0pudUtycDFFdw?oc=5",
+   "data": "2026-12-05T20:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1t7plnb",
    "titulo": "Água barrenta, tarifa mais cara e o silêncio político: até quando o Vale do Paraíba vai engolir o descaso da Sabesp?",
@@ -194,6 +206,18 @@
    "cat": "Lançamento",
    "empresa": "",
    "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ium9hb",
+   "titulo": "Drag queen que participa de GTA 6 revela como foi trabalhar em segredo com a Rockstar",
+   "fonte": "bra1.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYkxDUUxua1M5RllSU0gxamJVWW9uZUtZclBXcDgxc2dvNFFXOUx5WDA2bEFXMHJ4Y2JsamFaUDN3RzRvWk9fWHFoUUdNSFNZY0RHdE9XbmNGMVFKQjloUHVXN1RjUmpXODJtdzR2MFE2YWExUWJwZE1SQl9DNUgtdGVMbk80MWc1QUxxX0R6ZTJNem9RV01BOVl5RjZxdUJWV2FvRDhIRi0yLXFxa1kwVVoyazZCeWh5SUFRbGZvcEZKVnE2SVVmaG5n?oc=5",
+   "data": "2026-12-05T13:20:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1831,30 +1855,6 @@
    "cat": "Lançamento",
    "empresa": "Take-Two",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "qgsnv",
-   "titulo": "Cade recomenda condenação de Banco do Brasil, Bradesco, Santander e Caixa por práticas contra o Nubank",
-   "fonte": "www.radio96fmns.com.br",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbHJNbS0tYmg5UTJkSjF0Ui1NcTVyUkVjS0tRWGVZaGpGSXhfTE1QRDVTWms1NGZxbGFOYXBobUNmTDhucEx5Tk43Vm03SXZROVBKMU9ST2Y5UlMtdUNRQTdQMnV5R2xqdEZNZ1c1dEF0S0pwc3piWXlqRGhMVHdfWkpFc2pyQXVqeVJiYVFZdWhwQlFhYmlMcnBqUHF1TGJNcFFORmc1LS12eF9BZmI1NE56dlF2VHZfQjB4Wkdub1B2ZHc5amc?oc=5",
-   "data": "2026-12-04T09:27:55.000Z",
-   "cat": "Regulação",
-   "empresa": "Banco do Brasil",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "843ox7",
-   "titulo": "Anthropic bate novo recorde e desafia tese da bolha da IA",
-   "fonte": "Brasil 247",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYjJ2TXBZaTNINWdvbmhEZGFMWWtZTXJEUmdxR2NnQkhGb3Nmb1otUG14YS0taS1zVVlnT1QxRWdjTnlzeFpXcmVwZkhZVlczWnBscUd3dUI0X2pyS2Qyak5mRTNEZ3Iybk41MVZCY2FLUTFkVC02ejE0ZWFXdlRUM2dlSlNibzZLLWg3R2cyRkJPQXlsUGRpVUpNLTZMclJSdWc?oc=5",
-   "data": "2026-12-04T08:57:09.000Z",
-   "cat": "Movimento",
-   "empresa": "Anthropic",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
