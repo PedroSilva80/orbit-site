@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T22:00:29.537Z",
+ "atualizado": "2026-12-05T22:30:25.744Z",
  "agendaCal": "2026-12-05T18:30:26.548Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -51,6 +51,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1bip17w",
+   "titulo": "SURREAL! APÓS PATCHES, GTA VI NO SERIES S AINDA IMPRESSIONA CONTRA O PS5!",
+   "fonte": "Xboxers",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNXM4QU1uRktTOFRRZDJGZkozZ0pNcGxBZkVRRVNXaXdMOWtCY3d0M1pURXh3bVgxd1o5YlRHSjViczJoclZBTEJ2d184RlBGVzJQNS1EZEJZOTBOZF9Lc3NZNWNQU19NNW9Wb0lSYmNrRUJMaUJZbVIxQVJDa2ZQZnVoQTdWVHdZTThYV0ZpeGZRdm5PdlM3QVNR?oc=5",
+   "data": "2026-12-05T21:50:09.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1y64hin",
    "titulo": "Meta lança Muse no Brasil e integra Decolar, CVC, Localiza e Movida",
@@ -1842,18 +1854,6 @@
    "data": "2026-12-04T11:03:57.000Z",
    "cat": "Regulação",
    "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1kugp73",
-   "titulo": "Mercados nesta sexta, minério, petróleo, JCP da Suzano, produção da Prio, notícia da Randoncorp, Itaú e de outras companhias",
-   "fonte": "Finance News",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONHltbjFQSUEzakE3ZzRkd2JkdENPOXpaRHhNNGRzbDBhajA3ekwtS1prWXNvY1E1S1dTbFhxbnBWQnVOel9Ta2FjczNFdmJVeHRoQ3luRzlVZ1JBTFhiWFAyR1duNm1IZkJ5b2dLTjdUNS1wNXhocEpmUTlkd1FHUWNsc3NHRHhuSmY5WWZTNlZ5UjBmUTFnSzJjd3dwYXJoMVFBS1ctMDRscUZjSFVibHA1WjJyRGpIcVota21iQXRoUTAxMmpkSVRDOV9LQUZpSlROaXZhRDdlLWNyWjhqOWc2dnBBWmRPcnc?oc=5",
-   "data": "2026-12-04T10:53:05.000Z",
-   "cat": "Mercado",
-   "empresa": "Suzano",
    "score": 6,
    "marco": false,
    "avisado": false
