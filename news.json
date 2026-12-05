@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T00:09:02.634Z",
+ "atualizado": "2026-12-05T00:30:28.717Z",
  "agendaCal": "2026-12-05T00:09:02.634Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -127,6 +127,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "hax7ls",
+   "titulo": "Mercado de carbono: Fazenda e B3 iniciam estudos de regulação",
+   "fonte": "Agora Litoral",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdnJaX0MxRGlpSUpzZDZkWnNEYm5LVGhfelVCVW1MMGxqREVnYzRUOFNEcjhBcDVZVkhmR0JhT25fazl5RXJ1ZkpBMjlRN1JPTGVIMzdTUktnWHh2WHc3S05ZWlM3ZEtISUJaSWpINExqa3lwOU5pc0Y4am9SeTM0dWp6d1Rsb0NnVGxueElVR2FJRFpqSmk2eXM5WndScEJZdzlF?oc=5",
+   "data": "2026-12-04T22:28:44.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1850,18 +1862,6 @@
    "empresa": "Anthropic",
    "score": 9,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "bwlwqb",
-   "titulo": "Ibovespa perde os 171 mil pontos e dólar dispara após governo descartar cortes na saúde e educação",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4ZnVaalVheUFnVmwwS3Y0ZS1tbkdGbXVQeERpellLQTBGMk5rUWd0V2M0UnlaZ0NMbVdOejdnS2l3Mk5xT21jME4tbXNfZXhZem9ILVBVbll1bHRjZ1JWYUZuOGQwUURfX0d3?oc=5",
-   "data": "2026-12-03T21:29:13.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
    "avisado": false
   }
  ]
