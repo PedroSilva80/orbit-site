@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T10:00:28.374Z",
+ "atualizado": "2026-12-05T10:30:25.696Z",
  "agendaCal": "2026-12-05T06:30:26.159Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -173,7 +173,8 @@
    "empresa": "Vale",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796466625696
   },
   {
    "id": "czvuks",
