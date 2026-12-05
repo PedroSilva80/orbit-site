@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T00:30:28.717Z",
+ "atualizado": "2026-12-05T01:00:38.369Z",
  "agendaCal": "2026-12-05T00:09:02.634Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -58,6 +58,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1yvimz",
+   "titulo": "Projeto sobre regulação econômica das big techs pode chegar a Google, Apple, Microsoft, diz deputado",
+   "fonte": "VEJA",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQXhyQVBKel9jSnpfc0hpTndtMmxLcUVybllYdFU2RDdocklVeFdRMEQwX3llLWVvYjFQa3hpNnFPSmhaZ1lNNnQ3YnR5Zzl3QzZOU05vMG5TTTA5anlENXZBWFRiYnJuTGl2d2lMRGFpVFNaY204cTZaa0x5UHBQanZmajJUN0YycHoteThQV0loMVgwMHNUek40NUc2Qmd0ZWhwZXVER0lZZ1J2S3dOTktXZGxYOER5Z21qOFJKMmJETEpQeHhybGhxU2xVQQ?oc=5",
+   "data": "2026-12-05T00:50:00.000Z",
+   "cat": "Regulação",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "nayvhi",
+   "titulo": "OpenAI visa receita como ‘North Star’ antes do IPO planejado",
+   "fonte": "Segunda Base",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS1ZBWTQ0dDdOM21SNlg1TjIwZG5FQXNnNmg4amhTNXBlVU9yY3NaNjZpak9zZkE3S0hEYnFERllzVTYzY0QxQlNNSG5lX21XMUhleC1uM2JEZnVVT2xhTU5zNVZjMUlHZmF0UWlFNjFkaGp4YnVQbmhxQjBXenBuRmJzamxfTjNiWUZXc0d2V1l4SDhyaXVvX003eEwyaDJpQm0xSmFFUFh3UQ?oc=5",
+   "data": "2026-12-05T00:40:25.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1jp846q",
    "titulo": "18 empresas que NUNCA deram prejuízo e estão sendo dadas de graça",
@@ -1838,30 +1862,6 @@
    "empresa": "Ibovespa",
    "score": 5,
    "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "dko3fg",
-   "titulo": "Tesla ainda não chegou a acordo sobre possível fusão com a SpaceX",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMjlaUXB6UUJkQUl1SU1Md2h2bzRmZGhLYWJSUVRjMGtORGd1dmYxNzBueFpJLTJTWFdEYnRLc0plaUNUeFB1cmVLZkcxaGZQX3kzUVZBd2tfWGJRdmJRMmlhcEpvOXU4QldiYVBDWkNYSmRpRHFOakE4UmhOME9qQ2xYbnlKdW44bEZoZmFZUC11X1lqZmV4eTlCZlJqanZyV2V0cnEyb9IBrAFBVV95cUxPWEx4TDk3anNoLTJmYktRbThIMXQ3MmZQOV9Za3MzYzRZekpMQ3Vva2VrUlpHYlAxT2ZueXEtWlU4QTZfekh2ZTZTZ3dWcEE2b1hSMDROZjRNN2dfTkFOTGhyUThoMVQzNTQ1N2Z1Z3hVUlBGcGxobDUwNWxCZGVoRHA0OV9ndllDcEp2TXFHLWxveHZPQU04THRkS2hIMF96U3NQcUxHWFlSNnBY?oc=5",
-   "data": "2026-12-03T21:50:47.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ooszx9",
-   "titulo": "Anthropic sobe 8% e supera preço de estreia na Nasdaq",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUp1LXhlb3oyZ01PQWJWTy12SkcyRER2XzdNbGx2by1sZ3otTkxuaWRtdHQ3cU45M3p4bFp2Wk9GdW9wWWE0QlB1a09WOUhHVXZZTmo5S3lsNEdCdVhrTFRqeHA0ZjQwdFp4TXBXT3JUY1FQVUd5eS1ScHpsNDlwMDhodHZ0dVF5emRYY1VVWlBpMDA?oc=5",
-   "data": "2026-12-03T21:49:10.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 9,
-   "marco": true,
    "avisado": false
   }
  ]
