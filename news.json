@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T19:30:25.947Z",
+ "atualizado": "2026-12-05T20:00:31.637Z",
  "agendaCal": "2026-12-05T18:30:26.548Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -337,6 +337,18 @@
    "data": "2026-12-05T11:30:00.000Z",
    "cat": "Lançamento",
    "empresa": "Netflix",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1sqyabt",
+   "titulo": "Caso Americanas: B3 ainda não julgou recursos contra sanções aplicadas em 2023, aponta Instituto Empresa",
+   "fonte": "BM&C",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMlhOWVdvMFA0ODVrdDN5X2l1WjZ6VVo3NzllbWZBRENOOTRtSlBsOHJkQm5HaFVnZEQwb3Z0OVp5T2Z1NXhHWHpqMjVXVmFjTW9qZTlUZHMyU0Z3WHUzWnJZVmNMbUdHcUhfaUphUS1PSVZQcGtwMFZfSl9EQkppN2FPQy1EZlNmQUpXZ1lGWGZfNnJMRUVFVmVYeDl2UVpFZ0xQXzUzeWliSl9LdmstamdvZEw4dk13VThwcnpJamNwRnZZQTVaTy1Kb1R1WVZ5?oc=5",
+   "data": "2026-12-05T11:30:00.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1843,18 +1855,6 @@
    "cat": "Movimento",
    "empresa": "Anthropic",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "5bafy3",
-   "titulo": "Nscale adia IPO para 2027 em meio à queda da confiança dos investidores em IA",
-   "fonte": "Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQci04WVpMX1pKWDlqUVRhdHoxV1Y5V1ZKdDZ2eEpXQ083di13ZC1SSDB5eFhIMV8tQzZXTVh1OEpMNFVQZU9kbFBHSzlkZDdwNDdpMTQydDI1N3lIRXBYWU4tTmNiN2NZSENaQ29SZy1iUzd1ZVRmaDBoWWtGc0NFNGlaVnpZNzRqaXcyQS1B?oc=5",
-   "data": "2026-12-04T08:40:09.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
