@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T14:30:25.370Z",
+ "atualizado": "2026-12-05T15:00:32.981Z",
  "agendaCal": "2026-12-05T12:30:26.437Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -43,6 +43,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "9gyez0",
+   "titulo": "GTA 6 para PC: documento da Take-Two indica lançamento",
+   "fonte": "40graus.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10dUZMMm52Nmt2OEJWeEpGeFQwejNHUk96SllqNUpDa3ZrZ2JES1ZDOTBWSlJJSlNRdkRvSktBVGpsNkZJdkZray1RMGZ2X2t4cExVT0ZJblVQSF9rTE01ZHpyWTdoR1k?oc=5",
+   "data": "2026-12-05T14:45:30.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1mtdbmj",
    "titulo": "GTA VI vira vitrine de moda e jogadores trocam missões por looks",
@@ -1835,18 +1847,6 @@
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "9uwlvx",
-   "titulo": "Meta anuncia IRL; entenda o que é novo app de eventos e lançamento",
-   "fonte": "TechTudo",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc2dCTlZ3Z1JaTW5vZC1WZ0F2a3F6TDkxdmFlZDFrZnFZcS1kT0JYNHdBcE1QYWtQenYyWm5LRWR0bzhhRWxKSjhTUEtoWmJzYk9GYTgxNmw1SDRhckRaQTFmMERxa3lQclVPVndjcFdaQXV3eTRlN1R4M21pZWVteXpkZjgzMnUxSkp2bzE3QVFkYld5NzdHUi1XV3FDYVQ1azNxdmFYQ20zTVkwZk5ldlJHVlNLQXUyQ1lCRjNpV23SAc8BQVVfeXFMT1dkRDY5cmhxVjBwXy12SV84Z1Z1YWY2dHNxVWE3YTIxTC04VVdsZmtKT0pTQ0FoRUxGaC1Zc2x3ZWhuLW5KU21mYnRuQ1BxdGo5TkM4Vmw4MWs3T3A3STQ1OXZFNS1rbTB1SEZOM210TUV2NXBOdUxLc1kzZFRzRzBLbnlGZl9pRF9PREFnVjlxZ3NZSzA0MzZjWVd1TFdyVmpSU1Z6dXZyTi1mWmhzbkg2cmVBTjhfS0NlUkR0dW42UGlhQlpRNExZZlh1SGhr?oc=5",
-   "data": "2026-12-04T04:00:01.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
