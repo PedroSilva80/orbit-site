@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T18:30:26.548Z",
+ "atualizado": "2026-12-05T19:00:30.116Z",
  "agendaCal": "2026-12-05T18:30:26.548Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -43,6 +43,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1t7plnb",
+   "titulo": "Água barrenta, tarifa mais cara e o silêncio político: até quando o Vale do Paraíba vai engolir o descaso da Sabesp?",
+   "fonte": "T7news",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOc2xOZXJrY3h1UjVxdHVTQzVxQ0p5clNDNERGbEdibjF5MDQxa25PbkY5SWlFWU1FRHVkb2RSYXczX1plNkZDVkRoQmtlNVpiQUFWNVRSZ2hHY1ROVDU3SVBWSXpYN0ZPNEk5LTk0NHp3QlQtTXpQN21ONGxPbjVSdVVaSUpTV0pGR3NWbHFVdUFMVTRKVTJnX0tDaEF2UG5oQ2ZxWVJEbWxMbTJJbzhQaVduNnJ4TldGSzc3RDN1VF91SmFLNmY0M0tvVkJIWXZHTE8tN2NfVEZYZlNtb2FLVld3?oc=5",
+   "data": "2026-12-05T18:21:00.000Z",
+   "cat": "Regulação",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1a84tu1",
    "titulo": "Fraude com agente de IA como o Muse: quem é responsável",
@@ -1838,18 +1850,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796378432731
-  },
-  {
-   "id": "dlyhow",
-   "titulo": "Muitas startups de IA não vão sobreviver ao IPO da Anthropic — e isso é bom",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa0h6NmhfYnFkZXdDMVhPWHBEZE9ETXVCQ3QwLWdkX2k4bnNydVZKbVpReDRheTFPbHoydmEyZlYtWjV4Mk5MRDdSLVZueGFvSXhDWnRwRzM2aXQyZFIta3RjR3IwNGtTb3FDNm85b0EwOWd4cVFEXzgtS05wMkVnTjQ5bGMxYXRsRjk1a3kxTlRJN0s4dUpfUE16RGZPUGlBdnZUQ21IUWctUmRvSzBhcGZjWGg5ZlHSAbwBQVVfeXFMUFdkQzBfUGc3UDUzaFN0NVctN1V1Qk16Q3NGRzh0RFkzanRBUXE2Q2FvLWNEeEdmR1NTTXhmYzNrUldtWGlVM2VCUEtQWTJEcUUzYWU5cHhQejlRekQySk96OThRTjBEOF9NazFaOE13QWxlN2FiUmg5b1lLNThweU9DWERwRF8xN0RsYk1QRjVhdEhQTlR2WTh5dml1Sms4TU1pTldvNHBiMFNvZEpZaTJaOE1OeDY2Rjl3RTU?oc=5",
-   "data": "2026-12-04T08:00:00.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 10,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
