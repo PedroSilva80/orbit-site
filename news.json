@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T15:00:32.981Z",
+ "atualizado": "2026-12-05T15:30:27.420Z",
  "agendaCal": "2026-12-05T12:30:26.437Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -43,6 +43,31 @@
   }
  ],
  "itens": [
+  {
+   "id": "1xwfivq",
+   "titulo": "Regulador dos EUA rejeita pedido de recall de 2,2 milhões de veículos da Tesla",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IbkpTMjNpVm9ERlQ4NzhMSzd1aGYyUEt4NkZTR1NlVll2bTVwcGZ4VnZTaWo5dXNmV2tQOUNpTzk3SjZ6OWZYRXBLelU3UmpBdHRUSzdzNUlFRTlhWkwtUHpnYVctUVFQLWoyS0pScUROTkdIa1Nj?oc=5",
+   "data": "2026-12-05T15:24:36.000Z",
+   "cat": "Risco grave",
+   "empresa": "Tesla",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "tee5iq",
+   "titulo": "FTC investiga Walmart, Uber e outras empresas por preços de vigilância com IA",
+   "fonte": "gamepad.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAtQTdmRUc0dlNidUV6bDNJN3dzMU9JWDFtYUVjcjg3ejQwWEZFc09oMDh1WWQ0WjJQeWlON3lxbmdKTUYtVWc?oc=5",
+   "data": "2026-12-05T15:10:10.000Z",
+   "cat": "Risco grave",
+   "empresa": "Walmart",
+   "score": 8,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1796484627420
+  },
   {
    "id": "9gyez0",
    "titulo": "GTA 6 para PC: documento da Take-Two indica lançamento",
@@ -1825,30 +1850,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796380227396
-  },
-  {
-   "id": "1v08y2z",
-   "titulo": "As notificações de remoção da própria Take-Two praticamente confirmam que GTA VI chegará ao PC",
-   "fonte": "Notebookcheck.info",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSWd2Rkh4V1kxRVpNU1Z2MDFnM0FCWDNyR2k4RkJrLV95cWVIZmdCRmFXMmZEcHhaWUNPQlJ5d0Q0Y3dDZHRPLWRqOVJnbzFlUmJMQmpuU2ZURGl0TE9fZElzU05hcUhSeXVnaEswT2dLNXlRMjZCYjA3RTlCYlZNS09tWVNOXzRDMW1lUEdnMFBVRmNZRWVabDhoSkgtRm9vNnpOUERRN3kxTTNQcjJIcGZiQkg4OWR3TFltWmd5aEUzT1RZcFZ6aVR4ZkEzOHgyRnlGUUtyWQ?oc=5",
-   "data": "2026-12-04T06:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "dmjwd8",
-   "titulo": "Nvidia segue sob escrutínio bipartidário enquanto Trump apoia Jensen Huang e pede ao Congresso que conclua a investigação",
-   "fonte": "www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNenRrRThlNV9SaVh0UHNRMDJmb1ZpUUQxMzhsZ3RqSUoyLXVWekJZNUw5bTlkOWl6RXRVUFBVaUdFNmdxX1pKX05kSUp2c3Fob2kwam54Y2d4V2dlV1RVeEFpMkJzUW94QVd1cGEtWWV6VVhNMUVlRXJhQkRzM2MybFVxWDgzUVU?oc=5",
-   "data": "2026-12-04T05:59:19.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
