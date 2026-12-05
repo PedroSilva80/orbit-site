@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-05T18:00:31.127Z",
- "agendaCal": "2026-12-05T12:30:26.437Z",
+ "atualizado": "2026-12-05T18:30:26.548Z",
+ "agendaCal": "2026-12-05T18:30:26.548Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -43,6 +43,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1a84tu1",
+   "titulo": "Fraude com agente de IA como o Muse: quem é responsável",
+   "fonte": "InvestNews",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tUVg3RFdYYVNUZ0NEcDZncG5yTHlCUXNLTkZsRHJfQVNkcmk0MXNJeUdzODJGZlZYWkRId2tMS05zdDlyeW9naHVQTWFkSm5lVWFQUFBDQ0s2N1hjaURoVi1jdGw0UEFKTW1iczF4SWVSQ1FXU0JicElDek5IQdIBgwFBVV95cUxNWjlIRmJmeXFsTWRtbjJ5N3pFekI2MUpGNGtEQ0tJZy15eG9YUkQxNjJIVzBRYVdsZTdMY2JDWFFVNzhXVXJaYlNiMzh5Nm1sU1BUc2FqeG5haXRmNm0wallwMGVSRDRBbVJfeXNCNU9uXzFBb0ZXSTNVRGEtRkUyUTA3Zw?oc=5",
+   "data": "2026-12-05T17:34:45.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "p615j2",
    "titulo": "O GTA VI leva o capitalismo a sério",
@@ -1836,18 +1848,6 @@
    "cat": "IPO",
    "empresa": "Anthropic",
    "score": 10,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1n0488k",
-   "titulo": "Tesla e SpaceX visam anúncio de fusão antes do Natal",
-   "fonte": "IDNFinancials",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVjZZR25DYmswbkJnbGJSS1MtTVVpMzB1Um1Ic2FQNGw5bG5qdm5BWDRiUWI0T1daUTc0WUdZWDNSY1ZIc1pJLUlvTlJFblZhS1NzTE15OWZaQkdzT1FsVHJZNFMyS3dWblZ2QkU0eENacE9aTEpyb0Q0MTdkME94Nk90YUZ6aWpsaVE2X2FUVXU0Z3hSSTVFSkRiV0dKWnpOc3NuVS1SWmg1dw?oc=5",
-   "data": "2026-12-04T07:40:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
