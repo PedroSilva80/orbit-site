@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T17:28:34.993Z",
+ "atualizado": "2026-12-05T17:30:27.988Z",
  "agendaCal": "2026-12-05T12:30:26.437Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -234,6 +234,18 @@
    "cat": "Resultado",
    "empresa": "Nvidia",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1smuncb",
+   "titulo": "CircoLoco Records de GTA VI vira álbum: Vice City Dreamin’",
+   "fonte": "MeuPlayStation",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYVEzTjh5UlVlRWdwRm0zWUZTREtJeklXRFFjanpyRTFhWTRldUh0ZmZsdVNrYkUzLWxjbS1QOThFUjFTQW85dGhlNWtWMkxUOW1naEI4YWozdWZCV1RCcmR2MnZrQWhkYXNRT2xHMDFZdk9KVGRGcDh0VFhQQ0NtTHVIeU40dDlVaXpsSDFLNm4?oc=5",
+   "data": "2026-12-05T11:33:31.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1835,18 +1847,6 @@
    "data": "2026-12-04T06:17:04.000Z",
    "cat": "Resultado",
    "empresa": "Magazine Luiza",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1thzhc8",
-   "titulo": "Swiss Re define meta de LPA de US$ 15 para 2027 e lança recompra de US$ 1 bilhão",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOekJTb3R6Zkg0cjc2eUJ3b1BfemNmN3V0MUpzYWxSOGZHd3JsWFlxLUV3bm1jSHREWjZDckZQRDJVUVRKLTdKSFhBZlY5ZkFoQjN0SHVHRFBkbzNTbnhHUTQxY1NsX0htZzhmSEo4MWRTMlNST2JIWkUtLTNaTXY1enMtdWEwaUlOa3Z4QVBlSW12aTFRbl81TTVLa3hmTHIwLXZ1dFZCS3RqRm1XOG1zZ05ha1ZQSEVzSGt6MW1KdkEzWjEzTnlDeG50N2ZwM1BJYzQ5RHlR?oc=5",
-   "data": "2026-12-04T06:09:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
    "score": 7,
    "marco": false,
    "avisado": false
