@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T10:30:25.696Z",
+ "atualizado": "2026-12-05T11:30:28.487Z",
  "agendaCal": "2026-12-05T06:30:26.159Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -895,6 +895,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1i361uj",
+   "titulo": "SpaceX lança dois satélites de radar canadenses para observar a Terra",
+   "fonte": "TecStudio",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcjk0dzV4VklqS2xpczVxVHVVd2MxZXd2TTFPOHVZdEZ3RGZyVE91RDdpVUtrdzBsTUZKUngydjhUSWJtVktMUS1OdFBrazlmRHRNTFd1ZUROZGxPZ1F1Vld3TnRtY1B0ZTNiZ1g2RUhjTVZJVGdoemI4QXdidk1UWUlPYnJDdjFQQ3huTUc5TXVXcmJBSW8xblZVMVZjSGxnN3RUZU9jWVZfVm14a0pj?oc=5",
+   "data": "2026-12-04T15:35:47.000Z",
+   "cat": "Lançamento",
+   "empresa": "SpaceX",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1832,18 +1844,6 @@
    "fonte": "Canaltech",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWmlhczh0Q0dXTlM1eHB4OHdua0NpdWZHOTJ0bGZxSmhZdElyV21icU9USTZQd281allaMzBBVkZ4NGdEM1JuOXZnM1RXbjFUOXJ6bUpxanVBV0hHLWJjVHl5d2RWMzNvblRJWHpTZm5yajNwNUVXZUFrczRxU1pra0t6cjVLd282TVZrZkdoVEJMS05UMnBzTGV6YjNJWjdlOTUyNFFn?oc=5",
    "data": "2026-12-03T23:20:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1bj79ju",
-   "titulo": "Rockstar usa Natal de GTA Online para segurar jogadores até GTA 6: neve, Baller ST-D grátis e caçada ao Yeti",
-   "fonte": "radiogeekbr.com.br",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wNVN0aUk4UXExNXFtLVp3MHpwSUNEWkpYX2Y3NXFHQlc4cnlTamo0Q1pxLW5IYUVkOGJaSmNTbFBlejRMajRMUmtyY0RlcTdRemNGa1dtRUJIVkdETFo2ZF9MbnBodTdWMkZOeHU0SFRpaURoZm9wbEpGTFhCdw?oc=5",
-   "data": "2026-12-03T23:13:36.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
