@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T21:30:27.729Z",
+ "atualizado": "2026-12-05T22:00:29.537Z",
  "agendaCal": "2026-12-05T18:30:26.548Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -95,6 +95,18 @@
    "data": "2026-12-05T17:34:45.000Z",
    "cat": "Risco grave",
    "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "bvdnmg",
+   "titulo": "GTA 6 no PC? Take-two deixa escapar informação de possível lançamento",
+   "fonte": "Metrópoles",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcnFqYS1iLVYtZmREZEtTcEtxcnVIdmtnY0JyUEFhd2p4cUFsa2gzVFdkZjNmbTZzVmNUUUQxSWNKbkd2aW56RVlhN2h4M0d1ZHFZODVFSTNWRDNicTFWMDdaNmY1TFd3Snl4MUFNZ05iN2RGQzZCM240NFZIMlBqaVg4TlVkc0VZRnZJbWtzMWtzTEMyTldfaDdRay1NbUlMNE1yaThpUUpoYjdoOVVsamZVSHhZWmVTX0JhYg?oc=5",
+   "data": "2026-12-05T17:34:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1842,18 +1854,6 @@
    "data": "2026-12-04T10:53:05.000Z",
    "cat": "Mercado",
    "empresa": "Suzano",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "zz710h",
-   "titulo": "Tesla lança atualização para o sistema de direção assistida na China, em um avanço regulatório",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pbS03ZVh4WmhRbUtQX3VDSWV2N2xEcGJzdmY4T2NaWVphTERPNGJtNU54eXVTNEFjcV9FLWhDcHk4LTdtZFUzblo1azNLeVBWaGR1ZDNZdVF0dkZzV2xDczlRX09leGdMeFBwZERDR21XNld2Q0w4?oc=5",
-   "data": "2026-12-04T10:48:46.000Z",
-   "cat": "Lançamento",
-   "empresa": "Tesla",
    "score": 6,
    "marco": false,
    "avisado": false
