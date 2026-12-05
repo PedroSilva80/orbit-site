@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T09:30:31.592Z",
+ "atualizado": "2026-12-05T10:00:28.374Z",
  "agendaCal": "2026-12-05T06:30:26.159Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -21,7 +21,8 @@
   "dig|2026-12-01": 1796119233587,
   "dig|2026-12-02": 1796205631589,
   "dig|2026-12-03": 1796292033073,
-  "dig|2026-12-04": 1796378432731
+  "dig|2026-12-04": 1796378432731,
+  "dig|2026-12-05": 1796464828374
  },
  "agenda": [
   {
@@ -42,6 +43,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "t6wxpy",
+   "titulo": "GTA 6 versão PC: Take-Two fala em lançamento comercial",
+   "fonte": "Future Behind",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBua0hKa1hEazF5X2ZKU281ZVRkaE1vbG5jLVBRRjdxaEljNDF0eVNUWUcwX0NzRFQ4ZUg5QzRVMDdTTEpQSGh3NjFuLVR2OFFkeDhVdzgxRHd5MFoydjlqVk5sMDdsNzdQeHlPaE5Sd2ZweUZrRHU0?oc=5",
+   "data": "2026-12-05T09:34:38.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "328ri1",
    "titulo": "Quando as promessas para 2027 começam a se acumular, vale o conselho que Benjamin Franklin publicou no almanaque de 1755: “Esteja em guerra com seus vícios, em paz com seus vizinhos, e que cada Ano-Novo o encontre um homem melhor”",
@@ -1830,18 +1843,6 @@
    "fonte": "radiogeekbr.com.br",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wNVN0aUk4UXExNXFtLVp3MHpwSUNEWkpYX2Y3NXFHQlc4cnlTamo0Q1pxLW5IYUVkOGJaSmNTbFBlejRMajRMUmtyY0RlcTdRemNGa1dtRUJIVkdETFo2ZF9MbnBodTdWMkZOeHU0SFRpaURoZm9wbEpGTFhCdw?oc=5",
    "data": "2026-12-03T23:13:36.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "b6z1vb",
-   "titulo": "GTA 6: Hideo Kojima recebe PS5 Pro da Rockstar",
-   "fonte": "Webitcoin",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3QzYyNUFaUXlLUU9iVWd1LVRZZGFlX1lHRmlhekxDaGh5bV85RzdXRE4xdC04LWx1UWtFdnFCNmFyczZzNkxjUVhmMXphQ3dQZnE0MVFGM3V5MERfOXBuUzFvS3pRQkVWN2RWdlpFRkYxQV9iZlByYk5POA?oc=5",
-   "data": "2026-12-03T23:13:05.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
