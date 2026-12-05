@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T08:22:50.730Z",
+ "atualizado": "2026-12-05T09:00:29.856Z",
  "agendaCal": "2026-12-05T06:30:26.159Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -63,6 +63,18 @@
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1umpypz",
+   "titulo": "A Anthropic está prestes a entrar no Nasdaq-100, e as ações de IA disparam para novos máximos.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEpVZkRLUXBhT1g2THJpYnl3ZHdRVHJULWpWVXdoQm1KQngzdnZyc194R18xMlBjd1MwTEtncjdwQ1Bud2JpVXB0X2k2QVNmSmwzNXMtci1EdU15ZmJmRkJhcWN3YjFxQV9xajRzaXdSUFNGY2VueklNZVpjczVWd2szT2ZlVUlIVTlTaXk4Ym5hUQ?oc=5",
+   "data": "2026-12-05T01:42:53.000Z",
+   "cat": "Movimento",
+   "empresa": "Anthropic",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1833,18 +1845,6 @@
    "cat": "Lançamento",
    "empresa": "AMD",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "19q37hv",
-   "titulo": "Fusão Tesla-SpaceX: o voto que decide US$ 3,5 tri",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQU5JTjlRSHRqdUMxTF93UVRWdUcyTmRpTWxQdDlMZEFUT3lkaHVHcGV0MlVLMTEtYW1KYUstNVhCdXZWaVpGRkpuQVVJZ2pGV1o1M3JtcW5zQzlHY21zT2RmaXdVdjVCMlVlZkY0b3h2T0xJTmNNUFpuZG1GdDQ1b1ZkTFRTSnV0bU0wOUYxZDdIWXVodDJBQw?oc=5",
-   "data": "2026-12-03T22:49:13.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
