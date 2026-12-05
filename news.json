@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T02:30:25.011Z",
+ "atualizado": "2026-12-05T03:00:32.043Z",
  "agendaCal": "2026-12-05T00:09:02.634Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -24,22 +24,6 @@
   "dig|2026-12-04": 1796378432731
  },
  "agenda": [
-  {
-   "data": "2026-12-04",
-   "tipo": "Indicador",
-   "empresa": "Ibovespa",
-   "origem": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ1NBeWcyWFRhcHdYOExDQkNJUDlrc0NuTzMtdWlfS2ZoVzYwelo5d2dIZmE5THFBU2ZBVmkwSjBrbzg4MWhPRVhxem5Xd292ZUg5QlhHd3pLSms3bDZHdkVjcWQ2dzVjanA4bmZ0SERFQVBlci1iRm1uZDV1dDFiOFZYVnJWVTlK0gGOAUFVX3lxTFB5WU9jRkJwZ3NOMjRwbUI4Q0xYSzNzLXpvYVUzcmlzM3l5M1NLbUhwX3Axa1AyYjRKYXVVZVA1WGF4LW9rbnpyYko5TXlJNzJHZEg5dml5QUdvZk0tOTlMcHFBR0pwa2tvb2ZBaFlvT090dlFXRjlpQ3lJRkJ3SVBCUG9ZLU13RHJhcnJSUUE?oc=5",
-   "manchete": "Day Trade hoje (4): Ibovespa ameaça suportes e dólar ganha força antes do payroll"
-  },
-  {
-   "data": "2026-12-04",
-   "tipo": "Lançamento",
-   "empresa": "Netflix",
-   "origem": "Tá Pipocando",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS25RODRjRExMNktuMFV1MlV3N2hzQ0xMOFNWbDBlT1RrNTNGYjVYWmJVS3pTc0JoU0Njb0hBenNIQl9mX2t3QjF6TXNZRFBIWHRpdzZhU3d2eE50NVpCMzh5dHRrY1RTeDhYcnlFbEh2ekQ2U2RZcFQyT2ZrMjRxMjVLZENCdHRO0gGIAUFVX3lxTE1LblE4NGNETEw2S24wVXUyVXc3aHNDTEw4U1ZsMGVPVGs1M0ZiNVhaYlVLelNzQmhTQ2NvSEF6c0hCX2Zfa3dCMXpNc1lEUEhYdGl3NmFTd3Z4TnQ1WkIzOHl0dGtjVFN4OFhyeUVsSHZ6RDZTZFlwVDJPZmsyNHEyNUtkQ0J0dE4?oc=5",
-   "manchete": "Todo o Amor dos Nossos Corações estreia nesta sexta na Netflix com saga paquistanesa"
-  },
   {
    "data": "2026-12-09",
    "tipo": "Lançamento",
