@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T17:30:27.988Z",
+ "atualizado": "2026-12-05T18:00:31.127Z",
  "agendaCal": "2026-12-05T12:30:26.437Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -43,6 +43,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "p615j2",
+   "titulo": "O GTA VI leva o capitalismo a sério",
+   "fonte": "Esquerda.net",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wbkYtZjlrTE9ZbU0yY1VwUVdfaXBZazNqelZoeWw0NWZMd3otQk03UVFqTU1NcVpaOF9kWGdRUzFjcDBlV0hvU0hkTEx0TjJxMXNYT1dxNzFOVlA2em9JaHBkeDhUWmswd2gxRjFRSHM0US1wX1RZY21POA?oc=5",
+   "data": "2026-12-05T17:31:25.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "816cay",
+   "titulo": "Nvidia adia relatório financeiro em meio a investigação interna sobre CEO",
+   "fonte": "Vero Notícias",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbm5aY0ZYa0hZM29mbGt6UjNsUndSUEJjbkZtRm81MUpOVGUxWFd4VlplaEg5Y0oxOU5BVkpHUndYak9TV0gwRE53Z2RXREFrTXNIUmxpZmNCTXprNGtjNkpnb2p5N0dINUp5b1NZblh0TXlQdDVWZzJCclk2Qk14eFI0QkRpUlhSTTFlVzdtNWliYVczemc3NlNGSjJrMnUxNXdUeXpYN29KeE83?oc=5",
+   "data": "2026-12-05T17:30:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "cjh6x4",
+   "titulo": "GTA VI estreia nos consoles sem data para PC",
+   "fonte": "Revista Empreende",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuc3FiVHZjbndoRVB4TmV0NVBJeGhwVk1jRkVBb3V4c2k3bXBMeUpmOHhfaV9NbHozYlBOQTMzdmJ6cG9wNTc5S0trdkM0b2FweUV2SXFXNXZLaGdvT25HYUNTcVNTdXpOTS15bnBjMWc1WGJ6YV9jMVNqUkE?oc=5",
+   "data": "2026-12-05T17:24:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "k95jnz",
    "titulo": "GTA VI: A Explosão Musical Além dos Pixels em Vice City – Deezer Registra Aumentos Absurdos",
@@ -1811,42 +1847,6 @@
    "data": "2026-12-04T07:40:00.000Z",
    "cat": "Corporativo",
    "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1nrpfsz",
-   "titulo": "Meta lança o Muse Charm e inicia vendas de dispositivo de inteligência artificial nos Estados Unidos",
-   "fonte": "Jornal Metropolitan",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVmlRY3JndTlDTm5LY0ZndmszU1k3bVYyY1prREh6cUtxQnN2YXdoXy10QWhsa1NiV3FSZkZVcy1fSmpyQmoxb3BQQWFNY0VLOGk3UHc4bkRTSkY2a3VFRGJMTUlfZ0NrUEdySXZqZ1MwWE5XVDE1MmVNbUd5NTlJQmVKOHVid3lUcW51ZERNQ2NrNkZ0dkpN?oc=5",
-   "data": "2026-12-04T07:38:47.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1s72ldg",
-   "titulo": "Itaú lança alerta com inteligência artificial contra golpes via Pix em empresas",
-   "fonte": "Acia Araçatuba",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM2JwdWFnbDRWcnM2dktEd0hhUmtYU0FuU2Jjam15b3kzQ0VOU1VQRThXWWsyNHBjN0RQc1hHMG00U2p4NVdtWUJnYWROTHFLZWN0Sm1JcjMxUWxlNk9PcHY1NUFHVUtlNHVuSGh4aFpwRFdCcnNCcjVsQlh2dy05aVRnaEFiS1BhSTN1WWU2cExYei1kVW5jVlBLTmQ3dzFzaDRRVQ?oc=5",
-   "data": "2026-12-04T07:07:15.000Z",
-   "cat": "Lançamento",
-   "empresa": "Itaú",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ttqonj",
-   "titulo": "Magazine Luiza registra lucro de R$ 84,58 mi no terceiro trimestre de 2025, queda de -17,37%",
-   "fonte": "trademap.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wRXZpYjJoVFEtUTNuSzJUbDRQMUc2UVJrMjNiZl9LamxqbU9feTFnaktJemtUMTdvdzgxcVVBWTZKeGV0bzVacTd1elQ1QzJLWEc3dTFkVDE?oc=5",
-   "data": "2026-12-04T06:17:04.000Z",
-   "cat": "Resultado",
-   "empresa": "Magazine Luiza",
    "score": 7,
    "marco": false,
    "avisado": false
