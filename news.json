@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T19:00:30.116Z",
+ "atualizado": "2026-12-05T19:30:25.947Z",
  "agendaCal": "2026-12-05T18:30:26.548Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -25,6 +25,14 @@
   "dig|2026-12-05": 1796464828374
  },
  "agenda": [
+  {
+   "data": "2026-12-05",
+   "tipo": "Lançamento",
+   "empresa": "Netflix",
+   "origem": "Tá Pipocando",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLUTB5cm41S2czb2NTZzh4bndBWVVvZnYxM2JPQ3drazRBWW91VnExeml1Y0tveGZmYldydks0SnBJQzQ0RnIzbkh0SkdtZTRXX2lLdXkzNXNPRHZhOFh1VzlVazJySk1ObTFETk1ZeGpULWhsRXB0SklB0gF6QVVfeXFMUEtRMHlybjVLZzNvY1NnOHhud0FZVW9mdjEzYk9Dd2trNEFZb3VWcTF6aXVjS294ZmZiV3J2SzRKcElDNDRGcjNuSHRKR21lNFdfaUt1eTM1c09EdmE4WHVXOVVrMnJKTU5tMUROTVl4alQtaGxFcHRKSUE?oc=5",
+   "manchete": "Gift estreia neste sábado na Netflix com Kim Woo-bin em drama sobre beisebol"
+  },
   {
    "data": "2026-12-09",
    "tipo": "Lançamento",
@@ -174,6 +182,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1m6zmc5",
+   "titulo": "Autor de port pirata de GTA 6 teria sido preso após explorar falha de tokens ilimitados no Claude",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZHlzY1d2TnZpU2NLUVFvQmw4ODBSTjJ2WWdqNm9NSDd0LUlHSzNvalpDZURDNU9Hby1lR29BNlUyOWVSX1pPR0RpdUJndWRqVnlaWDJGSW9FRzN4X2lObERMSTRLYXg3MGMydVhNaUwwZ2ZhSFhVRTd4OEhqbUpCWFhKcHZlTmE2UWRsYmIzTmdoXzc4eFZVb016aTJBMVVydU1lcUw2R1VmZk5iOFJOUWtSV1JOMnNlY3k5VWVwUU1zN1FXX3ZkdVNVXzNQNFI3dTd6QkhGbTZGYTZTTEMwbzNR?oc=5",
+   "data": "2026-12-05T13:45:18.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1837,19 +1857,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "1prkydb",
-   "titulo": "Enquanto o GTA VI fatura bilhões, quem paga para estudar seus riscos?",
-   "fonte": "O GLOBO",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS04wZWxybGoxdVdqcWNyLXhLY1dBWU9vTWxzNEk0M2pQVV9aMEhTRG1meWJOMFZiZzNSd1RYdVV5eUNhblgybzlMbUVlTGUwSEFvSy1rUGNZdUtpWkswbnlwclNIS0lwNTUyb3FHUDlCdWhIalFmN2dkSG0xRjJ3eDRzcUl5dDFJYjhYaEhXZzhZWUlONDB6aGVxWGRhSnNNRUdaT254WVNBZWpZc3Q2cmprVmlUaDluZXBOd2hVblZZTUU?oc=5",
-   "data": "2026-12-04T08:05:44.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796378432731
   }
  ]
 }
