@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T20:30:29.289Z",
+ "atualizado": "2026-12-05T21:30:27.729Z",
  "agendaCal": "2026-12-05T18:30:26.548Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -71,6 +71,18 @@
    "data": "2026-12-05T18:21:00.000Z",
    "cat": "Regulação",
    "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1qostp3",
+   "titulo": "Meta lança agente de IA no Brasil; veja o que ele faz",
+   "fonte": "Portal UAI",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ2pHY2hZeDBLWVBXRkRDakJFTEhyYVpYU1Y3NTlCdmlaTFZYamcwRmUyNjJvd2lEaU5JNlF4a3pzZERRWkY5dDBvQmI4OGpUR0xXSUUzbFhlN2lFaGlBc3ptYWV0UnFycnV6M3RvN1RLUWpzeXZuVnRRcFEtZWJLYUttMFZkYmtiWmVkRmdsanBzQdIBlwFBVV95cUxOSVB0RDRaMlRCVk9hRnRoYzNZb3FqdEVHZ3hPSS0xWlBKMWhyRnF1aUhmdkxzVXlkWEZuV2gwa2J2bUxHbXBtZ0pxNzk0UHdzTE14cHlGYTFPeFlhdmUxWVZfN0VyQkRtdlRqdENPYmxnUVlLX0wtZWp0SmRBV1UtTjZiVVNYTlExUHBOazgwZjViVU5zSHpr?oc=5",
+   "data": "2026-12-05T18:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1842,18 +1854,6 @@
    "data": "2026-12-04T10:48:46.000Z",
    "cat": "Lançamento",
    "empresa": "Tesla",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ftd0hd",
-   "titulo": "Take-Two deixa escapar lançamento de GTA 6 para PC ao derrubar projetos no GitHub",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQmd2MXhLZ21sM2toSWR6M3FvcmRhRjUyRm8ycEp0OXpLRjJjNDFWSmVjay1URkotT0lpUk55VXB4MERIbVJsaGh5MEdPUnNWNVphVUlTVGIyZnVsaDVJLWhhNkVEcFNYSVBvYy1Ubmh2LTRKWnhiTlkwZmpSUXY3RUYxRTItM0NXWU9QRFRuTlVQRnI0bmUxTg?oc=5",
-   "data": "2026-12-04T10:11:15.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
    "score": 6,
    "marco": false,
    "avisado": false
