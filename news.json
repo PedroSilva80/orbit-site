@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T15:30:27.420Z",
+ "atualizado": "2026-12-05T16:30:26.567Z",
  "agendaCal": "2026-12-05T12:30:26.437Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -44,6 +44,18 @@
  ],
  "itens": [
   {
+   "id": "1phgbq8",
+   "titulo": "Nvidia atrasa divulgação de relatório financeiro enquanto investiga CEO",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaDJrdmN1RWFkc1pfUXdLZ3FlblJ4bEV1blBnTzhBSWhEazFqVlBjSWZNcjJ6czZjX2Y0NDdWLUhnWUF4RjVJTGtDWXN2NlNCOFYyZTN2bVMyRmNyWkhCTmxEblFRbUJVVF9ycG9aeVBpLUFjNy1YZ2pqSjdZbFlBWDFVOURzamU3N1VPT1RRSzdnbkRKckVsejluZ1J4SVFLM29GakZHaHU3V3NMendzMkU0ZzRGb2xveVlFak90MmlRczA?oc=5",
+   "data": "2026-12-05T16:19:19.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1xwfivq",
    "titulo": "Regulador dos EUA rejeita pedido de recall de 2,2 milhões de veículos da Tesla",
    "fonte": "TradingView",
@@ -53,7 +65,8 @@
    "empresa": "Tesla",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796488226567
   },
   {
    "id": "tee5iq",
@@ -1837,19 +1850,6 @@
    "score": 7,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "g2gmmp",
-   "titulo": "De conflitos de interesse à resistência da China: o que pode barrar a fusão entre Tesla e SpaceX",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUmFzb3hONG9NZ1E4U0w5aGs5QU1TVWNzS29sRHRVcl9fN3JWTFFBZmJ3cWEzWm1yOXRKR2F3NnU4TUF0MUQtNEhUVExGQ2JVTGNDa0xLZ0xXU3RCVC1OU1pqNTZWWC1kUDZoRW1pcDdHOGpENUtXQU84YXVKWnNsQ05senZxd0hRLXVPTzd2SGRhcFpmWl9CdnJ0bl9TM1JpUjVjOHBPelFxOFFzTExxUDl3U0hJNXhSZDcxZGFCQ2thYTAtYWdTbWtYcExPRnpKWFpvTEsteTFvNFY0QUVlTVh3NEPSAfMBQVVfeXFMT0lsOVNrVXFibUppcjZENzNCWklnQnFSTGFfa0RUUU13YkUtd3BqVWVKeU5RY1YteUpRa1NSVXE5ZlptSDFLUkdjWHJmUC1EbUQ1VUJzb0taam1tMGc4eTdWTXQ0bnRXWHNhUTdMdzJGWi1kT0JDaF9handfWTF0UmhobmN5VC02TlpGeE12X1FnRWhVcjdLVGNQdk9uLU5MV3VXNTVEZWhzbmJ4SGczTGV4dmhSSmxUVEJveDRfaEJWT2E5MHZUV3lGOWRHNE41ZDREMGg1TXBBVXJ3MklsYmlYOXNucEs1QUhLR0t3clJmRGNV?oc=5",
-   "data": "2026-12-04T06:00:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796380227396
   }
  ]
 }
