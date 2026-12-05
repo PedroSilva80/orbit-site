@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T22:30:25.744Z",
+ "atualizado": "2026-12-05T23:00:32.466Z",
  "agendaCal": "2026-12-05T18:30:26.548Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -51,6 +51,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "bkhbl1",
+   "titulo": "Kobori propõe mudança na meta de inflação e controle de capitais para acelerar a queda dos juros",
+   "fonte": "Brasil 247",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRnItU3AyZ2hzU3E0b1JpWHJVVzRGbmdlMkJCclhvcUJLUXdBTW53dzRhUWNwWlFaSURCaHA5ZmNSMzFmOUtPalZ3VkFGLU9hSnVOUm5nNW5qM3FIaERSc3JJRTllSEJsUUtaQWI2VURzcm0wLWxUbVlfdzdta0pJVURDd3VfdXJITFpVVEJfcTd1cmVyN216N2VQQmMwZ0hEVUZ0ZUpPaGdNUDRsdm45RTZ4QzlHRU5Tb1VkSVRVQ3BZbEdiMGxNRzJCTkpPTVJC?oc=5",
+   "data": "2026-12-05T22:38:38.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1bip17w",
    "titulo": "SURREAL! APÓS PATCHES, GTA VI NO SERIES S AINDA IMPRESSIONA CONTRA O PS5!",
@@ -168,6 +180,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1rajgj3",
+   "titulo": "GTA 6 quebrou todos os recordes: US$ 3,79 bilhões e 32,5 milhões de cópias antes de lançar",
+   "fonte": "Portal ClicR",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JTjR2d3U3dUpXR01fdWxwamFGQ3VmN2hzYW0xVlB6Q3lkZXZINHVVYndDdXJUV09kUDZSeDhUZFU3ZXhFTTdMcG5oU0k5bnVoQWlhd3lNdFo4Zw?oc=5",
+   "data": "2026-12-05T16:50:02.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1830,30 +1854,6 @@
    "data": "2026-12-04T11:34:00.000Z",
    "cat": "Lançamento",
    "empresa": "Take-Two",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1p01xc3",
-   "titulo": "Estagnação no 4º trimestre ameaça abertura de capital da OpenAI, diz jornal",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ1lXV0FabklVd3JyU2l3V1BrTXhST21xNWxleGpJcnhwX3l4WUZDRlNqaVNQTVhUenZaVUxPSWplakFwNFZLalh5VG1Wd3ZSRDR5S1FyN1dqWlN3bzdMSGxvMjNnak5lLUx0blZUb3JIazN1dHVIUTNrY3NscUpJMG9vUW5MLTUxc2ZGckQ2a2tSUi16d3g4YW1YNE9ZRHlrV3V5eUt5Y09aa1NjOG9YRmhEQTRWbmdhLThr?oc=5",
-   "data": "2026-12-04T11:09:55.000Z",
-   "cat": "IPO",
-   "empresa": "OpenAI",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1mtdvk",
-   "titulo": "Resumo de notícias da tecnologia traz chegada de IA da Meta e avanço do Cade",
-   "fonte": "Agora Litoral",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTWJiaXNtWmkyZDRKMHhZakFPeTh0M3VFNjU4c3dFV3RjUloxRlZvc1ZDWTJnaU81X0tWUTdtbFdqWWQ3SVp1UUdwVVJyWXJPODBzMk9sdTVERmRmdWlacEpLRDdjaU1mUUh0M3VKRU9fZWEza3ozblJQRzdFOUx6d1ctWWg2emhIQXNQZVFHQ2EtcG03?oc=5",
-   "data": "2026-12-04T11:03:57.000Z",
-   "cat": "Regulação",
-   "empresa": "Meta",
    "score": 6,
    "marco": false,
    "avisado": false
