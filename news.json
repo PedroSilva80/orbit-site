@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T09:00:29.856Z",
+ "atualizado": "2026-12-05T09:30:31.592Z",
  "agendaCal": "2026-12-05T06:30:26.159Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "328ri1",
+   "titulo": "Quando as promessas para 2027 começam a se acumular, vale o conselho que Benjamin Franklin publicou no almanaque de 1755: “Esteja em guerra com seus vícios, em paz com seus vizinhos, e que cada Ano-Novo o encontre um homem melhor”",
+   "fonte": "Brasil 247",
+   "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNRWNsMEFzSDlONEY3Qy0tOW1Gc0lqZ1llWlBxYUZ5MUZuOFFsX0o5WHN5QXk1WEFZb1ZROU42ZkxzVm9qaXkzQ2llQkFNamNETnlSM293enFXSDRWVnZ3TFhtdkwxZGVDZEQyckNNM3g5MXB2OGFBSUhxc2dlZTBSTktMbUdac1M4WjdDb1h3emN2Vl9SOHZYUFExSWh1cDRON283OUhadjNzZy1rTUZxaVNUcFo4WUxHVng0UGdIcVEtemhqeUVId0NYeUVCd1BNYkRLOUZyZUlCOExQemZJQ3pxTXpfMk5tWVRZOV9kNHFpYnhNUER3ZUN6c3RmYnd4NnpETUxxRWpNOW0wRkFUcEpTY21FQkpJTzg1UkNvcnVHZExoM3pFclI0bXl3bGNoM1dHZzU5anJLWVp5Rm9ZMTl3a0pHa29tZFR2T3V6aHpzMUxXb2VHaE9La0xQVWxYTkplMjF3RQ?oc=5",
+   "data": "2026-12-05T09:15:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1lugy4r",
    "titulo": "Balanço do Setor de Bem-Estar",
@@ -1832,18 +1844,6 @@
    "data": "2026-12-03T23:13:05.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1am4t09",
-   "titulo": "AMD lança Ryzen 5 7525U e leva APU do Steam Deck para notebooks",
-   "fonte": "Pichau Arena",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5odWFNWUVsSWVrWHE2V1l5bDVORnhsOXNiOHB4bkhDTm10alRFaXZnSVdVU2c3UVRpU0FyWDBqQ1VpcDRHSmsxLW9hOG1PSUotSlI3WVBwV3VxQ2NJR2l2M1cwX2xQZkxGcjhkYm9GeENSdw?oc=5",
-   "data": "2026-12-03T23:03:04.000Z",
-   "cat": "Lançamento",
-   "empresa": "AMD",
    "score": 6,
    "marco": false,
    "avisado": false
