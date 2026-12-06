@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T13:54:54.896Z",
+ "atualizado": "2026-12-06T14:30:27.544Z",
  "agendaCal": "2026-12-06T13:30:26.509Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -44,6 +44,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "185g2eo",
+   "titulo": "A América de GTA 6 reflete o passado da Rockstar, e o hype não pode apagar as questões trabalhistas",
+   "fonte": "gamepad.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBnMVNHZGtURVlpVkRVQ0xtNnl3VkkzNlkzYzBhUnJJTHRjU3cxck1MNXg5eFVHVC1uSVhoYlFFdnFkLVBJSmc?oc=5",
+   "data": "2026-12-06T14:10:07.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "hvp1o5",
    "titulo": "GeForce NOW ganha mais 25 jogos e NVIDIA lança novo driver Game Ready",
@@ -1836,18 +1848,6 @@
    "cat": "Liderança",
    "empresa": "Apple",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "jzfibl",
-   "titulo": "Meta lança no Brasil o agente pessoal de inteligência artificial Muse com integração ao WhatsApp",
-   "fonte": "Brasil Inovador",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTzZOZnRCQVQ4MVMwZmRZX2hRSjNQcWY5Vk13Ym8zWUUxdlNJQ2tITlo1MjJFYnNlbWRYeVd2aGRSbWN2cVlRMWFFUVN0aTczVUhjWlpNTThHSmJaWGVVSW9DQW5Vd1hKOU9KQWNRMGpSX09JazhfcEkxY3UzV1ZCdG9CT2ludWRqem9HNFlhUWx5WVFDU3lITjAzZl9TTEwxNXY1QlpfVGQxM28zNnFucE9YaDZ5anoyZnVrNGlKTjBQczFYcGc?oc=5",
-   "data": "2026-12-04T15:20:15.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
