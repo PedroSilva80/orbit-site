@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T20:00:30.691Z",
+ "atualizado": "2026-12-06T20:30:26.461Z",
  "agendaCal": "2026-12-06T19:30:27.408Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -44,6 +44,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "30yoq",
+   "titulo": "Meta lança nova IA Muse: o que é e como pode ajudar professores e universitários",
+   "fonte": "PEBSP",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVkptVzlxZ1pGYUtCdE1LdWxXQzAyakJ4T3ZiM05jWmFjTWtwck9xcEdTVFpZY3h6T1BJUWU5YTY2YUFvdmQ5TmpZeHVZZmFhTVF2aTAxalhiSlc1NjgxZXZiWFVkQzlHOTBVaTdROTJGYkpwUWl5OTBmV1ZZWTdZd05WckVNLUFyZlU1T0FVbkt2NUFWNkdmRHZBOWwyYndKLVhDVQ?oc=5",
+   "data": "2026-12-06T20:10:30.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "49k74p",
+   "titulo": "Mercado Livre (MELI34) e Amazon na mira? Meta lança IA que promete mudar o jeito de comprar on-line e já ameaça gigantes do varejo",
+   "fonte": "Seu Dinheiro",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdWh0VHhNaVZSWlppazJLYnQ2WTFyYXlxdkc0c3c2aERCNVpXVWZJR2xQa1BoRXdDa0hXQTlYb01TbWtNd19DNWg4anZzU2lsMnBFUU51M2JiSkQwVFdON2lyaFlpZlZZNGdsb3hFM3hMXzByU3FaS2I3ODhCa0ZKT1hlVXBJLTV1aEQyRGpVZDBYdU9xU2xwdXF5TlpFNDFOcENicU5JalkzY3E3bWFHaWtjZkN0SjJJaXlucjVnZmpiXzNBTjk3bDJrcVlKbVhyMFp3cXItUFo4T25YVk54X3FGcWtXQkJOeUlWOTZwYlo1VzBqYWROVlFDT3BnQzBvVW1nT0RB?oc=5",
+   "data": "2026-12-06T20:10:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1lyuhfh",
    "titulo": "Chegada de Emily Kinney a GTA 6 acende sinal de Hollywood na nova era da Rockstar",
@@ -1824,30 +1848,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "187oa1",
-   "titulo": "Notícia - Engenharia de Software da Udesc Alto Vale registra recorde de apresentações de TCC",
-   "fonte": "Universidade do Estado de Santa Catarina (Udesc)",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkFGY1dXYXdOajhXZEFIU0dfMTVIZ3dMNElfUzhQVmhFXzMzcWNHdHlVa3dJRjJxVWhyVnQ0Wm1WM1ktYlhJV2ZseHk1b3pzVXJpWjdMOGhGSW9YdUhMVHZMR1B3YlRnNkU2bkZSc3NMWVhnZHYwSTNPQVY4dUxIWFZKM09mLVlvYm5INlRELWpOeS1VQW9xWGdKRjlUNG1OVEpDZ0stTW1QR1FubXhqcQ?oc=5",
-   "data": "2026-12-04T17:01:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Vale",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "nlru7g",
-   "titulo": "Caixa pode gastar R$ 70,95 bilhões em compra do BRB",
-   "fonte": "Seu Crédito Digital",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0Sk5qMVg2R1B1eUFmYlRHdVVTVlJ5Z1pYOXdfRWNWNFl2a1JFQXdoQ0VKcUFZcm9iMmlzWWxESmN0SE96cnNEUThlMVZkQ0xPMDh3NlZsWVYtbTJZOGhYdnZDRDZLbUhaMl9oQ0ZicXV6aWZ4VFE?oc=5",
-   "data": "2026-12-04T17:00:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
