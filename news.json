@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T21:00:31.087Z",
+ "atualizado": "2026-12-06T21:30:27.066Z",
  "agendaCal": "2026-12-06T19:30:27.408Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -53,6 +53,18 @@
    "cat": "Risco grave",
    "empresa": "",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ive0i3",
+   "titulo": "A LPS Securities (LPS) está oferecendo ao público títulos no valor de 1,8 trilhão de VND com uma taxa de juros inicial de 10,5% ao ano.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbGdJcHdITUVMT0c2M1I0YU5FbV9tMzU1OFpQUm8zUnNRVG1EeTNrdzA1a1YyZ0h5RGtoZGlkNnZHMTJNSE96TzBFc1FPeUFpM2Z1akY0ZnA5ZlY3aW5Wa2w3SjJWTWxwUS01LXNwWVpMNElWSTUydC1YNjdXbGtpVkd4LWllbHhFWklNN3ZIOE1qa0NmSVRQdEQ2TVY2YllfeEY4NFRpUzBUUWpCR0FsTjl2SVZOLVJNUTdQcGtMNA?oc=5",
+   "data": "2026-12-06T20:21:57.000Z",
+   "cat": "Mercado",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1835,18 +1847,6 @@
    "data": "2026-12-04T17:06:15.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1car6l5",
-   "titulo": "GTA VI: onde encontrar o iate naufragado com relógio de luxo e dinheiro",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWC1yNF9NNkRwNDh0YXprcXBvSzdnempyVTc3STRRdXY0bFhfVHAxM1JNNU1NR2c5ODc4VTVOQ2lJRjUyX1ZYMWkxaTRvV0U3ZnRLRmJ0NnZOdTBWTm9HT0dTa1BoZ2ZZVGh0cXd3S3RObnNIWGQ1LW1rdExOT0hmWjBiWQ?oc=5",
-   "data": "2026-12-04T17:05:40.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
