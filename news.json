@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T14:30:27.544Z",
+ "atualizado": "2026-12-06T15:30:27.903Z",
  "agendaCal": "2026-12-06T13:30:26.509Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -44,6 +44,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "hmlqhk",
+   "titulo": "Itaú e Nubank lucram R$ 179 milhões por dia, e a sua tarifa ajuda a pagar essa conta",
+   "fonte": "gamepad.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE92VXczNGFGTkM5S1hSZVRXNXVxMVFkRnhTdXVrM0dWeC1oMElmTG43T1A0VTlXbEVoQTBWNlpNVHg5cjd5UGc?oc=5",
+   "data": "2026-12-06T15:10:04.000Z",
+   "cat": "Regulação",
+   "empresa": "Itaú",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "185g2eo",
    "titulo": "A América de GTA 6 reflete o passado da Rockstar, e o hype não pode apagar as questões trabalhistas",
@@ -1836,18 +1848,6 @@
    "cat": "Resultado",
    "empresa": "Nvidia",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1351rbm",
-   "titulo": "Decisões do novo CEO da Apple podem estar atrasando a produção do iPhone 18",
-   "fonte": "Blog do iPhone",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCTlBGOFFmUE93bW5oak1PV0FfRmJEVGlYZkFhMC14UUJKTXlwQ09oVFBtVVZSWXhzUTduZXd1TnlqWnBNWXpnSEJ3blR4V0UydjUxOS1FZlNwZ19MWTIxS05JMUdXeVUybWN3b01DRVBqT1BrM2dBYw?oc=5",
-   "data": "2026-12-04T15:25:22.000Z",
-   "cat": "Liderança",
-   "empresa": "Apple",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
