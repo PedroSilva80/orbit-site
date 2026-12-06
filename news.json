@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T06:00:32.015Z",
+ "atualizado": "2026-12-06T06:30:26.231Z",
  "agendaCal": "2026-12-06T01:00:32.061Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -43,6 +43,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "h3mh0j",
+   "titulo": "A Semana à Frente: Decisão do Fed seguida pelo CPI de novembro, balanço da Broadcom, recompra da Micron e lockup da SpaceX em foco",
+   "fonte": "TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQXNwdWdhYmQ0MkhhQ1hVazEza1c5V0lVekZFd1QtLVlibGZObFJjalpib3ZwWUt6RG9UdGp6VTdJbHQ1RkxWMUV5QTRnSTlKNXN6UnhqaW16ck5KWVZZRE1ld0RFOFM2X1BlaFNiN1Rmc3dDZUp1TExuallKemVfX3p5TE9ocVZwcldJcXR2a0hUQmFMbWNsYV96NWlrMzdlcm9vbGxIR1ZnRC1zRjdJMkVfZlkxZk1EMXJXTHJSeTA1Xzg2T09QZUx4azA2Si1Nbi1acUNvUk16dVc4Tk9JRDEyOEFHSnRDTUJB?oc=5",
+   "data": "2026-12-06T06:19:54.000Z",
+   "cat": "Resultado",
+   "empresa": "SpaceX",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1o2zd6r",
    "titulo": "O petróleo é nosso - 75 anos do início da Petrobras",
@@ -1834,18 +1846,6 @@
    "cat": "Mercado",
    "empresa": "PRIO",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xh1myn",
-   "titulo": "Selic em 13,75% e inflação em 6%: Itaú BBA revisa projeções para 2027",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHpMcDBGR2I1dW9DNVV5aVFNRm8yQmp6aFFQaWVfVmw4UzlnYnFJbmk5WmpJUWt5MExGWGRReUctV1JScUEtVURfNDh5WHV0WjJBaHFRSWxnbkFwa05zSUpFRnMxMmJwX2xKWlNSeHJKMFp4TUNOWm1zOTFjMjBRbGRkN1l3MTNCTFpkYUo4ZzJLNVk5djBJVTNkRnduZlJnZWZr?oc=5",
-   "data": "2026-12-04T13:20:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Itaú",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
