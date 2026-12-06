@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T23:00:32.466Z",
+ "atualizado": "2026-12-06T00:00:32.093Z",
  "agendaCal": "2026-12-05T18:30:26.548Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -469,6 +469,18 @@
    "data": "2026-12-05T09:15:00.000Z",
    "cat": "Mercado",
    "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "16zu28e",
+   "titulo": "Hype de GTA 6 encontra luta trabalhista enquanto funcionários da Rockstar temem que votação sindical afete bônus",
+   "fonte": "gamepad.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1iWWNZMFB5QlJXQVdHTHk0Q0VLYWF5Z1d5TlltVHc0Z3Q1bkkzaG4zTnlZS01HZ0hCM0d6ZjdrMDRGeGxHTFE?oc=5",
+   "data": "2026-12-05T09:10:08.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1842,18 +1854,6 @@
    "data": "2026-12-04T11:57:29.000Z",
    "cat": "Lançamento",
    "empresa": "Netflix",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "mo2d69",
-   "titulo": "Take-Two confirma versão PC de GTA 6 em meio a pedidos de derrubada",
-   "fonte": "Adrenaline",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZjluWlNFQzFHMVhSMlFNdFRVczhtZE51aVRtQ25IMy0td0t1S0NRZ2xZUmJ5UmJuY29McmFUaXAyU25sVTU1Y0RHcHpCeTEwWWlfS2xxN2hFNjFOOFlZTVkxa0ZlX2p2b2Q3LWtaVk14MnYtTWxSdDFHNnhyWWNKZnltQy1EZERCd25kel8tNHI5OWFvenk3N2FiMGhPY0l2NThuY3ZTMA?oc=5",
-   "data": "2026-12-04T11:34:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
    "score": 6,
    "marco": false,
    "avisado": false
