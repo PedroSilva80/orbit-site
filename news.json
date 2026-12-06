@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T04:30:27.857Z",
+ "atualizado": "2026-12-06T05:30:27.116Z",
  "agendaCal": "2026-12-06T01:00:32.061Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -328,6 +328,18 @@
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "mlsfuj",
+   "titulo": "GTA 6 para PC: Take-Two confirma versão em documento contra ports piratas",
+   "fonte": "RendaGeek",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9YaWxWUENSSGl5UUtYNW5QZVdQUE8tMEdBNmJVdHZVYW1LVUt0TDBpRmRsTHZ4bDZmQmNCbnAzZU4xY1JQVEs1Qy1RbnBUNFBfM2k4LWpVV1hyLTZMUjlSYlgwckJsVGdjdVRDYUlwZzZ5cGQybHJobWloYw?oc=5",
+   "data": "2026-12-05T15:44:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1833,18 +1845,6 @@
    "data": "2026-12-04T12:59:42.000Z",
    "cat": "Lançamento",
    "empresa": "Itaú",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1x1eq1y",
-   "titulo": "Petrobras lança jogo sobre transição energética",
-   "fonte": "Acontecendo Aqui",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcFNmMkhaZWJrbmxVVDhxMks0cG9JTUI0X25HU1hobUxFZVRiSVlPY3lqcDhQWWdmRW1Ea2YwZVkwRXhnTFJNaUZ4Y1J1NEVTWl9RbEZiNkRFSGllZWFvNlJ3LUtGNGxmTUtReXI4Rzh5Q3FRSFlNX1EyRDIySmZreUpjSXZoVWlyWnBtb3M5bm9GNDA?oc=5",
-   "data": "2026-12-04T12:54:04.000Z",
-   "cat": "Lançamento",
-   "empresa": "Petrobras",
    "score": 6,
    "marco": false,
    "avisado": false
