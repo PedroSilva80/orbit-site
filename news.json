@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T19:30:27.408Z",
+ "atualizado": "2026-12-06T20:00:30.691Z",
  "agendaCal": "2026-12-06T19:30:27.408Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -102,6 +102,30 @@
    "cat": "Risco grave",
    "empresa": "Tesla",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1m8keb0",
+   "titulo": "Cerca de 3 milhões de veículos da Tesla estão em recall na China devido a riscos de segurança",
+   "fonte": "Tribuna do Agreste",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObzNIcjk5VVhMLUdkMW1xQUJRSjFXdHFVLUJ2cVo4bHR0ZmYzNjkzWW9taE0zWjQzM2ZfV3pyQXJ6SENNajhYd3dPbllCcFlhUlFjdWo0SEEzR3Q4U2dHbEVuWkRXX1lsbnV4eUU0VnhkbTRFakFJc3lHOEFmTlRmWnB5UXRqT1hOQ0xmV3VobGVzUGIyTHNKYjAxYksyb3A5ZjhkOHI0QzNBVDE3azNBWVJtZDhua0hlUGwwWWhCTkQxd0xPRmktQ25tbkpsNElhR0RqXzZBMXBUZVlra1BXTWRDZEQ4Y24wQ1E?oc=5",
+   "data": "2026-12-06T17:20:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Tesla",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "n4fpu9",
+   "titulo": "GTA 6: missões calmas e sem violência foram as mais difíceis de criar, diz Rockstar",
+   "fonte": "gamecentral.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNm1jZzFPdEYzLXV6QVcydjRjNXc5T0h0OUotZC1iOTBCaDdQd3k4WG5SNGljMkx2di1kdmMyZmlyU0ZoR0hsakRUYzA4X3ZadUQ0bE04WmUyWVpkNG5sdHBsQ1Y1S1ZRTXEwX0swQlp1bVlqUnJKdldVSl9HLWg1UEc0Z1YzRFhoeUJOUWhsUDIyMVVqSkRuRUVfY3kwX3pQcEY1OFpZYm5TY0RvbGVuVmFETQ?oc=5",
+   "data": "2026-12-06T17:13:30.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1823,30 +1847,6 @@
    "data": "2026-12-04T17:00:00.000Z",
    "cat": "Corporativo",
    "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "mnmbmi",
-   "titulo": "Efeito Huang e relatório operacional adiado: conheça os três fatores que fazem a Nvidia cair 10% no pregão de hoje",
-   "fonte": "Seu Dinheiro",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNN29GRkVfOHVSTnk4UHRzMnZ2ajNiS09MQzlmYkNIa2lpc0RtUlNHUElia2FrYjVFc1k1X29vOVJkc1JXbnVZS3Z1R3RkS2syaVhHNTMxTEE0blJueExkbHhBbWI4X1kyY1FPVi1tb3NGMkpkQU1MWTB2MGEwbmt1bDhJR21fUGhxajVYbVZUU0tYTjFGZllSemVKXzNOMWVIdGtKVjR5UG5TWjNVQUxmNTA4SWNTWEdJUVBYMy12MkN4cE5vWlNnUkRPd1pUeWU2eE5VOUhLRnJLXzdvTnNueno2U2hiSzcydVNEQ2oxWWRsZGZDNWw0SA?oc=5",
-   "data": "2026-12-04T16:51:56.000Z",
-   "cat": "Lançamento",
-   "empresa": "Nvidia",
-   "score": 7,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "aiwbfr",
-   "titulo": "Ações da Nvidia despencam mais de 8% em dia de queda das empresas de IA",
-   "fonte": "Jornal de Brasília",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdGNPall5RVl6QVJ6T3RYQnNDRW1MejYtT09XSjg5UTJoa2JhRUxlSFdHT0FMTTE1MHdtRk1HeTh1b1lfMVhZcnlZMnN5M19FbG44RUN3Sk1hX2piejV6emRvdGFFbjlMVDhBcmZ4ZDRCZUwxb05QT1hDc1lSS1VFR0JnTDJwNzRuSlhPQzR4OGRrbWs3X0lZM21RSzFEMjF4WnNWUGFnNk0yUWYxM0pUSlotX0JSZldKVWhnUlNB?oc=5",
-   "data": "2026-12-04T16:45:02.000Z",
-   "cat": "Movimento",
-   "empresa": "Nvidia",
    "score": 5,
    "marco": false,
    "avisado": false
