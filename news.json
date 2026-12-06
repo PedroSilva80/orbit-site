@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-06T13:00:29.418Z",
- "agendaCal": "2026-12-06T07:00:34.335Z",
+ "atualizado": "2026-12-06T13:30:26.509Z",
+ "agendaCal": "2026-12-06T13:30:26.509Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -44,6 +44,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1gr3ea0",
+   "titulo": "5 Netflix Original Shows That Are Spin-Offs Of Blockbuster Movies",
+   "fonte": "IMDb",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54ajdJQ09FN0tPbHdFdkpwZURQT0d4WGkzX09kVDE0cnBTLWpLelNVMXRmdFY1RjVBVktCQjVjLTF1SXRQY0pfSGtVRHBJVWFrVVZEdjdnd25RTUE5RGlUd3lEUlN0eTBLZkE?oc=5",
+   "data": "2026-12-06T13:29:17.000Z",
+   "cat": "Corporativo",
+   "empresa": "Netflix",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "rxeaxd",
+   "titulo": "Voltou a jogar com \"GTA VI\"? Eis mais 10 jogos perfeitos para si",
+   "fonte": "Notícias ao Minuto",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc3BwRWhIQzZFTUpHcEwxNDdQbTlmUjhYWkpPY2lBT2MxZmplTXRFaE5jSEkxSmV4ZVVHTVlIRmowajRNd3lWVExraEZ2cjl0enB4WS13Y1BBcXZHMlcyYXhROVM5Q29QeGtZOGdqRjl0bGd1WTRUYmxhLXRBWml0TFlWd0VvRnBVQVdhQ05pU0poZk9vTXdCbzBwYVNJQm9uYmRpbk5ZM1NWakU?oc=5",
+   "data": "2026-12-06T13:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "gj76eg",
    "titulo": "Rockstar doa à BnF o arquivo de desenvolvimento de GTA 6",
@@ -1823,30 +1847,6 @@
    "data": "2026-12-04T15:02:44.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "kivw9c",
-   "titulo": "Versão compacta do vazamento do GTA 6 circula em torrents após ofensiva da Take-Two",
-   "fonte": "Espaço do Povo",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uOFQ1MlNTbEY3Ykd3Umx2dkhISGNWRE9vcjlPaUJaTkZjRk9QdE9scHduOHpJcjJabjd1LVlTZ3dUUWpOZU9GMFh4ZW0zMm5ON2dzTFotQ0pKdTFFdkpJd095TEM4ODBjVjZF?oc=5",
-   "data": "2026-12-04T15:01:49.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "i0x4jo",
-   "titulo": "Rockstar explica a importância do dinheiro em GTA 6",
-   "fonte": "IGN Portugal",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTzFnMmtKZHAyY1N4aFpUeVJWckdQTjVZRmtvbFU2NHFySUNSNng5UDFVc2Q5Q1RsZ3BUbVlzNnhJTHFha1l6Q0lpNGZDUXdRUUlIZlEzUVBYal85YnViVjE2cDNnd3VzXy1JQ2F2QWtaUk9sX1FpbVR6eGdwdEFoVFhqd3RyMTRQY0VYX05yQmJBSXoySXB2ZmhrQjVSQQ?oc=5",
-   "data": "2026-12-04T14:46:53.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
    "score": 6,
    "marco": false,
    "avisado": false
