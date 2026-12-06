@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T13:30:26.509Z",
+ "atualizado": "2026-12-06T13:54:54.896Z",
  "agendaCal": "2026-12-06T13:30:26.509Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -45,6 +45,18 @@
  ],
  "itens": [
   {
+   "id": "hvp1o5",
+   "titulo": "GeForce NOW ganha mais 25 jogos e NVIDIA lança novo driver Game Ready",
+   "fonte": "ACidade ON",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORnRuWUhZYThEeVdYVFhFdkpaLThUUGhTZWZtR2VjUGlQNERINjI0WUhfelVDS2JVYjZSZjQ1ZlVXVTBhc1FiYU9leFFFNlZVSWxHeTl1cURFM2NfNEZLV1hTaVlVZWJ0U2xRNDBtMzZFU0gyOEU5Q3hrSWt1aXpES19wTV9qdUpXOGx6VG82UTRZYmpSdU5KU0lYUklKNXVzOGxRc1RmMGsyRjdzdER5bGRCVHB6SkhuN0tfVA?oc=5",
+   "data": "2026-12-06T13:30:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1gr3ea0",
    "titulo": "5 Netflix Original Shows That Are Spin-Offs Of Blockbuster Movies",
    "fonte": "IMDb",
@@ -53,6 +65,18 @@
    "cat": "Corporativo",
    "empresa": "Netflix",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "yrucaj",
+   "titulo": "Startup chinesa lança IA gigante que roda sem chips da Nvidia",
+   "fonte": "O Cafezinho",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVUpqcW1PdEItUUd3TmNfeHBjWUd0Yk9TTzIwdmd0X2pFNjBsZ2ZqNEpZNlJucUVKNFZQRHg3aUFmSGluN3JmTVp4OEZjV2JWVDZtcEE2T01oSTJiQ0tVSDZQVjNSS2xrX09IYmQza01PNS04OGZxMklYYVJsMXVZdGQzTFVRZ0ZLQW9FSm5JNUpISW9ZUUdSQnl0di1mbGs3U3fSAacBQVVfeXFMUG1SNnE5OUI0STl2SHpzTEFwa3hWaDZPSHJELVJyWGJPeUh1TlBTd0ktaUNOQ05tR2hGUnFERVN1ME9SWVB5ZzZXeHR0VEdsRVI4OGRuLW9lYkZKdi1nU3g5eThibnQ1ZzFQU0NibUhMR0xSWk5SeTZzVGd3RDNwejNtLXdNNzNFUlphYXhfaDBrSW9UbGIzV1piQV9NaTJINjY4RmhOMzg?oc=5",
+   "data": "2026-12-06T13:20:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Nvidia",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1823,30 +1847,6 @@
    "data": "2026-12-04T15:20:15.000Z",
    "cat": "Lançamento",
    "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xkfzd1",
-   "titulo": "GTA VI já está disponível para PC? Veja cuidados para não cair em golpes",
-   "fonte": "Administradores",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTVhTekpWc0dzR0Q0X0pwM3FMQUoxLWlpSjF5RE42Z3YzUzdJdzdMNWxZNUxfaXcydGU3VGVTNEQ4LVlibzBDSzdMb0NFQnFRT3JsZGUwZ21tcVI4S0lNaFlQeU8wLWV1M21EX3Y0UXlhZDV1TEdnYnMzdFdIS0ExMGFreUhfLUVUTldLbEhSTGtIN2cwVGNGR1ktRS1qLWFfaTJwVTM5a0N0YUdFRTR3WmFpcjRQUQ?oc=5",
-   "data": "2026-12-04T15:07:19.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "14uwl3j",
-   "titulo": "GTA VI: há previsão de lançamento para PC? Veja o que se sabe",
-   "fonte": "Administradores",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ3FxelVFWk1QdWczMGloYWx3d1A2a3NzTk5ucUhTZ3FBVzBEd1UyY1dSMHk4WFJzVVVTV3QwdnlvLXVWZG5jS1F2elladzB4VmJLeldkb19BcmRraU1lbDFlMy1DTllZaTU2cEFlY0NpMkNsQzVleUthNHZmRFc0a1BJTDBVdGhsdTVVLU1wY044c283TjNDcXNVejNMRFlrb1V1bnZ3?oc=5",
-   "data": "2026-12-04T15:02:44.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
