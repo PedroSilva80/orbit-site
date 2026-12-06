@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T23:00:31.269Z",
+ "atualizado": "2026-12-06T23:30:28.054Z",
  "agendaCal": "2026-12-06T19:30:27.408Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -26,6 +26,14 @@
   "dig|2026-12-06": 1796551227739
  },
  "agenda": [
+  {
+   "data": "2026-12-07",
+   "tipo": "Decisão de juros",
+   "empresa": "Fed",
+   "origem": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQallwdGFWXzNWQ21kazVNMmQtTnNoRlZEVVFjOHBUUlg1bEFsVk5HR2cwd216UUF5R3A4NUZKM3NIOUxWTjZEei1qTGJtXzZ4RUhVYlJhcU1OanA0VWFJaUNvOHZtOW1PSTN5SVRzb3QwMXZCVTBEVnBQeVNUeWRJZjlNVlEzTnpOUzhzNHNvdnhLZVZtRnR3?oc=5",
+   "manchete": "Preços do ouro hoje (7 de dezembro): O ouro negociado na SJC pode continuar a subir antes da reunião do Fed."
+  },
   {
    "data": "2026-12-09",
    "tipo": "Lançamento",
