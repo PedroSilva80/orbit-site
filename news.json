@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T21:47:35.445Z",
+ "atualizado": "2026-12-06T23:00:31.269Z",
  "agendaCal": "2026-12-06T19:30:27.408Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -44,6 +44,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ckj26u",
+   "titulo": "Não há evidências de crimes de Huang e Nvidia, mas investigação continua, diz procurador-geral dos EUA",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSEhSZXBrRnlIekpvU1Y1RG0tRTl3bnNoNldSeXYtYVdZam9adFFNQnpVdWFCOW0wQmltOVZEQXZERjlDeVJ6NWZPTmhjbEsxMFY5eDVaWkpZMXF4YnEtdjV4cmViMXFZMDJOWmJGY1pteklLLVhHaDBqbkNnUmtubnZMclZJWGNFTFZtZVZmbkZoNFBTZE1sRl9QN1Q?oc=5",
+   "data": "2026-12-06T22:35:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1g3ukg3",
    "titulo": "Nvidia na Rússia: o que a investigação da Yle revela",
@@ -1837,18 +1849,6 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1846o7g",
-   "titulo": "GTA 6: Take-Two dá nova esperança aos jogadores de PC",
-   "fonte": "Combo Infinito",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV2ZIN2RrbnMxREJ4N3ZUQ1NMQXZaZHlYNmd4TW1hMmF5Z0Z3bFA5T2taQ2JwdURPUkNTVk5zamtZOWRSS1FkX21KbzM2R3FhcXR6UmtDZ3FLSjdFVVRmX01RV0JtM2dpQm01MHVIS21HTC1uSEtRLWhqa09BeThzM3d5YTFOVXM?oc=5",
-   "data": "2026-12-04T17:12:12.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
