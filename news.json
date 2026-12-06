@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T20:30:26.461Z",
+ "atualizado": "2026-12-06T21:00:31.087Z",
  "agendaCal": "2026-12-06T19:30:27.408Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -44,6 +44,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "10ex902",
+   "titulo": "STJ alerta para fraudes com falsos advogados no WhatsApp",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUEN5OE1FQndsd2hlZUFfeDJkU01TSkRxeXJPbFFLWjZic015M2REOVFTZEF1MVZvZjFodllwOGdFUDdvOU1fY21yd1Etd2dZT09SVVFYcU1aMzRyUUJsaHhNNkstbjAya3lNenQ3MnBZbURRbVo1ekFKZWJVQUFRX1lUVFRxVFZ2dnc?oc=5",
+   "data": "2026-12-06T20:43:26.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "30yoq",
    "titulo": "Meta lança nova IA Muse: o que é e como pode ajudar professores e universitários",
@@ -1833,18 +1845,6 @@
    "fonte": "Pizza Fria",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWC1yNF9NNkRwNDh0YXprcXBvSzdnempyVTc3STRRdXY0bFhfVHAxM1JNNU1NR2c5ODc4VTVOQ2lJRjUyX1ZYMWkxaTRvV0U3ZnRLRmJ0NnZOdTBWTm9HT0dTa1BoZ2ZZVGh0cXd3S3RObnNIWGQ1LW1rdExOT0hmWjBiWQ?oc=5",
    "data": "2026-12-04T17:05:40.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17x1nbd",
-   "titulo": "GTA VI: onde encontrar três carros raros em apenas uma única garagem",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MM1pHS1lfazVrMnZQMWZaZERxc0tDcmVpU0Y0b3pEOUFXZU9SdVdyUjNUdnZMMDRlNXFBbVpnQjFveVdVYl9BRmxiU1NMTEZ0LXZrMzNxckV4NGRidTZpb05UYWJYMU1MNVU0czEtd2dUVG5mc2MweVF4TQ?oc=5",
-   "data": "2026-12-04T17:01:47.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
