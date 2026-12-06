@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T03:00:30.804Z",
+ "atualizado": "2026-12-06T03:30:27.929Z",
  "agendaCal": "2026-12-06T01:00:32.061Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -44,6 +44,30 @@
  ],
  "itens": [
   {
+   "id": "33w10n",
+   "titulo": "Conversas sobre fusão entre SpaceX e Tesla se intensificam: quais são as 4 perguntas que os investidores precisam acompanhar?",
+   "fonte": "TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUnNZRDZPWHktWXNGaW9mck9YNWczOVp0LTFQNW9ZWjJFZ1RRbkg5MlVhNHk4ZnM4TWJvcXA2Rk5rTnh4UHdzWmJzVmYxZE9KeU5ERmhzdDJwWHpWMFJuaWtKTDhJTm81Y24yRndKNm9zbzNXbTA5eHpZUjZSN2xyWjU4dEpJTWx2VS1oRlNPWDA4T2xjOUlEdnl6eXM3WXZYODc1WWJ4bFZvWTZZUWg2WVA0Yy1xTWhIUWQ5aWRnUnFmTGtCNVJNT2pUNlJ3UQ?oc=5",
+   "data": "2026-12-06T03:11:11.000Z",
+   "cat": "Corporativo",
+   "empresa": "SpaceX",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "13fjm8f",
+   "titulo": "Lula deve reconduzir tchutchuca dos banqueiros à presidência do BB",
+   "fonte": "Diário Causa Operária",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVFpUb0NLSjN4NUJlYUVTb01WVm05cmhyOVF3bVNJUEhyQU12V0RMVW5wZVpWYzFBWnhtT0xwRjRDRnZfcmctNnFKYTZabkVUd0lrcTR1T0VYUFo3MGZSalVDVWpDc1NpdXFpN0JvcmNkVzd4b2VXZGMweVRxV1JDWlR3a2tscVoxTGRnTGppWThFc1RBeXNDR01razI4RTBkUGM0?oc=5",
+   "data": "2026-12-06T03:00:00.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1725a2s",
    "titulo": "MPDFT pede investigação de PMs que imobilizaram ambulante durante abordagem",
    "fonte": "Metrópoles",
@@ -64,6 +88,18 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ge3uog",
+   "titulo": "A Vinaconex (VCG) planeja investir mais de 531 bilhões de VND na aquisição de ações da Thuong Dinh Shoe Company.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdXhadG94ZlBHMGh2SEpJaVZHbVRoZWlMWFA0UVU1X2t3YlFVY1RTZzBsd3hKUjhKNzV1ZEpsYko3YnVNN2NoZW1Sc2lyQ1g4aTEzbVJRWlJwZGhlUWgyRXh6RjNFd0JjODJuY3NDbkN3cjUxY0llckhad2MxRkptNDcxTGZoLUZYTTBLbzQtZGpHT1JmTUV5SkdWb0Rvdw?oc=5",
+   "data": "2026-12-06T02:04:19.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1813,42 +1849,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796392837344
-  },
-  {
-   "id": "542k7o",
-   "titulo": "Ciberataques contra sistemas de IA aumentaram 800% em 2026, revela pesquisa",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGRLUU1RVHN6cUIwdk1SeklZbGtWZGVrQWhRcDItUG02SG5uTG5XdzR6cDRPZlE4b3BrVmJaakhjeW5MOWxtSWJ0aHN1WjZfX24xSEcxM0VGVVJ5QzdIVlpZMXZDR2I0MmFsdGxkVDZRVzB1T3dXSS1uZURhdTJZSnhPVjh3eEItTFRQa28yTUlfRG82M2hhUTRxQ2NWZHBLN2YzLXJWc1VNUWRCYVdPeEs4ckRMVTV3eGNlRV9WSkNFT3fSAcgBQVVfeXFMTnBMRjZuN29wbUkzOTVVSVB6eW1UZXlsS0EwOThjaERYaUdWRUtuUWsyS1lGa1FZYXhqSjNNcnVHRzRxempSbjJQVTNRellmTElLTzk2T0pxRHYyZjMtYnVDRWRFR0N1QXloVWhrbDZLVzBrTlpRd0VKWjh4ckZVX3l5T2FKMmVDaWtTSHFSTk9ZSDc0c3QyQlJiUVZ2cm55LWVBMWttTEdrTkRMbXQ1MDRuajRnSmowYTU1QkxxSFQ5djNQVGx0SWk?oc=5",
-   "data": "2026-12-04T12:30:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "10z27gg",
-   "titulo": "Itaú lança alerta com IA contra golpes para clientes PJ",
-   "fonte": "Let's Money",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yQVpVTll3eGNJUE94ZUVhYVJCa0VJbUpVSDhHdUprUldJOWJVUlNaLVppUFZMYjlIdkNheDBOdTg3ZkZMRW1RNXphNE1rb3ZZeUdESmJfZVhaQWpYY2pXMWxKaTV1a2FKSkJfTGd4TDd3dk4wWlhRWGlVeDJWQQ?oc=5",
-   "data": "2026-12-04T12:26:56.000Z",
-   "cat": "Lançamento",
-   "empresa": "Itaú",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1myqjir",
-   "titulo": "Muse Charm: Meta lança ‘chaveiro’ de IA por mais de R$ 1600",
-   "fonte": "Diário dos Campos",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM3JhSVUwZ2FpXzBWX2hKQUUxRXIzTjV4aWtiYWZvdjhGdzNHZlZSLWhQOGZsRVJqckpkNDNyQXdQZjlua1N5R0Y3dVpoMEJjYUdNWHlSOUNWLTY0RmpIODhIVXg5bUY3MXhBZHVyTGx1ZkFBOUR3eHdPVXJxdjZPNVA4cFUyckNib3g1WNIBkgFBVV95cUxOanFTdThyS0RaYzJpSmZ5WWt1V09wNjd6REVFZzVETkNQSE5rdDA3SmhrZGhtc2U0cUl5S3czLS12WmlUdWxBVklVRHBDc3pBajJhcTlxcGlsMnRRelhhUnRUR0pQZ2JOZFE0TVhXWmFQc3NoTzdtakhsSUtnNXVZUGFmOElmVC1sYk13aEFxUDhMUQ?oc=5",
-   "data": "2026-12-04T12:25:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
