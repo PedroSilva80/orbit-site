@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T12:30:26.387Z",
+ "atualizado": "2026-12-06T13:00:29.418Z",
  "agendaCal": "2026-12-06T07:00:34.335Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -44,6 +44,66 @@
   }
  ],
  "itens": [
+  {
+   "id": "gj76eg",
+   "titulo": "Rockstar doa à BnF o arquivo de desenvolvimento de GTA 6",
+   "fonte": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPclpHMW85ay12Q1RwY2N4VXpROFZWZUNMUE1QME52UWItM3Zmdld0WWRlX1JOTElmTlRVdDZwT1FnejBJNE01NEdyQnpqNEhwNklPVFNvUjNDUnNjc2h4SDJsOW43Umd1ajg5UlB2ZmFLNlBuTDduTl9rckV3YzN5dDRmblc0eHpxX0E?oc=5",
+   "data": "2026-12-06T12:52:24.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ykrmny",
+   "titulo": "Authentic Brands Group prepara IPO em Nova York avaliado entre US$ 25 e US$ 30 bilhões",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObExHVDJlZ1NReC1WZG8zUXZFcDRSdjRSZnpyN0NCRGozTmpDaHlyaDF3T3MtTXFGYzQ5RGdkM3duRy12LWw2V0hTUl93cG85dFFjRkNBVFpWR0ZxMmN6WE5NUkxMYVJ5OG1YMlFpZ2VpcENSYV9YMk1FUXdNOHRDSFYtaDFPZl9wdjg5djdvZkpmaDM2UTZNaVAwa1JBRUNORUhlckFlUFcwVkg1RnFWeUYzWGNhWkdrOGhQUGtRbnpyVlpWb2x1VWNBMVlJRG55elZSYzd4QQ?oc=5",
+   "data": "2026-12-06T12:32:00.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "jh5ts3",
+   "titulo": "Prefeituras poderão criar polícias municipais, mas sem poder de investigação",
+   "fonte": "Diário do Vale",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX3BzWEs1TG1iZk5QWFBSWW9XZWJyQUpKTWJCbVJxQ0N4bHhpZThzT3c4SmU3OGkwelZtYzdVOXp5TnhpU01tdVdZSUJJYnc3U2QwYWttQmE2OFp2SDctRlQ3S0h5bUJJSHNESTI2R3g1dDk5aHpvTk0yNkZseFlXNXVCT3g2QWdOX3p2VUFkbzM3d3dyNEdDY2xhWGc4ZTk0aXc1cVdIWkpSMWpjNTdVeEtR?oc=5",
+   "data": "2026-12-06T12:25:17.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ef68ws",
+   "titulo": "Guerra dos chips de Washington vira crise dentro da Nvidia",
+   "fonte": "O Cafezinho",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeGVQVC1PZkhXU0ZqLUlHb2hOaVhieUZpVEwzOE5OSl96N3BMX3VyZGdoWnJFdDNqa0ZKZzNJVmRpV01McU9KdmdzTVVHWjA4SlVDb3F6dmJoSUhrQkQzUFEzTGhONlJIWkdJNkVrNmVfSXUzTVpGRkZDb2RhSjRXb2p3c0Z5aVBJVklGR0ZlVXoyakpNU2d4YTNIMUh2QdIBowFBVV95cUxQbXdwNnlYWnFjM3lPVVFfeVFGZnZpR0YyMlN3dHhVbEF1NENub1hpLTJpaVBtQV80Mjl5MFJJM1QxTFJublZxdXlLbzNxZXlHMWNCRGtKVTRFRm42LWZnWXZqSTBGeUlDWndFRjBMdk84eUF2dzJKMXRUNXFlOEl1dHZpYzBRemZydmFRVFkzRU5lSEJlZ3hnS1FXSU5BWnZobWZR?oc=5",
+   "data": "2026-12-06T11:55:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "s6kf2r",
+   "titulo": "Trump apoia investigação forte e breve do Congresso sobre a Nvidia",
+   "fonte": "O Cafezinho",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOGdoUGNsTUxaRTZabkY4MXRTcGs1N3FfMTJFYllzcnhRcGI1Qi1kYXU2UC04X3JYTkluWlV0ZkI1ekREa3BIc0xZOGNQamVENjZUN2NWTnJlX2l1U09STjlfSEo3RGRad3ZnUTZVWHcwSG5lQXFCamJOS2ozYjRvLVJyT2hBVGNBMThLdTZZYUNCcFdZbGdfeF9oTFdpRlR6TWMzbENXZDXSAa4BQVVfeXFMUFZ0SGNSaW90NktYMjF1UnRjZkRuNzhBUDkwUEY5T01tM3kyd2Vidm9tcVVsOGlVZEE3RXFpYl9UQlVkQTJ6N2pYTTRNbGMtYVpYcFRjQXY0V0RyMk1CRVFTZkdKYmZ4V3V2bXZqQkV6UTR6VXlaRWh5MW15X2RQNmgxSUM3QkZub1c0Y1VWenhDOFFQbEplV0tWNFZEeUZfaVh2SkRpR2J3dmFGZnJn?oc=5",
+   "data": "2026-12-06T11:30:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "91bm9i",
    "titulo": "Real Investor aposta em ações a 6 vezes o lucro para 2027",
@@ -1788,67 +1848,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "gmntr9",
-   "titulo": "Meta lança Muse Charm por US$ 299 com plano 5G da Verizon",
-   "fonte": "Jornal da Orla",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcGlGdGhHSFhzUS00VFFZeVFHU09qUFdjcnFQZXF4VmJ4N0lueV9mcTdsOFA4OFFPeHcxRktrbWFvTjdkX1NJTU8yV3RKZllzSjNqVWF6cjVzMGozY1lvM1Z6Wm5NVjN0ZFZsVGN4QWt2Q1BrY1RleWJYMFBLbUZLbg?oc=5",
-   "data": "2026-12-04T14:45:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "gcyv87",
-   "titulo": "Após IPO recorde, Anthropic vai integrar índice Nasdaq-100",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODh2Y1hGYUFqWmtVYkdlU0tleVdDUFpFckZmNW14OHM3Y1RIUmI0MXdkRGRuVnZrS1BXYksxc1YwN1Ntdi1oRUNfU1hOVGxXend5Rk1pMGxSQURCdzhOWHA5dW03QkZVTHdTaVFwLWxYOTBmUDRodFRRdFRnak1WRzBqajJNeDlmb1YybURnTW1yRHUxZk95WkxEb2UzQXdMZ01iVE9KVk1fVGVSbHRyVFNlUHNkZzRDTVQ5WndfLTA0XzB2TVE?oc=5",
-   "data": "2026-12-04T14:34:00.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 10,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13k0mu2",
-   "titulo": "Anthropic entra no Nasdaq 100 em 21 de dezembro após estreia na bolsa",
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWVVER3VwUzdtdHJqcFJVY0lLY1UwRm0xODJpdXpLa1p2YlhmbHA2cW1Gd3BKeWd6a01nQVYwaGZONVFlV1R4cThSQ0g3M2tjdnluT3ZXY3U5cmVLNUswREVrbFk0Wks2WHN2X0RVQ3B5d0RvX1lvVUxsLWpQYXpHa2xOOG11YmtOMDl3OFRWYmpWcU9xcUlJ?oc=5",
-   "data": "2026-12-04T14:30:02.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 9,
-   "marco": true,
-   "avisado": true,
-   "avisadoEm": 1796396434021
-  },
-  {
-   "id": "ck5wd5",
-   "titulo": "GTA 6 pode ter tido um terceiro protagonista excluído pela Rockstar",
-   "fonte": "Metrópoles",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNFJWaDV6ZFRqZDRRcGw3bjRWcWt1YUtXblA4YUtjSHllNEFVNC1zSWppM2ZyX0U3dzdrZ282WUpIVjY1djZ2cVcwaUlDNnRYZkZqTlg0QXU2RmxQcXMyNm5KR2pRZDF4TzNKRm1lRHBHdlZTU0hqYkZjSkVad2tjNkFqM0x0NzZaZ3VDbmVUVU5reHFiSFI4WTJZMGJGRHhRdnE3ZlhKQkVfVlc4U2s5RnJ2YmlqNzdUek5z?oc=5",
-   "data": "2026-12-04T14:23:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ombr50",
-   "titulo": "Ibovespa cai 1,15% após PIB decepcionar; MGLU3 despenca 11% e bancos pressionam a B3",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQXptc3B2YlRYZFdzblRuTmpYREpVQ2IxYVNpYnBMUFF6dGV6M3RsOUxxN0gyYzR3NVlmRnZuSkhMdk5HMkZwaGtTUzJTMi0wQk15Qkdqd3FxNVg3ZU5ZSmYtRU5MTTFhLXlBcmpOZUNIQjNZX215XzNNWFYyVTNlNEh5dm5ybXk2M3hKYkJDb0gtb2M?oc=5",
-   "data": "2026-12-04T14:21:57.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
