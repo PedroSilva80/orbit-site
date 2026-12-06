@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T17:30:27.510Z",
+ "atualizado": "2026-12-06T18:00:32.357Z",
  "agendaCal": "2026-12-06T13:30:26.509Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -44,6 +44,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1auzkzm",
+   "titulo": "GTA 6 no PC é confirmado pela Take-Two em ação antipirataria",
+   "fonte": "Portal ABC do ABC",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdEZUMXlPZUJpQnludGVWRXpVakNyWE9IMzlRWkxDQ1hDNjJrV0hiazJaTDZldkZZOEV0TmtjOVRGczhTd3JtWlJNWjV4eG03MmtmeFRUekZLNXQ2bW9vRFp6MmtpdWN5U0tZdk5yWHg5OXh6ckE4bk05T1p0azk4Qg?oc=5",
+   "data": "2026-12-06T17:40:24.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "165q7og",
    "titulo": "Quase 3 milhões de carros da Tesla são alvo de recall na China por riscos aos ocupantes",
@@ -269,6 +281,18 @@
    "cat": "Resultado",
    "empresa": "",
    "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1j3jbe6",
+   "titulo": "GTA 6: quanto a Rockstar gastou para licenciar mais de 800 músicas?",
+   "fonte": "Fast Company Brasil",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaURYcU9aNklTQmNpbmhSUk1tRFZPRHQxSmJnYjdjdV9odGlndEMwQ0pFamNQU29zaVprbGdxaGZycmgybWcxTXA3UnRRUzlFY05PNmtSREVMejM2QTE5eFhOOHRWM1k1XzcweVN5eDBwWnIzZTB4eW1DU0RjeGlKdVdxZHhUX1Exd25tdGFndUs?oc=5",
+   "data": "2026-12-06T11:02:37.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1825,31 +1849,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "s3t06e",
-   "titulo": "Ações caem com atraso na apresentação do resultado trimestral da Nvidia",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41RGNDR016alBhLXFjbVpTNVl6MUgyMy1ULTFlbTBpYXpTQTk1Sm5rMFlMZHdWb1FYOVZiUUF1MzYxTXg2U2l5Y2JHaFBvb3lINnQ4NmRYX09pUml6SFNkeGR2dkRDYTN6eVN4RUdYdjRiQ3ZDczJF?oc=5",
-   "data": "2026-12-04T16:00:36.000Z",
-   "cat": "Resultado",
-   "empresa": "Nvidia",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xnujtt",
-   "titulo": "Pedido de falência da Fasa leva B3 a suspender negociação das ações por tempo indeterminado",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWjYwQ19EZVdfOW5hdkIzeTI0TW1vNEd0T2x4TU9LLXdZci1lRndNZGZYRldFNmczSDhmRDJKQnFiY3NuVDFoMEFLY0stdkwzYTJUZE1DQ1J3ZU1wRThLSzNlQUJWQ2J6YVJkTTU4X0d6bXBmWENpbWJNS0FnOHVGTzR6REg0RE5lOGVwT2t2M3MyZHJqVXVaZHlwQ0FmaVJ0NE54bzNnSFVsMC1uVE94MkJTZXpVWm5jUk1fZVZSS0FiSDVvYndTTTdocnVRdGEzTDVsWkc5Z3d5clRlM1JRaHA3ZnNXLXhKTUlOTENGNA?oc=5",
-   "data": "2026-12-04T15:55:49.000Z",
-   "cat": "Risco grave",
-   "empresa": "B3",
-   "score": 9,
-   "marco": true,
-   "avisado": true,
-   "avisadoEm": 1796405450475
   }
  ]
 }
