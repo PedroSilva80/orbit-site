@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T03:30:27.929Z",
+ "atualizado": "2026-12-06T04:30:27.857Z",
  "agendaCal": "2026-12-06T01:00:32.061Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -43,6 +43,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1o2zd6r",
+   "titulo": "O petróleo é nosso - 75 anos do início da Petrobras",
+   "fonte": "O POVO+",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTTVOamlGaXhTUnlodWFyTE5kdWFRTlVvczF5SEVVcGFTZ2k3QTNqZTBoMlYzdnBlMkNTWXIyVWxhSjU3aEo5RDNVVHZ1TUgyYlBWUkxUWjE0WE11VW01XzdYQ3hFcUhzXzFZYVhOSERobkUteTJGY0dBMWtzQVloZnY5TTVBdF9qR18telkzTmdZSUxaWklVaEVmd1hqanVLTDNLb3UwWlNTcEIzc3hoanF5eWxvQ3hNRGJJ?oc=5",
+   "data": "2026-12-06T04:00:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Petrobras",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "33w10n",
    "titulo": "Conversas sobre fusão entre SpaceX e Tesla se intensificam: quais são as 4 perguntas que os investidores precisam acompanhar?",
@@ -160,6 +172,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1kmj0f0",
+   "titulo": "Saúde investiga surto de diarreia após lanche coletivo em escola do DF",
+   "fonte": "Metrópoles",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS25ZZTNfbk1jV1lkZ0NLaWs2Q3d4M1dCcFp4dkVhUFFiVXpubDdmRkZpb3dJZWQwd3g0a0FYS091X0FqaVhRTGc2ekxmbzBqSEF1djRrSk1HSDltUldpaFFRRkNGTmtVcFBJRzQta2ptRDlQUktZbFNUUFdvWkNldms1UEkwUkVSUDU4ZlVGVGVmNkMyd3FfMXNPVy1KQ1JPZmdiT3hucGZOQkRVRHljcktVamg?oc=5",
+   "data": "2026-12-05T21:38:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1824,31 +1848,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "1f8gpjn",
-   "titulo": "Meta lança agente de IA no Brasil que compra, negocia e planeja viagens",
-   "fonte": "Mercado e Eventos",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX3Zub2ZrY2hnTWh4b1g3UUNzSWRDbHRSaGhIcU9NZ3JSVmJyWk5Tdi1BNG92a09adDBfcGJtNk1fWkhDWGRLdUxnSEV3NVQ1Nl9xNU9jU0dTb0NTQmZqYnkzc0NrSzN6WU9zSGpSbEV2NmxmMV9fNVlDbTVhNWJnUXA3Y0pKUXN4U2plb09fSGxiNndPZ0pfOGgwcmd2MTd5dFhGbk8tVlVGc1hVZTRVMnhVLUhVaW9Cb3FvTWJEUkdUTVdabGtN?oc=5",
-   "data": "2026-12-04T12:39:27.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1kwnmss",
-   "titulo": "OpenAI enfrenta receita 20% abaixo das expectativas e pressão da Anthropic antes de possível IPO",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSUxfNDJDSkdXclJyMTAtUkkyRnRoQVVlYzZSb0ZGa29tWTJpWUlHLXU1cDA0WDBEYkFsYXpyVm9WWFl4SU00S2MtLW9QVkZRQTZjMmc2aGZnSEpnQTlqeU5naWFsZjdoYldVNjNwV3Y3cnFrd2pkUlp0U1AwTVF6cmkta2ZDWHg1dkZKZURrcjhLazg?oc=5",
-   "data": "2026-12-04T12:30:06.000Z",
-   "cat": "IPO",
-   "empresa": "OpenAI",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796392837344
   }
  ]
 }
