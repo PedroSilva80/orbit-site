@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T17:00:30.953Z",
+ "atualizado": "2026-12-06T17:30:27.510Z",
  "agendaCal": "2026-12-06T13:30:26.509Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -45,6 +45,42 @@
  ],
  "itens": [
   {
+   "id": "165q7og",
+   "titulo": "Quase 3 milhões de carros da Tesla são alvo de recall na China por riscos aos ocupantes",
+   "fonte": "Tribuna do Sertão",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcm9sN1JGakZraFhqamVHcmcwbTdoaGFuSjJiZU9fWWNvdFVSV1JhVENsWnJFWmxqYk9QRmNwSHRmcDIzUVlYYmNqcGtWSlFLLWlPT1VZUmtHQmRqX0JQSTlKNnVPQnZKcDh1ZXpVMlhYdWxzX2w0Slc2S2ExNU1TdXZCZFZTTjgwcUZuX09lVWFCSHRRZ0JaZEwzdFhwMHAxMUZZZnVFWThvUW0zUVZoaGJ1SGJSVEkyRWtCSTVQcmJycFJIdjBGQVFsWXIyMmM5OXB3QTd0UTF6VG5CN0hnMg?oc=5",
+   "data": "2026-12-06T17:20:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Tesla",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1wcalst",
+   "titulo": "CORREIOS NEGOCIAM COMPRA DE COMPUTADORES POR R$ 538 MILHÕES EM MEIO A PREJUÍZO BILIONÁRIO",
+   "fonte": "Diário 360 Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQWNFRXRpVC1VOUdTdTVHS2NOLUItYS1ldnE2ZXF4MTJkTTJCME9GeDRlN0xyRjBSc3JXUFEyYVB5N1pJaU8wcFpSVlVrZlhXU2pHemZjS3g1YllfWVFyU0dBbnQ0RF90UjZybW51YmtsTW1RandaRUdRM0d2YkJvWXBqc0VIT2pWR1JUY0IwbzNKMDloTE9rOW9CUkdlMjFsZEkxVXFNMTF0ZWctVExCclAxU1dlNjRhYjRwMWI1ZUh6OWs?oc=5",
+   "data": "2026-12-06T17:13:00.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "132y4u2",
+   "titulo": "Investigação do DOJ: Blanche diz que Nvidia não é alvo",
+   "fonte": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWllaczFuVDRpZEJZNkNlUzRqc0JyZlRsRWlzek9VVXFCMGNsVVhEV1c1dXZMT1ZmT0xqd0Ezb0FhZFVIQ0RmSzlKYV8yeE9pUGJBdU9zNE4tSVBqVURjTzlWbWJYWlloUEpGNW1lLW9aaXJFTGJya2hzdS15bG56bGEwWQ?oc=5",
+   "data": "2026-12-06T17:10:53.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "bmx1vr",
    "titulo": "Microsoft lança o Freehand, o harness que deixa o modelo decidir",
    "fonte": "Pasquale Pillitteri",
@@ -69,6 +105,18 @@
    "avisado": false
   },
   {
+   "id": "z0jwvs",
+   "titulo": "Meta lança agente de IA pessoal Muse no Brasil com uso grátis",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMG81dm5ySWVLUFdHQ0pDN1JGWkE3VzlsYS1nTzlPU0lVZEpYX3dfeGpvU1hWT2tvQkpTWjA1b1RIQTRCWkhSRVFRVkhTaWNQUzdOQ1cwU1VmVG4xQVFQc0toX2gzTjZJM2VnajRHTUtpV0tNVmJjODdWN1pjUTNYSXRfZTBKT0YwQXg0WVZIVUhXVDh2R1dfU200SHJ5Ym1N?oc=5",
+   "data": "2026-12-06T15:31:12.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "hmlqhk",
    "titulo": "Itaú e Nubank lucram R$ 179 milhões por dia, e a sua tarifa ajuda a pagar essa conta",
    "fonte": "gamepad.com.br",
@@ -76,6 +124,18 @@
    "data": "2026-12-06T15:10:04.000Z",
    "cat": "Regulação",
    "empresa": "Itaú",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "dbegzc",
+   "titulo": "Superquarta: Copom e Fed fecham o ano sob o IPCA",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTUJYNVlFZmFZbzVodU1zVFl2NnhaMlhqUnBvck5wbk5oT1Q4TlpFV1RWbUFDbGcxVzNobVNwTzNfaTN4MGRNSjNEbDMxZUFWOU85M2JJbzF2eVRhcWtSSDhHYk1Sa2VyWTI0YldEVEg5ZE9OVnlEUHVqWTFWcjE2NlZwS3p6RWhsQUx2ZjQwSTZnTWJ2Nkk5Wnd3?oc=5",
+   "data": "2026-12-06T15:02:56.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -367,6 +427,18 @@
    "cat": "Risco grave",
    "empresa": "",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "g6l1yu",
+   "titulo": "Amazon lança Ergo, um novo modelo de IA aberto para tarefas complexas e automatizadas",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNUZtV2ZWQkFVdmdfMmdRMWZ3VGo4U24yYlZ5NUh6bzkzMkkzS2U4VzJOS2U5cndPWjMzTXBmbGJBUWIzbmdTZEZzU3JKX3RsbXpIZ3JfbDI1MEdJd2JIdmFudTlJNkxZY1d0U2xtQ3E4Z3FEOWtPUUkxR0VnRElKN01zYW10eTl5SXBYc0Rza0lHSy15X1ZOLXctVTE0UkRPTTVkWFl3YWFSZ0tUSlJLWkxGQjVDb2lxek1qTGVaeWR4Ym9aM3lSekk3NkJEVGROcDlJVG9pVWQ3ZDhaOE5DanV1RXNBQTJW?oc=5",
+   "data": "2026-12-06T02:25:01.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1778,78 +1850,6 @@
    "marco": true,
    "avisado": true,
    "avisadoEm": 1796405450475
-  },
-  {
-   "id": "rt7hid",
-   "titulo": "Nvidia despenca e puxa Nasdaq após notícia sobre atraso de balanço",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaDV0NHA4UTZoNU9CT0hNbkdQRE9xMjdZOU9JRDJ4ekhrR3FTSU8yQk5Nb0VSRERub3NDX3F6Y2N3RE9zN25VcjUzNWgyeWViNEJpdTJtWkdGbUFfOXI1VWxBaG9nNE5Id3BoWW1BTVJlaHQ0OVVmeE5tbmE0aXZXYmdudi0wcnlQWEN4dzJpVjVTTEVqdWN3NW8ybVhubkJlQ2p5M3JmWWEwaE13SHZteXBpaGdBeDNE0gG-AUFVX3lxTE50WFN0emd0YnRia1V1cFdUZWh1d25oamxzeWlYSld2SEpQSEVjNUdkRHhpZGdhRXV2ZFc4allNNGVPYzZ6U19uRlMxYk1kODRFYmpEWVBTSk5RR2ZaS3lkU0d3emtZeVB3Mmt1SUtPcWV4RFVncEN6bTYtX2hzQ1FsMjNlakJqbjRVeG5xV21fTDlUWHRFZ0Jrc1NmOEhxa3NDNUhKQmdfdERRVUFkY0EtWFlndGE1dFVHWGZSdEE?oc=5",
-   "data": "2026-12-04T15:53:07.000Z",
-   "cat": "Resultado",
-   "empresa": "Nvidia",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ems05q",
-   "titulo": "Brava (BRAV3) despenca 6% após produzir menos em novembro; Bradesco BBI pede calma",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZERkOTA3bDNtUkpFR19Vb0xUYU9remtHWDVTQnRlOUdnN0tnaVh1ZXo4OWdfTklabFM0MFFGbTNMQUJwUGswdU0zT2ZGRzFjQzZiUTNpaHVFUENBemRvMEp0eTRTSTNRR0lqNDRrSVp0eWpnbW9BblU5TGdERmZTUGFIUFF0SWp2QjkwRDdfWDVFX3l2YkVjQjAwSlhnZ25OTm1jTUpnYlpYbzhMSURWYmo1cUg?oc=5",
-   "data": "2026-12-04T15:52:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Bradesco",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "c6b04a",
-   "titulo": "Nvidia (NVDC34) pode atrasar balanço e ações despencam mais de 6%",
-   "fonte": "Investidor10",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXREaElRQXZZWlhhMDd4Wmt4b09JNmRGdS1Db3pUVUpMdEJrRXVOeEFhUjc2TTJxQnNHZlZHaVhNdzRCVVRuMjdmRlVzTUFDUHgxa0ZZMS02bjdZZ3hTRGxIRkxLUFNmcEw3cjdOQ0N4T0x0ODZhVlVocVBnVWlhTVM5X2hPUDUzYUJnYlg1Tkx4VmhubkNWVDdqUmZUQzR6QXVDUFE1dllicTjSAbABQVVfeXFMUDlRVFJBWFpvRkVFbWR3a1RRWkg5MDBrSDVTbDl2aGJZVF9FUlREVjhiUGsxMHNlSEhlSXhQbHdtdUhQLU9IYVJLR2xNYUwyOTRDblVINHdOMU5obmp0bkZjVS1QZXhXVk1mbnZmSFBCUXhkcGdqMHlQVjBmYTdTeXJ2MjZZODJaS1M3UWVGSDR6T2RINnpPU3hyZUZ3SHExemJtRklGZmVUVnZIbGlub3E?oc=5",
-   "data": "2026-12-04T15:50:29.000Z",
-   "cat": "Resultado",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "nprvlu",
-   "titulo": "Descubra quanto a Rockstar gastou para licenciar músicas do GTA 6",
-   "fonte": "Conexão POP",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSGM5cWFQdl9JZEp2bkJIdGZJVXlBOVdGMzBkTDlDMmhBU3F3TFBUcnNPcTRGZk9RSTZLNU5VckdFNWx3N2ZUWm1BTmgweXd1TzB5emNiWFpWTkI0NDczXzZMalF6Mk9Pd0IyRjBKQ3Q2emFMNzVKQjRWRnhtWFpuQ3pWamZwWGZrNHctSXJ2Q2ZOZTBKNzJV?oc=5",
-   "data": "2026-12-04T15:49:58.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17nlom8",
-   "titulo": "Kraken lança perps de ações da Tesla, Nvidia e SpaceX com alavancagem de até 6,5x",
-   "fonte": "CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORlNuWk5XcGVVQjBXOW9HLWhEUlVIdVFmOWpxN3V6b1dXWjJhWDFHTHZqTG1UTWJRTVVIMjNaYmJEOElDTmtpZ3FaOUVxZWR6dnNPLVRHTFhLbGh2bGNNYUtsUE9vOUdFbGZxMFIxeW1OSndZbHowenJzS1Vhc2dLb01sZGM3cndQZ2s0?oc=5",
-   "data": "2026-12-04T15:42:21.000Z",
-   "cat": "Lançamento",
-   "empresa": "Tesla",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ft0yd1",
-   "titulo": "The Game Awards terá show exclusivo da trilha de GTA VI",
-   "fonte": "MeuPlayStation",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTWEtdndvRDVEZmduU1NobVluMFYtYTFucWpuMURwdnZhZ1pPZkJPVjRGcXBmZTV0NTlMSW16WVVDZmdyc2lxVDFlbFRTQkdSR3F1QVJaVzlycEpveHpSZXNyYjlSczBiVnRUblVIMjZRdFg2d25JRHJxNUVieWdoM1hZZTRRSGNSbTR3OWJWbw?oc=5",
-   "data": "2026-12-04T15:38:33.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
