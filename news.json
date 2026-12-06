@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T18:00:32.357Z",
+ "atualizado": "2026-12-06T18:30:27.664Z",
  "agendaCal": "2026-12-06T13:30:26.509Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -55,6 +55,19 @@
    "score": 6,
    "marco": false,
    "avisado": false
+  },
+  {
+   "id": "1ero8j1",
+   "titulo": "Após realizar maior IPO da história, Anthropic será incluída no Nasdaq 100",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTzM0bXVDWHhiYTNRa2lnazRveUVxNFRsMVotMFJEcnVtaUFyWFVMSFBEV25RdUh6ZTZKSXhpaHpKVFYxZXctUnBhbi1DUUZWblBMdVhwQ2RjWHRVUUxYVTNnWGROOUQzSUUyRDBGLTZTUkdQS1JtU05NcC1FeWRaSXBickFENGVNbG1lTHRCeHpZN3o2NThYYzhUR3J5Vmh2MnZJNnBIYjVIMFJhUmNfaG1Ja1M5cTBEWVRwczJ0djJKWGc5eHVuZkgzSENMclFkV0p3RWZGOA?oc=5",
+   "data": "2026-12-06T17:35:35.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 10,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1796581827664
   },
   {
    "id": "165q7og",
@@ -221,6 +234,18 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "wv1qcr",
+   "titulo": "Elon Musk se torna 1º trilionário da história após IPO da SpaceX",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNmRKaXJiWEpHMVB0bUE4cmNraExFekJXQXJNR3FsTDJnUm5NOGt4endNTE5zMExXanNSVlhfcVZyLUdlY2dLcUdPRXM2bVZFZGdTZW9iZmdQanZsUEhGTFQtR2JuSnp5YnhNNGpCSFdEUXBoZ3Vtb1dqSFAtek5keTV2SXhVbnlfaXpwelEya0t6bm1aWEpxbXdObzI0enNBY0trN09uNjZublkzcTNqdEZoZy0tQ0RPOXc?oc=5",
+   "data": "2026-12-06T12:41:18.000Z",
+   "cat": "IPO",
+   "empresa": "SpaceX",
+   "score": 10,
    "marco": false,
    "avisado": false
   },
@@ -1823,30 +1848,6 @@
    "cat": "Movimento",
    "empresa": "Nvidia",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hfzvlk",
-   "titulo": "Itaú BBA vê Selic travada em 13,75% e inflação de 6% ao longo de todo o ano de 2027",
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQjMybGJHRmI1b2pBS0ppSERNUkdMc2ppa2hBd0xWQlVaZXFNS3JUUDdPalZTaVllWjBTdFNJN205LTcwNnc2TFdwT0o3RjFCVWRFWWNXWTBkd21oSWxyN2JfdDlSNU90RkR1ZkZFQlY2eG1iRGZDbE1kMG92WlNPY3JPVzM?oc=5",
-   "data": "2026-12-04T16:14:54.000Z",
-   "cat": "Mercado",
-   "empresa": "Itaú",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1pm4i5u",
-   "titulo": "Grupo libera pacote de GTA 6 para PC e aumenta pressão sobre Take-Two",
-   "fonte": "Quero Bolsa",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM09EekJjSm1jLTFuWDMwY0hvSTYyTjMtRU1DWGFoLVcyUmNiWTEyVzJXNktwZ3MwaVY3RWdZRDNlcVEyekdDNmJpa21mb1cxeEdfRWdTYTA4dHkyWDR0VUpaYm1HOWNmOWVoRVFLb3RMbW9LVV9DUmlqQ2xsVTVhWjVDTHNMYy1Ubm9JOW5IOVlxeVZIdzFqMXNteWdwT2VtTThnMUd5Q1A3MWxa?oc=5",
-   "data": "2026-12-04T16:09:56.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
