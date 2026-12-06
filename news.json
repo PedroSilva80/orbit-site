@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T12:00:29.647Z",
+ "atualizado": "2026-12-06T12:30:26.387Z",
  "agendaCal": "2026-12-06T07:00:34.335Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -81,6 +81,18 @@
    "avisado": false
   },
   {
+   "id": "jkbfer",
+   "titulo": "Mais de 4 mil funcionários da SpaceX devem ficar milionários após IPO",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNDlvSUR5eGVIaGYtTXJpd1VBcktCVkhodWpJSVptNmlhV3ljb1hBVDFnNGZZWFExX3FoN3Z4OWVxQ0VqRlc3NEQyempUd28ycU9SS0ZkRnhyVVlZUzJSNm8tVlhPMEtrLVU5OHNSaXUzU2x5dW9kMmRFbUpUSjc5bVdaeU0xblVrcHJaSndxWE5SbjdyQUNVU1l1SDZ0TVBsRmVjVDh0enE4MFl6T1RfZG9LX202ejVKQWkxZnU2cmw?oc=5",
+   "data": "2026-12-06T10:36:58.000Z",
+   "cat": "IPO",
+   "empresa": "SpaceX",
+   "score": 10,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "pa9vj7",
    "titulo": "Landing.Jobs vai sortear o GTA VI para PlayStation 5 entre os seus seguidores do Instagram",
    "fonte": "Marketeer",
@@ -114,6 +126,18 @@
    "cat": "Mercado",
    "empresa": "Itaú",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1a1op9e",
+   "titulo": "PlayStation gastou uma fortuna em GTA 6, mas, segundo este especialista, isso não mudou nada na sua guerra contra o Xbox",
+   "fonte": "IGN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTXBlTzJ5YW92TGdpSGRYZWkxaXdvSnI3ZDZxQmllX0FxMnp5UGZtMktqaVViSTNfOTNSaEdleHMwa1UxUklYb2l3YkUwZER3bFVRTldUUC04SnZEMHE4T3FlNE8xc2tZTGJTeVVjNDFlQjJxSzV0U0hjOWZkQ2lza1pkSDFWWmVadjJpY3VtRTgyaE1ZeU5hc0JvU1E3UnYwMFlMeUJmVWc2N3YwX3pfeUVyaVlJSHNQQ1g2WHpsWXFfTWQxZ2ZzMm9XVjFVNGc1U2ZuTFJxRHVOQ2ZTeFNF?oc=5",
+   "data": "2026-12-06T09:02:34.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1825,30 +1849,6 @@
    "cat": "Movimento",
    "empresa": "Ibovespa",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "a7hpr1",
-   "titulo": "Bandeira de Taiwan em GTA VI gera pressão por correção na China",
-   "fonte": "Diário do Centro do Mundo",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMGN1Qk5sb1E3clhmaUdGV0oyS0IyTS1LakVtVzF2SkM1NkQ1VmxwRGlfSkg2MUxlYnJHTW1tT1h2RmdDU0xzekkwelltTG5MSnA2MDI4SXBkRDhTbU9CVWhTQjJMTFNSdFZXdDkwVllQdlFSOWJCZWZOZVZlQzZVMXc3TjBlRTlCX3hJQlBrXy1fZw?oc=5",
-   "data": "2026-12-04T14:14:51.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "140rxje",
-   "titulo": "Google lança Gemini 4 Live com sotaque brasileiro e resposta 3x mais rápida",
-   "fonte": "Canaltech",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUjVLY0dsbGlwbWVBaTJtckctMWREOTllTC1EdHVySy12R0VaUXBwdXdXWjRjZnhMOWFJUjdlUWpDQ1llQjFDelhMSmRTYmpjTDBmdzM3ZEdJVFlyalZrcm15Rkgtd3RDd0JHWGhoeER6LWRrcG1oVUJ0NjdVdVNoYlhKWjBXT3FpSjQ5TlY5UXgxa2NHSEQ4ZUxrUXZGNWpFTG5XUmJZbUZLeVZHM1dlOUtzNFhuOVNiVElFM2w5WXJFaGM?oc=5",
-   "data": "2026-12-04T14:08:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
