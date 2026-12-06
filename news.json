@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T21:30:27.066Z",
+ "atualizado": "2026-12-06T21:47:35.445Z",
  "agendaCal": "2026-12-06T19:30:27.408Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -44,6 +44,31 @@
   }
  ],
  "itens": [
+  {
+   "id": "1g3ukg3",
+   "titulo": "Nvidia na Rússia: o que a investigação da Yle revela",
+   "fonte": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONmdlaTU5aHFVSHdmal9ZSkxCQkU3WnZyMWY2ZVpOZnp5YjNvdWlxU2tKYkVZeXBadTJWV0hSSnY1MEtpQi1BdWFXQi1yMDdkV2I2RjgxS040VUZfSUtXbjVTOW5mLUhHU3U1S2prNURuTkFIR1ZxSFZWOFNaeXc0M0IyWkRzajRRakVfRTNfR2M4WXBWY0lmeEY2dDVyUnpYdzVPZjN3V2t0OVVvbUJyNg?oc=5",
+   "data": "2026-12-06T21:35:35.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "zhtjzn",
+   "titulo": "5 minisséries de suspense da Netflix com segredos do passado e investigações cheias de reviravoltas que vão prender você até o último episódio",
+   "fonte": "Salada de Cinema",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOaE1jOV82MmZjUmpCOGgtbEowNmlYa250OUE2SFhab0hXeGZRN0Q2MENPZXZ3cUJNQlkxLXNCaU9BNE5Ibnk1R2IyLWVaUnVJRTZFbHczd0pCTFprZVA1VGowMk1JVE9OSml3Zjd0UUExYnlJc0h5U3RUQmFZZXg0VERRbnJaRG1QQ1ZKSzR3cXdYUVBDNDA3N3VqN2ZZSEk3NktUajFKbnV2eHpJNC0zMlJ1R1c2TDkzSjZQZTVISXVjZFpwcmxMbkxRdTRHRWlRR0JRTzdXeVE0aUUweGQ5WnJoazRTN0ljZXhlSkdOWGJNcUJGVG9uUmNhcFRwZFQ4WHow?oc=5",
+   "data": "2026-12-06T21:33:18.000Z",
+   "cat": "Risco grave",
+   "empresa": "Netflix",
+   "score": 8,
+   "marco": true,
+   "avisado": true,
+   "avisadoEm": 1796593655445
+  },
   {
    "id": "10ex902",
    "titulo": "STJ alerta para fraudes com falsos advogados no WhatsApp",
@@ -1823,30 +1848,6 @@
    "data": "2026-12-04T17:12:12.000Z",
    "cat": "Lançamento",
    "empresa": "Take-Two",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "m6jh1o",
-   "titulo": "GTA VI: onde encontrar o easter egg de Scarface e conseguir a arma Little Friend",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOGxFaGdteXBtdW5GbVRYUFk4NWdrUFBIa3JqTElsaFZpS0hPVzZDaUl1U1lvM2NoRHFPM3gyUjNlQUhkTExBamZNeTlleWNDWXl1R1ZPR3hqNG96VkFlLTZmcGtyNUU5TS1Nb2FzY0RaSndyV0RlaExKbEZ0OHJ5a21Caw?oc=5",
-   "data": "2026-12-04T17:12:11.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1lz6fmt",
-   "titulo": "Rockstar inicia venda do mapa físico de GTA 6, mas detalhe revolta os fãs",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMnBmQjBmdXc3ZDd4SF9FRlBWYlRHbm1Vbk9JQmIwRF9YczR4MThETzMtQl82enZfcncwdlVKMVQ1ajBPcWQwVWxOZmpwRmUzeHBFSTVnMjRsM3dxYnBTbTg3aDhZVFA0bjZmeFFKNWN3cUQxTWhwb205YVQtQ2xtX19WOF8ySTNLbFNBYlRhSWJ6czAycWFobXhPdHJOaXc3RlE?oc=5",
-   "data": "2026-12-04T17:06:15.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
    "score": 6,
    "marco": false,
    "avisado": false
