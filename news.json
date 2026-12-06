@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T10:30:26.816Z",
+ "atualizado": "2026-12-06T11:00:31.381Z",
  "agendaCal": "2026-12-06T07:00:34.335Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -45,6 +45,18 @@
  ],
  "itens": [
   {
+   "id": "e7a23f",
+   "titulo": "MPRO demite promotora de Justiça por recebimento de vantagem patrimonial indevida em Rondônia",
+   "fonte": "Ariquemes Online",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdWl5cFZxejFXSjdnR0FJWGVkQkZpaUxkS2dRLTBUaVV5MjhCY0FCcTVla1A2SlYybTUzdXpfT2ZBbXdJeUgxdFhWNXRfQ2NJdGFuNzJJbWRPcEdPT0wtd2VNTkpzbW1YMXViOHlMb0tmSHA2WkpWejNjQmRVc1ljelE2Y244LWx4NFBjdUtlWm1pSGVSNVp1YzhnRUluSDhWbHRDVU1QeTZ6STlDYXhleUZRb1dreEltMk9sU2sySmxKaG9DT3JRZGgtaHhSR3VfYkFGRGNB?oc=5",
+   "data": "2026-12-06T10:42:49.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "wslesy",
    "titulo": "Bloomberg: OpenAI orienta equipe a priorizar receita pré-IPO",
    "fonte": "Let's Money",
@@ -56,6 +68,18 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796553026816
+  },
+  {
+   "id": "1d1h2tp",
+   "titulo": "Itaú prevê dólar a R$ 5,60 e Selic a 13,75% no fim de 2027",
+   "fonte": "Let's Money",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcDd3ZGhDLXlOM1Y3RTBiYlQ3amgzQjVJYUFCSzcxQUwxbDREVnFLTlpLNEt5NmdXMjZ4YzI0a0U1YUFvZ2M2UFIybktzcWJWNEVhdXlfQ3o3VDlwTzlTbmJSVEg2bUllSWc0ekhRLXRDeEVCSlhJdGlTNE90eGVZampVUHpqZ1A1S2l3?oc=5",
+   "data": "2026-12-06T10:22:15.000Z",
+   "cat": "Mercado",
+   "empresa": "Itaú",
+   "score": 6,
+   "marco": false,
+   "avisado": false
   },
   {
    "id": "h3mh0j",
@@ -1826,30 +1850,6 @@
    "empresa": "Take-Two",
    "score": 6,
    "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ero8j1",
-   "titulo": "Após realizar maior IPO da história, Anthropic será incluída no Nasdaq 100",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY2JScHhGVVR6VzVPMklHWFRhWFVlekFCWXlHak5sTmdYSjN2Nk9rSEhHX1U3WS1wNXlkY0lHVG1UcEtQS0tFWW9HdGJzTzMzUjY4amU2bUhoa3Q0dzh0QVI2QWw0bjZYYjBQcWlMZ040TVB2bk1hWkFnNXIzZzdNNFBqWDlWaW5MSDlWeUFkYWg2dmVLeDR1TF9CRDl2cGYzUk9NMi1xOUNscjNYX1NJTUgxeGZXZnE1WlpacDlmTDM4VF8zS09tYnhWdWfSAdIBQVVfeXFMTlhhMHN5cVpVcU0zdXNPVkQtay10VTRMcUJMTU5qWDJyNjJhS3Q5eU1vTzNFdGoyazlheWtpSjQwTzlySkNSMG5aNzFzRzhlcmFWY2loUmhXMm5QVEJBZUFVU1FOcENmWmV6T3JUaWwwNEVacG5RUlYzaVMxbW94UEFwcU9iOHJ4WDNlNGN6Z3VaMU1CbUNVMldWOTYweDR6TGF0MHVOLVNvMlVGRF9wS2hMZnl6YTFaU2xfTjhScDhaZEhRMlJJT1VkUEdvWnNmYmVR?oc=5",
-   "data": "2026-12-04T13:41:42.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 10,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1lsbrwz",
-   "titulo": "Quando a tarefa adiada cansa mais do que o próprio trabalho, vale o conselho de William James, filósofo e psicólogo americano: “Nada tão cansativo quanto o eterno arrastar de uma tarefa inacabada”",
-   "fonte": "Brasil 247",
-   "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOU21NeUV5SmlaVnQzQjkyNlNvTW91QnNVRl9NNWtoSDhxaFA0RTNPd2pobE1EWUFueFNFZ3lhVFlSUTF5STJlTE1WQ0NrRlRNV3FvXzJTZnRHUnV2S0pXcUVqSG13dlVOXzFaWU5GT05QT2RXUlBqMUpEb1c5X08xU3JUUzZ0aGItS1kyenFoQ1lvSTR3b05QMTN2ZDRpVU43S1ZtSksyQ0R6c19rT3IxYk1uS2JnazM5Y19MdzRvXzJfdGp3YzJMdmJBeHZPNDBUZy1KQjljTU1SZnFTWFJRRTAyb05YOHdlQVVlVjZuQjBWamFKNE05akZyVHBBZUcxTWd1UEh3eEk4NU8xNEY1TUt1UDZHYVhjaHhxbW1sWTVQck9EQ1QwaE12N0pVVWpLZ2l2MTlHM0t6OEdaZlNneFF5ZEJZYmp3Q204aGlvck5QUkR6N1pYUUF4TUU?oc=5",
-   "data": "2026-12-04T13:35:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Vale",
-   "score": 6,
-   "marco": true,
    "avisado": false
   }
  ]
