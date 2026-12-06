@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T10:00:27.739Z",
+ "atualizado": "2026-12-06T10:30:26.816Z",
  "agendaCal": "2026-12-06T07:00:34.335Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -44,6 +44,19 @@
   }
  ],
  "itens": [
+  {
+   "id": "wslesy",
+   "titulo": "Bloomberg: OpenAI orienta equipe a priorizar receita pré-IPO",
+   "fonte": "Let's Money",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwczFUc2lKNzdfekdReV9nb3dJMXB4ZTY1bHhDZW95RFZQUFQ1UldSYkdXZ1dmaFNnemQ0c24tbzZBQ0hRb2FuTWVEak1Cd21YQThIeVFYZmF4N21MblBSMDhMQk81MjRkNXZRTFdJV0tpVTBJbWNPUQ?oc=5",
+   "data": "2026-12-06T10:23:31.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 9,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1796553026816
+  },
   {
    "id": "h3mh0j",
    "titulo": "A Semana à Frente: Decisão do Fed seguida pelo CPI de novembro, balanço da Broadcom, recompra da Micron e lockup da SpaceX em foco",
@@ -1837,18 +1850,6 @@
    "empresa": "Vale",
    "score": 6,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "13t1qu6",
-   "titulo": "Vai ter GTA 6 para PC? Grupo de pirataria desafia Rockstar com versão não oficial",
-   "fonte": "VEJA",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNGtyWHZDWlVnQmo5dEtKRVFFUXZsOU1XQlF0dEpweGUyYWJwczFhVkQ0THBDc20tRTdmLVBiX0ZLWXd2Ukd2aEwxWFVsbEp0bjlaU0pFLTJfZnFxcDBSNDMxV2hQQWU2SXVkTlJVY2NCVUZjQlJzLWY0bElUT21mOW5vZHJyWXpnQjVNTHg3b05Nb1daTUc0MWNSbHpTMlV3Smd5YUF2cEZwNXRhYk1sdTNJT3k5djRQaVE?oc=5",
-   "data": "2026-12-04T13:26:31.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
    "avisado": false
   }
  ]
