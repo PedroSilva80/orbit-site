@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T20:30:28.421Z",
+ "atualizado": "2026-12-07T21:00:31.647Z",
  "agendaCal": "2026-12-07T20:30:28.421Z",
  "eventosAvisados": {
   "dig|2026-11-18": 1794996028930,
@@ -66,6 +66,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1h7skyj",
+   "titulo": "GTA VI lidera downloads da PS Store em novembro de 2026",
+   "fonte": "Última Ficha",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRl9CaXRvNWdvZmtvVldUbHpGRXpVc0t5S0JYbVllcWFPS2RUeXRqY2NlLW9jOTRkUDVud09LQlJfVWpyYy0xdU95bG9OYXE2S2FSVm0wRjFNQ0NwekhKc251U0RNRUQtaEZjaXZrLU5qWDlKOGRTZHZDLU1TMzVlZVA4Q3JCZGRkeVE?oc=5",
+   "data": "2026-12-07T20:54:55.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1c6ewj0",
    "titulo": "Versão final iminente! Apple lança versões RC do iOS 27.3, iPadOS, macOS, watchOS, visionOS e tvOS",
@@ -1859,18 +1871,6 @@
    "marco": true,
    "avisado": true,
    "avisadoEm": 1796603424975
-  },
-  {
-   "id": "1382niu",
-   "titulo": "Banco do Brasil atinge recorde em ranking socioambiental global",
-   "fonte": "Agora Litoral",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWmhLYnA1VmlpRV9haUo0dHpHamMxVFhYeGxtM2l6R3Z5RE9aeXg3bUh0R2d3YWF4bWVWbXhWdjJORTlZWm51UExUU0cxeVpJbVIyRXN5OGZSem9fZGNaZW40UzlwOGc5RnNrTEVvSzVNUDZBV3llVzlfSkI3Vzdhd09Ja2NVYm5jVjNwN3hxUW9Ka05DNmJMQWZMaU9hYm8?oc=5",
-   "data": "2026-12-06T22:49:22.000Z",
-   "cat": "Movimento",
-   "empresa": "Banco do Brasil",
-   "score": 5,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
