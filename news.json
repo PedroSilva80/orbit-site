@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T04:30:26.585Z",
+ "atualizado": "2026-12-07T05:00:31.154Z",
  "agendaCal": "2026-12-07T02:00:30.571Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -59,6 +59,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "d1y59f",
+   "titulo": "GTA VI é um jogo de afeto",
+   "fonte": "Update or Die!",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YOTJrUWF6RDFaUHpLaUF6S2l2UDZoVXVLcUJjOG9lNjNkRkJKS0dlOEJ3MUpoQzlYQVhmSWVYOC1jd21ucV9XRFBGMnpoSWlGNUxRVTN5MXQzSmUzbk5ybUNpSHg2SWdyTzVkOXFB?oc=5",
+   "data": "2026-12-07T04:50:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "k41tqd",
+   "titulo": "FBI investiga empresária ligada a chefe da Nvidia por lei de agentes",
+   "fonte": "UOL Notícias",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNY2xDMVdORGpLMWtJNGNTekRHVjVIRGlMdmNYWUJqNlM4bjBZaXVaOUVyc1FrMDNhcFgzOVRYQW1CUjl5Tmt6M1ZsUVJUb0hjWERlWUtyVzUzZlNVOEZReEZnYW9WUVZIcXMtUVY1LUVsTkpIUWd3V0hEcllnUHQyZENFX2NvS1hGdGhRUGEwQmdSWWZOWC01TkcxcHdTUWRQc3hibE9ocUpTSTRuTTRvVlNidzdZamhUc19Seml5MnhfUThIeE9vS3c5TnMyM2xRNW15SFpoSUtaaDA?oc=5",
+   "data": "2026-12-07T04:46:52.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1vsuci2",
    "titulo": "Netflix lança área exclusiva para animes; saiba como acessar",
@@ -1841,30 +1865,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "9q45k9",
-   "titulo": "Rockstar Games dá pistas de GTA 6 para PC após derrubar versões de fãs",
-   "fonte": "TechTudo",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVlBDSm9iSUZ2T25lcmdoWXNDS1diVXpRWnhING5QUUtwWnZvZElDTENsYUJuR3pxN1d1dHdYQ3pFeS1iOHpsbWF6Z2MzQXJoZWtleHlzVDljN0cxcGlZVGZ4THZtTjhvZkh4cHZuVjZFb2NRYjhkbHhnQ3g5Sk5iSFdRcHBBTWlMbFRHOERaYUdiMG80dEh0TVZDeERUVm1vZEl2SjZ3b01haHd3dkFROGVDT3Z3Q3gzcnItNnpHZTJkVW5WU0swQtIB1wFBVV95cUxQX3BoV0lLV2RFTUlNM2dCS2R1YThad2FFM2JGSjVIak56VjVNYllLZ2hZbmotdEV6T0JmaWVJc1hmUTdfZ3FKcm9LWDZEazBaX2FJWTN1UldEUkNjVDFXNlRUSTdhX3hrUVNLczNrT25SUFQ2dk5TWENQS3g2TE9uUU05N1V4cnpEY2RoRnVra1QtekdELWllWExibC1ELUpLNHR2WkpRTDQySXBpdVhFekRSQXRxU0JHV0xUeXd4Vkc0SEhTTHYwWk9sQ2tBVUl0cVdvY1Vadw?oc=5",
-   "data": "2026-12-04T19:11:39.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1am1icg",
-   "titulo": "Wall Street despenca enquanto a Nvidia alimenta novos temores em relação à IA",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vZmI3QjdvYXNnTF9FcTlhV2wxYUJHc1NsZ3FORDFvakN3ZjQ5SVAwOG9oT1RGWkhiNVBFcFczRHp0Nzlxa2ZPVE1mbTNFT29sc3p4UHRzOElfQmtNUm9XZ2w0TzRMQU9tYXZkOGNPTHpwckVob3Y0?oc=5",
-   "data": "2026-12-04T19:07:22.000Z",
-   "cat": "Movimento",
-   "empresa": "Nvidia",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
