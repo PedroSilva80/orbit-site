@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T23:00:39.578Z",
+ "atualizado": "2026-12-07T23:30:27.510Z",
  "agendaCal": "2026-12-07T20:30:28.421Z",
  "eventosAvisados": {
   "dig|2026-11-18": 1794996028930,
@@ -66,6 +66,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "spwr5i",
+   "titulo": "GTA 6 não teve orçamento ilimitado, diz diretor da Rockstar",
+   "fonte": "GameHall",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KcTNkOXRqRm9ldTl1MGkzOUxlejBkTWs1VlpVclRlN0xaT0RFQ0ZkNUdCQnN1WlY2YWlDZHMzbVFTUEJYYUdPV0FtQkdrUkpzd09wdFdOal82Z1VqOGh6OW83UHVpRWFvNVVVWNIBdEFVX3lxTE1Ba0xxcElsM1lfb0FvY0ZKd09WY0xLSG9JbmhkbG5DR0Z1WThQRmlwWnNhSzNUbGlhOHNkQURXYWNLVnlBZlUyWURtSWlzWktYRTgwYVRubzE4NjZkWF94ZEUxSkJWcG9xQm8tZWVWRzdCMjRG?oc=5",
+   "data": "2026-12-07T21:52:39.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "5lseed",
    "titulo": "Ibovespa perde 9,5 mil pontos em cinco pregões e Magalu (MGLU3) despenca 12,8%",
@@ -763,6 +775,18 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1w8iy93",
+   "titulo": "Jornalista alia cobertura econômica à investigação das desigualdades sociais",
+   "fonte": "Fundação Itaú",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVFRxdVVXcW1fakl6VGJ5U252bTdjd1dpemFucmotdWV0dTNXWm1xUkZQZ29RQ3VUYWFSOGxoOVVTejM4eXI3Q2N3OXZKUkJ0WlJGa296bDZHYWdoRnl1b2dobjBBT01WYlJUdHc2VFRydElFNFNKeFlHZG9PdGpBTmhva0twOW1IbHhVellGbFhNQmNpX3dlbGQyZ0JGYzBvZFU1R2x3Yzk1RTRlLVRkMXk0QmR3VEgxMF83RllHRGEwME0?oc=5",
+   "data": "2026-12-07T15:23:10.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1847,30 +1871,6 @@
    "marco": true,
    "avisado": true,
    "avisadoEm": 1796637635501
-  },
-  {
-   "id": "98w7kk",
-   "titulo": "Bolsas de Taiwan despencam com revisão da Nvidia e perspectivas de IA enfraquecem",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTHlyYTNMUFpyVkItbXBEWm5zdml3dmFjY19nZXZfQkVtMFVqVV9TZkU5SkwwLVlDSlhmRHFMcnNSR2JheU5QYUNEUW0xa0x4bUxfdHNsSWZMdmZWZ0lwT0ZBdm9ORTJ5Q3poWm5zMF8yRlF4bXFDU0dmbkZqa0VsLXNFa0x4Z3M5cG54NURBR1Q3cUtDUXFYN1dZYkpiWGFST2dwZHQ0NlltUUxQZEFYSVNaVlRDS0Q2TGlmWDhYRWQwQUpRV3BqSFlUV1ZLTDh6dVBR?oc=5",
-   "data": "2026-12-07T05:53:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Nvidia",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "d1y59f",
-   "titulo": "GTA VI é um jogo de afeto",
-   "fonte": "Update or Die!",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YOTJrUWF6RDFaUHpLaUF6S2l2UDZoVXVLcUJjOG9lNjNkRkJKS0dlOEJ3MUpoQzlYQVhmSWVYOC1jd21ucV9XRFBGMnpoSWlGNUxRVTN5MXQzSmUzbk5ybUNpSHg2SWdyTzVkOXFB?oc=5",
-   "data": "2026-12-07T04:50:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
