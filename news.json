@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T01:00:32.163Z",
+ "atualizado": "2026-12-07T01:30:26.191Z",
  "agendaCal": "2026-12-06T19:30:27.408Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -59,6 +59,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1r404od",
+   "titulo": "Justiça dos EUA investiga ex-amante de CEO da Nvidia por suspeita de espionagem para China",
+   "fonte": "O GLOBO",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNDN0RVNSN2xUN1JwdWF4ZzdxeEJ5LVhSdV9lOVBWNlRhRHhJTDRxSVktN2IzOU85aUQ2TU5qMDFFTEI5Nk1sM01yT1RiMEoxSlNQYzE4VjF0SXRaUV9jWWtJNlJEUmlMUFVwQ0hmQjZuczQyMlBGVFo0V3pjb1lSNHNKM3N5NWdrMmVZSkx1RURLanU1R0w0bXdtR3JVRVZNVW9kQ2U2LXJTeVJZUktfdmJDcmhSbzlITlVibktvSmNvVWQ1MXY5YUxNN1VMQm5tNFdVcEpQNTlENU4zbHJUczI5Z3g5T0VpcmRiWEdvLW5jUdIBgAJBVV95cUxNcGZ5dnB3MVhUNlpqcWtocmlnU0p2NksydVo0MjY5bjFMZmxFZlVseEdoam93YlZQZVlRUzNEdXZjQmh5UHdHMk9rVnR0Wnh5akRMOV9Vclh3VFVTNWZJUVBpMTlfVEthRDJHNU1yVEVXeDRDUlV3bHpOYWV3Q0ZIWm9EWGJYUFhPZWVTVEpsZFlnSGxxTU1tcUFlam9KTGpvN0FlOWRmZ2t6UzRUdl9Yb1laRWpvRnFNaEdSc29uVERKSnR3cS0xVVVxbXZrdWJBWV80VEx5c2JDNWFvZ0hfOVU0bFpyUlA2R3NiNUhwRUt3aW5yM3c5d0pDSy1seWlr?oc=5",
+   "data": "2026-12-07T01:17:23.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1hx3k92",
+   "titulo": "Lançamento óculos inteligentes Google Samsung nos EUA",
+   "fonte": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRS1vMGh0eUI1UWl0dF9ORHVpbmlNUzZyV0RhOTR1SUE5NlVqVkthYVlyOWxVWDVfd3UtTmVfMnU0MjFoZzBXT2YxcHUtMWFHWGRJNHBWdmJjOGk3OFFxMFBlbEt5djJlSkF4YVZIU3VTemNmQmNIZUhFVEhjb2p0ZFdnYUZ5OVlKcHlBdFR3eHpHNTNiRl9qa1FVVi01T2MyRUxLTW92OXd2QVc2djAzbm1FdGF0cXFkbk9uaGVn?oc=5",
+   "data": "2026-12-07T01:10:37.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1xhooa3",
    "titulo": "GTA VI: 12 relógios inspirados na Rolex e onde encontrá-los",
@@ -1842,30 +1866,6 @@
    "cat": "Lançamento",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "19vv9w7",
-   "titulo": "Google lança IA que cria jogos 2D e 3D sem precisar programar",
-   "fonte": "Fast Company Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQVVBNEFPNDFKVXBKMTJZaWoteVpJZVNqTC1wQXlyLXdKdld2RVEwQ2dPcU9HR05hZU5Uby01XzBYclIyWERxMTBMaWJ5X1YycVQyNU5XeTd6MjJYR1RuVXJyenQ3NS1YOUh6QUIwTEx5OTBnLVUxa3ZEbjFtcXl0YnQtQjE3OXdkODNB?oc=5",
-   "data": "2026-12-04T18:57:22.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1b6u9cc",
-   "titulo": "Indicações de GTA VI: avanço no Players’ Voice",
-   "fonte": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcEtzX1YwemlPSDVzNmVLdE1LOTROdWFPdF9NTDRZZ1NIeTN5QzBZWlN1NE54QTNzSUUxMXNjcDJrWkhrU0JiU2ZuUkhseDE3ZGE1d2lCM0F3MEx2TTU5bGZzQVdBUUlUaWRGWEpoOGlfVWs4aU5BaXh0STZRRFQ3MHI0OGk?oc=5",
-   "data": "2026-12-04T18:53:15.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
