@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T23:30:28.054Z",
+ "atualizado": "2026-12-07T00:00:31.140Z",
  "agendaCal": "2026-12-06T19:30:27.408Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|amanha": 1794875185555,
@@ -53,6 +53,30 @@
  ],
  "itens": [
   {
+   "id": "9c71bj",
+   "titulo": "GTA VI: 7 veículos raros escondidos em Starfish Island e onde encontrá-los",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc3dJU0lsNWtkcHJsc3FjaFFJazFVakljaHVTb00xYTZ4Y2ZfQUNVZHJXNkNPaTZsVV9HREpHcFhLTUdCZjRvV3Y2Q003UUNWU3hwRnRsak5lMTdsZ1BfdDl0ZFFwZVg4Tmw1SkFZZGltd1gxQlZ6SzAxSV81QmdGcQ?oc=5",
+   "data": "2026-12-06T23:48:55.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1382niu",
+   "titulo": "Banco do Brasil atinge recorde em ranking socioambiental global",
+   "fonte": "Agora Litoral",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWmhLYnA1VmlpRV9haUo0dHpHamMxVFhYeGxtM2l6R3Z5RE9aeXg3bUh0R2d3YWF4bWVWbXhWdjJORTlZWm51UExUU0cxeVpJbVIyRXN5OGZSem9fZGNaZW40UzlwOGc5RnNrTEVvSzVNUDZBV3llVzlfSkI3Vzdhd09Ja2NVYm5jVjNwN3hxUW9Ka05DNmJMQWZMaU9hYm8?oc=5",
+   "data": "2026-12-06T22:49:22.000Z",
+   "cat": "Movimento",
+   "empresa": "Banco do Brasil",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1ckj26u",
    "titulo": "Não há evidências de crimes de Huang e Nvidia, mas investigação continua, diz procurador-geral dos EUA",
    "fonte": "Times Brasil | CNBC",
@@ -62,7 +86,8 @@
    "empresa": "Nvidia",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796601631140
   },
   {
    "id": "1g3ukg3",
@@ -1833,30 +1858,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "cxvdmo",
-   "titulo": "Skydance pode demitir 50% de suas equipes após fusão com a Warner, diz jornal",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX1lKWFZuNGlVQTZ0M21wdnlPMEM2M1V6QmJQUUgxTFFYZHVVOHpVcURSek02YjhCV0tlZG95RzktNzNONGx6NW01aTFzLUpVQ3lfNW1GWVlkNWh0NnhjVDJ1SUFiQTlTVDFMelphdUhzSVBkeVd4NVBsZ09LbDBmWGFocU9QSVQtUVNMNW1TSFNzQWo1c0U1c3R2SzlucklSVjc0N1NxYmRRVVdSM1VNR0lkYVVOcFgzMHFtRndXWjY4bHPSAcgBQVVfeXFMTURhMEtFdlQyWlZSa2l6UFg4QXdtdDdPbG9iVVpDTHhZeW5PUHpUbENWTjZCaUtnZzNGei1PZmpQQUo5b0Z5U0Yxak9IUkU5ZXo3aGVvSE1xdW1USnppR2toYzBGZ0NqemI1Tmk5UFV4elNTVWMzczF0R2hiZ2FQLU1Yb19CSXoxSWxqUjdPQkJpcnotZ3M4b2hROThXcm9PajdJTDBLU25JMG9ZQ1prNnBGX1dXaDBQRC1vLTlHck1zbWpLSDlLNXE?oc=5",
-   "data": "2026-12-04T17:31:59.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "11snfe5",
-   "titulo": "Skydance prepara demissões em massa para pagar compra da Warner",
-   "fonte": "A TARDE",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNekpWeThxVDBFb1JkTE5oVlBlX2lzUm5yYXg1b3E0eDNTb3JDemZXUEZ0enhEYkgwR2pZVndieHRYalkzWDNpbEQ3NG5qMDdRbUdkandSRFJiakVwakgtaHhwRmZyWUtCMFlfZ0NMV3dMb2NIUHdmT0dneGpJVllhel9xM0lEVUhrNGhZR0cxakoxV3AwZnVpd1pIaDRKOHN2VlV1YTJlUdIBrwFBVV95cUxNYlhVWWdONE9Yc0F1MlF1c1ZkZjZ5Z1RJdFpmLVZpcG9yZFNHYTF0U3BnU2thaF92OVNESllRcnJ2S2hrXzQ2bWR4UTBfY29EelMzRVB3a0t1aVN6Tnd1RE81Mms5UVotcFcyNzhKSUJ4YXRpYko4TTFxQTNYSUwyWHBRNXE5dkNlTWQzcHFnVk5rMnBMRkw2cGk0cUhpYlNveUtPUGdudV9mcXZRWk5N?oc=5",
-   "data": "2026-12-04T17:23:41.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
