@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-07T13:30:28.712Z",
- "agendaCal": "2026-12-07T08:00:32.217Z",
+ "atualizado": "2026-12-07T14:00:36.558Z",
+ "agendaCal": "2026-12-07T14:00:36.558Z",
  "eventosAvisados": {
   "dig|2026-11-17": 1794946650326,
   "dig|2026-11-18": 1794996028930,
@@ -60,6 +60,42 @@
  ],
  "itens": [
   {
+   "id": "rcwvph",
+   "titulo": "B3 destaca pacote fiscal de R$ 80 bilhões, Selic em 13,75% e juros nos EUA",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeFcyOFdKN3p4UDJRWkpDYmJ3NXRYTUZyZk9VTENSMXVwVXRCMS13aXRXRHN6R1I2N1c4WE5SZ0VlRXFqUGNMbHJsREFudzJjSWdWQnllbklfVlZZaWxyMGVraFpWZGZ2UnFwbzJjM1A1dG16dnNyN3p6Y3B3b005TU5zQnVBb2d2aG40U0N0b0p0SWNDXzI4QzRzalNSMjNORDVSS3lhVmoxcXZER1VOclRHakRTUQ?oc=5",
+   "data": "2026-12-07T13:55:28.000Z",
+   "cat": "Mercado",
+   "empresa": "B3",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1oa1iud",
+   "titulo": "Fusão entre SpaceX e Tesla é cancelada; notícia é péssima para a fabricante de veículos elétricos",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeTA5QUp5bENaMldIZG9vQk5BeWpJemU1bVNHUGpnSlB2TGdnQTYwbzdCb3JfbWpobzBtMDdRU2IyTnJHcWFKMFVncWNxU3IwazVYZklWN0xXRGtHV1d5eUp2amZJYUhyZG9mdEtwNVpuN0JrcHo0Rmd2WUJxMDU4Mll3YURiT2dlSE1Vb3Q3OWExRkFwZDZscUZESlVsREl1eHlOZU4xT2drSHVkNFhrMXNGbzIxVDVLdTI0b0pCRXZGTUVlTldraU11M01YQ00zUFowQXdLM1FGdERoOHc?oc=5",
+   "data": "2026-12-07T13:35:10.000Z",
+   "cat": "Corporativo",
+   "empresa": "SpaceX",
+   "score": 8,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "sun54a",
+   "titulo": "Elon Musk perde aposta de milhares de milhões: Tesla e SpaceX desistem de avançar com fusão",
+   "fonte": "Plataforma Media",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYURWZEtqeTJBanJqUEZCQjUzcWNvbFVTeGFhaVBTdUhzQmVVWVVXNWxpaUFodWc5d2xaeTlMVWk3Vjl3TWZGSU5PR1kxYmJteWl4MlJ0NTllM21Gb1J6Y2Rvc3E4b0ZLeDdHUWRrcjZkTjZRcFdwa3Q1TGE3VjA4OHV6dVFRc2RQdVZZU1E1VkdfZGkzR0VZU0lnTk9xUTFpUlBEYkRtd18za0lfY2hYSEFTelRLRTRLUXFNbDNfUG9GTk95Y1o1bWdFd28zWXM?oc=5",
+   "data": "2026-12-07T13:35:01.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "ji6mc1",
    "titulo": "Ibovespa hoje: Segunda fase do pacote fiscal, pregão de 23 horas nos EUA e reunião do Fed no radar do mercado; veja destaques desta segunda (7)",
    "fonte": "Empiricus",
@@ -84,6 +120,18 @@
    "avisado": false
   },
   {
+   "id": "1g3hpeg",
+   "titulo": "Cade aprova aquisição da startup de IA Neospace pelo Itaú Unibanco",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUnlKc19VemtPbmpqRnVtYno1aUxKdTVPaFFLTE96RTVjUkdhNWw0NUk5OFh1NThSMXNKZnNQbHQtVHJ0VE8zTFk1eVFpYm5qclFRbHdVUzlMUnJoY2NNaUs0NzBUU2pQM2pDRi1qVmpQcHhEMGNGZHNQTnNvMnJNb0c3M0RhZW5hNWluM3pzQkhTZWQ4bGhJdmhTZFpFcy1GamNsalNIb29EMlhDYjlLWWM5a05zSENxeTQtVVpKU0I3d2sxQUs4aUdsSVpjYTJZ?oc=5",
+   "data": "2026-12-07T13:21:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Itaú",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1d9y530",
    "titulo": "Nvidia cai quase 6% após investigação sobre ex-parceira de CEO",
    "fonte": "UOL Economia",
@@ -105,6 +153,18 @@
    "empresa": "Tesla",
    "score": 7,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1qytv6l",
+   "titulo": "Vale anuncia renúncia de membro do Conselho de Administração",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZzNNNk9Gd2JKMVBIREM5elNpNVlvcmU5bGx4Zk5HZG80UDNWTzliWFJPUDRHcGtZWTA0MVF2ZUNKMG13aFZ3YWFuQ2xLVVpkUXNZN09FcWhOQnpsWWpLMmE2LUpjM01BS2RwWUVfcXY0cVlGVE5tRk1Oclg2dUtEb0JfRkVkTktuakVrOGpEdHBJS1E2SHV2TzMzcEJVcHVONWZ6aHpxOG5UOEV5?oc=5",
+   "data": "2026-12-07T13:07:00.000Z",
+   "cat": "Liderança",
+   "empresa": "Vale",
+   "score": 8,
+   "marco": true,
    "avisado": false
   },
   {
@@ -140,6 +200,18 @@
    "cat": "Corporativo",
    "empresa": "SpaceX",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1f9sg6p",
+   "titulo": "Futuros da Nasdaq e do S&P 500 caem devido a preocupações com IA antes da reunião do Fed; Tesla registra queda",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QOTN4VFk3OHVXZlhsczFlcXktNXB1d2dwSElkSmltWWRCSkdmUURidkxoemhvRkdwNXhIWWpNN0ZDeWxmSnlSRXI5M25XWXRHVjdVaF9vdXNTcVlUZHRvekMtMXZCU1R2NFdXQWlNNFliU01oeF8w?oc=5",
+   "data": "2026-12-07T12:49:44.000Z",
+   "cat": "Mercado",
+   "empresa": "Tesla",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -319,6 +391,18 @@
    "data": "2026-12-07T12:00:00.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "4dzvdt",
+   "titulo": "Cartão de Liberty City em GTA VI inspira teoria sobre GTA VII",
+   "fonte": "MeuPlayStation",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaFVPUXJpMExUa3hKclVvVTBGRndqbnR0MVlmOFpKUmNtRk9hVUs3eTBvcTJKTFhxRDdLSEI1Q2U1MXpsR0gxNk9aZ01hYUJUV1ViZFhuclJQMmtLMTVzaWZmU195eUhlMk5BcndrRlhPVzRpQmNBS3ltN1FTcFkyN1gyOThzbkZNdzhrbFZKU1RMY3h0OThv?oc=5",
+   "data": "2026-12-07T11:56:48.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1779,90 +1863,6 @@
    "data": "2026-12-05T17:31:25.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "816cay",
-   "titulo": "Nvidia adia relatório financeiro em meio a investigação interna sobre CEO",
-   "fonte": "Vero Notícias",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbm5aY0ZYa0hZM29mbGt6UjNsUndSUEJjbkZtRm81MUpOVGUxWFd4VlplaEg5Y0oxOU5BVkpHUndYak9TV0gwRE53Z2RXREFrTXNIUmxpZmNCTXprNGtjNkpnb2p5N0dINUp5b1NZblh0TXlQdDVWZzJCclk2Qk14eFI0QkRpUlhSTTFlVzdtNWliYVczemc3NlNGSjJrMnUxNXdUeXpYN29KeE83?oc=5",
-   "data": "2026-12-05T17:30:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "cjh6x4",
-   "titulo": "GTA VI estreia nos consoles sem data para PC",
-   "fonte": "Revista Empreende",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuc3FiVHZjbndoRVB4TmV0NVBJeGhwVk1jRkVBb3V4c2k3bXBMeUpmOHhfaV9NbHozYlBOQTMzdmJ6cG9wNTc5S0trdkM0b2FweUV2SXFXNXZLaGdvT25HYUNTcVNTdXpOTS15bnBjMWc1WGJ6YV9jMVNqUkE?oc=5",
-   "data": "2026-12-05T17:24:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "k95jnz",
-   "titulo": "GTA VI: A Explosão Musical Além dos Pixels em Vice City – Deezer Registra Aumentos Absurdos",
-   "fonte": "Gamerscore Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRW1YLXRsVENYN0ptZ3M0ZHZSZWxpeTdHdTFoeWxuaTZrVF9EQ3hCRXFIMEVwWG9VZmtjY1h4SmhKN0dyN2RKMHB6Z1hrV3ZyLWdHODE3N29JWDFrUGpaZkoxMzBFRldjendCU28xdVY1dDNZbDZYSG9HWjQwcU5qSzJ5T3VlV2V5b2NKbXZjNElGZ3BDbE5ZcUdnbUhIOXhISUk5U0JtOWRHVGpITm9BUmVFSjZGbVljSko0?oc=5",
-   "data": "2026-12-05T17:01:16.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1rajgj3",
-   "titulo": "GTA 6 quebrou todos os recordes: US$ 3,79 bilhões e 32,5 milhões de cópias antes de lançar",
-   "fonte": "Portal ClicR",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JTjR2d3U3dUpXR01fdWxwamFGQ3VmN2hzYW0xVlB6Q3lkZXZINHVVYndDdXJUV09kUDZSeDhUZFU3ZXhFTTdMcG5oU0k5bnVoQWlhd3lNdFo4Zw?oc=5",
-   "data": "2026-12-05T16:50:02.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1aagh7u",
-   "titulo": "Jason e Lucia têm um filho em GTA 6? O segredo que a Rockstar escondeu por anos",
-   "fonte": "Portal ClicR",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQbFlMUXhkSWRpa3kyWnZKTVpiM0Q4X0stOXZyTnJiMkk1dU1lUTJWM29jbkFXc1FSTU5zamVNdVVRNXN0cFVlRlJucWhkSVh4WldxaU1UVE53TElQS3MtSDlEU3JSQ05ocTNaYg?oc=5",
-   "data": "2026-12-05T16:49:57.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1phgbq8",
-   "titulo": "Nvidia atrasa divulgação de relatório financeiro enquanto investiga CEO",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaDJrdmN1RWFkc1pfUXdLZ3FlblJ4bEV1blBnTzhBSWhEazFqVlBjSWZNcjJ6czZjX2Y0NDdWLUhnWUF4RjVJTGtDWXN2NlNCOFYyZTN2bVMyRmNyWkhCTmxEblFRbUJVVF9ycG9aeVBpLUFjNy1YZ2pqSjdZbFlBWDFVOURzamU3N1VPT1RRSzdnbkRKckVsejluZ1J4SVFLM29GakZHaHU3V3NMendzMkU0ZzRGb2xveVlFak90MmlRczA?oc=5",
-   "data": "2026-12-05T16:19:19.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "mlsfuj",
-   "titulo": "GTA 6 para PC: Take-Two confirma versão em documento contra ports piratas",
-   "fonte": "RendaGeek",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9YaWxWUENSSGl5UUtYNW5QZVdQUE8tMEdBNmJVdHZVYW1LVUt0TDBpRmRsTHZ4bDZmQmNCbnAzZU4xY1JQVEs1Qy1RbnBUNFBfM2k4LWpVV1hyLTZMUjlSYlgwckJsVGdjdVRDYUlwZzZ5cGQybHJobWloYw?oc=5",
-   "data": "2026-12-05T15:44:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
    "score": 6,
    "marco": false,
    "avisado": false
