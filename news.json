@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T08:00:32.217Z",
+ "atualizado": "2026-12-07T08:30:27.687Z",
  "agendaCal": "2026-12-07T08:00:32.217Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -59,6 +59,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "nutxnu",
+   "titulo": "Semana tem Copom, Fed e IPCA; mercado espera Selic mantida em 13,75% na quarta-feira",
+   "fonte": "diariodenoticias.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYTFOZFAyQTZGNUtLTjNLZU5GbFBMcE56aVppaFJCYkEtR2FoMElZMFNnZ0thRnRiZGF5MmlmUUp3SXducnZXazFudTNUZFAtX0s2Yllual9LQUVDM19Xa2I0VmZZQ05KeTFpWjU2TzRwYXB6UHByOHpGaF90bUJNZ25fbnpBT19yckpnTHdzVUJ0T3JxUVQ2Q2pBYUxBUHBCTzQw?oc=5",
+   "data": "2026-12-07T08:17:07.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "x30xtz",
+   "titulo": "A remoção de ports vazados de 'GTA VI' no GitHub pela Take-Two confirma que uma versão para PC está a caminho",
+   "fonte": "Hypebeast",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSVp0VUtmQUxSVHV3UmRLclJLb0tlMlJxb3BQQ3FlUFN3UXJpNFBobFUtX2RJczktMGFPSjVLZmgyS3BWeU5qMy1hWjAzQ3BBdjdMMzdfMlBFeUgxdVBiSnhiM3huU2pwQ3VMNF9mVFhMcTNLRDFKOXFrYkpFREZ3X3pEaTRaYTA?oc=5",
+   "data": "2026-12-07T07:36:06.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "hb1263",
+   "titulo": "‘GTA VI: The Album’ conquista a segunda semana no topo da Billboard 200",
+   "fonte": "Hypebeast",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbFhONHJCa3o4dUdjN2pSRGpMT1FFa3VRaUVqVlBabFZjUlVIa2ZLOVJfMHhkYTYyeUJDMU9GU01nVHluZ2NDNUNiWUNYTEdPQlVua0NuSzV0a0NubHJUbmhQdTBhRThWZXpyLUZycVZGdGwxLVowSVRqeHhET0F3NnhGQ3JnbGRuNkF3LXR1X1hESUFObGswSlZwd29JUQ?oc=5",
+   "data": "2026-12-07T07:29:43.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1ffxu13",
    "titulo": "Amazon lança Discovery Labs com investimento até 100 milhões de dólares para acelerar novos materiais",
@@ -1828,42 +1864,6 @@
    "data": "2026-12-04T21:12:46.000Z",
    "cat": "Movimento",
    "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "12ti5rt",
-   "titulo": "B3, CVM e Fazenda iniciam estudos para estruturar leilões e negociação de créditos de carbono no país",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaE1oZi15RWtGTWFFNjZmN3V3OV9xanhQS3Q5cjhBeXN0QTJieEUtZHBISkFIS3RlNXQ0Ny1TV2d2My1aSUp1REFSWExEekJwLWxUTG9OSVRjVks2RFA1RUdPemI2cFUwd09wbk5MbzFMdy1RSWEwOEpMYl91M0ZQdFNZS0REeXNwSmc4cEZOWlNxalB2RE9QeWxESUR2VXJxelFIUlVIcXVWMGc3X3JOdzNUZ2txMWlGa3ZFb2c5LW1hNUNrWmp5QmR4QVFZVzlma3lhT3h5ZTZUbVp0Q09qZmU1YzVQUVd00gH3AUFVX3lxTFBza21WWkJnYU9uLUh3MXlVdTRRVlFmYzBWaHM0NkNObVJfdElNeFNNUURLcDBFVXZQT1doZVFoT1E3Z1l0S3BjR2szSkltc05oZThwdk5kOHNIWFdXVXZLVHpGWklpQmEwZF9iWGVpY3lRckRGcHY2cGVsVEUtdndFNDYxc1RMeGx3T3FmazlGVmh1N2xZa0daWVNBRFRpSkN4ZndYRHltR0pDQ3N3T2JrNXNiLS1YUGFUbDFQQlg4dS1CQ3ptZjBxVXMyZ2pKMVpRYk5uaWpHb0NLMnhGZWxxWHZJWHE4blNwdUY2NWFmUExaV3ItNGs?oc=5",
-   "data": "2026-12-04T21:06:00.000Z",
-   "cat": "Regulação",
-   "empresa": "B3",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ooj6u2",
-   "titulo": "GTA 6 para PC é confirmado em processo da Take-Two para derrubar ports piratas",
-   "fonte": "Canaltech",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbXFPMm9ybXBxWWUtaXBuTXpNRlNtaEo1SnBKZTc0VUljOWpUeEVlQ3RBMEdnc0JfVTNlOFdQdFRzeWlqVUdBVUpKOVBlbGJKdFZPeGtFSDlJeGtDYlZBZ185YWZWaHYzbkl2LUU4Sk9MMld1eU1hV3lkMXN4SThFaHd1NXZXNUxLMXlCU0NmVFFUZTFEa1o4RGpuUXBpMnZRSXhVV19NYVZfbEVIaWFV?oc=5",
-   "data": "2026-12-04T20:56:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xxt37z",
-   "titulo": "GTA VI já roda no PC em 1400p e até 40 FPS numa RTX 5080",
-   "fonte": "GameFoxHub",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM1ZjeWZReWRJcThrdTJpSDJvTDNUc19VUUVSQUxCdWhxRTdfeFo5cnYwbXIxcURFdXpwSG5ITDBGS1dOWFBHNFNST0hrelUyaG9rdWlMWlB4RlVYLWx2SGFYMmViSmFwMkxkSkdxTkliRmhvWVBqYmtrcmV2dThyR2hZSmY4T1VWSEdnQUJuWkZJSUNxc0tfTEJhQ05ZbFU0?oc=5",
-   "data": "2026-12-04T20:50:14.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
