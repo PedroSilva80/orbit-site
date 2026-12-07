@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T04:00:29.913Z",
+ "atualizado": "2026-12-07T04:30:26.585Z",
  "agendaCal": "2026-12-07T02:00:30.571Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -67,6 +67,18 @@
    "data": "2026-12-07T03:48:17.000Z",
    "cat": "Lançamento",
    "empresa": "Netflix",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "gnog40",
+   "titulo": "A Nvidia e seu CEO, Jensen Huang, estão chamando a atenção, enquanto Wall Street aguarda a decisão do Fed.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTEExU25ndU9KbTR5S1Z3YTBRQUswdGlJMWxBcXoySDNiTlZCMGczSkZmYmFiX2xEN1NVNGdzUUd1blppNHVGNmcyZDdWaUJibnlzWVhuQXRjUlh6NjZnQnJ4ekxTSDFtQ05ENEdBZ2JBRkd5eHVpQXpvYUkzNDZjMGRmdnFCOVBhbjVtNWYtdDU4SFBlR29ldg?oc=5",
+   "data": "2026-12-07T03:31:01.000Z",
+   "cat": "Mercado",
+   "empresa": "Nvidia",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -204,6 +216,18 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796601631140
+  },
+  {
+   "id": "1goyf0u",
+   "titulo": "Correios vão comprar 63 mil computadores em aquisição de R$ 538 milhões",
+   "fonte": "ContraFatos",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQzFQbFNSMFVZRnY4eTctWFZ0RU5xRDZKQU15ZDB5Q1d6VmlZeVhPZ1VzQlY4NFRPRXluaHZPUzVNN2RLRENaMkRaU2RxMUhKRjhacm1FTm5SWHRURlB3NGcwYjFJV3hPQldyV1R2eUFtT05fMXdiUG1ZbzNZWnAxbzBYOWhVVXFWMjliZnJpWWxuWkpQLXpxTm9XZy15REVTOThwdQ?oc=5",
+   "data": "2026-12-06T22:29:28.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
   },
   {
    "id": "1uwi63e",
@@ -1841,31 +1865,6 @@
    "cat": "Movimento",
    "empresa": "Nvidia",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "136uosm",
-   "titulo": "Nvidia tem Jensen Huang de volta ao comando e um mercado de US$ 50 bilhões em jogo na China",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYUpSX3VtS3BJenVUUzVWY0s4N1lNblZDeGZKdXZKVmUyX0dKQk1aWWNsNTg4RTQ3UHdGT0h6djl1NE5MaV9mODZWQVNSeGlrdXpPOVRseWhOTEVsZ3ZyYmtEdW42bVZWTXlUVWRTSmpqUHJqSnpHMERUaVQzZ0NxYS05c1dJS2NvbTB2dzAwS3VSTzVoS1pWZEZmdEpuSkZFNEVxM2Q3VEJyYUE2M1ppVVhMSlRKZU92Y2Zxb2UydE1tRFltM0c0NnJUOGFmNHI0TlRoaHhwbjZ6VW5EU3FHYUZucXVpdE5EM0xqaDF3?oc=5",
-   "data": "2026-12-04T19:05:51.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 10,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796427028138
-  },
-  {
-   "id": "fbaq8l",
-   "titulo": "Polícia investiga suspeita de que ex-funcionário tenha deixado falso explosivo no Parque Tecnológico de São José dos Campos",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxORkNKYzVIaEtWMFo2azhRMDl0OVpObTJYNWFjQVJkeWtWTHF2dTQ5TjRyMVF5bFBGWHp2Vzlqb1BlX1Voa3YxQ05nV3I2ZHNRbzVtMG1xbEFKUTRQbFRQQXZnTXVxeFFQZXEzZzd4OTNfWHBFZjJlaElpMG5KeTAyU1d3YWZGYXhsQ3Z2dEw2NHJfQzAxUFlnT1Z1S3Itei1ORGZrMXdfQVJsVjRUQnlvUFhLVkI4b1lWTkRscmhWdWgxVVQyRFpfdE54NHcxeWFRajdzdklLcGlYNGI3S0V5VE1MX1U2MmFhdTZKdHE3SlUyYVRzcmEyd3l6bDdGYVcxU1ZqU3F0eEZESlE3MXhCVjR2QVk5LUJralozVFk2dDfSAa8CQVVfeXFMTlJKRzBONjVCV0ZnWlAtOTRJdTdsYVdGckR1aVo2eGhfc2lYUzVVbFV2Zm9CalFZOEttclItOF9BWFdnQmJkYU9fWEQ2SG1QaEUtZWhJb0l1WHVTTlZnOTlxaXN5Q0t4WFpUTVRrT1lGeTNlVnJCRVZZWkpxQjl4SmZZVnlGWG91T2JXTWhEZFIxWjBDZndNQ3c3UzdYanFRLUx0MExORUx6ZFBUX3hGV2FqbHpmdjdyQXJsT2JXTnFXM2Jxa3pJb09la0ozOVQxNU5rNHZfOFhMeVVnbDJGcFFNOEJKTFNub3dnYWNqM1FjUnhYOGhnQUVZbXBYc2VLUE1CWGVZdEgtcG9nd3oxYzB0S1BtV0pQN1VBWURMaWFPWll5Y2tmU2VjendEVGVj?oc=5",
-   "data": "2026-12-04T19:05:34.000Z",
-   "cat": "Risco grave",
-   "empresa": "",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
