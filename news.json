@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T21:00:31.647Z",
+ "atualizado": "2026-12-07T21:30:33.921Z",
  "agendaCal": "2026-12-07T20:30:28.421Z",
  "eventosAvisados": {
   "dig|2026-11-18": 1794996028930,
@@ -67,6 +67,66 @@
  ],
  "itens": [
   {
+   "id": "3we8re",
+   "titulo": "Missões silenciosas de GTA 6 foram as mais difíceis de criar, segundo Rockstar",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYk5ZaUNJOTBhcU1KR1ctSzlUOGxFd0pkOFQtZlZqTmY0TGRFTzhlNjYzRGlOQTNvUVRJaUI3R2kya2JxVmQ4Z0ppeHVwQmV6MjczYTlXRFlta0UwRjdXbzJoUDJnMDh6WHJkNDN6MXNnYzc4Q1lqaTVIcG9TM25xWER5V2dHdUxOQ1hremF3dE50ZzRsTWt1VWg2Uzc4Ty1qMHp5VXRkclRfMHhLWXlmZ3B5SVR4dnAxTVcxcHpkZkFVSWhldTBz?oc=5",
+   "data": "2026-12-07T21:23:21.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "110dl9i",
+   "titulo": "Acionista processa conselho de administração da Nvidia por reconduzir Jensen Huang ao cargo de CEO",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSFpKQU9kN1A1cjZjQ2k3UER5LWQ4MnNudjV1eU9iUl9iYnZGSk5TNzBWSDNKbXBsekIxR1FMTmJrWTdjUzVSMjE0NDJTRG5HWC1rY0Z6NXpoMGRkV0Robk5zLU42d2NUbldfRkZBU195N0s5bFp3TklTeFZOancwZDVxSWF6YllDcGdRNVlNSEJOa0VwbWFBc3R1cTh0UldCMDh3a0NnOEstWkFZcUVzRjNPTXlVSmNfRlBKNTBQNVBaUG02d3lKeTRGX3NSRzFWNzhtXzJ1cldRY0lMS0haaHY5dHZOempVaW9TMNIB-wFBVV95cUxOYmtWX0lKT2szQ3ZpUHFIQjhYQ3VVbnlKakt0Ykxzc1pZcURwdUlBTkRfbmRLeU1LSHpqdDBGLXVSb18wSmpaOWd5bnN2M053dDFsZTFRU0V0ZmZXZEdiUlNhWVZJNDBneHA3OWtkYnlkaXFCNDllckU1NEdLREVyalpDTFVXZWtuREtxeEhUd1E1X050TllVTS1OSFF5VzFFdElBM08zNGdKdERPSUVFV0x0Qm10MlI1SGdmYTJXRjhjRFFaSFM1akZxNHRJbGd5dDFyUVd6N1pTOWF3SnF1ellOVllkNGhabUhpSEhEUW0xME5hTDRZTm5uZw?oc=5",
+   "data": "2026-12-07T21:15:31.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "136e97s",
+   "titulo": "Nvidia e Tesla despencam e deixam Wall Street no vermelho",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4NHhBLW1QMTd4SzR6Y3NyUk1wMXNDNEMySFBjYUxYX3cybGNfbmZTTVZuOFZwYlVJU05oT1dfWVhxQTNwODZieC1LeFplWjl5S0ZOcUl0enhPS0FqR1BIMmxBZUlEQQ?oc=5",
+   "data": "2026-12-07T21:09:50.000Z",
+   "cat": "Movimento",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1f2ouqk",
+   "titulo": "Fusão Tesla-SpaceX acaba sem acordo: por que isso é governança funcionando",
+   "fonte": "StartSe",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTHIteFkwQnR3dEFfbmpUaWtoR2tUc2M1c1FuVEpaQTZFMV9TRnV3QTRrd2FQbi1WUlVIYm5PXy1SeVU3ZGQ4YTBxVkt6QllMVS1MeEprbjFkM0t5WkFENkVQVzV1THduV19OS0VqWUZmelB2SzB1bjlBclhxY3hURFlxaEJfajhfTGRxOXU5RTJrME1lVC1sWEFuWUdVcnFUc0NkN1BESDFiZw?oc=5",
+   "data": "2026-12-07T21:01:22.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "cvb0jd",
+   "titulo": "Google Fotos lança retrospectiva com as imagens mais marcantes de 2026; confira",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWl8zZ3hLTDk5YkQxbmU5YmpoUm1OcXo1ZC1KSU5ZaU5fenVxZF9nN2tpZmZjRTZDVjlUdGEta1d0Z2d4cWgydVAxSTNZbjA5Nl9Ldi02NllDYkJ6MUtINnc4Yzk0QXBzS2pCSkNRQ1Q2RUR1SkhWdEVOTHlYVVZzWlZxaExCTkdBZjBiMWpFV3VpLXdPQ211NnlnX0VVaGZ3WjBseTcxTExpZHlmSzRqVmE1M3JrNXloWGdxanlMS2hqV25SUUdISElGYk_SAdIBQVVfeXFMT2JhN0h2WkxTZ2xObUJmcWNIZzdZQnVJU0FJa2JzZU8ydFd3YjhUaHJfUTRWRDRpVUNIV1lCQTVmeWN3UnBfZ1BObzJlcF9nVXpYZnlncDJHbXc0ZGVrUUxmTjJpbk1VRVFKalJ2NFJURk1XNVJEWFVyS2ZBMjI3Ni1aRzR4NXQ4c3FYUDRpa2pybFhoV3lFaDZ0SnEtelBuU1BIQmVVWU5yV1otMl9PZmJQZkQzbGdJc0VqVHBOaThwQmtDaXBBSUNkRUtUM09LYWNB?oc=5",
+   "data": "2026-12-07T21:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1h7skyj",
    "titulo": "GTA VI lidera downloads da PS Store em novembro de 2026",
    "fonte": "Última Ficha",
@@ -75,6 +135,30 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1d8u2ja",
+   "titulo": "Opções de Copom da B3 indicam 97% de chance de manutenção da Selic nesta Super Quarta",
+   "fonte": "Bora Investir B3",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdV95dDBqckcxQ3FtcXQ5bHpwX2FkcTMwWnFDM2ZKNWpPMGQ0LVJCQ1ZaRUF2RGpUNjBxUk5YN1ZRQTJaUUxRUWNvcW42empiLXRSN2JfeWd4emJqcFRmQnVYUUtMWjZ1VkViaFRmWHVhNWR2eWdkci1STTBqa0NsWHhGVHVjUl9SZE9JbGpsZEE3ZGp2QzZ5Tzc5Z1ljR1ZJeE5MVE1kMzNFZlZkY0F1dWZBcFJzY09JTk9xTmsxenVMc1ZJOTM3NUNNTWJoRHFvbGt3UWN3aHFDV1MxbVVsRHhrcGFWXzlwZERKeGh2c2pNamRQQjkzVUp3?oc=5",
+   "data": "2026-12-07T20:43:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "68onei",
+   "titulo": "NVIDIA é processada por investidor pelo retorno de Jensen Huang como CEO",
+   "fonte": "Adrenaline",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQODhJWDFaWHpvaUhoakN2MjV5NktzM0ljc3NWS05Ed2xWNWEyMEUzYm5BUDdBaU1vVHpSaGM2Mlh1R3NOYU9QZnB4VFZTa0U2bHRqYzFFNC1xNzJtS0xZUDNyU3Y4UWtqWDFnQ1BxdDRESVZfcUs4R1dDdWF2UjFlZlk4Tkg0UGp4NGVrQ3QzajNJZi1nWGdRaVJpZEF3Y3pTUHlNN0hJOHRHOVZCR3NJ?oc=5",
+   "data": "2026-12-07T20:27:00.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -317,7 +401,8 @@
    "empresa": "SpaceX",
    "score": 11,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796679033921
   },
   {
    "id": "95zi6f",
@@ -1785,92 +1870,6 @@
    "score": 9,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "1hx3k92",
-   "titulo": "Lançamento óculos inteligentes Google Samsung nos EUA",
-   "fonte": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRS1vMGh0eUI1UWl0dF9ORHVpbmlNUzZyV0RhOTR1SUE5NlVqVkthYVlyOWxVWDVfd3UtTmVfMnU0MjFoZzBXT2YxcHUtMWFHWGRJNHBWdmJjOGk3OFFxMFBlbEt5djJlSkF4YVZIU3VTemNmQmNIZUhFVEhjb2p0ZFdnYUZ5OVlKcHlBdFR3eHpHNTNiRl9qa1FVVi01T2MyRUxLTW92OXd2QVc2djAzbm1FdGF0cXFkbk9uaGVn?oc=5",
-   "data": "2026-12-07T01:10:37.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xhooa3",
-   "titulo": "GTA VI: 12 relógios inspirados na Rolex e onde encontrá-los",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWGhyRFdBLTV2bHVWcDY4SHJTUFFIQkVYVW1pUmxZclZiV2F2blZWWVpCMFFlb2syMVpkYVlFX3B6b0w3djZaM05MeHdlTTI4MVN3RGV5Q2RpX1lRaXBMRFhlV0JpQVdTVjU5LWlXSWpBT2x2M1UwUkdfUmRvcWJJTQ?oc=5",
-   "data": "2026-12-07T00:42:19.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1mh7kbn",
-   "titulo": "GTA VI: 10 códigos de cofres secretos e onde encontrá-los",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YM251LUtpMXJpNE5oMm9fWklPZTNGc3dMSHhJNVN5dmFkOWZsT2RoS19nX0xtRzhza0ZUV2p5eFlkcjhCajFld0stSGk4c3Y4NEFPeHFQSTk4YV8wMUxzVkZzLXdjZkg1dE9MeDlWcFZBWUk3cEdGdQ?oc=5",
-   "data": "2026-12-07T00:14:49.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "c3akhd",
-   "titulo": "Lucro do Banco do Brasil despenca 66,5% no terceiro trimestre",
-   "fonte": "Blog do Esmael",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdGhKZTBPbFY2Wm5OQnZuZ1BHemQ5Q1hkajVYdlpPZDhWY0JzRGFrbXZxelFYeVUxMUQ1aFJkRjcwdTN1azBiMnBCQ3FKNE15bGt1LUpEU1liQTdFMXdOcGhid3hiZEV1bHZXVEtZb3lPd05MZms2VWMzYUp4Um0tVllwcw?oc=5",
-   "data": "2026-12-07T00:10:02.000Z",
-   "cat": "Resultado",
-   "empresa": "Banco do Brasil",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796639427918
-  },
-  {
-   "id": "2y492i",
-   "titulo": "Futuros de ações dos EUA sobem com alívio sobre Nvidia; foco no Fed",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX2RxTGFqWko1SEU1THRMMjR3bkNGT1VnZ20tN0N4MFc3c1JHdlFWWTI3NHVNMGVvcXkwcTNGZDJYV0QzVWhSZVVUX1RlY1dicEVfejhiUTlvVFFMQ09scUdKOWZ4X2Vncmh1alE2ZW9SbTNFT1ZfeFAyaWFrRjNKU3RGM1dydXNobmVWOU1laEktVFVzZ1VlUXlIcHpTRTRNQnFCYndaaGlPbTB1cTVrSks2Q2lxQ1lVY1dlYUxjbw?oc=5",
-   "data": "2026-12-07T00:00:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "9c71bj",
-   "titulo": "GTA VI: 7 veículos raros escondidos em Starfish Island e onde encontrá-los",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc3dJU0lsNWtkcHJsc3FjaFFJazFVakljaHVTb00xYTZ4Y2ZfQUNVZHJXNkNPaTZsVV9HREpHcFhLTUdCZjRvV3Y2Q003UUNWU3hwRnRsak5lMTdsZ1BfdDl0ZFFwZVg4Tmw1SkFZZGltd1gxQlZ6SzAxSV81QmdGcQ?oc=5",
-   "data": "2026-12-06T23:48:55.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "fv6ds7",
-   "titulo": "SpaceX estreia em Wall Street nesta sexta (12) com maior IPO da história",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUHBVMFUzTDhpc05LOXA1YWJDX0NGT0t3Mjl3SGdFbUs5ZnhqVWF0TXlRS1dRSXg5dUZCVXFOX3UwR2pINzJLWDNZbktJY1JNVktNaW10akJWU1M1aW4wUU9sOU5ON0pZRE4weV9JRDl1QkUxZnhtdGVZdXFSbFJCRUQ4aGd1Njl2bDFTWFZrVDNKa2dDdE10aHF1WVpLRm0zekI4eXRlSElzOGxoVFd4dEw3RHV2M1NBb3NBWDVtMFo?oc=5",
-   "data": "2026-12-06T23:45:26.000Z",
-   "cat": "IPO",
-   "empresa": "SpaceX",
-   "score": 10,
-   "marco": true,
-   "avisado": true,
-   "avisadoEm": 1796603424975
   }
  ]
 }
