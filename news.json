@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T22:00:35.144Z",
+ "atualizado": "2026-12-07T22:30:27.193Z",
  "agendaCal": "2026-12-07T20:30:28.421Z",
  "eventosAvisados": {
   "dig|2026-11-18": 1794996028930,
@@ -110,6 +110,18 @@
    "data": "2026-12-07T21:23:21.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "19o48su",
+   "titulo": "Wall Street sofre com tombo de Tesla e Nvidia às vésperas da última decisão de juros do Fed",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHd0aklLYWFXXy1IMFFaaGJzdjlkeUdJS0tUUlhUeWhSb2F5Nm83YkhhcVJ6V0dTd2ZUUkw3OXRCcVBUbFd3MURMTVpzazNqN0RSa21DQ284OTdyUElyQVl2N3pQNmtlSXl5TVFNT2tTT0VWa0hvazMyNnZ2UGVzR3RiTFpiMVh2MjFWMW13V2lQNjZZU3lkTjBRNUU4NXkyWkFvamZFREdIbzExdGczMEZkajBIbVRvcG5ra2wwSdIBxAFBVV95cUxQS3h5d3NSSDBSR0lFSWN1ZjhKYUE3UmlKN3ZCUVJCcUp3VzdxQU5MVzhBNG1mQjlEQmY5bzJBaTR3M2FrRTZNd0pVZW0zNE1lM3ZxaElJTWRzcDlpVTFhMFJjRE13QW9meUV6dHVWZDVJR2pPUUJ4YmxMa2pya0tEdUtuU1dzR2lDOHhVbXRlZ0xSLWozT2VzV25oT0FSd0htcVVfVkhIMzN3VTJRbUw3OTRxcDVxd0pwZmV2bmpnWmxsUFZT?oc=5",
+   "data": "2026-12-07T21:22:44.000Z",
+   "cat": "Mercado",
+   "empresa": "Tesla",
    "score": 7,
    "marco": false,
    "avisado": false
@@ -1857,18 +1869,6 @@
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "wv1qcr",
-   "titulo": "Elon Musk se torna 1º trilionário da história após IPO da SpaceX",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNmRKaXJiWEpHMVB0bUE4cmNraExFekJXQXJNR3FsTDJnUm5NOGt4endNTE5zMExXanNSVlhfcVZyLUdlY2dLcUdPRXM2bVZFZGdTZW9iZmdQanZsUEhGTFQtR2JuSnp5YnhNNGpCSFdEUXBoZ3Vtb1dqSFAtek5keTV2SXhVbnlfaXpwelEya0t6bm1aWEpxbXdObzI0enNBY0trN09uNjZublkzcTNqdEZoZy0tQ0RPOXc?oc=5",
-   "data": "2026-12-07T04:28:02.000Z",
-   "cat": "IPO",
-   "empresa": "SpaceX",
-   "score": 10,
    "marco": false,
    "avisado": false
   }
