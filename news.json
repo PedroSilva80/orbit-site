@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T18:00:33.961Z",
+ "atualizado": "2026-12-07T18:30:29.959Z",
  "agendaCal": "2026-12-07T14:00:36.558Z",
  "eventosAvisados": {
   "dig|2026-11-17": 1794946650326,
@@ -68,6 +68,30 @@
  ],
  "itens": [
   {
+   "id": "1nj19eq",
+   "titulo": "Petrobras instala plataforma P-80 no maior campo de petróleo do Brasil",
+   "fonte": "Tribuna do Paraná",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSVZ3NV9ZTlJwT1RCMVFkUUI5SEcydzBSR2NRX2Zkb0pJelNmNi1JQkZjSVZUbDlXTGZYQVMzNjV3QTJZWE43SDlwZEZQNWdIQlQ5N0d5c3VnMWlScE5kcUhjeldJcW40M2tzWnNDTXRnanM3U2tnenFUM0l5cGF4cWw3WkNXTUNqR3JoN2dqS2VTdkJEaXh2bmNnWGxGOU1kODM5SkJ3SGFTak1NTDR6Y01tenNKdDlyRUtV0gHAAUFVX3lxTE5YRHVLX3ZwNmpCSGxPN2Z2ejNDY09QUy0ydlpaVlM0TVRzOFFRekFkTTZPWkpZem4wNVFSX0pqTFk4cC1UTnBOQ29tUWJkbUpkcWY2dXlQM0ZyQXZfVG5VZmpDMlVzMzdOb3ppeHJBOVlSdWs4aFI2YjEzR2w3UzVKQ0w1V0FET29XM2VVa0FudkFNNXl0NmI5NFhBcGxscEc4TU5RRnFISzNYWkhxeGZfMzVkYWU1UUdFOVU1Mm9YTA?oc=5",
+   "data": "2026-12-07T18:07:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Petrobras",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1g8t2nr",
+   "titulo": "Por que a Tesla e a SpaceX, de Elon Musk, desistiram da maior fusão da história",
+   "fonte": "A Gazeta",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMWNwbjBqQWMwSGdwZzVBaTMyb3g2RzVJbzUzNmZyNmI4ekw4U0ZhclRXNU9fRlZHWmpmTDdDSUdWLWFxd254eDBybE1WZVhBYzBIQ2U0Yk5DQ1Z6Y05OTzlXZGxQclRiOEJzOFhsdUtQcnRxdXlrWk1qVWdQdE1zOWpDa3loNHUyTHVPektSUUFZMUMxd1N4dXktcXlPM0tvV2JPYUgwU21QZWY2bHlLZGNiR1dVQQ?oc=5",
+   "data": "2026-12-07T18:02:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "sqe334",
    "titulo": "Ciberataque interrompe IPO da WHI antes da definição do preço",
    "fonte": "Revista Empreende",
@@ -89,6 +113,18 @@
    "empresa": "SpaceX",
    "score": 11,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "95zi6f",
+   "titulo": "Samsung negocia aquisição de empresa de refrigeração para data centers por US$ 15 bilhões",
+   "fonte": "IT Forum",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PaEdyakZ3RTcwNU9PWklyQVJhVkIwWVV2ZXA0NjdyNE5IQnNHWWFYM1owX094Xzg4Vk9IUW5VUVhFc0p4NE1RTXR0bWpONlo1WVVvMGx3MWd2SERGamhkVkZNYzg1bXhPcXRxcWJsQ21CUmvSAXhBVV95cUxNVXI4U1hHQ1kzZUUyZlE5Z0tXNkpnX2FCR1J1ZGMwNGVpRnA3b0paOU5kT0M5Y0tFcFM5dlYzT2RzVWhiTkZzTjEzSW5pUVhBWFAyaUFCVDFZMFhrS0hndnFPOC1mdnJScFhVVE1rdkhsNWF6NE5LQTA?oc=5",
+   "data": "2026-12-07T17:54:03.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": true,
    "avisado": false
   },
   {
@@ -159,6 +195,18 @@
    "data": "2026-12-07T17:18:14.000Z",
    "cat": "Lançamento",
    "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "b6nw1p",
+   "titulo": "BBDC4: Bradesco retifica formação de Trabuco na CVM",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQejdXT19tamw0cTZwUnJyMEhPR1JXQ3AtLU94UE43RS1NOUMxaFgtbGtHRWVDaTktSEF4cXNiRDBtNWI1Skp2OEVqU0NZVGhZVENmcm1XZHh3eFJ5aWczbHdtTzZZNVZGNWxBelRVd0R3a1lxcXpXS1kydVVUQkh5YzJOT2RCNUltM1I2SGJTV0tyUEhZNE81NktZbG1vZw?oc=5",
+   "data": "2026-12-07T17:17:28.000Z",
+   "cat": "Regulação",
+   "empresa": "Bradesco",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -389,7 +437,8 @@
    "empresa": "OpenAI",
    "score": 10,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796668229959
   },
   {
    "id": "1d497jt",
@@ -1413,6 +1462,18 @@
    "avisado": false
   },
   {
+   "id": "wv1qcr",
+   "titulo": "Elon Musk se torna 1º trilionário da história após IPO da SpaceX",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNmRKaXJiWEpHMVB0bUE4cmNraExFekJXQXJNR3FsTDJnUm5NOGt4endNTE5zMExXanNSVlhfcVZyLUdlY2dLcUdPRXM2bVZFZGdTZW9iZmdQanZsUEhGTFQtR2JuSnp5YnhNNGpCSFdEUXBoZ3Vtb1dqSFAtek5keTV2SXhVbnlfaXpwelEya0t6bm1aWEpxbXdObzI0enNBY0trN09uNjZublkzcTNqdEZoZy0tQ0RPOXc?oc=5",
+   "data": "2026-12-07T04:28:02.000Z",
+   "cat": "IPO",
+   "empresa": "SpaceX",
+   "score": 10,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1vsuci2",
    "titulo": "Netflix lança área exclusiva para animes; saiba como acessar",
    "fonte": "Geekdama",
@@ -1810,66 +1871,6 @@
    "cat": "Resultado",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "132y4u2",
-   "titulo": "Investigação do DOJ: Blanche diz que Nvidia não é alvo",
-   "fonte": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWllaczFuVDRpZEJZNkNlUzRqc0JyZlRsRWlzek9VVXFCMGNsVVhEV1c1dXZMT1ZmT0xqd0Ezb0FhZFVIQ0RmSzlKYV8yeE9pUGJBdU9zNE4tSVBqVURjTzlWbWJYWlloUEpGNW1lLW9aaXJFTGJya2hzdS15bG56bGEwWQ?oc=5",
-   "data": "2026-12-06T17:10:53.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "bmx1vr",
-   "titulo": "Microsoft lança o Freehand, o harness que deixa o modelo decidir",
-   "fonte": "Pasquale Pillitteri",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhJclFpc0JlcUtmeE1pZ3dYRUV1eUZwU1hyS0gxM2I2Wnp6Z1d6X0NhTDlZZUtRbUlZeVY3bVVHdnBvcVMwX1lJZEU3M0owVHlwR182b2syU3lzV2cybmJFX0hxdUZqdFdyVG1ESy15cW9Ga3F6eXliYTFnNFMzRVZDbHVJVTJGQTlpYV9EdEZ3S2Zz?oc=5",
-   "data": "2026-12-06T16:40:05.000Z",
-   "cat": "Lançamento",
-   "empresa": "Microsoft",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "nrh42p",
-   "titulo": "Correios negociam compra de até 63 mil computadores por R$ 538 milhões enquanto acumulam rombo de R$ 7,5 bilhões em 2026",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNmtPV3NpOW13MkFobHRUSl9mZUFEekRCRDVqckFLVWtKR1FLMHRzWGV2a0N3aTlGb1J0Rmt4RXVOVzBBa3JIVWhuVW9ZbXpiNWY1ejZMWFJRdEFnWW82OGdyRkk5ZXc3YWpUZmdGWjZ2ZmhMb3ZZaEx6eTQ1bjdFYzg0Tk1GTklTeEd4QjJR?oc=5",
-   "data": "2026-12-06T16:00:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "z0jwvs",
-   "titulo": "Meta lança agente de IA pessoal Muse no Brasil com uso grátis",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMG81dm5ySWVLUFdHQ0pDN1JGWkE3VzlsYS1nTzlPU0lVZEpYX3dfeGpvU1hWT2tvQkpTWjA1b1RIQTRCWkhSRVFRVkhTaWNQUzdOQ1cwU1VmVG4xQVFQc0toX2gzTjZJM2VnajRHTUtpV0tNVmJjODdWN1pjUTNYSXRfZTBKT0YwQXg0WVZIVUhXVDh2R1dfU200SHJ5Ym1N?oc=5",
-   "data": "2026-12-06T15:31:12.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hmlqhk",
-   "titulo": "Itaú e Nubank lucram R$ 179 milhões por dia, e a sua tarifa ajuda a pagar essa conta",
-   "fonte": "gamepad.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE92VXczNGFGTkM5S1hSZVRXNXVxMVFkRnhTdXVrM0dWeC1oMElmTG43T1A0VTlXbEVoQTBWNlpNVHg5cjd5UGc?oc=5",
-   "data": "2026-12-06T15:10:04.000Z",
-   "cat": "Regulação",
-   "empresa": "Itaú",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
