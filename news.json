@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T11:00:32.167Z",
+ "atualizado": "2026-12-07T11:30:29.875Z",
  "agendaCal": "2026-12-07T08:00:32.217Z",
  "eventosAvisados": {
   "dig|2026-11-17": 1794946650326,
@@ -60,6 +60,30 @@
  ],
  "itens": [
   {
+   "id": "m93pqb",
+   "titulo": "Ibovespa: PEC fiscal e Fed dominam a agenda desta segunda",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU2c5ZDFNblgzRWpDSVczVDY1dUZ6cW5FaTF3TUZUN0ZEMGdNLXdrVWpOUXBOcmJrWnVTY1JaeWhNZUFNSlpFWi1TSVBUZjh4TkZ4MnE3OW5ncU1mel9UeTlLU0JWWVZxX1k0UENHSnlTT2FEQVBQWWQ3QjMzTFpFNzhGNlRCa3NFSEpKQXpYSnRFYWktSTNhdDlzaU8yUV9CZVZreXR6RmUtQmxG?oc=5",
+   "data": "2026-12-07T11:23:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "6wnunw",
+   "titulo": "Netflix estreia documentário de guerra narrado por Josh Brolin",
+   "fonte": "Máquina Nerd",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeGxxYzNLS3BUN28wdG1sd1U3SjUxNi1JNllYcjdEUl9feWMxZGFSTzBwTU5UWnlMcE9yVW9rZ1JPMzAyXzhvbkJVYzhXX1hzY2JaNm5aMVhJV0JOQ3JDTENQZmpfcHhEV09pVWY5QU1tbWJMLVpfX2h2S1dKa3dydl9vRU52Qm15eWdCY3RKR3N2c1ZNYU5Oa3IzRDZkUVZyQl84bEExbnA?oc=5",
+   "data": "2026-12-07T10:36:56.000Z",
+   "cat": "Mercado",
+   "empresa": "Netflix",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
+  {
    "id": "1mebrqv",
    "titulo": "Ex-astro mirim de 'O Chamado' comanda investigação do caso Nvidia e Jensen Huang",
    "fonte": "Globo",
@@ -92,6 +116,18 @@
    "cat": "Risco grave",
    "empresa": "Tesla",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "12rdoi4",
+   "titulo": "Ações recuam em meio à cautela que prevalece antes da divulgação dos resultados da Nvidia e da reunião do Fed",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Va3VUUUJwMkFBU0NXOUZ2WWlyZ0dyRlBxZjUtSEFYSmJQVm9kN0JPd0tESlNYS1NiRU4zWnRJNFRXbW85WVY1Z3NsdzhSVlJmdklycFVXdWlBZ04xUVFhNUc5RUdZeTlXZ0pLNnhlOFk5MlQzSHdj?oc=5",
+   "data": "2026-12-07T09:23:39.000Z",
+   "cat": "Mercado",
+   "empresa": "Nvidia",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1831,42 +1867,6 @@
    "cat": "Risco grave",
    "empresa": "",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1x6gjxf",
-   "titulo": "Nem payroll, nem Fed: o vilão que derrubou Wall Street foi outro — e também pressionou o Ibovespa",
-   "fonte": "Seu Dinheiro",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NZ2Q5Yk1nNTREME9oTmc3OHVqS0Jab1RqT21NUFdlOTNOUXFkYlRVMnY0S1NhZjliREQybG1nRHZuM19aZ09vbk1wcVNNeVhNNk5yMDdsRTIxQzlVRWZuZFgzdWRmN21RMHhGOXBDLUFGQzI0UzZYa0xR?oc=5",
-   "data": "2026-12-04T22:33:50.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hax7ls",
-   "titulo": "Mercado de carbono: Fazenda e B3 iniciam estudos de regulação",
-   "fonte": "Agora Litoral",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdnJaX0MxRGlpSUpzZDZkWnNEYm5LVGhfelVCVW1MMGxqREVnYzRUOFNEcjhBcDVZVkhmR0JhT25fazl5RXJ1ZkpBMjlRN1JPTGVIMzdTUktnWHh2WHc3S05ZWlM3ZEtISUJaSWpINExqa3lwOU5pc0Y4am9SeTM0dWp6d1Rsb0NnVGxueElVR2FJRFpqSmk2eXM5WndScEJZdzlF?oc=5",
-   "data": "2026-12-04T22:28:44.000Z",
-   "cat": "Regulação",
-   "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17yxav4",
-   "titulo": "Nvidia atrasa relatório trimestral em meio a investigação sobre Jensen Huang",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2tHODh4TUl2bDd2Z05xMVVXUFdoMlNsdUp4RVVwdG9NRkxMenhZU3JzeVFETmhEY0liYTVna1N3TU1oWHgwUFRmT1RnTkhibWhPZjJSbmVwb0tCRGZVT2plQUZJVjVGUFJDbjN3Z0RTUEdCWDRpanh0WldSNjFCUkNxUk9NaGh1eUlkeC1xYUZfUUpjZXNLWVJIU2dJLWxtUF9OVF9XTkhlb3M3dHhPSA?oc=5",
-   "data": "2026-12-04T22:24:51.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 9,
    "marco": false,
    "avisado": false
   }
