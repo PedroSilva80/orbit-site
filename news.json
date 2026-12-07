@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T13:00:34.030Z",
+ "atualizado": "2026-12-07T13:30:28.712Z",
  "agendaCal": "2026-12-07T08:00:32.217Z",
  "eventosAvisados": {
   "dig|2026-11-17": 1794946650326,
@@ -59,6 +59,90 @@
   }
  ],
  "itens": [
+  {
+   "id": "ji6mc1",
+   "titulo": "Ibovespa hoje: Segunda fase do pacote fiscal, pregão de 23 horas nos EUA e reunião do Fed no radar do mercado; veja destaques desta segunda (7)",
+   "fonte": "Empiricus",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQbVZVYXdCRGNtaDgzcnZoc1ZwdDNGQ20wTkJnRENvNl9qZzhCNU9xRG9kcFFhc3BVeHRRSmhROFQtenhGVFMyZHdURHY4UUhoN1h2bGxlb3RreHBPUms0cjl4aXNpYVBVYmViamNKNmxpQmI1VFllQlVwMDlDSGVhS0piMW9ORlBWb0RWMkpHRXU5enh0c3RxUnNpdWFkcGkzTFBkUkRCd290dy1yMElqU2tTSnNYcUtTM2NVSEFONmdOajAtcm16OVoxazkwb194SThZYmdJaVdHaVBhNzl4UzlseVJaRkptUGItQzJ2eUswYzhBaVExS04wNFZ6YXhJM25NZFF5dVZrdV95bVVGMllnWGxPbE5ubkZBc1VWMWI?oc=5",
+   "data": "2026-12-07T13:24:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "18cwb8o",
+   "titulo": "Tesla e SpaceX cancelam fusão e fazem cair o plano de Elon Musk para criar um gigante empresarial",
+   "fonte": "24 Notícias",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUzVpYlI2ODh3SVVqQjRfUS1IS2VfaGt4WDcyQ3lEcVNETy1zeWE2MFpOTlZOdmRhOS05M3hBTzBKSFJiMGt1R2hXZkRQX2NGMFFLeXlsQVBrVHVCT3YtSHJSVnkxcGp0LWgxTm9ISXNUUzdncGNrdHFmb2VFX3dYS2IyeTF1RTBiVThwWEppTkhxX0hUYno5RERmUHN3RFg1WTdhdWh2NkJ3OGtNOUJ5MXFMV2lIZWRtTkgtRkdiVW9iY0ZWSXhCN1FTYmVhN3pFbkJvNm14ejA?oc=5",
+   "data": "2026-12-07T13:23:09.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "1d9y530",
+   "titulo": "Nvidia cai quase 6% após investigação sobre ex-parceira de CEO",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVllfOFExNzQ1QUZJd19ZWC1EbkJfWktnMmY4S1ZXMG04SGxWc2owY0pabzRER09QMkIxSlFzbmc3Q0FONkJNOGNqcU85S215N0ExOHNPUDVmQTZrX19IVWFjME1xS3lla2tVa1E3MjlTTTVKMk9GdEU5U001NXM2alh6RE1JY1lwT1ZIV3Nsa19GOVpYaWlhXzFJbElvTTg3LUtjaTZBTEhGUjVkbEFnNHVfTXBPcGxh?oc=5",
+   "data": "2026-12-07T13:18:07.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "9i5wz5",
+   "titulo": "Maior fusão de sempre cai por terra. Tesla e SpaceX desistem de aliança",
+   "fonte": "SÁBADO",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcC1na1N1bVVpSlQwWUF0WmRyRXNPRlVGSHR5TkUzT1Z1eW95M2g5cVRKbDF6WXI5S0FfZlpZUWkzRExXX2tudU5yS05CQi1jR2JhWmFpcFlQQVZpcXhFcWV1RXVrMjluX1dVYVFOZFNleFNLTkNPOEVrSno5MGFxUEJMM0cxR3d0UmF0N3g3bUFiNjU5T1hhbi1SUmFlMGR4bEQ0SzNKbXMzZk9DeHfSAagBQVVfeXFMUFRpWmxKcEJlWDd2WFVVYUd1UkF5ZUZEWFp2VnMtSzNxVjRtUjgyLTlmM3J0NHdBbEo3NS11WFZOMW4wbDRxVFAzYkpzYkZObmQ0Rnp1SzBPVGU4ekIyUk5lQkpQQlNvYVI4RjVuQnFzd3hUdTlOaFJULTR1dTlqQzAxbTNBZUxsYWE4RmJDTE5XNjMta0UzVnVaU3RYRy1XaHB6QXFzbEth?oc=5",
+   "data": "2026-12-07T13:10:34.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1pdk7e5",
+   "titulo": "Governo avalia compra do BRB pela Caixa após rombo",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN2ZsdWpxSjVGZGJ0anV4Qk1Nc2Z6REM3SWU3TF9UeEd3YnpIS0VHM0dEaC1MaHBzcWM2dGl5UHVhV3V2RHVXT0N1dGVoTFRqUUNJdlJ3c3JQQWpQal9rWDMtM0lQWDVLUmJBTHRmdU93cjBEd0t5bjllM05mSU42bXVoNlZIQ0dB?oc=5",
+   "data": "2026-12-07T13:05:51.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "178eho4",
+   "titulo": "Negociações sobre fusão entre SpaceX e Tesla terminam sem sucesso",
+   "fonte": "Dinheiro Vivo",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN1doeERoaGY2OHI2LXhweUcyeGFTc3NWZ0c5NHZOQnhxdkJpZDhPYi1kMHR2TU11V1RWalBhSWVORVQtWktTVzFFMWRtaE9xSFp5T3Vma05YMHRUUnBBS0R1cVIzQXRTU1JONHJQRWVaTnQtUjFJejJXOVhoNWxoTWtzVnRveW4zRThYdkZWTXdVcGJyRjlieklMbHBTZw?oc=5",
+   "data": "2026-12-07T13:01:56.000Z",
+   "cat": "Corporativo",
+   "empresa": "SpaceX",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "w434bi",
+   "titulo": "Negociações da fusão SpaceX-Tesla, que poderia ser a maior da história, fracassam",
+   "fonte": "Gazeta do Povo",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQTZyUVZhQ1MzWGE4YW5iUEFYakU0WnVOODhqZGNKcUtBeWlyLUNYQW1lSld4WDlLWUQ4R1E3Mlc3MW80dHNYSVVyMXMwQl9HcVljd1NMRE14dDVSRTd3cEh4T1phOElSTEpEZlF1a2VrZFFDV1ZRUnRCbTdWdGplaDZ4bjRqbkF3MkFQUVNqSGRGRWw0bkNSVTVzRzhBZzVjekRCbExKNERCZw?oc=5",
+   "data": "2026-12-07T12:54:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "SpaceX",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "eymard",
    "titulo": "Tesla e SpaceX põem fim à negociação para fusão",
@@ -168,6 +252,18 @@
    "avisado": false
   },
   {
+   "id": "8r90dv",
+   "titulo": "Ibovespa futuro: 15h, PEC e Fed no radar",
+   "fonte": "www.ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX2Q5aEdNWGRVYUJELUZlek5kb0NlOE5mckFDOHdRMHg3aWNQa0ZGNzJfcXY0NHd1VzBjV3U2VGg3RjJwVkRWd1pCeU11UlJoOFcya0VxY1hfVnl4RXVFZHJhY3N3c1hkTkZrM0kxVmR4aUx5dTAzMXQzX2dpd1VpZHV5ODNrOVlLRENfSjln?oc=5",
+   "data": "2026-12-07T12:17:13.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "13ue91h",
    "titulo": "Tesla e SpaceX encerram negociações sobre fusão após impasse em avaliação de valor",
    "fonte": "UOL Economia",
@@ -188,6 +284,18 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1usksx7",
+   "titulo": "Fusão entre SpaceX e a Tesla não vai avançar",
+   "fonte": "Observador",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM2Y2by1ObWFhM2YyV25Qbjk2NEZYVWhkT3R3S3RnR2M4cXFhNlpGSUtLMFozOFBPRWtia0pqNkpCVWVUMFRmV01PX29fTDZQNlFDM2V1dEQ0YVpkU1VPU2sxUkQ5UGxnZ0ZPc0hmbmlvdHhEbjhqaXlBTS1XU1lBMkJnTVcyWExZNmh3UDJNcGZ3bnMwcmV6TW9WSjk?oc=5",
+   "data": "2026-12-07T12:11:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "SpaceX",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1756,116 +1864,6 @@
    "cat": "Lançamento",
    "empresa": "Take-Two",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xwfivq",
-   "titulo": "Regulador dos EUA rejeita pedido de recall de 2,2 milhões de veículos da Tesla",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IbkpTMjNpVm9ERlQ4NzhMSzd1aGYyUEt4NkZTR1NlVll2bTVwcGZ4VnZTaWo5dXNmV2tQOUNpTzk3SjZ6OWZYRXBLelU3UmpBdHRUSzdzNUlFRTlhWkwtUHpnYVctUVFQLWoyS0pScUROTkdIa1Nj?oc=5",
-   "data": "2026-12-05T15:24:36.000Z",
-   "cat": "Risco grave",
-   "empresa": "Tesla",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796488226567
-  },
-  {
-   "id": "tee5iq",
-   "titulo": "FTC investiga Walmart, Uber e outras empresas por preços de vigilância com IA",
-   "fonte": "gamepad.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAtQTdmRUc0dlNidUV6bDNJN3dzMU9JWDFtYUVjcjg3ejQwWEZFc09oMDh1WWQ0WjJQeWlON3lxbmdKTUYtVWc?oc=5",
-   "data": "2026-12-05T15:10:10.000Z",
-   "cat": "Risco grave",
-   "empresa": "Walmart",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796484627420
-  },
-  {
-   "id": "9gyez0",
-   "titulo": "GTA 6 para PC: documento da Take-Two indica lançamento",
-   "fonte": "40graus.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10dUZMMm52Nmt2OEJWeEpGeFQwejNHUk96SllqNUpDa3ZrZ2JES1ZDOTBWSlJJSlNRdkRvSktBVGpsNkZJdkZray1RMGZ2X2t4cExVT0ZJblVQSF9rTE01ZHpyWTdoR1k?oc=5",
-   "data": "2026-12-05T14:45:30.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1mtdbmj",
-   "titulo": "GTA VI vira vitrine de moda e jogadores trocam missões por looks",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ1BfOFZIc3h6S1JrQ296N3dlYTdTQnM3WlZUTmpOaktGR29FZjNwR3hZcE5UYVgzT3NyaGhMMTFPZEhLNnNBLXVtRDdwbHpWOFQwUjd2TVV1U1ZFQkNuRTJmX0h5eUJ3V25rTWd6Wlp3QnowQkFIaWMzWjJaMjVsQTFDU1dPWkJqZlBpaEtzU1A5RnJy?oc=5",
-   "data": "2026-12-05T13:50:22.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1m6zmc5",
-   "titulo": "Autor de port pirata de GTA 6 teria sido preso após explorar falha de tokens ilimitados no Claude",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZHlzY1d2TnZpU2NLUVFvQmw4ODBSTjJ2WWdqNm9NSDd0LUlHSzNvalpDZURDNU9Hby1lR29BNlUyOWVSX1pPR0RpdUJndWRqVnlaWDJGSW9FRzN4X2lObERMSTRLYXg3MGMydVhNaUwwZ2ZhSFhVRTd4OEhqbUpCWFhKcHZlTmE2UWRsYmIzTmdoXzc4eFZVb016aTJBMVVydU1lcUw2R1VmZk5iOFJOUWtSV1JOMnNlY3k5VWVwUU1zN1FXX3ZkdVNVXzNQNFI3dTd6QkhGbTZGYTZTTEMwbzNR?oc=5",
-   "data": "2026-12-05T13:45:18.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "r37wo4",
-   "titulo": "Máquina de Vendas tem falência decretada em 2026",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc0g5TXV2M1U3Q2c1Z3VMMlRMbmNOM1JHdXBubWJvZHJaVmpuRzlSZ1c0Zk1fYTFxNTZJMkxjZERBVkpFWkRzYmE3cl83T2w1ck1rOEpVX2ptUFJweTJac3cxTk43ZmRUT0ZLSF85M2NDZENlbklNYy1acHRtc0tsQ2dGdEpsQmFhMER4V0xHOExYQWM?oc=5",
-   "data": "2026-12-05T13:44:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "",
-   "score": 5,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1ium9hb",
-   "titulo": "Drag queen que participa de GTA 6 revela como foi trabalhar em segredo com a Rockstar",
-   "fonte": "bra1.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYkxDUUxua1M5RllSU0gxamJVWW9uZUtZclBXcDgxc2dvNFFXOUx5WDA2bEFXMHJ4Y2JsamFaUDN3RzRvWk9fWHFoUUdNSFNZY0RHdE9XbmNGMVFKQjloUHVXN1RjUmpXODJtdzR2MFE2YWExUWJwZE1SQl9DNUgtdGVMbk80MWc1QUxxX0R6ZTJNem9RV01BOVl5RjZxdUJWV2FvRDhIRi0yLXFxa1kwVVoyazZCeWh5SUFRbGZvcEZKVnE2SVVmaG5n?oc=5",
-   "data": "2026-12-05T13:20:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "k6u6xk",
-   "titulo": "GTA VI chega ao The Game Awards como o jogo mais indicado da edição, com 8 categorias, três semanas depois de chegar às lojas",
-   "fonte": "Olhar Digital",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxORTZ0S2djODZpdUFJeTB6YUduUzFUb0VzNk92SmpoUEJLZGxYbTdpeEFKMnhwZzJVWlc2aExqdWNiUzlXYlNmb0Voc0VnU1dUZFFaRzdyUVZtSzc4UjdMOW85VkZuSVluTXZoY3VPNHd6RmhneV8wWE9XNV9OMmp0Y2tFcVUtcjdfeGlVMm5yYVR6WGNSMUx6eFdWbXFtNENYOW9vdjgyWnoyTGNscVhYbjgyUl9MOElIYjZleEI2ZnN5VUdLTWZPNzZRRFNhWnJaYVM4a3dyMkxVVkRQWlNWa1F3Z2RFSm52OUFvZlpSS2JNRFVuTlFFVzRnT0t0VnE3bjBVT1FXUQ?oc=5",
-   "data": "2026-12-05T13:07:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "a3vwlu",
-   "titulo": "C.Vale reúne 24,5 mil visitantes em edição recorde do Dia de Campo",
-   "fonte": "MundoCoop",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdU8teUdmN0xuNWZDRG9sMzYyeW40RFdXN0lPd1BZbzZ3UGlqR19fc0ZNeHRwdGU3NnVRWnNkblVvUHlJenVQWVBOUzl2dkRkX3FHZlNUSjg1VDNvWFFtSWRnWjlfTmJ3OHo2TVJiQkNLSm5Sdk05eFhYNVg4N3ZaQTJHUWo3V1FzQTNWQ1l6X0lBTHBqOGNKbVdOd1JQVFZEMHNFeDRR?oc=5",
-   "data": "2026-12-05T13:00:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Vale",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
