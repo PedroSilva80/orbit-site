@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T02:00:30.571Z",
+ "atualizado": "2026-12-07T02:30:25.942Z",
  "agendaCal": "2026-12-07T02:00:30.571Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -59,6 +59,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1hj00vt",
+   "titulo": "Governador de Alagoas renuncia e abre caminho para assumir vaga no TCE",
+   "fonte": "Metrópoles",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRUs5U0RrNktuM19BdUNVcTAxVVFBVGpVaHIzMjJFWkNiYnJUYndFMXBMeUpuUk9IdWpoTHMxQjhGdW9FaDVwcXM5Q2xaWWVUN3ZZcGRJZkVIOTNMWGpWd2N6cFVwcFFKdUJnanRSZG02WGprajZ6TTFEWmtfSS1GRXlldGVDMTExQko1RXpsRHg4dkhzMzI2Q1FJMnBUQ05DT2JCSEc2aw?oc=5",
+   "data": "2026-12-07T01:53:00.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "1r404od",
    "titulo": "Justiça dos EUA investiga ex-amante de CEO da Nvidia por suspeita de espionagem para China",
@@ -1854,18 +1866,6 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15gyfe",
-   "titulo": "Visitamos Vice City: confira as principais inspirações para GTA 6 na cidade de Miami",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HRDcwYjZFQ3BNN3AxRU13YzJic0ZOWm9sX3RhaDgtRk5oMVlpaVNMbE5vVk9NdXFtaGhHWUJXQkJyVFdVMEprUDFGTlpvZldXNmZzcS1KamE4MkRXNEVzeEl6aTU0LUFqWkJMSHF6TWpvYkgt0gF6QVVfeXFMUEZpYlJvRjk0S2MwV3B3elZod1N4SXJKSXVkRkhDWE43SlRIT3VaU0QyZDI3M2JIRExFMXRhbW9WXzQ0WW5ZTDBzalVXTHgxY2JnakJnREdvRG1UWmVEdk9jdWI3NVRmSm9qd25qb00ySV9scHJ4VVpvM3c?oc=5",
-   "data": "2026-12-04T19:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
