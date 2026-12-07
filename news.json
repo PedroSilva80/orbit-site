@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T14:09:43.895Z",
+ "atualizado": "2026-12-07T14:30:31.037Z",
  "agendaCal": "2026-12-07T14:00:36.558Z",
  "eventosAvisados": {
   "dig|2026-11-17": 1794946650326,
@@ -60,6 +60,18 @@
  ],
  "itens": [
   {
+   "id": "14lf7pz",
+   "titulo": "Thomson Reuters compra a Qive, de São Carlos, em SP",
+   "fonte": "TV Sim Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZjZFTUhpX1JCOTRlcTl0Mjl5T2NJcURKVVVYNEJEN25pM1QtSi0yaFV3YkhhbVRMdTREc19aRWRlbGpyM0hYc1NCVkxvamtZeXdmc1lZNHVzQlp6NERXSjFrZHNxZ2h2WTY5a0xjSllOLUNxRmNxeVdORTBNTTJPaEZJaU1ZQUJjQk1uZ1I5bDVBa1RHVVZ3Z09YMkdwUHhocFY4aF9FU0Vjc2M?oc=5",
+   "data": "2026-12-07T14:13:50.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "ej81sn",
    "titulo": "Petrobras recebe plataforma P-80 para ampliar produção de petróleo no pré-sal",
    "fonte": "Brasil 247",
@@ -68,6 +80,18 @@
    "cat": "Mercado",
    "empresa": "Petrobras",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "7pqzaz",
+   "titulo": "SpaceX (SPCX34) e Tesla (TSLA34) desistem de fusão e mercado reage",
+   "fonte": "Investidor10",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUGZ1d2NkVnNGSm1KTkNlRUR4QjE5OEV6RUtkTXJpOXBjRktLaFhEWVJjOWlMMnRHU08xRF82d3hSaU13bko3X21wc29maFgwWFI1My1HZ0M4eDh1MFIwTTRRejNycUxCWDhMejMxUDZuUWVvTGdzWHR2b0NtWVNiMUp1cUtnczhpOEQyQmlYV1FDOGlCZ1VGZkNzTUVuX0ZFR21NVVBpb1JRTHfSAbABQVVfeXFMT0psYl9TV3JSdkg2aTRmWnByVXpBQnhWeUdPczFreTBUR2phX3VkOFI4T045TS1CUnpYZWxKamc4ci1MbHdKWjBQS19rUkk0LWVlV2pta204NHE3cWpGT0tGWWxnVnhRX0huT2xudndTTXVFQl82MVlvYU5GX1drcHYxbnowd0RRLUpxZG9tQWZFWE94V0xkc21wdml5VkpHTHhxRFNsNnltcGpTdUN4d0U?oc=5",
+   "data": "2026-12-07T14:00:22.000Z",
+   "cat": "Corporativo",
+   "empresa": "SpaceX",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -92,6 +116,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "f177ru",
+   "titulo": "Fundadas por Elon Musk, negociações para fusão entre Tesla e SpaceX fracassam e são encerradas",
+   "fonte": "CBN",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbW9nZmtPZUpkaWZTSXAxME92Y2tHYlpOTVNBYTYwbEVueEpxWWlaZ1duRFpCMVJuY3lFZDNmNksxN2JXelRsQjdIQlZ3RGFvbXVJdXlNWFpqUUdVNzZKQktSVWlJZGZqMno5amlUa2dGZmNkTnhCeFhwSnI2ejZRcU1pWE9DdGRJaktyNUxzNjBTX2FHeWRhWHlWU1pEOGVQLXczV1JYY3ROQUFaN2FjSFAtcWNpc3BLb0dpT3JTNDE3QWNCQV9nWV9pZ3lZTU5ITE9ab1UzTklVS3gxSmVkZU4wTdIB8gFBVV95cUxNdXpoclJGVUZob2Ztd0swWUQyUGFDWnJEU2dRVzBhZ0hCSklFOVlaM2dWaENRNHB5TS1wUF9QSFk3R2NyczJEVUo3RTlVaXpCWW5XRkJUajZfSjU5amNoSExCNUY3aTBpTHBiMWtPUUtsc1BUeldwUGRYU1V4a1NGTTdFN1BnNmZuNHFwWkpObl8zWWE1b2x6b0xkVHFPWXlpSzZxVTM3NmttbG1HajZ6dUl0NTF1SXhCWHNXMnBSclVKRXU4U081U0VyZFJMVXFRb3ZNbzl3X0hvRkN5OTRxT2ZFWXJnaEdXR1hHQ253dFZEUQ?oc=5",
+   "data": "2026-12-07T13:56:12.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -789,6 +825,18 @@
    "empresa": "",
    "score": 5,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1nf35du",
+   "titulo": "Ciberataques paralisam produção de baterias e levam à suspensão de maior IPO do ano no Japão",
+   "fonte": "Bloomberg Línea Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVURKWU5Yc0lrOWIxdExLcHZpQS1DQm1NR0RaZXNFcnBTcXNmRm5tNUJ0RFFqREVsaDRuZnM2eDc4UGRQaTJINm4tNnJnQ19Kdi15VDBCQXlfZXdOcFUwN3BpbTFxMFVtSHA5bnMzYXVPYkFUbDJJR0ZqLVVQSS1iUVFGdDdMOFR5T2dyZEk2OWg1Ui1aRDdFdE1jSXY1YmU2NjY3YS1jcGo5WXRJdzNveF83WmM2STdJZjV0S3Q1cFRKLTlMNGNWNm5pTmp1RzdvNUZhWEFJNmV4OTZWUEJGbtIB4AFBVV95cUxNVURKWU5Yc0lrOWIxdExLcHZpQS1DQm1NR0RaZXNFcnBTcXNmRm5tNUJ0RFFqREVsaDRuZnM2eDc4UGRQaTJINm4tNnJnQ19Kdi15VDBCQXlfZXdOcFUwN3BpbTFxMFVtSHA5bnMzYXVPYkFUbDJJR0ZqLVVQSS1iUVFGdDdMOFR5T2dyZEk2OWg1Ui1aRDdFdE1jSXY1YmU2NjY3YS1jcGo5WXRJdzNveF83WmM2STdJZjV0S3Q1cFRKLTlMNGNWNm5pTmp1RzdvNUZhWEFJNmV4OTZWUEJGbg?oc=5",
+   "data": "2026-12-07T08:00:00.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 8,
+   "marco": true,
    "avisado": false
   },
   {
@@ -1815,54 +1863,6 @@
    "data": "2026-12-05T21:07:56.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1y64hin",
-   "titulo": "Meta lança Muse no Brasil e integra Decolar, CVC, Localiza e Movida",
-   "fonte": "Paraíba Business",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMFMyZmY5OHRSTk83TUt4LXVuT1BzZlRWNUNYM3JGZWxaMDBZQmMwSnAyQ2V2YlV5WXBiMXNfWUtNT290UXppbVZSYUktR3VqYjluSm1hRXpYU1JQSzg0VTVBWE90WHFIN043am9iLVZIVXFOaHh1elBmRmwzZXZnVkp3WjVqLVBDT2l0c3Q5dzhxQ0RuU0pudUtycDFFdw?oc=5",
-   "data": "2026-12-05T20:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1g4iz2s",
-   "titulo": "Sanofi fecha compra da Insmed por US$ 41 bilhões para reforçar portfólio",
-   "fonte": "diariodenoticias.com.br",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaFVkYjJjN1Z0SFJzdldIcTViUklxSVRRblhEWnAyNXZxejNVLTlkZ3pGSTM1V2FrYjFNS3g1R3FTVVlJd2EyMkdMMEladHBPNjdkWWhqQlpaaWZVelVKQmtjVnBHTFZVUVpRdFY1M1FaQVNkNk52eFZXcmpHRUE3b0ItMnI2SWg1X2ZvSkhVSDNUaDJCelpJNTVmN3dDRmdnenhOSHh5aFVFa09oWXlVQQ?oc=5",
-   "data": "2026-12-05T19:51:24.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1t7plnb",
-   "titulo": "Água barrenta, tarifa mais cara e o silêncio político: até quando o Vale do Paraíba vai engolir o descaso da Sabesp?",
-   "fonte": "T7news",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOc2xOZXJrY3h1UjVxdHVTQzVxQ0p5clNDNERGbEdibjF5MDQxa25PbkY5SWlFWU1FRHVkb2RSYXczX1plNkZDVkRoQmtlNVpiQUFWNVRSZ2hHY1ROVDU3SVBWSXpYN0ZPNEk5LTk0NHp3QlQtTXpQN21ONGxPbjVSdVVaSUpTV0pGR3NWbHFVdUFMVTRKVTJnX0tDaEF2UG5oQ2ZxWVJEbWxMbTJJbzhQaVduNnJ4TldGSzc3RDN1VF91SmFLNmY0M0tvVkJIWXZHTE8tN2NfVEZYZlNtb2FLVld3?oc=5",
-   "data": "2026-12-05T18:21:00.000Z",
-   "cat": "Regulação",
-   "empresa": "Vale",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1qostp3",
-   "titulo": "Meta lança agente de IA no Brasil; veja o que ele faz",
-   "fonte": "Portal UAI",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ2pHY2hZeDBLWVBXRkRDakJFTEhyYVpYU1Y3NTlCdmlaTFZYamcwRmUyNjJvd2lEaU5JNlF4a3pzZERRWkY5dDBvQmI4OGpUR0xXSUUzbFhlN2lFaGlBc3ptYWV0UnFycnV6M3RvN1RLUWpzeXZuVnRRcFEtZWJLYUttMFZkYmtiWmVkRmdsanBzQdIBlwFBVV95cUxOSVB0RDRaMlRCVk9hRnRoYzNZb3FqdEVHZ3hPSS0xWlBKMWhyRnF1aUhmdkxzVXlkWEZuV2gwa2J2bUxHbXBtZ0pxNzk0UHdzTE14cHlGYTFPeFlhdmUxWVZfN0VyQkRtdlRqdENPYmxnUVlLX0wtZWp0SmRBV1UtTjZiVVNYTlExUHBOazgwZjViVU5zSHpr?oc=5",
-   "data": "2026-12-05T18:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
    "score": 6,
    "marco": false,
    "avisado": false
