@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T21:30:33.921Z",
+ "atualizado": "2026-12-07T22:00:35.144Z",
  "agendaCal": "2026-12-07T20:30:28.421Z",
  "eventosAvisados": {
   "dig|2026-11-18": 1794996028930,
@@ -66,6 +66,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "5lseed",
+   "titulo": "Ibovespa perde 9,5 mil pontos em cinco pregões e Magalu (MGLU3) despenca 12,8%",
+   "fonte": "Suno - Investimentos Inteligentes",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSUVmSlMxR2hLaTBkcHFsWnhjUkY4MmNsMEZ6c3Ezd0lQSkk2THhFVlFUT0UzVGtwbkpRcnVqbFgxRzBla3lnbEdWMVVzNWxiSWI3OUdXX295T1Q5RlRWSlZwaUlpa001WGp5VGJqN2twcktsZDJQQjBnS0RyUDk4eDllU0lZUdIBiwFBVV95cUxPZE42MllqSGpPeXhVNXRjOUNESjBrc1JOUVBnSVB6WWZHMHJEMGVLbTdrQVFxVmEzM05pb0h5QjB2bEV5dGRmNVdBZUpadF9CZXhnVzJLTUVFMENmd0hUa1dXSkd6OTduQXdWckhjQVlpc2doQUprNzFXSDQzLVpDNVFlbHMtNDVjS1JN?oc=5",
+   "data": "2026-12-07T21:45:14.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "fqir7o",
+   "titulo": "Tesla desaba 10% após fim de negociação com SpaceX e arrasta Wall Street para o vermelho",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVlxaGhxNnktZEN1N0c4TnlXVHRQLWlVZVNuWE5PUmVGTUYtdnVqaHlkMGZfdmlWR010ODFEMkJwTWFqMGlUMm1lcV9kRXRqcFdGVTQ3Q0FsLXU4ZncyX2tWQm5naXRWSkNLLUdRd3EtN0NHMzg3djhWQ1E1dktGVUxoNWFBV0xteElfV3JZeTkyY1lBUTE3QzhnYml4cEdaWjF3aQ?oc=5",
+   "data": "2026-12-07T21:41:10.000Z",
+   "cat": "Movimento",
+   "empresa": "Tesla",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1rd6wr5",
+   "titulo": "JD Vance, vice-presidente dos EUA: CEO da Nvidia nunca esteve sob investigação do governo",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUnhYNWlCZUVHR3FRWUxMaWY2SFAxc2U5NVlFQVpaYTNIa1U4R1NRQktJeldYc3BsdmtJalVnWUcxWERMUDdyV3lkZ0tYTVRvR05YdWVlbGFrQ3pVSGV4Nmc1T0h4UGN1RE5TZ3dvOGFxTnA5Y294OFhZTXFUdWZaa1o4N3JZM2M1OWg0U0hLS25VX0trcW1WUnJOQWJSb0lJR0J4M3dCRlI2Tkc0eVpKd1lwaGYtQTFFOUJMa3JEdTBfSlRsQUYzX0lUUWRobjBlTTZENnVXaVhtekRjVGfSAewBQVVfeXFMTkJYTmdna3V1V1FkRTlOc1RlR3lSLVdRSGRyQ0NaeHl0cFVjX3diaVltT21oRldQWkhLbHpfbUNvaVdoaVQ1M0hkcTlrenduOVN0Z2l0NEgzVlZsRFo4Z2djUk9SV3hUZnlyVGVzTlFodm9xaVI1Sm9GNDFLSzVVSDhReWktX2tFbmp3NU9tdjVzTjN6U1RqeDNfWmdKUTE5VmNuaENURWtCR25hOVRyYnRLZUZWOWFzSnVLZGlYQjg2c1IwMG5TbjBSM3VDR1JzQWsxSGF5cTZxQU5PZ0VvNHAybXF2NXhrYXpQSUw?oc=5",
+   "data": "2026-12-07T21:38:53.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "3we8re",
    "titulo": "Missões silenciosas de GTA 6 foram as mais difíceis de criar, segundo Rockstar",
@@ -172,6 +208,18 @@
    "empresa": "Apple",
    "score": 6,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "16zypf5",
+   "titulo": "Resumo da noite: fusão Tesla–SpaceX cancelada; acordo da Nvidia com China sob escrutínio",
+   "fonte": "Invezz",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUDNtZGNZQkZQdnJhSlRoREYzc3M3di1jRWpqQnF2dUZVNlRueTBHVVRPR08zWG9mZHJwOWM1c2VqTTdERVJnblM3ZFc4aXZOaDRmWGkxR20wcDNOeFh2QXZZTG1icmtwampzVEMtTlBMTVI1Vm1WTjgxa3haTTIteFlXd0F2alNFdThVSkhLWWRpY1gtTkNpT0pSQjRyNnJmLWltZWcySUxjcmxNNVJNSUVYa19PVWRNSmduNFNUT0I2bV9jel9iYg?oc=5",
+   "data": "2026-12-07T20:15:31.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": true,
    "avisado": false
   },
   {
@@ -583,7 +631,8 @@
    "empresa": "Vale",
    "score": 9,
    "marco": true,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796680835144
   },
   {
    "id": "3i0p2o",
@@ -1820,54 +1869,6 @@
    "cat": "IPO",
    "empresa": "SpaceX",
    "score": 10,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1vsuci2",
-   "titulo": "Netflix lança área exclusiva para animes; saiba como acessar",
-   "fonte": "Geekdama",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbWdiNFRhSEhRMGVTT1l5cUp2NjRaVm9mYzRBUjRxcTR1RmlaalZpRW1vbWluSkRzdi1VVm1aYXE1eGpNa0ZFcVFTVmxNU3I4UE5pUGx2N1VzaGZpcGhic1ZuU1g0RWdxaHNzOERFLWV1MWNKWTlQc2prMWJUWk1uU09qby1UMXRFWURuSnh0bVktTE0?oc=5",
-   "data": "2026-12-07T03:48:17.000Z",
-   "cat": "Lançamento",
-   "empresa": "Netflix",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "gnog40",
-   "titulo": "A Nvidia e seu CEO, Jensen Huang, estão chamando a atenção, enquanto Wall Street aguarda a decisão do Fed.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTEExU25ndU9KbTR5S1Z3YTBRQUswdGlJMWxBcXoySDNiTlZCMGczSkZmYmFiX2xEN1NVNGdzUUd1blppNHVGNmcyZDdWaUJibnlzWVhuQXRjUlh6NjZnQnJ4ekxTSDFtQ05ENEdBZ2JBRkd5eHVpQXpvYUkzNDZjMGRmdnFCOVBhbjVtNWYtdDU4SFBlR29ldg?oc=5",
-   "data": "2026-12-07T03:31:01.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1hj00vt",
-   "titulo": "Governador de Alagoas renuncia e abre caminho para assumir vaga no TCE",
-   "fonte": "Metrópoles",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRUs5U0RrNktuM19BdUNVcTAxVVFBVGpVaHIzMjJFWkNiYnJUYndFMXBMeUpuUk9IdWpoTHMxQjhGdW9FaDVwcXM5Q2xaWWVUN3ZZcGRJZkVIOTNMWGpWd2N6cFVwcFFKdUJnanRSZG02WGprajZ6TTFEWmtfSS1GRXlldGVDMTExQko1RXpsRHg4dkhzMzI2Q1FJMnBUQ05DT2JCSEc2aw?oc=5",
-   "data": "2026-12-07T01:53:00.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1r404od",
-   "titulo": "Justiça dos EUA investiga ex-amante de CEO da Nvidia por suspeita de espionagem para China",
-   "fonte": "O GLOBO",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNDN0RVNSN2xUN1JwdWF4ZzdxeEJ5LVhSdV9lOVBWNlRhRHhJTDRxSVktN2IzOU85aUQ2TU5qMDFFTEI5Nk1sM01yT1RiMEoxSlNQYzE4VjF0SXRaUV9jWWtJNlJEUmlMUFVwQ0hmQjZuczQyMlBGVFo0V3pjb1lSNHNKM3N5NWdrMmVZSkx1RURLanU1R0w0bXdtR3JVRVZNVW9kQ2U2LXJTeVJZUktfdmJDcmhSbzlITlVibktvSmNvVWQ1MXY5YUxNN1VMQm5tNFdVcEpQNTlENU4zbHJUczI5Z3g5T0VpcmRiWEdvLW5jUdIBgAJBVV95cUxNcGZ5dnB3MVhUNlpqcWtocmlnU0p2NksydVo0MjY5bjFMZmxFZlVseEdoam93YlZQZVlRUzNEdXZjQmh5UHdHMk9rVnR0Wnh5akRMOV9Vclh3VFVTNWZJUVBpMTlfVEthRDJHNU1yVEVXeDRDUlV3bHpOYWV3Q0ZIWm9EWGJYUFhPZWVTVEpsZFlnSGxxTU1tcUFlam9KTGpvN0FlOWRmZ2t6UzRUdl9Yb1laRWpvRnFNaEdSc29uVERKSnR3cS0xVVVxbXZrdWJBWV80VEx5c2JDNWFvZ0hfOVU0bFpyUlA2R3NiNUhwRUt3aW5yM3c5d0pDSy1seWlr?oc=5",
-   "data": "2026-12-07T01:17:23.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 9,
    "marco": false,
    "avisado": false
   }
