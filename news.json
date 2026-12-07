@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T17:00:39.282Z",
+ "atualizado": "2026-12-07T17:30:27.348Z",
  "agendaCal": "2026-12-07T14:00:36.558Z",
  "eventosAvisados": {
   "dig|2026-11-17": 1794946650326,
@@ -68,6 +68,42 @@
  ],
  "itens": [
   {
+   "id": "onwgk9",
+   "titulo": "Petrobras e Prio arrematam cargas de petróleo do campo de Búzios em leilão da União, diz PPSA",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSlN4eHRXTWVrNi16UXAtVDJFX2ZnWENvbHJJSExBbUM3eW16TGJ5ak9zemNOSHVSR0ZkaDh5VXRBNXVNR0hWWmtnREZQcWN2Q0hlUXNjSDJJdWlaeWdzZWY1VlNOOFh2eVI1NDFjcFFmOV9VeUdjRzhDMm1fa05QTTZ6VDk1R01NLW1Ud2VmS1U4RkRPSS1BbkltZ3FDektJbGJ5OHNsTVhIOEJZVEx2S1dha181VWxhcUkycXZacnFOVVRHX1NPV3hETnZzaUhCSEx6NS0zZERCa1ZIaVdPS1B4aW5aWjA?oc=5",
+   "data": "2026-12-07T17:23:17.000Z",
+   "cat": "Mercado",
+   "empresa": "Petrobras",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "p494rm",
+   "titulo": "Amazon lança recursos de notas do autor para e-books Kindle",
+   "fonte": "Jornal de Brasília",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc29teVN3SnBUSk03cGZ1RW55Q3dSbWZSZmxyUkZ5Z0V1OUM1MWRQQy1uT0d6S2V2SjB3TmU1X0FQQWdtTEE3Ny1fNVJfZDdJVXFvd0xjcU8tWmIzSG0waEJoUUdlVm5iYkZNMUx6N3Nld1BSbGJZQlRITnBzdklWVVVZQml2N2M1QlE3RWRFZWstMGlnU182cFlRM0hxUGNwS3dRaXJZOFhZaVJQZDlwWmZKZ3ZLVkxMYkNQc2FfZlI?oc=5",
+   "data": "2026-12-07T17:18:14.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "m82tsl",
+   "titulo": "Dólar derrete, Ibovespa dispara: quem é Felipe Salto, novo nome de Trabuco na Fazenda",
+   "fonte": "Suno - Investimentos Inteligentes",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdk9KNGpBcHJ0YXlkQmFaTHdmYmRMalp0WTF6TzREcHZWODFVQkZ5Zm1Sd1lubUZqeHlMYjh4dGVxaHNwMEU5d2V6UFJGbWhOV2Q1RDFlREdzOGtTSFRrY3hQTldScUlHb3RMSG5tMTBBNnBveWhGcGdXdnZjWXZGX29Pc9IBiAFBVV95cUxPazNQRzBVRk5ZcmQ0ZG83RHA4aS1OcjRQNzFpQkViR3RnSUZtajItcUNGTXNtVzJxeVRJWUswQUdkMEEtdjU0QTQwSWZnTVhXRy1DV2diY1dXSFJEVmxVNWpDVFZlTHFmYnhLNWp0bzJsWWtYQjBiTWFyOGs2TTJ4M1NUOHFUNTg2?oc=5",
+   "data": "2026-12-07T17:15:12.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1ua1qgt",
    "titulo": "Denúncia contra fundadores da Uncle Nearest por fraude",
    "fonte": "SpaceMoney",
@@ -124,6 +160,18 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "3gqdmz",
+   "titulo": "Tesla e SpaceX desistem de fusão bilionária após impasse entre empresas de Musk",
+   "fonte": "ISTOÉ Independente",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mWE9ldzJsWjZIUlAwLTUzSE9zOFBSSXQ1ZWJTd05OVE1BZlV1Tkl4X0s0MFpqdkZtOUNaQ3BPMU9mRE9URFlKYmJvLWtOSGtUWldUQkdlMUlsUUlkWXpCQzVkRXJTX3BROWhYWU1QSGloUm4zbHlkVG13?oc=5",
+   "data": "2026-12-07T16:18:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1822,54 +1870,6 @@
    "cat": "Risco grave",
    "empresa": "",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ef68ws",
-   "titulo": "Guerra dos chips de Washington vira crise dentro da Nvidia",
-   "fonte": "O Cafezinho",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeGVQVC1PZkhXU0ZqLUlHb2hOaVhieUZpVEwzOE5OSl96N3BMX3VyZGdoWnJFdDNqa0ZKZzNJVmRpV01McU9KdmdzTVVHWjA4SlVDb3F6dmJoSUhrQkQzUFEzTGhONlJIWkdJNkVrNmVfSXUzTVpGRkZDb2RhSjRXb2p3c0Z5aVBJVklGR0ZlVXoyakpNU2d4YTNIMUh2QdIBowFBVV95cUxQbXdwNnlYWnFjM3lPVVFfeVFGZnZpR0YyMlN3dHhVbEF1NENub1hpLTJpaVBtQV80Mjl5MFJJM1QxTFJublZxdXlLbzNxZXlHMWNCRGtKVTRFRm42LWZnWXZqSTBGeUlDWndFRjBMdk84eUF2dzJKMXRUNXFlOEl1dHZpYzBRemZydmFRVFkzRU5lSEJlZ3hnS1FXSU5BWnZobWZR?oc=5",
-   "data": "2026-12-06T11:55:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "s6kf2r",
-   "titulo": "Trump apoia investigação forte e breve do Congresso sobre a Nvidia",
-   "fonte": "O Cafezinho",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOGdoUGNsTUxaRTZabkY4MXRTcGs1N3FfMTJFYllzcnhRcGI1Qi1kYXU2UC04X3JYTkluWlV0ZkI1ekREa3BIc0xZOGNQamVENjZUN2NWTnJlX2l1U09STjlfSEo3RGRad3ZnUTZVWHcwSG5lQXFCamJOS2ozYjRvLVJyT2hBVGNBMThLdTZZYUNCcFdZbGdfeF9oTFdpRlR6TWMzbENXZDXSAa4BQVVfeXFMUFZ0SGNSaW90NktYMjF1UnRjZkRuNzhBUDkwUEY5T01tM3kyd2Vidm9tcVVsOGlVZEE3RXFpYl9UQlVkQTJ6N2pYTTRNbGMtYVpYcFRjQXY0V0RyMk1CRVFTZkdKYmZ4V3V2bXZqQkV6UTR6VXlaRWh5MW15X2RQNmgxSUM3QkZub1c0Y1VWenhDOFFQbEplV0tWNFZEeUZfaVh2SkRpR2J3dmFGZnJn?oc=5",
-   "data": "2026-12-06T11:30:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "91bm9i",
-   "titulo": "Real Investor aposta em ações a 6 vezes o lucro para 2027",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNWZwbVdLQkJmRVJoMTluY1VFd09RZzZKWVAwZWpTa085MGtlbGF5VDJSMHlzSzNiTWluZDBxQ3lGZmJVVHV5X0tTWDB3d0toSm16TmduQVlOd2tDYUlXTHZoSkMtcEV0U3R4RFZyb1F2N29YMzlzaldyYTl5Q2cwaDZzYUo5dHo1aU96OHotMEU1VmhPTnlR?oc=5",
-   "data": "2026-12-06T11:20:00.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1j3jbe6",
-   "titulo": "GTA 6: quanto a Rockstar gastou para licenciar mais de 800 músicas?",
-   "fonte": "Fast Company Brasil",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaURYcU9aNklTQmNpbmhSUk1tRFZPRHQxSmJnYjdjdV9odGlndEMwQ0pFamNQU29zaVprbGdxaGZycmgybWcxTXA3UnRRUzlFY05PNmtSREVMejM2QTE5eFhOOHRWM1k1XzcweVN5eDBwWnIzZTB4eW1DU0RjeGlKdVdxZHhUX1Exd25tdGFndUs?oc=5",
-   "data": "2026-12-06T11:02:37.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
