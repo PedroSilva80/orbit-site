@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-07T20:00:36.551Z",
- "agendaCal": "2026-12-07T14:00:36.558Z",
+ "atualizado": "2026-12-07T20:30:28.421Z",
+ "agendaCal": "2026-12-07T20:30:28.421Z",
  "eventosAvisados": {
-  "dig|2026-11-17": 1794946650326,
   "dig|2026-11-18": 1794996028930,
   "dig|2026-11-19": 1795082434933,
   "dig|2026-11-20": 1795168829696,
@@ -68,6 +67,30 @@
  ],
  "itens": [
   {
+   "id": "1c6ewj0",
+   "titulo": "Versão final iminente! Apple lança versões RC do iOS 27.3, iPadOS, macOS, watchOS, visionOS e tvOS",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONjNDR0p0LURTblIzWXZHN2tKYXNySnNqRk5od3V1M2k4aW1qSEhGOW1CQ01oWjU1ZHNjdC1MTGIwYTRVRlhOczc2c1VnRnctR2VZcE84NHB1XzRFWkxpMWdFbkpLQi1lalJmbl9GRV9MSGFPTDhnYUFCeTJYYnpVYW8zYkdzbC1HTXdpOTJJN2J0Q1BtUkZTdllxTklXMzFtcm1qUQ?oc=5",
+   "data": "2026-12-07T20:21:46.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "12wji20",
+   "titulo": "Vance afirma que governo dos EUA não investiga CEO da Nvidia",
+   "fonte": "Vero Notícias",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdXNsNE1kTTlWVnJ0MzZfZ3pPVzVzaDJFaXpFcmZRdGVvbTU3b2dmelRGbHpXRzZseVVTc19sb3ZTbFF6R2tkWm1TSFVTNTFUVjZBaE4zbEJRWjdYN2VtZTliZENNOVNRVUlfcElIbzlST3F0UTRFVm9RMDlOemxjSFc1SVlsX2RWTzFiRlpSa21HWG1BTFMw?oc=5",
+   "data": "2026-12-07T20:13:35.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "8syw7w",
    "titulo": "GTA 6: Rockstar doa arquivos de criação do jogo à Biblioteca Nacional da França",
    "fonte": "Mix FM",
@@ -128,6 +151,18 @@
    "avisado": false
   },
   {
+   "id": "4pasuy",
+   "titulo": "GTA VI vendeu mais de 1 milhão de cópias na última semana",
+   "fonte": "MeuPlayStation",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZENmYUNzLUhWTF9UUUxJN016TWxiNDFWMHZaclZoNGZNYWxib0VNVWgzSC1NNDlma1ZDZlpjRjg0SVAwTVlCZTVjZktIT3JjOWNuVnhuS1JfTFBVWGp5UFh1ZHBjME81LU1zaFAxOWxpWHVsZTQ1ZEd6SVBvZU5LSHEzRlA?oc=5",
+   "data": "2026-12-07T18:58:06.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "q19fgr",
    "titulo": "Investidor processa Nvidia após retorno de Jensen Huang, diz Bloomberg",
    "fonte": "CNN Brasil",
@@ -137,7 +172,8 @@
    "empresa": "Nvidia",
    "score": 9,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796675428421
   },
   {
    "id": "1hkqyoi",
@@ -184,6 +220,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "2d2kkw",
+   "titulo": "Em meio a prejuízo bilionário, Correios planejam gastar R$ 538 milhões em computadores",
+   "fonte": "Atmosfera Online",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT2t0NkxmQW93WTRHLXNnNFJ2cEo0RFlPYTRTUGJIUFppVUUwOVdYeERqUF9wemVLTUh1NmlKcHR4bGtMWW40R29GMFQ1V2wzajZwSVMzdlVZVGxyTHNINzlzVVBBMVNTU0NxMGRydDliUjIxanlYTHhXRWRWeVIwTlB3N3BpQ2ZQODdtWlhRVWVQYURzclU4eTI2LWNWUGVoekswRjdHdkI2VWJOYWc?oc=5",
+   "data": "2026-12-07T18:30:00.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1821,55 +1869,6 @@
    "cat": "Movimento",
    "empresa": "Banco do Brasil",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1i7dyow",
-   "titulo": "GTA VI chegou e tem mais: veja uma seleção de jogos Xbox que vale a pena conferir",
-   "fonte": "Portal Revista Kdea 360",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaEhaQi1BTXlpZ1N2T0RaTHZZMkJKcmxvNmRUb1R5QlNFeFpnR3QtMUkwcjVOQ3ZzUU9GN1Q4eVM5Ukh2c25JMjVSMlhuNDdWWmF6Tk5pc2lqN0pmVm5zMkRBZXZSMU1BeXhkVFpNNVhfOTlNcnVwcVBfYWJ4U0phb20zaWo2ZWRpRFdfUjZMcUxUTkpvc3Bpc2Y3TnhoN1lOVDl1SE9kZ3B1aWxTZ0E1YTRqZko2MHFtR0JFeDc4Z2NMQlE?oc=5",
-   "data": "2026-12-06T22:35:18.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ckj26u",
-   "titulo": "Não há evidências de crimes de Huang e Nvidia, mas investigação continua, diz procurador-geral dos EUA",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSEhSZXBrRnlIekpvU1Y1RG0tRTl3bnNoNldSeXYtYVdZam9adFFNQnpVdWFCOW0wQmltOVZEQXZERjlDeVJ6NWZPTmhjbEsxMFY5eDVaWkpZMXF4YnEtdjV4cmViMXFZMDJOWmJGY1pteklLLVhHaDBqbkNnUmtubnZMclZJWGNFTFZtZVZmbkZoNFBTZE1sRl9QN1Q?oc=5",
-   "data": "2026-12-06T22:35:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796601631140
-  },
-  {
-   "id": "1goyf0u",
-   "titulo": "Correios vão comprar 63 mil computadores em aquisição de R$ 538 milhões",
-   "fonte": "ContraFatos",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQzFQbFNSMFVZRnY4eTctWFZ0RU5xRDZKQU15ZDB5Q1d6VmlZeVhPZ1VzQlY4NFRPRXluaHZPUzVNN2RLRENaMkRaU2RxMUhKRjhacm1FTm5SWHRURlB3NGcwYjFJV3hPQldyV1R2eUFtT05fMXdiUG1ZbzNZWnAxbzBYOWhVVXFWMjliZnJpWWxuWkpQLXpxTm9XZy15REVTOThwdQ?oc=5",
-   "data": "2026-12-06T22:29:28.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1uwi63e",
-   "titulo": "Rockstar derruba quase 8 mil ports não oficiais de GTA 6 para PC",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbXZrSHQ4Z0gzZlZLYXpNQ2Z1Q1R3WHZRcEtGLV9xMHpzZUdpYlRJclA4a3JNdkdQMGgzSThvRVcxUTRqQnFkNUZXSDVqbmcxaXgzdlRlTlFkb0dlTXhERHhmUzFYZlF2T0cyUWVaSzRjVF9ScGh2emt5NFZqYlNlXzQyUEFuY0IwMU5MdXZiU3RraTZFMUhreUFVVy16eWFkZ1VMVmNVSW5vX2w5WUR1VHF5T0dYenN1R092ZTdnS3dPX1E?oc=5",
-   "data": "2026-12-06T22:24:06.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
