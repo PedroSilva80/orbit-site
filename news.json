@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T10:30:27.918Z",
+ "atualizado": "2026-12-07T11:00:32.167Z",
  "agendaCal": "2026-12-07T08:00:32.217Z",
  "eventosAvisados": {
   "dig|2026-11-17": 1794946650326,
@@ -59,6 +59,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1mebrqv",
+   "titulo": "Ex-astro mirim de 'O Chamado' comanda investigação do caso Nvidia e Jensen Huang",
+   "fonte": "Globo",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNczczdFFWR1RsOW5EdEctdy1Yd3hwWkpZTXkzeng5a2NSMXdQdHpxb3JTZUtJVDJnaVh4NDNUd19HeExxUWV3ZGpId1Rvd3JZZ1htSmp2V291TmNqZ1JINE5KWm9xdlBkNnBJU2VuMWZrWnpIajJwWTdDSTJmV01VWjNMT2owdWR5a3h1QWRBUXhDanNJS3NCcW5IdzV1Um80M3V4bjNTTEdraHRBQ3JpYjgxdUJoQ3VaNFpCbzNwRndEVG0wcUJOcDFwWUo3b3FsZlJfNTUtY9IB5gFBVV95cUxNekVwUWFrQzJ5d1Z6TWJ5NXBqbWNfSVE4X0dQRF9PMFFZOHNBZ0oyOTBsM0pUeUtzUFRuRHktbE16M2wyckNwTTJrb0FDQkdrN21kYzNWZk5McVMxcWVZamdiVFZDNU5MN0xHZVJfd1ZpT3lDNFlzZWxwTUs2WExGcm1YcGVkeU1ubWl1RHg4d2hTZ1pLaVFfcmNoRzRqVC1IZkh6SUo3Z1lxc2VyUHlTendMMlhLOEVYLTc1ZURpY2QxejNMT2Zack9XbFBtMU5FTFY2TUFFeXNidFJaQWhjNHkwaHRTUQ?oc=5",
+   "data": "2026-12-07T10:14:06.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "wedmit",
    "titulo": "Day Trade hoje (7): Ibovespa tem 4 quedas seguidas e Bitcoin futuro despenca 15%",
@@ -212,6 +224,18 @@
    "cat": "Lançamento",
    "empresa": "Amazon",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "7ge10v",
+   "titulo": "Disney conclui compra da 21st Century Fox por 71,3 mil milhões de dólares",
+   "fonte": "RTP",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX0VrTHlmSmhhZ04tTUFnRzVxQUkwTE9ILTFBeGdUaFpJaURTMkx0RXRfRU10RjhYNU5hNkNQY3RLd1AyVVc3V19ZTHFzRndMdFdTUFNvdW1TYzFXT2RIdmVrMzBVQUJhT1BVM3dmbV9xWXBPVHpZM0Y4eFJ6aTItWVRHM29DZ3pEWnJjdjV1M0xUOWtXVXRPWVp2VlhwUDh2Ynk5T25pSTlWQ2pPcGNMN3JZX3Z2ZVlyYlBB?oc=5",
+   "data": "2026-12-07T07:14:43.000Z",
+   "cat": "Corporativo",
+   "empresa": "Disney",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1843,30 +1867,6 @@
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ubxzmp",
-   "titulo": "Posição do Cofecon sobre meta de inflação repercute na CartaCapital",
-   "fonte": "Conselho Federal de Economia",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91blVjei1PWHZpTmRoMHl2UDNOOVBHT3Y2X0JuOXhsdTRCd0NpYkxfaWNhX3ZscVlVM3pxQTE4THJoeUtybUYwYjM2QkdLd1Zu?oc=5",
-   "data": "2026-12-04T22:22:36.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1x5cnqr",
-   "titulo": "Tite deixa comando do Botafogo após rebaixamento do clube para a Série B",
-   "fonte": "Vanguarda do Norte",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkhYRVlhTWlRUjQzQm5WRG5EZTZiMXQxdjliUFJoXzlOU3MwSWRnN3dEQ3N1OElyQUVDM1BpZ29QTzRzVHQyTmNGTDhNWDhjYjJHd05JS0owRjJYY2YzQk9oWGZxRUotSnJCZWF0SlFiOGFTaWdGd1lWaU1Qby1UU1Rqa01HX1NxQ01fZ2F4aGl5c1Z0WjhyZFBVVVNLV0hTRnFEY1Zwbnk4YjdBZFB5N1g5dw?oc=5",
-   "data": "2026-12-04T22:20:51.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
