@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T15:00:34.959Z",
+ "atualizado": "2026-12-07T15:30:29.535Z",
  "agendaCal": "2026-12-07T14:00:36.558Z",
  "eventosAvisados": {
   "dig|2026-11-17": 1794946650326,
@@ -60,6 +60,30 @@
  ],
  "itens": [
   {
+   "id": "nmvqij",
+   "titulo": "BHIA3 adia divulgação do balanço do 3º trimestre",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS2FRVXZEX1JRcmdrR18zWC1NaGhCblB1Um9uQ0tIVmxKS2NOWXpqMkUzdTN0T1BSc1NDajhQRnUxM2JuV1RCbk8zUzBhSEZHbm5KcjAycUt1NlM5Y2NrWlBRREFQR2o4UV9YU3ViTGJkYk9LaGlUSjZlRUMwa0JPU2VsRW51cGQ0cEhOYkFsVlNKUlBLVkE?oc=5",
+   "data": "2026-12-07T15:10:17.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1v4dhz9",
+   "titulo": "Tesla e SpaceX deixam cair fusão de biliões e mercado penaliza a fabricante",
+   "fonte": "TugaTech",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUFNNLU5RN2lCTEtkQklPd3BmZld3bXBxdjNkTFVHVXE3cmkwM0Z3Wmx0dWVvZkRoSFdtbG15emVrcjYyTEZYU1oxa2VlM0FYSGZ5RU1LZjZHTW56XzJ1RDFLVmRiR1lHOEJOTmltOXdZM0xHSmRjeS1oM1RGcHBFUE5yUFlYMjY0ZGswbWt6NmsweS03bV91Z3pOelpudHMxV2NJYTNqTUoydw?oc=5",
+   "data": "2026-12-07T15:02:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "z6byqv",
    "titulo": "Quem é Greg Brockman, o cofundador que ganhou poder na OpenAI antes do IPO",
    "fonte": "Exame",
@@ -77,6 +101,18 @@
    "fonte": "ADVFN",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZFpnbTlJVGtZZ0ZYbWl1ZHhFcmdPYXN5M2JOb0Z0Q01ISlMybFl2VHpUQkR6R3p5bWtVYWpoangzanVUVWVJLWh1OUI3b3RoNWFwV0lfU1pIMjRnaWxIQnc0WU9xYUN1WlJkejFNc3pZLXJUZW9RX01nUXd5dlhmbUlISkZ1OUZP?oc=5",
    "data": "2026-12-07T14:46:47.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "fppgnw",
+   "titulo": "Tesla e SpaceX encerram negociações de fusão: um panorama do vasto império empresarial de Musk",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EVVctMFZTVi1jRFpsbnFsSEpWS3RrdXhqVUtKX2ExYVVFZnlwQUJJcDBBcXNmWkc1TlVSS21saTBIcnE4N2xOR0thR0tjOG5FSm56MXViTTVZNUJzRW92M3B4Z3E2U3ZCU1ZhZHFkNU1RaGRBRXM4?oc=5",
+   "data": "2026-12-07T14:34:53.000Z",
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 7,
@@ -492,6 +528,18 @@
    "avisado": false
   },
   {
+   "id": "wmk3kc",
+   "titulo": "Ações da NVIDIA despencam em meio a crise jurídica envolvendo CEO",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ2oxY2lhOU5GQ0wzUGw2Y3hRVmNuckpNNmxFUk5ibEpXc29HeWdWQjFiTmtVcjRiTWVERGxvSXJkMy1MM1MxeFp5QjhJemIxdHc2Q2VKUFVIU0ZWbWtXbUNJSkRLYVpKWHV2bVlRUk5UWS1vR0JuRFl6WDdmR3NReGdxaFhRUTBIX2pnM3FJb2FvWEFtcEhxdTJZYnI5Znc4RFc0QjBiQ0tYNHNWRHdUcVoyeHBXRW1UZE9SMlRvT1hLLWpn?oc=5",
+   "data": "2026-12-07T12:10:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Nvidia",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "f4x5na",
    "titulo": "Rockstar lutando contra GTA 6 pirata, jogo do Homem de Ferro e promessas do Game Awards",
    "fonte": "Jornal dos Jogos | Substack",
@@ -656,6 +704,18 @@
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "rjecwy",
+   "titulo": "Samsung mira aquisição da Modexus por US$ 15 bilhões para avançar na infraestrutura de IA",
+   "fonte": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOclZfWjREY0lXX01SWXRFNk9Rc3FRSTJIa2sydGtVRlAtUGlZaHdHU0dXN1hpc2M3YkNsZDNfcVJKaFl1RWZpdDhFT0xVU0k3N2FGREJ4N0NsemRzZ1BQUFZNTkdFeDF4bXlPVDJzSVRMVjhUY1JJaU1YZkVzbjZmd1JFNld5STQ?oc=5",
+   "data": "2026-12-07T11:28:19.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1804,66 +1864,6 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ge3uog",
-   "titulo": "A Vinaconex (VCG) planeja investir mais de 531 bilhões de VND na aquisição de ações da Thuong Dinh Shoe Company.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdXhadG94ZlBHMGh2SEpJaVZHbVRoZWlMWFA0UVU1X2t3YlFVY1RTZzBsd3hKUjhKNzV1ZEpsYko3YnVNN2NoZW1Sc2lyQ1g4aTEzbVJRWlJwZGhlUWgyRXh6RjNFd0JjODJuY3NDbkN3cjUxY0llckhad2MxRkptNDcxTGZoLUZYTTBLbzQtZGpHT1JmTUV5SkdWb0Rvdw?oc=5",
-   "data": "2026-12-06T02:04:19.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "jsbngj",
-   "titulo": "Nova série de suspense político da Netflix não agrada e bate recorde negativo",
-   "fonte": "thunderwave.com.br",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZkd6d1lEaE1VZkJvNVRadGdIV2tRUmtLcTVXWEtfbTAzSy1weGZRVkV3Y2tDbzhrbDV1LWJYVTdlRGdSMV9vR1BPVmdqc0w5VnJNc0Z2UENSeGZJbW5OREUyQ2tuMnBQcTgtaGxxOTNFeGE0eTJQSFk1UjVzVnJyLVNjZkVNS1lvMGlzVW5GTGVJa3htR3FJ?oc=5",
-   "data": "2026-12-06T01:49:57.000Z",
-   "cat": "Movimento",
-   "empresa": "Netflix",
-   "score": 5,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1cu9xz",
-   "titulo": "Botafogo demite Tite após rebaixamento no Brasileirão",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93SkdSVE9LbE5GeEFNVFlmTTctUU5qZTlGWTFWT05nZUZYenQ4alAtTFlud0dsaV93TTZ5UGVLVEkybVNzTzdTdXdNenE1UFZkbFpobWZDZWtVNTlQcEl0NVE3UmpOdHFKaEJnbQ?oc=5",
-   "data": "2026-12-06T01:29:00.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "tfl6v4",
-   "titulo": "EBay rejeita oferta de aquisição de US$ 56 bi da GameStop",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRDVXaXJzZklDbW5TRW8tdWxDRmNSTTJJNGxZblZZRzYtbGFUWUg5ak5MUDJMU29nWnRnbVE5M0FCTlZ3RWNBR2Z0Qi1TRUQ4S3Z3LVFPRVkwNExDOUsxSVlUdU82aVdXUmY3bDlsdWFzbzZlSVl0cXBxd21nOTZMRkl1MjZ3OUQ3cjdKU0x5bWh2NnlVNEdzcEdlSlZNM1U0bkxBdThMSEtCS0o1eWpV?oc=5",
-   "data": "2026-12-06T00:45:55.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "l44huc",
-   "titulo": "Compra do BRB pela Caixa repassaria prejuízos a contribuintes de todo o país",
-   "fonte": "Gazeta do Povo",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbVM5OUgxRngzTGNaX19iQ05QbjZYU0xVdW4xdXBwTFQtcWhnZnZVN1ZyQm11eFZ1M3BCTXpJSzZPWk5FRHlBaHo1VDhqUGpVRDJYTjBTbC0ySG9vSDVrRjBtZjZ0NHlPcF8wbU5GblJSbFk0TmFmTWgxMDJmZ3hXSUxGZzM1WDZ3dXg5dFFFNThyempZc053eTZXeThCTFk5V21kbV9wVHhBX2tpelJGcmpuNFlwQQ?oc=5",
-   "data": "2026-12-05T23:00:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
