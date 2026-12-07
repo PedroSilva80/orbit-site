@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T14:00:36.558Z",
+ "atualizado": "2026-12-07T14:09:43.895Z",
  "agendaCal": "2026-12-07T14:00:36.558Z",
  "eventosAvisados": {
   "dig|2026-11-17": 1794946650326,
@@ -59,6 +59,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "ej81sn",
+   "titulo": "Petrobras recebe plataforma P-80 para ampliar produção de petróleo no pré-sal",
+   "fonte": "Brasil 247",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOalVQQjNRU1BpZDFoenpORjFCZHJBVUpTZGwxN3AxMm91V3RHbF9DR2xLVmVDQUktcHBoUWpkUXFobjgydWRRZEhxOVROTUNJdUNsNFZ3M0F0ODZXM1BsQVU1dnpfOWFRQzRoenJsU0MxSVRzT2cxeEFRXzFqelBCMEVxMklKZ3d3VkJDMVlxdjE5blZmMnFZZjNodlhYNi1BaENsM2Z0MzFNRjcxOHd5U1hacw?oc=5",
+   "data": "2026-12-07T14:03:34.000Z",
+   "cat": "Mercado",
+   "empresa": "Petrobras",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "szq14d",
+   "titulo": "Rockstar revela nova abordagem de GTA 6 e aposta em relações humanas além do crime",
+   "fonte": "ojornalismo",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUXozUEpyYTZkZjVuTnNjMDlKUkJEbzJhb19xY2otRXF6a2kwa203QVdnTV9zU19rSEwxTnBnN040ZFZnRE4yR1o3bVJCZHVydDJEc3RHUy1KUG9uc2w5Ukd0Z215dEhRRmo0QnVZQ2ZWcVdnSGdhdmRHYjFEY21EZk1aVkZzaC1za2RaVHBuNTlCMjFUMjA5MmVGWGNMQkhaMUYwZU16QUhIOTlvWjFUSHlQSlRwXzJaMmt4WDFZa1g4RVk?oc=5",
+   "data": "2026-12-07T14:00:13.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "xt1h8s",
+   "titulo": "Falsos instaladores de GTA VI espalham malware e roubam senhas",
+   "fonte": "SempreUpdate",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVlZbGoyYUJvSHJscHBhTlp6Z2RPMlRVX29vZVFsRk1ZZ2MzWW5Wd1NRbFhRRC16REJYblp4alRlelczRExORG9EV2ZvQ3A1VVJmSjV4SHRDQlRPelFvNS0zNmNZTmd3LXZPX2d0dnQtcHMzOTF1R3NqNGw3ZHdrMw?oc=5",
+   "data": "2026-12-07T14:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "rcwvph",
    "titulo": "B3 destaca pacote fiscal de R$ 80 bilhões, Selic em 13,75% e juros nos EUA",
@@ -584,6 +620,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1m6zmc5",
+   "titulo": "Autor de port pirata de GTA 6 teria sido preso após explorar falha de tokens ilimitados no Claude",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZHlzY1d2TnZpU2NLUVFvQmw4ODBSTjJ2WWdqNm9NSDd0LUlHSzNvalpDZURDNU9Hby1lR29BNlUyOWVSX1pPR0RpdUJndWRqVnlaWDJGSW9FRzN4X2lObERMSTRLYXg3MGMydVhNaUwwZ2ZhSFhVRTd4OEhqbUpCWFhKcHZlTmE2UWRsYmIzTmdoXzc4eFZVb016aTJBMVVydU1lcUw2R1VmZk5iOFJOUWtSV1JOMnNlY3k5VWVwUU1zN1FXX3ZkdVNVXzNQNFI3dTd6QkhGbTZGYTZTTEMwbzNR?oc=5",
+   "data": "2026-12-07T10:42:48.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1815,54 +1863,6 @@
    "data": "2026-12-05T18:00:00.000Z",
    "cat": "Lançamento",
    "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1w6144z",
-   "titulo": "GTA VI, Spider-Man 2 e mais: selecionamos os melhores jogos PS5 em promoção agora",
-   "fonte": "Olhar Digital",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTzJOTUZMRnJINXdraHlzT05UcDlFR1hrNm0xTUM2N2xZd0U1OWtZZndvYzFKMVY5RGRucm91bmFPQ0JkdmpPUmFkRFQ1REJYMFNXZ3hMMmNDQnNvUmhBQzNPc21Zcms3MmhpanA0dGJGZ1BBQnpCWW5FdTZlTFNIbVV6M0hLVm9IOER4aEl0ZmQ0M2NOcnkwUkFPTWFESUlqVThiRHJuSWtxSjZNN0N1TC1kTTE4NVdvaHJuVk5lcGhSOUg1ZzRScw?oc=5",
-   "data": "2026-12-05T17:45:14.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1a84tu1",
-   "titulo": "Fraude com agente de IA como o Muse: quem é responsável",
-   "fonte": "InvestNews",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tUVg3RFdYYVNUZ0NEcDZncG5yTHlCUXNLTkZsRHJfQVNkcmk0MXNJeUdzODJGZlZYWkRId2tMS05zdDlyeW9naHVQTWFkSm5lVWFQUFBDQ0s2N1hjaURoVi1jdGw0UEFKTW1iczF4SWVSQ1FXU0JicElDek5IQdIBgwFBVV95cUxNWjlIRmJmeXFsTWRtbjJ5N3pFekI2MUpGNGtEQ0tJZy15eG9YUkQxNjJIVzBRYVdsZTdMY2JDWFFVNzhXVXJaYlNiMzh5Nm1sU1BUc2FqeG5haXRmNm0wallwMGVSRDRBbVJfeXNCNU9uXzFBb0ZXSTNVRGEtRkUyUTA3Zw?oc=5",
-   "data": "2026-12-05T17:34:45.000Z",
-   "cat": "Risco grave",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "bvdnmg",
-   "titulo": "GTA 6 no PC? Take-two deixa escapar informação de possível lançamento",
-   "fonte": "Metrópoles",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcnFqYS1iLVYtZmREZEtTcEtxcnVIdmtnY0JyUEFhd2p4cUFsa2gzVFdkZjNmbTZzVmNUUUQxSWNKbkd2aW56RVlhN2h4M0d1ZHFZODVFSTNWRDNicTFWMDdaNmY1TFd3Snl4MUFNZ05iN2RGQzZCM240NFZIMlBqaVg4TlVkc0VZRnZJbWtzMWtzTEMyTldfaDdRay1NbUlMNE1yaThpUUpoYjdoOVVsamZVSHhZWmVTX0JhYg?oc=5",
-   "data": "2026-12-05T17:34:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "p615j2",
-   "titulo": "O GTA VI leva o capitalismo a sério",
-   "fonte": "Esquerda.net",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wbkYtZjlrTE9ZbU0yY1VwUVdfaXBZazNqelZoeWw0NWZMd3otQk03UVFqTU1NcVpaOF9kWGdRUzFjcDBlV0hvU0hkTEx0TjJxMXNYT1dxNzFOVlA2em9JaHBkeDhUWmswd2gxRjFRSHM0US1wX1RZY21POA?oc=5",
-   "data": "2026-12-05T17:31:25.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
