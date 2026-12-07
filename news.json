@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T06:00:32.987Z",
+ "atualizado": "2026-12-07T07:00:30.829Z",
  "agendaCal": "2026-12-07T02:00:30.571Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -59,6 +59,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "13p3r63",
+   "titulo": "Vice-presidente de design da Rockstar: GTA 6 é tão interconectado que nenhuma correção jamais ficou restrita a um só lugar",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVlJjNkFEWGdabTk5TU5wVDdfSGhONmZmdlB0eEhsa1VldWZCZnl5YjlyS0VuSjJiUXVqZklhSlJpVzBpcG82STJENzl3WDBqc3hSR2FWTFNhN2ZvbG9GQ211Rl9ncWVxbzZzXzJfYktxQkdwVlBUdzVmX1E4dWljRjVmclg0eDRZUmtDTjY2d2VrMjJKdmpTaFBreVpGdVNtWHJ2am5LbFdobnlHdnMzamVhbjVLNW5fQWZIRXNoYjlXUjRpdkl6LXhvcjlDYTlZXzBhVk8wd1M0UmZHV283ODVyZFVudEdPOGVsR21Mc3h3N1VxSXJEZmFmbw?oc=5",
+   "data": "2026-12-07T06:45:33.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "98w7kk",
    "titulo": "Bolsas de Taiwan despencam com revisão da Nvidia e perspectivas de IA enfraquecem",
@@ -1853,18 +1865,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xf0qkn",
-   "titulo": "Tesla e SpaceX avançam em conversas, mas seguem sem acordo de fusão; entenda o impasse",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPakdQdWhSSWVZX0lXTTVMbG4wRU9yZ1k2SjNtMGRrSGRJMjNqR1daZFlENXc2alNYN3dkcEVFcjdPazA1ZDhIenN2Q1V1ZU9meXhTTEc0UHB0RnRudlpweU8zdmQ1dV93R2owUkVlU1lUcFZkdHhNYzNIZFlaZ1pJRXNqSnA1NGJYUE1sVE0wUHgxVFY5RXpTYlU4LTBJOEg0d1EwdjRqNVVkQQ?oc=5",
-   "data": "2026-12-04T20:03:15.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
