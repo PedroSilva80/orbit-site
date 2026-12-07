@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T14:30:31.037Z",
+ "atualizado": "2026-12-07T15:00:34.959Z",
  "agendaCal": "2026-12-07T14:00:36.558Z",
  "eventosAvisados": {
   "dig|2026-11-17": 1794946650326,
@@ -59,6 +59,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "z6byqv",
+   "titulo": "Quem é Greg Brockman, o cofundador que ganhou poder na OpenAI antes do IPO",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUnB6eWVReUxGNGpaZ1lQSnprSTFtblZPUWNaYlExUVN2YVEzU2ZfaVk0OUpPeTZhTTh0N1VrWnRzSzY3dDdnby1zWFJQLWNwdzFwVTRCZS1qWnNLajZBM054VVpWMkJXeEMzOHp5MXhEOWFZMzh3cjRDa29xRXA3dFpmMGVLNTJtM1lDWlU4VFk1aVF4OGE1djdkZEJqanNuRi1Ldl9QWHlkUDlnUTFuVEtiMjR5QTQ?oc=5",
+   "data": "2026-12-07T14:54:35.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 10,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1d497jt",
+   "titulo": "Ações da Tesla caem após fim das negociações de fusão com a SpaceX",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZFpnbTlJVGtZZ0ZYbWl1ZHhFcmdPYXN5M2JOb0Z0Q01ISlMybFl2VHpUQkR6R3p5bWtVYWpoangzanVUVWVJLWh1OUI3b3RoNWFwV0lfU1pIMjRnaWxIQnc0WU9xYUN1WlJkejFNc3pZLXJUZW9RX01nUXd5dlhmbUlISkZ1OUZP?oc=5",
+   "data": "2026-12-07T14:46:47.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "a0o2ia",
+   "titulo": "Wedbush reitera recomendação da Tesla após fracasso de fusão com SpaceX",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONTVGRGpWUUlaVG40WlVpZTlsY1BuZksyTDJIZDVyLVNITDFIR3dPSjVaMERJc3k2STl3VlZtZVhMQlZkdDJ1NXdnWUhaOFVJQkhnem9jWnAzY1VkNlFzdl9iUW05V0dzU2xGb0tXZjZGME1rcjRNbFpBR1pYUGxFVU54QVpTcWZzcFQ1QzJQWVJNelpEV3BzOWEtQmNyM09xOFdVOGswZHNZVXcxWlBnOVB5QnVKVkdrNjZNS1I3TmVBaGxoVWtiNG9R?oc=5",
+   "data": "2026-12-07T14:30:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "14lf7pz",
    "titulo": "Thomson Reuters compra a Qive, de São Carlos, em SP",
@@ -213,6 +249,18 @@
    "empresa": "Nvidia",
    "score": 8,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "18f3iz6",
+   "titulo": "Arquivos renúncia na Vale",
+   "fonte": "Agência iNFRA",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92eGJNWVdmU245aEVNaUVxd0ZXZTZ1MnJ5NXJzYU1YZFVqc0VObjI1aUVGdnZPT0RDZ1h5cUhNc1J2cEp2Yk9TR2kzVE1KbVVIelJ4UVFqSHd6SUZVMlNIWg?oc=5",
+   "data": "2026-12-07T13:17:52.000Z",
+   "cat": "Liderança",
+   "empresa": "Vale",
+   "score": 8,
+   "marco": true,
    "avisado": false
   },
   {
@@ -1816,54 +1864,6 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "bkhbl1",
-   "titulo": "Kobori propõe mudança na meta de inflação e controle de capitais para acelerar a queda dos juros",
-   "fonte": "Brasil 247",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRnItU3AyZ2hzU3E0b1JpWHJVVzRGbmdlMkJCclhvcUJLUXdBTW53dzRhUWNwWlFaSURCaHA5ZmNSMzFmOUtPalZ3VkFGLU9hSnVOUm5nNW5qM3FIaERSc3JJRTllSEJsUUtaQWI2VURzcm0wLWxUbVlfdzdta0pJVURDd3VfdXJITFpVVEJfcTd1cmVyN216N2VQQmMwZ0hEVUZ0ZUpPaGdNUDRsdm45RTZ4QzlHRU5Tb1VkSVRVQ3BZbEdiMGxNRzJCTkpPTVJC?oc=5",
-   "data": "2026-12-05T22:38:38.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1bip17w",
-   "titulo": "SURREAL! APÓS PATCHES, GTA VI NO SERIES S AINDA IMPRESSIONA CONTRA O PS5!",
-   "fonte": "Xboxers",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNXM4QU1uRktTOFRRZDJGZkozZ0pNcGxBZkVRRVNXaXdMOWtCY3d0M1pURXh3bVgxd1o5YlRHSjViczJoclZBTEJ2d184RlBGVzJQNS1EZEJZOTBOZF9Lc3NZNWNQU19NNW9Wb0lSYmNrRUJMaUJZbVIxQVJDa2ZQZnVoQTdWVHdZTThYV0ZpeGZRdm5PdlM3QVNR?oc=5",
-   "data": "2026-12-05T21:50:09.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1kmj0f0",
-   "titulo": "Saúde investiga surto de diarreia após lanche coletivo em escola do DF",
-   "fonte": "Metrópoles",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS25ZZTNfbk1jV1lkZ0NLaWs2Q3d4M1dCcFp4dkVhUFFiVXpubDdmRkZpb3dJZWQwd3g0a0FYS091X0FqaVhRTGc2ekxmbzBqSEF1djRrSk1HSDltUldpaFFRRkNGTmtVcFBJRzQta2ptRDlQUktZbFNUUFdvWkNldms1UEkwUkVSUDU4ZlVGVGVmNkMyd3FfMXNPVy1KQ1JPZmdiT3hucGZOQkRVRHljcktVamg?oc=5",
-   "data": "2026-12-05T21:38:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1k6hv6f",
-   "titulo": "GTA VI, Resident Evil Requiem e mais: os jogos de Xbox que estão em destaque agora",
-   "fonte": "Portal Revista Kdea 360",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN1Z0ZW9mcTdXd2xBc1MtQ2hGc0U0UXdEZWVvQUN3S1hSWndpaGk0UlozRlN6Q05aZlNWTmtlbUFPRFF6RnhtZW01a3M5Sk5BcjdtLU9NbHRaTzlZcG5SRnlKOW5aSkEyYmNJaEtTVkQzT2Q0UEYtVnFFN3JjSm9Zb2IwLXQ1R3pCLXlVY0JyRUZBT2RVbXFlNldwM01IanZLOHE0Yk1GQjY2RkdtZnBwZlZJTnlnb3BXZDRNWlVqWTBidmM?oc=5",
-   "data": "2026-12-05T21:07:56.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
