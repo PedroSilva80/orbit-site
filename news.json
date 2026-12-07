@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T16:30:33.245Z",
+ "atualizado": "2026-12-07T17:00:39.282Z",
  "agendaCal": "2026-12-07T14:00:36.558Z",
  "eventosAvisados": {
   "dig|2026-11-17": 1794946650326,
@@ -67,6 +67,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ua1qgt",
+   "titulo": "Denúncia contra fundadores da Uncle Nearest por fraude",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUW55djAyY1FjMDJ0QkFwY19xOWEwWXRoQlpKajA4UlFRMGU5NzZTZzZYZ0RIT1R2dEhGTUI0TE9sSElPWHZ6eHliaG9RZ0tpdU1VWUdLem1YSXZlNEtLQlprdk10X1N0cUJUSEN6QUNBM3FuZjItQXVQMFA2cV9yTF8wYzUydXU1WFZodl9RQzlIT2Q0TDNGVFJR?oc=5",
+   "data": "2026-12-07T16:53:24.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1y4xg4v",
+   "titulo": "Tesla (TSLA) despenca mais de 8% após fracasso em negociação de fusão com SpaceX",
+   "fonte": "Guia do Investidor",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbndWTHR6TWgzdGR1cFNIN01uMTN0eVk2c3hCT2JSRnZFYnBwT3VDZk5tTjBxRHNHdHEyNnpWOXZQbE9ENm1WUzcwNnVnejhwS1JOb0poS01La3VWRWFVd08xVV83UjNzRmJaRUtQcWV5M2gyZzRKWWRtNmVDUU9LOXlpOUVZeG5XaGYyWG00VGFBRlNycjVZYThsSGdlRURCQ2NKQTZURm1MbHNMZm5ObHplaGhzS1F6QXc?oc=5",
+   "data": "2026-12-07T16:52:04.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "xb5dtc",
+   "titulo": "Tesla e SpaceX desistem da fusão e ação TSLA cai mais de 10%; veja a conta para quem tem TSLA34",
+   "fonte": "melhorinvestimento.net",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wazdhYWNBRWVvQ1g4WWl6RE1fRThBSnpnLVBGVTM5dnFiejU1ZWk1VkNpYzFOTFdTV1FvOE04SWRvNDk4azctV19OenFiR3NzMThLNkRlRzNKdXd4MGh4bjc4dWJ6ZFVJTTNydjVRTEJSWGoxQk1keWl3?oc=5",
+   "data": "2026-12-07T16:50:10.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "3i0p2o",
+   "titulo": "Wrapped do Google Fotos? App lança retrospectiva Photos Recap 2026",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMUhrbjh3elFVRWptcktWZzAxU0x3eHB3NlMzUHR2NmRfbGptLUxJb1pBaWF4VmFWVEZRNzN2a1Nkdk1obVMyUlZkMVFVaUpUcWVtRmFiSWt1N3dVdzlyZE1iTVBmcW9DVmw1dVh1cy1jX3dsLUE1WklPSy01ZDNSZWNsS0ZRbWpBRkY1U1hsczQ1SlZxYVF5RnFXcVhDTG5XZEhGVUlNVFI?oc=5",
+   "data": "2026-12-07T16:30:22.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "la77uw",
    "titulo": "Rockstar amplia coleção de GTA 6 com roupas e colecionáveis",
@@ -292,6 +340,18 @@
    "cat": "Mercado",
    "empresa": "B3",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "5wjlo8",
+   "titulo": "Petrobras e estatal chinesa CNOOC colaboram com tecnologia avançada para extração de petróleo do pré-sal",
+   "fonte": "Revista Fórum",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzM21wTnBfeXk3TUdhRzh1MjhjWmg0aFoxQ1NHdTFCTU1oY0ZsTVdKcEJ2YlljTFNzV1dYTko2MmpsZmJyRWx6ZW8xSXB2WGI5ejg3QTY5QXRybkZ5Y1B0Z1kzYWpQQ3h3VkJz?oc=5",
+   "data": "2026-12-07T13:46:05.000Z",
+   "cat": "Mercado",
+   "empresa": "Petrobras",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1812,67 +1872,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "mpda52",
-   "titulo": "TAEE11 vale a pena? O que o lucro de R$ 364 mi e a dívida a 4,7x mudam na tese",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYUpDRFZNZGw1Tk43SGJCUGVqQkxNMjkwaXFWNEVSTTQ2RGJTZ1lCSjA5NlhqenBNWVFhLThUaUNFU2VTaXI2T1Z0NVU1bEdXT2YzSGdnbXJjcW1vMjBpZEVJdUk0TDhNY21YTkI1Y2dDMEZSOUtxQ2xCemRkVWxfUmI5aFNwdVFyOEo3Rkk5RHk0cDFNSEQ1V25tdC1wMVRYZEpEeFRRLWcxNFA0VndveG4xbkVRYk1tR3VzQy1PdjQ?oc=5",
-   "data": "2026-12-06T10:45:35.000Z",
-   "cat": "Resultado",
-   "empresa": "Vale",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "e7a23f",
-   "titulo": "MPRO demite promotora de Justiça por recebimento de vantagem patrimonial indevida em Rondônia",
-   "fonte": "Ariquemes Online",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdWl5cFZxejFXSjdnR0FJWGVkQkZpaUxkS2dRLTBUaVV5MjhCY0FCcTVla1A2SlYybTUzdXpfT2ZBbXdJeUgxdFhWNXRfQ2NJdGFuNzJJbWRPcEdPT0wtd2VNTkpzbW1YMXViOHlMb0tmSHA2WkpWejNjQmRVc1ljelE2Y244LWx4NFBjdUtlWm1pSGVSNVp1YzhnRUluSDhWbHRDVU1QeTZ6STlDYXhleUZRb1dreEltMk9sU2sySmxKaG9DT3JRZGgtaHhSR3VfYkFGRGNB?oc=5",
-   "data": "2026-12-06T10:42:49.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "jkbfer",
-   "titulo": "Mais de 4 mil funcionários da SpaceX devem ficar milionários após IPO",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNDlvSUR5eGVIaGYtTXJpd1VBcktCVkhodWpJSVptNmlhV3ljb1hBVDFnNGZZWFExX3FoN3Z4OWVxQ0VqRlc3NEQyempUd28ycU9SS0ZkRnhyVVlZUzJSNm8tVlhPMEtrLVU5OHNSaXUzU2x5dW9kMmRFbUpUSjc5bVdaeU0xblVrcHJaSndxWE5SbjdyQUNVU1l1SDZ0TVBsRmVjVDh0enE4MFl6T1RfZG9LX202ejVKQWkxZnU2cmw?oc=5",
-   "data": "2026-12-06T10:36:58.000Z",
-   "cat": "IPO",
-   "empresa": "SpaceX",
-   "score": 10,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "pa9vj7",
-   "titulo": "Landing.Jobs vai sortear o GTA VI para PlayStation 5 entre os seus seguidores do Instagram",
-   "fonte": "Marketeer",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbWc2MDlvSUltbkxDOWZBU2lNM0V4S1YxT2tKSExUQkR0UWJiM0JJM1VFUTA1TWpERlRGUnZFUHprVHlPUFgzc1BUdy1sZEI0a2RGdmVHTmU1eGxieS1WNG5FVFdJeUJPZ2ZMekM5TER4VGQ5bWJKbEpENUNIWlRIN1JneUR3aUpKd19TY0NNUUx0ajZnRktIVkdPRV9NVlJiLXBwUHpocHhTZU1tcWRESFJPcVdXanJWVmJSNWFqZmNQTXIxRGtaS3dla3ZObnM2SkJDYw?oc=5",
-   "data": "2026-12-06T10:30:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "wslesy",
-   "titulo": "Bloomberg: OpenAI orienta equipe a priorizar receita pré-IPO",
-   "fonte": "Let's Money",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwczFUc2lKNzdfekdReV9nb3dJMXB4ZTY1bHhDZW95RFZQUFQ1UldSYkdXZ1dmaFNnemQ0c24tbzZBQ0hRb2FuTWVEak1Cd21YQThIeVFYZmF4N21MblBSMDhMQk81MjRkNXZRTFdJV0tpVTBJbWNPUQ?oc=5",
-   "data": "2026-12-06T10:23:31.000Z",
-   "cat": "IPO",
-   "empresa": "OpenAI",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796553026816
   }
  ]
 }
