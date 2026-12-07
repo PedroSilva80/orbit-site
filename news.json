@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T16:00:35.074Z",
+ "atualizado": "2026-12-07T16:30:33.245Z",
  "agendaCal": "2026-12-07T14:00:36.558Z",
  "eventosAvisados": {
   "dig|2026-11-17": 1794946650326,
@@ -67,6 +67,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "la77uw",
+   "titulo": "Rockstar amplia coleção de GTA 6 com roupas e colecionáveis",
+   "fonte": "Fast Company Brasil",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT1NXUVo1TUxSWmV3VXZadHVTdjY1dFdIdWNWdjkxeUFIUFpIOTEyeEh4bXVHYVRkeDRpaE5DQTBweTZJT2ZRMkRaQXI3Ym9IYkl2ck9nZW5ncURUUG9GUVBFd1hTbUFvWnR2Zk5yNEYtZnlaQm9uWS1GcC1xN1pTUmdQczRwNzA?oc=5",
+   "data": "2026-12-07T16:18:53.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "3vqz8l",
+   "titulo": "Conversas de fusão entre SpaceX e Tesla fracassam por divergência sobre avaliação - Notícias e Estatísticas",
+   "fonte": "IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdkFURVgzZTFyVzJSYmF0UEZUd1BGa2lmRU50aVI5TXhvRVVvSjJUWnVMZ3JfYkJXSW53VEZNSnpUVG92UHM1ZUMxaTVsUkJhWlQyWjFrSERCaV83d3dyMW1sb0xWU1JudzMwSjBRMlZEN01pZC01RWNYYUJmdFBHdEhNbU5Eb2Q3Tm9sdDczMDh1WERXbEItX21PNWl3WGNYZWIw?oc=5",
+   "data": "2026-12-07T15:51:13.000Z",
+   "cat": "Corporativo",
+   "empresa": "SpaceX",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "19h716q",
    "titulo": "Philips lança TVs com recursos gamer e Google TV no Brasil",
@@ -848,6 +872,18 @@
    "avisado": false
   },
   {
+   "id": "l44huc",
+   "titulo": "Compra do BRB pela Caixa repassaria prejuízos a contribuintes de todo o país",
+   "fonte": "Sindicato dos Bancários de Cascavel",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMUh2Y1pEU2l5QVlhSFFRRTRHRXFzNDNma25YZnF3bFlxZ3I2dFMyM1RXQWZjSGFDX0c0bTFjY0RhU192cmlYQjgzS19sU0Nja0E1QXc1NTVHLUgwWkM1RUFOV1hZRmhvY09TNE1zWXN2Y1pCSkU3TElxaFQtR0NsMUc5dEZjMDNzZ09ZbmJ0dXRrSkpGTmlQRWVKMUgwcVczekJQVFE2cjY5M0VZNl94aU1vWUduN1gySUNycFJZZw?oc=5",
+   "data": "2026-12-07T10:33:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1mebrqv",
    "titulo": "Ex-astro mirim de 'O Chamado' comanda investigação do caso Nvidia e Jensen Huang",
    "fonte": "Globo",
@@ -928,6 +964,18 @@
    "cat": "Mercado",
    "empresa": "Nvidia",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "m9w2ta",
+   "titulo": "A Vinaconex (VCG) planeja investir mais de 531 bilhões de VND na aquisição de ações da Thuong Dinh Shoe Company por meio de uma colocação privada.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVjhGLWJEbjI3dXA1Y1ZveEFrdVR4ZGVxVzVmQzZiWWRKbEw5d0xsem5ZS1FJZllfTUEtV1FYRkdVTXVTZHY3TkMyV21CT3pPemVvUUhmblFvd2gzblN0TEEydXN3UHJmWmZYQjRzZk9NVWt1YTI5Zm1NUFY0NVdfeUFEZmY1bW81MHB5RjFpd1FJM2xzc0hiYUJiS3ZTMnBHZjIxelRRNHM?oc=5",
+   "data": "2026-12-07T08:50:37.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1825,55 +1873,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796553026816
-  },
-  {
-   "id": "1d1h2tp",
-   "titulo": "Itaú prevê dólar a R$ 5,60 e Selic a 13,75% no fim de 2027",
-   "fonte": "Let's Money",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcDd3ZGhDLXlOM1Y3RTBiYlQ3amgzQjVJYUFCSzcxQUwxbDREVnFLTlpLNEt5NmdXMjZ4YzI0a0U1YUFvZ2M2UFIybktzcWJWNEVhdXlfQ3o3VDlwTzlTbmJSVEg2bUllSWc0ekhRLXRDeEVCSlhJdGlTNE90eGVZampVUHpqZ1A1S2l3?oc=5",
-   "data": "2026-12-06T10:22:15.000Z",
-   "cat": "Mercado",
-   "empresa": "Itaú",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1a1op9e",
-   "titulo": "PlayStation gastou uma fortuna em GTA 6, mas, segundo este especialista, isso não mudou nada na sua guerra contra o Xbox",
-   "fonte": "IGN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTXBlTzJ5YW92TGdpSGRYZWkxaXdvSnI3ZDZxQmllX0FxMnp5UGZtMktqaVViSTNfOTNSaEdleHMwa1UxUklYb2l3YkUwZER3bFVRTldUUC04SnZEMHE4T3FlNE8xc2tZTGJTeVVjNDFlQjJxSzV0U0hjOWZkQ2lza1pkSDFWWmVadjJpY3VtRTgyaE1ZeU5hc0JvU1E3UnYwMFlMeUJmVWc2N3YwX3pfeUVyaVlJSHNQQ1g2WHpsWXFfTWQxZ2ZzMm9XVjFVNGc1U2ZuTFJxRHVOQ2ZTeFNF?oc=5",
-   "data": "2026-12-06T09:02:34.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "h3mh0j",
-   "titulo": "A Semana à Frente: Decisão do Fed seguida pelo CPI de novembro, balanço da Broadcom, recompra da Micron e lockup da SpaceX em foco",
-   "fonte": "TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQXNwdWdhYmQ0MkhhQ1hVazEza1c5V0lVekZFd1QtLVlibGZObFJjalpib3ZwWUt6RG9UdGp6VTdJbHQ1RkxWMUV5QTRnSTlKNXN6UnhqaW16ck5KWVZZRE1ld0RFOFM2X1BlaFNiN1Rmc3dDZUp1TExuallKemVfX3p5TE9ocVZwcldJcXR2a0hUQmFMbWNsYV96NWlrMzdlcm9vbGxIR1ZnRC1zRjdJMkVfZlkxZk1EMXJXTHJSeTA1Xzg2T09QZUx4azA2Si1Nbi1acUNvUk16dVc4Tk9JRDEyOEFHSnRDTUJB?oc=5",
-   "data": "2026-12-06T06:19:54.000Z",
-   "cat": "Resultado",
-   "empresa": "SpaceX",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796551227739
-  },
-  {
-   "id": "1o2zd6r",
-   "titulo": "O petróleo é nosso - 75 anos do início da Petrobras",
-   "fonte": "O POVO+",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTTVOamlGaXhTUnlodWFyTE5kdWFRTlVvczF5SEVVcGFTZ2k3QTNqZTBoMlYzdnBlMkNTWXIyVWxhSjU3aEo5RDNVVHZ1TUgyYlBWUkxUWjE0WE11VW01XzdYQ3hFcUhzXzFZYVhOSERobkUteTJGY0dBMWtzQVloZnY5TTVBdF9qR18telkzTmdZSUxaWklVaEVmd1hqanVLTDNLb3UwWlNTcEIzc3hoanF5eWxvQ3hNRGJJ?oc=5",
-   "data": "2026-12-06T04:00:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
