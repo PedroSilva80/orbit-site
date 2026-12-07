@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T18:30:29.959Z",
+ "atualizado": "2026-12-07T19:00:34.468Z",
  "agendaCal": "2026-12-07T14:00:36.558Z",
  "eventosAvisados": {
   "dig|2026-11-17": 1794946650326,
@@ -67,6 +67,90 @@
   }
  ],
  "itens": [
+  {
+   "id": "q19fgr",
+   "titulo": "Investidor processa Nvidia após retorno de Jensen Huang, diz Bloomberg",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSjhRY0c1OXhTcHljUHhVWjduV09LaWZVMXJ2cEE1bFVicU9fT0xndjFtRHpSRFY4TS1jbjZoVFctOFFKOUJEaWM3OElSQTZyZFcxNTdrMnYyek9zaUpCOUZJN0ZPc3h2bkdrOGs1Sl8ybTNlZlUwTGVWWUZaVUtXLXRxa2FnX2ItcXZRMkJMckplVEItRGgwRTdySm5QZERKRUdQRHdpOWhOZGRfR2JZN1luNlByRDFXYkxITmtaV0ktLXc?oc=5",
+   "data": "2026-12-07T18:56:21.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1hkqyoi",
+   "titulo": "GTA VI: 3 armas secretas com silenciador e onde encontrá-las",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nS0l2aTRpaXFrUGpVdTBLU01zYVJGUzY2UHlDZWxuV3E0UXlIdkpGN1RvMHVJWmpsUFhUY1lxb1R6U0RScDN4UzhyS0d2Y0NtbGhDM0hnV2FOWFlNR2dSckl0T0VYb09HSHV5VVZwdFVDdU51b0I4djhOOUE?oc=5",
+   "data": "2026-12-07T18:48:15.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1r06nry",
+   "titulo": "Ações da Nvidia caem quase 9% após adiamento de balanço financeiro",
+   "fonte": "Vero Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb2VxZk5qcUFjNk9KaGdXc0FuUkRTQUdUd0pxR3pHMF9nQ0VBZm9WVHpZMHp2RkpFUXU5Z0k0T21RV3diMFVLRElYenJTQzhhczNhb1QtdFpKWjExYkZzT2tVd2FlS2pENU1UakIzbHc4X2M5aWxBQUU5bUdiaVVBenNhWHBST2JmaHYxVVY0ZDNBb3Vpdmx4Rk9wUnFMWGgyTEE?oc=5",
+   "data": "2026-12-07T18:43:14.000Z",
+   "cat": "Resultado",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1r52bez",
+   "titulo": "Ações caem com a Tesla e a Nvidia; rendimentos e dólar recuam antes da reunião do Fed",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Cd1FsLTQwNjFHSkMyeFVxd1l1SG00Um5FX0o4a3FKNTRodWd4Z2FQWHU0RjVuNU44OEtJXzNtM3F3YWNMYUd1blplOURZcG9faUxSeklycTZ0VGNzQVNoYXJndWRKUHZtb25IU3FTZEZheXJiMUFB?oc=5",
+   "data": "2026-12-07T18:40:58.000Z",
+   "cat": "Mercado",
+   "empresa": "Tesla",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1mhxz9c",
+   "titulo": "GTA VI: como usar a polícia para invadir esconderijos de gangues e conseguir dinheiro",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYkNKOXI0cWp3MnRsZkI0SGFUMjVsRmY5ZE9lTWNidzRudmFNWjVhNWM0enVvWVZRVnQ0T3BnTHBocFVFWkpIN1BhZWE3T2RheFlSN0UyUEhHSUlwNVM1OHIxbC15X21xOTZ1ZVcwV1R1TXYycm52V2dfcDR3SnJ0aXdHMUE?oc=5",
+   "data": "2026-12-07T18:32:02.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1k3ov9b",
+   "titulo": "Apple investiga relatos de tontura e dor de cabeça com nova tela do MacBook Pro",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTU2blVjcFUwakp4TGFoVWU0SzN1czdWSVpzSzJvT29YcnJCX2NrRWVlSjVVdDZlR2J1MDMzbzIwRXZyX3Z2MlhBaFBXS1VERWtWdUh0Yy0zQnZiaXA0bmxWTmlmZG5BWXYwSERjM2JYb19JREpUOGI1Ynl6X3UteFRmOWJSY0xHblJpLXZ3TDdFWkJkdXl4U3E5SUIyVHV6UlNwT052YUM?oc=5",
+   "data": "2026-12-07T18:16:15.000Z",
+   "cat": "Risco grave",
+   "empresa": "Apple",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1a3hqwf",
+   "titulo": "GTA VI: onde encontrar os carros blindados e veículos à prova de balas",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EY2xVUjhzYUFFbmliaU5rb1RZNktHMzlsaVRSYXppSV9PZDRUU3R1ZVktVHVrRHdBMVNsZEFFUjRuaDBUQ24yWG5BMDNhZ1Y3bUk1YmJ1TkxzYTBrVU1WWmxxT1JtYTJiZnVyYlJtaEZWTkNSLVV4NXpzS1E0MkE?oc=5",
+   "data": "2026-12-07T18:15:41.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1nj19eq",
    "titulo": "Petrobras instala plataforma P-80 no maior campo de petróleo do Brasil",
@@ -477,6 +561,18 @@
    "avisado": false
   },
   {
+   "id": "iogtfg",
+   "titulo": "Meta lança agente de IA Muse na UE",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pUGJETmxjZXQ0NmVoemFBMzNLUkRBMEJIdmNyMVJtSTNraWJfWm92VUY1ZkZiSm9scHdoMTl3S0ZKNkFrTnZBcFE4eFR2R0RDZkhnWEM3SVlFb1Z3aGNvM3pLSmxjSXJYb0VWb3A2WTNfazdkQURV?oc=5",
+   "data": "2026-12-07T14:26:31.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "14lf7pz",
    "titulo": "Thomson Reuters compra a Qive, de São Carlos, em SP",
    "fonte": "TV Sim Brasil",
@@ -700,6 +796,18 @@
    "data": "2026-12-07T13:01:56.000Z",
    "cat": "Corporativo",
    "empresa": "SpaceX",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "19gu7h8",
+   "titulo": "Suzano conclui aquisição de 10% em projeto portuário no ES",
+   "fonte": "Portal Celulose",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTW1UYW1WUllxc1NkejBWbFNWUWlyelRrcnpyN3Q2ZXQ2WVROUG1BQnhrLXBfamgzb3ZBY0hLdmlxa0xQa1ppdmZ1c2xlTUtUQUJJN1JJWFh0TTBzZ2kxTnRCWlhsdEJMSXdPZGNfc3JZa1BNU0pBYTNGQUpNWXdNUnI4ZTIxTzByaTNLcl94dHRMZw?oc=5",
+   "data": "2026-12-07T12:56:36.000Z",
+   "cat": "Corporativo",
+   "empresa": "Suzano",
    "score": 7,
    "marco": false,
    "avisado": false
@@ -1762,115 +1870,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1lyuhfh",
-   "titulo": "Chegada de Emily Kinney a GTA 6 acende sinal de Hollywood na nova era da Rockstar",
-   "fonte": "radiogeekbr.com.br",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56azlGSTUwR0FLV1pOX1hlWU1LS1FyVHFjaHQtd1M1V1lpSHFScGRXaUdMdXQ4M0VXb3BFaFk1Nk1Ya2xfMEJQSDdTRUw5c3JqRVNoM3pfLWo3Um41ZEs0SkpGeHdsak5fSDZvZy1Hc1k5WFk?oc=5",
-   "data": "2026-12-06T18:58:44.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "167gxsz",
-   "titulo": "Grupo chinês anuncia compra da CSN Cimentos por R$ 12,7 bilhões e pode acirrar concorrência no Brasil",
-   "fonte": "GP1",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUDUzdWw5ZW9DN1I0QUJleHZmN29WTmpBaGNRcU1lTThMalZBanF4MFhjazNBN1RZVkJWWnFvWVVDUGFvRDkybEk0c0JYTl9TX01rd0J0QXJDVFd4a2JYQS1fUkdrai1qTXhaaEV2QzZRUzh2T2ktd21DQS1kQXpNNnA4MjVONE5aQnpFSUlmX0NvN3pYRkR5blNsTzBrSy1IVDBCaGxWTDVqeDFjenZaa3VXUHBTWFhpWmh5REpTOHFUTS1Mc1NnNWRvaUE1TjZxanMyRlpZWFZvdEVKVHBJMFE3b0cyeF9aWjZDTXVFWVjSAfYBQVVfeXFMTy1ZMVVURVhyazctVXFXdjI0THItMFVNZzhDMnR2MjNWVDJ6ckxRUjN5SGlUWmoyNzMwMTlJZ3NNal93bkoybWY4M3ljYWcwMF9pcnlXa2plUFVkQ2hMWklDbFlVX0JtTUVyc1VJR3ppQ3hybWtFWHVaOW5Zb0RtX0JIeEs1cDRqYnhYV2twWHZZbWk4Rk5RRmJ6X1JNcU1fUXdDVVJzekgtSlZrYWZVWWlBR0NCSnpLM0lySUFkZS1MeGxwbnJPTktxV2JjUF9oX2UwT0RJUG9fcG1RbDlVa1JoQlQwWW1GWFNCLUp5dDk5R0FQOGxB?oc=5",
-   "data": "2026-12-06T18:46:25.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1auzkzm",
-   "titulo": "GTA 6 no PC é confirmado pela Take-Two em ação antipirataria",
-   "fonte": "Portal ABC do ABC",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdEZUMXlPZUJpQnludGVWRXpVakNyWE9IMzlRWkxDQ1hDNjJrV0hiazJaTDZldkZZOEV0TmtjOVRGczhTd3JtWlJNWjV4eG03MmtmeFRUekZLNXQ2bW9vRFp6MmtpdWN5U0tZdk5yWHg5OXh6ckE4bk05T1p0azk4Qg?oc=5",
-   "data": "2026-12-06T17:40:24.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ero8j1",
-   "titulo": "Após realizar maior IPO da história, Anthropic será incluída no Nasdaq 100",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTzM0bXVDWHhiYTNRa2lnazRveUVxNFRsMVotMFJEcnVtaUFyWFVMSFBEV25RdUh6ZTZKSXhpaHpKVFYxZXctUnBhbi1DUUZWblBMdVhwQ2RjWHRVUUxYVTNnWGROOUQzSUUyRDBGLTZTUkdQS1JtU05NcC1FeWRaSXBickFENGVNbG1lTHRCeHpZN3o2NThYYzhUR3J5Vmh2MnZJNnBIYjVIMFJhUmNfaG1Ja1M5cTBEWVRwczJ0djJKWGc5eHVuZkgzSENMclFkV0p3RWZGOA?oc=5",
-   "data": "2026-12-06T17:35:35.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 10,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796581827664
-  },
-  {
-   "id": "165q7og",
-   "titulo": "Quase 3 milhões de carros da Tesla são alvo de recall na China por riscos aos ocupantes",
-   "fonte": "Tribuna do Sertão",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcm9sN1JGakZraFhqamVHcmcwbTdoaGFuSjJiZU9fWWNvdFVSV1JhVENsWnJFWmxqYk9QRmNwSHRmcDIzUVlYYmNqcGtWSlFLLWlPT1VZUmtHQmRqX0JQSTlKNnVPQnZKcDh1ZXpVMlhYdWxzX2w0Slc2S2ExNU1TdXZCZFZTTjgwcUZuX09lVWFCSHRRZ0JaZEwzdFhwMHAxMUZZZnVFWThvUW0zUVZoaGJ1SGJSVEkyRWtCSTVQcmJycFJIdjBGQVFsWXIyMmM5OXB3QTd0UTF6VG5CN0hnMg?oc=5",
-   "data": "2026-12-06T17:20:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Tesla",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1m8keb0",
-   "titulo": "Cerca de 3 milhões de veículos da Tesla estão em recall na China devido a riscos de segurança",
-   "fonte": "Tribuna do Agreste",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObzNIcjk5VVhMLUdkMW1xQUJRSjFXdHFVLUJ2cVo4bHR0ZmYzNjkzWW9taE0zWjQzM2ZfV3pyQXJ6SENNajhYd3dPbllCcFlhUlFjdWo0SEEzR3Q4U2dHbEVuWkRXX1lsbnV4eUU0VnhkbTRFakFJc3lHOEFmTlRmWnB5UXRqT1hOQ0xmV3VobGVzUGIyTHNKYjAxYksyb3A5ZjhkOHI0QzNBVDE3azNBWVJtZDhua0hlUGwwWWhCTkQxd0xPRmktQ25tbkpsNElhR0RqXzZBMXBUZVlra1BXTWRDZEQ4Y24wQ1E?oc=5",
-   "data": "2026-12-06T17:20:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Tesla",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1nl03c",
-   "titulo": "GTA 6: 15 lugares reais de Miami que aparecem no jogo",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON01wbFBnOFJwM3FXTU9lT3V6eW9KUDI4Q2tNWERGUGZPZlJCYk51WWRGSWlfTHhObVVEZ3NGblhSQ2pablVzYVo2aW41Sms3RDdUaVo2c2tBVklOdHBoWUJHUnRuVnBfOUpCc3NSY2dfUVVSSTBINkxrYXFZc1RxdTk4YnUtUFlpWXEtOS1BNEdhaHZYXzRyUWxqSExpbkRH0gGmAUFVX3lxTE1Qa2d4T0k5OE9vRGRJQUdZU3JJaDdsR0o1R25GYkViTVRZSFlPN3I1a203NnNBVWZkc0xIbzc3YlNxODdLcUZNd25ES0ExZFREZGFOMkVJMFdycXlNeC03eUN4ODRkZGRVamFuM2F4WXJSWVpWd21ybmZRNXdwWVd5d3QwS1dFaVdfVEhEcHB6NmVRLTdxcElvRVg4VHg5d015VVlvenc?oc=5",
-   "data": "2026-12-06T17:15:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "n4fpu9",
-   "titulo": "GTA 6: missões calmas e sem violência foram as mais difíceis de criar, diz Rockstar",
-   "fonte": "gamecentral.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNm1jZzFPdEYzLXV6QVcydjRjNXc5T0h0OUotZC1iOTBCaDdQd3k4WG5SNGljMkx2di1kdmMyZmlyU0ZoR0hsakRUYzA4X3ZadUQ0bE04WmUyWVpkNG5sdHBsQ1Y1S1ZRTXEwX0swQlp1bVlqUnJKdldVSl9HLWg1UEc0Z1YzRFhoeUJOUWhsUDIyMVVqSkRuRUVfY3kwX3pQcEY1OFpZYm5TY0RvbGVuVmFETQ?oc=5",
-   "data": "2026-12-06T17:13:30.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1wcalst",
-   "titulo": "CORREIOS NEGOCIAM COMPRA DE COMPUTADORES POR R$ 538 MILHÕES EM MEIO A PREJUÍZO BILIONÁRIO",
-   "fonte": "Diário 360 Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQWNFRXRpVC1VOUdTdTVHS2NOLUItYS1ldnE2ZXF4MTJkTTJCME9GeDRlN0xyRjBSc3JXUFEyYVB5N1pJaU8wcFpSVlVrZlhXU2pHemZjS3g1YllfWVFyU0dBbnQ0RF90UjZybW51YmtsTW1RandaRUdRM0d2YkJvWXBqc0VIT2pWR1JUY0IwbzNKMDloTE9rOW9CUkdlMjFsZEkxVXFNMTF0ZWctVExCclAxU1dlNjRhYjRwMWI1ZUh6OWs?oc=5",
-   "data": "2026-12-06T17:13:00.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
