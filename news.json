@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T22:30:27.193Z",
+ "atualizado": "2026-12-07T23:00:39.578Z",
  "agendaCal": "2026-12-07T20:30:28.421Z",
  "eventosAvisados": {
   "dig|2026-11-18": 1794996028930,
@@ -159,6 +159,18 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "13xhdxu",
+   "titulo": "OPA do Santander: banco prevê concluir operação em 2027",
+   "fonte": "Nord Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRjhmM2R3RnVDcmU0NjVKTzZHX3E5b09YSGtTNG41aC1rLXljM2JUMEFQa3gwQUtHNjFPYmQxc3daVkpISlBVaG9XdGF2V3oxSkhsbzJhVmo2elR0ZWJnSGl5amNsREtJR2R5alRUaGhDTWdkaHZDUF9VNGlYeEV2N9IBhgFBVV95cUxQeG9YMGFnTi1LY3lTR2VPMTV4N3JRYS11WDJaOERXY1QtZTNGV3JVazVNS1BJbmtlX1B4a2FSQjY0RnhPM2VRWDFlRE9oTWx2djF4ZkRhT0FSMHFzbmlQUnZfd29WZlNybTVkT0dXNjNJelVzRHFwWXRzdW5YWWRXVDB2NzJxQQ?oc=5",
+   "data": "2026-12-07T21:00:19.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1857,18 +1869,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "k41tqd",
-   "titulo": "FBI investiga empresária ligada a chefe da Nvidia por lei de agentes",
-   "fonte": "UOL Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNY2xDMVdORGpLMWtJNGNTekRHVjVIRGlMdmNYWUJqNlM4bjBZaXVaOUVyc1FrMDNhcFgzOVRYQW1CUjl5Tmt6M1ZsUVJUb0hjWERlWUtyVzUzZlNVOEZReEZnYW9WUVZIcXMtUVY1LUVsTkpIUWd3V0hEcllnUHQyZENFX2NvS1hGdGhRUGEwQmdSWWZOWC01TkcxcHdTUWRQc3hibE9ocUpTSTRuTTRvVlNidzdZamhUc19Seml5MnhfUThIeE9vS3c5TnMyM2xRNW15SFpoSUtaaDA?oc=5",
-   "data": "2026-12-07T04:46:52.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
