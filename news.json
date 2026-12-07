@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T08:30:27.687Z",
+ "atualizado": "2026-12-07T09:00:38.233Z",
  "agendaCal": "2026-12-07T08:00:32.217Z",
  "eventosAvisados": {
   "2026-11-17|balanco da nvidia (nvdc34)|hoje": 1794909633363,
@@ -59,6 +59,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "9q07ll",
+   "titulo": "Gungu lança “Netflix” do teatro para levar produções moçambicanas ao público global",
+   "fonte": "Correio da Manhã Canadá",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd2d3cWE4aHZUYkJ1Mm5McTM4WEIyTWw3RXFoOHBXRlkxczNuQllXa3dxSG1feGlWYjFmX1lWSlR6RElTcGJrbW9TOWc5RElPVk9MSGhsS0NCRWYyWmhteHk2eTBlY0xVeEJPWVBTQ3BUVjJzVW9yd3dDWDhDcjlNcTNXWjJEZEtNUTB0aU80NmZEZHRPbnhCNG13eFdZcmN4NDNjMkNhWEE0NXhXUnpnMGtfVXNmejQ2UTc0?oc=5",
+   "data": "2026-12-07T08:38:17.000Z",
+   "cat": "Lançamento",
+   "empresa": "Netflix",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "wx3215",
+   "titulo": "Risco de calote da SoftBank sobe ao maior nível desde 2009",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1COXVzdTJ4ejMzeTl0WnQweXdmRWVfQ2VYeXUtaE5TaFZ3LVZaaG1CRVJDV0RickE5c18zaUJYcDZLTVQ0OTl2dmNaNkp0MmNtbThQWkFMQVJiVVFSdXFhN2NqT2s3TWpTUWlsc2V4bEZYQ1NpYjQ0aA?oc=5",
+   "data": "2026-12-07T08:37:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "nutxnu",
    "titulo": "Semana tem Copom, Fed e IPCA; mercado espera Selic mantida em 13,75% na quarta-feira",
@@ -1842,30 +1866,6 @@
    "empresa": "Nvidia",
    "score": 6,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1bk7rgs",
-   "titulo": "Ações da Modexus disparam com rumores de aquisição de US$ 15 bi pela Samsung",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTi1HMVAwQUczbFB6d1dLUVd1UzZ6VGtPQW95RXlNM2t6NURiZkV6UEl6ZVFwZUNwQnZKMmdYejJ4NzZfdUNMM2FVTGI3NnBKRG9URjJBSjc1OE13c3lqUy1XM1kzcW1wdU9EVE1XT0RKTWtVTW9WWGphSUtWM3RqbXRtLTR0VGpJWUh4cWpuR1NnVXphcURiZnpTdW83TkdaOG9rUTdrd3M3V0FxcWJmcWQ0VklaQmR5a05meThhdVllU0FnbE51SkJMSQ?oc=5",
-   "data": "2026-12-04T21:21:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "pep4a2",
-   "titulo": "Nasdaq despenca com liquidação de posições em Nvidia e outras ‘techs’",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSFI3SnYwUUZjXzJrdEgtQ0Z1ZHphdndrUmZWaFRVMEZnMUNIM1JHWFZ5SWVQMk9QS1g5LWZ2YVhpdVNKSGlOQWlJVEwxQWFjQXdBdUZ0SFRrT1BJYU5XY3pwbXc0ZVp5LU9EWjNNRm15MUxjVFFMR3M1YlJ6M2dVazZNVkxjY2NfeUdZcnBCN3ZhUnZOU0l6UTZ1LXdFN3BHTEZ6RElPOFJZYl9Oa1hkaTRVRHgzOEhfNUl3bHlTMjNsRGfSAdIBQVVfeXFMTVZJODFRVVN5ODR3c2pPU0hEOE56Uno2ZXR3MkFHTTBFZ1FObjNnWFJzTVE0dHJoLTdaQ1llM2xvV205MXY5QmhONnBqLTJZMF9YRlJLc3dfeFFwNWVNNzhrSWhKOWlaSnpSSHNjUGNFNWUxdXd5dl9PQVlqZzY3UmFLVUxkUlU0akJhQ0JrUS05LTJkNVJJdlV5V0dwU2VNWmJvN2MzYjR3Um5vOXZheTNKTkZyejlKaHFaZWRLWERFcEctdUVHUWNuWkRCRW0zTXFn?oc=5",
-   "data": "2026-12-04T21:12:46.000Z",
-   "cat": "Movimento",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
    "avisado": false
   }
  ]
