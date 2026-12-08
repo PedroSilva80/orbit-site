@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T00:30:32.680Z",
+ "atualizado": "2026-12-08T01:00:31.249Z",
  "agendaCal": "2026-12-07T20:30:28.421Z",
  "eventosAvisados": {
   "dig|2026-11-18": 1794996028930,
@@ -66,6 +66,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1bnu1tr",
+   "titulo": "Katy Perry e acusação de agressão sexual: atriz de série famosa da Netflix, Ruby Rose, diz que investigação não foi encerrada. 'Todo esse processo é exaustivo'",
+   "fonte": "Terra",
+   "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPMzg3djFhOG9pQUZWMDVudzZNOUJtejl6YlQxUWdjcENEVG5oYll6YW1UR1dSeGZSdzlvN2hoUFp2aXp6VjMzT1lWWi1ZaWttU0s2eHpEZ2x0c0tXWWpGcVdwaWlQbTlYM0hzZURheG9RcEE4dk5zaGdpRXV3WWVwSm12RWRCX1ZaampZNVBRY1I4cVJFaGZsdmVMaU9qb0g1alZUUDZDQkRXVnVLUUp1VGNwaWZpM1BEeXdSSlJqVm1zcEhEYlozY3ZJZnd5YWx3enRpVTdHNVZnOFVINDdDWUZzZlBfdEttUkgzemRqNlY3dE1IMGoxWlhId3Q4cWpXd0E5bEU0NU5XUjFVSHNONThid3RvWG4takJvU2VWLUpKaVdCQWgtSnl1dkxHS3pNSVhUUm9oTkw5NkpLQVRKWWNQNDg2V0UwdEo5Q0p2OWx3T3FCWF9YbW84bw?oc=5",
+   "data": "2026-12-08T00:45:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Netflix",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "14gvoe6",
    "titulo": "EXCLUSIVO CNBC: CEO da Hugging Face afirma que investigações sobre a Nvidia não alteraram planos de aquisição",
@@ -1857,18 +1869,6 @@
    "cat": "Lançamento",
    "empresa": "Amazon",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "7ge10v",
-   "titulo": "Disney conclui compra da 21st Century Fox por 71,3 mil milhões de dólares",
-   "fonte": "RTP",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX0VrTHlmSmhhZ04tTUFnRzVxQUkwTE9ILTFBeGdUaFpJaURTMkx0RXRfRU10RjhYNU5hNkNQY3RLd1AyVVc3V19ZTHFzRndMdFdTUFNvdW1TYzFXT2RIdmVrMzBVQUJhT1BVM3dmbV9xWXBPVHpZM0Y4eFJ6aTItWVRHM29DZ3pEWnJjdjV1M0xUOWtXVXRPWVp2VlhwUDh2Ynk5T25pSTlWQ2pPcGNMN3JZX3Z2ZVlyYlBB?oc=5",
-   "data": "2026-12-07T07:14:43.000Z",
-   "cat": "Corporativo",
-   "empresa": "Disney",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
