@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T15:30:29.505Z",
+ "atualizado": "2026-12-08T16:00:35.259Z",
  "agendaCal": "2026-12-08T15:00:40.453Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -83,6 +83,18 @@
  ],
  "itens": [
   {
+   "id": "1xv3dg5",
+   "titulo": "Apple lança parcelamento de iPhone que pode bloquear apps se a parcela atrasar",
+   "fonte": "Mix FM",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iNm9KNUtpc010WGtEVXBqdGtSek1zSXdJRU8zbEE1Qk1pdUt5clRKOURfQWFiWlRzRkp1Rmo2Nmt5c0xHLWhwNUloeElSX0l6dmhKNGd3RklEaFd3TXZfMlR6NDF0TzNyNmpCNTBIelg?oc=5",
+   "data": "2026-12-08T15:45:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1ygrj29",
    "titulo": "A fortuna paga pela Rockstar para licenciar músicas de GTA VI",
    "fonte": "Igor Miranda",
@@ -91,6 +103,30 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "fgee6r",
+   "titulo": "Milho sobe mais de 1% na B3 com disparada do dólar, na contramão das baixas em Chicago",
+   "fonte": "Notícias Agrícolas",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWGZoZ2xOVTU0eUN2eFBObDdGOHhjdHlZM1RrUHhPdjQyNmtQUUpJSGI3MndlamNIWEJyOFhTYms4V0ZudE5ETVVOVWxaOWQyZzdDX01XelhkQUZlcHBMNTZyUVdBbHhsV2EzNTJPSG0yOWdMSV9xSG9oTGJybFpkYmVfWWxVWEx0cVFLYk4wVnFacGpoa295bkVPMFpkUUd5TkozTTV1dVlESV8yWWEyamsySnA5NUg0Vm1oR0JadkFTSkJyS2lseEJZMHFRSHNjbDhDcjlsQ3hBdF94NTBJSkdLWdIB6AFBVV95cUxQbUlIYnZOWWxuZlgzOFItbldVYWg5MG1wNDZfX2I3X19lTGdMcmxxSXVacVNoTWhHUUdibW0yS01JTmMxX0ZaLUQzZWlUVTVDa0ZvaG4xNzFGODhIOWpDSHlZTC1SYlhEam15bVlaTjJtZDdyRGY0V0t0MGthSnJKeld2MnBlTTJ6OXFrY2ZIUUJobm9VN2ZqSFBiNUl4WUlHWEp4QnVxUEpwX1JJVjNKcXl5QktNYV9LSTlBa05CTDNqclp3MU0wRHBza1JodFVORVRDOGZSb0xhajBNZkFUQURKNlgweWdF?oc=5",
+   "data": "2026-12-08T15:23:24.000Z",
+   "cat": "Movimento",
+   "empresa": "B3",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "lirq5x",
+   "titulo": "Governo troca comando do Banco do Brasil após lucro cair 66,5%",
+   "fonte": "Tribuna do Paraná",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQXIwaDhOcFZhSjJpWUV3dlNnX2hsbDBqQmVsVFhfWEVxMWoyWHc2c0UyeUR0My1oNG9mZUhUM2JvaG9XcE9xNEo3Z29ia1lwUlYwWTN1UE1TMGdyOXQ1YWNtb0kzdy1fVGFNdl91LS1laGs3Z2dtQV82alJNQTZDd0hHWnY2bWJIalRGU1NSM2hybzFhWlpnenRLSVozTXE3ZFVKVm1jcF9EUktv0gGyAUFVX3lxTE1lbWtKS3gwV0RRaVlnZTg2bEtxVlpILU9OM01Hd2VPeEJtQzR6QkRQNUhVbGVGdmJMd2dyeHJ2eWNvNC12RFhiY2tJdHo5bG5mdW9DcndiSm1BSlBBOC16N3U5VGZiSDR6R0locGJzMG00OFhRcjBVd013SzZwaFpIelJVeWhLaFJHYkF2NTd2cXJmd1lyY3o2dGxSUDZqN0JkMjByVENKY3RTeHBEYWFuc1E?oc=5",
+   "data": "2026-12-08T15:07:00.000Z",
+   "cat": "Resultado",
+   "empresa": "Banco do Brasil",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1849,42 +1885,6 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ej81sn",
-   "titulo": "Petrobras recebe plataforma P-80 para ampliar produção de petróleo no pré-sal",
-   "fonte": "Brasil 247",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOalVQQjNRU1BpZDFoenpORjFCZHJBVUpTZGwxN3AxMm91V3RHbF9DR2xLVmVDQUktcHBoUWpkUXFobjgydWRRZEhxOVROTUNJdUNsNFZ3M0F0ODZXM1BsQVU1dnpfOWFRQzRoenJsU0MxSVRzT2cxeEFRXzFqelBCMEVxMklKZ3d3VkJDMVlxdjE5blZmMnFZZjNodlhYNi1BaENsM2Z0MzFNRjcxOHd5U1hacw?oc=5",
-   "data": "2026-12-07T14:03:34.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "7pqzaz",
-   "titulo": "SpaceX (SPCX34) e Tesla (TSLA34) desistem de fusão e mercado reage",
-   "fonte": "Investidor10",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUGZ1d2NkVnNGSm1KTkNlRUR4QjE5OEV6RUtkTXJpOXBjRktLaFhEWVJjOWlMMnRHU08xRF82d3hSaU13bko3X21wc29maFgwWFI1My1HZ0M4eDh1MFIwTTRRejNycUxCWDhMejMxUDZuUWVvTGdzWHR2b0NtWVNiMUp1cUtnczhpOEQyQmlYV1FDOGlCZ1VGZkNzTUVuX0ZFR21NVVBpb1JRTHfSAbABQVVfeXFMT0psYl9TV3JSdkg2aTRmWnByVXpBQnhWeUdPczFreTBUR2phX3VkOFI4T045TS1CUnpYZWxKamc4ci1MbHdKWjBQS19rUkk0LWVlV2pta204NHE3cWpGT0tGWWxnVnhRX0huT2xudndTTXVFQl82MVlvYU5GX1drcHYxbnowd0RRLUpxZG9tQWZFWE94V0xkc21wdml5VkpHTHhxRFNsNnltcGpTdUN4d0U?oc=5",
-   "data": "2026-12-07T14:00:22.000Z",
-   "cat": "Corporativo",
-   "empresa": "SpaceX",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "szq14d",
-   "titulo": "Rockstar revela nova abordagem de GTA 6 e aposta em relações humanas além do crime",
-   "fonte": "ojornalismo",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUXozUEpyYTZkZjVuTnNjMDlKUkJEbzJhb19xY2otRXF6a2kwa203QVdnTV9zU19rSEwxTnBnN040ZFZnRE4yR1o3bVJCZHVydDJEc3RHUy1KUG9uc2w5Ukd0Z215dEhRRmo0QnVZQ2ZWcVdnSGdhdmRHYjFEY21EZk1aVkZzaC1za2RaVHBuNTlCMjFUMjA5MmVGWGNMQkhaMUYwZU16QUhIOTlvWjFUSHlQSlRwXzJaMmt4WDFZa1g4RVk?oc=5",
-   "data": "2026-12-07T14:00:13.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
