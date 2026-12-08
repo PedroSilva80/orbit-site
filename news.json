@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T20:30:29.713Z",
+ "atualizado": "2026-12-08T21:00:34.400Z",
  "agendaCal": "2026-12-08T15:00:40.453Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -82,6 +82,31 @@
   }
  ],
  "itens": [
+  {
+   "id": "iu6gmj",
+   "titulo": "Life360 lança aplicativo para Apple Watch que permite rastrear crianças sem celular",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV1gyMmlEM2VydE9aYmNfdWZOYWtBM29JRTJhZlNEcXpLN2dsVVJtNld1Q3FMVXBXZmloX2tMbTVVcWc1RXpVTngzM0N3cFR3Y0dLLXZwdzJMbEtEaE0weEJrQkI2R3hFbzZ2LTVfUmw4a28wUnBmb1FveWFTSjhvNm8tSkF3dmNaOGJUNlpZcFRHZGhCMHBvWkhNRHZObG1rdXVIQVZ5RExRUQ?oc=5",
+   "data": "2026-12-08T20:41:48.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1jun2e3",
+   "titulo": "Presidente da Microsoft diz que IA está ‘saindo dos trilhos’ e pede regulação",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRGJtMkd6Q2RVRXNMVHNEZjBydDBNLUFVRjdmN3V1Z0NQT3N0cnkxZE9wU21PX0RiQlM3MmVPOUtNWER1T041bTFxMU9mZFVCV2ZuLWhZa3lqV3VQYVdMRGJSeC05OWV2QXZNdnJPZ2NGZnpnMW90VndFZnZqZjJXRkFqMnJlVlRkaFdLZERSbHA4Q2lkNnN4a3RQY25ITjZVT2s4MUpHRU1idFNVTHRPWGxhaEYtNHlzTzFNVkdDVkpEQ2J1bE9Ld1Rn?oc=5",
+   "data": "2026-12-08T20:35:35.000Z",
+   "cat": "Regulação",
+   "empresa": "Microsoft",
+   "score": 8,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1796763634400
+  },
   {
    "id": "1nat0p0",
    "titulo": "GTA 6: Rockstar pode ter corrigido popular glitch de dinheiro –...",
@@ -1071,6 +1096,18 @@
    "avisado": false
   },
   {
+   "id": "1g8t2nr",
+   "titulo": "Por que a Tesla e a SpaceX, de Elon Musk, desistiram da maior fusão da história",
+   "fonte": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GU3dsUEFMNlE1a3VqZ0ZuNkZLa2lRMU1JT0t1ZU1KMmp3clBjZDlpQmI4ZzV4UnVFdXdkNTV3Y0JNWEZYZGprNENEcUNrd3pSUXdrV1BPY0RrSlpFdnBrMHhKZ9IBaEFVX3lxTE9Dd3Noc2VDOEZjZVZsNTVKUWhSaUZ1ZFJzR3BUMTBRV0IyOFBQU1BTcFNRQUxuZ1hLYl9PUVdXTE9pV0ZjdUM2am44SVVHMkZwTHg0UWxuUFBKZmdDc0ZOVWNObkhrV0h1?oc=5",
+   "data": "2026-12-08T09:52:06.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1hiqt1v",
    "titulo": "Lula indicará Rossano Maranhão como novo presidente do Banco do Brasil, diz o globo",
    "fonte": "TradingView",
@@ -1849,42 +1886,6 @@
    "cat": "Risco grave",
    "empresa": "Apple",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1a3hqwf",
-   "titulo": "GTA VI: onde encontrar os carros blindados e veículos à prova de balas",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EY2xVUjhzYUFFbmliaU5rb1RZNktHMzlsaVRSYXppSV9PZDRUU3R1ZVktVHVrRHdBMVNsZEFFUjRuaDBUQ24yWG5BMDNhZ1Y3bUk1YmJ1TkxzYTBrVU1WWmxxT1JtYTJiZnVyYlJtaEZWTkNSLVV4NXpzS1E0MkE?oc=5",
-   "data": "2026-12-07T18:15:41.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1fe6j64",
-   "titulo": "Thomson Reuters compra a brasileira Qive para reforçar atuação na reforma tributária",
-   "fonte": "Startups",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVW85UzdoOVRnOTFaQjVKZm1ZYWxBc1R5QXQ0WE5aVWJ2WHctY0U2ZDZFU2NjSU01VmpVOUdGaUUwTHppejVNaERPUWFrcUZxZTJlTmNTaGd0MFVPLXVPMnI5VU1hcFAycVZWUnA3SnFycDMwVkFhWkdYelk1ampBOGJVRlZmSXRDX2Qxc2pha29rdVFhOHdkcDRPNENYTVBLUXNYZ2IyVVQ?oc=5",
-   "data": "2026-12-07T18:14:18.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1nj19eq",
-   "titulo": "Petrobras instala plataforma P-80 no maior campo de petróleo do Brasil",
-   "fonte": "Tribuna do Paraná",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSVZ3NV9ZTlJwT1RCMVFkUUI5SEcydzBSR2NRX2Zkb0pJelNmNi1JQkZjSVZUbDlXTGZYQVMzNjV3QTJZWE43SDlwZEZQNWdIQlQ5N0d5c3VnMWlScE5kcUhjeldJcW40M2tzWnNDTXRnanM3U2tnenFUM0l5cGF4cWw3WkNXTUNqR3JoN2dqS2VTdkJEaXh2bmNnWGxGOU1kODM5SkJ3SGFTak1NTDR6Y01tenNKdDlyRUtV0gHAAUFVX3lxTE5YRHVLX3ZwNmpCSGxPN2Z2ejNDY09QUy0ydlpaVlM0TVRzOFFRekFkTTZPWkpZem4wNVFSX0pqTFk4cC1UTnBOQ29tUWJkbUpkcWY2dXlQM0ZyQXZfVG5VZmpDMlVzMzdOb3ppeHJBOVlSdWs4aFI2YjEzR2w3UzVKQ0w1V0FET29XM2VVa0FudkFNNXl0NmI5NFhBcGxscEc4TU5RRnFISzNYWkhxeGZfMzVkYWU1UUdFOVU1Mm9YTA?oc=5",
-   "data": "2026-12-07T18:07:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
