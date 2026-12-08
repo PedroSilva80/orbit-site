@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-08T21:00:34.400Z",
- "agendaCal": "2026-12-08T15:00:40.453Z",
+ "atualizado": "2026-12-08T21:30:30.915Z",
+ "agendaCal": "2026-12-08T21:30:30.915Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
   "dig|2026-11-20": 1795168829696,
@@ -57,6 +57,14 @@
    "manchete": "Prefeito acompanha ensaio geral do espetáculo musical Disney Celebra; estreia é nesta terça-feira"
   },
   {
+   "data": "2026-12-08",
+   "tipo": "Lançamento",
+   "empresa": "Petrobras",
+   "origem": "Instagram",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JeTVMQUxGU01yYW5mc0ZoSm1UeDhZYUJ5bDZ1dHJOQWtIUGhPNGZHYkVxMjZUZG5ndnlRWktyM19oazRxVnMwYm5vblJVdFpZaGc?oc=5",
+   "manchete": "Nesta terça (8), às 19h30, a Folha promove no Espaço Petrobras de Cinema (r. Augusta, 1475 - Consolação) a pré-estreia do documentário \"Sobre Memória e Esquecimento\", dirigido por Ricardo Martensen. O filme reúne histórias de pessoas que lutam para"
+  },
+  {
    "data": "2026-12-09",
    "tipo": "Lançamento",
    "empresa": "Netflix",
@@ -82,6 +90,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "v7cr58",
+   "titulo": "Após 11 anos, \"Run Away With Me\", de Carly Rae Jepsen, estreia na Billboard Hot 100 graças a \"GTA VI\"",
+   "fonte": "papelpop",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc3dZaEoxc0hoWXRXeHdKYmR6enZBdHpyTjk2bXQ4OXJJMm96SVAwSUFmR2x2NnlRNHQ4bE95bklWM2tNSk9qaUo2MDNjNERSTURZZEkxam10ZmFJaVhOQWZYd2k3U29qX09uM0pHLS1CYjQxUGdIbDFBYV9TOFJaWEFRSGd4XzdsV2IxNElQR0o3Nlc4WF9GN1cyalNVdlk0aW9TMjZrOXNmeVUwTlhGellMMTcyaVR2ZE5zSVFjelZHVXpPTk1j?oc=5",
+   "data": "2026-12-08T21:11:08.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "j90ad3",
+   "titulo": "Ibovespa fecha em queda ainda sob efeito de pacote fiscal; BB dispara",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5aZUhnel9DUjNhT3JWUXlFa0ZZVTZnM2lVUE43cHVmYjFKblY3QlJyRVZISUpsangzNTBHNl9kUzB0dHh4TEwtS3dZTDNzdmtKbENZc0hPZEhmV19Cc1VXTjV2RmJoNno3eDhzWEdyc01iNWZ5M3JR?oc=5",
+   "data": "2026-12-08T21:00:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "iu6gmj",
    "titulo": "Life360 lança aplicativo para Apple Watch que permite rastrear crianças sem celular",
@@ -216,6 +248,18 @@
    "avisado": false
   },
   {
+   "id": "laegz",
+   "titulo": "Google lança modelo Nano Banana 3 com suporte a edição em camadas",
+   "fonte": "MacMagazine",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb0wtUUtFbzZSWXBUZ29qQ293a0RfOFFHcTQxODlHTDhTeUhiaUczY3BtUTdobnl6bXdSR3ZSTnZYLUp2V1VsaVFmYkdsUE5CYks2b1Y5dENvX0VJOFhUVGMtZ3oxMkQxSHAxaG5wNjlhYkd1MzhuUGFnMFlyUnBlbTFwaHpNX3Y5UE03Uk5BV1o4dVN4MVVjaEtnand0X3ZsWXdCNUFsYlN2dG54eVE?oc=5",
+   "data": "2026-12-08T19:09:54.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "pz618n",
    "titulo": "Apple Watch é alvo de investigação nos EUA por ‘escutar o usuário o tempo todo'",
    "fonte": "Estadão",
@@ -252,6 +296,18 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796761829713
+  },
+  {
+   "id": "1def82l",
+   "titulo": "Samsung negocia compra da Modexus por US$ 15 bilhões",
+   "fonte": "Revista do Frio",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSTdLWGpTcDhWNGRldWFWcHN2MXZoQktIU2tkek1Tb01yajdsWEdOTU5sVXJCWXlGSzU4bkNsNHZETjZjTWV2UnloLThHelBaYVZnZURSbGFtVmVRQ1JjQTZqdE5ZNkYtX3E4UF9KX3dzTk9WcmhKNDhsYW5ZWWVkV19yelBXS3lC?oc=5",
+   "data": "2026-12-08T18:32:16.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
   },
   {
    "id": "zu1x10",
@@ -1837,54 +1893,6 @@
    "data": "2026-12-07T18:43:14.000Z",
    "cat": "Resultado",
    "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1r52bez",
-   "titulo": "Ações caem com a Tesla e a Nvidia; rendimentos e dólar recuam antes da reunião do Fed",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Cd1FsLTQwNjFHSkMyeFVxd1l1SG00Um5FX0o4a3FKNTRodWd4Z2FQWHU0RjVuNU44OEtJXzNtM3F3YWNMYUd1blplOURZcG9faUxSeklycTZ0VGNzQVNoYXJndWRKUHZtb25IU3FTZEZheXJiMUFB?oc=5",
-   "data": "2026-12-07T18:40:58.000Z",
-   "cat": "Mercado",
-   "empresa": "Tesla",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1mhxz9c",
-   "titulo": "GTA VI: como usar a polícia para invadir esconderijos de gangues e conseguir dinheiro",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYkNKOXI0cWp3MnRsZkI0SGFUMjVsRmY5ZE9lTWNidzRudmFNWjVhNWM0enVvWVZRVnQ0T3BnTHBocFVFWkpIN1BhZWE3T2RheFlSN0UyUEhHSUlwNVM1OHIxbC15X21xOTZ1ZVcwV1R1TXYycm52V2dfcDR3SnJ0aXdHMUE?oc=5",
-   "data": "2026-12-07T18:32:02.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "2d2kkw",
-   "titulo": "Em meio a prejuízo bilionário, Correios planejam gastar R$ 538 milhões em computadores",
-   "fonte": "Atmosfera Online",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT2t0NkxmQW93WTRHLXNnNFJ2cEo0RFlPYTRTUGJIUFppVUUwOVdYeERqUF9wemVLTUh1NmlKcHR4bGtMWW40R29GMFQ1V2wzajZwSVMzdlVZVGxyTHNINzlzVVBBMVNTU0NxMGRydDliUjIxanlYTHhXRWRWeVIwTlB3N3BpQ2ZQODdtWlhRVWVQYURzclU4eTI2LWNWUGVoekswRjdHdkI2VWJOYWc?oc=5",
-   "data": "2026-12-07T18:30:00.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1k3ov9b",
-   "titulo": "Apple investiga relatos de tontura e dor de cabeça com nova tela do MacBook Pro",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTU2blVjcFUwakp4TGFoVWU0SzN1czdWSVpzSzJvT29YcnJCX2NrRWVlSjVVdDZlR2J1MDMzbzIwRXZyX3Z2MlhBaFBXS1VERWtWdUh0Yy0zQnZiaXA0bmxWTmlmZG5BWXYwSERjM2JYb19JREpUOGI1Ynl6X3UteFRmOWJSY0xHblJpLXZ3TDdFWkJkdXl4U3E5SUIyVHV6UlNwT052YUM?oc=5",
-   "data": "2026-12-07T18:16:15.000Z",
-   "cat": "Risco grave",
-   "empresa": "Apple",
    "score": 8,
    "marco": false,
    "avisado": false
