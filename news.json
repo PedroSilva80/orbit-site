@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T07:30:26.666Z",
+ "atualizado": "2026-12-08T08:30:33.646Z",
  "agendaCal": "2026-12-08T03:00:30.782Z",
  "eventosAvisados": {
   "dig|2026-11-18": 1794996028930,
@@ -58,6 +58,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ppiqu8",
+   "titulo": "Ibovespa hoje acompanha repercussão do pacote fiscal, varejo e início do Copom nesta terça, 8",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yeWhxQnZTR2RiSlBPSU8ybDROS00wUVd4TWRFU2J0V3RCOEpBNlFfZFVFQUp3b0tLSzZkcGhUZzRFd2otMVdSV0dwU3hfUmF5cU5rUzRVSHBuYzV3dVJzSVB1UU5nNlM4T1Vv?oc=5",
+   "data": "2026-12-08T08:07:04.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "10axzgw",
+   "titulo": "Rafael Martins: Meta lança o Muse, um ajudante para as tarefas do dia a dia",
+   "fonte": "Diário Gaúcho",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOdV9oc2Y5QlBHYXVDZkVfQi1jUmE1YWJ1czBnUDlsNU81QVhMcU9RbE9QN192Qk8yWUVfc1NtWm5vNUQxaDl0NXRXQVBUZm5hWnFIdmRLcVpjaEpSR25xOC1fVS1qcVpRNXhBZHdISVlyNlJBcnBtcE1rUFRSZWswMm5kd25mbHE5LTlBOXNjTWVvRGVLc25VRVRJbVBDVHRtNEZpWjhhWnlKWXpWb3dUcnNfTDdyZXpBd1NrOGZwRUttYXRIRVVmUDNQRERGZWcwU2w1OS1TcGJZNElNcHdxZUpZU1dybURZcnZQN3JxQ01vbHM?oc=5",
+   "data": "2026-12-08T08:02:47.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "119l7s",
+   "titulo": "Falha em acordar condições da transação, Tesla e SpaceX cancelam fusão",
+   "fonte": "IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVVFpQ1VGRkhYa3pjVnczckZSTmlXU0w5bGlEdnNTTEpUWEh1RDhwUjVwMzM5U1VnV19EdUpUc1ZDMFlBTnNLMVktZTN3R1ZGMW96d0dIWWtGX0dLRXljOUZWZ3lBX00zOVA4MGJNbjFLYm9FOXItQ0M5NEgwdTNnb3V5SGhkUmZRS0RFRVJkTUdJWFltRnhQZmNEdEJYdmIyMlg3aEJIZnhPRXl3MDQ0YzYzWWNqVThieFVsWVRpX29KSFh4bG9XQmVvM3hTYWkzZ0JUbQ?oc=5",
+   "data": "2026-12-08T07:40:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "1hjjls8",
    "titulo": "Com Lucia, ‘GTA VI’ realmente mudou a forma de retratar mulheres? Pesquisadoras opinam",
@@ -1825,42 +1861,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1m6zmc5",
-   "titulo": "Autor de port pirata de GTA 6 teria sido preso após explorar falha de tokens ilimitados no Claude",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZHlzY1d2TnZpU2NLUVFvQmw4ODBSTjJ2WWdqNm9NSDd0LUlHSzNvalpDZURDNU9Hby1lR29BNlUyOWVSX1pPR0RpdUJndWRqVnlaWDJGSW9FRzN4X2lObERMSTRLYXg3MGMydVhNaUwwZ2ZhSFhVRTd4OEhqbUpCWFhKcHZlTmE2UWRsYmIzTmdoXzc4eFZVb016aTJBMVVydU1lcUw2R1VmZk5iOFJOUWtSV1JOMnNlY3k5VWVwUU1zN1FXX3ZkdVNVXzNQNFI3dTd6QkhGbTZGYTZTTEMwbzNR?oc=5",
-   "data": "2026-12-07T10:42:48.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "6wnunw",
-   "titulo": "Netflix estreia documentário de guerra narrado por Josh Brolin",
-   "fonte": "Máquina Nerd",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeGxxYzNLS3BUN28wdG1sd1U3SjUxNi1JNllYcjdEUl9feWMxZGFSTzBwTU5UWnlMcE9yVW9rZ1JPMzAyXzhvbkJVYzhXX1hzY2JaNm5aMVhJV0JOQ3JDTENQZmpfcHhEV09pVWY5QU1tbWJMLVpfX2h2S1dKa3dydl9vRU52Qm15eWdCY3RKR3N2c1ZNYU5Oa3IzRDZkUVZyQl84bEExbnA?oc=5",
-   "data": "2026-12-07T10:36:56.000Z",
-   "cat": "Mercado",
-   "empresa": "Netflix",
-   "score": 6,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "l44huc",
-   "titulo": "Compra do BRB pela Caixa repassaria prejuízos a contribuintes de todo o país",
-   "fonte": "Sindicato dos Bancários de Cascavel",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMUh2Y1pEU2l5QVlhSFFRRTRHRXFzNDNma25YZnF3bFlxZ3I2dFMyM1RXQWZjSGFDX0c0bTFjY0RhU192cmlYQjgzS19sU0Nja0E1QXc1NTVHLUgwWkM1RUFOV1hZRmhvY09TNE1zWXN2Y1pCSkU3TElxaFQtR0NsMUc5dEZjMDNzZ09ZbmJ0dXRrSkpGTmlQRWVKMUgwcVczekJQVFE2cjY5M0VZNl94aU1vWUduN1gySUNycFJZZw?oc=5",
-   "data": "2026-12-07T10:33:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
