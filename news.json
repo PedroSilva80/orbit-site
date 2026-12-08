@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T20:00:34.900Z",
+ "atualizado": "2026-12-08T20:30:29.713Z",
  "agendaCal": "2026-12-08T15:00:40.453Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -82,6 +82,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1nat0p0",
+   "titulo": "GTA 6: Rockstar pode ter corrigido popular glitch de dinheiro –...",
+   "fonte": "Combo Infinito",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWHFVY0xaMHotUDh3YWYzekp6ZHR3d0Z1cVRPMWpjNTJSd2Zwd0ZIU0Z6cUhVaEQzbGZjYmRhQVFoQ1hxWklRT1U4STFvQ3RadnZNdC1Cb1JSRWotOGZoN1dCeUdrWjlzOGozS1dDa2cwbTNUNFllYXk2dWdobDExZ1p5XzRzYXNNMmlYeElwUUxEbUtEXzI4WmJ3?oc=5",
+   "data": "2026-12-08T20:12:33.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "yp3773",
+   "titulo": "Deputado do PL propõe proibir venda de jogos 18+ a menores e cita GTA VI",
+   "fonte": "Diário do Poder",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMVUzU3h6ejNwMElkWmRrYXJ5TXhfUUs2TTVJc1NES0R2dmFpTk0xTHE3ZXB1bUpZVW9DdTBEd3RNdzVQdXpBU3BrNzJ2aGZTTzQ0d1ZBeWIwR2VnSGwySmpXaGE0c1VjOUoxM09zZ0ZKR2NCVjZTTmE4NmxpZDQ0TXdRTG9KY2ZUT0txM2l2Smt4SndsRmpGZkVVZ29CY2U3WHZBc3dNQnB0bXp0WHBtUHJVN0U1b3BSdHpjQTNiWdIBxAFBVV95cUxQS1dHZUdtLVFVM0VXLTcxUDBQa0FTbHV0cnBIU2doYkNpNDhWaF8yY2ZtdlU3ZFd1cTA2YTdVOFY3bTZvNmdkNUVYMUYzMjNYM29JQkdzalVjV0MxaHlMb2EwMWtQdERlUTVxVFEtM0V6N0ZBaVdIVHFRckh3RWwwbEZhOU12OGJlWGFuTW1GOHhRbV90ZWh2WkprT0N3MHJjb1VOU0Q5WmlTMlYzM3dPNUpYSGYwM0NocHZyRlRRTW1wYkJQ?oc=5",
+   "data": "2026-12-08T20:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "dnym7w",
    "titulo": "Teamgroup lança novas memórias DDR5 T-Force compatíveis com AMD EXPO ULL",
@@ -201,7 +225,8 @@
    "empresa": "Itaú",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796761829713
   },
   {
    "id": "zu1x10",
@@ -1191,6 +1216,18 @@
    "avisado": false
   },
   {
+   "id": "1l9stfc",
+   "titulo": "LeBron James perde chance de lucro com oferta de US$ 4 bilhões do Fenway Sports Group pelos Bruins",
+   "fonte": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HSmJRdWxFNzZmN3U4cnZRWWtMcllmYTZzWjZhcG1TTWlBSFJaNkJpdTVRZ3NqamFpWGFQLVNlSFlsWmVkQ3ZxNV9jekZ0cFk?oc=5",
+   "data": "2026-12-08T05:47:27.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1udvjol",
    "titulo": "A Rockstar diz que os momentos tranquilos e sem violência de GTA 6 foram os mais difíceis de criar: “São os meus tipos de missão favoritos”",
    "fonte": "Notebookcheck.info",
@@ -1850,43 +1887,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "1g8t2nr",
-   "titulo": "Por que a Tesla e a SpaceX, de Elon Musk, desistiram da maior fusão da história",
-   "fonte": "A Gazeta",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMWNwbjBqQWMwSGdwZzVBaTMyb3g2RzVJbzUzNmZyNmI4ekw4U0ZhclRXNU9fRlZHWmpmTDdDSUdWLWFxd254eDBybE1WZVhBYzBIQ2U0Yk5DQ1Z6Y05OTzlXZGxQclRiOEJzOFhsdUtQcnRxdXlrWk1qVWdQdE1zOWpDa3loNHUyTHVPektSUUFZMUMxd1N4dXktcXlPM0tvV2JPYUgwU21QZWY2bHlLZGNiR1dVQQ?oc=5",
-   "data": "2026-12-07T18:02:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "sqe334",
-   "titulo": "Ciberataque interrompe IPO da WHI antes da definição do preço",
-   "fonte": "Revista Empreende",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zVzJkNzJBbERjSFdpcGlHZzVMc0ViVmVRVTQ3YkFnb2lra2xmM0dOakFOcVowR0M5QzJqZlY3VUZ0VDlMbEdsN0pzNWxraUUycWV6STg4Ti1ibTBlRUtCQ3kwd1pCWnNmZnhya0JIeHpLeTQ?oc=5",
-   "data": "2026-12-07T17:56:00.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1bm7ord",
-   "titulo": "Agência de Comunicação - Após IPOs bilionários da SpaceX e da Anthropic , Hurst lança operação pré-IPO da Anduril",
-   "fonte": "Estadão Blue Studio",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRnFBei1jMFhNMV9Tb05kNm5ZYjBkR3hwckZGa1VOaE1neXpDWVRNNktvSl9pS0ZvQmhfclB2RXVZaUxHOW9KLV9ZX3FxYlJtYkhaN2tiRkVmell3YlVlYmRna0VsVTF4cjhWZ3pTdndpUEloZ3FDQnA0RE14VEhIVjRSM2dDaEJQX0xhM1kxYWJwbzRyaGhtN1VFS0o5dWt6cHlVY01hMFBuMDhOazRKVkh2RFZicWlXbTMxNlBDSnVRMFE0R3dqZEVYam8xbFA4NjR1QWdzOFBFQ2xaNXQyRVlNYWJKSWFKdkoyMGpaWGI?oc=5",
-   "data": "2026-12-07T17:55:07.000Z",
-   "cat": "IPO",
-   "empresa": "SpaceX",
-   "score": 11,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796679033921
   }
  ]
 }
