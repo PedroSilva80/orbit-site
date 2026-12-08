@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T19:00:31.326Z",
+ "atualizado": "2026-12-08T19:30:26.463Z",
  "agendaCal": "2026-12-08T15:00:40.453Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -83,6 +83,54 @@
  ],
  "itens": [
   {
+   "id": "as3e8k",
+   "titulo": "Acemagic lança mini PC com AMD Ryzen 9 270 e conexão OCuLink para GPU externa",
+   "fonte": "Adrenaline",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdk42RlJiSG1IZmNHT1l3LVI4YVk1TXpJYVpLYjNUTWlvckltSGVERDA5ejhvQ2lZdkFRdlFOb1hJUUx5LTZDLUE3Y2g3cTQ5enhLZmU2RW05dGg2U0tFU0Vyb2E2Q1BQc2JsbW5pa1diTFROdHBQMmZHajI1ZkFNRTd4QWJtVVRpVEFITmo4eUJHUWpOd25jcXdwcjgtT0xzRm9pbDV2ZnZEUjRTU2RCbEtB?oc=5",
+   "data": "2026-12-08T19:21:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "AMD",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1h635gj",
+   "titulo": "Itaú (ITUB4) é o favorito do Bradesco BBI para 2027; BBAS3 enfrenta corte de 65% no lucro",
+   "fonte": "Guia do Investidor",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbzlJR3lwc3ZSRWNYZ2J6RmlvbF9DLWVzV0xqZDJ2VGVjOWdUeXN0T1VfczlmLU1RcUVrNnRGLWNTZE85Z01kNHhRWjByRmFlUmlkVm5ZMUdaUmdoVEk5RDVablZ1cWVZQnBNcVBmMWFwRk5kXzBoeUtVNF9Zc3k4WXhtUVBpdmxqa1dsZXB2OVlQcVR6ZVNZYXJSTWdlZlFWSGMxb1hPYXZuUUhjdXFsbWwyOFh3dk1kVkNiQmV1MTlaT2lU?oc=5",
+   "data": "2026-12-08T19:16:17.000Z",
+   "cat": "Resultado",
+   "empresa": "Itaú",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "18dtznz",
+   "titulo": "GTA 6 tem podcast que menciona Michael, Trevor e Franklin, protagonistas de GTA 5; confira",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZDhUOVhDNncydFl4NlN4OWU4NnpmV1VnN3otbzc2N1FlQjl1REZON09VeTFlcWtXSm1IeC1rYXQ5TmRMbHpsQU1yT25KZjlpMk9ZSjFRT05HZmpGMzY1ZVVPTWRpVmFpNnRXNFdYbkxRUjRBUTc4MXltR3o5VHJ2WGloLWRnN2VJSEFWRnFmM1FpMkRiZWFQNFpkZmxVX0N1aHdRREtrV25BbDB5LVROTnRGTFVlT3BIVG1mOU8wdmlCS24yNE1aVEJn0gHPAUFVX3lxTFBPaU0xdXVSUExEVDNyV2MybDFaZFNaZ1JKSkFYeW9SU1BhX25WUzJDMVRvQldfQ3lNQkhVWlAwS3FDTllkTlBITS11dzN5RXh1bzhMNi1Ea24tY0JwY2h1QzFrOF9Cd3RXbDE0YU5KY2lyTms1dWZrT0Q4T09yOEdBRndOWXAwWVdjd1lRLVFvUXFoT1RFRUNhVDd3bmJsMFoxOXphZ0tLd3BJejBuVHUxX1l5Wl8zNk50NTZXX0VJYWpWR2FINkxyY1lhWFhXbw?oc=5",
+   "data": "2026-12-08T19:15:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "pz618n",
+   "titulo": "Apple Watch é alvo de investigação nos EUA por ‘escutar o usuário o tempo todo'",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZnl1MVVleTdvTi1ISm9QaEdzQzJJWjFYYTR4dHRGOXd2Q3hUNTNCUmJOTm5mWG5kc3FZMTZOei1kVDRnZ1AzdHo0b1RfMzBrSTZXM2FVYW1HWl9aXzVTbXM3dktYT3FSVzEyd2pkVmo5R2xtazlyZzJKcVphdmlkUW9iV3RBVHV3YV9lODltVm82VkhXSW1FLWVhSzNwckpZbFFSQy1MWERZWV82Q2RQbzA0MXNXR3BrQi1lOW9qemdMNjFqaGNGaEJSV2g?oc=5",
+   "data": "2026-12-08T19:02:39.000Z",
+   "cat": "Risco grave",
+   "empresa": "Apple",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "3w6kr2",
    "titulo": "Google lança Nano Banana 3: conheça as novas funções de inteligência artificial",
    "fonte": "Quero Bolsa",
@@ -127,6 +175,18 @@
    "cat": "Lançamento",
    "empresa": "Google",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "eouh7i",
+   "titulo": "Com prejuízo de R$ 7,5 bilhões, Correios insistem em compra de 63 mil computadores",
+   "fonte": "Revista Oeste",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON1Nod25pMGxodEFCYXdnNEpvZ0Z4dzZJVElPRzRPYmpXWEM2aU4zam9peVpIdUIyUVM1SGxIZmpCY1VNWlhNdTJITFF3S3gwTUNDenl5cnJoS1FrZW5ObHdzNmprUWxIT2tSc2JLYmwzQWdackdEa3VQUm9xTUdUbmNDYXhNbkZfbDN6eG5NcVQ5U2lGT2lhM3NwUWh6RHRGZ0t1TFZpeXNHVlZfY2NVUXVyTG4?oc=5",
+   "data": "2026-12-08T18:10:49.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -295,6 +355,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1d7ndsj",
+   "titulo": "Recall atinge cereais vendidos no Walmart, Aldi e Amazon por risco de engasgo",
+   "fonte": "Gazeta Brazilian News",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTl9VNzdIc3pyMzFIMExDaTJZSDBxcXl4N0hnWGJtWmZobDVXa2pudzFrNm5wSmxUZzRXUUZSNE5nWjZDaVI3MVltZUVPLTNIbzhUNlZCNHc1aG1wcVBoMUVVTFM2b1dxNkgyd2JtQVF5ZjhkMlV3UXpRVENWTE5uQl9LMVE2dEJld2tKeG5QODVRYjA1VWV5TlJJc3ZMbEsxaEMzVGlLUnFucExZOXVNall2enlwYm5ZLXMxUHlGRXk3OFlycXhQVWl5QnY5em1CQVE?oc=5",
+   "data": "2026-12-08T16:18:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Walmart",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -1815,78 +1887,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796672090342
-  },
-  {
-   "id": "fpfdf4",
-   "titulo": "SpaceX e Tesla não chegam a acordo e encerram negociações para fusão",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFVIQTlwQTBDeE9lXzcwTXJzMXA3NUFZd0pkMkMyaGF2UUdaem1FYnpGbkkyM1N4Y1BRaUhleFpzOUpBSjVoR3p3Z3YzV0p6dGE4TGl4aWxTUkpSVmlXM0VhSXBEWGoxTlI5ZTExLVhqLVBqS29IREozZTNGd3MwVUVHVThNakI3QldkNEk0NTRyb1Y5MEh3RDNSczVWUHFDOWF1V0FYckxGSVFGTE5KLXEteFVrZ9IBuwFBVV95cUxNejd4Y1M0VG1kUVY0RzVIUmVPSlZNMzdTOUc0d3lPb3ZnV0FKQzdoNERzOWNoVVZxem02ejJIbFlYWTZndVNiSUpiYU51QUJXM2ZEYnYwSlI0d29yYm9KSXVWOS1wQldPYzk4bVB3QVp1S2s5bjZfejFFMktZcnRrZ3JNb2hxOEs5Ym5sTEhfeTM3VzRmaGY2em1BTnNWRTMtS2lSdHg3VjZJS2xneHI5dHR1QzRxRmJIRUpV?oc=5",
-   "data": "2026-12-07T17:30:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "SpaceX",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "onwgk9",
-   "titulo": "Petrobras e Prio arrematam cargas de petróleo do campo de Búzios em leilão da União, diz PPSA",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSlN4eHRXTWVrNi16UXAtVDJFX2ZnWENvbHJJSExBbUM3eW16TGJ5ak9zemNOSHVSR0ZkaDh5VXRBNXVNR0hWWmtnREZQcWN2Q0hlUXNjSDJJdWlaeWdzZWY1VlNOOFh2eVI1NDFjcFFmOV9VeUdjRzhDMm1fa05QTTZ6VDk1R01NLW1Ud2VmS1U4RkRPSS1BbkltZ3FDektJbGJ5OHNsTVhIOEJZVEx2S1dha181VWxhcUkycXZacnFOVVRHX1NPV3hETnZzaUhCSEx6NS0zZERCa1ZIaVdPS1B4aW5aWjA?oc=5",
-   "data": "2026-12-07T17:23:17.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "p494rm",
-   "titulo": "Amazon lança recursos de notas do autor para e-books Kindle",
-   "fonte": "Jornal de Brasília",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc29teVN3SnBUSk03cGZ1RW55Q3dSbWZSZmxyUkZ5Z0V1OUM1MWRQQy1uT0d6S2V2SjB3TmU1X0FQQWdtTEE3Ny1fNVJfZDdJVXFvd0xjcU8tWmIzSG0waEJoUUdlVm5iYkZNMUx6N3Nld1BSbGJZQlRITnBzdklWVVVZQml2N2M1QlE3RWRFZWstMGlnU182cFlRM0hxUGNwS3dRaXJZOFhZaVJQZDlwWmZKZ3ZLVkxMYkNQc2FfZlI?oc=5",
-   "data": "2026-12-07T17:18:14.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "b6nw1p",
-   "titulo": "BBDC4: Bradesco retifica formação de Trabuco na CVM",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQejdXT19tamw0cTZwUnJyMEhPR1JXQ3AtLU94UE43RS1NOUMxaFgtbGtHRWVDaTktSEF4cXNiRDBtNWI1Skp2OEVqU0NZVGhZVENmcm1XZHh3eFJ5aWczbHdtTzZZNVZGNWxBelRVd0R3a1lxcXpXS1kydVVUQkh5YzJOT2RCNUltM1I2SGJTV0tyUEhZNE81NktZbG1vZw?oc=5",
-   "data": "2026-12-07T17:17:28.000Z",
-   "cat": "Regulação",
-   "empresa": "Bradesco",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "m82tsl",
-   "titulo": "Dólar derrete, Ibovespa dispara: quem é Felipe Salto, novo nome de Trabuco na Fazenda",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdk9KNGpBcHJ0YXlkQmFaTHdmYmRMalp0WTF6TzREcHZWODFVQkZ5Zm1Sd1lubUZqeHlMYjh4dGVxaHNwMEU5d2V6UFJGbWhOV2Q1RDFlREdzOGtTSFRrY3hQTldScUlHb3RMSG5tMTBBNnBveWhGcGdXdnZjWXZGX29Pc9IBiAFBVV95cUxPazNQRzBVRk5ZcmQ0ZG83RHA4aS1OcjRQNzFpQkViR3RnSUZtajItcUNGTXNtVzJxeVRJWUswQUdkMEEtdjU0QTQwSWZnTVhXRy1DV2diY1dXSFJEVmxVNWpDVFZlTHFmYnhLNWp0bzJsWWtYQjBiTWFyOGs2TTJ4M1NUOHFUNTg2?oc=5",
-   "data": "2026-12-07T17:15:12.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "16xb1mk",
-   "titulo": "Wall Street recua à medida que aumentam as preocupações com o crescimento da IA; Tesla despenca",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BOEFVXzdHQS1pRGNrMnpwVTdfc3VzdlhyTU1JYVJzRUhyeWhzd3VMQmVPUG9WQUtSR01WdHBodklRWVpKZXpfLXNKVmhDMUdBMk50YlM1MVNXX2JPanNZMFdONkFBc3F2ZGh5NWlCaEhqenQyS3pn?oc=5",
-   "data": "2026-12-07T17:07:17.000Z",
-   "cat": "Movimento",
-   "empresa": "Tesla",
-   "score": 5,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
