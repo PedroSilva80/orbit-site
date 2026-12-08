@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T17:00:33.196Z",
+ "atualizado": "2026-12-08T17:30:29.219Z",
  "agendaCal": "2026-12-08T15:00:40.453Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -82,6 +82,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "7eqwvg",
+   "titulo": "Microsoft alerta para riscos da IA e defende regulação",
+   "fonte": "40graus.com.br",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3cC1nUndIalNONzRBYjQ4eGpHSG9kWlpCUnZHWkxxdWNqOWtKdnliQ1NULW9FN1U0RW9TcGxBLU9EV3JBdFRzMXE2M2F2cDNuaVhBLXAyY3pHSExLMDNGRUJOUnNnUWgyQVhmMkhB?oc=5",
+   "data": "2026-12-08T17:01:34.000Z",
+   "cat": "Regulação",
+   "empresa": "Microsoft",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "vg8rpi",
+   "titulo": "Google lança Nano Banana 3 com edição de imagens mais precisa e novos recursos",
+   "fonte": "Canaltech",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPekZsa0Y3aHA4b2NzX0JCa2RYcnFocUtra0NlV3ZNM2h4OFMyQkJ0WTlUQjY1WWRvZVRtcU1nZDI0ZGJ2SGNGMWt3bkFDVWxSbVRzTXZCX1k5NzVhbmk2emFiMHFOdFllaFZjUVJxTm1zWW50MDFpQ0U1V0FFVl9ZajFMb1ZuX3l0MkxnaERJeFlhWDJZTEtXbDVkdFpuSHRUZ3p5X0xMWmJIZHB3Y3JKMmVHMFNDN0xRYkNVYlh2V1Jlb3ZLVzRN?oc=5",
+   "data": "2026-12-08T17:00:05.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ewggnt",
+   "titulo": "Suzano conclui aquisição de 10% de participação em projeto portuário no ES",
+   "fonte": "Tissue Online",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3ZpZ091YzF6a2VEVTY5R2plLS1XYzJVZ19VNGJzY2JTODlORzNaOC1namY2VGphZm1sQTFmNWxLLW14cTFGSWdpU3VKV2N6bmdJdXBaWFJSWVJ1bTRIaFRyTFhBUGhXZktpLVBBUnpqSzN0X3NiR09tMFdscFZiQ2pVQ0RsTDdHdUoxUjB0SUUyS1pySUZCclBzR2tVNkxrSjFuLQ?oc=5",
+   "data": "2026-12-08T16:59:55.000Z",
+   "cat": "Corporativo",
+   "empresa": "Suzano",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "cvufjb",
    "titulo": "Ibovespa recua e mercado aguarda decisões do Fed e do BC -",
@@ -212,7 +248,8 @@
    "empresa": "Google",
    "score": 9,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796751029219
   },
   {
    "id": "w4o5ny",
@@ -777,6 +814,18 @@
    "empresa": "Tesla",
    "score": 7,
    "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "1o217kr",
+   "titulo": "Negociações de fusão entre Tesla e SpaceX fracassam e ação da Tesla desaba, apagando US$ 175 bilhões",
+   "fonte": "CEO Economy",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdTE3c1VLQlVFOXo3N1BFQ0RKSndGZWxoR29xUEYwTjgzZVNoUnM3Rk9mX25JbEtLaEJ0RXUwTGhicF85UUFfNVRNWDRkbGRwZG9WRWtBZDB4ajVwXy03cC1fNnE2NmlNSHpaRHRqQXhrRDZyN3I2MHRrNzFlamNnZGVwWDQ0ejRJY3MtVXk0SWdEbVNfSkpmME9tcE9xSjdXemEtcE5Gaw?oc=5",
+   "data": "2026-12-08T07:22:23.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 9,
+   "marco": false,
    "avisado": false
   },
   {
@@ -1836,55 +1885,6 @@
    "cat": "Resultado",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1v4dhz9",
-   "titulo": "Tesla e SpaceX deixam cair fusão de biliões e mercado penaliza a fabricante",
-   "fonte": "TugaTech",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUFNNLU5RN2lCTEtkQklPd3BmZld3bXBxdjNkTFVHVXE3cmkwM0Z3Wmx0dWVvZkRoSFdtbG15emVrcjYyTEZYU1oxa2VlM0FYSGZ5RU1LZjZHTW56XzJ1RDFLVmRiR1lHOEJOTmltOXdZM0xHSmRjeS1oM1RGcHBFUE5yUFlYMjY0ZGswbWt6NmsweS03bV91Z3pOelpudHMxV2NJYTNqTUoydw?oc=5",
-   "data": "2026-12-07T15:02:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "z6byqv",
-   "titulo": "Quem é Greg Brockman, o cofundador que ganhou poder na OpenAI antes do IPO",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUnB6eWVReUxGNGpaZ1lQSnprSTFtblZPUWNaYlExUVN2YVEzU2ZfaVk0OUpPeTZhTTh0N1VrWnRzSzY3dDdnby1zWFJQLWNwdzFwVTRCZS1qWnNLajZBM054VVpWMkJXeEMzOHp5MXhEOWFZMzh3cjRDa29xRXA3dFpmMGVLNTJtM1lDWlU4VFk1aVF4OGE1djdkZEJqanNuRi1Ldl9QWHlkUDlnUTFuVEtiMjR5QTQ?oc=5",
-   "data": "2026-12-07T14:54:35.000Z",
-   "cat": "IPO",
-   "empresa": "OpenAI",
-   "score": 10,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796668229959
-  },
-  {
-   "id": "1d497jt",
-   "titulo": "Ações da Tesla caem após fim das negociações de fusão com a SpaceX",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZFpnbTlJVGtZZ0ZYbWl1ZHhFcmdPYXN5M2JOb0Z0Q01ISlMybFl2VHpUQkR6R3p5bWtVYWpoangzanVUVWVJLWh1OUI3b3RoNWFwV0lfU1pIMjRnaWxIQnc0WU9xYUN1WlJkejFNc3pZLXJUZW9RX01nUXd5dlhmbUlISkZ1OUZP?oc=5",
-   "data": "2026-12-07T14:46:47.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "z0ljcs",
-   "titulo": "Nasdaq cai 1,5% com Tesla e Nvidia ampliando perdas antes da decisão do Fed",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aeHU1Y0JtV09mWlRUMFNGR1haTmpsbWQyaEJIMDdOOFgxcnpJUDRtM1JTNDJGYzhTTWZhTHpJM1QzcjB4VkFodlJWN2xTMVQzTmRSZ2dsNmdfcXczNWFmbXJpZ0E0dw?oc=5",
-   "data": "2026-12-07T14:45:53.000Z",
-   "cat": "Mercado",
-   "empresa": "Tesla",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
