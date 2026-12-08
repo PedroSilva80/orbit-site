@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T01:30:29.769Z",
+ "atualizado": "2026-12-08T02:00:30.558Z",
  "agendaCal": "2026-12-07T20:30:28.421Z",
  "eventosAvisados": {
   "dig|2026-11-18": 1794996028930,
@@ -66,6 +66,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "a4zkw4",
+   "titulo": "Mercado de carbono: o que muda com B3 e CVM no SBCE",
+   "fonte": "EBC Financial Group",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaGxxYkx5MDJpWV9ybWxVcERNZ3c4NkhGODBmWlA5WmtrZl9yLV9HZzlNd1hvYUI1QV8xTUJfSnVKVlVHVHFCNVVHT2NYc0lGMHh2Uk9YeDAwMVBud3dKQnlNdjdyaUZhSDUtZUZERUdZOWNGcVV5eFN3Vzl1aDV0b2g3ekV5QQ?oc=5",
+   "data": "2026-12-08T00:57:00.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1bnu1tr",
    "titulo": "Katy Perry e acusação de agressão sexual: atriz de série famosa da Netflix, Ruby Rose, diz que investigação não foi encerrada. 'Todo esse processo é exaustivo'",
@@ -1854,18 +1866,6 @@
    "fonte": "Hypebeast",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSVp0VUtmQUxSVHV3UmRLclJLb0tlMlJxb3BQQ3FlUFN3UXJpNFBobFUtX2RJczktMGFPSjVLZmgyS3BWeU5qMy1hWjAzQ3BBdjdMMzdfMlBFeUgxdVBiSnhiM3huU2pwQ3VMNF9mVFhMcTNLRDFKOXFrYkpFREZ3X3pEaTRaYTA?oc=5",
    "data": "2026-12-07T07:36:06.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hb1263",
-   "titulo": "‘GTA VI: The Album’ conquista a segunda semana no topo da Billboard 200",
-   "fonte": "Hypebeast",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbFhONHJCa3o4dUdjN2pSRGpMT1FFa3VRaUVqVlBabFZjUlVIa2ZLOVJfMHhkYTYyeUJDMU9GU01nVHluZ2NDNUNiWUNYTEdPQlVua0NuSzV0a0NubHJUbmhQdTBhRThWZXpyLUZycVZGdGwxLVowSVRqeHhET0F3NnhGQ3JnbGRuNkF3LXR1X1hESUFObGswSlZwd29JUQ?oc=5",
-   "data": "2026-12-07T07:29:43.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
