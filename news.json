@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T16:30:29.020Z",
+ "atualizado": "2026-12-08T17:00:33.196Z",
  "agendaCal": "2026-12-08T15:00:40.453Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -82,6 +82,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "cvufjb",
+   "titulo": "Ibovespa recua e mercado aguarda decisões do Fed e do BC -",
+   "fonte": "Folha de Campo Grande -",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUFZ1VWl0eE9wMlVHQ0VHN1hSTDkzQlJFTXNmQUVrUGJYc1dTdWozSmFHTThYcE1DVzdMeW5ZQnFPWldFZzhtQ1l4T2F3Zi1UdjdkblUyS2p6M3d2eEd1ZjFKdzhrbk91N1JuQlhILTNNOXVRYlRadlVNSklZVGtLbDV2cVhtTXU3SVdVSWliN3A0M3MyR0VnaVd6NUtWQQ?oc=5",
+   "data": "2026-12-08T16:39:23.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "17pr2ii",
    "titulo": "Banco do Brasil salta 5% com Rossano Maranhão cotado para assumir comando da empresa",
@@ -210,6 +222,18 @@
    "data": "2026-12-08T14:57:43.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "kqzmop",
+   "titulo": "Autoridades antitruste da UE obrigam Amazon e Microsoft a cumprir regras mais rigorosas",
+   "fonte": "BOL",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQY0Q2UWRBTjBxSWt2Nmc1dm9rbTdFbnNVRk4tQVF4cm4ySHBCV0ZhdkhRYVpibndOZWlES3A3QjM1Zk90RnQyMjJLU3dNNl9uWG9fYmg0Slp6MldPd0NzUXBZNmYzdFpVeFdMeElXZjllUzkxVGtUb1ZwSUQ5U2dNV05hYmNqdEFGRV9NSl9qVzZUdXJOUng0SXQzeHhoaVJhSXlRLXZpZHdTWTZaV1RkbXA0WXdBNHpka0lDT3hZdVlQOUlYNVlJSXlqUkZseUc3RWs5azRfM3QwQUlY0gHcAUFVX3lxTFBjRDZRZEFOMHFJa3Y2ZzV2b2ttN0Vuc1VGTi1BUXhybjJIcEJXRmF2SFFhWmJud05laURLcDdCMzVmT3RGdDIyMktTd002X25Yb19iaDRKWnoyV093Q3NRcFk2ZjN0WlV4V0x4SVdmOWVTOTFUa1RvVnBJRDlTZ01XTmFiY2p0QUZFX01KX2pXNlR1ck5SeDRJdDN4eGhpUmFJeVEtdmlkd1NZNlpXVGRtcDRZd0E0emRrSUNPeFl1WVA5SVg1WUlJeWpSRmx5RzdFazlrNF8zdDBBSVg?oc=5",
+   "data": "2026-12-08T14:51:44.000Z",
+   "cat": "Regulação",
+   "empresa": "Amazon",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1858,30 +1882,6 @@
    "fonte": "TradingView",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aeHU1Y0JtV09mWlRUMFNGR1haTmpsbWQyaEJIMDdOOFgxcnpJUDRtM1JTNDJGYzhTTWZhTHpJM1QzcjB4VkFodlJWN2xTMVQzTmRSZ2dsNmdfcXczNWFmbXJpZ0E0dw?oc=5",
    "data": "2026-12-07T14:45:53.000Z",
-   "cat": "Mercado",
-   "empresa": "Tesla",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "fppgnw",
-   "titulo": "Tesla e SpaceX encerram negociações de fusão: um panorama do vasto império empresarial de Musk",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EVVctMFZTVi1jRFpsbnFsSEpWS3RrdXhqVUtKX2ExYVVFZnlwQUJJcDBBcXNmWkc1TlVSS21saTBIcnE4N2xOR0thR0tjOG5FSm56MXViTTVZNUJzRW92M3B4Z3E2U3ZCU1ZhZHFkNU1RaGRBRXM4?oc=5",
-   "data": "2026-12-07T14:34:53.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "i1kf5a",
-   "titulo": "Tesla/SpaceX Break Up, Fed to Raise Rates Wednesday?",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUTFIdW15QUt6YjdudnZLSDBlQVE1ems5RkJFenhZRk9PYUZrUXFwRW9GbEtDdVM5LWVKcjZHem9CNG1xeUpzLWNqZ04xbnA0Q2xIb1V4OVMyWGxZWHJlR2xrX2k3OWpaRE5xMDcxSWJUU0F2Ml9uN1N5SkJBYVdpMWZPZV9udmJlM1ZjbHRSdXJSeGZqZlNmVWh4S0dOTzViUF9PWnNHT3Q?oc=5",
-   "data": "2026-12-07T14:31:00.000Z",
    "cat": "Mercado",
    "empresa": "Tesla",
    "score": 6,
