@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T15:00:40.453Z",
+ "atualizado": "2026-12-08T15:25:08.366Z",
  "agendaCal": "2026-12-08T15:00:40.453Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -82,6 +82,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "ofqvr2",
+   "titulo": "Presidente da Microsoft \"engrossa o coro\" de Bill Gates em pedido de regulação da inteligência artificial",
+   "fonte": "NeoFeed",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbU1RaXI4RC1QRHRieTZKZnhQazhaZDZKRkVaTlpTeE9TOHBtSGcyVDVGb3RMa3IwMzRJazR1WDdrNzZvbU11QjBzM3hTTDQ3U196ZzQ5cy1yTE5vekRuY0syWXBYQ3k2OHVBY21jQm9xb0piX0RyQ1plc1phNVhCVUlSU2RsYm1rLVZkSDI3bzJPdmlwZjYwTFFSNzNEWC11WnpnNS04ajQweWtGV3c0LW1RbGRNdnVPallFdXRyaGNzeTltM0NKa216bGxBRElZbGc?oc=5",
+   "data": "2026-12-08T15:05:00.000Z",
+   "cat": "Regulação",
+   "empresa": "Microsoft",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "b9t8is",
+   "titulo": "Lula deve indicar novo presidente para conter crise no Banco do Brasil",
+   "fonte": "Termômetro da Política",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaGZkTWVjNjEwVnlacmFrQlNGTHJpdEY3MEdRR040c1UyeU1FTFBDOF9wUFRTcS00bGs1eTJHNkVSbDR5Q0VYOTROZEtWR1RNWkYwOUg4cDBfLWwzUVQ3WU9waGVqc1pKZ3lDLXB3UWVqSkdEWlRoaFpJUF81VmpJLWU0cGotQ2V4NllxUTVRTmZqdWpHdFNxZ2QwcUpYNnBQWUlkdWZhZElZVnRiS1Z0a0ZiWWc1a2dzOHl0bEsyZDRMd0dGSVVkUmRvcy1SSXVJYmJoZ0NB?oc=5",
+   "data": "2026-12-08T15:01:00.000Z",
+   "cat": "Liderança",
+   "empresa": "Banco do Brasil",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "58vvcy",
+   "titulo": "TCE investiga parceria entre estatal do Paraná e Google de quase R$ 400 milhões",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa3hLQkdLZGNkTWIwbmtQc1p1dktjaVhQWG96SlRiaFhtLUl3N09nZjF5Y2U0dF84UkZ1aGhGZWMwMTRqTllOek9sQTZoX1NqOUZGSkJXNl91NGdXb0pFQjB6S0loMVk3cU03TEgtNWd5NzNwd2Y1UzIwWmFaSmh1Y3JNTmxub0pkN05lMGlTSVg0bnFxQnR6dGd3TVhGVi1OcjZ6QllvZWRNaEpRWV9xQ3hxSEVTZGY1M1BWZ1hqMXpXYTkyZlF3VU44T2pGZ9IB0wFBVV95cUxNZWlidjNFVUh4UVhuSEd0d2tqUFp3dUVaOUxJZDFHSURvRk5mZGN3d2thVWN3Zk9aMUt5bGhvTzd3cnFPYkFvZzBCVW9RS2toZmJBTUNocURIbHFPMW5qWnFxLXc2NU4xNkFRMWZMR1pEVkxWNmhFV00xRE1xXzBDWTZhRFdOeFo5eFozZE5WNlpNX1RaQ0lHNndlNkE2cXJfbWVYZ0o2eEF2dlhqSFJPUmR2QTFFV1V2TFpjNHRNY1VCeUxoOFg4LXFnRGw3cnNBMUJZ?oc=5",
+   "data": "2026-12-08T15:00:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Google",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "w4o5ny",
+   "titulo": "Rockstar corrige glitch de dinheiro do GTA 6 após última atualização",
+   "fonte": "Insider Gaming",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWUFaMDBON3hVcFVJeTc1UHBGU0c2SkpxUjJCc2EzN2FIRWhkZXhoaDRIcGI2NlhuQXRJVWxGLUZ3NFpJdkF0SkJSTlQ2WUZ5VFp4UmVsTWY4d1RZOHljaHRMTlV6M3BnVThpbUU0UUYyTUNiR0Q3ODVXcHgyVUhmMGxR?oc=5",
+   "data": "2026-12-08T14:57:43.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "bo7hbl",
    "titulo": "MUDOU! NOVA ATUALIZAÇÃO DE GTA VI CORRIGIU VÁRIOS BUGS NO XBOX! MELHOROU OS GRÁFICOS?",
@@ -764,6 +812,18 @@
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1iwiolm",
+   "titulo": "Cade aprova compra da Neospace, startup de IA, pelo Itaú",
+   "fonte": "TV Sim Brasil",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU3pTb2xkbF9GOHZncU56eEN5VmxkZDMxa1JmLVBsMXJVcGdEbGpCWFRqUDE1MDc4ZTc1dHMtZlhUUF94TEdrR2pFb3hjN0VYTFFRSEptZk5nZjNsaVF4WFQwanduUUtHUkF1WFdYZ19fcUlxclZSYmZkUTQ0QVVkQUJDSnJrclY2OFAySmRlSzlHN3MwRTQya0tn?oc=5",
+   "data": "2026-12-07T23:19:53.000Z",
+   "cat": "Corporativo",
+   "empresa": "Itaú",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -1825,66 +1885,6 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "rcwvph",
-   "titulo": "B3 destaca pacote fiscal de R$ 80 bilhões, Selic em 13,75% e juros nos EUA",
-   "fonte": "Brasil Inovador",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeFcyOFdKN3p4UDJRWkpDYmJ3NXRYTUZyZk9VTENSMXVwVXRCMS13aXRXRHN6R1I2N1c4WE5SZ0VlRXFqUGNMbHJsREFudzJjSWdWQnllbklfVlZZaWxyMGVraFpWZGZ2UnFwbzJjM1A1dG16dnNyN3p6Y3B3b005TU5zQnVBb2d2aG40U0N0b0p0SWNDXzI4QzRzalNSMjNORDVSS3lhVmoxcXZER1VOclRHakRTUQ?oc=5",
-   "data": "2026-12-07T13:55:28.000Z",
-   "cat": "Mercado",
-   "empresa": "B3",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "5wjlo8",
-   "titulo": "Petrobras e estatal chinesa CNOOC colaboram com tecnologia avançada para extração de petróleo do pré-sal",
-   "fonte": "Revista Fórum",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzM21wTnBfeXk3TUdhRzh1MjhjWmg0aFoxQ1NHdTFCTU1oY0ZsTVdKcEJ2YlljTFNzV1dYTko2MmpsZmJyRWx6ZW8xSXB2WGI5ejg3QTY5QXRybkZ5Y1B0Z1kzYWpQQ3h3VkJz?oc=5",
-   "data": "2026-12-07T13:46:05.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1oa1iud",
-   "titulo": "Fusão entre SpaceX e Tesla é cancelada; notícia é péssima para a fabricante de veículos elétricos",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeTA5QUp5bENaMldIZG9vQk5BeWpJemU1bVNHUGpnSlB2TGdnQTYwbzdCb3JfbWpobzBtMDdRU2IyTnJHcWFKMFVncWNxU3IwazVYZklWN0xXRGtHV1d5eUp2amZJYUhyZG9mdEtwNVpuN0JrcHo0Rmd2WUJxMDU4Mll3YURiT2dlSE1Vb3Q3OWExRkFwZDZscUZESlVsREl1eHlOZU4xT2drSHVkNFhrMXNGbzIxVDVLdTI0b0pCRXZGTUVlTldraU11M01YQ00zUFowQXdLM1FGdERoOHc?oc=5",
-   "data": "2026-12-07T13:35:10.000Z",
-   "cat": "Corporativo",
-   "empresa": "SpaceX",
-   "score": 8,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "sun54a",
-   "titulo": "Elon Musk perde aposta de milhares de milhões: Tesla e SpaceX desistem de avançar com fusão",
-   "fonte": "Plataforma Media",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYURWZEtqeTJBanJqUEZCQjUzcWNvbFVTeGFhaVBTdUhzQmVVWVVXNWxpaUFodWc5d2xaeTlMVWk3Vjl3TWZGSU5PR1kxYmJteWl4MlJ0NTllM21Gb1J6Y2Rvc3E4b0ZLeDdHUWRrcjZkTjZRcFdwa3Q1TGE3VjA4OHV6dVFRc2RQdVZZU1E1VkdfZGkzR0VZU0lnTk9xUTFpUlBEYkRtd18za0lfY2hYSEFTelRLRTRLUXFNbDNfUG9GTk95Y1o1bWdFd28zWXM?oc=5",
-   "data": "2026-12-07T13:35:01.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ji6mc1",
-   "titulo": "Ibovespa hoje: Segunda fase do pacote fiscal, pregão de 23 horas nos EUA e reunião do Fed no radar do mercado; veja destaques desta segunda (7)",
-   "fonte": "Empiricus",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQbVZVYXdCRGNtaDgzcnZoc1ZwdDNGQ20wTkJnRENvNl9qZzhCNU9xRG9kcFFhc3BVeHRRSmhROFQtenhGVFMyZHdURHY4UUhoN1h2bGxlb3RreHBPUms0cjl4aXNpYVBVYmViamNKNmxpQmI1VFllQlVwMDlDSGVhS0piMW9ORlBWb0RWMkpHRXU5enh0c3RxUnNpdWFkcGkzTFBkUkRCd290dy1yMElqU2tTSnNYcUtTM2NVSEFONmdOajAtcm16OVoxazkwb194SThZYmdJaVdHaVBhNzl4UzlseVJaRkptUGItQzJ2eUswYzhBaVExS04wNFZ6YXhJM25NZFF5dVZrdV95bVVGMllnWGxPbE5ubkZBc1VWMWI?oc=5",
-   "data": "2026-12-07T13:24:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
