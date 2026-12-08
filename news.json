@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T21:30:30.915Z",
+ "atualizado": "2026-12-08T22:00:36.203Z",
  "agendaCal": "2026-12-08T21:30:30.915Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -90,6 +90,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "51ubey",
+   "titulo": "Ibovespa cai pela sexta sessão seguida com pressão fiscal, PETR4 em baixa e BBAS3 e PCAR3 disparando",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TbGlHMHhXbUZXbk1wWUZ1WkZhR3FVUjBENFJTVjVBUUtRUDRlWGdtdk5IOC14aHpGU2E4YlVhUFpKTS1McENnNGtvVkxoZmxnY3czMWJVbFJUYWtkOFJJNF9KRFNIN3h2NC1ZREZ4dzE0b2VWSnhYMmY1OA?oc=5",
+   "data": "2026-12-08T21:47:53.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "v7cr58",
    "titulo": "Após 11 anos, \"Run Away With Me\", de Carly Rae Jepsen, estreia na Billboard Hot 100 graças a \"GTA VI\"",
@@ -1882,18 +1894,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1r06nry",
-   "titulo": "Ações da Nvidia caem quase 9% após adiamento de balanço financeiro",
-   "fonte": "Vero Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb2VxZk5qcUFjNk9KaGdXc0FuUkRTQUdUd0pxR3pHMF9nQ0VBZm9WVHpZMHp2RkpFUXU5Z0k0T21RV3diMFVLRElYenJTQzhhczNhb1QtdFpKWjExYkZzT2tVd2FlS2pENU1UakIzbHc4X2M5aWxBQUU5bUdiaVVBenNhWHBST2JmaHYxVVY0ZDNBb3Vpdmx4Rk9wUnFMWGgyTEE?oc=5",
-   "data": "2026-12-07T18:43:14.000Z",
-   "cat": "Resultado",
-   "empresa": "Nvidia",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
