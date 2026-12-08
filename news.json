@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T02:00:30.558Z",
+ "atualizado": "2026-12-08T02:30:27.334Z",
  "agendaCal": "2026-12-07T20:30:28.421Z",
  "eventosAvisados": {
   "dig|2026-11-18": 1794996028930,
@@ -67,6 +67,42 @@
  ],
  "itens": [
   {
+   "id": "1hm517d",
+   "titulo": "Polícia localiza corpo de médico e avança na investigação do triplo homicídio em Corumbaíba",
+   "fonte": "Diário da Manhã",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWFUwUG5nQkktcWNZbWpING9sS1NHQ0dhdEpMMkZoZllnQVVRMlBUOHNrcDdfc2xVX2Vqdnk2WElhRDhlaDdDb0p5aDZta0RwdU5HVFhEX0RNXzdscXRWUE4yYldzMlVKcHpCR0hxbGx1YVRHelptbkx0M3ZsdG5JTlBJUlNjZ2ItWGduaEhMOEtrUmVPY0RqUVV4aVUzLVlvLVJvdDBRUzhET0xtcHc?oc=5",
+   "data": "2026-12-08T02:19:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Localiza",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "dshae",
+   "titulo": "Aquisição AMD Robotec.ai: o que muda na simulação robótica",
+   "fonte": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSlFFY0xxQ1FhMHRNZGRxcEI4Y3dPZTZGRmZ5LVFDZVFqRllXZG9lbWlfTU5qNVlPcWd6b3FFa0tfejd5a3BFcmd6OW1UdUsxdTQ0VWJsdDc0b3dDX2RjSExWUGVTRXBTQmpyWkFlMlZmYVJic0E5Tjl4WmlNS1gwS2lRaFlYdE92LXFkWXpxUEItbkk?oc=5",
+   "data": "2026-12-08T01:57:41.000Z",
+   "cat": "Corporativo",
+   "empresa": "AMD",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1xapzev",
+   "titulo": "Por que a maior fusão da história fracassou?",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNUVVcVJWUjhHSkxnaHBmMVlhT3dDSHJTVV9KRHJzV3RoSTRGYXdqU1pJT0pzdU4waHhaZUlrbWRzSHpWVTRfQjhGUlZQa3E2dThTcmRhaTYweV9taXR0bVBqbng0UG5zTUxIMy1CWWdVVHgyV01VTkdjUTNwYktvLS01Q2stZzA?oc=5",
+   "data": "2026-12-08T01:01:06.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "a4zkw4",
    "titulo": "Mercado de carbono: o que muda com B3 e CVM no SBCE",
    "fonte": "EBC Financial Group",
@@ -99,6 +135,30 @@
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "9bx071",
+   "titulo": "Governo pode ficar com metade do lucro dos bancos e ações desabam",
+   "fonte": "Investidor10",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM2gtWE52R29HZ0I5V0JRbHpxdDlGbzdveUc3aUJJdU1YU282MUw4cmVwcUppWXk5ZlEwTUF6QWNVNUVwVmFqRkY0aUFoS3A4cGZLTmN3RmJjZ1hNRll1Q09Yb0hZSTF3eXBIS1ZfRlZZV0J6NWZRc2llUFhXVjdEWVo1SU1OZGNsUGJTMnhWdDFBQUI1RWcyaExUbXJIcUpCUE1Wemo3d1hYRHFhVHgyYTRHMXHSAbQBQVVfeXFMUDNoLVhOdkdvR2dCOVdCUWx6cXQ5Rm83b3lHN2lCSXVNWFNvNjFMOHJlcHFKaVl5OWZRME1BekFjVTVFcFZhakZGNGlBaEtwOHBmS05jd0ZiY2dYTUZZdUNPWG9IWUkxd3lwSEtWX0ZWWVdCejVmUXNpZVBYV1Y3RFlaNUlNTmRjbFBiUzJ4VnQxQUFCNUVnMmhMVG1ySHFKQlBNVnpqN3dYWERxYVR4MmE0RzFx?oc=5",
+   "data": "2026-12-07T23:02:17.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "hwwgux",
+   "titulo": "Itaú lança alerta de segurança para Pix de empresas",
+   "fonte": "CISO Advisor",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc2R0WGY5N1lSeklkMklJUGNydE5udW9RdjBzOS1aeFF5YXhDbTFfTTJZUC1qM2ZURmpwVFFsaTV5cmVJMkUyREhVekFvN1o4aEJtMWhIeDdaR05LV3JkZ0Ftc2xOeWxBMjhJZ3kzUFRCVW03cUx6M3lKZFlLQXR4N2xLcm1ONEtXek5v?oc=5",
+   "data": "2026-12-07T22:36:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Itaú",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1808,66 +1868,6 @@
    "data": "2026-12-07T08:27:00.000Z",
    "cat": "Mercado",
    "empresa": "Netflix",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "nutxnu",
-   "titulo": "Semana tem Copom, Fed e IPCA; mercado espera Selic mantida em 13,75% na quarta-feira",
-   "fonte": "diariodenoticias.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYTFOZFAyQTZGNUtLTjNLZU5GbFBMcE56aVppaFJCYkEtR2FoMElZMFNnZ0thRnRiZGF5MmlmUUp3SXducnZXazFudTNUZFAtX0s2Yllual9LQUVDM19Xa2I0VmZZQ05KeTFpWjU2TzRwYXB6UHByOHpGaF90bUJNZ25fbnpBT19yckpnTHdzVUJ0T3JxUVQ2Q2pBYUxBUHBCTzQw?oc=5",
-   "data": "2026-12-07T08:17:07.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "s9bf6v",
-   "titulo": "Ações da Tesla a $410.65: Fim do Lock-Up da SpaceX na Terça, Fed Decide na Quarta",
-   "fonte": "FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ONWZVVlZILXZOMWNSUVNXMWtJaHg2dTNDNTdlNUx6b2J4bUFkMUg4dEZxN21lT053NjVyVDl3YzhxalNzV2VxeVNMVUJLWTNVdTFQYnk5WW5KZGoxSFVHUHNOWTd5WHYxWjI2UHIyNTREdDZC?oc=5",
-   "data": "2026-12-07T08:00:38.000Z",
-   "cat": "Mercado",
-   "empresa": "Tesla",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1a9i4ke",
-   "titulo": "A aquisição hostil por Trump das empresas americanas",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbC1nUUlpUFZIdi0yOW92cGNhUkFnb2JFWVFrY0NSS2F6MzJNeUc4WklRanA2LURlNVM1bEp5dy1oU3ZhQkZWZDZqQzY5Q2tVeXNFdGFMLWItTDR4TXpnOHd1Y2xwNFhfTk9MeGNfNkZSbFh6bi1INkgwMDZGTXkyRUdxOWpabnF1S3BENVdLWkk0VXRnSWRJWndOYm4xZl9TNHB1OEJpZlBoQjdU0gGsAUFVX3lxTE9sLWdRSWlQVkh2LTI5b3ZwY2FSQWdvYkVZUWtjQ1JLYXozMk15RzhaSVFqcDYtRGU1UzVsSnl3LWhTdmFCRlZkNmpDNjlDa1V5c0V0YUwtYi1MNHhNemc4d3VjbHA0WF9OT0x4Y182RlJsWHpuLUg2SDAwNkZNeTJFR3E5alpucXVLcEQ1V0taSTRVdGdJZElad05ibjFmX1M0cHU4QmlmUGhCN1Q?oc=5",
-   "data": "2026-12-07T08:00:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1nf35du",
-   "titulo": "Ciberataques paralisam produção de baterias e levam à suspensão de maior IPO do ano no Japão",
-   "fonte": "Bloomberg Línea Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVURKWU5Yc0lrOWIxdExLcHZpQS1DQm1NR0RaZXNFcnBTcXNmRm5tNUJ0RFFqREVsaDRuZnM2eDc4UGRQaTJINm4tNnJnQ19Kdi15VDBCQXlfZXdOcFUwN3BpbTFxMFVtSHA5bnMzYXVPYkFUbDJJR0ZqLVVQSS1iUVFGdDdMOFR5T2dyZEk2OWg1Ui1aRDdFdE1jSXY1YmU2NjY3YS1jcGo5WXRJdzNveF83WmM2STdJZjV0S3Q1cFRKLTlMNGNWNm5pTmp1RzdvNUZhWEFJNmV4OTZWUEJGbtIB4AFBVV95cUxNVURKWU5Yc0lrOWIxdExLcHZpQS1DQm1NR0RaZXNFcnBTcXNmRm5tNUJ0RFFqREVsaDRuZnM2eDc4UGRQaTJINm4tNnJnQ19Kdi15VDBCQXlfZXdOcFUwN3BpbTFxMFVtSHA5bnMzYXVPYkFUbDJJR0ZqLVVQSS1iUVFGdDdMOFR5T2dyZEk2OWg1Ui1aRDdFdE1jSXY1YmU2NjY3YS1jcGo5WXRJdzNveF83WmM2STdJZjV0S3Q1cFRKLTlMNGNWNm5pTmp1RzdvNUZhWEFJNmV4OTZWUEJGbg?oc=5",
-   "data": "2026-12-07T08:00:00.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 8,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "x30xtz",
-   "titulo": "A remoção de ports vazados de 'GTA VI' no GitHub pela Take-Two confirma que uma versão para PC está a caminho",
-   "fonte": "Hypebeast",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSVp0VUtmQUxSVHV3UmRLclJLb0tlMlJxb3BQQ3FlUFN3UXJpNFBobFUtX2RJczktMGFPSjVLZmgyS3BWeU5qMy1hWjAzQ3BBdjdMMzdfMlBFeUgxdVBiSnhiM3huU2pwQ3VMNF9mVFhMcTNLRDFKOXFrYkpFREZ3X3pEaTRaYTA?oc=5",
-   "data": "2026-12-07T07:36:06.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
