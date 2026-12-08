@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T10:30:27.121Z",
+ "atualizado": "2026-12-08T11:30:26.980Z",
  "agendaCal": "2026-12-08T09:00:33.172Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -41,6 +41,14 @@
    "manchete": "Copom abre reunião nesta terça sob expectativa de manter Selic em 13,75%"
   },
   {
+   "data": "2026-12-08",
+   "tipo": "Decisão de juros",
+   "empresa": "Fed",
+   "origem": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQek9FQ2E4cW8wTVgwTkJrTHF3M1VjcVNmNkFfTUN5VXJrRnpXVVJKLVhxWjdQVVowbGx0OEZrR1Z4YkdUcm5BVzk0eVYybjF2VVRNcTRpSUpzNXRKZHYwVFRXSU9wNTJadFJjUDR5aG13RExBYXdPeWpIcEgyQUlGdmNMTWRBQU15X3QtcGpJOXI2a0dXNlBScUVMcVBZbFR0U1RCc2ktTGtJWEFYR1NMMTZzaXVzQdIBuwFBVV95cUxQdE9tMC1jTmNWRjRHQWU4QjRHZTV6SjBTTDlLaGZXYWRHNXVyYXhqNUR4Y1h6XzJ6c0hpV2E4QmR2T1ZxMWFQYkxjbWhaSVh2SDhnSzJVY3lrNXp2TDI4RHNzaEFlWm81bXloWExxeEpDU0duS21Uc1NuOU13RUIySHduYVNiSERWcHZoTG55UEZlTEVDeHZkSkFHMW43WnJ2SUp3OGk5aU5HYllZcUNDdDNURUFDc1ZWQ0Rj?oc=5",
+   "manchete": "Dow Jones hoje: ações de tecnologia lideram recuperação das bolsas antes da decisão do Fed"
+  },
+  {
    "data": "2026-12-09",
    "tipo": "Lançamento",
    "empresa": "Netflix",
@@ -66,6 +74,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "qi5hcq",
+   "titulo": "Francesa Loxam conclui compra do controle da Mills por R$ 1,96 bilhão e prepara saída da empresa da Bolsa",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZG5sLV9rMDlqYWo1NjdpaXhlLTVlOXM2YTNRYzJ1WkNhTnlzZjc4c2RDbFVxZ0dvX2hHNVctRnBudkhqZFpYdnRIXzdxbkJEaUNxQ2tkZ2ZjSDBCQTlaM0lmS1BJd29FUWJMYmRwYjE4Z3pKUHlrVC1IUTBlVTRySXBONGlnTkNyQ2UySkgyVUE0NFpRLUZySjMyQm91SlBfOTVpRUd6OE8?oc=5",
+   "data": "2026-12-08T11:16:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1t8h9ho",
+   "titulo": "Após queda no lucro, Banco do Brasil deve ser presidido por ex-executivo do Safra",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTnIteHhPelJNRHc5TzZVWVlUZ1VmZi1yV1hjM2lYM0JMMFN4QzNvT0tNQ2VaOHFFdzN5eFNfbFMxU2ZZa3FudVpVYXZmOWduRW9Kb1hVckhpMkZpNnNVTDFpMERxVFJoSEt5S2V2MENSeUowU01OQnM4QXVnVk5sU2R0bW9FeXFhWmZQbmtnWk1vX3RScExJcXJZSQ?oc=5",
+   "data": "2026-12-08T10:45:00.000Z",
+   "cat": "Resultado",
+   "empresa": "Banco do Brasil",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1aiv1kw",
    "titulo": "GTA VI, engenharia reversa assistida por IA e responsabilidade civil",
@@ -1845,30 +1877,6 @@
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "19q8ut7",
-   "titulo": "Franklin Lee Feder renuncia a conselho de administração da Vale",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUWVoTGdyLTFJNkpVSVRlV3YwdXpVOGJ3RmZFOFRaN1RYbVQzcC1HN1N2dDlQWFNpaU8zdzFhaG9lXzd0UTVZYW9pSmowRlFUYWpxT0VlUjF1Mm9GLVJmbGU2S0czY3pMWmJFLTg1QVBVVzhfZTRDTW9QMExRcTRHRWptdFRieE5KaERObklQVGNpWVJueUFwMWJ0LU10d29CWmJfQ2FBeU45bUc0bVNxLV9fWFZOM05hZ0l0Snpn?oc=5",
-   "data": "2026-12-07T11:40:54.000Z",
-   "cat": "Liderança",
-   "empresa": "Vale",
-   "score": 8,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1v0ukr",
-   "titulo": "Trump volta a atacar Fed e pede ‘corte gigantesco’ às vésperas de decisão sobre juros",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdTlUU05vUmZOYWlyN2htR0xQTEF5Z3M3SkJoV0NvU0wyWGtpVUFKcW83aG5lMlZRSnNmVFc0TTlmZTMyVXFOdTZOVXBqdTFyWWJwQjI1TXFkalI1eXljX3hGaWlxZEVvMVdsRmtycExBRzFKMG5seHk0OW9yOXJlYUItcFJBT2RJYmFndzZIa05pNFdrbGV0Rm91azhPS1diMllld3prS2VQM2h5aW1kaUVZc0U?oc=5",
-   "data": "2026-12-07T11:30:00.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
