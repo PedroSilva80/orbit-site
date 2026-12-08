@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T16:00:35.259Z",
+ "atualizado": "2026-12-08T16:30:29.020Z",
  "agendaCal": "2026-12-08T15:00:40.453Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -82,6 +82,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "17pr2ii",
+   "titulo": "Banco do Brasil salta 5% com Rossano Maranhão cotado para assumir comando da empresa",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcHZCV0hmNE02U3RxeU9BWk1IeDN6cGg5SE9OQ2t6SDMwbU4tYVBGZTI1cG41dk1TVURTOTgyQlktNC1VT1U0aVBCcmNVMWtoc1FvQzg0dU4wM3FCRDlaNXpfRExaa1UzZ2NCM243eHN4VVpvT1A3RjNBWVRRa0tUenp3UnJ3V0hPNllMb1FWUnlqWVAxV1NXN01kbnRLa3dfcDN3cENrXzcwbTNWVWlsYjQtb09RZHIxUzUxOVFvckdvOUhuVHIzYVpIUk8wR3B6aUpUNHpCUXRXOUI2d1NVNHhqWFg?oc=5",
+   "data": "2026-12-08T16:02:47.000Z",
+   "cat": "Movimento",
+   "empresa": "Banco do Brasil",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "5vaf03",
+   "titulo": "Apple lança documentário inédito sobre o Fleetwood Mac",
+   "fonte": "www.correiodamanha.com.br",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdDVhQ0pCTFlCaEJWTEVSMzF5TEJDTnFDRkNnUVlhX080WWtEZFVEckhlYm5pbXRNaTdGYnJBcHljSDhlQ0NoTHIyc25jUmw4QmhRblFiZW1rWU1wc2pqT1dWSGpDOU11SUZraGNKTDRENTl2Q2o1NGlSeE1RUkJjVjRhcm42OG53SVRONVdtTmdLeTJJWG9nTWVsclZMRlNxZUFMcFVRZ0s3azF6WVBmWlI4MWlORl90WmJlNzNyQmZlWGF4ZnhkbXJYT3plMTc4aXVKX0NEak0wdC1vREtiYUtaUFlkdw?oc=5",
+   "data": "2026-12-08T15:55:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "stw24t",
+   "titulo": "Por que ação da Tesla pode cair para US$ 300 após fim das negociações de fusão com SpaceX",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObVpNM0dCRU40M1hneUhaRzdyQXRoa2xzZjZ1OHl2azM3Ui1sbUVQYWJiVWdiQUtpbS1nUzJyTXpoUFJSRy1kY1c1Y2xSeXJwNHZXbENsSGdSZHBLRkMyRm5fblJ3SXJEOFJVRlRCcU9rYUsxM3dpMDdpM2xUbW5ZdThSakRIVjl0ZGgyUWM2Q2NEdDBUeGxYVVdsTFNqTU9zN3ZvZktHWU1JRFQxV2JaczJkel9mM2FnOWFqb1oxUUVOR2RaYklibFg5Vy1TcFhBNHFCZUpmYXpGc0hNa2Vz0gHuAUFVX3lxTE9QS2dCdjBUdGtpZTAzQmdIWDVnWUJtYnM0dE1aY0wtd2pLWS0wbFV0dUtnSTh6V1dRY1JRT0JfbDFjNWxWZGlQNGVKMld3eFRCSGtwOHBMY0N5YzNYd0xfc2ZIR1V6dlhIY2pDWldOUEtRZzF4SGhqLU5XMkJQVzk2Z2JVcVZjY29CX1BnSTZqNGhpTEtlNV81U204dmdCQ1czOElVQUdicHpKVDQ1eW5XRWFRSjh5MmVna01JYzJGYU9aRXdWSmg2ME5mRFpydnRWckdjalNkRnkzWFoycE85dmQwU242RkZ3c0Z0OVE?oc=5",
+   "data": "2026-12-08T15:52:26.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1xv3dg5",
    "titulo": "Apple lança parcelamento de iPhone que pode bloquear apps se a parcela atrasar",
@@ -572,6 +608,18 @@
    "cat": "Mercado",
    "empresa": "",
    "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "pvkw6u",
+   "titulo": "Petrobras amplia presença na África em busca de novas reservas de petróleo",
+   "fonte": "Brasil 247",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQm80c243MU5BU1dCZ2hwd3A4VXBmQlJwdVdLTXVuaUl5Rlh1YTJvenh2LWl6ZDNXTWNiR1M4a1VwLUVGUlNTNFpERzY0QjFlVTdnSWM5a2Q2VTNhN0RhS0JrSDh0d2pRcWM3MWYtT3g2emFMZ1d0OEIwTGhKdlpObWFLQTRGY0t5Y3lsRnhyeURTcTRwa21oNGNqQ2VDWHVLMHBtczRnZ2ZRMUNFcC04?oc=5",
+   "data": "2026-12-08T10:49:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Petrobras",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1837,54 +1885,6 @@
    "cat": "Mercado",
    "empresa": "Tesla",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "a0o2ia",
-   "titulo": "Wedbush reitera recomendação da Tesla após fracasso de fusão com SpaceX",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONTVGRGpWUUlaVG40WlVpZTlsY1BuZksyTDJIZDVyLVNITDFIR3dPSjVaMERJc3k2STl3VlZtZVhMQlZkdDJ1NXdnWUhaOFVJQkhnem9jWnAzY1VkNlFzdl9iUW05V0dzU2xGb0tXZjZGME1rcjRNbFpBR1pYUGxFVU54QVpTcWZzcFQ1QzJQWVJNelpEV3BzOWEtQmNyM09xOFdVOGswZHNZVXcxWlBnOVB5QnVKVkdrNjZNS1I3TmVBaGxoVWtiNG9R?oc=5",
-   "data": "2026-12-07T14:30:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "iogtfg",
-   "titulo": "Meta lança agente de IA Muse na UE",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pUGJETmxjZXQ0NmVoemFBMzNLUkRBMEJIdmNyMVJtSTNraWJfWm92VUY1ZkZiSm9scHdoMTl3S0ZKNkFrTnZBcFE4eFR2R0RDZkhnWEM3SVlFb1Z3aGNvM3pLSmxjSXJYb0VWb3A2WTNfazdkQURV?oc=5",
-   "data": "2026-12-07T14:26:31.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "assq4q",
-   "titulo": "Ações da SpaceX a $132: Fim das Conversas de Fusão com a Tesla Antes do Lock-Up",
-   "fonte": "FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9UOGwxak5oN1RsTkFNU0JYV0hpRHZjQTg1M2haNTNZSExPekQ1YlJZLU1XbE5GNy05c254Y3ZrM1lnRzZ4Z2N3b24zcldNVU5fZkp5cFVBcnZ0NERtRGV4VkZQV082RU83dUxkemhiR3pWN3FnU0tZ?oc=5",
-   "data": "2026-12-07T14:21:18.000Z",
-   "cat": "Corporativo",
-   "empresa": "SpaceX",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "14lf7pz",
-   "titulo": "Thomson Reuters compra a Qive, de São Carlos, em SP",
-   "fonte": "TV Sim Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZjZFTUhpX1JCOTRlcTl0Mjl5T2NJcURKVVVYNEJEN25pM1QtSi0yaFV3YkhhbVRMdTREc19aRWRlbGpyM0hYc1NCVkxvamtZeXdmc1lZNHVzQlp6NERXSjFrZHNxZ2h2WTY5a0xjSllOLUNxRmNxeVdORTBNTTJPaEZJaU1ZQUJjQk1uZ1I5bDVBa1RHVVZ3Z09YMkdwUHhocFY4aF9FU0Vjc2M?oc=5",
-   "data": "2026-12-07T14:13:50.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
