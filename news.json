@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T17:30:29.219Z",
+ "atualizado": "2026-12-08T18:00:36.935Z",
  "agendaCal": "2026-12-08T15:00:40.453Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -83,6 +83,42 @@
  ],
  "itens": [
   {
+   "id": "1bctxx0",
+   "titulo": "Copom inicia última reunião de 2026 com Selic em 13,75% no radar. Inflação e dólar dificultam cortes de juros",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSXVzWVBuRVhZM2ZpaEVHZDNsbE01NWpQUVZjWDd6ZkhVVERHVFp4ekRYZldLWnFOM2FaS3Y2eURQZ2FhN1BiMTlyT0RJU1FmX1ZySGF4MnRmbmw4R1Vzd1gxbGVvTnR3cUZyQXRZRGd4STNhQUNOYXJzYkYwWlhseDM5U2k4MnI4SFRkbTFXd1NLU2FlNTE0RHozZTFPTS1ZZ2NNendMbGYxLWUwVmtnU0dFbGs4ZFI4NE1ZU2ZZclczMzg1dXVkYS1wVlJQbjNzdU9LRGxTeVpYMkE?oc=5",
+   "data": "2026-12-08T17:54:53.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "zood11",
+   "titulo": "Consórcio saudita estuda possível aquisição do Manchester United por US$10 bilhões, segundo reportagens",
+   "fonte": "Terra",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPY2hOSlpTb3NjcjAzYUhTcjR1Z01Lb3Nfc21VRjhubDV0Q1YwcEdhMVk2SGF3SmViZ0d5TlB3V0xicW5PaGdGVW1veEZfZGdrVWhYSWdFeXRjRWlzWDNHWVdSdWEyM2Excm83X0tsdExjc2xGX3FVb2QwUjFFMWh3OFVieXlBd3g3RWQ3cVQ5X0d2MWV1bHQwUEotOTY5cTMzbkc5eXRIQm90NW41OE5aTnBiMFItMXUyLWE5WGdKSE9BUWdERWxKdktIZ2gtYjFmZm9QWkd5MkpkTkhwUHl6TnkxT1FRbTZVSU9WN0xXNHJzVU5ZcTRDWUhBaU15WEFtNktHdGwwZE1ick5Fa3c?oc=5",
+   "data": "2026-12-08T17:51:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "164e4je",
+   "titulo": "Instagram lança app para TV no Brasil, com versão para Apple TV e Fire TV",
+   "fonte": "MacMagazine",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUWRja2xvc1ZSTmdCT1E0ZkJ6TEtpdVlDWjItSnBmSVIzSVBlV3NGQnNLNFNaMzNLbmFwYmhWTEhHZVB3UGQ2N2tHQTBXem1ER2xmSDJSclJidFRpdXdTLUlmOEh1Q05sTl9qTjB3aXhlZkF0bUJMN2poUzJia2tOREcwa0p5NmYtZGZEUGN0U0ZpRU1TS2JGYzRLQ1lVNVJMOE9vM0I2UkExT2ZvYUFER3Zka2RZTVU?oc=5",
+   "data": "2026-12-08T17:24:28.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "7eqwvg",
    "titulo": "Microsoft alerta para riscos da IA e defende regulação",
    "fonte": "40graus.com.br",
@@ -107,6 +143,18 @@
    "avisado": false
   },
   {
+   "id": "1vrsoe",
+   "titulo": "Febre do GTA VI: Elenco do Barcelona leva dez PlayStations em viagem da Champions",
+   "fonte": "PELEJA",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONVk1eGp2cWdWTVpUbVRWalNMMFJwdXJIS0pLOVZ0MGVwVklhRkVNemZ6QmFhS0ZSWDRoYUpfVDRiQW02U0FzWVhVRmRHbFBORS16c3RsczVVVTllaG9MQld5eTdtNmZHczZEdnhISVFqcGtXekNuZEVFQzB3Y2c5WA?oc=5",
+   "data": "2026-12-08T17:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "ewggnt",
    "titulo": "Suzano conclui aquisição de 10% de participação em projeto portuário no ES",
    "fonte": "Tissue Online",
@@ -115,6 +163,18 @@
    "cat": "Corporativo",
    "empresa": "Suzano",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "iffocj",
+   "titulo": "Meta lança Muse Ember 1.1 com preços mais baixos e pontuações mais altas em tarefas com agentes",
+   "fonte": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRWZpdkhWaHJtc0dTMjV5NDh5SWJNS0QtNUswWVNoMEJJbm94Q2VfQ1JhMHhmNjlURjVRWEUyTzBNRWNSZ3BGVGZTWW5yRkxHSlAxWmFRT05vQUZBQ0RPUXp3Mm94NVg2STB0ejFmUGJqN05GTTZGN1lmdWJiV3NYYnRUdWsxYU1iTkZwWk1SUjFqSXRocUZuX1FSdw?oc=5",
+   "data": "2026-12-08T16:46:06.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -562,6 +622,18 @@
    "empresa": "Tesla",
    "score": 7,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "jnr0jl",
+   "titulo": "Ações da Tesla caem após cancelamento de fusão com a SpaceX",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlZwTERUQy1jZGx3Z05ud0VVNXZvNEhUY2FveEQtN0RXZlJ0S3NHWVhEXzZ3NzBpQUtSQ1lLOFJCQkdLdUk0VWdxdlV0Yl9GSTlwVFJPTkdramVrR0VhNDM5TmJRVGJBc1AzSm9Wdkt5WXF1ZzRPQ2QwLXdKNzZOUUItZy1xdnU4SV9pcFBlZnJvVVhzcVVmRWNpRFlqNDdFTkxaOGQ1STNITWN0bHRUdk5GVkszQWdWejN3Mg?oc=5",
+   "data": "2026-12-08T11:46:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": true,
    "avisado": false
   },
   {
@@ -1813,78 +1885,6 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "bdvcmd",
-   "titulo": "Ex-astro mirim de “O Chamado” lidera investigação de CEO da Nvidia",
-   "fonte": "Correio do Povo",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb1dkcldFbTJNT1FsQTJlQ1JTNlFSRXh3T21JaTBhRkVHUXRDNlhxdnBzZXl5RGFjLXFfM1ZJUkJwT2VsYnFyTlZBaTFaVHd2d09uYnczUEdTZzVRRzliX1hEZTQ5MDduaFQ4eFJGN2dWekJlR1pvcVVNN3VyWXpYYm9OUkhNZGd0WkhMWUR3UnE4VXdEM1Z6Z0k1ZkxPTTQyOEZWQlRObEwtYk5UdUVrSENMSnZRR1hoQzBiR1lQWVdvdjFIYmRJdw?oc=5",
-   "data": "2026-12-07T15:45:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15da1xy",
-   "titulo": "XP volta a ver corte da Selic em junho de 2027 com alívio no dólar e “ressaca” do PIB",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUy1lcEhTVS00YTEtTWVuemk2VllQTzItUnllTEFNSjVIeWd3S0NKbWNNc0x2SUdweW5RdXc5X1QyYl9oeXJ5ejVkcHM0Z1NYcUxqek91cTYzTW83UEFhWk84Yk4xRG54TFB5eGlkUjBKcDdTUFFHTFdUSTNSdW9qTE1USmRkcTF3Y2Zz0gGQAUFVX3lxTE1NTWJvVGxkSi10LXpVTHZBeXpfVmxXYVE0M24zYnRwY3Fwd1BlcGdERTRTcjQ2RUJsZ2pUbnVJQkY5Y1laVDRmSTBRN05uRXdCQ3Q4U3VHYW5Dd3ZjMFpia3RBSDZKQWZrYzFuR1o5c28zNUFaQnhCZDJuUVRrSVFNYTBWZy1TWE5Gd2VJR0EwZg?oc=5",
-   "data": "2026-12-07T15:34:12.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "rz7l4i",
-   "titulo": "Tesla despenca 12% com fim da fusão com a SpaceX e Nvidia cai 7% após adiar relatório trimestral; Nasdaq perde 1,2%",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUFdSRm1UNnp6ODN0NE9ycTg0MEYwZ25Zc213UGg5ZXo0cWt2YWtJb1ZUSVBodVlHU1d3LTVOQmNWMjV3YlMzTTN6YmZjeDNRdHFBcXhNU0JkZGZDQnpMekZtYnNwbGlRS2ZYQjB5XzBaenRncDhDXzF5TTJRYWRiRDZtVTdreTZMN0ZQUFhuWEY1aXNOUkppR0pSTTQ1dGlCRmZ3?oc=5",
-   "data": "2026-12-07T15:31:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1w8iy93",
-   "titulo": "Jornalista alia cobertura econômica à investigação das desigualdades sociais",
-   "fonte": "Fundação Itaú",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVFRxdVVXcW1fakl6VGJ5U252bTdjd1dpemFucmotdWV0dTNXWm1xUkZQZ29RQ3VUYWFSOGxoOVVTejM4eXI3Q2N3OXZKUkJ0WlJGa296bDZHYWdoRnl1b2dobjBBT01WYlJUdHc2VFRydElFNFNKeFlHZG9PdGpBTmhva0twOW1IbHhVellGbFhNQmNpX3dlbGQyZ0JGYzBvZFU1R2x3Yzk1RTRlLVRkMXk0QmR3VEgxMF83RllHRGEwME0?oc=5",
-   "data": "2026-12-07T15:23:10.000Z",
-   "cat": "Risco grave",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1mdmtai",
-   "titulo": "BHIA3 adia balanço do 3T26 para 18 de dezembro",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU3dVT2U4WTgtNmFRR1FtSXVhZE0zdlhkQTBiQ3JwdXU3RFhsalhnNUhOczEwYzZSNEd5aGV4RG5MTWJ6SGxKVHdVY3hIR2FEcVJuZGxaeFF5SERJbnM3NXRfUy1scW9YMHNra3pKZHRRRnNSQUFlLWRKZWRhd3dfWVBJZEFFMVFLeHI1UzlMdjZSd2trWWJNeFQ5SXNmN2pPbVE?oc=5",
-   "data": "2026-12-07T15:16:44.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "nmvqij",
-   "titulo": "BHIA3 adia divulgação do balanço do 3º trimestre",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS2FRVXZEX1JRcmdrR18zWC1NaGhCblB1Um9uQ0tIVmxKS2NOWXpqMkUzdTN0T1BSc1NDajhQRnUxM2JuV1RCbk8zUzBhSEZHbm5KcjAycUt1NlM5Y2NrWlBRREFQR2o4UV9YU3ViTGJkYk9LaGlUSjZlRUMwa0JPU2VsRW51cGQ0cEhOYkFsVlNKUlBLVkE?oc=5",
-   "data": "2026-12-07T15:10:17.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
