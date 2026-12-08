@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T18:00:36.935Z",
+ "atualizado": "2026-12-08T18:30:28.471Z",
  "agendaCal": "2026-12-08T15:00:40.453Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -82,6 +82,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "hcdeuh",
+   "titulo": "GTA VI: as 5 instalações submarinas da Burg Industries e o mistério dos meteoritos",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa00tOEMzanpPd0hXbG1BUkNMZkllS2gxUk93UEJlN01nMUgzOTQzSDNXZEFEX2lkNDJSRmt5RERMOV9XaWgtRjBMWUpYY3ZxX3V6VjJNa09KelRkVTI0RUhuM214YUNRdmxkamFTdFFYRlNhTU5WTUlYVDlaTTZRS2tyNA?oc=5",
+   "data": "2026-12-08T17:58:42.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1iw7dee",
+   "titulo": "GTA VI: o serial killer de Port Gellhorn e o mistério dos turistas desaparecidos",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5reFNoX2xNNjJfOEk5dGxpa2sweGw5b29fR3ZYQkdaZHlLVFpvTFFaQVVDZFVaenNtcUN5N2oxVUNzajJaeFYtcFBGZGJsaVpiRGpjTFUyZzhsbDlXalRTamo0SFRJWkZYUWJhOGk2dU85SDk1WjNzN3dIOA?oc=5",
+   "data": "2026-12-08T17:56:53.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1fz4exl",
+   "titulo": "GTA VI: 3 locais secretos com armas lendárias, relógios, meteoritos e mais",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwZkpyUVlzSHdsZ3RHOExkbWpBMG83UDAyMllLbEd4anFxcFRGRk1KLXNPQnRUNWItVEdxdXB1Nm9aTEhESkRnT3EwWk1CR3pfZlBjN0ZOZDluTVE2YWhlN3B0N1pvdkdHdHNmOUtEcW5iOTZNRGR1eTBFTDlOZw?oc=5",
+   "data": "2026-12-08T17:55:22.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1bctxx0",
    "titulo": "Copom inicia última reunião de 2026 com Selic em 13,75% no radar. Inflação e dólar dificultam cortes de juros",
@@ -1846,42 +1882,6 @@
    "fonte": "ISTOÉ Independente",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mWE9ldzJsWjZIUlAwLTUzSE9zOFBSSXQ1ZWJTd05OVE1BZlV1Tkl4X0s0MFpqdkZtOUNaQ3BPMU9mRE9URFlKYmJvLWtOSGtUWldUQkdlMUlsUUlkWXpCQzVkRXJTX3BROWhYWU1QSGloUm4zbHlkVG13?oc=5",
    "data": "2026-12-07T16:18:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3vqz8l",
-   "titulo": "Conversas de fusão entre SpaceX e Tesla fracassam por divergência sobre avaliação - Notícias e Estatísticas",
-   "fonte": "IndexBox",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdkFURVgzZTFyVzJSYmF0UEZUd1BGa2lmRU50aVI5TXhvRVVvSjJUWnVMZ3JfYkJXSW53VEZNSnpUVG92UHM1ZUMxaTVsUkJhWlQyWjFrSERCaV83d3dyMW1sb0xWU1JudzMwSjBRMlZEN01pZC01RWNYYUJmdFBHdEhNbU5Eb2Q3Tm9sdDczMDh1WERXbEItX21PNWl3WGNYZWIw?oc=5",
-   "data": "2026-12-07T15:51:13.000Z",
-   "cat": "Corporativo",
-   "empresa": "SpaceX",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "19h716q",
-   "titulo": "Philips lança TVs com recursos gamer e Google TV no Brasil",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWEVQMWp5a3ZxbkE1aDJWSFFSd0VQanM4blNud0JjV2VtQ2c1RHRyS1RFcmxDMWZ0aVNEN1AwdDVFb2lid1dJZDI4WHJlaEdPZ1JlanBUakNsY3dIc3UyME1QcE1FTlV2Nm5oWGltNHRJQlZ1Y1p4eG1kN3N1dUhyUGFpWQ?oc=5",
-   "data": "2026-12-07T15:49:12.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1r6mulo",
-   "titulo": "Nasdaq cai 1% com tombo de 7% da Tesla após fim da fusão com a SpaceX",
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVzZxc29xNVlLSkRtal9PWWtxdXNxV2J1VzN5NlhmU1ZLbHJyV3hMWUFjT2pBMXdreWtybWdOV0E3M29GZml0aG9BaGRHdVhEMU5YTkl3a1oycVR3Qmtzc2Jab0IzMks1WTMtVjJwMUtva0ZJWnNGMm5QbG55RWdoLW4ydVJKYmZxQ0FhVWlod2xqTFk4R2xSUkJUSUhWNVE?oc=5",
-   "data": "2026-12-07T15:45:15.000Z",
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 7,
