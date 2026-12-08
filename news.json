@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T22:30:27.442Z",
+ "atualizado": "2026-12-08T23:00:36.782Z",
  "agendaCal": "2026-12-08T21:30:30.915Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -90,6 +90,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "ugkbup",
+   "titulo": "Pirataria pode fazer Rockstar antecipar lançamento de GTA 6 para PC",
+   "fonte": "Canaltech",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQS1DYUoxLXRmWkNLV3lZOUo0aXJYNHpGMm9raG1lMGE3MlpNU0ZjM2R4UnNJRzJCZllSUmY5V1ItRExXTnVNclVPZXRhTVZSMFlBeGtTNlVWSWpRNUN0ZXpybE51eFR4Yk5ocVB6MkRBYlU5RmU1YmlLLTFRU2xyMzNYVGk0emE4d3dqRmtHaXpNbndNcmZTd3dwcFlzcjlG?oc=5",
+   "data": "2026-12-08T22:42:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "70tvx6",
+   "titulo": "MITADA MASTER! XBOX ARREGAÇOU COM ISSO EM GTA VI E MUDANÇA NAS CONQUISTAS!",
+   "fonte": "Xboxers",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTjhlNUYtRmdLV3l3UjFpcGpwbFZXQzRBd0VaalpGbTA1Y2YxOEtQWXIySnVSVTVlU0pSdnVNTjBpNUkySlUweWZQaUk1QVVpaldMY3JaMnotdmRkZWdpc1VSWDZHR25TVEFkYWpOZEpBTk9rMUFTRWh5WG5nQWliaWJuSHBXMXBZUHpPT1d6RmhadjZJZlZnQm1fYng?oc=5",
+   "data": "2026-12-08T22:37:15.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "13z55r3",
+   "titulo": "Fim de conversas sobre fusão surpreende investidores de Tesla e SpaceX",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZDZhVnRVYlItQy12Sy1xYzVPZUtZYUxpSHdZQXQ4dU1QZmVwSFlJTVVnMzBaZHBfaFN6OFVvbzQxNXc4YVRzcTZoYWpSTXl4MlBsdmpqUmI3LVExYW9CT1E5VXRJNmQ0THozaUVZQmFHb3NRLVM4cC1NTk1VM3U4WWNadzFIYU9FeGhNQ25nUVBueXJuNTVfRWNVb2xKLUVhdUthcnpVTEdaSnBvelB6MU55RFlraG5aLVV5bElrYnR3RXpwTHJ0b3djMA?oc=5",
+   "data": "2026-12-08T22:27:38.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1wjgacf",
    "titulo": "Ibovespa tem 6ª queda seguida com risco fiscal; dólar sobe e BB dispara",
@@ -416,6 +452,18 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796761829713
+  },
+  {
+   "id": "dslkxz",
+   "titulo": "Microsoft amplia formação em IA para educadores e lança comunidade dedicada no Brasil",
+   "fonte": "TI INSIDE Online",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcUNieFV5anVxSmVJTXlOMGk4c21ucHgycjlMQnZRNUNDODluRzdfZE5FZzlfdjYtSGxhUTZQU05NOVhXOXZMSGFZWlE4OEhfbFNiaDFTWm9QTDNIU0tPR2VjdkdyWUZBak5wYlczem96cFdYX0U5QzNoQ1k0OEVHQkllejFOSjVINEIyYmo5emNweThvMk5mc3M0SUF4TTFwQUlqRUZ4b0dCcFljZzRKOTktdUJaNGF1eXdLWDZ3?oc=5",
+   "data": "2026-12-08T18:48:42.000Z",
+   "cat": "Lançamento",
+   "empresa": "Microsoft",
+   "score": 6,
+   "marco": false,
+   "avisado": false
   },
   {
    "id": "1def82l",
@@ -1845,54 +1893,6 @@
    "cat": "Liderança",
    "empresa": "Nvidia",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1c6ewj0",
-   "titulo": "Versão final iminente! Apple lança versões RC do iOS 27.3, iPadOS, macOS, watchOS, visionOS e tvOS",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONjNDR0p0LURTblIzWXZHN2tKYXNySnNqRk5od3V1M2k4aW1qSEhGOW1CQ01oWjU1ZHNjdC1MTGIwYTRVRlhOczc2c1VnRnctR2VZcE84NHB1XzRFWkxpMWdFbkpLQi1lalJmbl9GRV9MSGFPTDhnYUFCeTJYYnpVYW8zYkdzbC1HTXdpOTJJN2J0Q1BtUkZTdllxTklXMzFtcm1qUQ?oc=5",
-   "data": "2026-12-07T20:21:46.000Z",
-   "cat": "Lançamento",
-   "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "16zypf5",
-   "titulo": "Resumo da noite: fusão Tesla–SpaceX cancelada; acordo da Nvidia com China sob escrutínio",
-   "fonte": "Invezz",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUDNtZGNZQkZQdnJhSlRoREYzc3M3di1jRWpqQnF2dUZVNlRueTBHVVRPR08zWG9mZHJwOWM1c2VqTTdERVJnblM3ZFc4aXZOaDRmWGkxR20wcDNOeFh2QXZZTG1icmtwampzVEMtTlBMTVI1Vm1WTjgxa3haTTIteFlXd0F2alNFdThVSkhLWWRpY1gtTkNpT0pSQjRyNnJmLWltZWcySUxjcmxNNVJNSUVYa19PVWRNSmduNFNUT0I2bV9jel9iYg?oc=5",
-   "data": "2026-12-07T20:15:31.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "12wji20",
-   "titulo": "Vance afirma que governo dos EUA não investiga CEO da Nvidia",
-   "fonte": "Vero Notícias",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdXNsNE1kTTlWVnJ0MzZfZ3pPVzVzaDJFaXpFcmZRdGVvbTU3b2dmelRGbHpXRzZseVVTc19sb3ZTbFF6R2tkWm1TSFVTNTFUVjZBaE4zbEJRWjdYN2VtZTliZENNOVNRVUlfcElIbzlST3F0UTRFVm9RMDlOemxjSFc1SVlsX2RWTzFiRlpSa21HWG1BTFMw?oc=5",
-   "data": "2026-12-07T20:13:35.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "k6ywrx",
-   "titulo": "Por que a fusão entre Tesla e SpaceX desmoronou?",
-   "fonte": "Motor1.com Brasil",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JYWxyb1JBMlJSWG5ZSUgzU1pIeGtTeElLRUhua1U5dTNJSFNEdXhGaHFkcjFfNXVmRE1jNDZvNHhZcVR1UWEwQnhoX3dfa2VvUld4UktNRmtaU2N4ZjRDZ2V5SGVud2VNaC0wSTBOdnY5bS1OZE93?oc=5",
-   "data": "2026-12-07T19:38:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
