@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T22:00:36.203Z",
+ "atualizado": "2026-12-08T22:30:27.442Z",
  "agendaCal": "2026-12-08T21:30:30.915Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -91,6 +91,54 @@
  ],
  "itens": [
   {
+   "id": "1wjgacf",
+   "titulo": "Ibovespa tem 6ª queda seguida com risco fiscal; dólar sobe e BB dispara",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTHhKbVpEeHB3bzduYTl3SlYycUNYUkN3SkNGMEJCRUpURVBQeDRPNHBGSVEtdWlNNk5DNEZzZVRNWENScHgzR1BHZkNQenNtUmpudzBzalVYVlg1c0E5R1I5YXdpM1VOYUJDWDk3VHRGYzVwRzNyNWlJUXcxWjI5T1VZd1F4bUtIQkxoVWVlS1BzU05ocGl0NkJIcGdId2xQVnlXRld2RFV6TnRad1FydFBhNG15OTNIOU1CMl9Id252eTZq?oc=5",
+   "data": "2026-12-08T22:05:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1jz03r3",
+   "titulo": "Ibovespa amarga sexta queda seguida, mas Banco do Brasil (BBAS3) dispara 7%",
+   "fonte": "Suno - Investimentos Inteligentes",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03MHY1TTFxZTZnTHVRaDktMXYxZkRJRkdKOHVUTWl3N1BsMnlDeU9fWUVfSW1GN3BkOGVrZ3ZDQ25EQjRDdDkybHE3RTZkd00zVkJrMWZqVXFHYjdFWUxyeG1VaVJSTHVsb2xXLVdTRjZvMGI1SlR5RtIBfkFVX3lxTE43RWMyZ2luV0lXMnZtOEYyUDlSeUVFU1VrUGxfZ3FfRnhacVJjaFVESE44b1MyVXFlNThRUl93RUxkcHRINi0wNkNJTlVnamZsVzRFNzQwU21MakpyeU9xZVdraGloVDJoZll1aHMtdzJlWUdIZTVXSUNaR1dBQQ?oc=5",
+   "data": "2026-12-08T21:57:26.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1hq7u5u",
+   "titulo": "Mara Bertaiolli agradece trabalho da imprensa durante balanço da gestão",
+   "fonte": "Diário de Suzano",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNXRXMDAzTG1ZRkZpR0tuQXU2cjc4Tl9wU05FMVRxckdValJIY21kUzh6Q2hoNUpXbWlOeGJYM3ZDR2lWUTc2blI1QUFiNDZjUzI0MDVMaEJ4LS1NSXRnLTFFem1qaGpyeHF5WUlLZ0VUUGlVbDJmQ3hvT1R0Nm9wOUVpdzI2eUVsRXIxYXdyeldFR2tSQ29zUnRUNnJ4cTR0ZWxoODRCVUpGeHQ5aDlzS2prbEp3M0R3ck1VNVgyeEtwSktwTmpB?oc=5",
+   "data": "2026-12-08T21:56:00.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "fc58xw",
+   "titulo": "Microsoft lança modelos de IA Sico-GUI para controlar smartphones Android",
+   "fonte": "mobidevices.com",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jLXI0WXhvLVNTbnVZTndkV0JyNWtidzZTNXZlUEttb0RjamR2WEFBTlJ1MEpSaHpIX1FjcEFoRDlmbmt0REpQajMtNGhlalNtWDY3aGkwLU5RRFNUSkViQklTbmo?oc=5",
+   "data": "2026-12-08T21:50:47.000Z",
+   "cat": "Lançamento",
+   "empresa": "Microsoft",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "51ubey",
    "titulo": "Ibovespa cai pela sexta sessão seguida com pressão fiscal, PETR4 em baixa e BBAS3 e PCAR3 disparando",
    "fonte": "ADVFN",
@@ -99,6 +147,30 @@
    "cat": "Movimento",
    "empresa": "Ibovespa",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "sbjc8d",
+   "titulo": "O alerta da Sociedade Brasileira de Pediatria sobre o acesso de crianças e adolescentes ao GTA VI",
+   "fonte": "O GLOBO",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNmRIb3UtMUlsQk8ta05MOHh3ZEd5dlpNQ09aRVpXd2hKZlhGNDVURFlGb3ZHUmR0OFh3c1hxeHhadUEtVFl2VkRObzdSb0hFM0k4TW84VEh5WHoyN3BZTnJuSmtiUWdoaWVzR0dFNkdwV1VqVUlPQ3M4YXJ0Wi1RMmJBcDdQN2I5c2VWRnN1SUQ4Q2h3NWFXb3l5QloxNXg3Q1ViSEtDV0lIUEVIMU1Qdndqc2FzUGkycjllSGlmb0FkNjNoNVBoXzE1VXU0Zjk4M2lscDlFSDN2eWdaVUxRdmF1S19QLWpWTnhXSDJ2eXMwdw?oc=5",
+   "data": "2026-12-08T21:36:58.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1w5jgwp",
+   "titulo": "Dólar a R$ 5,72 na véspera do Copom: o fiscal pesa mais que os juros",
+   "fonte": "BlockTrends",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNm5xTVBzS1hoc2ZqVEZEd3JTaThmRm00QjA0cEhMU0dhMHhsWnV4WlpZQUZud3o3ckVXdFd1MlRXeTFPXzFPdFV5RDdVYlNWWFNYS1dySG16c0FMZjVpOURaVDR1bVRINXJtM0xONU5Kd0VNcGF1ZFNGZ09ublVlNkUxQk9xQQ?oc=5",
+   "data": "2026-12-08T21:35:35.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -123,6 +195,18 @@
    "cat": "Movimento",
    "empresa": "Ibovespa",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1w3f7hi",
+   "titulo": "BAFTA Games Awards 2027 divulga lista de indicados com destaque para GTA VI",
+   "fonte": "MeuPlayStation",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSmF5OVJ5SW1FZVo2bFN5U1NPTG1weTQ3bk9GVmpnd0pGRG9zLWRaRjlGY01LWFhQWkRGd29MVW5jTzlmYjJIOG5yUlpnNlJXdDZNX0JvMU94dWU5OHZPTm1PWVdTR1pRUXZDWktGckxlaWtnaVkwTUdfeVFxQUFITnlESDNqVFk?oc=5",
+   "data": "2026-12-08T20:48:55.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -183,6 +267,18 @@
    "data": "2026-12-08T19:55:00.000Z",
    "cat": "Lançamento",
    "empresa": "AMD",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "k9yf5w",
+   "titulo": "SBP alerta famílias sobre a necessidade de conferir a classificação indicativa de jogos como o GTA VI",
+   "fonte": "Sociedade Brasileira de Pediatria",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOEotcC1QVEdMbzR2NUF4WkZCUllRWGxiMjB2RzVSYWV5LURNSGV2WWV5b3R0REdXQ3ctWGc2QWVNN2pZcjBSWFZIc0l6TVpXUy1jSDExYkYtcF9mUUtrR2EyYkRuWnZlWWNoS0gwZlJBM2t2SkpXQjB2X3hqTUZMSVlFOGJIalNya1ZZWGZYQ2RFWjNma0lVdDZGRUJhbHlQdmxvdlRqT0laRUtlMXR2YnRKaUk5eTNnRFJsbWY5MVhUTHc?oc=5",
+   "data": "2026-12-08T19:53:47.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -267,6 +363,18 @@
    "data": "2026-12-08T19:09:54.000Z",
    "cat": "Lançamento",
    "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "sxtqzb",
+   "titulo": "GTA 6 recebe novas correções no Xbox Series X|S: Rockstar resolve problemas em missões, gráficos e jogabilidade",
+   "fonte": "Xbox Power",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMFYySElSSFhSZ3Zpak5pemlheVpXVTgzT2VmSm41QnFLV3ZDT2x5X0JYcDN3amo5UFNKTjhmU2lCTUpLQjFwQmVHUVZVSlNLVF9uaC01MFY1ay1NYl9sVG9kblFia0kzZWYyVzhpUThTRWRoNWR5QTUwMk9WVTRNVU94TUZKcFpWZEdyUlp6SzduTm45UFR3Z3pWeVp5VUVzTjlUSTJ6Xy00RmNPU3puWlhVT2dwMGJ4elh3aER6WTNSWU1qdW5EdFBRZFdIZG5EZklpM2JEQTMwazNmSllBZ2x5cw?oc=5",
+   "data": "2026-12-08T19:09:06.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1785,115 +1893,6 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "8syw7w",
-   "titulo": "GTA 6: Rockstar doa arquivos de criação do jogo à Biblioteca Nacional da França",
-   "fonte": "Mix FM",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yVUg2LXJ5S0tmV25mNTQ0NFB3MVppTHpFWlRFcDZxMWtIVWF5OHBRWE9KVHRoaVI4ODdESWZIc3pHWnFQSGVqTHRGNERyaE5lTUd5ZkllYW14T3ZEMmN1eUI4bFpOY05YOFFV?oc=5",
-   "data": "2026-12-07T19:24:04.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "fjkf8n",
-   "titulo": "Vance diz que CEO da Nvidia não está sob investigação nos EUA",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRmJwQm5jbDdGSV8zdURfd2Jsc0JuZnlGS2g5dVljRVhxTEREMW1nbDF2WWhwb3BwUThJclB5SjdudzRuVzVhSmpJYm9uX0Y3QWRvUU11RlZZdGFLSkQ2VndQUVd4aHZFX1hiTFFYdHQ5NnZLcEg2TVFhT3EyTjVEZXlVM09IaHRHWjB3UHRScmdtd085RDJHTE1sQS1hSHYxSWZITGh6bU96THdxY1BZSzVIVm1kZEd5?oc=5",
-   "data": "2026-12-07T19:12:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "kx970q",
-   "titulo": "Projeto larp-amd roda GTA 6 no PC a 29 FPS com RTX 4070",
-   "fonte": "Jornal de Brasília",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQW9qdWJfeGtQa3QydUM3NTd3MzZneUVlNU9QR3E3bF9HOWhZNEZBbHBoaThnN2w4Z3FLVHRpSmtPS0xOOGJ1cWhsTXp2eDVEVlZoUmVnU0xfLW1ibmx4MmNjWWZqTkxvZmx3Q2kzY0FwUU5aWHRhenNmY3RQRnA2c3NCdDd4QkRFa0RPVXdzM2pFUWxqa0pyT1NSYzN1a0Y0a3ZrWkw1WEU1TnpjXy1SSXZkQ2xJd2RIVXMw?oc=5",
-   "data": "2026-12-07T19:05:41.000Z",
-   "cat": "Lançamento",
-   "empresa": "AMD",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "7f3dvd",
-   "titulo": "New York Times compra o Letterboxd por US$ 330 milhões e amplia aposta em entretenimento",
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUFVsTTFsMEc3UWd1cG5yTXB2R0gtUzB2ZmV0S250WmhNRjVENVBZVEFkYXM1ZlI1SWlDUW5JMkstT1VtRW5vbDZzX1hyRExGR2FaODZFSFZ2UE9WMmpGSTd5Wi1VdV9rR1dSMEZLT3hXRXV2TjJUalBzUklmQU82WGVEUDlMcUwxZ2dnOTNFZw?oc=5",
-   "data": "2026-12-07T19:05:05.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "tw3a69",
-   "titulo": "'Proibiu as Bets e liberou mercados preditivos', deputado Aureo Ribeiro quer explicações da CVM, Banco Central, B3 e Ministério da Fazenda",
-   "fonte": "BitNotícias",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmYXliT0owRWNlbTViaW9MNTBFdk5wWmZZQldXVXBWbmxoclNFcGZZbzFjRDQ2amNsRHRZa2gyVU5sMlN1NmVZX1Qxdldza2ZzdENtYzRBNzgxdDF2UjRtMlg1ckZwMUYtV0pKMmk3dkJNY1Nnek1pZUhjQno?oc=5",
-   "data": "2026-12-07T19:00:16.000Z",
-   "cat": "Regulação",
-   "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1g7i0em",
-   "titulo": "Deputados pedem explicações da CVM, Banco Central, B3 e Ministério da Fazenda sobre mercados preditivos no Brasil",
-   "fonte": "BitNotícias",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmYXliT0owRWNlbTViaW9MNTBFdk5wWmZZQldXVXBWbmxoclNFcGZZbzFjRDQ2amNsRHRZa2gyVU5sMlN1NmVZX1Qxdldza2ZzdENtYzRBNzgxdDF2UjRtMlg1ckZwMUYtV0pKMmk3dkJNY1Nnek1pZUhjQno?oc=5",
-   "data": "2026-12-07T19:00:16.000Z",
-   "cat": "Regulação",
-   "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "4pasuy",
-   "titulo": "GTA VI vendeu mais de 1 milhão de cópias na última semana",
-   "fonte": "MeuPlayStation",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZENmYUNzLUhWTF9UUUxJN016TWxiNDFWMHZaclZoNGZNYWxib0VNVWgzSC1NNDlma1ZDZlpjRjg0SVAwTVlCZTVjZktIT3JjOWNuVnhuS1JfTFBVWGp5UFh1ZHBjME81LU1zaFAxOWxpWHVsZTQ1ZEd6SVBvZU5LSHEzRlA?oc=5",
-   "data": "2026-12-07T18:58:06.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "q19fgr",
-   "titulo": "Investidor processa Nvidia após retorno de Jensen Huang, diz Bloomberg",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSjhRY0c1OXhTcHljUHhVWjduV09LaWZVMXJ2cEE1bFVicU9fT0xndjFtRHpSRFY4TS1jbjZoVFctOFFKOUJEaWM3OElSQTZyZFcxNTdrMnYyek9zaUpCOUZJN0ZPc3h2bkdrOGs1Sl8ybTNlZlUwTGVWWUZaVUtXLXRxa2FnX2ItcXZRMkJMckplVEItRGgwRTdySm5QZERKRUdQRHdpOWhOZGRfR2JZN1luNlByRDFXYkxITmtaV0ktLXc?oc=5",
-   "data": "2026-12-07T18:56:21.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796675428421
-  },
-  {
-   "id": "1hkqyoi",
-   "titulo": "GTA VI: 3 armas secretas com silenciador e onde encontrá-las",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nS0l2aTRpaXFrUGpVdTBLU01zYVJGUzY2UHlDZWxuV3E0UXlIdkpGN1RvMHVJWmpsUFhUY1lxb1R6U0RScDN4UzhyS0d2Y0NtbGhDM0hnV2FOWFlNR2dSckl0T0VYb09HSHV5VVZwdFVDdU51b0I4djhOOUE?oc=5",
-   "data": "2026-12-07T18:48:15.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
