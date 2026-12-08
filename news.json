@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T13:00:32.368Z",
+ "atualizado": "2026-12-08T13:30:26.961Z",
  "agendaCal": "2026-12-08T09:00:33.172Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -49,6 +49,14 @@
    "manchete": "Dow Jones hoje: ações de tecnologia lideram recuperação das bolsas antes da decisão do Fed"
   },
   {
+   "data": "2026-12-08",
+   "tipo": "Lançamento",
+   "empresa": "Disney",
+   "origem": "Prefeitura de Curitiba",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObVBaM3dXUGNyR1BOakRleTc4dnh2UEFfNEpTWjc1dUlZdVZfZG80cFZ5RjZXUDEwYW1hSTlCRjVpMDhxWndRajBhOFBqM0Znc0hmS0ZEYkZ0bWxoOG9TcUUwZ25jUzR4a2VlVV9kRGVDNHJxNVplYzRrTmtCUkxhRVYxTjd2OGkzRlBUMUhvOVE1M3dyTHBjckRndDF2VGJwWU9abkdqV3ROUDVhbTlzQzVxVExoMS1qRGxyLXBNS1A0T2FqTkR6N0R3TU5LWDhnRDlsbF93SEV1MDRnMElqcGxPcFRlT2xuTWNMUG8xMGo?oc=5",
+   "manchete": "Prefeito acompanha ensaio geral do espetáculo musical Disney Celebra; estreia é nesta terça-feira"
+  },
+  {
    "data": "2026-12-09",
    "tipo": "Lançamento",
    "empresa": "Netflix",
@@ -75,6 +83,78 @@
  ],
  "itens": [
   {
+   "id": "90pmu7",
+   "titulo": "Ibovespa hoje: Segundo pacote fiscal desagrada o mercado e Tesla e SpaceX encerram discussões sobre fusão; veja destaques desta terça (8)",
+   "fonte": "Empiricus",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNcUlPRWpEbXk1eEQtR2ZVLThnYTJ5YTR3SDRwaDVYeFJQN0hseGVHUHdrNXlkT3U5N0hFVWdhMGk5enhRYVE1dGEzLWVNdml0UEFHTVJuMFdiMkhUWDdUOUNfbjJPVDJMWE83UmEwMUY1U09VbGZvOS0wR2ZuYlJhM0x0UU5ISHZsSEYyTDhJMGEtTkV1UFhZMWd5V3lYNms1alZfay11NTRCMnNuWEQyV1pjVmJoYXlHRll3TnU0dG91RURRNlo4OXhSamFHUGdfUVJrZGxwS1BxTW5NdlJwa0FOZUI1dDlxS1VBcjczUVZ5a0VwbVNPaVhXbGc4dHpiVU9iV2d1Y0ZOTFFlSmZlQ3F0eG5KTjk4THc?oc=5",
+   "data": "2026-12-08T13:24:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "18cfcx3",
+   "titulo": "Marreco lança novo programa de sócio-torcedor e supera em 40% a meta de adesão no lançamento",
+   "fonte": "LNF",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVVlmZkt6YXhRSGh3UTdqZTZYU3lNTERpTUphVlUzNm9oZVB4T3V1N3VVZ21iMmhLSWpQSTJGNUpGbmQtekZWQm5UVWVfVERidjVtbGtEdzVCTHhGUGFZcmZMbm44cllQRU1GRTY4WHpOaUJxeENsMU9FN2E5aDBfVEFYUEYyX0I2ZGdGcWhhS1FfQm96NV8yQUZyRDlRZDc3QWFNVEJzb1RpVWtWVTc2ckRLdTZGeXZQRzZ2TUhjcnVEQWJkS1E?oc=5",
+   "data": "2026-12-08T13:21:24.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "bggjif",
+   "titulo": "Rockstar corrige falha de atravessar paredes em GTA 6",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQlByMXVCNmo3UDR6SWpVQUVfa0o0dzZERU55d2FEMHcwTGxhLS1XdGZ6T2liLVBLUV9zbVRmOGRmbnczV19UZDZQV2JSOFRYUS1fZXBjMkV3Z3FXYTB1U1hxcWV6b3V0cm1GeS15TGFhVGw0ekhfc2g1Y0wxNW4wbTl3ZGF0X24zVjhvVHR1NlNBUQ?oc=5",
+   "data": "2026-12-08T13:11:07.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "l9v12h",
+   "titulo": "Galapagos lança ETF de Hyperliquid (HYPE) na B3",
+   "fonte": "Portal do Bitcoin",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUkF4YVI1U3A3dHRyQzdKYjBpMklzbkJfWC1wNzRsTGNaWG44bjJlX3pBbmZmV0xjYndKTU1fMmdIQ1pnNTVibnFWNzYwNWNWMUJaUWpJWnFGNUF2cnNTQnF6MEF1M0FuckU4UzB6YTJKYVFYLTd3UVFaclk5MHVrWC1adHhrR19M0gGOAUFVX3lxTFBORnVpalhJTlgtQ2dGYnM0d19pS3FqTXJfVzcxMnBERW8yUnVHcU1DMVl1YWJudllCNzEwYk1wS0xzVFpwaTN6eHVZN3Q3djVzU1VicDMzcGFfVGpIeGR6LW15NHM3Q0d6SlhQTWVtbS1FTmJSeVV6RTlIUVR0NGI4N29HamFHVXhJdkFUOEE?oc=5",
+   "data": "2026-12-08T13:03:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "17h1lt6",
+   "titulo": "Justiça do DF manda BRB abrir em 15 dias dados da tentativa de compra do Master",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZzBqd2tSWktuSnhEVW1NZHFueUhwUjlnUUdwTWp3MHRVdGtEbEZDZ3B0cW5yQkVLa0taUUpnelFCTXRsb1RBTHJUMnNib2FOZ1BEaS13WHZiQTJZWGU4WFBLZUNNbl9wZU1ZVEgwT0U0NndmeWxTSWZDemlabjlPWlpFX3VLVVp2OVpqZ1Fyaml0dENmRURQaVZjNVdDN3Z2VXVjRGRHaWVzdHZKaWRhUmlJUDl6NnfSAbwBQVVfeXFMTnIxZWJXTV84NEg5SkJCN3pjRDNGbGdSb0d1eFE1d2NVelZ6UlVSeWplRVRReXdHSlhTNDlWWm9lTVh2TGhXOGxnRFRZQmZTbENnX3A0bnBIbjQ0Q1hRRVZsMEJTMEhZc04wUERfZUcwRkl5RHBKSnREWXBfVjlzSFp3dnBTS2l2QlFqMHRyTzRFQThseWlzNjU1SHI2ajZfNW00V1pNYjFULXpxY1h0ZjJSZnVERUNpUUZWS1M?oc=5",
+   "data": "2026-12-08T13:02:35.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ulpf1b",
+   "titulo": "Tesla e SpaceX cancelam planos de fusão após impasse financeiro",
+   "fonte": "MundoBA",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYmxHVWY4MTFRYkNSYlhWeUlKQW9oa2g3TW83a0owdVVFSDdwWWhwTkJLcTJKamY2c1c4d202bVNscmtqeU9HMjdQSlRJZ0l2NkFfakdDX0I4MEtNdVppNUlfT0RsYk9LSnVPdDZLZUZMNW12cTNPVTJISGZjRTA0QXQyMnFMd1c3cGlvd0VLZ0lHVnJOdDFIMA?oc=5",
+   "data": "2026-12-08T13:00:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": true,
+   "avisado": false
+  },
+  {
    "id": "1n6oru3",
    "titulo": "Por que as ações da Nvidia, AMD e Intel disparam hoje",
    "fonte": "Invezz",
@@ -96,7 +176,8 @@
    "empresa": "Banco do Brasil",
    "score": 9,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796736626961
   },
   {
    "id": "erg1q5",
@@ -191,6 +272,18 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "49j7dd",
+   "titulo": "GTA VI recebe atualização 01.003.001 no PS5",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX0hFRUJKeXVOZjA0NWZUTU9ERGJQY3dnNUtmTXJ2N2otRUZMWnR6TmFuVUNuMmVNZkxvZTdwcHl6MFh0dURvVFZ4dHNNY2w3d2R5UDYzb1V3WjlLUEg4elkyVXNkT2JyajQzeDdBd0E5MzBkdnRoSU9sXzhzaHBhWGI4UGc?oc=5",
+   "data": "2026-12-08T11:07:27.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -711,6 +804,18 @@
    "avisado": false
   },
   {
+   "id": "fw2r8r",
+   "titulo": "GTA VI descartou tarefas cotidianas para evitar realismo excessivo: “Seria irritante”, diz diretor",
+   "fonte": "O Vício",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMkJVbVZXbjh5a3VUbDRLNkxpR1hxblpYY3dDc0RlQ2JfMDBYak1GdE5BUmFrc2QtUGFRbmxHVEZob0NxRlUwLVFEZFJaMUpReUJGLUZta1R1ZGVUX3A1R0xIbFNTajdPMjh6YkhJNmZYMGZGXzNCdmNEbndnOHh0RDZ4cTEwRU5xcmo4SVNIcXQ0TEhBaU40VUl0RlRRZ194UVczWl8zeF9DOHFpMF9lSkc1OVgzeWl60gG-AUFVX3lxTFA3b1pVZTcxZFM0cFRaa1RMaGJSYzcybGtqaDVKamh5MjF1YUotRk96NzZ1b0Y1V1dqUFhDZnVkbFFrRGQwT0dtbVIxaFdpUW1iZUNrMDB6QXl3NWdDN1FQX3FTSlFfS3Iyai1USmp6U0tqMjExclpyZ1Z5NEl3NXVHbjhlXzRLS3FFQmFOaHJNaTZrRldYNG1SNXlYUU14RlhWcHl2Q1pDX19CMl92aG9xdE45aERSa2VEcFE2Mmc?oc=5",
+   "data": "2026-12-07T20:40:46.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "68onei",
    "titulo": "NVIDIA é processada por investidor pelo retorno de Jensen Huang como CEO",
    "fonte": "Adrenaline",
@@ -755,6 +860,18 @@
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "k6ywrx",
+   "titulo": "Por que a fusão entre Tesla e SpaceX desmoronou?",
+   "fonte": "Motor1.com Brasil",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JYWxyb1JBMlJSWG5ZSUgzU1pIeGtTeElLRUhua1U5dTNJSFNEdXhGaHFkcjFfNXVmRE1jNDZvNHhZcVR1UWEwQnhoX3dfa2VvUld4UktNRmtaU2N4ZjRDZ2V5SGVud2VNaC0wSTBOdnY5bS1OZE93?oc=5",
+   "data": "2026-12-07T19:38:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1768,115 +1885,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1lqx08d",
-   "titulo": "SpaceX (SPCX) encerra avaliação de fusão com a Tesla após impasse no preço",
-   "fonte": "Visno Invest",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcDZzbkItQzBBYVZlMEQwcGR2NWViU0RWSnZyZEpDRm5QQnBHaTBfTDctYW1aVGcyeTNGWnRzRHJmOGtydVQ0Y3NzUGx0TGlpRXNsRjRPU1pHclB6ZlNsQ2RtMXg1eHdETkdxZkpxdHdEbDBHcm5obi10TzBkMEkxV1JaeHFIUElmZWlQRVlheTlXUVFpUFNuZ25XR2RIUDNCRDdPRjhEeFBKYzZqUEQ0?oc=5",
-   "data": "2026-12-07T12:29:21.000Z",
-   "cat": "Corporativo",
-   "empresa": "SpaceX",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1aqh3sw",
-   "titulo": "Tesla e SpaceX encerram negociações sobre fusão que poderia criar empresa avaliada em US$ 3,5 trilhões",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS3RCQno0OG8wS3dQMHF3VFQySjdZSER3d2xIRnA1MGwwNzZSM2V1TlhJakxNaFlSMFZwZ2EwakFJWW1McVJzMC1OLVZpOTAzdFhzZndwT29yaTBqY2hPbFliUkYyTWYwekkxZGRoREFLWFp5Z1FYc2Rtc052N0didjVXTjd4UFMzbXk0Q2RHWUJac0ljQjBzSllJUV9fZlNQSGJRRUI4V3VOR0Q5eG9FSlB3WjNsa0oxcjdyNFpjTkt6ZlU3Ti10ZTJFNllpbTljUXc?oc=5",
-   "data": "2026-12-07T12:28:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796688034618
-  },
-  {
-   "id": "1797hsz",
-   "titulo": "Boletim Focus: mercado piora previsão de inflação às vésperas da última decisão do Copom do ano",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRDNJYVQyOHhQc2N5OWYxel96TjFyUW5FX1JiUm91S2lTN1RqWkpHMS1ySFVvcHMySnJQQ0NIaXBtOVR1VGVTSUR5a0RQMG12ZFJBeUNuTjFlVlZGVlJELWJHaEtGQ1dQeDM0MWZWQjVwNTRJMVFyRUYzN0FBY2J1ZWxrb1M0SGZnQlVNaXQ0RG0wRVRMc0VwMjVEMElTaVB3UXUwMzdHRHFiT1dXM0RPY1Vodjd5MmtKS0gtRFY4M1p4X3pJajQ3a1NvcEw0X0V3dVVTV1p4R2JSODNPRjVBcFFZa2w3YlRE0gHuAUFVX3lxTE9IMWNkbnNRdmdVTXJ2aEdvYjBTLWhscmJIVndNRDM4c3JNOWU0REJDWkp4X0hqd1VNblhURUZNTVEzMlUtVTktNVFTelkzZ0ZGbFUzVXJpZzVURjJqSzUybE40WWh5My14UUNoazJiNGl2ZVd6bS16YzFVVGdYRThwUEt2VjhVZDYycThHb3BZRzZtaWo2YlVxZHh0QW9sdU9waG95TW9WbU9VU01adDg3OVAzMnpITU9qMy1leGdTV0ZIZ2hUaEZUcVUtT1BiUXJFaVE3bTJNelRTY29UUVlveVVLR2o3NFVlcllyeEE?oc=5",
-   "data": "2026-12-07T12:22:41.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xc17gi",
-   "titulo": "Tesla encerra negociação de fusão com a SpaceX e ação cai mais de 9% no pré-mercado",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1JYeFI3QUEzZDZFZ3pJcGZDMnVfa2xQc2ZFNDBsU2JGMGs1ZTF6MkxObzBJQlpEWG5yNF8yV2VHQ0MycmJLWGJGUVRXRXVwc3VLTkdtRTNJeGN4cmJQdUJ4X0NsenFWZzYzcXlJaUhIa3FGTjNDdE5tWjdRUEY3cEUxMVdrY2R6eklWVUJqQlctUlhQUnhlS0ctRGNKald4QS1PV0diQm1TRXNXSlc2NUl6cmgxTG1D?oc=5",
-   "data": "2026-12-07T12:22:30.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1l3mxeq",
-   "titulo": "Negociações de fusão entre a Tesla e a SpaceX fracassam: como as ações vão reagir?",
-   "fonte": "BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkYnVOeDVGZmxESkxxU3RvTmJwS19sN2tkT1JUdFlvYWpWX1pvaGVPVlJUa3RjeFROS1pyZHdraGpkMUctUGVYN2lPS3ZteGY0SHNOaVdINnY2UThUZDI2S3EwSXk2d21XZEo3TzlyQU5KS0NUZHJzd012LVc?oc=5",
-   "data": "2026-12-07T12:19:46.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "8tl2rv",
-   "titulo": "Fato relevante Kepler Weber: o novo capítulo da OPA parcial",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOTdNNHlOS3hrZXdJTTZDZTcxNThSbVNLQ2VKZExjT09jNUxlamlrY1RpQ3diRjZvUnYxSDFXVUtsWXBjYl81QnplU0tqRjJ6Zl80RkJ3c0NndXA5VGZsc3ptQ1MxNG4xT3ZiOUxSaGZLWDZ2aVVsX2xVeHNFYVF4OWp0MXBlYmRqakxuTUkwOS1RS2pwLVNiMm81YkFhVVRNY2V1R0hFTVZrZzlzSGJkdTlhdnM?oc=5",
-   "data": "2026-12-07T12:18:25.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "8r90dv",
-   "titulo": "Ibovespa futuro: 15h, PEC e Fed no radar",
-   "fonte": "www.ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX2Q5aEdNWGRVYUJELUZlek5kb0NlOE5mckFDOHdRMHg3aWNQa0ZGNzJfcXY0NHd1VzBjV3U2VGg3RjJwVkRWd1pCeU11UlJoOFcya0VxY1hfVnl4RXVFZHJhY3N3c1hkTkZrM0kxVmR4aUx5dTAzMXQzX2dpd1VpZHV5ODNrOVlLRENfSjln?oc=5",
-   "data": "2026-12-07T12:17:13.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13ue91h",
-   "titulo": "Tesla e SpaceX encerram negociações sobre fusão após impasse em avaliação de valor",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbXZnSXlTdG1ZX3BTZGpKZm9sZjd0WTZMX1o3c0cxbGpIRkJVaVZfX0ZYTW5TTFdFbmVFTzBiVU0tbGQ5aGRsRGM5X1dxTnNpZW1MNGlma1JHSzVuUWduUTItaXQ3TklLNm1JaDBTcjRKTEY3a3U1NEFJY21sVU9FWW5qWlFfclU5TUtSeHNjXzJYbFZhNFBnN0NiZFY3ai1qQnNScnRiWHEydmIxSEZGS0NOWXU2Sm9Wb09fZ1NrbUlUc3NobWpBU3oxRjc3VW94UEc3SndDSlRadVFKWnV6UXozdWpFdw?oc=5",
-   "data": "2026-12-07T12:11:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "cyv0br",
-   "titulo": "Ações da Tesla despencam após fracasso de fusão com a SpaceX",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdHgzbjE1Mkw1V0ZQaHh4blRwT1JDMmxscE42aTRHd0VPdFlYZUFlRGd2bjVvOWd6VGphV1hhVDFjeFVHeEZYX01tVWpyZTN0WHpiNExXanY5eG55YXJXdzNiUHVnSlp6SF9nSUZXQllrUTEyM1lQZUdPVktLWHNFUFNhOWQ5YVJyUV9IeDZ0WWNMLVAzZWNka2Q5bVY2Y2ktWEdzbUpjNkZ3cEpmSUEzWjROcVh5VEU?oc=5",
-   "data": "2026-12-07T12:11:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
