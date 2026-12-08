@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T12:30:29.325Z",
+ "atualizado": "2026-12-08T13:00:32.368Z",
  "agendaCal": "2026-12-08T09:00:33.172Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -74,6 +74,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "1n6oru3",
+   "titulo": "Por que as ações da Nvidia, AMD e Intel disparam hoje",
+   "fonte": "Invezz",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRVAxbUpfX21pRFhGbExSUnhfRHJ3TGE0emxEZmFlWjktNC1SLUpibm03azhzM3lPeVowZkk5dUozZllQNWNxelg0OHZDaDg5eHB6bzBpMFBpRmJKQ1hiQ3I1ZGZ4WlY1TmdObmZyOWJQZGp2amEtdVQxcGJfUldrVGN0bkdBOTlOR0ZQSVBwZ0d5aTJvNVpvQmFqQQ?oc=5",
+   "data": "2026-12-08T12:56:16.000Z",
+   "cat": "Movimento",
+   "empresa": "Nvidia",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1bhkk1e",
+   "titulo": "Rossano Maranhão, ex-presidente do Banco do Brasil, deve voltar ao comando do banco",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaVZjRkVKLUxuXzdpVkxTWll6RDJqeHFkMlRxeHpGbHZUSXdFeVpkS04wejQ2SEQwTmpMMng0QThCS2NHY2dzSUVtdTBJaG9yY09HeXl5T244alItckxTYVA2VHU3dDJ4NEF6djFxbzRYcWxhT1cyNTAzdTRjVDJJc2VycVNfZkpDaUw3emFNOGo1NHE1X3libE1B?oc=5",
+   "data": "2026-12-08T12:43:59.000Z",
+   "cat": "Liderança",
+   "empresa": "Banco do Brasil",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "erg1q5",
+   "titulo": "Dólar avança no início do dia de olho em ajuste fiscal e Copom",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX1pZWWVfaWJXaWtaZkxBNkdSUk9tLTZyX2RYZG5YVktWVl9jbWI2ZGVxRjh2MmJPbllyb05fcXgzanJ3bzdRM2p0UEFlZkFlS2k4Nk1RTW51bUg1dmkwa09CaXFUUGtUMU9HR1BCV1lZNlkyakt3Z3Qxd0FmQmZibkpsNkgteWtIUDlWa0xfQ1hIUQ?oc=5",
+   "data": "2026-12-08T12:38:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "a8apaf",
    "titulo": "Nvidia se recupera e Cogent despenca com exigências de segurança da FDA",
@@ -1026,6 +1062,18 @@
    "avisadoEm": 1796672090342
   },
   {
+   "id": "fpfdf4",
+   "titulo": "SpaceX e Tesla não chegam a acordo e encerram negociações para fusão",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFVIQTlwQTBDeE9lXzcwTXJzMXA3NUFZd0pkMkMyaGF2UUdaem1FYnpGbkkyM1N4Y1BRaUhleFpzOUpBSjVoR3p3Z3YzV0p6dGE4TGl4aWxTUkpSVmlXM0VhSXBEWGoxTlI5ZTExLVhqLVBqS29IREozZTNGd3MwVUVHVThNakI3QldkNEk0NTRyb1Y5MEh3RDNSczVWUHFDOWF1V0FYckxGSVFGTE5KLXEteFVrZ9IBuwFBVV95cUxNejd4Y1M0VG1kUVY0RzVIUmVPSlZNMzdTOUc0d3lPb3ZnV0FKQzdoNERzOWNoVVZxem02ejJIbFlYWTZndVNiSUpiYU51QUJXM2ZEYnYwSlI0d29yYm9KSXVWOS1wQldPYzk4bVB3QVp1S2s5bjZfejFFMktZcnRrZ3JNb2hxOEs5Ym5sTEhfeTM3VzRmaGY2em1BTnNWRTMtS2lSdHg3VjZJS2xneHI5dHR1QzRxRmJIRUpV?oc=5",
+   "data": "2026-12-07T17:30:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "SpaceX",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "onwgk9",
    "titulo": "Petrobras e Prio arrematam cargas de petróleo do campo de Búzios em leilão da União, diz PPSA",
    "fonte": "UOL Economia",
@@ -1829,54 +1877,6 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1usksx7",
-   "titulo": "Fusão entre SpaceX e a Tesla não vai avançar",
-   "fonte": "Observador",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM2Y2by1ObWFhM2YyV25Qbjk2NEZYVWhkT3R3S3RnR2M4cXFhNlpGSUtLMFozOFBPRWtia0pqNkpCVWVUMFRmV01PX29fTDZQNlFDM2V1dEQ0YVpkU1VPU2sxUkQ5UGxnZ0ZPc0hmbmlvdHhEbjhqaXlBTS1XU1lBMkJnTVcyWExZNmh3UDJNcGZ3bnMwcmV6TW9WSjk?oc=5",
-   "data": "2026-12-07T12:11:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "SpaceX",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "wmk3kc",
-   "titulo": "Ações da NVIDIA despencam em meio a crise jurídica envolvendo CEO",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ2oxY2lhOU5GQ0wzUGw2Y3hRVmNuckpNNmxFUk5ibEpXc29HeWdWQjFiTmtVcjRiTWVERGxvSXJkMy1MM1MxeFp5QjhJemIxdHc2Q2VKUFVIU0ZWbWtXbUNJSkRLYVpKWHV2bVlRUk5UWS1vR0JuRFl6WDdmR3NReGdxaFhRUTBIX2pnM3FJb2FvWEFtcEhxdTJZYnI5Znc4RFc0QjBiQ0tYNHNWRHdUcVoyeHBXRW1UZE9SMlRvT1hLLWpn?oc=5",
-   "data": "2026-12-07T12:10:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Nvidia",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "f4x5na",
-   "titulo": "Rockstar lutando contra GTA 6 pirata, jogo do Homem de Ferro e promessas do Game Awards",
-   "fonte": "Jornal dos Jogos | Substack",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTmg4Nlg3UnRSOGxQOEFqQW5qMzZOLWxPSlZldXpEdGdFYWZPMDZ3TTVERkRqcWFzZDMwWE51ODJsRTlSVzlGV25kTUVwaWR0cnZUQ1BBWFZPRnRUczIxZ2xzWlZaZ0VRdWNfSWpHZFFqTEtZT1M0QkdJVl9LUFJtWVBnZkVpZw?oc=5",
-   "data": "2026-12-07T12:05:03.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1dq0nmn",
-   "titulo": "Piso dos 164k na mira antes da Selic: Ibovespa reage nos 170 mil hoje?",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEtVRWNuSFZTd01vdFFCV09YcjItbE5fWTFQZGhrSl91VVNlSl9Fc0haQXNRb2Fwbnd5MWpfSU9mM0hWSFp1aFpsUUVzTkk1NXpsZHFCa1JxX01hVzhGbDBXa1ZvRFAwLTdlcFg0Vl94a0tjNHktYUVYVXpkcy1xdVZqQkVKNEpDNjZFaS14U2hnQTBPUExWaVhOcU9FRFFUZ2tublgxbXlZb2NIMjJKUTRjdGJxY1dZOHUw?oc=5",
-   "data": "2026-12-07T12:00:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
