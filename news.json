@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T11:30:26.980Z",
+ "atualizado": "2026-12-08T12:00:36.896Z",
  "agendaCal": "2026-12-08T09:00:33.172Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -75,6 +75,30 @@
  ],
  "itens": [
   {
+   "id": "xr61e7",
+   "titulo": "BNP Paribas rebaixa Tesla após fim das discussões de fusão com SpaceX",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcXJtQ2pxQkVCWlNZUzA5NzZ1X1Y2a1hQMzVmdDBzR0FIYWFtcWN3T1pPVURYY0xiTjdnOWlLZVpTNXhEaUt0dGo1NkFHMVY2R3pXWGUzV28zSU1MQ1A3ZzRET1lOY2xaT1RULUg0V1VVS2czUDhySXdYLU1PZU1pd2dlTEZlWkFoSW1DcE85SVFDM05RXzY3VkZMcThjTU5WdVY1ckVmM3JpbUVVMTlwTXFVSV9DSjVtMmdfZk9iRF94WjJTRlRN?oc=5",
+   "data": "2026-12-08T11:49:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "mk8f28",
+   "titulo": "Ibovespa e dólar hoje: reação ao pacote fiscal, varejo e véspera do Copom",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORjlybEdOOWI3Wkw4UE42VHdFQkJsVFBpSURkRzRBV2lUdVBDTFJ4WHFCZVFVLVJBSUN3MWFydGdzTnByRHZGU21PTGp1OGlSTTlVLTBadWxNcU9qaXF2RFB0aEVxaU15cVNJa3hpTzJaMVVnOEM4czExclBpZWlrVnppRTZRYXdqMEpsdW40TjA5THd4dWF4aTdFR19yQkhvcV9vNEt3ZmFMVUw4NHpKdVJoYlBsU2JIaGVxVTlmZkFYc0Iya3c?oc=5",
+   "data": "2026-12-08T11:35:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "qi5hcq",
    "titulo": "Francesa Loxam conclui compra do controle da Mills por R$ 1,96 bilhão e prepara saída da empresa da Bolsa",
    "fonte": "Times Brasil | CNBC",
@@ -83,6 +107,18 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "22v6f8",
+   "titulo": "Bolsas dos EUA sobem antes do Fed; mercado monitora Nvidia, Ucrânia e petróleo",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaDVEemV5aTFpekM5WGo2cndVZmJIN0lMLXk5dm5VN0o1WGZuTDh3YXZLbEhjNE4tM1RjaE05dlBnLTJBUlFqZFpReEY3TVlQT1FORzB0SS0wdkQ2RnV3ZTFQQVlYQ3VDdG1wTVI1SjBPN3F2Y2lyWThfalh0dVZ5ZHlxenBjanVsTEJEdnRYdw?oc=5",
+   "data": "2026-12-08T11:04:26.000Z",
+   "cat": "Mercado",
+   "empresa": "Nvidia",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1840,42 +1876,6 @@
    "data": "2026-12-07T11:45:59.000Z",
    "cat": "Lançamento",
    "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "kc6cwr",
-   "titulo": "Modder descobre neve em GTA VI; veja vídeo",
-   "fonte": "MeuPlayStation",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CMTVVa2c1R3NHMjUzazdBTktfeGlFVjF6R2g0ekVCUzhsYlQ4YTc4dGhKTzJIY2RXQ3gxdUJvUDdvWUQyM2VSMG5yQ3Zvb2lUcU5vTjhzMzVBeHY2cUtlSkU4cW0wVFowU3VtdTB2SUhfS1ZDUFEzelBtUkw?oc=5",
-   "data": "2026-12-07T11:42:22.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1wtoto",
-   "titulo": "Ibovespa e dólar hoje: novo pacote fiscal abre semana de Copom e Fed",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaFA1SlRGZXUyaDRuUTVVcVFFOVZxWDd3Sm5XeEJUNElDeGlXX291cWRiaGtLUkh2V3dTaGdyanAyOXQ0MEdOZ1k5ME02Q3UxSlhBMDVTYUNjV3ZOYUhyS3ZZdFRlbWNKWmRxeE42YXVMUE13T3RxUVlUeW5iM3QzZVZHcWF2Um9aQXU5MnpvZjBHZjkwSUkxU2JRaGlMNk9NN3pYemlBUzdRcXJQMFdabU1pLTVKdXh6eFpsSE1USDg?oc=5",
-   "data": "2026-12-07T11:42:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "h21dse",
-   "titulo": "Fed e Copom decidem juros antes de novos dados de inflação",
-   "fonte": "BM&C",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYmh2N1l0ZnVaNG9oTkRIckN6OGZxeTRMbjlsdi1Dc0ZINGctUWZfZWllVmVrV0xSRFVQclhiZTFCUlR3MkwxMnFoQk4wcjZzeC1pR05ITXl1TTIyWnliN2NkV0g0OFdtZ0gyNUdwQjljZGRpR1ptMFNGZWNxbzFHR1JtUWN3d3ZSZnJwZWlyNE10ME9Oc1E?oc=5",
-   "data": "2026-12-07T11:41:20.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
    "score": 6,
    "marco": false,
    "avisado": false
