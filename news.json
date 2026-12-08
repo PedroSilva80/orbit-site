@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T04:00:30.408Z",
+ "atualizado": "2026-12-08T04:30:27.025Z",
  "agendaCal": "2026-12-08T03:00:30.782Z",
  "eventosAvisados": {
   "dig|2026-11-18": 1794996028930,
@@ -572,6 +572,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1fe6j64",
+   "titulo": "Thomson Reuters compra a brasileira Qive para reforçar atuação na reforma tributária",
+   "fonte": "Startups",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVW85UzdoOVRnOTFaQjVKZm1ZYWxBc1R5QXQ0WE5aVWJ2WHctY0U2ZDZFU2NjSU01VmpVOUdGaUUwTHppejVNaERPUWFrcUZxZTJlTmNTaGd0MFVPLXVPMnI5VU1hcFAycVZWUnA3SnFycDMwVkFhWkdYelk1ampBOGJVRlZmSXRDX2Qxc2pha29rdVFhOHdkcDRPNENYTVBLUXNYZ2IyVVQ?oc=5",
+   "data": "2026-12-07T18:14:18.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1849,18 +1861,6 @@
    "cat": "Mercado",
    "empresa": "Nvidia",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "m9w2ta",
-   "titulo": "A Vinaconex (VCG) planeja investir mais de 531 bilhões de VND na aquisição de ações da Thuong Dinh Shoe Company por meio de uma colocação privada.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVjhGLWJEbjI3dXA1Y1ZveEFrdVR4ZGVxVzVmQzZiWWRKbEw5d0xsem5ZS1FJZllfTUEtV1FYRkdVTXVTZHY3TkMyV21CT3pPemVvUUhmblFvd2gzblN0TEEydXN3UHJmWmZYQjRzZk9NVWt1YTI5Zm1NUFY0NVdfeUFEZmY1bW81MHB5RjFpd1FJM2xzc0hiYUJiS3ZTMnBHZjIxelRRNHM?oc=5",
-   "data": "2026-12-07T08:50:37.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
