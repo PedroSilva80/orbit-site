@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T15:25:08.366Z",
+ "atualizado": "2026-12-08T15:30:29.505Z",
  "agendaCal": "2026-12-08T15:00:40.453Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -82,6 +82,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ygrj29",
+   "titulo": "A fortuna paga pela Rockstar para licenciar músicas de GTA VI",
+   "fonte": "Igor Miranda",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZmpScXZoYUpBMkF0bEItUEdHYjBiQlVlbXdWNGFRVWx4XzdlOXBTRGlRM3JWalFzZTFoZndZU1NYQ09reDZLemRSWVZfcUN5SDVLVlB5Uy1HQXJXTUMzeVZab3pIRXIzYzNRU281V3I4Zk9tYUlTeVFJZDNWdXlUSU1xdFVHQkYxUHc?oc=5",
+   "data": "2026-12-08T15:28:26.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "ofqvr2",
    "titulo": "Presidente da Microsoft \"engrossa o coro\" de Bill Gates em pedido de regulação da inteligência artificial",
@@ -223,6 +235,18 @@
    "cat": "Regulação",
    "empresa": "Microsoft",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1gnxw5p",
+   "titulo": "Accenture demite CEO das Américas por manter relacionamento escondido com funcionária",
+   "fonte": "O GLOBO",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQjg1N2w5amFpc1FwdW16R0M4ekplcW04OHJCNEllQ0xxcE5leEFPWk1EWFdRTDIxYTZsUzIzOFFXYlhlZ0FGRlJkS1c2QkJjbXFQeDNPcmhRZi1XTzBmcjhld045VWFLNUZjZjJ2aU1TcndwLXZWdEp4eEc3TV9HOUZvNVFzdkZkQjVVakVMUlY4Wl9fN3hCbXN3VDZadUpTMVVvNVNKdG5hRC04M3NBRFBVSjNVT09URDB4cmQ2Z0JxM250bF9QZkUwc3lYTG9BVy1HcU1oalJ5T0FIQTI0VlM2d2VhV0dpZjVj0gHrAUFVX3lxTE5CODU3bDlqYWlzUXB1bXpHQzh6SmVxbTg4ckI0SWVDTHFwTmV4QU9aTURYV1FMMjFhNmxTMjM4UVdiWGVnQUZGUmRLVzZCQmNtcVB4M09yaFFmLVdPMGZyOGV3TjlVYUs1RmNmMnZpTVNyd3AtdlZ0Snh4RzdNX0c5Rm81UXN2RmRCNVVqRUxSVjhaX183eEJtc3dUNlp1SlMxVW81U0p0bmFELTgzc0FEUFVKM1VPT1REMHhyZDZnQnEzbnRsX1BmRTBzeVhMb0FXLUdxTWhqUnlPQUhBMjRWUzZ3ZWFXR2lmNWM?oc=5",
+   "data": "2026-12-08T14:00:33.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1861,30 +1885,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xt1h8s",
-   "titulo": "Falsos instaladores de GTA VI espalham malware e roubam senhas",
-   "fonte": "SempreUpdate",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVlZbGoyYUJvSHJscHBhTlp6Z2RPMlRVX29vZVFsRk1ZZ2MzWW5Wd1NRbFhRRC16REJYblp4alRlelczRExORG9EV2ZvQ3A1VVJmSjV4SHRDQlRPelFvNS0zNmNZTmd3LXZPX2d0dnQtcHMzOTF1R3NqNGw3ZHdrMw?oc=5",
-   "data": "2026-12-07T14:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "f177ru",
-   "titulo": "Fundadas por Elon Musk, negociações para fusão entre Tesla e SpaceX fracassam e são encerradas",
-   "fonte": "CBN",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbW9nZmtPZUpkaWZTSXAxME92Y2tHYlpOTVNBYTYwbEVueEpxWWlaZ1duRFpCMVJuY3lFZDNmNksxN2JXelRsQjdIQlZ3RGFvbXVJdXlNWFpqUUdVNzZKQktSVWlJZGZqMno5amlUa2dGZmNkTnhCeFhwSnI2ejZRcU1pWE9DdGRJaktyNUxzNjBTX2FHeWRhWHlWU1pEOGVQLXczV1JYY3ROQUFaN2FjSFAtcWNpc3BLb0dpT3JTNDE3QWNCQV9nWV9pZ3lZTU5ITE9ab1UzTklVS3gxSmVkZU4wTdIB8gFBVV95cUxNdXpoclJGVUZob2Ztd0swWUQyUGFDWnJEU2dRVzBhZ0hCSklFOVlaM2dWaENRNHB5TS1wUF9QSFk3R2NyczJEVUo3RTlVaXpCWW5XRkJUajZfSjU5amNoSExCNUY3aTBpTHBiMWtPUUtsc1BUeldwUGRYU1V4a1NGTTdFN1BnNmZuNHFwWkpObl8zWWE1b2x6b0xkVHFPWXlpSzZxVTM3NmttbG1HajZ6dUl0NTF1SXhCWHNXMnBSclVKRXU4U081U0VyZFJMVXFRb3ZNbzl3X0hvRkN5OTRxT2ZFWXJnaEdXR1hHQ253dFZEUQ?oc=5",
-   "data": "2026-12-07T13:56:12.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
