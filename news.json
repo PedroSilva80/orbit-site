@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T23:30:27.510Z",
+ "atualizado": "2026-12-08T00:00:34.618Z",
  "agendaCal": "2026-12-07T20:30:28.421Z",
  "eventosAvisados": {
   "dig|2026-11-18": 1794996028930,
@@ -67,6 +67,18 @@
  ],
  "itens": [
   {
+   "id": "14gvoe6",
+   "titulo": "EXCLUSIVO CNBC: CEO da Hugging Face afirma que investigações sobre a Nvidia não alteraram planos de aquisição",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUER2cmpXZWJUYVltX2t6RDE5Vll1T2pXVndsMy1KSlQtSmRTMXlNMUtSbzlTRG82VlBnQ1ZKdFFZczV0YUp4YU90V1hsb3R5TG5JdThIX0gyamh1WmpCemNzQ0cwM2s0WkM2aGR2b2dFRkxGczh0ZUpXS252NGtJVGt3S3JDQWhyMV9RTUNJTGdLNXp2dzk3a05ndEUwUmw0a0FxVVZqSzh5ZXpzcUNBb0wtbEJxeE1CRFBqajRfT1VvRGE1SEtJZ0k5UllleWN4NDB6a05YMVJndEdEQlJUSGllTGpwUUhNUzU5aA?oc=5",
+   "data": "2026-12-07T23:25:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "spwr5i",
    "titulo": "GTA 6 não teve orçamento ilimitado, diz diretor da Rockstar",
    "fonte": "GameHall",
@@ -111,6 +123,18 @@
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "15lok6y",
+   "titulo": "Nasdaq fecha em baixa de 1,5%; Nvidia e Tesla lideram venda antes da decisão do Fed",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JQlA4bkZZRERkWDV5YUMzWUE2QlhaQmdmajBvNTJiVWVCRFA3dF9kVTFULWxKSEN3d1ZfRkNjTDJNT2xhOWFDV2hOdTVtdThEOUcwOVhyWksxdjQyRk12TVViUnBPUQ?oc=5",
+   "data": "2026-12-07T21:36:02.000Z",
+   "cat": "Mercado",
+   "empresa": "Nvidia",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1221,7 +1245,8 @@
    "empresa": "Tesla",
    "score": 9,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796688034618
   },
   {
    "id": "1797hsz",
@@ -1846,31 +1871,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "1fb80ep",
-   "titulo": "B3 e CVM firmam acordo com Ministério da Fazenda para mercado regulado de carbono | Café com ESG, 07/12",
-   "fonte": "XP Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSVVBaEY1cVRsclEwRGR5SUhzemhKWF96WmM5TFNVdkNpbDFrLWF3aWVDVXJaZVZzUmlSTFUwZXduRnNqcDljR3YyQ3VCb3JGWXJpOXZ5eUNpSVE3b2JqY2NIeWprRFJ5bXJFMVAzY1YzeEsxSmlMMW9JYVlySGh4V2oxWnZOQXpCZzRfVjhmR2xLdXdzWjlJRzBQQURpMFVmMXY5Q1IzSGtIMkViNVdMMWZSU2RaeXhHSmE0QmUzM3NLWEpZRVJtM0IxU0UyMVE?oc=5",
-   "data": "2026-12-07T06:12:37.000Z",
-   "cat": "Regulação",
-   "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xnujtt",
-   "titulo": "Pedido de falência da Fasa leva B3 a suspender negociação das ações por tempo indeterminado",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWjYwQ19EZVdfOW5hdkIzeTI0TW1vNEd0T2x4TU9LLXdZci1lRndNZGZYRldFNmczSDhmRDJKQnFiY3NuVDFoMEFLY0stdkwzYTJUZE1DQ1J3ZU1wRThLSzNlQUJWQ2J6YVJkTTU4X0d6bXBmWENpbWJNS0FnOHVGTzR6REg0RE5lOGVwT2t2M3MyZHJqVXVaZHlwQ0FmaVJ0NE54bzNnSFVsMC1uVE94MkJTZXpVWm5jUk1fZVZSS0FiSDVvYndTTTdocnVRdGEzTDVsWkc5Z3d5clRlM1JRaHA3ZnNXLXhKTUlOTENGNA?oc=5",
-   "data": "2026-12-07T06:09:22.000Z",
-   "cat": "Risco grave",
-   "empresa": "B3",
-   "score": 9,
-   "marco": true,
-   "avisado": true,
-   "avisadoEm": 1796637635501
   }
  ]
 }
