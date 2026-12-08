@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T00:00:34.618Z",
+ "atualizado": "2026-12-08T00:30:32.680Z",
  "agendaCal": "2026-12-07T20:30:28.421Z",
  "eventosAvisados": {
   "dig|2026-11-18": 1794996028930,
@@ -920,6 +920,18 @@
    "cat": "Lançamento",
    "empresa": "Meta",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "assq4q",
+   "titulo": "Ações da SpaceX a $132: Fim das Conversas de Fusão com a Tesla Antes do Lock-Up",
+   "fonte": "FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9UOGwxak5oN1RsTkFNU0JYV0hpRHZjQTg1M2haNTNZSExPekQ1YlJZLU1XbE5GNy05c254Y3ZrM1lnRzZ4Z2N3b24zcldNVU5fZkp5cFVBcnZ0NERtRGV4VkZQV082RU83dUxkemhiR3pWN3FnU0tZ?oc=5",
+   "data": "2026-12-07T14:21:18.000Z",
+   "cat": "Corporativo",
+   "empresa": "SpaceX",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1857,18 +1869,6 @@
    "cat": "Corporativo",
    "empresa": "Disney",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13p3r63",
-   "titulo": "Vice-presidente de design da Rockstar: GTA 6 é tão interconectado que nenhuma correção jamais ficou restrita a um só lugar",
-   "fonte": "Notebookcheck.info",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVlJjNkFEWGdabTk5TU5wVDdfSGhONmZmdlB0eEhsa1VldWZCZnl5YjlyS0VuSjJiUXVqZklhSlJpVzBpcG82STJENzl3WDBqc3hSR2FWTFNhN2ZvbG9GQ211Rl9ncWVxbzZzXzJfYktxQkdwVlBUdzVmX1E4dWljRjVmclg0eDRZUmtDTjY2d2VrMjJKdmpTaFBreVpGdVNtWHJ2am5LbFdobnlHdnMzamVhbjVLNW5fQWZIRXNoYjlXUjRpdkl6LXhvcjlDYTlZXzBhVk8wd1M0UmZHV283ODVyZFVudEdPOGVsR21Mc3h3N1VxSXJEZmFmbw?oc=5",
-   "data": "2026-12-07T06:45:33.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
