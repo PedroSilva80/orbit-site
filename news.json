@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T21:30:29.175Z",
+ "atualizado": "2026-12-09T22:00:34.084Z",
  "agendaCal": "2026-12-09T16:00:41.623Z",
  "eventosAvisados": {
   "dig|2026-11-20": 1795168829696,
@@ -75,6 +75,90 @@
  ],
  "itens": [
   {
+   "id": "1ss146f",
+   "titulo": "Dólar fecha a R$ 5,68, de olho nas decisões do Copom; Ibovespa oscila",
+   "fonte": "Dourados News",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSXQxWjFSMm9KUl93YXpETHprdFFwUlFkYy1sRmVFM25xWE5zTlItb1l4SmRFdTlHeWtkVnh5aFpwbVJGU2VKaTE5NFFkSFJ5NDF3X2JVZ3ZyYlhmd05sWXJjWllMV0dHV3o4ZnNBWEFrZUplZ1BVS3dNX3pjSW1JWTkweV8yMy1GSlFBVzVHQjdkMjBwT0szMEpnX1lCZ2VWYWk5a21vVmNKTVZXXzRJd01GOGxYREN6MHFtOFl2U1ZfQkdNVGNOVGZsRQ?oc=5",
+   "data": "2026-12-09T21:50:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1jrktvt",
+   "titulo": "Ibovespa enfim sai do vermelho após seis quedas, mas Fed limita reação",
+   "fonte": "Suno - Investimentos Inteligentes",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZZUlnZmliMERFeEY4eXhZX2x3YmRVMTlZWUpITTlKVkN2RzJ0X2hCbmx6eVRRNUc1cDBSdGlxcmhqWS1NZmlxQUk3NkpOcHFwdXBMNzRXdHZfVlE5YXdTQmhfOGg0Z19uSDc5NVNGbVJGU3pGcmYzZ1RWeDVpY0nSAYQBQVVfeXFMT1Q4YXpsYTdVUUFZM3pUZjFwUVlOUlZlU1Z5bHhFYW91ZHVqLWE5QUR1NWNTeTNmbnh6aUFuTFh2enZfWTRUUHZXYXVXMzNPTGduemFsUml0Z3BRRFB2VUloQmtkYVlCWXgwbzIyR09kSFZFWGxSZ2NnNy1uU2ZjSWJ6bE5W?oc=5",
+   "data": "2026-12-09T21:40:03.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "3q9po2",
+   "titulo": "Ibovespa B3 sobe 0,23%, à espera do último Copom do ano; dólar cai a R$ 5,68",
+   "fonte": "Bora Investir B3",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVjNBWE1ybk5KSmM3RlFKSmQ5a2VCc2tMc0h0T083MmJQWnJLM1VCN21QUTdwVU9jRXlLckUtdEVaUE54Tmwzb3RQLTNwMGdib1VrTEdjQmZhREdLaE56d2R5Vy1IekcxVnBIV2JjNF9iYkhTV0lmRUVVU3duOWNlQUo5UzFLcWZHTUFrRmE0MFlsc2pPdjBHUDNtMG5DS2x6SXNUZy03UktmdjlZeXEzNDVwTXVlX1owQ21F?oc=5",
+   "data": "2026-12-09T21:35:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "biq0ft",
+   "titulo": "Vale (VALE3) | Temática: Cobre Menor, Plano Mais Lento; Caixa Adiado",
+   "fonte": "Genial Analisa",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeWpnOGkxR1dLZVdSXzNDYlJHN2Y4Q1VjUUtuYVNtZ2dYaEZpUFZzd1JsYmhaYXZpNHhwVDBLU1VJTzlKbW5zOEsySzRwdGNkNGJDTGRGcTFITVJSWlBNcWRjc21KYVgwXzNQOHRNdzlkeGdLLWdWQzhkMEs2SUJ5Um0yTld1X2JGbGFuTW90WmhTM0VrWGkyb3EwVnlTTUF1UTN3em5qajZNd0RFSll1bmV4WU9WSG1R?oc=5",
+   "data": "2026-12-09T21:32:18.000Z",
+   "cat": "Lançamento",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "31eafc",
+   "titulo": "Ibovespa tem 1ª alta de dezembro com Petrobras em dia de Fed, Copom e tramitação de medidas fiscais",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VeGtKOTAyQ25jcnlSNU5mZHVmNUtkRVhKbWl0Rzhxa1gwc3JkaW43NWFyOEhmSnoycS1VbVlQLU5lcDA1aFJmUmV0VW90YU5uLVZBb2lUOU1KM21XZ2tnRDdrbmg0c1lKd0ZXel9vTUFncFJrVEQ0?oc=5",
+   "data": "2026-12-09T21:31:14.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1l34lup",
+   "titulo": "Ibovespa fecha em alta com decisão do Fed e expectativas pela Selic",
+   "fonte": "trademap.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MUWVVeUI5RGlIQV9MMUgxbVRzelVBeFA0b096QUlrR1lnOEIwaHdnQm9mQU1xZGlrQzMyeDIxbmJha1czZHJCd0o3eVdRV2NQbDZfb211UHY?oc=5",
+   "data": "2026-12-09T21:28:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "xuppfb",
+   "titulo": "De olho no Copom, Ibovespa sobe 0,23% após alta dos juros nos EUA e avanço do ajuste fiscal",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaHpjaEYzaXhMT0dnYnJKTHBrM1Q3ZVZhWFRxNlpzOU16c2lEUWFabVE4YW1yY2VlakxHNzRPQlI4LURqTUcxNEU1WVNlVWdLTkQxaVNFNFRUOWsxaWE3LTIxcVA2NUN0blU5eGwyTFhTZTJTTmZMX2Jva3pWVDVaaVlXaFEwQWlOOXotWHFiRUtjV054RDgxS01ZWFY5TF9ueTFUYkIyRFpGdThwYXFldG1say1xMVUwTTZqZ2JVUC0?oc=5",
+   "data": "2026-12-09T21:28:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1kwwmj",
    "titulo": "Ibovespa ganha fôlego com Petrobras (PETR4) e fecha em alta; dólar cai à espera de Copom",
    "fonte": "Money Times",
@@ -107,6 +191,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "9fverq",
+   "titulo": "Ibovespa fecha em alta e quebra sequência de 6 quedas após Fomc e à espera do Copom",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMHZRTDJGdmlDX2JRbWNZbnp6NGtEa0dzRFdLd1VBQnNnRFBXckQzNWVsT2c4TEZGdWF3Z2ZfMDFXUDNOcEE3QTJBSVREQXltWXQwUUI4X3ZrYnphLVBmakhQU1IzZVFzQm1iSks2c0xuRFlXVG9JdjhXd09jRUQ3em5TMzdyN3I2UkZUNzVmU0VZZDhzcTVXdkp3SEJVUnpE0gGmAUFVX3lxTFAtVGxHU3NoMl9ROGxVYWJleVoyOXF2ZVhUYldZeVRUT1dvNG1kejBRcXlNRkxON0VrX0t4eEJ5bldQOXZxaUtuQmpycUNIbmVVaDBvVTYtQWdmTzdIdGVUN05UOGdTUHYzMVJEQWxwaDNUUGQwWEVwTEJDM2hkdGt3bGNzc2hlX0JmNmhMN3F3RU9wVXNxSzJlVE9KemxRV2d2cUZpX0E?oc=5",
+   "data": "2026-12-09T21:15:58.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -336,7 +432,8 @@
    "empresa": "Meta",
    "score": 10,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796853634084
   },
   {
    "id": "1480zo7",
@@ -1640,6 +1737,18 @@
    "avisado": false
   },
   {
+   "id": "fij8m5",
+   "titulo": "Ibovespa fecha em alta apesar de projeções mais duras do Fed para 2027; dólar cai a R$ 5,68",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcms4RDBfekc2U1RTT3R6cHJuT2xUbU9hdHQ2MTliUEJZN0gxRldqMmY4eU9vY1RtVHU4TGhoUV95eWhIeW4xUXZCbWtTY0lsWENyMGdyUU9kbC0yY3YwclROVkFpRFpNY2tBdDdFMGwtbGxTLUFuQkwzS19VSlZCWUZjZWFjTG9OeFY4RnpNVG01dWc3QmpZUHhaT3M4SWdVaGlRb3JrMnBPRFRSTWNyVGw4WTE4M3BjcWtueTV2Njl6RHFTYThlcEJB0gHPAUFVX3lxTFBfODJnZ2tfeWp4SlRveFRRSl9RNzN3YllFNWIxd2E5eFZRYlkyeXZ4UUFyM045dS1fNVp0dTlwUGZNNGxmWFcyYmk3NzdWc3g5bEJZZ0JfZV9qeGdsblVGX3RKd190MTQ4b0VUb2tlOFN4Wm0zNXZ6MnVqUlNMNmNkT3ZWaUVhSzhYSl9vcmVLVDhtaVVrNndDOGFBaVY1ZWl3X3piOUtQNXdXS01vV1lRc0E1Q19ucDVmR2VwWWxNRUdZOW5KamFWSnJnT2JUaw?oc=5",
+   "data": "2026-12-09T07:34:38.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "oio1ro",
    "titulo": "Ibovespa passa a cair após Fed traçar projeções de juros mais altos para 2027",
    "fonte": "Estadão",
@@ -1768,115 +1877,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "qinn97",
-   "titulo": "O Ethereum entra em “modo de guerra” quântica com meta para o primeiro trimestre de 2027. O ETH não está se movendo",
-   "fonte": "BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zdy1XVkhWY2xPN3NMeDJwOW0yZkhFT0dyNE16eFNBdnBnRzc2bHFfZ0twSDZYcXExcWdCV3NxLVJBXzZoclZ2dDhlS1hnYkFMUWVMVUVES0tJbjBDVm81RVROc2N6SVh2TVpSemowRUZydmY1MWZkdExKcw?oc=5",
-   "data": "2026-12-09T02:15:30.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "llu31v",
-   "titulo": "Meta informa ao TSE impossibilidade de preservar parte dos dados em investigação sobre ação de Flávio Bolsonaro contra Lula",
-   "fonte": "Portal VV8",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNd0VDcHFGZTFjY1hMNVpmLTNDUy1LeTJpWnV3aGZ1UHY3WmZUaGZIV1h0c21HRmJZQzFYWktXOUVDeTMtcWgyXzBkMXpLQTVXMWJ4WXJmeThvZlhkbkpEUnZ6bHJNM3VQVHktY0J3Q2o5REE0LTRtTmo1MFZLaUFGTHdfNXNKWHN0bTE3MUFVanAxTTEwaFJCSUtQbi01OVY5V25NU3hiS0dTWVhRYlZjQVV1SE9JbjdTbERsQU8wTk5ab0ZNcXZnUlJJblp5UEJSWXVQaUZKUFQxN2J3VTNyQnY3OXQ3WW94ZVZlaXBjajY1RXRI?oc=5",
-   "data": "2026-12-09T01:40:13.000Z",
-   "cat": "Risco grave",
-   "empresa": "Meta",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796810436862
-  },
-  {
-   "id": "qmfgzk",
-   "titulo": "GTA VI: a nova atualização corrige problemas de progressão e outros bugs",
-   "fonte": "Instant Gaming News",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ09ibHNxc1MwTzdDUjlDVkp5SmxqWV9sT08zSDlTYS1XX0I4Nkw4VGpWMm1vNV9aekJ2VDNqSzJBSURMMzFLenZDd21sc3E3cF9DcGxIeDczVkxsU3hRdm16a05kbWRGT0p3RjVKWm9FWTlBWUVaa3l3Tk8zbHdsUDY2REE5TER4c3JoODU1V0x6MGxqaXhadVJDQkVKdEpBUklXMDFpZ2RUT0xOVVBmdDFWdWpzZnR6ckJqZw?oc=5",
-   "data": "2026-12-09T01:17:14.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13d55rc",
-   "titulo": "Fusão entre Tesla e SpaceX de Elon Musk não ocorrerá",
-   "fonte": "Boa Informação",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMW5SdFJyMjdDSVdCRnBuUHNPMzJQd1R1cmJBTF8xeWw4ZkxBUXhZYV9iNkF1a1RQNU9sVE9qQmFiTUhkVHV5MmdiZlVUMHF4UE9QMnBnV0JxdEtiMlZCOWxGcFlVYTdNVGZwZkl0X3BkXzFSeDQ1MkNtYU5oZ2RwLWN1SnJOYnoyczhGUFFYal9yRXM2?oc=5",
-   "data": "2026-12-09T00:55:07.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ow7do8",
-   "titulo": "Sabino bate recorde de pontos e Suzano vence Montes Claros",
-   "fonte": "Web Vôlei",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhaDMzWmQ3dXdBQjZwOXViRHFVY1dDZVN1R1UxSVh4VUNrd2tWWWRjYTd6TjRldmpZUS1mRGQwUWk3RXQwN2gwa0RrUGVudUZEem5yT2ttc3R5aVhHVWdUdmR4bkloY3ItSE5NY0M3NFVhS1k0ZGc?oc=5",
-   "data": "2026-12-09T00:46:42.000Z",
-   "cat": "Movimento",
-   "empresa": "Suzano",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "icxyl2",
-   "titulo": "Sabino estabelece recorde da temporada e lidera vitória do Suzano",
-   "fonte": "Web Vôlei",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhaDMzWmQ3dXdBQjZwOXViRHFVY1dDZVN1R1UxSVh4VUNrd2tWWWRjYTd6TjRldmpZUS1mRGQwUWk3RXQwN2gwa0RrUGVudUZEem5yT2ttc3R5aVhHVWdUdmR4bkloY3ItSE5NY0M3NFVhS1k0ZGfSAXtBVV95cUxQY0NQampmOGhNTElmUnNtbXBGeU15QW1RU3N1TVl5RDJ3TVA4SnRLelR5a3ZxZ3hSRkMyRDk0b0d5N0loekxFZmFodVg0enVzelVkdExTUEc4OVhNSm9Oc1liM0JBNU03RlFWUm4tTkVtR0d6Zk9JbTVEZ2c?oc=5",
-   "data": "2026-12-09T00:45:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Suzano",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "vgmh08",
-   "titulo": "Futuros dos EUA recuam com alta do Fed e Nvidia em foco",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOWxNNW9JaXhabkl5Z0xiYlVUUE9nV2ZtVG5wTFAtbjNGUzVVWGhDaHIzX0JVMHJLZHdjRWctdWdLNl9fXzdCbW9vMFZnUE1HdEl0SFBTUmlZb05MOHN1Q1VJRXQyaHhPRDBnUC1NTjRLREhJX2R4WGt3ajA4YUpYNTd6T2NrSmZBak0zend5YXlVd0JMN28yTDdMSzhQVC1BeHVkLWY2eWVSWUFoS2hoeQ?oc=5",
-   "data": "2026-12-09T00:38:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1kpcjx8",
-   "titulo": "Tesla e SpaceX: impasse sobre preço e controle aborta fusão",
-   "fonte": "diariodamidia.com.br",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS0dmM1BYYWJKbFk4ekRMcU1yMjMxQWNPU3FOdkI0QUdEcm1rVU1KWTlGTG1tdW9QeldtZHY0bkh2eUlNa3F6T0RzX0RndjR3SDQxM2NjT09PMjJfMWRhVlFCRFNreGMyNDZvdUQ2c3lIaDg1TU5tblhMb1dEM24zbERoZFpjbVBYU2p2dDJpVUQ?oc=5",
-   "data": "2026-12-09T00:19:21.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "eyhbc0",
-   "titulo": "GTA 6 corrige bugs em atualização e pode acabar com glitch de dinheiro infinito",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeEk2ZnJOV3hYcU8ydmd5akpNS2wwUGdCeHFneGdPX21aeWdTZFdFYmYzYlM0emVoeFRwR29CNmxidEttWkJYUnl5XzVweDZzdl84Q0tJWDBxTVd0enA2MUtOVm1kZERnQU1OM25LaUMyY01OaHJJbFFPUXJzZjdjYTZtM09zU1g1QUVlWjRPNFh1YkhlaExZRHB0amFiRVVJdllzTA?oc=5",
-   "data": "2026-12-09T00:07:42.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
