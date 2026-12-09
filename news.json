@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-09T09:30:30.820Z",
- "agendaCal": "2026-12-09T04:00:31.982Z",
+ "atualizado": "2026-12-09T10:00:36.862Z",
+ "agendaCal": "2026-12-09T10:00:36.862Z",
  "eventosAvisados": {
-  "dig|2026-11-19": 1795082434933,
   "dig|2026-11-20": 1795168829696,
   "dig|2026-11-21": 1795255227115,
   "dig|2026-11-22": 1795341630768,
@@ -21,7 +20,8 @@
   "dig|2026-12-05": 1796464828374,
   "dig|2026-12-06": 1796551227739,
   "dig|2026-12-07": 1796637635501,
-  "dig|2026-12-08": 1796724037572
+  "dig|2026-12-08": 1796724037572,
+  "dig|2026-12-09": 1796810436862
  },
  "agenda": [
   {
@@ -50,6 +50,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "w26tp2",
+   "titulo": "Super Quarta: Copom deve manter a Selic em 13,75% e Fed deve elevar os juros",
+   "fonte": "tmc.com.br",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zNXM1aF9SZGFQeWFMN25YQU9IT3M0eC1wZF94MFFlaVIydVVjX1E5dEw5YWgtS3dYMUQ5c3U2Zk14bFVPRDk4ZkFZUW4ta1dvN0ZLR1l1UlpSZ21YakwyOS02Zmd0ZTU4RW9KMWdKd0otUQ?oc=5",
+   "data": "2026-12-09T09:28:32.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "xpd1hj",
    "titulo": "Com compra de revendedora no Canadá por R$ 481 milhões, WEG mira mineração e petróleo",
@@ -143,6 +155,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "gnxa64",
+   "titulo": "Superquarta com Fed em alta e Selic parada pode levar o dólar a R$ 5,80",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMzBIREsyUHdqbERKTjlqNEppOUhzQzlzUmtNZlVsUTZwbHRQbXA2WnlvalFpRmYyMDBNMDExdzlwRXAtMlF5Y3p5dkdlOTU0anZ4N3g2cmIzdndmZWhjdG9UR2pFWmFsTXVZU2JYdTVlcjFjMEpvakljU1g3dnN3ODNEa2cwakR4LUFtZFVmaWpvYVl0THQyNVVQQXdkcjlRSnhDODRtYw?oc=5",
+   "data": "2026-12-09T08:02:44.000Z",
+   "cat": "Mercado",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -324,7 +348,8 @@
    "empresa": "Meta",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796810436862
   },
   {
    "id": "qmfgzk",
@@ -1828,30 +1853,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3cnu92",
-   "titulo": "O novo presidente do Banco do Brasil",
-   "fonte": "O GLOBO",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM1ZndFlUODdCd2VfVG1rdTJwTHNZcGJsMTI0amlCZzZ2d2t2ZDVXaElZcVkzcU8tWXVjRlE4YnNtSmw1ZmlGZFpEWGdLTy1fN3FHTkh3NjB6bnJoRmlfd2xydkhGaUh3d3R5NEt1R0xidWY2dExUZFRIa21vTGxCMnhGVVgzbWJrOGFnVzlmOGM4MDhob0JGb1RfTXphelZX0gGvAUFVX3lxTFB4Q0dmUWpHbzQ2ME44R3prOHo5UTRFZWVMeXNlMjBBNC1iTlc4ZUVtaDZ5ZjY2ams4eXY5NGxQbVZiTERaelJJXzVxNFBFN3BWOWN2UlpDX1ZmNVJGR01KSnpHQ0FxUGtpLU5PenpaOHhpYnRPekc0cEJkM2dycm9KZm12UXZGcE54N0txaGJIRlNhd0lUU21VMjlZVzcyRDh2aWhVLXF2SmItRzRRTWM?oc=5",
-   "data": "2026-12-08T08:28:29.000Z",
-   "cat": "Liderança",
-   "empresa": "Banco do Brasil",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ppiqu8",
-   "titulo": "Ibovespa hoje acompanha repercussão do pacote fiscal, varejo e início do Copom nesta terça, 8",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yeWhxQnZTR2RiSlBPSU8ybDROS00wUVd4TWRFU2J0V3RCOEpBNlFfZFVFQUp3b0tLSzZkcGhUZzRFd2otMVdSV0dwU3hfUmF5cU5rUzRVSHBuYzV3dVJzSVB1UU5nNlM4T1Vv?oc=5",
-   "data": "2026-12-08T08:07:04.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
