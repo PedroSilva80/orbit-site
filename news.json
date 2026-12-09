@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T16:30:37.860Z",
+ "atualizado": "2026-12-09T17:00:33.023Z",
  "agendaCal": "2026-12-09T16:00:41.623Z",
  "eventosAvisados": {
   "dig|2026-11-20": 1795168829696,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "11q0xu",
+   "titulo": "Gemini agent: Google lança IA para Workspace e Slack",
+   "fonte": "iMasters",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcmdoWDNkSGtBdGdfdzNqdHlFOFB1TjdBUnYzM21BMTJSZzVkanhoYUlMRkVBYm5OUUdBak1Ib2RNRU02allBLUpMbk9WXzN3cDlCejgtRVBKWGdYYkV6M1NNcnhKbmUwcXFGQ0J2Tl9hSW9Ya2lBZzVNc3BUVnBjUFN4WS1kTkhLWXB2TWowbGJVcmpJQzloT05lSXA?oc=5",
+   "data": "2026-12-09T16:25:56.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1alpl4y",
    "titulo": "Meta Platforms enfrenta investigação antitruste no Reino Unido por restrições no WhatsApp",
@@ -412,6 +424,18 @@
    "fonte": "trademap.com.br",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrWGRYYlEycHNLeGJmVGpJS0NNdnh5NXVSQlFaX29VT2dhTHBOekl6aTlKdTBGZ0lEUHFmdjRFQXJaZ0lGdWl6SHE3T1AxclpvU2VLYjUzdDA?oc=5",
    "data": "2026-12-09T13:24:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1y7dotg",
+   "titulo": "Ibovespa sobe com expectativa pelo Copom e ajuste fiscal; dólar cai a R$ 5,68",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdk83TEtZY0xQRDhnY2VpR3J1T2NIN2hzSF9FQ2EzdWV5ZF9ET21SSGNjNDFaYTlTSWhFS2wwLXpmRjJCa2I1SjdKVlhEeUdqVTJST01ueFN5VDFGSEZTZjQydGMzWEVOd0RhQnl1amhPOWxFSkdJVnNJd0w1LTA2d0dRU3dXUjJpaFBKZkloaVItRVNjWllmUzFtWTJvY012UllHZU5pTlFvakk?oc=5",
+   "data": "2026-12-09T13:20:17.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 6,
@@ -1834,30 +1858,6 @@
    "fonte": "Pizza Fria",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa00tOEMzanpPd0hXbG1BUkNMZkllS2gxUk93UEJlN01nMUgzOTQzSDNXZEFEX2lkNDJSRmt5RERMOV9XaWgtRjBMWUpYY3ZxX3V6VjJNa09KelRkVTI0RUhuM214YUNRdmxkamFTdFFYRlNhTU5WTUlYVDlaTTZRS2tyNA?oc=5",
    "data": "2026-12-08T17:58:42.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1iw7dee",
-   "titulo": "GTA VI: o serial killer de Port Gellhorn e o mistério dos turistas desaparecidos",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5reFNoX2xNNjJfOEk5dGxpa2sweGw5b29fR3ZYQkdaZHlLVFpvTFFaQVVDZFVaenNtcUN5N2oxVUNzajJaeFYtcFBGZGJsaVpiRGpjTFUyZzhsbDlXalRTamo0SFRJWkZYUWJhOGk2dU85SDk1WjNzN3dIOA?oc=5",
-   "data": "2026-12-08T17:56:53.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1fz4exl",
-   "titulo": "GTA VI: 3 locais secretos com armas lendárias, relógios, meteoritos e mais",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwZkpyUVlzSHdsZ3RHOExkbWpBMG83UDAyMllLbEd4anFxcFRGRk1KLXNPQnRUNWItVEdxdXB1Nm9aTEhESkRnT3EwWk1CR3pfZlBjN0ZOZDluTVE2YWhlN3B0N1pvdkdHdHNmOUtEcW5iOTZNRGR1eTBFTDlOZw?oc=5",
-   "data": "2026-12-08T17:55:22.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
