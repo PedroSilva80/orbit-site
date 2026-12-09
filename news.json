@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T01:00:31.162Z",
+ "atualizado": "2026-12-09T01:26:38.066Z",
  "agendaCal": "2026-12-08T21:30:30.915Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -90,6 +90,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "qmfgzk",
+   "titulo": "GTA VI: a nova atualização corrige problemas de progressão e outros bugs",
+   "fonte": "Instant Gaming News",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ09ibHNxc1MwTzdDUjlDVkp5SmxqWV9sT08zSDlTYS1XX0I4Nkw4VGpWMm1vNV9aekJ2VDNqSzJBSURMMzFLenZDd21sc3E3cF9DcGxIeDczVkxsU3hRdm16a05kbWRGT0p3RjVKWm9FWTlBWUVaa3l3Tk8zbHdsUDY2REE5TER4c3JoODU1V0x6MGxqaXhadVJDQkVKdEpBUklXMDFpZ2RUT0xOVVBmdDFWdWpzZnR6ckJqZw?oc=5",
+   "data": "2026-12-09T01:17:14.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "icxyl2",
    "titulo": "Sabino estabelece recorde da temporada e lidera vitória do Suzano",
@@ -1881,18 +1893,6 @@
    "cat": "Liderança",
    "empresa": "",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3we8re",
-   "titulo": "Missões silenciosas de GTA 6 foram as mais difíceis de criar, segundo Rockstar",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYk5ZaUNJOTBhcU1KR1ctSzlUOGxFd0pkOFQtZlZqTmY0TGRFTzhlNjYzRGlOQTNvUVRJaUI3R2kya2JxVmQ4Z0ppeHVwQmV6MjczYTlXRFlta0UwRjdXbzJoUDJnMDh6WHJkNDN6MXNnYzc4Q1lqaTVIcG9TM25xWER5V2dHdUxOQ1hremF3dE50ZzRsTWt1VWg2Uzc4Ty1qMHp5VXRkclRfMHhLWXlmZ3B5SVR4dnAxTVcxcHpkZkFVSWhldTBz?oc=5",
-   "data": "2026-12-07T21:23:21.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
