@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T02:30:29.551Z",
+ "atualizado": "2026-12-09T03:00:36.240Z",
  "agendaCal": "2026-12-08T21:30:30.915Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -24,46 +24,6 @@
   "dig|2026-12-08": 1796724037572
  },
  "agenda": [
-  {
-   "data": "2026-12-08",
-   "tipo": "Decisão de juros",
-   "empresa": "Tesla",
-   "origem": "FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ONWZVVlZILXZOMWNSUVNXMWtJaHg2dTNDNTdlNUx6b2J4bUFkMUg4dEZxN21lT053NjVyVDl3YzhxalNzV2VxeVNMVUJLWTNVdTFQYnk5WW5KZGoxSFVHUHNOWTd5WHYxWjI2UHIyNTREdDZC?oc=5",
-   "manchete": "Ações da Tesla a $410.65: Fim do Lock-Up da SpaceX na Terça, Fed Decide na Quarta"
-  },
-  {
-   "data": "2026-12-08",
-   "tipo": "Decisão de juros",
-   "empresa": "Copom",
-   "origem": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTjhWX0pBRDM1WWN1SFBpMGRWTW1Bdy1IZXRjMGNpSnBZRzhOQllFQ3Y4c0ZJakZHV1FZTmpQRjdWVmVrNW1kUTZLQzZCMlFfRElldVlISHBHaVdnSkd3bzVIVVJta1NnbHBSU1d4Ulpwbno2TkJtak81dC1xemNGS3ZMZGRhdHN0bnd0X2ZfbTR2UQ?oc=5",
-   "manchete": "Copom abre reunião nesta terça sob expectativa de manter Selic em 13,75%"
-  },
-  {
-   "data": "2026-12-08",
-   "tipo": "Decisão de juros",
-   "empresa": "Fed",
-   "origem": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQek9FQ2E4cW8wTVgwTkJrTHF3M1VjcVNmNkFfTUN5VXJrRnpXVVJKLVhxWjdQVVowbGx0OEZrR1Z4YkdUcm5BVzk0eVYybjF2VVRNcTRpSUpzNXRKZHYwVFRXSU9wNTJadFJjUDR5aG13RExBYXdPeWpIcEgyQUlGdmNMTWRBQU15X3QtcGpJOXI2a0dXNlBScUVMcVBZbFR0U1RCc2ktTGtJWEFYR1NMMTZzaXVzQdIBuwFBVV95cUxQdE9tMC1jTmNWRjRHQWU4QjRHZTV6SjBTTDlLaGZXYWRHNXVyYXhqNUR4Y1h6XzJ6c0hpV2E4QmR2T1ZxMWFQYkxjbWhaSVh2SDhnSzJVY3lrNXp2TDI4RHNzaEFlWm81bXloWExxeEpDU0duS21Uc1NuOU13RUIySHduYVNiSERWcHZoTG55UEZlTEVDeHZkSkFHMW43WnJ2SUp3OGk5aU5HYllZcUNDdDNURUFDc1ZWQ0Rj?oc=5",
-   "manchete": "Dow Jones hoje: ações de tecnologia lideram recuperação das bolsas antes da decisão do Fed"
-  },
-  {
-   "data": "2026-12-08",
-   "tipo": "Lançamento",
-   "empresa": "Disney",
-   "origem": "Prefeitura de Curitiba",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObVBaM3dXUGNyR1BOakRleTc4dnh2UEFfNEpTWjc1dUlZdVZfZG80cFZ5RjZXUDEwYW1hSTlCRjVpMDhxWndRajBhOFBqM0Znc0hmS0ZEYkZ0bWxoOG9TcUUwZ25jUzR4a2VlVV9kRGVDNHJxNVplYzRrTmtCUkxhRVYxTjd2OGkzRlBUMUhvOVE1M3dyTHBjckRndDF2VGJwWU9abkdqV3ROUDVhbTlzQzVxVExoMS1qRGxyLXBNS1A0T2FqTkR6N0R3TU5LWDhnRDlsbF93SEV1MDRnMElqcGxPcFRlT2xuTWNMUG8xMGo?oc=5",
-   "manchete": "Prefeito acompanha ensaio geral do espetáculo musical Disney Celebra; estreia é nesta terça-feira"
-  },
-  {
-   "data": "2026-12-08",
-   "tipo": "Lançamento",
-   "empresa": "Petrobras",
-   "origem": "Instagram",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JeTVMQUxGU01yYW5mc0ZoSm1UeDhZYUJ5bDZ1dHJOQWtIUGhPNGZHYkVxMjZUZG5ndnlRWktyM19oazRxVnMwYm5vblJVdFpZaGc?oc=5",
-   "manchete": "Nesta terça (8), às 19h30, a Folha promove no Espaço Petrobras de Cinema (r. Augusta, 1475 - Consolação) a pré-estreia do documentário \"Sobre Memória e Esquecimento\", dirigido por Ricardo Martensen. O filme reúne histórias de pessoas que lutam para"
-  },
   {
    "data": "2026-12-09",
    "tipo": "Lançamento",
@@ -90,6 +50,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1qyj1c7",
+   "titulo": "GTA VI impactou audiência da NFL no Dia de Ação de Graças, aponta pesquisa",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWXpVM1pMMERVNHUxUGpNenhMUmVoWGdlbldHT0JvcU52QWNYSXFVclBjX0NsaWVVdHVCNzFWbXUyRVYyZUxTMmRGS2R3eHRsRWJ5RFEwRjJFTWJ1bW1fX192bUFfV25PQnFrZkJCWEFGYjZyNk5BdExUSmpaZVZTcmRJUV84WWsyTWZ3eUpaNFNpeHgyM29CcUdWanZNZ3VxRk1PYjlhXzZMME96eDN6YlZjZm1DZFpfNWhJRHlxdFZCMEZLOG9SMnFn?oc=5",
+   "data": "2026-12-09T02:43:46.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "qinn97",
    "titulo": "O Ethereum entra em “modo de guerra” quântica com meta para o primeiro trimestre de 2027. O ETH não está se movendo",
@@ -1881,18 +1853,6 @@
    "cat": "Movimento",
    "empresa": "Tesla",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1rd6wr5",
-   "titulo": "JD Vance, vice-presidente dos EUA: CEO da Nvidia nunca esteve sob investigação do governo",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUnhYNWlCZUVHR3FRWUxMaWY2SFAxc2U5NVlFQVpaYTNIa1U4R1NRQktJeldYc3BsdmtJalVnWUcxWERMUDdyV3lkZ0tYTVRvR05YdWVlbGFrQ3pVSGV4Nmc1T0h4UGN1RE5TZ3dvOGFxTnA5Y294OFhZTXFUdWZaa1o4N3JZM2M1OWg0U0hLS25VX0trcW1WUnJOQWJSb0lJR0J4M3dCRlI2Tkc0eVpKd1lwaGYtQTFFOUJMa3JEdTBfSlRsQUYzX0lUUWRobjBlTTZENnVXaVhtekRjVGfSAewBQVVfeXFMTkJYTmdna3V1V1FkRTlOc1RlR3lSLVdRSGRyQ0NaeHl0cFVjX3diaVltT21oRldQWkhLbHpfbUNvaVdoaVQ1M0hkcTlrenduOVN0Z2l0NEgzVlZsRFo4Z2djUk9SV3hUZnlyVGVzTlFodm9xaVI1Sm9GNDFLSzVVSDhReWktX2tFbmp3NU9tdjVzTjN6U1RqeDNfWmdKUTE5VmNuaENURWtCR25hOVRyYnRLZUZWOWFzSnVLZGlYQjg2c1IwMG5TbjBSM3VDR1JzQWsxSGF5cTZxQU5PZ0VvNHAybXF2NXhrYXpQSUw?oc=5",
-   "data": "2026-12-07T21:38:53.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 9,
    "marco": false,
    "avisado": false
   }
