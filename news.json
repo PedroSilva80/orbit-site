@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T23:30:30.630Z",
+ "atualizado": "2026-12-09T00:00:33.754Z",
  "agendaCal": "2026-12-08T21:30:30.915Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -90,6 +90,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "l4dzj1",
+   "titulo": "Tribunal de Contas do Paraná investiga parceria entre Celepar e Google",
+   "fonte": "Portal VV8",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdjNDR21rM2FTVjF5Y2ZOSUEtT04tWXV5RlZlUFA0Y2NfM3plS09nQU5SaTVVZU96c0g4NlRKMVBmZ0NtcHZTVnhqeWtrTXMwcTFQNzBPY1RjY2ExOEhjX3JFaWw2eHBxQWh3UGc3TVhNWWZOd0xHNHl1WHRlRVVYdDVEQWx1OXp0SlFtdnlEUHc2UWdUZW9qV3dOY0xxc3dveGFxbzg5SjJPMU9Hc2c?oc=5",
+   "data": "2026-12-08T23:39:25.000Z",
+   "cat": "Risco grave",
+   "empresa": "Google",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "15c7yoa",
    "titulo": "Google lança Nano Banana 3, IA que edita partes da imagem; veja como usar",
@@ -304,6 +316,18 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1u7g30v",
+   "titulo": "Resumo da noite: CEO de tecnologia chinês indiciado na investigação da Nvidia, Bitcoin se recupera",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtbFkxUEpnN0hTUlhXeUJYVTJvanNqNUlHN3ZFZ3N6d2wwSUdjLWs5U3oxY181djI1U2hQT3FQY0JlOTYyaUliU0FNYjlUamNJQ25rX3IyeVphOGo5Q0JXZmJlU0VFQQ?oc=5",
+   "data": "2026-12-08T20:09:57.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -1452,6 +1476,18 @@
    "avisado": false
   },
   {
+   "id": "1y7oupn",
+   "titulo": "Super Quarta: com Fed subindo juros e PIB em queda, o que esperar do recado do Copom?",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcW5SOHZnYWJrMFpfZHpCMWdxQk1zdGZyb0tDYjMzZ09yYl9panZZcE9BQkcxN3QtYTh0a0NrVG0yNUJiQlFCakZmemFGLTJJNnJtdmk2a2JBSDk1YzZkMkkzdEdoQTZETGNjeHVSX04xMGlOdGNqMFZIcUppSkZTcUdnNHAtRDJIanNkQm4yM25oeFpqam4yTEJOWVVaWVVRaTgtOUl5WHhrZk5fb3E5eU9HdU9IZlNjNVVQNGZB0gHDAUFVX3lxTE4wWGZldkUwTGpBRHIwLVdOYm5TbDgtcTZ2VW0wZEtwYUI5Z1dZZ3NDY2IzSTNRcHNKeWc4b2RMUkFkQm00UEJIVXp4OHo0RURYMkF0ZEgwX1E5Y3pPTnZ5NGdnTjc4Z2NLUjMwSDBHVmNjbnQwQnR4eUFzd1pwSlhfbk8xbnNra3JVZ0wtbmo3ZnpnTjlyVFZNTGdkRFFQSUJzbk9zSlJxRjBsT3huVHczM2QxaWdmQzdfeFJubmktWllTTQ?oc=5",
+   "data": "2026-12-08T08:00:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "119l7s",
    "titulo": "Falha em acordar condições da transação, Tesla e SpaceX cancelam fusão",
    "fonte": "IDNFinancials",
@@ -1857,42 +1893,6 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "cvb0jd",
-   "titulo": "Google Fotos lança retrospectiva com as imagens mais marcantes de 2026; confira",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWl8zZ3hLTDk5YkQxbmU5YmpoUm1OcXo1ZC1KSU5ZaU5fenVxZF9nN2tpZmZjRTZDVjlUdGEta1d0Z2d4cWgydVAxSTNZbjA5Nl9Ldi02NllDYkJ6MUtINnc4Yzk0QXBzS2pCSkNRQ1Q2RUR1SkhWdEVOTHlYVVZzWlZxaExCTkdBZjBiMWpFV3VpLXdPQ211NnlnX0VVaGZ3WjBseTcxTExpZHlmSzRqVmE1M3JrNXloWGdxanlMS2hqV25SUUdISElGYk_SAdIBQVVfeXFMT2JhN0h2WkxTZ2xObUJmcWNIZzdZQnVJU0FJa2JzZU8ydFd3YjhUaHJfUTRWRDRpVUNIV1lCQTVmeWN3UnBfZ1BObzJlcF9nVXpYZnlncDJHbXc0ZGVrUUxmTjJpbk1VRVFKalJ2NFJURk1XNVJEWFVyS2ZBMjI3Ni1aRzR4NXQ4c3FYUDRpa2pybFhoV3lFaDZ0SnEtelBuU1BIQmVVWU5yV1otMl9PZmJQZkQzbGdJc0VqVHBOaThwQmtDaXBBSUNkRUtUM09LYWNB?oc=5",
-   "data": "2026-12-07T21:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1h7skyj",
-   "titulo": "GTA VI lidera downloads da PS Store em novembro de 2026",
-   "fonte": "Última Ficha",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRl9CaXRvNWdvZmtvVldUbHpGRXpVc0t5S0JYbVllcWFPS2RUeXRqY2NlLW9jOTRkUDVud09LQlJfVWpyYy0xdU95bG9OYXE2S2FSVm0wRjFNQ0NwekhKc251U0RNRUQtaEZjaXZrLU5qWDlKOGRTZHZDLU1TMzVlZVA4Q3JCZGRkeVE?oc=5",
-   "data": "2026-12-07T20:54:55.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1d8u2ja",
-   "titulo": "Opções de Copom da B3 indicam 97% de chance de manutenção da Selic nesta Super Quarta",
-   "fonte": "Bora Investir B3",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdV95dDBqckcxQ3FtcXQ5bHpwX2FkcTMwWnFDM2ZKNWpPMGQ0LVJCQ1ZaRUF2RGpUNjBxUk5YN1ZRQTJaUUxRUWNvcW42empiLXRSN2JfeWd4emJqcFRmQnVYUUtMWjZ1VkViaFRmWHVhNWR2eWdkci1STTBqa0NsWHhGVHVjUl9SZE9JbGpsZEE3ZGp2QzZ5Tzc5Z1ljR1ZJeE5MVE1kMzNFZlZkY0F1dWZBcFJzY09JTk9xTmsxenVMc1ZJOTM3NUNNTWJoRHFvbGt3UWN3aHFDV1MxbVVsRHhrcGFWXzlwZERKeGh2c2pNamRQQjkzVUp3?oc=5",
-   "data": "2026-12-07T20:43:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
