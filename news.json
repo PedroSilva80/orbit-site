@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T13:30:31.715Z",
+ "atualizado": "2026-12-09T13:34:54.810Z",
  "agendaCal": "2026-12-09T10:00:36.862Z",
  "eventosAvisados": {
   "dig|2026-11-20": 1795168829696,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1l4d8bw",
+   "titulo": "Ibovespa abre em alta em meio à votação do pacote fiscal e às decisões de juros do Fed e do Copom",
+   "fonte": "trademap.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrWGRYYlEycHNLeGJmVGpJS0NNdnh5NXVSQlFaX29VT2dhTHBOekl6aTlKdTBGZ0lEUHFmdjRFQXJaZ0lGdWl6SHE3T1AxclpvU2VLYjUzdDA?oc=5",
+   "data": "2026-12-09T13:24:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1ciwt2f",
    "titulo": "Tempo real: Ibovespa sobe com Petrobras (PETR4) e à espera do Fed e Copom; dólar cai",
@@ -1849,18 +1861,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "raiz1r",
-   "titulo": "Quem é o novo presidente do Banco do Brasil? Conheça trajetória de Rossano Maranhão",
-   "fonte": "tmc.com.br",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc3VkRWh2eHhyS3ZOaU5jU1R5c1dkNnFjZlRDa3lPMlhYY093bmZfTjNMcGY4YVBEbmtzaGd2MGR0azJjR3Bhbm9ZbVZHWWVsX1Nlam5fTjd5LWdrbkotWE83enJ4bUY2bG45dVNfakxrc1ZUVzBtanpINWRkajJmcVIzLTU?oc=5",
-   "data": "2026-12-08T14:14:18.000Z",
-   "cat": "Liderança",
-   "empresa": "Banco do Brasil",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
