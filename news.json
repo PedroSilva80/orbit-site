@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T19:00:32.509Z",
+ "atualizado": "2026-12-09T19:30:28.557Z",
  "agendaCal": "2026-12-09T16:00:41.623Z",
  "eventosAvisados": {
   "dig|2026-11-20": 1795168829696,
@@ -74,6 +74,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "gq783k",
+   "titulo": "Ministro da Secretaria-Geral, Boulos defende mudar meta de inflação e mandato múltiplo para o Banco Central",
+   "fonte": "O GLOBO",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRUtMTFk0NGlLQTBpU2FOWEJpNnNzMlpHMGpOMEJHckpvOVR0YjU3UEVueEdCTWN3eXBSbHJSb1VlcmdZRmhqaHJxVmV4QlRmWDlBdzMyZ3RCUWJlMi1nbllqRGtTRGR6VGV1ZjhMWGhWM0o4NmN6a25fNWxEY2FfSTVMZkpoVFZ0MEJiM0taaWxzOThnRDNCYU1QbTdSQ2I3Sm5JMkF1QU8yMTVNbmEwRU11RFAtaUJlMk5NU0hBbkVraHdHYkl1bFcydkp1XzhWNmdHQXQzV1Z2bk9WU1BVRWZxbU11NkNMWm9WbU04X2lxSFJDUk91StIBhwJBVV95cUxQTzhGbGl5Mk0yVTJCa0JwRkhWN0NFYWJaVGVIcXY1VnNvMWVGbl9FZUZGby1sUkhKcUxuTlVma0MyUWNMV1FIcHdJN0FDUWNBMERLSC1DX0dPZTgyX2VNQ0wyQjZaZ1Z6aXpDaE82RmlzU2VzaGxYUENVaVJOdzVpWUhIWGJsRkd1aFRITDhGSHNnUktnX1JVQ1FndVNHZnNwSUZQOXY3eVFOOVJuVnVTUlVSRUlxUjM5RnFLRURpbTRVYTYyZU13djVPZDJnUmRybWNsVWpacmVOOG44aW9BMFN3WFAtcTdsdlVKWUNWU1pLVnNrQXB4ZG8xTHdDMUx0VTBULURZbw?oc=5",
+   "data": "2026-12-09T19:18:10.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "d4rfk3",
+   "titulo": "Google entra na onda de agentes fofinhos e lança Gemini Minis",
+   "fonte": "Tecnoblog",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZU5FVWNReVNfWThUQjRnMEZ6UE5LQ251aDM0V3FNZ0owaE9fN2dEazRCaktsY0FDdTVESGwxVDNvZHI3Qkl1MEFCVnd0YktIdjZUOE1yaDVWejJPQmFDNkhBM0ZJRnlnWjI4bDh0bk41WEtYY3RVVG5RcUxva2lfTnBReVpOM21ueDhVOEl2cmNTeVdYS19FOA?oc=5",
+   "data": "2026-12-09T19:14:05.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "8h9baj",
    "titulo": "Empresa na B3 aprova grupamento de ações na proporção de 10 para 1",
@@ -204,6 +228,18 @@
    "cat": "Lançamento",
    "empresa": "Apple",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "36unbr",
+   "titulo": "Tempo real: Fed eleva juros e prevê duas novas altas em 2027; Ibovespa inverte sinal e cai na esteira de NY",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwcDFlTDRWMUowbkFEUHlSdUo4UWtydGo3TWJGNl9ENFhRT0hYYlpSZnNkZlVGbzM2dTFMcHpXc0xQa3hIcjZjenl0Wm5PeGU5dWRESjMzaTl5ME5IVU1KSXpXY3B6aWlYbS1kY21pRXZfVFNOZGVscw?oc=5",
+   "data": "2026-12-09T16:45:49.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -385,7 +421,8 @@
    "empresa": "Petrobras",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796844628557
   },
   {
    "id": "1qvpoub",
@@ -1840,43 +1877,6 @@
    "cat": "Lançamento",
    "empresa": "Apple",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1jun2e3",
-   "titulo": "Presidente da Microsoft diz que IA está ‘saindo dos trilhos’ e pede regulação",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRGJtMkd6Q2RVRXNMVHNEZjBydDBNLUFVRjdmN3V1Z0NQT3N0cnkxZE9wU21PX0RiQlM3MmVPOUtNWER1T041bTFxMU9mZFVCV2ZuLWhZa3lqV3VQYVdMRGJSeC05OWV2QXZNdnJPZ2NGZnpnMW90VndFZnZqZjJXRkFqMnJlVlRkaFdLZERSbHA4Q2lkNnN4a3RQY25ITjZVT2s4MUpHRU1idFNVTHRPWGxhaEYtNHlzTzFNVkdDVkpEQ2J1bE9Ld1Rn?oc=5",
-   "data": "2026-12-08T20:35:35.000Z",
-   "cat": "Regulação",
-   "empresa": "Microsoft",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796763634400
-  },
-  {
-   "id": "1nat0p0",
-   "titulo": "GTA 6: Rockstar pode ter corrigido popular glitch de dinheiro –...",
-   "fonte": "Combo Infinito",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWHFVY0xaMHotUDh3YWYzekp6ZHR3d0Z1cVRPMWpjNTJSd2Zwd0ZIU0Z6cUhVaEQzbGZjYmRhQVFoQ1hxWklRT1U4STFvQ3RadnZNdC1Cb1JSRWotOGZoN1dCeUdrWjlzOGozS1dDa2cwbTNUNFllYXk2dWdobDExZ1p5XzRzYXNNMmlYeElwUUxEbUtEXzI4WmJ3?oc=5",
-   "data": "2026-12-08T20:12:33.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1u7g30v",
-   "titulo": "Resumo da noite: CEO de tecnologia chinês indiciado na investigação da Nvidia, Bitcoin se recupera",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtbFkxUEpnN0hTUlhXeUJYVTJvanNqNUlHN3ZFZ3N6d2wwSUdjLWs5U3oxY181djI1U2hQT3FQY0JlOTYyaUliU0FNYjlUamNJQ25rX3IyeVphOGo5Q0JXZmJlU0VFQQ?oc=5",
-   "data": "2026-12-08T20:09:57.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
