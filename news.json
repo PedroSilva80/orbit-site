@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T09:00:33.249Z",
+ "atualizado": "2026-12-09T09:30:30.820Z",
  "agendaCal": "2026-12-09T04:00:31.982Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -50,6 +50,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "xpd1hj",
+   "titulo": "Com compra de revendedora no Canadá por R$ 481 milhões, WEG mira mineração e petróleo",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX2NOR2dFdkFfeTczVW1fUDNwREN5WjFrdHBjYkI3OWdoai1sWjRMSDItaEZ1ektkcHNCSEM5WWxVUllKV3RtaGFReVpYTWJ1c0pfcG1aUnlRUWtDMmdWYmxTR1NkMkNrTFA2QVNjSHhobXQxOHQwSEhEdFdlWVhKZllSRmRhc1VaeUpldTdXOERDYVZmR2V6Y0xsRlVjV1pCTDk5MURWM0ttS2hPbExrRG1md0stcXpYdGc?oc=5",
+   "data": "2026-12-09T09:21:30.000Z",
+   "cat": "Mercado",
+   "empresa": "WEG",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "6yeke6",
+   "titulo": "Veterano da Rockstar terminou GTA 6 e ficou encantado com o mundo aberto dinâmico, mas também citou dois problemas significativos",
+   "fonte": "IGN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLWxHVUlSNDllcmROU0lEVlRTa19CemxLWW5UM1RrQTRvVDRLMnFOWnFtck9hWTNoV09BcWFNVnJoNUF3aDYtRVQ4dmNBSFhRdERfdlVWX19Kc1RSaGx5VTJGUFhjQ0NOYUdsZVZFZlkxVDlQckNPLTA5OEQzMGlXZzNaanJnUGV0LTdkWG0xcTgwamF5YUV4N2w0Z2R6UDJhUm51d3QxY1V6M1NLcUV6cVh6YUl5Q2FCRmxfMW94VnhmT1BsVF9kMWItVVlNX2NJOHYxMGtXVHdsdTlnMFlV?oc=5",
+   "data": "2026-12-09T09:03:35.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1q9qztb",
+   "titulo": "Prazo do relatório da Nvidia e decisão do Fed movem os mercados",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdUNxRWF0bUVzbFVsNVRsZVhOWWVGN1Q1OUlVbC1qWW01UUFvVzl4NXg3MndHcFM4YVhsQXF1cHlRdDVTQmxOS0RIMWRrQzZwcmdIRks4THFlb2Z3NkFLcWJWQnR2U05rY19ZSUhfeDNYOXUyc2FfNUFjRU1fMTJKeHFoUHdpWmJHVUcxNndzbmc2WGcwdm44ZExyVlg5U0o4bzRaUno2cnNuYkRqRGVsbVp4a3o?oc=5",
+   "data": "2026-12-09T09:01:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "h94ohq",
+   "titulo": "Tempo real: Ibovespa acompanha decisões de juros do Fed e Copom",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwcDFlTDRWMUowbkFEUHlSdUo4UWtydGo3TWJGNl9ENFhRT0hYYlpSZnNkZlVGbzM2dTFMcHpXc0xQa3hIcjZjenl0Wm5PeGU5dWRESjMzaTl5ME5IVU1KSXpXY3B6aWlYbS1kY21pRXZfVFNOZGVscw?oc=5",
+   "data": "2026-12-09T09:00:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "nq6apk",
    "titulo": "Super Quarta: Copom e Fed devem seguir rumos diferentes na última decisão de juros do ano",
@@ -1805,54 +1853,6 @@
    "empresa": "Ibovespa",
    "score": 7,
    "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "10axzgw",
-   "titulo": "Rafael Martins: Meta lança o Muse, um ajudante para as tarefas do dia a dia",
-   "fonte": "Diário Gaúcho",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOdV9oc2Y5QlBHYXVDZkVfQi1jUmE1YWJ1czBnUDlsNU81QVhMcU9RbE9QN192Qk8yWUVfc1NtWm5vNUQxaDl0NXRXQVBUZm5hWnFIdmRLcVpjaEpSR25xOC1fVS1qcVpRNXhBZHdISVlyNlJBcnBtcE1rUFRSZWswMm5kd25mbHE5LTlBOXNjTWVvRGVLc25VRVRJbVBDVHRtNEZpWjhhWnlKWXpWb3dUcnNfTDdyZXpBd1NrOGZwRUttYXRIRVVmUDNQRERGZWcwU2w1OS1TcGJZNElNcHdxZUpZU1dybURZcnZQN3JxQ01vbHM?oc=5",
-   "data": "2026-12-08T08:02:47.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "4mvvmm",
-   "titulo": "SSP não atinge meta de fluxo de caixa, mas lucro por ação supera estimativas",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNVRsWmdMZTgwc0ZpX29FdkdfdnRnUVIwWUdURF9VSEJuYnVtUjhQRlBwZEFhbGFHalFEbHJSdDZTX3BDUEt6dmZtMzhsbWtKUkx1RnNaSXdFZGIxRndCbmRIMkI2YTl5OTdmMzdxTWF2SDM5NmI0blMzcmYwSFVaek9NakxNbnN5UTRtb2VqREhsTEwyRDhRVTJ0WUkxWkFkd0VGU0FlemVFdUdSbGdVX2MtYnVuTERNS0lER3JIQUVZcEE?oc=5",
-   "data": "2026-12-08T08:01:00.000Z",
-   "cat": "Resultado",
-   "empresa": "Meta",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1y7oupn",
-   "titulo": "Super Quarta: com Fed subindo juros e PIB em queda, o que esperar do recado do Copom?",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcW5SOHZnYWJrMFpfZHpCMWdxQk1zdGZyb0tDYjMzZ09yYl9panZZcE9BQkcxN3QtYTh0a0NrVG0yNUJiQlFCakZmemFGLTJJNnJtdmk2a2JBSDk1YzZkMkkzdEdoQTZETGNjeHVSX04xMGlOdGNqMFZIcUppSkZTcUdnNHAtRDJIanNkQm4yM25oeFpqam4yTEJOWVVaWVVRaTgtOUl5WHhrZk5fb3E5eU9HdU9IZlNjNVVQNGZB0gHDAUFVX3lxTE4wWGZldkUwTGpBRHIwLVdOYm5TbDgtcTZ2VW0wZEtwYUI5Z1dZZ3NDY2IzSTNRcHNKeWc4b2RMUkFkQm00UEJIVXp4OHo0RURYMkF0ZEgwX1E5Y3pPTnZ5NGdnTjc4Z2NLUjMwSDBHVmNjbnQwQnR4eUFzd1pwSlhfbk8xbnNra3JVZ0wtbmo3ZnpnTjlyVFZNTGdkRFFQSUJzbk9zSlJxRjBsT3huVHczM2QxaWdmQzdfeFJubmktWllTTQ?oc=5",
-   "data": "2026-12-08T08:00:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "119l7s",
-   "titulo": "Falha em acordar condições da transação, Tesla e SpaceX cancelam fusão",
-   "fonte": "IDNFinancials",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVVFpQ1VGRkhYa3pjVnczckZSTmlXU0w5bGlEdnNTTEpUWEh1RDhwUjVwMzM5U1VnV19EdUpUc1ZDMFlBTnNLMVktZTN3R1ZGMW96d0dIWWtGX0dLRXljOUZWZ3lBX00zOVA4MGJNbjFLYm9FOXItQ0M5NEgwdTNnb3V5SGhkUmZRS0RFRVJkTUdJWFltRnhQZmNEdEJYdmIyMlg3aEJIZnhPRXl3MDQ0YzYzWWNqVThieFVsWVRpX29KSFh4bG9XQmVvM3hTYWkzZ0JUbQ?oc=5",
-   "data": "2026-12-08T07:40:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": true,
    "avisado": false
   }
  ]
