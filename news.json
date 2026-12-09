@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T00:00:33.754Z",
+ "atualizado": "2026-12-09T00:30:34.962Z",
  "agendaCal": "2026-12-08T21:30:30.915Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -91,6 +91,18 @@
  ],
  "itens": [
   {
+   "id": "1kpcjx8",
+   "titulo": "Tesla e SpaceX: impasse sobre preço e controle aborta fusão",
+   "fonte": "diariodamidia.com.br",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS0dmM1BYYWJKbFk4ekRMcU1yMjMxQWNPU3FOdkI0QUdEcm1rVU1KWTlGTG1tdW9QeldtZHY0bkh2eUlNa3F6T0RzX0RndjR3SDQxM2NjT09PMjJfMWRhVlFCRFNreGMyNDZvdUQ2c3lIaDg1TU5tblhMb1dEM24zbERoZFpjbVBYU2p2dDJpVUQ?oc=5",
+   "data": "2026-12-09T00:19:21.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "l4dzj1",
    "titulo": "Tribunal de Contas do Paraná investiga parceria entre Celepar e Google",
    "fonte": "Portal VV8",
@@ -159,6 +171,18 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "3jp106",
+   "titulo": "Hoje no TecMundo: iPhone 18 pode atrasar e SpaceX e Tesla desistem de fusão",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYjNSb3Q5dDFkRzF1U2M0VVZLazkwakpjc2FZNlpxMG4xTi1QeTBxOEc5aU9ySzRDLURzeTlKOU9qMTRrWllGNHRVRHk4dlRwSlEyeTA1c2VXVjc0RDg2SXVNS1dTVmFLb25WY242TEEzcmlRQzVFbzUzQ3pRcjlLN2p1MXA3LUtRQjJKOTZhWFg1TlpabWNtMzhMYUZoREhEb2tJSEJVUFhURVRmQ3NJV0h2QXE?oc=5",
+   "data": "2026-12-08T22:22:25.000Z",
+   "cat": "Corporativo",
+   "empresa": "SpaceX",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -1356,6 +1380,18 @@
    "avisado": false
   },
   {
+   "id": "1ejbvku",
+   "titulo": "Opções de Copom da B3 indicam 97% de chance de manutenção da Selic em dezembro",
+   "fonte": "Rádio Guaíba",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON0wwX3pmeHpPOExkRUJ1aWNCNkhQNDkyTGVJaWlFVGM0bUlfSzBGbi12ZmNiY1YtSjQxaWNFQmEwelNpWmszSVM1bC00MWNsdjBsWkFVNW9vcEZjUEhpdjB4UzlOaG9qeVZTZEtkMzU0Q3l6X2RvUGF1UXJlZzk3bDZfemd1T0dlWFA3cXdmbW11dUpwc1huMVhxdHlsczg2R1E?oc=5",
+   "data": "2026-12-08T10:45:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1aiv1kw",
    "titulo": "GTA VI, engenharia reversa assistida por IA e responsabilidade civil",
    "fonte": "Migalhas",
@@ -1857,42 +1893,6 @@
    "cat": "Liderança",
    "empresa": "Nvidia",
    "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "136e97s",
-   "titulo": "Nvidia e Tesla despencam e deixam Wall Street no vermelho",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4NHhBLW1QMTd4SzR6Y3NyUk1wMXNDNEMySFBjYUxYX3cybGNfbmZTTVZuOFZwYlVJU05oT1dfWVhxQTNwODZieC1LeFplWjl5S0ZOcUl0enhPS0FqR1BIMmxBZUlEQQ?oc=5",
-   "data": "2026-12-07T21:09:50.000Z",
-   "cat": "Movimento",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1f2ouqk",
-   "titulo": "Fusão Tesla-SpaceX acaba sem acordo: por que isso é governança funcionando",
-   "fonte": "StartSe",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTHIteFkwQnR3dEFfbmpUaWtoR2tUc2M1c1FuVEpaQTZFMV9TRnV3QTRrd2FQbi1WUlVIYm5PXy1SeVU3ZGQ4YTBxVkt6QllMVS1MeEprbjFkM0t5WkFENkVQVzV1THduV19OS0VqWUZmelB2SzB1bjlBclhxY3hURFlxaEJfajhfTGRxOXU5RTJrME1lVC1sWEFuWUdVcnFUc0NkN1BESDFiZw?oc=5",
-   "data": "2026-12-07T21:01:22.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13xhdxu",
-   "titulo": "OPA do Santander: banco prevê concluir operação em 2027",
-   "fonte": "Nord Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRjhmM2R3RnVDcmU0NjVKTzZHX3E5b09YSGtTNG41aC1rLXljM2JUMEFQa3gwQUtHNjFPYmQxc3daVkpISlBVaG9XdGF2V3oxSkhsbzJhVmo2elR0ZWJnSGl5amNsREtJR2R5alRUaGhDTWdkaHZDUF9VNGlYeEV2N9IBhgFBVV95cUxQeG9YMGFnTi1LY3lTR2VPMTV4N3JRYS11WDJaOERXY1QtZTNGV3JVazVNS1BJbmtlX1B4a2FSQjY0RnhPM2VRWDFlRE9oTWx2djF4ZkRhT0FSMHFzbmlQUnZfd29WZlNybTVkT0dXNjNJelVzRHFwWXRzdW5YWWRXVDB2NzJxQQ?oc=5",
-   "data": "2026-12-07T21:00:19.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
