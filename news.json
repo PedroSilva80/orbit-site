@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T05:30:25.764Z",
+ "atualizado": "2026-12-09T07:00:32.404Z",
  "agendaCal": "2026-12-09T04:00:31.982Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -51,6 +51,30 @@
  ],
  "itens": [
   {
+   "id": "i31hp0",
+   "titulo": "Os trens que levaram crianças para longe da fome na Itália do pós-guerra inspiraram este drama da Netflix",
+   "fonte": "Revista Bula",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NNlF5SzlNTXZ4WV9ReGd2QUJ1ZjVibTd1WmNJLUNtUzg3RHM0N3NUOU1wYTBkcUdWdnJWRWNWRkZrRGNiV2JhaHJCcWx2a3ZnTHp3bVRQYjJDSlRrU2E0bUZxeDRrdDhOQzQyUHZXTy0xYUR0YlJPR0V0VVQtdw?oc=5",
+   "data": "2026-12-09T06:42:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Netflix",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1u3xhi9",
+   "titulo": "Pepco aposta na Europa Ocidental e tem como meta um crescimento superior a 10% no lucro operacional em 2027",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NekJnOGhyVHBiSXY2ZVplOTVKSFJ1c3NhbjB4ZDktVVVTWnNVYXMtaE9sMk41QXZWR2Q2d2p3el9YMzU5ZFZ0Q0tZaVUwRVFNbmFDdUM4WkI2bE9ESEpfTWxvTm9yb2stWTJ5SmNBRUVnS2NPdTZj?oc=5",
+   "data": "2026-12-09T06:38:00.000Z",
+   "cat": "Resultado",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1a2m46a",
    "titulo": "Ações da NOTA Inc. caem na estreia em Tóquio após IPO de US$ 156 milhões",
    "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
@@ -95,6 +119,18 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ewp6nu",
+   "titulo": "Na primeira série que protagonizou, Robert De Niro investiga um ataque que deixou milhares de mortos nos Estados Unidos",
+   "fonte": "Revista Bula",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tZENWU1AweVdkX1Zkcjd0d3dzZDZLREJON2FpLVZDMExXSTBSYnNfNFZjS0N4VGE5ZTJvQWVqbk9jQnBxUVh2eUl0cnZ4Zm1qTDFSLUl0ZHFoSG82cXdoY1ZmWl9jQm8yWDVkVXhacmplQkhnLVE?oc=5",
+   "data": "2026-12-09T03:22:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1817,42 +1853,6 @@
    "cat": "Regulação",
    "empresa": "B3",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1bnu1tr",
-   "titulo": "Katy Perry e acusação de agressão sexual: atriz de série famosa da Netflix, Ruby Rose, diz que investigação não foi encerrada. 'Todo esse processo é exaustivo'",
-   "fonte": "Terra",
-   "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPMzg3djFhOG9pQUZWMDVudzZNOUJtejl6YlQxUWdjcENEVG5oYll6YW1UR1dSeGZSdzlvN2hoUFp2aXp6VjMzT1lWWi1ZaWttU0s2eHpEZ2x0c0tXWWpGcVdwaWlQbTlYM0hzZURheG9RcEE4dk5zaGdpRXV3WWVwSm12RWRCX1ZaampZNVBRY1I4cVJFaGZsdmVMaU9qb0g1alZUUDZDQkRXVnVLUUp1VGNwaWZpM1BEeXdSSlJqVm1zcEhEYlozY3ZJZnd5YWx3enRpVTdHNVZnOFVINDdDWUZzZlBfdEttUkgzemRqNlY3dE1IMGoxWlhId3Q4cWpXd0E5bEU0NU5XUjFVSHNONThid3RvWG4takJvU2VWLUpKaVdCQWgtSnl1dkxHS3pNSVhUUm9oTkw5NkpLQVRKWWNQNDg2V0UwdEo5Q0p2OWx3T3FCWF9YbW84bw?oc=5",
-   "data": "2026-12-08T00:45:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Netflix",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "14gvoe6",
-   "titulo": "EXCLUSIVO CNBC: CEO da Hugging Face afirma que investigações sobre a Nvidia não alteraram planos de aquisição",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUER2cmpXZWJUYVltX2t6RDE5Vll1T2pXVndsMy1KSlQtSmRTMXlNMUtSbzlTRG82VlBnQ1ZKdFFZczV0YUp4YU90V1hsb3R5TG5JdThIX0gyamh1WmpCemNzQ0cwM2s0WkM2aGR2b2dFRkxGczh0ZUpXS252NGtJVGt3S3JDQWhyMV9RTUNJTGdLNXp2dzk3a05ndEUwUmw0a0FxVVZqSzh5ZXpzcUNBb0wtbEJxeE1CRFBqajRfT1VvRGE1SEtJZ0k5UllleWN4NDB6a05YMVJndEdEQlJUSGllTGpwUUhNUzU5aA?oc=5",
-   "data": "2026-12-07T23:25:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1iwiolm",
-   "titulo": "Cade aprova compra da Neospace, startup de IA, pelo Itaú",
-   "fonte": "TV Sim Brasil",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU3pTb2xkbF9GOHZncU56eEN5VmxkZDMxa1JmLVBsMXJVcGdEbGpCWFRqUDE1MDc4ZTc1dHMtZlhUUF94TEdrR2pFb3hjN0VYTFFRSEptZk5nZjNsaVF4WFQwanduUUtHUkF1WFdYZ19fcUlxclZSYmZkUTQ0QVVkQUJDSnJrclY2OFAySmRlSzlHN3MwRTQya0tn?oc=5",
-   "data": "2026-12-07T23:19:53.000Z",
-   "cat": "Corporativo",
-   "empresa": "Itaú",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
