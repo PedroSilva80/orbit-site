@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-09T22:00:34.084Z",
- "agendaCal": "2026-12-09T16:00:41.623Z",
+ "atualizado": "2026-12-09T22:30:29.097Z",
+ "agendaCal": "2026-12-09T22:30:29.097Z",
  "eventosAvisados": {
   "dig|2026-11-20": 1795168829696,
   "dig|2026-11-21": 1795255227115,
@@ -74,6 +74,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "14zw1m0",
+   "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
+   "fonte": "Diário de Suzano",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNzRfcXZzTHBPbUhrWm1LOFFKQ1o2T0J5UGNfZk1nWEE4MXRiWkZiVnVUU2l5R1ZuRGRlRFNDakwxdzMxeUw1NGVvbmRyZjJ0RmY1bDR0Nk5GWVdPWnY3WW9rTXJqd2lkc2RReklyamdKaVI2Y19fTEhVOUVYR3VyVXQ3b1JzblhiUDlha183dDJaUGwwNkphbHFlZEdLREFQMlcwTUVTZFozSHhCRzVydkIyZUlhcTN1cE9PZEQyQWlrQTA?oc=5",
+   "data": "2026-12-09T22:10:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1i22b58",
+   "titulo": "Copom mantém Selic em 13,75% e eleva projeção de inflação",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOHh3MnVjOVdrU041ajhUaGEzQzdzTTE5b3hMSXljMW52Y09PVW9xbTBveFpyem5lRmdEenFqNHJVODIwQjNRaEh2ZjVpQVk0Zm9TbWp4dmdodGdUT1p4a1ZkM0ZNQ1U3Mm9CbnVqNFh4dTZkNllpbi1XSTNoR3JyMTBISQ?oc=5",
+   "data": "2026-12-09T22:02:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1gwcn5u",
+   "titulo": "BC mantém Selic em 13,75% na última reunião do ano e defende “serenidade e cautela”",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVGcyWFctbGlFNkdLZy1XMWhQRmt3a2dOMlNza2xyMWc4V200Wm83cUVKbzRFaFlRcklmTHdiRnRpdnlrNkthVHNYQ3pHT2ExdHctdVF4d2ZwSFdQX2prbE1xaWl2QXhuUzZkZnVjdnVDX21IWTA1eDBaZ3dlSG5FUEkydFcxLURf0gGOAUFVX3lxTE5RbHZJNm03TUxzV0Radzl0RGROeks4S3pHV0I1NkhBSmlNTDZlZkVjOUhISnFCNFY5LU1uVDRXWHFKTGNkX2FIUXh5NS1nNnVHSm5yVzMzaFQ0SEJPZzlPQ2VFOXFDSlhaSlNjUVRDX3RsVjh6T3FPOW44N0N3eVVEbWpINl9TV2ROTlFJd2c?oc=5",
+   "data": "2026-12-09T21:53:31.000Z",
+   "cat": "Mercado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1ss146f",
    "titulo": "Dólar fecha a R$ 5,68, de olho nas decisões do Copom; Ibovespa oscila",
@@ -1841,42 +1877,6 @@
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1g5i07x",
-   "titulo": "Navio de GTA 6 sugere remake ou remasterização de GTA 4 pela Rockstar, ou DLC com o mapa de Liberty City",
-   "fonte": "Notebookcheck.info",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeF9pSVJCSmp5VEdCdXN1enItTkVOOUljLTJOZ2s0UU5TeDB5dVl5a0xlTjBPN2pBd3Z0eFlqaFN2TWRsd21mcm9lbnZMY1pja2FON1BRS2xSMFI4UjJ5VEEtYVVOdWluNERYM3B3RTlnS0Roem1uNkN2SnVkOXRwbjQwbmhNVHBfcXJBWGRPZlNxN2xKT1EyNFItdkNTT1dCaFU0U0xHTW92YlBDRjNDc3k3U3hZMWhZQ1lyRExZTElpOHNJYjJnajFobkhkdHFZTkJXNHdKYmZxUGFkZFFTTkx2Zw?oc=5",
-   "data": "2026-12-09T03:23:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ewp6nu",
-   "titulo": "Na primeira série que protagonizou, Robert De Niro investiga um ataque que deixou milhares de mortos nos Estados Unidos",
-   "fonte": "Revista Bula",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tZENWU1AweVdkX1Zkcjd0d3dzZDZLREJON2FpLVZDMExXSTBSYnNfNFZjS0N4VGE5ZTJvQWVqbk9jQnBxUVh2eUl0cnZ4Zm1qTDFSLUl0ZHFoSG82cXdoY1ZmWl9jQm8yWDVkVXhacmplQkhnLVE?oc=5",
-   "data": "2026-12-09T03:22:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1qyj1c7",
-   "titulo": "GTA VI impactou audiência da NFL no Dia de Ação de Graças, aponta pesquisa",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWXpVM1pMMERVNHUxUGpNenhMUmVoWGdlbldHT0JvcU52QWNYSXFVclBjX0NsaWVVdHVCNzFWbXUyRVYyZUxTMmRGS2R3eHRsRWJ5RFEwRjJFTWJ1bW1fX192bUFfV25PQnFrZkJCWEFGYjZyNk5BdExUSmpaZVZTcmRJUV84WWsyTWZ3eUpaNFNpeHgyM29CcUdWanZNZ3VxRk1PYjlhXzZMME96eDN6YlZjZm1DZFpfNWhJRHlxdFZCMEZLOG9SMnFn?oc=5",
-   "data": "2026-12-09T02:43:46.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
