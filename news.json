@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T12:30:28.439Z",
+ "atualizado": "2026-12-09T13:30:31.715Z",
  "agendaCal": "2026-12-09T10:00:36.862Z",
  "eventosAvisados": {
   "dig|2026-11-20": 1795168829696,
@@ -59,6 +59,66 @@
  ],
  "itens": [
   {
+   "id": "1ciwt2f",
+   "titulo": "Tempo real: Ibovespa sobe com Petrobras (PETR4) e à espera do Fed e Copom; dólar cai",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwcDFlTDRWMUowbkFEUHlSdUo4UWtydGo3TWJGNl9ENFhRT0hYYlpSZnNkZlVGbzM2dTFMcHpXc0xQa3hIcjZjenl0Wm5PeGU5dWRESjMzaTl5ME5IVU1KSXpXY3B6aWlYbS1kY21pRXZfVFNOZGVscw?oc=5",
+   "data": "2026-12-09T13:16:22.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1pktq3b",
+   "titulo": "WEG compra distribuidora no Canadá e reforça presença em mineração e petróleo",
+   "fonte": "InvestNews",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWRwOHdUbUoyYU52T09DeXliUmNSbHBXS04xQmtFNDNOX0FVRnJSWHVod3Z4c1lYTHJReVFEUGtFVkgyejNHcGp2NjZyV3lLRDlNZ3REUzF0WmJibThuZ0txYWFteXp3YTZRQ3NoY1ZRdDlSa3VJX0MyUEw0YzJUaHp1WVlOdHYwTmkwTXE1d3liQWRXSUU3cGp5dzlTMVRiZmw4Uk1yb0JyMi1SMjAtcTFNONIBuAFBVV95cUxOUXZWcGtUeWZkTlpMNFlQOGpxVjRaSkpsOEdUVGhubGh5V2hNcGJSTjhWc2kwUm8xNFNSX3ZOWU9lZENsZEI5Ny01anJNNUJBb2ljV2hPN0hRS3diejRPNU1ybm9YTVFfQ3h6NVhqal9IQm96YlZud1ZabnFudkZZQllaQzdPRjdvRlczMzlmUm9hRU51QTd4VTIzcDVReVJyUzBUa3F1cTB4YXJOVy0zUk0yTjFsZTQ4?oc=5",
+   "data": "2026-12-09T12:54:33.000Z",
+   "cat": "Mercado",
+   "empresa": "WEG",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "tvgs31",
+   "titulo": "Xbox leva o GTA VI para as TVs da Samsung sem a necessidade de um console",
+   "fonte": "LeiaJá",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOUE2M21pMVhtX2VYblhScXppSm9RTVFwQmVjcTk0T2h3NVo4ZWxsNWxBZUhRME5BdDh5WEE3eUdMMkZGT0x4cV9obFI4SmFTd1FNdkcwT3hibXlzQnZIQ0dxVUVMTWJXQ184aFdpVzZmUDJIYmZrSnpYUFo2YTFVZTFjR1BfWXRYOFN3WnBKV2w1OWJ6Q3RhTk1adUhsRVR2SmVzQ2d4RDNONG8xZ2ZJN0NSdFVLbHBrVDVn?oc=5",
+   "data": "2026-12-09T12:51:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "vv4ggh",
+   "titulo": "Bradesco lança websérie “Encantos do Natal” e revela histórias",
+   "fonte": "Creativosbr",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSWo2X2FhSXpFVVhidkg2UlF3X3lRVy1hdVJMY1dXX2dIMVpUYzIxVUp2S0xTcjROVy1Cb3l1RUcwNl9aRURhYU96QVlsc1dNd1NkaXN3WTJyWHBuamhUYnBzLURiWFdCUnFycE9qcFo3S2xNWVB5azd0anp3U1JwQUk3TzJkR1N6TkxSNG9iYm9VUQ?oc=5",
+   "data": "2026-12-09T12:44:16.000Z",
+   "cat": "Lançamento",
+   "empresa": "Bradesco",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ginwmj",
+   "titulo": "Resumão diário #2261: Câmara e Senado devem votar pacote de ajuste fiscal; As linhas de investigação sobre assassinato de bicheiro no RJ; Google divulga os assuntos que bombaram no Brasil em 2026; e mais",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxQT2lIM3JMNTMyemVncVRqNnFfNzNtd0FwRk54bHhDVmFHMlhrbWw4LXJOTUR2Tm9GT3gzczNUUk0tOHV6N21sbUNuUXhKWGl3X1o2RjJGT00zRHYtdGVBek5zTTRqcDNBZW5YMDU4NDR1R2JRUG1JSlBtNDE5NHdOdTBTU1NXbVJwNG1VYU54TVhPTUN4RE1FRmpfbXA5dm9UTGpYcTJjaUVHeE1oemoyUnNfcUQxSGY1WEYzdm9nUU04QlZ5YmZsc2FZVGZkdnJ3NWF0V0t6NGNBbnIwM0JiZUE2dEUtdW9DY2stVDBHYXY5ZkVncFZIVXpFUGJ0bk1keVhyQ2ZkMDBJSlg2SUtpSmI4MUJSUlVBX1VCdjZzd1d0RDc2OE5paUV5S2FKeXhsN25oZzlsS29OQi1FbXM1eEtYVFJGOEpOZHBJU3ZsRllHT3BHWkl0RzhlYk5odlNPcHFHYy1hXy1lcGRhSEM4djFaZ3dhUEtKYXhQQjJXN1LSAY8DQVVfeXFMUFZBR0F1Tmp4eElhVTR4ZExqc3JpbWdOTE9MamJ5TlBNdFpQaF9fSFpzdk5pbmpYZ0k3SERpa2hhLUlscGkwNmRLM3RUWXc4VXRQMWVIbHQxVE85d1hXNDVZOXBHVWk3ejFVQXdSdDdjY3ZGNXUzbEp3SEdrRjR6aUQ1bGtVZTZVWnhjTF9lRkpsMUVkYkxNaDEyaW0ydWo4dW4tM2ZicGlPdVhXOUZWTVB2eGZhZFVtUnBFcmRNR2JQMEFpX2sySkZzQ00tUzYwMTNoNC0xR3QycEpUVEw3SlJJV0NrRjdHeEktUWJhY0NZNmU3SUVkbE84RXU2aFlZNlBEcXJVLWxGSXVaaVozUWJicVJvVGMzVmI4andkcnltSS1NejViWWpFYjgydURubkFMaFNYeWluVlhVTWNNN3oydHUwMWlSQW8wbGZfZnEyal92NmFYZ0dWcS0tRnVEY0lxYllDU3dURml6TnRxa1EtbHBZb0sxRVZoRkZOTkxuRGdLTm1RaWw2dk1hSUR3?oc=5",
+   "data": "2026-12-09T12:24:53.000Z",
+   "cat": "Risco grave",
+   "empresa": "Google",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1s2uoei",
    "titulo": "Tesla e SpaceX encerram as negociações para a fusão que criaria a maior empresa do mundo",
    "fonte": "diariodenoticias.com.br",
@@ -91,6 +151,30 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1li0h7g",
+   "titulo": "GTA 6: Rockstar explica por que os NPCs chamam a polícia",
+   "fonte": "GameHall",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpb2xmVjc2a0tqSkhsNEtFU3FvbjFlY1NBTzcwNzBzY3g5UkVfUDBTNDZlWVdQQXBSeUxHbnByWnRaclJUN0lReFdZOVlSRjhrbUVjNF9kd3VSY3UxanlvLXJnWllNenpSYnRCSTd1RnUwd9IBekFVX3lxTE5XTGY2aDhGMFdSb0liVElsb0xyVGlsRXpfbWxtbi1TZDZ5dmRCZkFPNmdmbFQxaVBZRkZ3dkhOOTM3cUpRaHlwbFlTS2s5MjBaNkZ2WHN4RjFrR1JGZURYVHBRTzc1TmtjQlN3WlhEdTVtMDFHQnhoZ0ln?oc=5",
+   "data": "2026-12-09T12:04:07.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1krq4ld",
+   "titulo": "Rossano Maranhão deve voltar ao comando do Banco do Brasil",
+   "fonte": "www.feebpr.org.br",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTUJmQ1lpQnUzMXk4WXktNFRWZnU5d2tPYno0clFkTUV0Sk9vRDhHUC1BZUY2WnlwZUIzMF9DSlkyaXRJTmQxcEZRbnZFWWlMUGZVYjNmTnZTb2RfSHQwa1ZCblRnMlo2MTRqZE5aZHRFc1hYaXRYRzh5X2JOQkhqeE5Hdmp3a0ptSU1HUW9odkhZZDlZN3lNUA?oc=5",
+   "data": "2026-12-09T11:58:10.000Z",
+   "cat": "Liderança",
+   "empresa": "Banco do Brasil",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -187,6 +271,18 @@
    "cat": "Mercado",
    "empresa": "Petrobras",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "njibie",
+   "titulo": "Ibovespa: 6ª queda seguida em dia de Copom e Fed",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSnZsb2FQcGNXem1fWXhva2FNWHVSX1ZyMjViRmhnT1NzNFZHNDJlamNPZXIyaHdWcEJBWFlkeHUzMDJlTXlXQklZMDVIM3FyV2NDTm5NNmhJSTVPUU9RU3JzQ3NRNVZhZERzRkNxYU1fYkUyVTh5X3MxWHAwNkNtUHlvblFocllYR3FOcnlVX0V0dmMwY3FrUw?oc=5",
+   "data": "2026-12-09T11:04:47.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1765,102 +1861,6 @@
    "cat": "Liderança",
    "empresa": "Banco do Brasil",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "i0bmhx",
-   "titulo": "Unidades de nuvem da Microsoft e da Amazon terão regulação mais rígida da União Europeia",
-   "fonte": "O GLOBO",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZk9YbjdJN09FTFJ2TkpNYVNpeWxpOVF1YXhHaDRiR1NiUU56akdrYWlyTEFiRHAzbWhiVU96RWwzQVU0MWstclk1ODI4Qno0cktiQXVUdnBfZWJoR3J6Q1JCYUs2bHJDR3l6Tnh0T2gyVjFjTW11M0Q2dENFV1JsZHFyUkg5RmtrZ21lSlhVVnRMRUxXUTJ6dnZwVFhCcXZ6aWpjdFZyRWZFOFBqM1l5SDNjb21sd25OaElBTnVyemlER0xHYXJyaG9sdjVnRDlWd09YbzhmNS02TGRTcnpvLXVNanJRcUJiNWpBTTlBTdIB_gFBVV95cUxObnFuV0hDc1RqbnlrajAxWW9xWF94cWVxWlAwWHhrMXJUR2lrOTYwQU5Zczk3eHlMU3Q3aVd0c3lOdWd1ZkE5bVdXZkMxTGRTQzVYWVpjdGlnbmNxem1fa1psYlQ3WF83dlM4ckRRMEUwam80MEtxZTJxY0hNTlVkVzMxRmM5VWR0WFFxekl4UnRKZWNPaW1qQUd1S3hyQkZZbC15NmNuRDlKNU5vRF9JcmxkdzNIV1F1OUdTaEVTN3ZpOUcyeXQ0NzhucnY5YWcteFRTY1BhcHlzcjNwZlRDdHk3QTlYMGJGR1FVZ0plLUVNMkhKcl8wTU9zVFk1UQ?oc=5",
-   "data": "2026-12-08T14:02:56.000Z",
-   "cat": "Regulação",
-   "empresa": "Microsoft",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1gnxw5p",
-   "titulo": "Accenture demite CEO das Américas por manter relacionamento escondido com funcionária",
-   "fonte": "O GLOBO",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQjg1N2w5amFpc1FwdW16R0M4ekplcW04OHJCNEllQ0xxcE5leEFPWk1EWFdRTDIxYTZsUzIzOFFXYlhlZ0FGRlJkS1c2QkJjbXFQeDNPcmhRZi1XTzBmcjhld045VWFLNUZjZjJ2aU1TcndwLXZWdEp4eEc3TV9HOUZvNVFzdkZkQjVVakVMUlY4Wl9fN3hCbXN3VDZadUpTMVVvNVNKdG5hRC04M3NBRFBVSjNVT09URDB4cmQ2Z0JxM250bF9QZkUwc3lYTG9BVy1HcU1oalJ5T0FIQTI0VlM2d2VhV0dpZjVj0gHrAUFVX3lxTE5CODU3bDlqYWlzUXB1bXpHQzh6SmVxbTg4ckI0SWVDTHFwTmV4QU9aTURYV1FMMjFhNmxTMjM4UVdiWGVnQUZGUmRLVzZCQmNtcVB4M09yaFFmLVdPMGZyOGV3TjlVYUs1RmNmMnZpTVNyd3AtdlZ0Snh4RzdNX0c5Rm81UXN2RmRCNVVqRUxSVjhaX183eEJtc3dUNlp1SlMxVW81U0p0bmFELTgzc0FEUFVKM1VPT1REMHhyZDZnQnEzbnRsX1BmRTBzeVhMb0FXLUdxTWhqUnlPQUhBMjRWUzZ3ZWFXR2lmNWM?oc=5",
-   "data": "2026-12-08T14:00:33.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ssxh3e",
-   "titulo": "Ibovespa cai pelo 6º dia seguido e dólar dispara 1,60% antes da Superquarta",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yeWhxQnZTR2RiSlBPSU8ybDROS00wUVd4TWRFU2J0V3RCOEpBNlFfZFVFQUp3b0tLSzZkcGhUZzRFd2otMVdSV0dwU3hfUmF5cU5rUzRVSHBuYzV3dVJzSVB1UU5nNlM4T1Vv?oc=5",
-   "data": "2026-12-08T13:57:21.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1lx0lm2",
-   "titulo": "GTA 6 no PC: versões não oficiais pressionam Rockstar a antecipar lançamento",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRGZGTHZjUWZyZ0JKQVJPRGJyTzJ3b2NUaEV0N3BWSXVhMDJuZ0l0anFpd2tmMDl1WHVyNGt2WWhmMHB1elBqbnRleTBLUmV6M2hsWlZSaHhsN25mUDVpVnhsZmN1dElXM0lLci1yWk1FRzNiVnhSTTZMZVBUTmZQWllLNjVMazQyMkpMbE5WcXlHaHpCX1JBSlNlbmZOdw?oc=5",
-   "data": "2026-12-08T13:57:20.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "7myhwy",
-   "titulo": "Responsáveis financeiros de cinco estados dos EUA pedem adiamento da inclusão da Anthropic no índice de ações devido à volatilidade do preço das ações da SpaceX",
-   "fonte": "WEEX",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNSHBLQW9tUDU2TFhjM2xSR1ZBOVQ1c3FJbi15bFRDOURMUEpycUJ1LTRnMXdMX2J4R0M5cm5VSnBzSk04RHlpS1lYV1ltVzVlZVhDSUYxZF9EMEU4V0M1SUxjaWI3UkxhUjdxTDNRd21tNW8zbndiWW1HOWdRR2s3NGk1M1dLMXllTWNwdXdLNFc2aFJUeTRoeC1zQ1RjNTNQdWpRTzNPRkRFdklSUEFNdm1rREFZekFfRUVHem1QVjZ1YzRQYjFXbjhXeXlmeTNOajlIMV9PU3Q3clg2b3hsMlFDX0JWXzhBd01VbGRtc2R1QU5BZjNaa0o5eHgxOFhwaHItQmlfbFpPdk1XVTNj?oc=5",
-   "data": "2026-12-08T13:56:29.000Z",
-   "cat": "Lançamento",
-   "empresa": "Anthropic",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1k1ptmn",
-   "titulo": "Versão oficial de GTA 6 para PC: informante acredita que a Rockstar poderia lançar o jogo mais cedo, mas queria esperar pelos processadores de nova geração",
-   "fonte": "Notebookcheck.info",
-   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOOXFob1pZWmJVTnkyTjR3X3MxM0l6WEFRRExpSXNiR192eFl3eXBaUUNmUktBM3NaeS1qek1LTlU5SlZsQnNDdkFEQUswcm1kN3cyRkhuY1AzQ05ETm5VMUlOUTEwOEkxcWFqUTdsOUFETU9hV1NaXzFzZUNuUl9QU2Z4bWRfTl9JMTFqRjNXa3Vkd0N3Z3JQaTlvMXJuaXpobXZid1lVS0c3MmcwcUJaZXh4RlpYWUdfaTMyeU9mSG9FUkZVT1QtcGxQU1pDTEh6b0lqMHM5cnRacEloeFltTFFYSWZkSE1Ta3d2bGRLRnZDM2ZKQVRKUmZ2MnpmbUhIRGNRSkFCd0V0bFZhUVgxTFFlTVkwbGFFRnd3d2lSdUEwVE1NaHc?oc=5",
-   "data": "2026-12-08T13:28:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "90pmu7",
-   "titulo": "Ibovespa hoje: Segundo pacote fiscal desagrada o mercado e Tesla e SpaceX encerram discussões sobre fusão; veja destaques desta terça (8)",
-   "fonte": "Empiricus",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNcUlPRWpEbXk1eEQtR2ZVLThnYTJ5YTR3SDRwaDVYeFJQN0hseGVHUHdrNXlkT3U5N0hFVWdhMGk5enhRYVE1dGEzLWVNdml0UEFHTVJuMFdiMkhUWDdUOUNfbjJPVDJMWE83UmEwMUY1U09VbGZvOS0wR2ZuYlJhM0x0UU5ISHZsSEYyTDhJMGEtTkV1UFhZMWd5V3lYNms1alZfay11NTRCMnNuWEQyV1pjVmJoYXlHRll3TnU0dG91RURRNlo4OXhSamFHUGdfUVJrZGxwS1BxTW5NdlJwa0FOZUI1dDlxS1VBcjczUVZ5a0VwbVNPaVhXbGc4dHpiVU9iV2d1Y0ZOTFFlSmZlQ3F0eG5KTjk4THc?oc=5",
-   "data": "2026-12-08T13:24:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "18cfcx3",
-   "titulo": "Marreco lança novo programa de sócio-torcedor e supera em 40% a meta de adesão no lançamento",
-   "fonte": "LNF",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVVlmZkt6YXhRSGh3UTdqZTZYU3lNTERpTUphVlUzNm9oZVB4T3V1N3VVZ21iMmhLSWpQSTJGNUpGbmQtekZWQm5UVWVfVERidjVtbGtEdzVCTHhGUGFZcmZMbm44cllQRU1GRTY4WHpOaUJxeENsMU9FN2E5aDBfVEFYUEYyX0I2ZGdGcWhhS1FfQm96NV8yQUZyRDlRZDc3QWFNVEJzb1RpVWtWVTc2ckRLdTZGeXZQRzZ2TUhjcnVEQWJkS1E?oc=5",
-   "data": "2026-12-08T13:21:24.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
