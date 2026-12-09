@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T22:30:29.097Z",
+ "atualizado": "2026-12-09T23:00:35.228Z",
  "agendaCal": "2026-12-09T22:30:29.097Z",
  "eventosAvisados": {
   "dig|2026-11-20": 1795168829696,
@@ -75,6 +75,66 @@
  ],
  "itens": [
   {
+   "id": "1qlj9ji",
+   "titulo": "Selic a 13,75%: Como o Ibovespa, os juros futuros e o dólar devem reagir ao Copom",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRVFXbG40dHkyRF9HNmpzRXhGQ1EwM3dWemtjdGtqRVc5VzcwWnlFX1VybkllaTJVdVZFY3RBemhiU2VadWZISXF6Y0JWclFnNi1IenhCRkdITUhncFl4QVV5Q3lVTUFMa2YwZnl3VU93QVRlZUFHS1ZEakJqVXVEU1JFQzR6RHdoRHZMamFDUzZSdUFneGJ6T3lNRnJoN2h1ck9Ib1puWExlWTVLN2RLUkUyWHE2UQ?oc=5",
+   "data": "2026-12-09T22:57:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "16m2dwh",
+   "titulo": "Planalto amplia ajuda humanitária a Cuba, mas evita envio direto de petróleo por risco de sanções à Petrobras",
+   "fonte": "Brasil de Fato",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa1l5RkQwOXdWMFNHODFJcmhGVVdIeHA5R3VaTTZRYnA5VEZEX2JTQ3gtWlBHdWF2R3plS005eWJqci1iOTNaYkFFYVFqM1R3Q0NwdHdIRFdiUUpadEc3M2p2TEozZWg5cXpzT3g5MFNTeFFQUE1wVHhhSjJGT0szdGdTS3NkUy1zSEV5cUI5VGpHQkpKazZtMmpIcURIV0h6UFpEUmZBWUhEX3FHQkxEY1lPNW9PMUJ2T1lkZlhiUzMxdUV3RV9TakpqSm1VTVVuVlFIa3VmOVZhYVMzcVBRS0c3ZWJYSm8?oc=5",
+   "data": "2026-12-09T22:49:00.000Z",
+   "cat": "Regulação",
+   "empresa": "Petrobras",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1nqww0v",
+   "titulo": "Copom mantém Selic em 13,75% e impacto no mercado financeiro",
+   "fonte": "Diário do Estado",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM3BRd2ZjRE5xQzd0bXdjTUFaMG00VUw1VjVYY0swVmhVbWNGSDNxMUNqaU5MLUhPa1NPY0I4VnlBUVJGWHZUVGZXM1VCZjUybVZTVUdGaExfcVlTMS1jRTNSaEZFQWV3YmI5UWxNblNNWlpyQ3RWSXVhNDI4RFBGblg1YUpseFNyM00tLS1SaFB4bjNhU0E?oc=5",
+   "data": "2026-12-09T22:46:22.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "wr3ixv",
+   "titulo": "Câmara de Mogi das Cruzes elege novo presidente até 2028",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRy1YbXdXd0tXUFV0ZHR6SHVtcS1VU2N3MHpqd3FKc3hSbUlySmo2cDh5TV85UWJVaDdVVlhPaEdEYzAzeEptT0UydDNtUHlkZ2U4eURZNkFnaVI1MjdkOWZmYUJnakRYQWFKV3Zobi04SlhQMlRIOXhJSUR4U29JZlp2R0pUaV83YXl4WEJVaGpTSk5OMS1ENVRjdDdselh5dWhscDRJR3BKemdyeFVLZ1hDSHhFSVk0M0FwYUc4eWMzNU0yMUtJ0gHWAUFVX3lxTE95MjJ4S29oWDEza1d1U09sZHplUTNpYk5kVVl0SjVnam5keWNITUxOTXlZR2tTWlRQdEFXRUdJUXhraUdLS01RWm01YURRQlp5MlY3dHFrSlNUVmRtZlQ5ZjhyR1B3bXVMZFA1WDhhMklxTlZCVHpsYmZWMXJjOTdteU1mb1J4VURuNWE4MDNlRnNtUllKSW1aYVpoNXM5WDkwRTJJRkN6c1NtOGtFaUY2S3cwX0UtYmJCbFlIMTA1anFkQUw5NHhZWnVJTzh5dHQ0WUpnLXc?oc=5",
+   "data": "2026-12-09T22:33:51.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "dtcfan",
+   "titulo": "Como o Ibovespa vai reagir? EWZ tem reação tímida à manutenção da Selic",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOellhRGdOeGRfNG9zUXNQMHRycWdWNzNEb1ZuWmRPWFRKeTJMdG8zYVMtT25KdzVKbWRrT0p6VWlmUHFwc2VJS2xmT3E4SHpncEYxdU1JRHZudzdwLWxndmtLSjAwVTFmWGFlVjdjbmFyRlF5dl8tbmFYSzNuOWY1TGlBcjRJYXg3VzNqTUZfTjNPWUVoQlhjTDI0WDN3ckYtU3Yw?oc=5",
+   "data": "2026-12-09T22:33:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "14zw1m0",
    "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
    "fonte": "Diário de Suzano",
@@ -92,6 +152,30 @@
    "fonte": "SpaceMoney",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOHh3MnVjOVdrU041ajhUaGEzQzdzTTE5b3hMSXljMW52Y09PVW9xbTBveFpyem5lRmdEenFqNHJVODIwQjNRaEh2ZjVpQVk0Zm9TbWp4dmdodGdUT1p4a1ZkM0ZNQ1U3Mm9CbnVqNFh4dTZkNllpbi1XSTNoR3JyMTBISQ?oc=5",
    "data": "2026-12-09T22:02:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "168u2ad",
+   "titulo": "Petrobras (PETR4) segura IBOV no azul em dia de Fed duro; dólar vai a R$ 5,68",
+   "fonte": "Investidor10",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ2NxWjBpSWFhSThDRndzaGF2M1l0MjFsQ0ZmRGhIYlVxYnJEX21iMDJ5ZEhlNnY0bnZOU3ZvWUVObi16Zm9aYTVRWmRLTEtmLURYLTI4ay1NbUtIeGtOQWVTTlI5TWE1djNPc1QwYnlTc1BHRE9WUWVrVzI4V3V5bXRPOG1lNTdwWEtEcmFldEhuQ2pXbC1QbXNtWW03bGx2U3NFMGhoYjZ5eUNsNGtUblVLaUx2dE02N2fSAb8BQVVfeXFMTVplYlBJYzNlZ09aM1ZLT0ROM0huUkl1T0I2ZU5fR1hISWtsUk5jMXBZT0NVT3RlSjFYQ0RGM0t0bzgzV0VPN1dveERZSS1KUEJtN3YzcGJHS0pTb2c0NTRLTEdOeWVHcU1sazd2VkxOUm9KOXAyTUJGeFFZTmhoeERsbGRQekhaVU9LX0tlLXNybV9zSEJkeHFDT1NBTDFZSkVaUENvakdPeGNZa0tRbHdrRVhMQXd6ZE5CMFZZeU0?oc=5",
+   "data": "2026-12-09T21:57:41.000Z",
+   "cat": "Mercado",
+   "empresa": "Petrobras",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "pbymuo",
+   "titulo": "Copom mantém Selic em 13,75% e cita cenário desafiador",
+   "fonte": "Jornal do Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNajJYNjQtMHpLTGJVS3hwa2RYN3NpLThuWUF0RDRUci1pczJfTWdvR1ZnakppczBQNzRrYWZ1SV8xZGhxQnJhbUpKNndPVG1yOU9QSVNXR3dMWFpRb09PV0pkVEdGYW1SSW56Wk5uRmhFR29PSlhsSnJrZDRoaEFyNVZvYUgwU0M1YmpMT1BFM3pPaFJzd1JwVXhPMWhUckZnQ1F6YlUyUm9jdl9YcmJZWTVXT054TzNVZUHSAb8BQVVfeXFMTzVlUy1haDB2NU01OVFLb1Vtdmw0LW5McURhNjA3cE8zNS1kVHYwMHZxakkwUTNIU3lsV21FNzBsRktBR0ZLMXdBNEVLak1lR3VoNC0wSTdIMHRmOUpsM0RzYVktYWRRMnRGSTlSb0JGMVFvNEVzMkVNR1lORVRCSzVSeTNoYnNuckZiYjZOS0RCOHZfeGs3R3hyTnJFSmlhSHRMaWttc01HeEpXSEZFMmp2aC1kVjF0TzBYUjNQWmc?oc=5",
+   "data": "2026-12-09T21:57:00.000Z",
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 6,
@@ -430,6 +514,18 @@
    "data": "2026-12-09T18:20:00.000Z",
    "cat": "Lançamento",
    "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ma3yub",
+   "titulo": "GTA VI e a disputa pela atenção que não se compra",
+   "fonte": "Kantar",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaThQcDh3cGJOVU55X2F2MzBLWHZKMTVKdXlhRUJ6OGtGTzN0TUZnRkRkRG1ySFYzWV9HbW9Ja1VIeGhhLUFtbGRsRUtacVY3Z1JBRGNOa0NoNTlhS1M3OFpUM1dwTUZCNmlCemRVM3Yxc2ttMWxoNWNZMkFRc2pvU3gwQzNKeFlNYjJJODVwVTd2ZXJxOFZ3S09jMVBkQQ?oc=5",
+   "data": "2026-12-09T18:18:34.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1146,6 +1242,18 @@
    "avisado": false
   },
   {
+   "id": "jv8fa4",
+   "titulo": "Ibovespa futuro oscila e mercado aguarda decisões do Fed e Copom",
+   "fonte": "Agora Litoral",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUjhCVlJ4eS1yX1k2Yk51VTUtMDdEMndWd1NmZWhmWl9mVjVBbktRMy0wVkJWNGYtZmZtdy1nRzFjcW9jVFhqUmxvZ05YQUsyXzJHME9icDM5THFsZEhoYlFWekRyZnZ2VmRKcGpxUTBqQklzTTBDZ1YydWx6WF9uaTNRN0pPVVJDcldEZTB1MzlPekJpdk80bXdXajJtQWoySUN6M05WTG9MOTFKYTd3OTI3dkk?oc=5",
+   "data": "2026-12-09T12:33:37.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1o8o567",
    "titulo": "GTA 6: Rockstar revela por que decidiu limitar as cenas de sexo entre Jason e Lucia",
    "fonte": "gamecentral.com.br",
@@ -1769,114 +1877,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "fij8m5",
-   "titulo": "Ibovespa fecha em alta apesar de projeções mais duras do Fed para 2027; dólar cai a R$ 5,68",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcms4RDBfekc2U1RTT3R6cHJuT2xUbU9hdHQ2MTliUEJZN0gxRldqMmY4eU9vY1RtVHU4TGhoUV95eWhIeW4xUXZCbWtTY0lsWENyMGdyUU9kbC0yY3YwclROVkFpRFpNY2tBdDdFMGwtbGxTLUFuQkwzS19VSlZCWUZjZWFjTG9OeFY4RnpNVG01dWc3QmpZUHhaT3M4SWdVaGlRb3JrMnBPRFRSTWNyVGw4WTE4M3BjcWtueTV2Njl6RHFTYThlcEJB0gHPAUFVX3lxTFBfODJnZ2tfeWp4SlRveFRRSl9RNzN3YllFNWIxd2E5eFZRYlkyeXZ4UUFyM045dS1fNVp0dTlwUGZNNGxmWFcyYmk3NzdWc3g5bEJZZ0JfZV9qeGdsblVGX3RKd190MTQ4b0VUb2tlOFN4Wm0zNXZ6MnVqUlNMNmNkT3ZWaUVhSzhYSl9vcmVLVDhtaVVrNndDOGFBaVY1ZWl3X3piOUtQNXdXS01vV1lRc0E1Q19ucDVmR2VwWWxNRUdZOW5KamFWSnJnT2JUaw?oc=5",
-   "data": "2026-12-09T07:34:38.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "oio1ro",
-   "titulo": "Ibovespa passa a cair após Fed traçar projeções de juros mais altos para 2027",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcms4RDBfekc2U1RTT3R6cHJuT2xUbU9hdHQ2MTliUEJZN0gxRldqMmY4eU9vY1RtVHU4TGhoUV95eWhIeW4xUXZCbWtTY0lsWENyMGdyUU9kbC0yY3YwclROVkFpRFpNY2tBdDdFMGwtbGxTLUFuQkwzS19VSlZCWUZjZWFjTG9OeFY4RnpNVG01dWc3QmpZUHhaT3M4SWdVaGlRb3JrMnBPRFRSTWNyVGw4WTE4M3BjcWtueTV2Njl6RHFTYThlcEJB0gHPAUFVX3lxTFBfODJnZ2tfeWp4SlRveFRRSl9RNzN3YllFNWIxd2E5eFZRYlkyeXZ4UUFyM045dS1fNVp0dTlwUGZNNGxmWFcyYmk3NzdWc3g5bEJZZ0JfZV9qeGdsblVGX3RKd190MTQ4b0VUb2tlOFN4Wm0zNXZ6MnVqUlNMNmNkT3ZWaUVhSzhYSl9vcmVLVDhtaVVrNndDOGFBaVY1ZWl3X3piOUtQNXdXS01vV1lRc0E1Q19ucDVmR2VwWWxNRUdZOW5KamFWSnJnT2JUaw?oc=5",
-   "data": "2026-12-09T07:30:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "i31hp0",
-   "titulo": "Os trens que levaram crianças para longe da fome na Itália do pós-guerra inspiraram este drama da Netflix",
-   "fonte": "Revista Bula",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NNlF5SzlNTXZ4WV9ReGd2QUJ1ZjVibTd1WmNJLUNtUzg3RHM0N3NUOU1wYTBkcUdWdnJWRWNWRkZrRGNiV2JhaHJCcWx2a3ZnTHp3bVRQYjJDSlRrU2E0bUZxeDRrdDhOQzQyUHZXTy0xYUR0YlJPR0V0VVQtdw?oc=5",
-   "data": "2026-12-09T06:42:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Netflix",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1u3xhi9",
-   "titulo": "Pepco aposta na Europa Ocidental e tem como meta um crescimento superior a 10% no lucro operacional em 2027",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NekJnOGhyVHBiSXY2ZVplOTVKSFJ1c3NhbjB4ZDktVVVTWnNVYXMtaE9sMk41QXZWR2Q2d2p3el9YMzU5ZFZ0Q0tZaVUwRVFNbmFDdUM4WkI2bE9ESEpfTWxvTm9yb2stWTJ5SmNBRUVnS2NPdTZj?oc=5",
-   "data": "2026-12-09T06:38:00.000Z",
-   "cat": "Resultado",
-   "empresa": "Meta",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "dhmj1y",
-   "titulo": "Lançamento oficial de GTA 6 para PC é possível após atividade incomum da Rockstar no Steam",
-   "fonte": "Notebookcheck.info",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR0d2QUpwcDItaFBqdk00T05VNTRlelhYMnhpTjI4WUp6LVd5cHByaUZTRnB5Wmo5M3F5cnBDbnhpenlucHh5aEQ5LVpkUHdDSURaWUVSMnRmY1VZZm83M28xOTN0d1VyNGNuLWJKZzUtZ3NqQnJjY1NhTkhJRUg5cXRkc3BEQzJCdExzTjNONjRtTURUUkFhS0R0cTdwbUU1T2JLUURzLXRqYXZFU1NrM3E2MHpCUlhEc0EtMUJNTzhEakVKempnRDVZMmI4aHltVGc?oc=5",
-   "data": "2026-12-09T05:41:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1a2m46a",
-   "titulo": "Ações da NOTA Inc. caem na estreia em Tóquio após IPO de US$ 156 milhões",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaFc1c0kzc2RtendDclFqWlliTThDX1JxemRDRVJoWUs4UkRET19iUjFNLWctejVJU3Q5emZ2ZzNjS0M0QWJoN3BZQnEtdWU2eGNkelVvXzR4M1p1SldzN2d6dy1MUEFRNTZuVXRtQkNlZG1LWURXU3JSbUwtdFRhakZod3B5azF2d3JnWlAyaGVkc01HcUtUZUIxTDAtWTlNMFlGeHBsLXFiUFc3bmhuNHdqcjJINXV0UF9VRlJNUWl5MjNvS1JVdXRCUQ?oc=5",
-   "data": "2026-12-09T05:01:00.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 6,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "cadecf",
-   "titulo": "A PhonePe, empresa indiana de pagamentos apoiada pelo Walmart, passa a ter lucro antes da estreia na bolsa, segundo documentos apresentados",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tMXQtRk9NLXRnN0FLa19MM05FZVl5TGVYREt1Ni1GdEdTRkswelBIeTNMdXlLbjdpZThWVHVDMk40dFppck1xYnJPQ2ZPby1IUmlvTUJvbWpJeW4xbWFXUlNTRG5yRjh5eUUxU21zeDlLZUxySVlV?oc=5",
-   "data": "2026-12-09T04:30:00.000Z",
-   "cat": "Resultado",
-   "empresa": "Walmart",
-   "score": 7,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1b2qhtc",
-   "titulo": "【Resumo Financeiro TMGM】Ações da Micron caem apesar do potencial de recompra de mais de US$ 130 bilhões, com os papéis 45% abaixo do pico e negociados a menos de cinco vezes o lucro projetado",
-   "fonte": "www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON2VGYTVqQ1ZLVWJNTkpkMWI2ZWZ3ZUFQeXdDaUJyYkU2RmJ3YU5rQ1ZQaHZEMDJiaGJGbG9qNWJOMHpGbmdJM2xwN1k4WGw0R1ZRcTdFNFNvWVdJSFd2QUpkMGtvZ1BiM2ZkQ2JMa3U4c3RPLUZKRHhGb0ZSaWMzNE03MDlSalk?oc=5",
-   "data": "2026-12-09T04:28:04.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "oem4ga",
-   "titulo": "Copom decide Selic nesta quarta com foco em contas públicas",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPenBLZGIwV3kxb2RjWXRCWU82VUExVHNHanh1ZDlHVFJiMGd1WEJxWGtKaE0tVWU0by1URnRDRm90c2dSNDg4cWJuYzBDNkQzNEpfSWtiNy1HQW9wUGFFY1BCazNFUlQxRGNtMWFBSmlsS2xCaTFVdHVqRkFSNnlwQ1YzRlY3M2E5Vjd2R3RFYzJHV0dLSVZiQg?oc=5",
-   "data": "2026-12-09T03:38:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
