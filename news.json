@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T00:30:34.962Z",
+ "atualizado": "2026-12-09T01:00:31.162Z",
  "agendaCal": "2026-12-08T21:30:30.915Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -90,6 +90,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "icxyl2",
+   "titulo": "Sabino estabelece recorde da temporada e lidera vitória do Suzano",
+   "fonte": "Web Vôlei",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhaDMzWmQ3dXdBQjZwOXViRHFVY1dDZVN1R1UxSVh4VUNrd2tWWWRjYTd6TjRldmpZUS1mRGQwUWk3RXQwN2gwa0RrUGVudUZEem5yT2ttc3R5aVhHVWdUdmR4bkloY3ItSE5NY0M3NFVhS1k0ZGfSAXtBVV95cUxQY0NQampmOGhNTElmUnNtbXBGeU15QW1RU3N1TVl5RDJ3TVA4SnRLelR5a3ZxZ3hSRkMyRDk0b0d5N0loekxFZmFodVg0enVzelVkdExTUEc4OVhNSm9Oc1liM0JBNU03RlFWUm4tTkVtR0d6Zk9JbTVEZ2c?oc=5",
+   "data": "2026-12-09T00:45:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Suzano",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "vgmh08",
+   "titulo": "Futuros dos EUA recuam com alta do Fed e Nvidia em foco",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOWxNNW9JaXhabkl5Z0xiYlVUUE9nV2ZtVG5wTFAtbjNGUzVVWGhDaHIzX0JVMHJLZHdjRWctdWdLNl9fXzdCbW9vMFZnUE1HdEl0SFBTUmlZb05MOHN1Q1VJRXQyaHhPRDBnUC1NTjRLREhJX2R4WGt3ajA4YUpYNTd6T2NrSmZBak0zend5YXlVd0JMN28yTDdMSzhQVC1BeHVkLWY2eWVSWUFoS2hoeQ?oc=5",
+   "data": "2026-12-09T00:38:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1kpcjx8",
    "titulo": "Tesla e SpaceX: impasse sobre preço e controle aborta fusão",
@@ -533,6 +557,18 @@
    "data": "2026-12-08T18:48:42.000Z",
    "cat": "Lançamento",
    "empresa": "Microsoft",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "siwfoj",
+   "titulo": "Anthropic proíbe Claude de ajudar a quebrar criptografia",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRVMwTVotdkRVM2ZyYnllcG4xZGZhc3lfZFZ0eWdUMkhyMVZGUXZZUl9DalJsVHRUUDBibUlfb0lPbHFOS2diQWZaeXpJOFZFc3Z0bkVPRWtmWGxVX0p5dGRWSzdmYWNRbk9mWkdaODlPbHRVUFBOb3M1NThWVGRfMmpGa1lSZ3hFMXVKODJtaw?oc=5",
+   "data": "2026-12-08T18:42:02.000Z",
+   "cat": "Regulação",
+   "empresa": "Anthropic",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1857,42 +1893,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "19o48su",
-   "titulo": "Wall Street sofre com tombo de Tesla e Nvidia às vésperas da última decisão de juros do Fed",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHd0aklLYWFXXy1IMFFaaGJzdjlkeUdJS0tUUlhUeWhSb2F5Nm83YkhhcVJ6V0dTd2ZUUkw3OXRCcVBUbFd3MURMTVpzazNqN0RSa21DQ284OTdyUElyQVl2N3pQNmtlSXl5TVFNT2tTT0VWa0hvazMyNnZ2UGVzR3RiTFpiMVh2MjFWMW13V2lQNjZZU3lkTjBRNUU4NXkyWkFvamZFREdIbzExdGczMEZkajBIbVRvcG5ra2wwSdIBxAFBVV95cUxQS3h5d3NSSDBSR0lFSWN1ZjhKYUE3UmlKN3ZCUVJCcUp3VzdxQU5MVzhBNG1mQjlEQmY5bzJBaTR3M2FrRTZNd0pVZW0zNE1lM3ZxaElJTWRzcDlpVTFhMFJjRE13QW9meUV6dHVWZDVJR2pPUUJ4YmxMa2pya0tEdUtuU1dzR2lDOHhVbXRlZ0xSLWozT2VzV25oT0FSd0htcVVfVkhIMzN3VTJRbUw3OTRxcDVxd0pwZmV2bmpnWmxsUFZT?oc=5",
-   "data": "2026-12-07T21:22:44.000Z",
-   "cat": "Mercado",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1yw6tgx",
-   "titulo": "Petrobras e Prio arrematam 1,5 milhão de barris de petróleo do campo de Búzios em leilão da PPSA",
-   "fonte": "TAGD Advogados",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZWtJMFd5c3REd0V0UGVrcjd3VUJsSkJnSTB1ekV3aTdFYkRLckd1WWJkQ25DcDN4S2p3YUx2Vml1RFRhVmd6cEZMNXg3czdJMHYzZDNfMHlMY00yclVKR1JQVzhrT2NibW5fVGdhTDBNWkJGcFNXRGUxS2plSlh2TmF3NTBKTFdwcXllWkhhdVhVcThoZ0laNGd3VW1ZTzJwbnBkdDNpRTZFZGgzRE9fVzB2WUo4bVpiMEV3?oc=5",
-   "data": "2026-12-07T21:21:39.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "110dl9i",
-   "titulo": "Acionista processa conselho de administração da Nvidia por reconduzir Jensen Huang ao cargo de CEO",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSFpKQU9kN1A1cjZjQ2k3UER5LWQ4MnNudjV1eU9iUl9iYnZGSk5TNzBWSDNKbXBsekIxR1FMTmJrWTdjUzVSMjE0NDJTRG5HWC1rY0Z6NXpoMGRkV0Robk5zLU42d2NUbldfRkZBU195N0s5bFp3TklTeFZOancwZDVxSWF6YllDcGdRNVlNSEJOa0VwbWFBc3R1cTh0UldCMDh3a0NnOEstWkFZcUVzRjNPTXlVSmNfRlBKNTBQNVBaUG02d3lKeTRGX3NSRzFWNzhtXzJ1cldRY0lMS0haaHY5dHZOempVaW9TMNIB-wFBVV95cUxOYmtWX0lKT2szQ3ZpUHFIQjhYQ3VVbnlKakt0Ykxzc1pZcURwdUlBTkRfbmRLeU1LSHpqdDBGLXVSb18wSmpaOWd5bnN2M053dDFsZTFRU0V0ZmZXZEdiUlNhWVZJNDBneHA3OWtkYnlkaXFCNDllckU1NEdLREVyalpDTFVXZWtuREtxeEhUd1E1X050TllVTS1OSFF5VzFFdElBM08zNGdKdERPSUVFV0x0Qm10MlI1SGdmYTJXRjhjRFFaSFM1akZxNHRJbGd5dDFyUVd6N1pTOWF3SnF1ellOVllkNGhabUhpSEhEUW0xME5hTDRZTm5uZw?oc=5",
-   "data": "2026-12-07T21:15:31.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 9,
    "marco": false,
    "avisado": false
   }
