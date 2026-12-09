@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T10:00:36.862Z",
+ "atualizado": "2026-12-09T10:30:27.665Z",
  "agendaCal": "2026-12-09T10:00:36.862Z",
  "eventosAvisados": {
   "dig|2026-11-20": 1795168829696,
@@ -50,6 +50,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "1t8r72t",
+   "titulo": "Emissões ligadas a grandes produtoras de fósseis batem recorde; Petrobras está entre as 20 maiores",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZng5ZDRXZ19hS05EbFFZZWVkSUxYZ1dYRnZZRGItUUtzMm8wa1Y2cDRLS0dBeERIV3VmMjRKUlNCcDZlaGZqOVlLZXg3LTY3d0RNX2Z6SlFZYUs4TGJaYTlrMFJxcmNvd0RSSG50X0Q5MlQycndId2hRS0tXel9iZXhES0JvWXRKVm0wWVdDejFDczRMOG9LRnZzc9IBqgFBVV95cUxOVnlTQU1fQXZ2Yk0wMlVRTjJCaTVVdy1DREppSENsUThhbll1anNqN05GM0hEZ3pNRmJndUpPNDk2dDN0MktzRWZ2ODd5aEk0QnJJWllIYU04SlB6c0g5NDAxQmJMTWY2dHc0ZWxLbm5kNE4zVEdNWVBaYTV6TWRwRlRPcjhJSm44b2pKR2wxVmF3cUpGNW1OYmo1Sm5OZXIyUDFJdGtRWVM3dw?oc=5",
+   "data": "2026-12-09T10:13:17.000Z",
+   "cat": "Movimento",
+   "empresa": "Petrobras",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "7en2ae",
+   "titulo": "Investidores sauditas estudam compra do Manchester United",
+   "fonte": "Poder360",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTm8wcWhaeXhOcVd1eWpiUWpXa1hHNktMM0ZtSkZIbmpfX2F3d2NxNG5VaUdYMUFacU8tNU1HbVJJVktNSF9RdWlYckRTMV85LUF3S0otdl9ja1hTZWt3MG9xTXJmWDVpdFJsMy1wRXIxN1JqZ1VscHd2NFRndWx0ZDR3RlFNbzBObE9rOXZqYzlVOXVoUGtzdFhKdEk3UEktZXU3Zg?oc=5",
+   "data": "2026-12-09T10:12:41.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "xvvfwa",
+   "titulo": "Day Trade hoje (09): Ibovespa sob pressão em Superquarta com decisões do Fed e Copom",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaEFKZDVMNW5tNzZvWnpaRGRIdXVxemtsVnIzX05QLW5WUkczSWk3d0k0eWs0UzZOb2JONXdzVHVMMGZVT0kwYUVsRmFYeXNJeU8tNzJRVDBmTUcxRXNIZG9PV0JkWnF0TGk5eTZZMG40Zy1tUG5Lc1ViRlpFWDNQd0V4UkJiVkxr?oc=5",
+   "data": "2026-12-09T10:03:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "16sp83r",
+   "titulo": "Apple contesta multa antitruste de US$ 2 bilhões da União Europeia",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc0hVM0J5THZOOWNqb1VkRFh1Vm8yVjBHWHRtNTBZLXRsNUpUaVJwRHkzMmdQOFVfWEZZcTcxZmlJZmpWVG1QV2E3bVhpaWhJcXhseXhvSlMwUk1tU2hfclVQcU9VNmRFTFcxSXNwcEFncWUwWjlGQzVzbHRRamRpMHMwSE54WlNEOHBiaEpTQjFJbHVFQ2JWTHBHYmYxZTFsWjhMdVNONjdIY1g2MDExRXFUZkJMNGdzblBMd1Rn0gHMAUFVX3lxTE9VX1lQS055Qmd5R3dLcXdjOE5wU2ZVYWZRYnpNY2NiZkRBTkdmZWE1R2NlSTE1TVNtRURsSFREa1YteWxGc180Z3QtUDJldFNnbkFMeTA4Sm9kam5mM3hBSmtkSk9RaUV6VV9qbVdBTHZiTVdtdy1FQkZjVzJGZkkyUmdtLThzYkF5bzBXY2R2TW1POTk2UmJBc09Wb3FqYXNfU2phNHQwQWs5WklLRVgtWmIyeEY3WE9iVGJrYW0teHUxSXYwbkVBc1JaYg?oc=5",
+   "data": "2026-12-09T09:50:18.000Z",
+   "cat": "Regulação",
+   "empresa": "Apple",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "w26tp2",
    "titulo": "Super Quarta: Copom deve manter a Selic em 13,75% e Fed deve elevar os juros",
@@ -107,6 +155,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1j8a9jd",
+   "titulo": "Copom define a Selic em meio a queda do PIB e inflação acima do teto da meta",
+   "fonte": "Acia Araçatuba",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYnVGd1NvcDJlMzdlMHBaVy1pUlBuTzhpWnhfdjhuYk9vMEoxNXZpZkRsRldLVmVIamN0VnNxQ2FRdGRtakJxLUlibGdQSDdoM3JrQmNhZmFuM0JtVXJBdTl6UUxGRVdBeHkweFpwRUU4SER3blNvTjI3akN6NnkwNzlOanFrLWZmcjdvaUZhLVJoYjM2SUVNcQ?oc=5",
+   "data": "2026-12-09T08:40:46.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1790,66 +1850,6 @@
    "fonte": "Migalhas",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRFlYVHhzeFgtTmZ4VE85QjZPdl92TXlKS21wdlJIaVNUMEU4dmFBNjBkOUdQbWVfd2ZCZTVuMS1TLXpDR3lCc2ZtR2c3SC1NSXFlaElEMWIyaWtNSmc1OTdNUVZoWlNWWDNkaGQ4a05xUy1rUHpnal9qZ3ptX1FsZU5yMWtqVG5BWUpGQ3dGb1RkY2xKSEphTVBvOTZhUVZPSE5RNkpXTElPVzgxbS1FN01xcHJBZkttOUR0Z29JUmY1RFN3VTdVMkwwZUtIRmI5QmpYU0RiT0lqdG8w?oc=5",
    "data": "2026-12-08T10:20:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1g8t2nr",
-   "titulo": "Por que a Tesla e a SpaceX, de Elon Musk, desistiram da maior fusão da história",
-   "fonte": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GU3dsUEFMNlE1a3VqZ0ZuNkZLa2lRMU1JT0t1ZU1KMmp3clBjZDlpQmI4ZzV4UnVFdXdkNTV3Y0JNWEZYZGprNENEcUNrd3pSUXdrV1BPY0RrSlpFdnBrMHhKZ9IBaEFVX3lxTE9Dd3Noc2VDOEZjZVZsNTVKUWhSaUZ1ZFJzR3BUMTBRV0IyOFBQU1BTcFNRQUxuZ1hLYl9PUVdXTE9pV0ZjdUM2am44SVVHMkZwTHg0UWxuUFBKZmdDc0ZOVWNObkhrV0h1?oc=5",
-   "data": "2026-12-08T09:52:06.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1hiqt1v",
-   "titulo": "Lula indicará Rossano Maranhão como novo presidente do Banco do Brasil, diz o globo",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yYVNoT3pHTWdpLVBTVk1Yckx1LW5qdkt4ODNWNVp2UElLbVNYTUNOT01haGNaZUNGbGduY2lIS1R6S3FFelJpWE11SmRSTzVEdFNncEZrT1h5MVpUOG9UUUNTRUZpMmI4QWJRbGY5OUdydTR1NnpB?oc=5",
-   "data": "2026-12-08T09:46:19.000Z",
-   "cat": "Liderança",
-   "empresa": "Banco do Brasil",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1mrg5vk",
-   "titulo": "‘Um Mundo Diferente’: Brandy canta a música-tema do spin-off em vídeo INÉDITO; Confira!",
-   "fonte": "CinePOP Cinema",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUHBhc3BReDU0R3VLaHZ6eUlIbU5kSHlaN0p3aExKbE8zczJRalpkQnQ3eV9HbmhiLUxmWG9SbmtNelAzRldMUFFTNWp3TC1lX0ZKSnA5QWY3RHpmc05kYTU4VmlhQzBFM1JRY3FZWThBMndyVWhyQ1VTT0ktMGFuWkVnaXlCaFZKRzFySnRJN2kzOXR0aTY2QzU0UllTdFVCTjkybnc1bzgwWWNJQUdWTlp2Yw?oc=5",
-   "data": "2026-12-08T09:43:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xjb2uk",
-   "titulo": "Incerteza na Nvidia, decisão do Fed e preços do petróleo: o que move os mercados",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSk1IWTRxZWVVZUYxdlZ3WmZ1QXpHUGY2UnpjWDVOMXU5akd4Sy1ENGcwZFZFeGplanVLaWR0a2c1a285X01TWVFJNlA1Rkxxb04yeVVKbm1PMHpJdWNSTGlOUUo2aTFIa1BsWkl2cm1RZGJHOFJqVmJWTTNmazNmbDlsaV9KbUNwcUFIbXRxdFlHcW1ueXJDaG03NFNVVmNYU294MXctb1NEWFV1d0xWaGQyZ0VYY0JhODhUX1B6SHNlVmdacjI0SQ?oc=5",
-   "data": "2026-12-08T08:58:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "4xdp2u",
-   "titulo": "'The Sims do crime': por que tanta gente joga GTA VI sem pressa para zerar",
-   "fonte": "UOL",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLUhyT0cyNkl2TEdsY3pSd2pLUW9vZ1cyOC1EZUx2T05pWU5xekt3bG9oaWlHdHlUUUYxbU5wYXB0Nmx3dmh2SU1NWmZwWVhpZERqQXN6T2VfamtRakg2UmNsaVpTSC1pUmUxc2ZUVG1Jck1ZTFd0bnpWRHBKT2Jud3FFUi1lWGZ5QWFqaUkwa2RUX2gwaml2MWNZTk5jMkktemJEUUU1bGFPRHY3eUdmeFdNYlVFbGN6aEdyTkpJRWQ3MjVk?oc=5",
-   "data": "2026-12-08T08:30:00.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
