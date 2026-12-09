@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T17:00:33.023Z",
+ "atualizado": "2026-12-09T17:30:27.693Z",
  "agendaCal": "2026-12-09T16:00:41.623Z",
  "eventosAvisados": {
   "dig|2026-11-20": 1795168829696,
@@ -49,6 +49,14 @@
    "manchete": "Fed decide juros nesta quarta-feira sob pressão de Trump e expectativa de alta"
   },
   {
+   "data": "2026-12-09",
+   "tipo": "Decisão de juros",
+   "empresa": "Nvidia",
+   "origem": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZ29CNUpaaVprbW9zQ1I3N05DTjhORDJfZXRRVVo0Z2xjenlwRnN1THN4VU1iQTJILThTUFJiQU12OGp0a254c1VaVXNfZm40ZWM0MklzMGUwb01DOHJva2tJYkhNSUR2U2dqTVFRVFNrZUNCSW1hV2hqM25BRmtibzV0MVd4RnpralpENGl4SFE3VmRtb3lwbm5xYlZGcDJsclBrODV6Rl85TzNlMjkzSW1LQTZsVHFyLWRzaGFVd21IaFJzbUHSAcsBQVVfeXFMTlVyZ2xVaF9hZGx0bkpBM0IzUXlVMy1fV01WX3VKd296aGU3OWVjaVFRR2FwRnNvVGRWM3dHVFJrVDdzX3BiNmU2bUVYLXJsUjROQ0loU1hfZTNXYi1IUGdpRlNqcHRISFE4SUFjLW9UdDZzWk9vQlJCQndzVkRocFBNUlFWMElRVklfQlZ6MGJTd25kSWN1MzhLME5PVk55TG9xSkZtbVVmNDVRMkdSZWpma2ZTQmZaZ0lJQkUxOGNhbjV6M2RTSW15a1U?oc=5",
+   "manchete": "Dow Jones hoje: Wall Street vira para alta com Nvidia e expectativa por decisão do Fed"
+  },
+  {
    "data": "2026-12-12",
    "tipo": "Estreia na bolsa",
    "empresa": "SpaceX",
@@ -58,6 +66,66 @@
   }
  ],
  "itens": [
+  {
+   "id": "11j0rhz",
+   "titulo": "Google lança o Nano Banana 3; confira o que muda no novo modelo de geração de imagens com IA",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWDRfRmxHNjhjMGVlNU5BMkk1Mlhlb2ZZMlEwaUVFVDFMRXdnd0M5VVNwNXMxSkt5Rmo4bjdXSnh5S1gwVnhGcFY1YXNpWG9yVmVxckZGRUdCUHI4QW94eThManF3RUJ6dFB2cVNVMWxLdnBRVzR4VnY0THVpQjJRaVJWRDFSY21JZDhwME1QNzBLRWUyczdxN21YaGVXS1hmenFWVm1kZGItVFA4dVpNQldFWkRGdnlUTlV0ZUpqWE51NmEweC1iUG5ydDhuN2hqamhkeDFZY0duQXRVcnFWQVN1b9IB8gFBVV95cUxOZXBnWGE2YVB3MFU2Y2RBN0tsamxDUlRib3hUbklONHBUNzY5RlptN3Rya3h0ZURNVEFKN3VsNEZoblQtZzZVczV5eU5lMzVzaE5VQmE4VHgyMlo4Nlo4WWZFVWZyTW9vWnRqdkxycC1FYUhpaGpWbFZzalZrOGkzSWxyMk9yenlidWFlX09wNDc2TXdJTGMtQ18yRW41VkVfakVmLXlZQll1SW9pWGhsS3lCempQTllXTFRxRmNyT0x1YU5DdjdVc3VIT2hzRDR5djhsVnlMU2d4ZW45VHZDaVA3TUM1Mkpid3ZGWWlUQ25BZw?oc=5",
+   "data": "2026-12-09T17:11:29.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "7odgef",
+   "titulo": "Petrobras diz que Logum chegou a ‘ponto de inflexão’ após anos de prejuízo",
+   "fonte": "Jornal de Brasília",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPczVsc1JzTTlVaFRCazJNQXRLWFNnTlhBelowY1QzTHlhODlIaklSdXBKTlZqVmU5SkFkX2d2ZGZsempoLWRLZjQzdzN6REYyZnB2WGZvYWp0Xzgza2lWalhXNlhwbnBRZWY2YldGVEhnTXVtbzAzUVNDTUhWYllMMkpuLTdHVnV3Z1E3U3J5dzFNSElHanluSi0xS0ZwTVc3Nk1zT2FsY1FRQVRIc3QwNHItS0NFaHdtblp3Q0gyTVI?oc=5",
+   "data": "2026-12-09T17:03:26.000Z",
+   "cat": "Resultado",
+   "empresa": "Petrobras",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "zh7j3f",
+   "titulo": "Reino Unido investiga Meta por bloquear outros assistentes de IA no WhatsApp",
+   "fonte": "UOL Notícias",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcHF6anhOU1M1RkhlWDlTZ1FTMDhhQjBUVmwxcWdpdG9URFp3VVJsR0VERXpVcklfZDAwck1teVZqYVphM1BYRkc3WUdYSGRzbVVtSFBWZTF5c2tpZTl0VGxFQkFxdkJiWS1veUpBTTU3dm1acEVYdXJRbmt3R0hITU5IV0txQTlvRDFac0FpcXN0X0xCaTZ1eFpmeUNfd3k1Q3owWWYyNEVfWUVHWW5hMGFfRlBjZDdUbVJoQ1dEYVJ6MUxyRkxsWk1VbjNvTnRSOHprOUZXOA?oc=5",
+   "data": "2026-12-09T17:01:31.000Z",
+   "cat": "Risco grave",
+   "empresa": "Meta",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1yaw2rs",
+   "titulo": "Banco do Brasil (BBSA3): eleições pioraram calotes no agro; 'criou-se a expectativa de melhores condições'",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMUhNXzRMMEJNTEZBOC1zRUQzOXBGS0piU2NXWUVjeXVaazZaMTNncGphMDN1eEFGODcwZk5XdnkzQi1pM3czSGtyNzJSdXdPT3pITjBBdEgyNFlxeFp0eWlXU0dNX0VKUGpQdG5CWmItNTcyZ0tYaVRvUlBQN05TZFRYelhyWHQ4bnBnQUhmZTFkU1VaeTNOeUd5aVZSSldfVjE1U1N6dWs1cW1UU3l3MXpGYTdSaVFpN19qSXVtV0dVdDhLSEJDYVJjQQ?oc=5",
+   "data": "2026-12-09T16:54:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Banco do Brasil",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ysup5s",
+   "titulo": "Apple TV lança mais um teaser de \"Neuromancer\", série com Callum Turner",
+   "fonte": "MacMagazine",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdE9ZYXRQNEpTZVNWa1REcFJObms3MExydmZaN05jTllIbEluNmhhaW5vS2M2REtZdDdJUVJoN3NsZnJtUW9OMGdtNjMxWEFkLU5pWDdHM1AzeEx3OXJndTZGNkFaM0lzS2JVOUF1SktJM1VRN0RDVTVfaF9xSGNUU1NsWmQ5azFudURkWUUwLUg3alpzNmVrSkg4YU9aWGxlZk9JaUVJdUFxRnpZQmQwNXFR?oc=5",
+   "data": "2026-12-09T16:49:39.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "11q0xu",
    "titulo": "Gemini agent: Google lança IA para Workspace e Slack",
@@ -91,6 +159,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "2x3wyr",
+   "titulo": "Capítulo 2 de GTA 6 podia ter sido muito diferente, revelou a Rockstar",
+   "fonte": "IGN Portugal",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbU5aSUVfN3J2eDJDcE94MDlnVC14c3dER0Fub2FoUERvRktZYWRRV3c0QVY2VXlZRWZ0M2hjRk5GVU1GcURlZm5PY1BsM1dlaWpWVnotd1dNVUZTdTlGY19pVnA4SzlGd1ctZllOLXNzMzZrLUg1ekJjQjlQZDJYTEUzbmF2cWVNV1JsOF9CaE5pRm5LWDgtVU9uOUdYeXRKVkdvcUp3Zkh2YkNFend4eUdvYV8xZw?oc=5",
+   "data": "2026-12-09T16:18:44.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1788,78 +1868,6 @@
    "data": "2026-12-08T18:48:42.000Z",
    "cat": "Lançamento",
    "empresa": "Microsoft",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "siwfoj",
-   "titulo": "Anthropic proíbe Claude de ajudar a quebrar criptografia",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRVMwTVotdkRVM2ZyYnllcG4xZGZhc3lfZFZ0eWdUMkhyMVZGUXZZUl9DalJsVHRUUDBibUlfb0lPbHFOS2diQWZaeXpJOFZFc3Z0bkVPRWtmWGxVX0p5dGRWSzdmYWNRbk9mWkdaODlPbHRVUFBOb3M1NThWVGRfMmpGa1lSZ3hFMXVKODJtaw?oc=5",
-   "data": "2026-12-08T18:42:02.000Z",
-   "cat": "Regulação",
-   "empresa": "Anthropic",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1def82l",
-   "titulo": "Samsung negocia compra da Modexus por US$ 15 bilhões",
-   "fonte": "Revista do Frio",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSTdLWGpTcDhWNGRldWFWcHN2MXZoQktIU2tkek1Tb01yajdsWEdOTU5sVXJCWXlGSzU4bkNsNHZETjZjTWV2UnloLThHelBaYVZnZURSbGFtVmVRQ1JjQTZqdE5ZNkYtX3E4UF9KX3dzTk9WcmhKNDhsYW5ZWWVkV19yelBXS3lC?oc=5",
-   "data": "2026-12-08T18:32:16.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "zu1x10",
-   "titulo": "ETFs de criptomoedas na B3 tiveram captação recorde durante crash do bitcoin",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOFRvcTFBMUZlVXpiWFRGek9SbEl2RE1iODl5RC04M2hCbXR3ZmVYWlAzRXZLdUw0Rk5HSVZxdThFdU5yV0hPUjNMQnQ1am01RldDQ3hVWTlmR0oxRnBKRjllZjVRamJ6dTRySTFSMi1aZUhMa0RQYTlpbXFEMDJYbTdpSC1RMUpoZlozQzhsdzdZVDNNWUFUY3drVmpYX3dLamFjWjM5VnBHczB4aGo4aQ?oc=5",
-   "data": "2026-12-08T18:31:24.000Z",
-   "cat": "Movimento",
-   "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "77ip8u",
-   "titulo": "Google lança Nano Banana 3, que permite editar cada objeto de uma imagem",
-   "fonte": "Tecnoblog",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTnJOT0pUOE5OTWJ2c2U1WGZVR3lXbmJlZlplQmpjeFNvQ0twSXM1ZFQwY0pNeUc3bXJVWFFUVC1xQVhKa21CaDhWclRaNld5ZHNPVlRKRVh1S0lWYmZ1QjFUdkktOVRqSGtreWFXaVluTnpWejlFSHE1REpTSFdpcktNYnJOXzRZNGo5Y2ZkSXNjOGZVY3hWR2NZcDl6UTJCY2htMUptaEs?oc=5",
-   "data": "2026-12-08T18:31:18.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "eouh7i",
-   "titulo": "Com prejuízo de R$ 7,5 bilhões, Correios insistem em compra de 63 mil computadores",
-   "fonte": "Revista Oeste",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON1Nod25pMGxodEFCYXdnNEpvZ0Z4dzZJVElPRzRPYmpXWEM2aU4zam9peVpIdUIyUVM1SGxIZmpCY1VNWlhNdTJITFF3S3gwTUNDenl5cnJoS1FrZW5ObHdzNmprUWxIT2tSc2JLYmwzQWdackdEa3VQUm9xTUdUbmNDYXhNbkZfbDN6eG5NcVQ5U2lGT2lhM3NwUWh6RHRGZ0t1TFZpeXNHVlZfY2NVUXVyTG4?oc=5",
-   "data": "2026-12-08T18:10:49.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hcdeuh",
-   "titulo": "GTA VI: as 5 instalações submarinas da Burg Industries e o mistério dos meteoritos",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa00tOEMzanpPd0hXbG1BUkNMZkllS2gxUk93UEJlN01nMUgzOTQzSDNXZEFEX2lkNDJSRmt5RERMOV9XaWgtRjBMWUpYY3ZxX3V6VjJNa09KelRkVTI0RUhuM214YUNRdmxkamFTdFFYRlNhTU5WTUlYVDlaTTZRS2tyNA?oc=5",
-   "data": "2026-12-08T17:58:42.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
