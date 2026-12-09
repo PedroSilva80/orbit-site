@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T23:00:35.228Z",
+ "atualizado": "2026-12-09T23:30:28.017Z",
  "agendaCal": "2026-12-09T22:30:29.097Z",
  "eventosAvisados": {
   "dig|2026-11-20": 1795168829696,
@@ -75,6 +75,30 @@
  ],
  "itens": [
   {
+   "id": "1q21hf0",
+   "titulo": "Por que o trimestre recorde da Broadcom deixa em dúvida sua meta de IA de US$ 115 bilhões?",
+   "fonte": "BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpM0JTZVYtU3o1MHVIQ0YxY0J2UkV5WVloeUJHbGRPNFY0RjNPV0NlNDRlZkE5OWNTeUhpeGJwWFhKcVdjWk9ZS3ZteGV5MG93R2s0dDY3aUVsNjdVblROblo4d1hRSy13TDJoM2VKRDVSVWk4eHJDMUF3?oc=5",
+   "data": "2026-12-09T23:15:49.000Z",
+   "cat": "Movimento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "kp1g1e",
+   "titulo": "Quando GTA 6 será lançado no PC? Movimentação na Steam sugere anúncio no The Game Awards 2026",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRm1JaFNfTVh2a1ptZHd6ZUhUNXM3U3JPTTc0OWNyU0lqaS1QZXdPWmp2TmZzelU4SU1CSmFNVHdFWEpUbk1DMnlMVkYxVThSVWlXQlh5MUU1UFc2TmhWUTh4bndEcmttTW5aQk53cVdRbm9aT3RjeW0xWVBfazVmS2ZFdWl5UVlLYWEtb2lLb2lrTEJHRWUzT1ZsM2IwZGRReWlPN2xYV0RjWjlMUi10NDgzYXA2UVVOQkc3TnJLTXhpbktDdDl2VDdVRFpmc2FJ0gHWAUFVX3lxTE9GcC1SeGkzLUZjTzJmQnpTNHhTekZFSUpOZFN1NERUUHNrT0J2TFRpa2hlNE5XY1RUMnI0MXlqNVB2VDNSMTNwM3lNZXNud1pNR1NRUTBFN0VMZm9ld184MHlFakZXTmVEOXU3Ujl3OVgtcE1yZ1FBUUtab19tdGhjeG5Zb2VBcF9Xd0JhdXdZdTFHX29CbW82WVhsQm00NlA2YjVybVJJejc4cEo4Rmt2SDVZZ0xsOHV4VFRnVHZPaHhOUFUtci1kcHo2QU5kcUNpdUJRYmc?oc=5",
+   "data": "2026-12-09T23:15:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1qlj9ji",
    "titulo": "Selic a 13,75%: Como o Ibovespa, os juros futuros e o dólar devem reagir ao Copom",
    "fonte": "Money Times",
@@ -131,6 +155,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "131obo3",
+   "titulo": "Polícia localiza denúncia de estupro contra vítima e investiga relato de abuso feito por adolescente",
+   "fonte": "LEIAGORA",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaF9tUUctSEl4VzNDbWtQdnJSa3ZZN2dtLWdQNXl0MnBZYjAxNm0ya0xJcXZkSXRUQTlqTE9lbnU5cUdidTIxWEpkU1dwX1k0NUFpR1FQTmRHdkZocnhianQwaGw3ZS1OZlR0dkQwdFZHTE9PNzlkSHVmTkM0RVVXRkE4dFh6RjVoN2hBS2pyRlB4UzdWakNvdGFYY0haWC1DZ0xhaldVb3ZjdnUxZ2pvTlNMMWY1UjhYdF9jQl8zSFZWX1k?oc=5",
+   "data": "2026-12-09T22:12:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Localiza",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -275,6 +311,18 @@
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "5otsr",
+   "titulo": "Ibovespa fecha com primeira alta de dezembro, após Fed; dólar cai a R$ 5,68",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZTF0YmlUems2RWE5akp3NW5YX2NOMzVhYTMzOExrTW5UZzFyREpPUU9GMUROSnRoOEJNLVlnRFh5eldBU1pSV2sxLUVBQmlreDczaGtrOXplYWcwUEszalNhdVdxTEJ6UUtkbTVoZEtxcjVPenlmRVl4YjBMc3dmTWF3U0tORlRqOElLMGlxQQ?oc=5",
+   "data": "2026-12-09T21:27:43.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1829,54 +1877,6 @@
    "cat": "Movimento",
    "empresa": "Google",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1glngcm",
-   "titulo": "Copom vai fazer preço? O que fazer com renda fixa, Bolsa e dólar após pacote fiscal",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON0Vuc01idDVBVjVPbnRxUzBEUFNUZzIyb1VKYm5JaUdpalV3UEZtZEw5blp5aUZ1eG5DZXdQSGFiTWhuWDlMdUxmYjhnaFR5Q2Q0NGQtVkd1QjdiNEliYjdEakM2NGZUMzlya2pJY1ZzNmo2Q2tuWGJqdkdUbEZOVFFkTng5QTlPeUg3c2RRZi0xU2c5WDBtd1o3VTNaSU3SAaQBQVVfeXFMTTl5cnlQUnM1TzhaWmdRcWVqeTdrRmZZYjR4Vlp0RUctT3JGVEFTZmhBdF9fT25LbzlCd0F6VkVNWkJxUzR0bGtyWWYyQjFGV1MzSHpDZWhXbTdyeTFnWjIxWDlpZFc4b0xqTVo4elBiSmJvZTE5dkZpOUxLUkZPOFFwNklRU05td2Rtd3dacTg0VTllSDlXQUsyU0d6dTlmamJZRzU?oc=5",
-   "data": "2026-12-09T08:00:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "14rzcan",
-   "titulo": "Última “Super Quarta” de 2026: como decisões de Fed e Copom podem afetar o mercado",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT2dXZDdkZXFNS2FxSVB2dGhMeFJKMzB3VnZBWXBkU3Y1ZlgxOVc0ZVBzTTdHVXE2dFBRNWpqcXc3b01DRFY1OS1fMWhpMUd3VUJTUDN5TzhhR2Jlbm5UbWtmenI0VW5pdHkyNk4wMFJxb2xmZURsaUpaNlpNZ29fdHVEOXRKdmdOalVfaWF6SDJva1VFUkVHNWZMaVJTNG4xX3dIUlBfMVdkMHMzdWNpc0N4T0YzeGJoY3lxckJmMNIBxAFBVV95cUxOZVRQTXJlRHlEZkVoY2JHeW5UQV9EMFp3Njk0SjNHZE4zemdhcENjeDBwS2hFVVJZT2RiTHBUSUMtU0pLVHl2WlJhbGJkaG9qcXlLME9GMW9oUXQxWTVXVUgyd2trNFhnS2hOQnB0cGdVczlZRk1YaEE0X0NURXlUZE1WWHRQbWxVY0JYTFJXbEg3Wkc5S0N4N00wNTBhdF9QVkhZenVVc09yOHRVUUxmLXlXaXdpQmwyanRaMHdLaE52aVph?oc=5",
-   "data": "2026-12-09T08:00:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "12a1eix",
-   "titulo": "Dow Jones hoje: futuros de NY recuam após recuperação, com foco no Fed",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZ29CNUpaaVprbW9zQ1I3N05DTjhORDJfZXRRVVo0Z2xjenlwRnN1THN4VU1iQTJILThTUFJiQU12OGp0a254c1VaVXNfZm40ZWM0MklzMGUwb01DOHJva2tJYkhNSUR2U2dqTVFRVFNrZUNCSW1hV2hqM25BRmtibzV0MVd4RnpralpENGl4SFE3VmRtb3lwbm5xYlZGcDJsclBrODV6Rl85TzNlMjkzSW1LQTZsVHFyLWRzaGFVd21IaFJzbUHSAcsBQVVfeXFMTlVyZ2xVaF9hZGx0bkpBM0IzUXlVMy1fV01WX3VKd296aGU3OWVjaVFRR2FwRnNvVGRWM3dHVFJrVDdzX3BiNmU2bUVYLXJsUjROQ0loU1hfZTNXYi1IUGdpRlNqcHRISFE4SUFjLW9UdDZzWk9vQlJCQndzVkRocFBNUlFWMElRVklfQlZ6MGJTd25kSWN1MzhLME5PVk55TG9xSkZtbVVmNDVRMkdSZWpma2ZTQmZaZ0lJQkUxOGNhbjV6M2RTSW15a1U?oc=5",
-   "data": "2026-12-09T07:43:54.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "tigf6",
-   "titulo": "Ibovespa vira para queda com projeção do Fed para 2027; dólar fecha em queda, cotado a R$ 5,68",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcms4RDBfekc2U1RTT3R6cHJuT2xUbU9hdHQ2MTliUEJZN0gxRldqMmY4eU9vY1RtVHU4TGhoUV95eWhIeW4xUXZCbWtTY0lsWENyMGdyUU9kbC0yY3YwclROVkFpRFpNY2tBdDdFMGwtbGxTLUFuQkwzS19VSlZCWUZjZWFjTG9OeFY4RnpNVG01dWc3QmpZUHhaT3M4SWdVaGlRb3JrMnBPRFRSTWNyVGw4WTE4M3BjcWtueTV2Njl6RHFTYThlcEJB0gHPAUFVX3lxTFBfODJnZ2tfeWp4SlRveFRRSl9RNzN3YllFNWIxd2E5eFZRYlkyeXZ4UUFyM045dS1fNVp0dTlwUGZNNGxmWFcyYmk3NzdWc3g5bEJZZ0JfZV9qeGdsblVGX3RKd190MTQ4b0VUb2tlOFN4Wm0zNXZ6MnVqUlNMNmNkT3ZWaUVhSzhYSl9vcmVLVDhtaVVrNndDOGFBaVY1ZWl3X3piOUtQNXdXS01vV1lRc0E1Q19ucDVmR2VwWWxNRUdZOW5KamFWSnJnT2JUaw?oc=5",
-   "data": "2026-12-09T07:34:38.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
