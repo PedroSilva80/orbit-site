@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T10:30:27.665Z",
+ "atualizado": "2026-12-09T11:00:31.572Z",
  "agendaCal": "2026-12-09T10:00:36.862Z",
  "eventosAvisados": {
   "dig|2026-11-20": 1795168829696,
@@ -50,6 +50,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "ddrmlt",
+   "titulo": "GTA 6 no PC: movimentação incomum da Rockstar no Steam levanta suspeitas de lançamento",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUU5yNnBDeEtSeGtQOGxrd3Jybnhoalc2QXRSSDF0SlZuRnRROFN5Q1VWWGxsaklCVzZqR0NQcVpqUnVWOTFEX25hRXlQQl84RTVaWHJxb1ZCd29YTUc1VEFWcjVOemJkbEVSWTVuZUhreVhvcGw1VG41d2Y2UHprUlJKbEVlRWs0a3l2YWVaQmlBVHIzc2VBWjIzT2JCTy16ZGxHSnN6ZHQ?oc=5",
+   "data": "2026-12-09T10:53:18.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "zv9n79",
+   "titulo": "WEG anuncia aquisição de distribuidora no Canadá por R$ 481 milhões",
+   "fonte": "Economia SC",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZXFzRktodUZDbHZOUWx3VzlBVkY3NXhNX0o2Z3RTTjhIeWh6cDlQMGhrU3F0V0RWdnFhNnpUTzlrTkdFckVSVkpiM3M0cUQ3d0xoYzUzOWIyUzJWRy1CMnBtM2xCUUdRdl9udUYwRk0wLUx6b044UmJnOFZ0dzFaWnpfUG5CZlc4S1kzNHJ4VUhjcVlOWWpaT0pOWkh5QV9QVHFj?oc=5",
+   "data": "2026-12-09T10:47:40.000Z",
+   "cat": "Corporativo",
+   "empresa": "WEG",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1rcgcfq",
+   "titulo": "Bom dia ADVFN – Fed anuncia decisão de política monetária, Nvidia no radar, Copom anuncia decisão sobre a Selic e mais",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd1Q5WUhLcUNfYWVWSDY2Rml3dUdyRDRCb2dwQlRWNjByZDd1UVNnUkx2MnlfYjFvODV3eVlsbTdnOGlmQTRfdkhIQ3E5bE5GSmJVcU5QOHN2b3EySDNfejMyR1pPREcya2U5Wm85cnNpcXpwVmE3UXBOMmtGekhTZWhCdUpwdE53aGhMRFdOQ091R3hDREgwcDl6TWdQMzRwekdLalNjdTJkLTdtMVpUbFVOSnN2TWZZTUJRYXdiakRHS2k2dHo3el85V3c4Rld2Z2hIaDBWZTZXLVJ5UjVwenUzWEs?oc=5",
+   "data": "2026-12-09T10:32:08.000Z",
+   "cat": "Mercado",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1t8r72t",
    "titulo": "Emissões ligadas a grandes produtoras de fósseis batem recorde; Petrobras está entre as 20 maiores",
@@ -914,6 +950,18 @@
    "cat": "Lançamento",
    "empresa": "Google",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "5ewoy7",
+   "titulo": "Tesla e SpaceX desistem da maior fusão da história; entenda",
+   "fonte": "Portal iG",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRFVHUzRMOWNwaVdzaXAwZ2NqUE4xZzhwemFGNjJvU2Faak5jNGx4VkozVEE3VnVCM1NfUTY5ckhWckdBMUNnNE9Gc1FHRThWYmJJeWxrblhLbzBiYWNCUXg4Q3JmVnBUZUFfMWEyQjVaRGdPLWFhclBSV2FTNjV2N0V0aVlSOUcxQ1Y3Z2FZY9IBjwFBVV95cUxPRFVHUzRMOWNwaVdzaXAwZ2NqUE4xZzhwemFGNjJvU2Faak5jNGx4VkozVEE3VnVCM1NfUTY5ckhWckdBMUNnNE9Gc1FHRThWYmJJeWxrblhLbzBiYWNCUXg4Q3JmVnBUZUFfMWEyQjVaRGdPLWFhclBSV2FTNjV2N0V0aVlSOUcxQ1Y3Z2FZYw?oc=5",
+   "data": "2026-12-08T18:52:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1805,54 +1853,6 @@
    "cat": "Mercado",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "pvkw6u",
-   "titulo": "Petrobras amplia presença na África em busca de novas reservas de petróleo",
-   "fonte": "Brasil 247",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQm80c243MU5BU1dCZ2hwd3A4VXBmQlJwdVdLTXVuaUl5Rlh1YTJvenh2LWl6ZDNXTWNiR1M4a1VwLUVGUlNTNFpERzY0QjFlVTdnSWM5a2Q2VTNhN0RhS0JrSDh0d2pRcWM3MWYtT3g2emFMZ1d0OEIwTGhKdlpObWFLQTRGY0t5Y3lsRnhyeURTcTRwa21oNGNqQ2VDWHVLMHBtczRnZ2ZRMUNFcC04?oc=5",
-   "data": "2026-12-08T10:49:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1t8h9ho",
-   "titulo": "Após queda no lucro, Banco do Brasil deve ser presidido por ex-executivo do Safra",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTnIteHhPelJNRHc5TzZVWVlUZ1VmZi1yV1hjM2lYM0JMMFN4QzNvT0tNQ2VaOHFFdzN5eFNfbFMxU2ZZa3FudVpVYXZmOWduRW9Kb1hVckhpMkZpNnNVTDFpMERxVFJoSEt5S2V2MENSeUowU01OQnM4QXVnVk5sU2R0bW9FeXFhWmZQbmtnWk1vX3RScExJcXJZSQ?oc=5",
-   "data": "2026-12-08T10:45:00.000Z",
-   "cat": "Resultado",
-   "empresa": "Banco do Brasil",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ejbvku",
-   "titulo": "Opções de Copom da B3 indicam 97% de chance de manutenção da Selic em dezembro",
-   "fonte": "Rádio Guaíba",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON0wwX3pmeHpPOExkRUJ1aWNCNkhQNDkyTGVJaWlFVGM0bUlfSzBGbi12ZmNiY1YtSjQxaWNFQmEwelNpWmszSVM1bC00MWNsdjBsWkFVNW9vcEZjUEhpdjB4UzlOaG9qeVZTZEtkMzU0Q3l6X2RvUGF1UXJlZzk3bDZfemd1T0dlWFA3cXdmbW11dUpwc1huMVhxdHlsczg2R1E?oc=5",
-   "data": "2026-12-08T10:45:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1aiv1kw",
-   "titulo": "GTA VI, engenharia reversa assistida por IA e responsabilidade civil",
-   "fonte": "Migalhas",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRFlYVHhzeFgtTmZ4VE85QjZPdl92TXlKS21wdlJIaVNUMEU4dmFBNjBkOUdQbWVfd2ZCZTVuMS1TLXpDR3lCc2ZtR2c3SC1NSXFlaElEMWIyaWtNSmc1OTdNUVZoWlNWWDNkaGQ4a05xUy1rUHpnal9qZ3ptX1FsZU5yMWtqVG5BWUpGQ3dGb1RkY2xKSEphTVBvOTZhUVZPSE5RNkpXTElPVzgxbS1FN01xcHJBZkttOUR0Z29JUmY1RFN3VTdVMkwwZUtIRmI5QmpYU0RiT0lqdG8w?oc=5",
-   "data": "2026-12-08T10:20:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
