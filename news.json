@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T04:00:31.982Z",
+ "atualizado": "2026-12-09T05:00:31.086Z",
  "agendaCal": "2026-12-09T04:00:31.982Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -50,6 +50,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "cadecf",
+   "titulo": "A PhonePe, empresa indiana de pagamentos apoiada pelo Walmart, passa a ter lucro antes da estreia na bolsa, segundo documentos apresentados",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tMXQtRk9NLXRnN0FLa19MM05FZVl5TGVYREt1Ni1GdEdTRkswelBIeTNMdXlLbjdpZThWVHVDMk40dFppck1xYnJPQ2ZPby1IUmlvTUJvbWpJeW4xbWFXUlNTRG5yRjh5eUUxU21zeDlLZUxySVlV?oc=5",
+   "data": "2026-12-09T04:30:00.000Z",
+   "cat": "Resultado",
+   "empresa": "Walmart",
+   "score": 7,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "oem4ga",
    "titulo": "Copom decide Selic nesta quarta com foco em contas públicas",
@@ -1841,18 +1853,6 @@
    "cat": "Resultado",
    "empresa": "",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hwwgux",
-   "titulo": "Itaú lança alerta de segurança para Pix de empresas",
-   "fonte": "CISO Advisor",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc2R0WGY5N1lSeklkMklJUGNydE5udW9RdjBzOS1aeFF5YXhDbTFfTTJZUC1qM2ZURmpwVFFsaTV5cmVJMkUyREhVekFvN1o4aEJtMWhIeDdaR05LV3JkZ0Ftc2xOeWxBMjhJZ3kzUFRCVW03cUx6M3lKZFlLQXR4N2xLcm1ONEtXek5v?oc=5",
-   "data": "2026-12-07T22:36:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Itaú",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
