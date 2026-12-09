@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-09T03:30:27.053Z",
- "agendaCal": "2026-12-08T21:30:30.915Z",
+ "atualizado": "2026-12-09T04:00:31.982Z",
+ "agendaCal": "2026-12-09T04:00:31.982Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
   "dig|2026-11-20": 1795168829696,
@@ -50,6 +50,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "oem4ga",
+   "titulo": "Copom decide Selic nesta quarta com foco em contas públicas",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPenBLZGIwV3kxb2RjWXRCWU82VUExVHNHanh1ZDlHVFJiMGd1WEJxWGtKaE0tVWU0by1URnRDRm90c2dSNDg4cWJuYzBDNkQzNEpfSWtiNy1HQW9wUGFFY1BCazNFUlQxRGNtMWFBSmlsS2xCaTFVdHVqRkFSNnlwQ1YzRlY3M2E5Vjd2R3RFYzJHV0dLSVZiQg?oc=5",
+   "data": "2026-12-09T03:38:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1g5i07x",
+   "titulo": "Navio de GTA 6 sugere remake ou remasterização de GTA 4 pela Rockstar, ou DLC com o mapa de Liberty City",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeF9pSVJCSmp5VEdCdXN1enItTkVOOUljLTJOZ2s0UU5TeDB5dVl5a0xlTjBPN2pBd3Z0eFlqaFN2TWRsd21mcm9lbnZMY1pja2FON1BRS2xSMFI4UjJ5VEEtYVVOdWluNERYM3B3RTlnS0Roem1uNkN2SnVkOXRwbjQwbmhNVHBfcXJBWGRPZlNxN2xKT1EyNFItdkNTT1dCaFU0U0xHTW92YlBDRjNDc3k3U3hZMWhZQ1lyRExZTElpOHNJYjJnajFobkhkdHFZTkJXNHdKYmZxUGFkZFFTTkx2Zw?oc=5",
+   "data": "2026-12-09T03:23:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1qyj1c7",
    "titulo": "GTA VI impactou audiência da NFL no Dia de Ação de Graças, aponta pesquisa",
@@ -1829,30 +1853,6 @@
    "cat": "Lançamento",
    "empresa": "Itaú",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "spwr5i",
-   "titulo": "GTA 6 não teve orçamento ilimitado, diz diretor da Rockstar",
-   "fonte": "GameHall",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KcTNkOXRqRm9ldTl1MGkzOUxlejBkTWs1VlpVclRlN0xaT0RFQ0ZkNUdCQnN1WlY2YWlDZHMzbVFTUEJYYUdPV0FtQkdrUkpzd09wdFdOal82Z1VqOGh6OW83UHVpRWFvNVVVWNIBdEFVX3lxTE1Ba0xxcElsM1lfb0FvY0ZKd09WY0xLSG9JbmhkbG5DR0Z1WThQRmlwWnNhSzNUbGlhOHNkQURXYWNLVnlBZlUyWURtSWlzWktYRTgwYVRubzE4NjZkWF94ZEUxSkJWcG9xQm8tZWVWRzdCMjRG?oc=5",
-   "data": "2026-12-07T21:52:39.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "5lseed",
-   "titulo": "Ibovespa perde 9,5 mil pontos em cinco pregões e Magalu (MGLU3) despenca 12,8%",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSUVmSlMxR2hLaTBkcHFsWnhjUkY4MmNsMEZ6c3Ezd0lQSkk2THhFVlFUT0UzVGtwbkpRcnVqbFgxRzBla3lnbEdWMVVzNWxiSWI3OUdXX295T1Q5RlRWSlZwaUlpa001WGp5VGJqN2twcktsZDJQQjBnS0RyUDk4eDllU0lZUdIBiwFBVV95cUxPZE42MllqSGpPeXhVNXRjOUNESjBrc1JOUVBnSVB6WWZHMHJEMGVLbTdrQVFxVmEzM05pb0h5QjB2bEV5dGRmNVdBZUpadF9CZXhnVzJLTUVFMENmd0hUa1dXSkd6OTduQXdWckhjQVlpc2doQUprNzFXSDQzLVpDNVFlbHMtNDVjS1JN?oc=5",
-   "data": "2026-12-07T21:45:14.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
