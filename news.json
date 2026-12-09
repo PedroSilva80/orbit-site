@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T12:00:34.810Z",
+ "atualizado": "2026-12-09T12:30:28.439Z",
  "agendaCal": "2026-12-09T10:00:36.862Z",
  "eventosAvisados": {
   "dig|2026-11-20": 1795168829696,
@@ -58,6 +58,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "1s2uoei",
+   "titulo": "Tesla e SpaceX encerram as negociações para a fusão que criaria a maior empresa do mundo",
+   "fonte": "diariodenoticias.com.br",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaXlFVHlZcFdhMUFMYVhQbzhMTVRpM3dpeml6VUtnYTMzUTZnNVRFcl9PbGF1Nk53UUp5SmFLcWkybDZZTS1Mdy0zbElZZ1Z4ZVZpdkNRVEZMbFg0NGszMGh0czZxaXBhRzVBNlBCLV9tSWtuMF9tb0hpVkpLenk0TmVRNmlTV2dVbVdfUDI4ekpHVENiTkczbHJ3SnJ3TmhRaTRSeXhn?oc=5",
+   "data": "2026-12-09T12:17:14.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1rzgrid",
+   "titulo": "Ibovespa Futuro oscila com foco em Copom, Fed e tramitação do pacote fiscal",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUEtN2dtbnp6emp6SXJIdDhoMFNjeUdZMWxHMTRnR0Z2U19hMjF0SkJSMlhCYnlnTHVFcUtHYUprLUZDWE1Kb1ZYTW0yOGJBeUpRLVJMbnV2cXhoaWl0b19lQTdLVjZHcDZDQ09Pb3pWY2lLWGhVOUpxNGFsRVFNYm5Td1NIOEg5NndqV0haTTVCZnZ5WE9lTVdsS0JXV2l5ejZtMXhrMzBIcHJUdFVZ0gG0AUFVX3lxTE9MaHl5YjFqRTZ5V3Z2S0V5RFFfQk0yN2lEYkhNc0Fpc3RWX3ZiR0E4NzJOLTUxQVNKdmY0QzlxM1R4alpEcjhmVkN4ekVRMGdDaVJjRGxjWDFuZHZoZG9kQ2dldVhLTXNEY09UeXNtTDdnVEh4dTRqVnlyWXRSeTRPREhuSjVESVQzZ285d29OWUM0ek16LUlEQndXbjJwMFpmZGNrTUNPejhBT1BvUXF2bGNJOQ?oc=5",
+   "data": "2026-12-09T12:11:40.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "qwi1hp",
+   "titulo": "Aumentam rumores de GTA 6 no PC depois de alterações da Rockstar no Steam",
+   "fonte": "Eurogamer.pt",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUzlIeUloZlhUajI0bG5sb1VSTy1JTlFwY1dUQmZtS0hJWVkyYW5jR1FQN2FGaXhHT28wb2VoOE5EelZqYjN0X2IzTm9tSVdscHJDTjdkX0wxUlFOcFpYeHhQTHVkV3U0WHpJbW9sOEZwZW9jNTJrdEtTMW1ZX1pWNzNqc2xZWk9mREVPMkNIM091MFNyWmQ3d0RkYnZwUm8?oc=5",
+   "data": "2026-12-09T12:07:10.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "ivxsvo",
    "titulo": "Dia de Copom no limite dos 167k: Ibovespa segura nos 164 mil ou cede hoje?",
@@ -167,6 +203,18 @@
    "avisado": false
   },
   {
+   "id": "c85vij",
+   "titulo": "Bradesco é condenado por cobrar tarifas bancárias sem autorização de cliente",
+   "fonte": "Estadão MT",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSWp1cHZ4blVabGlicTR4Z1AzUV9JX1lGT2lSeEdnakxTR1cxS1g3REdmRnozaWMwZDdKZ083cDV3NlhZOXZleVp1S0tGLVk3ekpfdExIWXlld214ZU5rdXFfM2h2MTNOMDBUS1FZRFJDTzhKQlZjX2dnVVBGY3JhdGdWZWxRdzBlMTVmbHc0OWFxYm5WM2xxNVkwOUFsZVRPVTVQTzhFRVliWE9nU1FISkhYcTI3RjN6aDFhOTk0NEVGNm92ZldkeTNSZw?oc=5",
+   "data": "2026-12-09T11:00:00.000Z",
+   "cat": "Regulação",
+   "empresa": "Bradesco",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1t4106g",
    "titulo": "Bolsas da Europa sobem à espera de decisão do Fed, BCE e balanço da Nvidia",
    "fonte": "ADVFN",
@@ -176,7 +224,8 @@
    "empresa": "Nvidia",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796819428439
   },
   {
    "id": "oaviiw",
@@ -427,6 +476,18 @@
    "cat": "Mercado",
    "empresa": "",
    "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "11urtoj",
+   "titulo": "'Misantropia' e 'farmar aura' são termos com maior alta nas buscas do Google em 2026",
+   "fonte": "Folha de S.Paulo",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdkJ3R3pzRl81RG1vd3dDMlExMWh3cEM4WUlWUnBuTE1tZHZGRmtFSDFBb3Uxa0tGVnU3eF9DVmFVY0IxelFfRzlycGx1T3dtWjI0Vko1VzlPdTRUYVl5blZCLXFTR3ZlWDQ2ejB0dk9fVFljTVN4aHhNRUR0Z2dxT3duWnR4dElaeGlqYXFLdC1TSTJRLVBldWktcm5FbWJ2RUxUclBrQmdObnE1bnJzanJLYUFXTVZ1TUJUTFJaY2lFTGNJbC1n?oc=5",
+   "data": "2026-12-09T08:02:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Google",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1323,6 +1384,18 @@
    "avisado": false
   },
   {
+   "id": "4iq14b",
+   "titulo": "Ibovespa cai mais de 1% e dólar sobe com pacote fiscal no radar e véspera do Copom",
+   "fonte": "A Crítica de Campo Grande",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVWJHTDFUYXowYmFYOS0zX3lHVVJJUFM2VnhmWVc0aFE2MXFiZkxvVkN4N0prNkdwRks4dUFMRWtrN05uRE9mTGFDbjduSUF1NW8zaWltekR6NDdyUDlYeDFSV3NrbXFMdnBxcmpoazRqemRVWEZVaEw3LWdEd0VLV2RtblBKU3dkMUxoakw0Zm1FVkR6MkRN?oc=5",
+   "data": "2026-12-08T17:06:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "7eqwvg",
    "titulo": "Microsoft alerta para riscos da IA e defende regulação",
    "fonte": "40graus.com.br",
@@ -1732,6 +1805,18 @@
    "avisado": false
   },
   {
+   "id": "1lx0lm2",
+   "titulo": "GTA 6 no PC: versões não oficiais pressionam Rockstar a antecipar lançamento",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRGZGTHZjUWZyZ0JKQVJPRGJyTzJ3b2NUaEV0N3BWSXVhMDJuZ0l0anFpd2tmMDl1WHVyNGt2WWhmMHB1elBqbnRleTBLUmV6M2hsWlZSaHhsN25mUDVpVnhsZmN1dElXM0lLci1yWk1FRzNiVnhSTTZMZVBUTmZQWllLNjVMazQyMkpMbE5WcXlHaHpCX1JBSlNlbmZOdw?oc=5",
+   "data": "2026-12-08T13:57:20.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "7myhwy",
    "titulo": "Responsáveis financeiros de cinco estados dos EUA pedem adiamento da inclusão da Anthropic no índice de ações devido à volatilidade do preço das ações da SpaceX",
    "fonte": "WEEX",
@@ -1775,91 +1860,6 @@
    "data": "2026-12-08T13:21:24.000Z",
    "cat": "Lançamento",
    "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "bggjif",
-   "titulo": "Rockstar corrige falha de atravessar paredes em GTA 6",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQlByMXVCNmo3UDR6SWpVQUVfa0o0dzZERU55d2FEMHcwTGxhLS1XdGZ6T2liLVBLUV9zbVRmOGRmbnczV19UZDZQV2JSOFRYUS1fZXBjMkV3Z3FXYTB1U1hxcWV6b3V0cm1GeS15TGFhVGw0ekhfc2g1Y0wxNW4wbTl3ZGF0X24zVjhvVHR1NlNBUQ?oc=5",
-   "data": "2026-12-08T13:11:07.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "l9v12h",
-   "titulo": "Galapagos lança ETF de Hyperliquid (HYPE) na B3",
-   "fonte": "Portal do Bitcoin",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUkF4YVI1U3A3dHRyQzdKYjBpMklzbkJfWC1wNzRsTGNaWG44bjJlX3pBbmZmV0xjYndKTU1fMmdIQ1pnNTVibnFWNzYwNWNWMUJaUWpJWnFGNUF2cnNTQnF6MEF1M0FuckU4UzB6YTJKYVFYLTd3UVFaclk5MHVrWC1adHhrR19M0gGOAUFVX3lxTFBORnVpalhJTlgtQ2dGYnM0d19pS3FqTXJfVzcxMnBERW8yUnVHcU1DMVl1YWJudllCNzEwYk1wS0xzVFpwaTN6eHVZN3Q3djVzU1VicDMzcGFfVGpIeGR6LW15NHM3Q0d6SlhQTWVtbS1FTmJSeVV6RTlIUVR0NGI4N29HamFHVXhJdkFUOEE?oc=5",
-   "data": "2026-12-08T13:03:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17h1lt6",
-   "titulo": "Justiça do DF manda BRB abrir em 15 dias dados da tentativa de compra do Master",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZzBqd2tSWktuSnhEVW1NZHFueUhwUjlnUUdwTWp3MHRVdGtEbEZDZ3B0cW5yQkVLa0taUUpnelFCTXRsb1RBTHJUMnNib2FOZ1BEaS13WHZiQTJZWGU4WFBLZUNNbl9wZU1ZVEgwT0U0NndmeWxTSWZDemlabjlPWlpFX3VLVVp2OVpqZ1Fyaml0dENmRURQaVZjNVdDN3Z2VXVjRGRHaWVzdHZKaWRhUmlJUDl6NnfSAbwBQVVfeXFMTnIxZWJXTV84NEg5SkJCN3pjRDNGbGdSb0d1eFE1d2NVelZ6UlVSeWplRVRReXdHSlhTNDlWWm9lTVh2TGhXOGxnRFRZQmZTbENnX3A0bnBIbjQ0Q1hRRVZsMEJTMEhZc04wUERfZUcwRkl5RHBKSnREWXBfVjlzSFp3dnBTS2l2QlFqMHRyTzRFQThseWlzNjU1SHI2ajZfNW00V1pNYjFULXpxY1h0ZjJSZnVERUNpUUZWS1M?oc=5",
-   "data": "2026-12-08T13:02:35.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ulpf1b",
-   "titulo": "Tesla e SpaceX cancelam planos de fusão após impasse financeiro",
-   "fonte": "MundoBA",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYmxHVWY4MTFRYkNSYlhWeUlKQW9oa2g3TW83a0owdVVFSDdwWWhwTkJLcTJKamY2c1c4d202bVNscmtqeU9HMjdQSlRJZ0l2NkFfakdDX0I4MEtNdVppNUlfT0RsYk9LSnVPdDZLZUZMNW12cTNPVTJISGZjRTA0QXQyMnFMd1c3cGlvd0VLZ0lHVnJOdDFIMA?oc=5",
-   "data": "2026-12-08T13:00:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1n6oru3",
-   "titulo": "Por que as ações da Nvidia, AMD e Intel disparam hoje",
-   "fonte": "Invezz",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRVAxbUpfX21pRFhGbExSUnhfRHJ3TGE0emxEZmFlWjktNC1SLUpibm03azhzM3lPeVowZkk5dUozZllQNWNxelg0OHZDaDg5eHB6bzBpMFBpRmJKQ1hiQ3I1ZGZ4WlY1TmdObmZyOWJQZGp2amEtdVQxcGJfUldrVGN0bkdBOTlOR0ZQSVBwZ0d5aTJvNVpvQmFqQQ?oc=5",
-   "data": "2026-12-08T12:56:16.000Z",
-   "cat": "Movimento",
-   "empresa": "Nvidia",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1bhkk1e",
-   "titulo": "Rossano Maranhão, ex-presidente do Banco do Brasil, deve voltar ao comando do banco",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaVZjRkVKLUxuXzdpVkxTWll6RDJqeHFkMlRxeHpGbHZUSXdFeVpkS04wejQ2SEQwTmpMMng0QThCS2NHY2dzSUVtdTBJaG9yY09HeXl5T244alItckxTYVA2VHU3dDJ4NEF6djFxbzRYcWxhT1cyNTAzdTRjVDJJc2VycVNfZkpDaUw3emFNOGo1NHE1X3libE1B?oc=5",
-   "data": "2026-12-08T12:43:59.000Z",
-   "cat": "Liderança",
-   "empresa": "Banco do Brasil",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796736626961
-  },
-  {
-   "id": "erg1q5",
-   "titulo": "Dólar avança no início do dia de olho em ajuste fiscal e Copom",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX1pZWWVfaWJXaWtaZkxBNkdSUk9tLTZyX2RYZG5YVktWVl9jbWI2ZGVxRjh2MmJPbllyb05fcXgzanJ3bzdRM2p0UEFlZkFlS2k4Nk1RTW51bUg1dmkwa09CaXFUUGtUMU9HR1BCV1lZNlkyakt3Z3Qxd0FmQmZibkpsNkgteWtIUDlWa0xfQ1hIUQ?oc=5",
-   "data": "2026-12-08T12:38:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
    "score": 6,
    "marco": false,
    "avisado": false
