@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T11:00:31.572Z",
+ "atualizado": "2026-12-09T11:30:26.636Z",
  "agendaCal": "2026-12-09T10:00:36.862Z",
  "eventosAvisados": {
   "dig|2026-11-20": 1795168829696,
@@ -41,6 +41,14 @@
    "manchete": "Copom de dezembro: Selic em 13,75% será decidida no dia 9; veja o que muda no bolso"
   },
   {
+   "data": "2026-12-09",
+   "tipo": "Decisão de juros",
+   "empresa": "Fed",
+   "origem": "Vero Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX3FXVW02VmIxbWVnVGZGNXhySlZzc0tRNjQwdkd4SlctZkZER0NOcFV0ODVaSmpIemZXbUxzakJFU2VTYkRudjljaGJNam8xVDlaVGpoTlNRMXRRb3A3NkVBWTlaRlRVSFpVQ2RsQ3IyUzhmeEZ5eVV1YnBtM05KUWNfRTlUN3h0a2dfU1N3OTc0Rzg3WVA4Y3lUcnowLXVqbVJhR1pLZWJrYnhIVjBEcF9rRQ?oc=5",
+   "manchete": "Fed decide juros nesta quarta-feira sob pressão de Trump e expectativa de alta"
+  },
+  {
    "data": "2026-12-12",
    "tipo": "Estreia na bolsa",
    "empresa": "SpaceX",
@@ -50,6 +58,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "19d20rs",
+   "titulo": "WEG (WEGE3) compra distribuidora no Canadá, Axia (AXIA3) resgata R$ 2,5 bi e CSN (CSNA3) tem aval do Cade",
+   "fonte": "TradeMap",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mM21fNkxmaGRMaFM1OWdHWTY0UndYMDlvUXQ0b1BuOWlhNU5oamx6RktCRHVvR1AzZ29ibjB5UzJKRTRKTlhCbkxlbTVjaGRmWVNGZk1WU0w?oc=5",
+   "data": "2026-12-09T11:02:00.000Z",
+   "cat": "Regulação",
+   "empresa": "WEG",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1t4106g",
+   "titulo": "Bolsas da Europa sobem à espera de decisão do Fed, BCE e balanço da Nvidia",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcEU4b2xpMElfWGQ5bkFua3JCODkybjlQLXppcWQ1bGY4REhVNlhlaURoTV8taXY1NDFaZEtfRkFZRzBWaTFlbDlzVktOWFNwWDNEREhudGsyRC1nQXE1S09TY3AzV3I2MnNxMHh5N2t6XzZET1lab3pBcHZmMndXVkt2bW9JQjJqYzZoMkFwS0htZ3p1WldVZQ?oc=5",
+   "data": "2026-12-09T10:59:13.000Z",
+   "cat": "Resultado",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "oaviiw",
+   "titulo": "GTA VI lidera indicações ao BAFTA Awards",
+   "fonte": "MeuPlayStation",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yTWg2WkowbWxRa3dIREE2ZE9URWstdWdwdmxHeFk2WnZFZUtHZTlfellmcVVfUjJxZ3UyMWpmQXBKZjA0a3cxdEJ5WFE1NzdDRmt5TDBmTDl0cGVIZHE2WWZvWVFjQjV6WDhDcEpoMUVmV2UyTDNWb016aw?oc=5",
+   "data": "2026-12-09T10:58:27.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "497ers",
+   "titulo": "Fed deve aumentar juros três vezes, e ainda assim não levará inflação à meta, diz BNP Paribas",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWThDTGVSRGFVdE5hZ0VqN3BrUENRSGVVMnItZkxEWWlINV80eHNscGQ0eEhzRG1jaFZnZjZCaHpDcUFIUDBOdTVPSEc2TVgyY3c3LW55RFppU1BjV0x1ZGxyVkRXSnlRM0FoZkdKMEYxcEdhRlk4dThtQ203UWRSUXQ5TjE2UDRlVGRia3hZSFQ4TEZfS0tkWms5dmRhaXd5c0FLQXpEaHAtNWR2MlBwbmNHeVJOb2F1Y081bXp1cEdzQ0dWWUl5eFFrbHRRQ3NPemJVbWc0LS03cHU1dlc3Q09MRHNvVXPSAfYBQVVfeXFMTUFBNHJpOWZOS1NVQUw1RmpOMUNlMFZMaDk4bmNJYUtRSm1ZTHlITXVrZXNFRmtOeEJiTzd0MVVENy1BZl9JOEhBOWZmcDk1YjdpNVlyWVhRWWZrQjFXcTk1QVpFbHpoWGtwLU9RRFhpR0lYa0J6R3NiTjllVHlKYl80V2xNcm8ya3ZrQ3lDX3loTUlONUotdnV5VDVGcnRQcFN5b2QtQ1NKaHBjSHpyeHVRSWtpUVFnWGRIdmZtTmlQMEZ1RmEyS0ZCNTBwX3lUUE1uQms0UVJYQ0paa3VYMmlrREJhUEwtU0ZtU2U3R0pFQ3JIRUZn?oc=5",
+   "data": "2026-12-09T10:54:41.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "ddrmlt",
    "titulo": "GTA 6 no PC: movimentação incomum da Rockstar no Steam levanta suspeitas de lançamento",
@@ -504,6 +560,18 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "eyhbc0",
+   "titulo": "GTA 6 corrige bugs em atualização e pode acabar com glitch de dinheiro infinito",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeEk2ZnJOV3hYcU8ydmd5akpNS2wwUGdCeHFneGdPX21aeWdTZFdFYmYzYlM0emVoeFRwR29CNmxidEttWkJYUnl5XzVweDZzdl84Q0tJWDBxTVd0enA2MUtOVm1kZERnQU1OM25LaUMyY01OaHJJbFFPUXJzZjdjYTZtM09zU1g1QUVlWjRPNFh1YkhlaExZRHB0amFiRVVJdllzTA?oc=5",
+   "data": "2026-12-09T00:07:42.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1793,66 +1861,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "qi5hcq",
-   "titulo": "Francesa Loxam conclui compra do controle da Mills por R$ 1,96 bilhão e prepara saída da empresa da Bolsa",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZG5sLV9rMDlqYWo1NjdpaXhlLTVlOXM2YTNRYzJ1WkNhTnlzZjc4c2RDbFVxZ0dvX2hHNVctRnBudkhqZFpYdnRIXzdxbkJEaUNxQ2tkZ2ZjSDBCQTlaM0lmS1BJd29FUWJMYmRwYjE4Z3pKUHlrVC1IUTBlVTRySXBONGlnTkNyQ2UySkgyVUE0NFpRLUZySjMyQm91SlBfOTVpRUd6OE8?oc=5",
-   "data": "2026-12-08T11:16:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "49j7dd",
-   "titulo": "GTA VI recebe atualização 01.003.001 no PS5",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX0hFRUJKeXVOZjA0NWZUTU9ERGJQY3dnNUtmTXJ2N2otRUZMWnR6TmFuVUNuMmVNZkxvZTdwcHl6MFh0dURvVFZ4dHNNY2w3d2R5UDYzb1V3WjlLUEg4elkyVXNkT2JyajQzeDdBd0E5MzBkdnRoSU9sXzhzaHBhWGI4UGc?oc=5",
-   "data": "2026-12-08T11:07:27.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "22v6f8",
-   "titulo": "Bolsas dos EUA sobem antes do Fed; mercado monitora Nvidia, Ucrânia e petróleo",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaDVEemV5aTFpekM5WGo2cndVZmJIN0lMLXk5dm5VN0o1WGZuTDh3YXZLbEhjNE4tM1RjaE05dlBnLTJBUlFqZFpReEY3TVlQT1FORzB0SS0wdkQ2RnV3ZTFQQVlYQ3VDdG1wTVI1SjBPN3F2Y2lyWThfalh0dVZ5ZHlxenBjanVsTEJEdnRYdw?oc=5",
-   "data": "2026-12-08T11:04:26.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1a5yfhp",
-   "titulo": "Galapagos lança novo ETF de cripto na Bolsa; conheça a plataforma que já movimentou R$ 16 trilhões",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORGxZeHRyLUJJUk9XQno1RXpjTWVRNHI3eWt1eXJ2Yng3azl4WnlvaVktaUJfYmRnS1hoXy0weHpOWWw2MGRSbEQ5S3dlS2FWN1JYV0tSMDFLdVRHZFp1a0tGbzRjVEFiaUpXN2ZNNVVOU1p1bWFQQ0IzUnBrOG81SDR0NktIMnlaS08yS3dEWE91cW4tcXhSZHVkNjJvMWoxX0IwZFFkNERDS1B1N3B0MF84QjJldzVEcDFZb1p1ZkXSAcYBQVVfeXFMTXotQWVlTWUxSmc2QTZIZDhrMW1Ed2xIX0d1bzJndjh2dFlvY0MwT09qdWhtNnlDMm1sd0dLR0taVEpCZ3dDZ2MxendjNTgxYU5KeDloRmxlYmtMSEp2ZHFtMHNfRzdlS05HSXZKTXMyTER4dm5IeW9pd0FuX3B4Y3YyV3pVNDZSYlJFbC1wOGhuc0Q3X2lSVzBaYjB2X1NUZ3dmVjZYRWR5R28wWU1MaU9zMUpla2hSQTFwSjQ4dEdMNHFCblVB?oc=5",
-   "data": "2026-12-08T11:02:52.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1bqvjeh",
-   "titulo": "Ouro hoje sobe com mercado de olho em decisão do Fed e nos juros de 2027",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR3ZQZGg5VENPcVZkMW9scE4wYTJubDJaNXBRcTZvQkNsZVJUYXE4V2pNQzJjTTNEMTBGbTlSTW1mWVdFWXJrZHM2R1FBcFZZZnNoRUVuRFE5dmlOMzVFN1hlUDk5Q0RuX0xGZ201U0R0Mzgtd2huQ1lJVFlsaFZLVkF1a082N2k0UEJqRzN5cklFM3VWd1dtZThTTHZmX25QWlRXVUV3M1hpM3Q0NXdnZ1NBNlE3VmxwMHdZZncyaXdvTDNhVDk4eXRpS1NXajdr0gHQAUFVX3lxTE1HdlBkaDlUQ09xVmQxb2xwTjBhMm5sMlo1cFFxNm9CQ2xlUlRhcThXak1DMmNNM0QxMEZtOVJNbWZZV0VZcmtkczZHUUFwVllmc2hFRW5EUTl2aU4zNUU3WGVQOTlDRG5fTEZnbTVTRHQzOC13aG5DWUlUWWxoVktWQXVrTzY3aTRQQmpHM3lySUUzdVZ3V21lOFNMdmZfblBaVFdVRXczWGkzdDQ1d2dnU0E2UTdWbHAwd1lmdzJpd29MM2FUOTh5dGlLU1dqN2s?oc=5",
-   "data": "2026-12-08T10:57:26.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
