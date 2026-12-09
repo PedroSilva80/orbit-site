@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T15:00:35.307Z",
+ "atualizado": "2026-12-09T15:30:32.382Z",
  "agendaCal": "2026-12-09T10:00:36.862Z",
  "eventosAvisados": {
   "dig|2026-11-20": 1795168829696,
@@ -58,6 +58,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "vs5iga",
+   "titulo": "Dólar cai abaixo de R$ 5,70 e aguarda Fed e Copom",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVGJlUGRYZVJpbHBJYjJKVkJkdVNwNWdLN0RPWDNDUjlTX3dLNWlIT1VPUU44S3UxR3F6NHZxbjNfNDRNWElvb3lqQzU2ZjNyTHJiaFYxOEZPcWE4R010NGpDUDZIR2ZHajUxRHAwU19wdGdSUDBRbkpLbUNhdTVoeUQzZlh0d1BmZDJ1SnQyRnZKMlhvUHlv?oc=5",
+   "data": "2026-12-09T15:20:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "tiysj2",
+   "titulo": "Cade aprova aquisição de bloco da Bacia de Campos pela Petrobras",
+   "fonte": "Agência iNFRA",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNWZmbE5VSGs1NE8xQ3NBUXFERkFINVFWZnpqVklkY19jLUxvblhhLWo1dUdFTmY5NXp0aXFfdFBNSHlFeFVnNGFVS0Q2SVQxbThzVm93V1BndGMyRjVpWW1DLVR3ZERmNDhRbzVTQ2lZc3JpS0p5eGNDY1laS1V0ZW1iZzlDTjhYTWtfV3hOM1NsOC1FTnQxVHBXOA?oc=5",
+   "data": "2026-12-09T15:13:28.000Z",
+   "cat": "Corporativo",
+   "empresa": "Petrobras",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "tnl003",
+   "titulo": "WEG reforça presença na América do Norte, mas aquisição deve ter impacto limitado",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNG1RSHdTdjJkQlVHbEx0QS1WRHdaNDFUQ2dRaG5nMXhnWHhjZ2I2UlBqSHlEYTdIQkpESkxaMkoxalk1WnVybERhSlo0eFNiSFJrYUZHWFBYbDZXWnlveTY4WmxWOVVPcU8zS210aWlnaDhaUUN5WlRFMkpzMFlpWFM0Ymp0M3g3eDB0WGx1MG1qeGRKNTF4bTd1QnA5Slc1MzMyZUk0VDN2blNlbW15VjE5RWhsdHZFMXlz0gHAAUFVX3lxTE1sYTZZOTRyT2p2THlpRGZrWmxDYjItUWxtdnlHSG9zRVB1NWNMUmxHb29xeWR2T2NNOW5qSVJxMnVCZlNPaUNYaTVqSWN6bTJvTUVTeTJOXzdsWnNFdm10LTRuUUhTVTFvVW1Xb3BEQTJGT1JNbkVSNWhrOV9aaVRnX2FRN29ILVd0RUtGa2hpNGhYY2pfMWJsLW9sM1AxUzBZT0t5NDViOGNRZE5mTk1uLUtYVmxkTjZmaFRBZ1JuUg?oc=5",
+   "data": "2026-12-09T15:00:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "WEG",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "18yrrfo",
    "titulo": "Consórcio saudita mira compra do Manchester United, diz jornal",
@@ -150,6 +186,18 @@
    "data": "2026-12-09T14:33:00.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1efjpg5",
+   "titulo": "Google lança Nano Banana 3; veja as novas funcionalidades",
+   "fonte": "LeiaJá",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM1oyWllrbGw5WmFLenNXRVp1NVFNUnEycUc4NlhZMTVaTU40QzZnSjVyUWJLTFU0R0hrdDJmZUFjYnlSS09RSGFodVVvb2VkeS0zVk9ZNFhwMGNoeVFUQ09FeDNxNFdXVlhHNGktUTlTUllMY0Z4aHlYMG1hMWxmV1Z0d3hWZVFoR1dqcGtoOC1FdUg1RU9jVWdSeFNfUmRaNTJrYg?oc=5",
+   "data": "2026-12-09T14:13:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -259,6 +307,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "zmyzg0",
+   "titulo": "Cadê a Esmeralda no novo Quasímodo da Netflix? Conheça Agnès",
+   "fonte": "Site GLP4",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcnFhOUhzOXlWUjhNNFVKYUQtVlg3dXBpLUR6blJhb1ZXYkV5S1ZmckkwYk1sWVlENVo3eFlNTFMtTWtFN3hWMHdoUGdVV21hM2EybnF3OEdnSFVJTWFHcy1DelhBNlFiM3IteEw2dUs5aURFRi1rSXVuMWJmMExXaUZrTjNVc3NqMjJ1RQ?oc=5",
+   "data": "2026-12-09T13:00:40.000Z",
+   "cat": "Regulação",
+   "empresa": "Netflix",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -697,6 +757,18 @@
    "avisado": false
   },
   {
+   "id": "15yglpk",
+   "titulo": "Amazon lança Ergo, modelo de raciocínio aberto de 1,1 trilhão de parâmetros para agentes de código",
+   "fonte": "iMasters",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVkpCMDVfQTRyR2tHSERkRS1XWDktMlZEVXA3YVFJR1hvSG9sel9rYXpoaGZzZWptUjBWNVRSR3M0X3NEcmV6S1RIUnJlVTFSYXNZU0pXcVZoNVA2RUw0d05YcjFRNm5nY3BxMWllclNYOFdOZUZkeFJtREI4cDQ1UXVLSldSRVRTa01FX3UzaHNlbXZIbHZOa3p6cDFMQU5EN29makpxdDZCbHZtSlJPMA?oc=5",
+   "data": "2026-12-09T09:05:24.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "6yeke6",
    "titulo": "Veterano da Rockstar terminou GTA 6 e ficou encantado com o mundo aberto dinâmico, mas também citou dois problemas significativos",
    "fonte": "IGN Brasil",
@@ -741,6 +813,18 @@
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ero8j1",
+   "titulo": "Após realizar maior IPO da história, Anthropic será incluída no Nasdaq 100",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTzM0bXVDWHhiYTNRa2lnazRveUVxNFRsMVotMFJEcnVtaUFyWFVMSFBEV25RdUh6ZTZKSXhpaHpKVFYxZXctUnBhbi1DUUZWblBMdVhwQ2RjWHRVUUxYVTNnWGROOUQzSUUyRDBGLTZTUkdQS1JtU05NcC1FeWRaSXBickFENGVNbG1lTHRCeHpZN3o2NThYYzhUR3J5Vmh2MnZJNnBIYjVIMFJhUmNfaG1Ja1M5cTBEWVRwczJ0djJKWGc5eHVuZkgzSENMclFkV0p3RWZGOA?oc=5",
+   "data": "2026-12-09T08:35:47.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 10,
    "marco": false,
    "avisado": false
   },
@@ -1777,90 +1861,6 @@
    "cat": "Lançamento",
    "empresa": "Meta",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "cvufjb",
-   "titulo": "Ibovespa recua e mercado aguarda decisões do Fed e do BC -",
-   "fonte": "Folha de Campo Grande -",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUFZ1VWl0eE9wMlVHQ0VHN1hSTDkzQlJFTXNmQUVrUGJYc1dTdWozSmFHTThYcE1DVzdMeW5ZQnFPWldFZzhtQ1l4T2F3Zi1UdjdkblUyS2p6M3d2eEd1ZjFKdzhrbk91N1JuQlhILTNNOXVRYlRadlVNSklZVGtLbDV2cVhtTXU3SVdVSWliN3A0M3MyR0VnaVd6NUtWQQ?oc=5",
-   "data": "2026-12-08T16:39:23.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ff65di",
-   "titulo": "GTA VI chegou e o Xbox está em festa: veja uma seleção de jogos em oferta",
-   "fonte": "Olhar Digital",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGhsWDRpQXB5ZVU5SndJQVdOS05wWTM4X3lUZTUxY2ppM3pPNXE4c0xQR015d2UxOHlYNVQydDc4ZUV6U0lPVEhyOFh1TXEzUml5eU5TbzllbkYxaHNyWmVzZTIyR2d4a2dPOFFiR1J1TVhObmJsbFdjZWx4VzBrZ1l4VHZzbXpBMjFmYVkxbkpsZzVsWWVMQ0tva3RnUDdWeWR1cTRvdlRkVzV3NG9vczdYMkVQSTNSZjR3aA?oc=5",
-   "data": "2026-12-08T16:30:34.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1d7ndsj",
-   "titulo": "Recall atinge cereais vendidos no Walmart, Aldi e Amazon por risco de engasgo",
-   "fonte": "Gazeta Brazilian News",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTl9VNzdIc3pyMzFIMExDaTJZSDBxcXl4N0hnWGJtWmZobDVXa2pudzFrNm5wSmxUZzRXUUZSNE5nWjZDaVI3MVltZUVPLTNIbzhUNlZCNHc1aG1wcVBoMUVVTFM2b1dxNkgyd2JtQVF5ZjhkMlV3UXpRVENWTE5uQl9LMVE2dEJld2tKeG5QODVRYjA1VWV5TlJJc3ZMbEsxaEMzVGlLUnFucExZOXVNall2enlwYm5ZLXMxUHlGRXk3OFlycXhQVWl5QnY5em1CQVE?oc=5",
-   "data": "2026-12-08T16:18:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Walmart",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1bnbku6",
-   "titulo": "Spider-Man 2, GTA VI e mais: selecionamos os melhores jogos de PS5 em promoção",
-   "fonte": "Olhar Digital",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObXBqUjgyMDhsUHNxSWdGZ1ROUFE3aEtQckt6VFVra0tHdUgzbjlMVm5SZWVHYndoUHZGUTVWazY3WUJLUWY3TnVDbUtrQXp4TjF4OHl3N3lzOEFZZHBKWlNxbFhtbFVMbllNQXlCRnBPLTlhV044cWtaUE5LeDRsWnljV25JTU9HaEllN3I5ZlROX2xWbEh0THpJd2ZHem9yZ0drOFVHbVdEZk84YlB5U01mYlltcFVBLXc3ajNtcFdMQQ?oc=5",
-   "data": "2026-12-08T16:05:34.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17pr2ii",
-   "titulo": "Banco do Brasil salta 5% com Rossano Maranhão cotado para assumir comando da empresa",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcHZCV0hmNE02U3RxeU9BWk1IeDN6cGg5SE9OQ2t6SDMwbU4tYVBGZTI1cG41dk1TVURTOTgyQlktNC1VT1U0aVBCcmNVMWtoc1FvQzg0dU4wM3FCRDlaNXpfRExaa1UzZ2NCM243eHN4VVpvT1A3RjNBWVRRa0tUenp3UnJ3V0hPNllMb1FWUnlqWVAxV1NXN01kbnRLa3dfcDN3cENrXzcwbTNWVWlsYjQtb09RZHIxUzUxOVFvckdvOUhuVHIzYVpIUk8wR3B6aUpUNHpCUXRXOUI2d1NVNHhqWFg?oc=5",
-   "data": "2026-12-08T16:02:47.000Z",
-   "cat": "Movimento",
-   "empresa": "Banco do Brasil",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "5vaf03",
-   "titulo": "Apple lança documentário inédito sobre o Fleetwood Mac",
-   "fonte": "www.correiodamanha.com.br",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdDVhQ0pCTFlCaEJWTEVSMzF5TEJDTnFDRkNnUVlhX080WWtEZFVEckhlYm5pbXRNaTdGYnJBcHljSDhlQ0NoTHIyc25jUmw4QmhRblFiZW1rWU1wc2pqT1dWSGpDOU11SUZraGNKTDRENTl2Q2o1NGlSeE1RUkJjVjRhcm42OG53SVRONVdtTmdLeTJJWG9nTWVsclZMRlNxZUFMcFVRZ0s3azF6WVBmWlI4MWlORl90WmJlNzNyQmZlWGF4ZnhkbXJYT3plMTc4aXVKX0NEak0wdC1vREtiYUtaUFlkdw?oc=5",
-   "data": "2026-12-08T15:55:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "stw24t",
-   "titulo": "Por que ação da Tesla pode cair para US$ 300 após fim das negociações de fusão com SpaceX",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObVpNM0dCRU40M1hneUhaRzdyQXRoa2xzZjZ1OHl2azM3Ui1sbUVQYWJiVWdiQUtpbS1nUzJyTXpoUFJSRy1kY1c1Y2xSeXJwNHZXbENsSGdSZHBLRkMyRm5fblJ3SXJEOFJVRlRCcU9rYUsxM3dpMDdpM2xUbW5ZdThSakRIVjl0ZGgyUWM2Q2NEdDBUeGxYVVdsTFNqTU9zN3ZvZktHWU1JRFQxV2JaczJkel9mM2FnOWFqb1oxUUVOR2RaYklibFg5Vy1TcFhBNHFCZUpmYXpGc0hNa2Vz0gHuAUFVX3lxTE9QS2dCdjBUdGtpZTAzQmdIWDVnWUJtYnM0dE1aY0wtd2pLWS0wbFV0dUtnSTh6V1dRY1JRT0JfbDFjNWxWZGlQNGVKMld3eFRCSGtwOHBMY0N5YzNYd0xfc2ZIR1V6dlhIY2pDWldOUEtRZzF4SGhqLU5XMkJQVzk2Z2JVcVZjY29CX1BnSTZqNGhpTEtlNV81U204dmdCQ1czOElVQUdicHpKVDQ1eW5XRWFRSjh5MmVna01JYzJGYU9aRXdWSmg2ME5mRFpydnRWckdjalNkRnkzWFoycE85dmQwU242RkZ3c0Z0OVE?oc=5",
-   "data": "2026-12-08T15:52:26.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
