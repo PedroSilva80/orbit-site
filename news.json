@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T05:00:31.086Z",
+ "atualizado": "2026-12-09T05:30:25.764Z",
  "agendaCal": "2026-12-09T04:00:31.982Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -50,6 +50,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1a2m46a",
+   "titulo": "Ações da NOTA Inc. caem na estreia em Tóquio após IPO de US$ 156 milhões",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaFc1c0kzc2RtendDclFqWlliTThDX1JxemRDRVJoWUs4UkRET19iUjFNLWctejVJU3Q5emZ2ZzNjS0M0QWJoN3BZQnEtdWU2eGNkelVvXzR4M1p1SldzN2d6dy1MUEFRNTZuVXRtQkNlZG1LWURXU3JSbUwtdFRhakZod3B5azF2d3JnWlAyaGVkc01HcUtUZUIxTDAtWTlNMFlGeHBsLXFiUFc3bmhuNHdqcjJINXV0UF9VRlJNUWl5MjNvS1JVdXRCUQ?oc=5",
+   "data": "2026-12-09T05:01:00.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "cadecf",
    "titulo": "A PhonePe, empresa indiana de pagamentos apoiada pelo Walmart, passa a ter lucro antes da estreia na bolsa, segundo documentos apresentados",
@@ -1841,18 +1853,6 @@
    "cat": "Corporativo",
    "empresa": "Itaú",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "9bx071",
-   "titulo": "Governo pode ficar com metade do lucro dos bancos e ações desabam",
-   "fonte": "Investidor10",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM2gtWE52R29HZ0I5V0JRbHpxdDlGbzdveUc3aUJJdU1YU282MUw4cmVwcUppWXk5ZlEwTUF6QWNVNUVwVmFqRkY0aUFoS3A4cGZLTmN3RmJjZ1hNRll1Q09Yb0hZSTF3eXBIS1ZfRlZZV0J6NWZRc2llUFhXVjdEWVo1SU1OZGNsUGJTMnhWdDFBQUI1RWcyaExUbXJIcUpCUE1Wemo3d1hYRHFhVHgyYTRHMXHSAbQBQVVfeXFMUDNoLVhOdkdvR2dCOVdCUWx6cXQ5Rm83b3lHN2lCSXVNWFNvNjFMOHJlcHFKaVl5OWZRME1BekFjVTVFcFZhakZGNGlBaEtwOHBmS05jd0ZiY2dYTUZZdUNPWG9IWUkxd3lwSEtWX0ZWWVdCejVmUXNpZVBYV1Y3RFlaNUlNTmRjbFBiUzJ4VnQxQUFCNUVnMmhMVG1ySHFKQlBNVnpqN3dYWERxYVR4MmE0RzFx?oc=5",
-   "data": "2026-12-07T23:02:17.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
