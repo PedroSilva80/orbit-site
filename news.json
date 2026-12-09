@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T20:30:29.261Z",
+ "atualizado": "2026-12-09T21:00:28.695Z",
  "agendaCal": "2026-12-09T16:00:41.623Z",
  "eventosAvisados": {
   "dig|2026-11-20": 1795168829696,
@@ -75,6 +75,30 @@
  ],
  "itens": [
   {
+   "id": "18uhcv0",
+   "titulo": "Análise: Grand Theft Auto VI (GTA VI)",
+   "fonte": "Última Ficha",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11SWotb3VNLTE3dDkzcFZsN2VnLU9zbEstVU1IbFRKOHppSlhMTDdCVm1KZXIwajZLUHplQjdmQUk3T1dfLTVBdy02R3g2WTh2SGNYbWZWOTBiYTRFcDB1blZPNmRVRzdDa19yYXRIZ2h5dWNIekhoQkVVMDI3QQ?oc=5",
+   "data": "2026-12-09T20:58:37.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "13ro4pz",
+   "titulo": "Dólar cai a R$ 5,68 com Fed e à espera de decisão do BC; Bolsa sobe",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU01yX19jSDVOMU5Xc2dMaUZJd3VheHhzNU96alNvRkl5WmhQZkZQSEJpZlozZENmdVB1Tl8xcTJwa0d2OU5nM1VaR0t1VFRjNjMxYWRqSjRnYXBPbUR5UG5uNHhiTzdYV01ER01RWUpiYUVSVEZDSWJOdE5YbURXOFlMNjIyczduSWd1aGIwenN4V0ZEbmxFSE9Qd045VUlhTmRSSw?oc=5",
+   "data": "2026-12-09T20:10:33.000Z",
+   "cat": "Mercado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "ajezjv",
    "titulo": "Boulos defende mudança na meta de inflação e mandato múltiplo pro BC",
    "fonte": "O Antagonista",
@@ -123,6 +147,18 @@
    "avisado": false
   },
   {
+   "id": "jb0o9f",
+   "titulo": "Ibovespa vira para queda após Fed elevar juros e projetar mais altas em 2027",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMHZRTDJGdmlDX2JRbWNZbnp6NGtEa0dzRFdLd1VBQnNnRFBXckQzNWVsT2c4TEZGdWF3Z2ZfMDFXUDNOcEE3QTJBSVREQXltWXQwUUI4X3ZrYnphLVBmakhQU1IzZVFzQm1iSks2c0xuRFlXVG9JdjhXd09jRUQ3em5TMzdyN3I2UkZUNzVmU0VZZDhzcTVXdkp3SEJVUnpE0gGmAUFVX3lxTFAtVGxHU3NoMl9ROGxVYWJleVoyOXF2ZVhUYldZeVRUT1dvNG1kejBRcXlNRkxON0VrX0t4eEJ5bldQOXZxaUtuQmpycUNIbmVVaDBvVTYtQWdmTzdIdGVUN05UOGdTUHYzMVJEQWxwaDNUUGQwWEVwTEJDM2hkdGt3bGNzc2hlX0JmNmhMN3F3RU9wVXNxSzJlVE9KemxRV2d2cUZpX0E?oc=5",
+   "data": "2026-12-09T19:18:57.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "gq783k",
    "titulo": "Ministro da Secretaria-Geral, Boulos defende mudar meta de inflação e mandato múltiplo para o Banco Central",
    "fonte": "O GLOBO",
@@ -155,6 +191,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "190l14m",
+   "titulo": "IA que trabalha com o notebook fechado: Google lança agente Gemini e subagentes Minis",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLXNuekNHODl6TW80cDZyb3c5bEpnRWJrWDJneF83dVUwUm9ndGlobEtkZVY0UC1UV3JzdTVRVDM5Qjl0T2RVRkNLVEJ0Vkoyc3k0WndyRjkzbmo1SVoybFJ6ZWZOUU45elJZaDFBMTF5YXd3cFo2NG9PNTUtVmpDVThRZ2tfQTJjUzBYc25FU25IV2VRQll3QUVjOUY?oc=5",
+   "data": "2026-12-09T18:43:28.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -251,6 +299,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "139nj7j",
+   "titulo": "Restrições do Claude à criptoanálise: o que a Anthropic proíbe, o que permite e o que um bloqueio significa",
+   "fonte": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLTVvUHlxT3BtVWZDY0pNbDdxTm5ienhyZ3Y5NkIycC1rTFNCc0FQczVZaDhyRzJzTzJ2SW9leU0tRmkyVWNNZ05mZk82SFVrakFpU3pJNVFSSmRUYV9rS1pma0x1SXNTQlZCcXlpeWRpaFplbE9udlEwMjREQU9GaE4wLTU0MnhseXF2M1ItUlZZQ05DRDFBZlF5dktUOTU1Sk1jRnhobkljZ3MzVk1tWk9MSnZmMzRJN2xzSzVZWUhLOFVxTlZfM05pUQ?oc=5",
+   "data": "2026-12-09T17:32:28.000Z",
+   "cat": "Regulação",
+   "empresa": "Anthropic",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1817,66 +1877,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "70tvx6",
-   "titulo": "MITADA MASTER! XBOX ARREGAÇOU COM ISSO EM GTA VI E MUDANÇA NAS CONQUISTAS!",
-   "fonte": "Xboxers",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTjhlNUYtRmdLV3l3UjFpcGpwbFZXQzRBd0VaalpGbTA1Y2YxOEtQWXIySnVSVTVlU0pSdnVNTjBpNUkySlUweWZQaUk1QVVpaldMY3JaMnotdmRkZWdpc1VSWDZHR25TVEFkYWpOZEpBTk9rMUFTRWh5WG5nQWliaWJuSHBXMXBZUHpPT1d6RmhadjZJZlZnQm1fYng?oc=5",
-   "data": "2026-12-08T22:37:15.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13z55r3",
-   "titulo": "Fim de conversas sobre fusão surpreende investidores de Tesla e SpaceX",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZDZhVnRVYlItQy12Sy1xYzVPZUtZYUxpSHdZQXQ4dU1QZmVwSFlJTVVnMzBaZHBfaFN6OFVvbzQxNXc4YVRzcTZoYWpSTXl4MlBsdmpqUmI3LVExYW9CT1E5VXRJNmQ0THozaUVZQmFHb3NRLVM4cC1NTk1VM3U4WWNadzFIYU9FeGhNQ25nUVBueXJuNTVfRWNVb2xKLUVhdUthcnpVTEdaSnBvelB6MU55RFlraG5aLVV5bElrYnR3RXpwTHJ0b3djMA?oc=5",
-   "data": "2026-12-08T22:27:38.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "5p55tp",
-   "titulo": "Rockstar corrige falha de Lucia sem calças em GTA 6",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQejFFQjVyWjBVQ1NEVlRYcmV4VE1BTzhFZG9YSGNNRy1xeU9hM2NJNVRKWURTX0UtaVJIaEdEeWJIV1VDZkd2LUhYTE9mOTRCZHFSVkhCRW9tRkJaOGRaWFlVWDlqU0lnejFQWjhTTjJUbHVVQl82V2YwR010aDRWb21vSUVUa2lPczdJRHpmaw?oc=5",
-   "data": "2026-12-08T22:25:10.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3jp106",
-   "titulo": "Hoje no TecMundo: iPhone 18 pode atrasar e SpaceX e Tesla desistem de fusão",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYjNSb3Q5dDFkRzF1U2M0VVZLazkwakpjc2FZNlpxMG4xTi1QeTBxOEc5aU9ySzRDLURzeTlKOU9qMTRrWllGNHRVRHk4dlRwSlEyeTA1c2VXVjc0RDg2SXVNS1dTVmFLb25WY242TEEzcmlRQzVFbzUzQ3pRcjlLN2p1MXA3LUtRQjJKOTZhWFg1TlpabWNtMzhMYUZoREhEb2tJSEJVUFhURVRmQ3NJV0h2QXE?oc=5",
-   "data": "2026-12-08T22:22:25.000Z",
-   "cat": "Corporativo",
-   "empresa": "SpaceX",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1wjgacf",
-   "titulo": "Ibovespa tem 6ª queda seguida com risco fiscal; dólar sobe e BB dispara",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTHhKbVpEeHB3bzduYTl3SlYycUNYUkN3SkNGMEJCRUpURVBQeDRPNHBGSVEtdWlNNk5DNEZzZVRNWENScHgzR1BHZkNQenNtUmpudzBzalVYVlg1c0E5R1I5YXdpM1VOYUJDWDk3VHRGYzVwRzNyNWlJUXcxWjI5T1VZd1F4bUtIQkxoVWVlS1BzU05ocGl0NkJIcGdId2xQVnlXRld2RFV6TnRad1FydFBhNG15OTNIOU1CMl9Id252eTZq?oc=5",
-   "data": "2026-12-08T22:05:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
