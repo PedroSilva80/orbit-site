@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T03:00:36.240Z",
+ "atualizado": "2026-12-09T03:30:27.053Z",
  "agendaCal": "2026-12-08T21:30:30.915Z",
  "eventosAvisados": {
   "dig|2026-11-19": 1795082434933,
@@ -709,6 +709,18 @@
    "data": "2026-12-08T17:44:21.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1uof8un",
+   "titulo": "Copom deve manter a Selic em 13,75%, mas mercado está atento à aprovação do pacote fiscal e ao tom do comunicado",
+   "fonte": "Bora Investir B3",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb2VYaEdTamJwS0FjUGsza3FfeWxBT0dCZkV3c0VxTUllenNGdHB2ZDlKaHlKdW9ZMXFVR0Fxekh3bnkwaENpRDJEUWY1ampQNFhBMWZWR2ZmdWgxa1NncFViMFB4OTZMeXYwQlA2MXRVWGlCSEVoUU55WVNJbGJoWGpVaWhkTnk1eERfVkRMZVV6eUNweWQwWkxLOFlkLXhmVzNjeXBPanI1S1lCRXdKM2VmcTF1YnZSZ3Bnc0lOTHY1Wld4NVBLVUY4TDdFZGxzOTUxWUUwblVnYzE1UmFMTXRtQ2c?oc=5",
+   "data": "2026-12-08T17:27:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1840,18 +1852,6 @@
    "data": "2026-12-07T21:45:14.000Z",
    "cat": "Movimento",
    "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "fqir7o",
-   "titulo": "Tesla desaba 10% após fim de negociação com SpaceX e arrasta Wall Street para o vermelho",
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVlxaGhxNnktZEN1N0c4TnlXVHRQLWlVZVNuWE5PUmVGTUYtdnVqaHlkMGZfdmlWR010ODFEMkJwTWFqMGlUMm1lcV9kRXRqcFdGVTQ3Q0FsLXU4ZncyX2tWQm5naXRWSkNLLUdRd3EtN0NHMzg3djhWQ1E1dktGVUxoNWFBV0xteElfV3JZeTkyY1lBUTE3QzhnYml4cEdaWjF3aQ?oc=5",
-   "data": "2026-12-07T21:41:10.000Z",
-   "cat": "Movimento",
-   "empresa": "Tesla",
    "score": 5,
    "marco": false,
    "avisado": false
