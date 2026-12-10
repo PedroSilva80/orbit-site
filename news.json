@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T11:30:33.477Z",
+ "atualizado": "2026-12-10T12:00:33.594Z",
  "agendaCal": "2026-12-10T11:00:32.571Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -42,6 +42,103 @@
   }
  ],
  "itens": [
+  {
+   "id": "c9c6pg",
+   "titulo": "Bolsa de valores na semana: Ibovespa cai 1,28% até quarta e Copom mantém Selic em 13,75%",
+   "fonte": "Paranashop",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82a2xpUTBvU3gta0lISUVfZFRGeDFraFRZeVBkaG5rS1FicnV2QkN5YWpmVG1fQi1wWTVpNzdYRGJZTmRSeG9HZTRfRmdTREdmUlgyWHJncTBLWXpQQVNkY3Q3a0NpYXdTc2Rmck53?oc=5",
+   "data": "2026-12-10T11:53:16.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "191jyvc",
+   "titulo": "DeepSeek planeja IPO mirando avaliação de US$ 250 bilhões",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb0NIMGt2MUFVWkVqaEJJekFRNjE3b3VKeDRRVWsyaGlPbVVwZVNuWlZxUjZkNnVzNHIyX1lCVWdvYlhHWGItV19KYXJQOWdwUnlZZDJpVFNUSWY1UWdmdGVEcEJjdmRkRThabU9hcGVsZVo3RUFOUF9hU3JucWoyazdhSmZVZU1ZaUNvTUx0UzQtTDF4U3EtVFdqQdIBoAFBVV95cUxNbDkxYi1CeXBDQUpkdzRMWkpUdko1VVhqNXM5UGNZYnozTnEybnpNQWNaeXJfemVNTWVxWXFUTlM3akFQbm9lcnYzMlVNRVd6SUpqRUhoZVpodVRIdXBISE9vUHdOZ1h6SXlZRXlXSDhDYTRIMzRtZUxNUTNERmxxUkpwNkV3aWhIQm5wclpLUVFwaUJQWmN2OW05eFN0SjhD?oc=5",
+   "data": "2026-12-10T11:49:24.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 8,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1796904033594
+  },
+  {
+   "id": "i2lvaz",
+   "titulo": "Meta perde ação contra reguladores antitruste da União Europeia",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3ZkZ0locThZYV9LYi1ocExJLWFWcE5idG9rU3cxd2NPUVhmb21HWFNwSS1mVzJHa0NWcnBCMkhhQVZLOG5wYW50akg4TnZ1bmlhN0RzTzM2a18xLTFDczZBN3o3WUZHU3hUMWhyTXctd3RjUjlxelIyVUw3N29WVEJrNWQ2UkFpcXlPMXdIUWI4cFE?oc=5",
+   "data": "2026-12-10T11:44:33.000Z",
+   "cat": "Regulação",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "hqak9a",
+   "titulo": "Consórcio imobiliário cresce 37,1% no Brasil e ganha espaço no planejamento para aquisição de imóveis em Goiânia",
+   "fonte": "Expresso 360 |",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaDlwNW1xMUs3Zy1xRXZtVWtZemVoa2dDTUNiMlRZcE5wYkVLNjh3akxNTmxhOUE4dmRTR2N1bG9aRmpyWFlEQVAxT2k0azR4LTdUMjhodmo0X2R5T0djQXN0alVvLWlRSEZjTmFLdkNXWUxvaGY1Mk5jaXJDdF9MVUxZSXIxVHh3aGR1dFktby1CdVZuVk5LOUxFU09zbDZXWVVkOFBvcGVvUTAxWkIyT0lDYkF1VkxkLTJBMUtVNkd0UmsyNjYyX2JPRE5wNURoNGtJbg?oc=5",
+   "data": "2026-12-10T11:29:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ltqgcl",
+   "titulo": "Melius reitera recomendação de compra da NVIDIA em meio a riscos de conformidade",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMUY4WTZNMXdhcnNoQzFBVlA0aWx2ME9HeHFwN1o1VC1UMm9WZkU1eUxybXYyaWNIaTBHTnVHZmNuUFUxbUFUT3pTQXNRaHpRRVF3Rk13dFpOcnM1MTJ4Yi1LTW1lVElTcVJpWWRMcmI3eHgzel9EN0hubmhXQjNrOVBZQmVIMkRkUWRtZVJ0TlFYb1pzSVkwN0VQM2ZpUGRwbVUtRnpuN2JXOE5KVVNxSWdiV0oxdTZMcFR0NWQxZ2tBV0dkTW5JclhScHYxRW9tMzdiYndB?oc=5",
+   "data": "2026-12-10T11:28:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Nvidia",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "h1aofm",
+   "titulo": "Fed sobe juros e Copom mantém Selic a 13,75%",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNVJTMllPTXFDSTBhNXpEejZ3S05pVFBqSHdSaGxwODF0alVtaVJOTFJDVzhGZWhBZEt0OEgwUFc2TWlSRkR4Z2ZkVFpvVG54X2VxSFdJRVpYVVpPTUpNamJWMlhVY3Vma2RnTVVnWU9UMGFaakRzUGlMcUtHUUNncG5GZlFsRGp5d3BZa3RVMXI?oc=5",
+   "data": "2026-12-10T11:28:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "b3rsxf",
+   "titulo": "Take-Two derruba 7.800 repositórios de GTA 6 para PC no GitHub em ofensiva contra projetos não oficiais",
+   "fonte": "oobservador.com",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVThvSDdZMnNGd0RfRWtOTnVhMUFfZFFPUVdIV2VNSXJZNGY1LWVSMUtFRjdQcDFYYXhrUWl2MlQxMndnU2I2S1htaDJRZEg3U0l5QVBYN0k3dWVpMVJ1VFVYMUotVmJBMlVGbmNsNGo0enN3MUx2RVdTR3AwdHVoanhicWg?oc=5",
+   "data": "2026-12-10T11:27:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "s35jz2",
+   "titulo": "Emissoras francesas TF1 e M6 retomam plano de fusão em negócio de US$ 2,1 bi",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQTRGUUhqSGhZUVoxYXBMRDdsYVNtWldvdGU5WnpBaXpiSk9lT0Z0X0F5VzJMZlJabDBqbkZKR3daY1NYMlBsSUdQcWhqTmpFeU5DdGxTVUYtWHYtQ190dkxjc2oxYVBndldNeEY2THRVYWVnVDFDMmhESy1wdUg0ampmZVF4LWtQVG5DVGEwdzhwZm9keFVhbzR4Y0JZc2VEOXNEOVFUYU5FYzBBbUFlS0JTZTVGRDhXeXRkZThBeDZqYjhSdERVdjJn0gHYAUFVX3lxTE05UUN5RHBfN01pci1mdWIwY3Y2cW00M3NqU09Vbm9vMXhHSTJMSHpxWXByeVk4cTdtTk4tVGFuLThOVF9iMlhmT0V3djFXbDNyNkcwQi02OFRMbDFCOFgwRGRnM1dRYWZPM2VlSGlhb0pvVkZOalVRZXZlcVlldDBnZlhhdXVYeldRME4zOEVJUGI2OF9iS3dJV09vekVyNG9zZlcxbGJEV2dXaU1acTRmTzQ3NzlTVjlOVy1YeVhhQXpGTTQzVHNIWjIwcjVZUWY5d2NINzJQWA?oc=5",
+   "data": "2026-12-10T11:26:19.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "yxi2g7",
    "titulo": "Pacote fiscal e Fed duro testam o Ibovespa nesta quinta",
@@ -1750,103 +1847,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "tvgs31",
-   "titulo": "Xbox leva o GTA VI para as TVs da Samsung sem a necessidade de um console",
-   "fonte": "LeiaJá",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOUE2M21pMVhtX2VYblhScXppSm9RTVFwQmVjcTk0T2h3NVo4ZWxsNWxBZUhRME5BdDh5WEE3eUdMMkZGT0x4cV9obFI4SmFTd1FNdkcwT3hibXlzQnZIQ0dxVUVMTWJXQ184aFdpVzZmUDJIYmZrSnpYUFo2YTFVZTFjR1BfWXRYOFN3WnBKV2w1OWJ6Q3RhTk1adUhsRVR2SmVzQ2d4RDNONG8xZ2ZJN0NSdFVLbHBrVDVn?oc=5",
-   "data": "2026-12-09T12:51:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "vv4ggh",
-   "titulo": "Bradesco lança websérie “Encantos do Natal” e revela histórias",
-   "fonte": "Creativosbr",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSWo2X2FhSXpFVVhidkg2UlF3X3lRVy1hdVJMY1dXX2dIMVpUYzIxVUp2S0xTcjROVy1Cb3l1RUcwNl9aRURhYU96QVlsc1dNd1NkaXN3WTJyWHBuamhUYnBzLURiWFdCUnFycE9qcFo3S2xNWVB5azd0anp3U1JwQUk3TzJkR1N6TkxSNG9iYm9VUQ?oc=5",
-   "data": "2026-12-09T12:44:16.000Z",
-   "cat": "Lançamento",
-   "empresa": "Bradesco",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "e8jwc6",
-   "titulo": "Bill Skarsgård e Nicholas Galitzine enfrentam os horrores da guerra no trailer de 'The Mosquito Bowl', novo filme da Netflix",
-   "fonte": "CinePOP Cinema",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVlhGWUdsLVpiN1E5aG9xQ2FwdzdkUFpJNkUyZ3FUdVFnY3BtdmpSYl85QVA4RUw0cmlwMVBYNS1TS0gtU0ZkM0xSeTc4cHd0blRwYUdJNGllU0llTG9DUmQxWVJoaThsUzlvVXMyZW1PQkw4aEdvWk9GVUZBbHZPMVF6NEFWckRWRjFKSDhEcGdlMmV2VTB6Q0V2Unl2aXQ2N0VkSVpLbDg1Qk9xUGQ1eUpRbEZrVzZsd0RZV0xxS1RMRmJjRkhMZ3NNOF9pYk1jdjZhYXpHdEpaeWdsMVItM1BWamd5bGc?oc=5",
-   "data": "2026-12-09T12:44:14.000Z",
-   "cat": "Mercado",
-   "empresa": "Netflix",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "jv8fa4",
-   "titulo": "Ibovespa futuro oscila e mercado aguarda decisões do Fed e Copom",
-   "fonte": "Agora Litoral",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUjhCVlJ4eS1yX1k2Yk51VTUtMDdEMndWd1NmZWhmWl9mVjVBbktRMy0wVkJWNGYtZmZtdy1nRzFjcW9jVFhqUmxvZ05YQUsyXzJHME9icDM5THFsZEhoYlFWekRyZnZ2VmRKcGpxUTBqQklzTTBDZ1YydWx6WF9uaTNRN0pPVVJDcldEZTB1MzlPekJpdk80bXdXajJtQWoySUN6M05WTG9MOTFKYTd3OTI3dkk?oc=5",
-   "data": "2026-12-09T12:33:37.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1o8o567",
-   "titulo": "GTA 6: Rockstar revela por que decidiu limitar as cenas de sexo entre Jason e Lucia",
-   "fonte": "gamecentral.com.br",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSzhaaTJEWWYwMUw3NDA5THJRckdDYVFXNE94dXdxNy1xb1FjUjBxRGVZRlVya2hTRXBtSWZZRXhFWEhhR0dRcWplMG8wdldaZHFNTURXaTVOS0FQekhXYUJPM0RnYmtNbjlOcWNCd0tsRTcxeENIUC04RnpWSWxrSm5PVjNXZVBGYWJfV1dPQ09NM1g0Sk9QQmVid3ZpYUhPblVHekExOWc1T1lhOVc0MDFpMVc?oc=5",
-   "data": "2026-12-09T12:31:38.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "r1916d",
-   "titulo": "Desenvolvimento de GTA 6 começou ainda em 2015 e 2016, revela Rockstar",
-   "fonte": "gamecentral.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc0FGNlRkTVVOTFBhZDNybUlGUm1XQ0JTT1JLWmVmRFFKb2NqQmlKZVg5TWhEY001Z1JRdG5CMUpQMHVPRmlkQXFTaGM5d3o4bFpBQWR4M1dDRk01TVNjc2hVV21OZUdxVXJwVHI1aGg1U3FCbHhackpWYmJoOVBhcGxSblB4WTJaT29YRWJCalF1WklIVk1zMHN3QmZQZXRuOE00?oc=5",
-   "data": "2026-12-09T12:26:38.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "zif43n",
-   "titulo": "GTA 6: Rockstar explica cenas de intimidade e sistema de relacionamento entre Jason e Lucia",
-   "fonte": "gamecentral.com.br",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1F6Z1lrZU5kLWYwRy1XOTdQekZRNEY2RVhtSXhyekdQRm56UHkzOHlYZlh2TkNQcTcxN0hQdlBvSWhaWlJWSGwtMWpKanhKcS1LT2FaaEw5Ry1ZSElpbkczMW9JVGJVVlEyal80RDdXdEp2NmYzWWNjSjU0Nkx0b3F2anhCUTEwZ2szdENPSWJCNjduazFJcjBrOWliQWxMbmNSTkZybmZJMUNJM2NuSUVlRndtbWdyUWpiUjJGQQ?oc=5",
-   "data": "2026-12-09T12:26:38.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ginwmj",
-   "titulo": "Resumão diário #2261: Câmara e Senado devem votar pacote de ajuste fiscal; As linhas de investigação sobre assassinato de bicheiro no RJ; Google divulga os assuntos que bombaram no Brasil em 2026; e mais",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxQT2lIM3JMNTMyemVncVRqNnFfNzNtd0FwRk54bHhDVmFHMlhrbWw4LXJOTUR2Tm9GT3gzczNUUk0tOHV6N21sbUNuUXhKWGl3X1o2RjJGT00zRHYtdGVBek5zTTRqcDNBZW5YMDU4NDR1R2JRUG1JSlBtNDE5NHdOdTBTU1NXbVJwNG1VYU54TVhPTUN4RE1FRmpfbXA5dm9UTGpYcTJjaUVHeE1oemoyUnNfcUQxSGY1WEYzdm9nUU04QlZ5YmZsc2FZVGZkdnJ3NWF0V0t6NGNBbnIwM0JiZUE2dEUtdW9DY2stVDBHYXY5ZkVncFZIVXpFUGJ0bk1keVhyQ2ZkMDBJSlg2SUtpSmI4MUJSUlVBX1VCdjZzd1d0RDc2OE5paUV5S2FKeXhsN25oZzlsS29OQi1FbXM1eEtYVFJGOEpOZHBJU3ZsRllHT3BHWkl0RzhlYk5odlNPcHFHYy1hXy1lcGRhSEM4djFaZ3dhUEtKYXhQQjJXN1LSAY8DQVVfeXFMUFZBR0F1Tmp4eElhVTR4ZExqc3JpbWdOTE9MamJ5TlBNdFpQaF9fSFpzdk5pbmpYZ0k3SERpa2hhLUlscGkwNmRLM3RUWXc4VXRQMWVIbHQxVE85d1hXNDVZOXBHVWk3ejFVQXdSdDdjY3ZGNXUzbEp3SEdrRjR6aUQ1bGtVZTZVWnhjTF9lRkpsMUVkYkxNaDEyaW0ydWo4dW4tM2ZicGlPdVhXOUZWTVB2eGZhZFVtUnBFcmRNR2JQMEFpX2sySkZzQ00tUzYwMTNoNC0xR3QycEpUVEw3SlJJV0NrRjdHeEktUWJhY0NZNmU3SUVkbE84RXU2aFlZNlBEcXJVLWxGSXVaaVozUWJicVJvVGMzVmI4andkcnltSS1NejViWWpFYjgydURubkFMaFNYeWluVlhVTWNNN3oydHUwMWlSQW8wbGZfZnEyal92NmFYZ0dWcS0tRnVEY0lxYllDU3dURml6TnRxa1EtbHBZb0sxRVZoRkZOTkxuRGdLTm1RaWw2dk1hSUR3?oc=5",
-   "data": "2026-12-09T12:24:53.000Z",
-   "cat": "Risco grave",
-   "empresa": "Google",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796826627808
   }
  ]
 }
