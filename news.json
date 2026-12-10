@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T17:00:33.019Z",
+ "atualizado": "2026-12-10T17:30:31.623Z",
  "agendaCal": "2026-12-10T17:00:33.019Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -42,6 +42,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "1dbqh0t",
+   "titulo": "Rockstar revela que Capítulo 2 de GTA 6 era originalmente muito diferente",
+   "fonte": "IGN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQmtROE5id1dTdXMtRUFIVG1XNEI2SEhzVjJQUFU5TWYtUHAwMThYOGQzWTdSNTBRS3hrNTlxLU04Vy1jWDZLUU1LSW84QXdxR2NtUzFEWjVYc0ZEd1NMdEZ0NmR2Vl9fRzh3NFZwUjZvcWpmVVNOZFh1bldjSDNkTlB2bndHZ21KdlJFbnZ3c1JWUXRsMWZubEY2OGkyemVFTElxNGRWcTE4S1dwTExVVnp4RTlfQ21Cd2RZ?oc=5",
+   "data": "2026-12-10T17:26:45.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1yr41jg",
+   "titulo": "Selic em 13,75% Expõe Dilema do Banco Central entre Inflação Fora da Meta e Freio na Economia",
+   "fonte": "Forbes Brasil",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ0xsWEZsYlJvdmlxYkVCZWhDTUR6bjl0NlFWQUdVenVKb05VQnZ4YjVVUUN4UFRiTXNIWUJBREU1clBjdUR4Nng2Vm5tOUJVQnBqeGMyT2tFMW82T1NWTUo4VzJ2Zy13d0gwWDJhcWROSjVGVkpxTVFQYVB3UW9RSTJtVHdJc190M0ktcGgtWQ?oc=5",
+   "data": "2026-12-10T17:02:37.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ojvudy",
+   "titulo": "Nvidia lança Reflex 2 com Frame Warp e promete até 74% menos latência",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWkxNYTB3OEYzdFE2bjhfVEYtQnViZmxGZWNKd3RjNjJYZTR2ckxXWTJzQ2trSDVvR1NJcnlhOGoxWDRGQXpCTzRya1Zhc1ZYYmExR0hPZXVJUks2YkFZLWRzU2dyNmdGaUdSNkxYZkZIQlR4RjRoYVJlMVJsVmZoa3RXMlg4WmEzWVhYNnNYMDVNUjVZRzBkdE9mYl9EMlQyTTgxdVdMdjA1dGdfTW9KdNIBtgFBVV95cUxPLWtEaWozT2JSb0xVNDRINWYwRXZjcWhxNXctaFRGT0RJbVNkTDFuRTdmeGUxRVVEeWZnZ2VSdVE3aU05YUQycnNvck1IeHJVTEZ6X0RrcENMRkZNaXptb2JDanNhcnp4bU9BUGYwX0ZkWVlTTnZzZ1FtcmtPQXZfVGZWaVpjQUN6RHJNZFNlRzdJNVYwcTZhZE90M2h6VmhaNWVBYVpzS1NnX0V1QXlpM0d5dzVhQQ?oc=5",
+   "data": "2026-12-10T17:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Nvidia",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1tz2iqw",
    "titulo": "Volume de chuvas dispara no Vale do Paraíba em 2026 e acumulado; Em Jacareí amumulado é três vezes maior que em 2025",
@@ -169,6 +205,18 @@
    "fonte": "Estadão Blue Studio",
    "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQZy1xNUpzdjdjZXB2UzMzSmZTd1NJYktzcDhfOEpsX3ZVdk1pR3ZjZnBtMnpQT0E2aGVWVmhiNlJrUVBTajRiYnFLR0c3QVBqQ3NVRW82YXd0R3BHU3RQR2tJQy15RzU0MzlGY3BhWG1ONnByZkhURFJtMDhEQ0x0VjZqRnJmZ1Q1ZVZabFgzSkRMNm9DRXVNNmhlXy1FekVtR1JZVVh1YlF5MFVOa0JraTJ0RUxMNWloOTR6RGYtazFUQXRLYUhHX2ExeElabE16bWg1aUpvQUZ6dXhLQk1RUEd3UXVMZDFRenFtMEV2RE9TRFdWc1pfcXEyNU9xMDdwWXV2Ty11UDNFc2xMTWF3NGEzOEJTR0ljZDVHOW0xVXdjbTExVVBZUQ?oc=5",
    "data": "2026-12-10T14:57:44.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "147unl1",
+   "titulo": "Pacote fiscal desidratado, “efeitos” Copom e Fed: o que faz Ibovespa cair mais de 1%?",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdnZ1c0tfTUtvUGxxLXJRSHJXNEx1RXl6SmVnb080ellVcFJqdFhMekdQY1Z5MGQ2RkRYam9oR0pNYnVoaTRSWmtTb2N0bVlxTnNNZEhZSDJ3cWcwZmdGcE1FcWVxbTN4UHBubVRmWWc5dlM0MVh1R0M0RTdENUc0STRqTlhxeTBrREYzckprNUdEVmxhUGU2YXhJbllpRi1OWDJvWVpWUVJIQUp1c0FmMW5OVkNuQdIBuwFBVV95cUxQMy1OeHplZ01OYUpWMUdTODNWejFTUW9jR3R4MTl6d3A3OU9rNkNLZWZFZ1JKUS1TMUVSTHJSZVNwaDNPeEtVVTVaZXZEZVRoQUYxR1NkVXBOUi1ob2hWQWFZOWFNSkVWdTU1UEFXMnNEbVVHS1FqUHFYQzdfQ0twTFM5X0tkVW5kTGtsYWVTUEpTMllFWXowRks2ZlBIVlpYSWR0dFc4RzhHWUx6czJ4MnNya3FTaERVTGRj?oc=5",
+   "data": "2026-12-10T14:55:05.000Z",
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 7,
@@ -509,6 +557,18 @@
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "8f37i9",
+   "titulo": "Mercados hoje: após Copom, dados de serviços e pacote fiscal estão no radar",
+   "fonte": "Bora Investir B3",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPak8yVTFoVGVaRzk4amtzd1FDLUpYakN3NjJOOTRMWDlfYmNjV1F4UUVhWGpRNy1Rc2Q5d18zYUFoSlQ0VFJTZWZWLXBhdHpSeWM5VjNFeHBNbUtxY1RHamhibHlqUmhXc29SUkMwRFpONjYzQ1JvZkdIbDBWbWN0UlpUdmhCYktwS2s3Vk52anY3bjhRcVdyVS1KdGJSZGpjUlBqV05hRWlSQlAzOUVBVHVwN3RTVmRYRFBQY1p1dw?oc=5",
+   "data": "2026-12-10T12:30:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1785,66 +1845,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "190l14m",
-   "titulo": "IA que trabalha com o notebook fechado: Google lança agente Gemini e subagentes Minis",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLXNuekNHODl6TW80cDZyb3c5bEpnRWJrWDJneF83dVUwUm9ndGlobEtkZVY0UC1UV3JzdTVRVDM5Qjl0T2RVRkNLVEJ0Vkoyc3k0WndyRjkzbmo1SVoybFJ6ZWZOUU45elJZaDFBMTF5YXd3cFo2NG9PNTUtVmpDVThRZ2tfQTJjUzBYc25FU25IV2VRQll3QUVjOUY?oc=5",
-   "data": "2026-12-09T18:43:28.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "yxynaz",
-   "titulo": "Projeto de lei quer proibir venda de jogos 18+ para menores e cita GTA VI",
-   "fonte": "Rede Atlântida",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZFA4Z2o4RGVxVmtFbUVhWlBlTzk0RFBwblNZLXV1aFhaX3VBbGVza280NDRHb0ppYVhWMlh3TFJQZnBMT05mQ29aTDNta0Jfbnd6NVVSb3p2emxHM085TDFHYUxBTXdtTmxxWnM5blEyaGFYU1dJeHZZT3IybzJLVW5CM1JJajI5NzFzbUZtTGEyaktuS19XYlNGTVJsNDNFVVFvY29tNEQwM1U2OHhuc0g4WFdDYTEzc3lRTW1sMTZsYzRzWXU0dms1Yk4yTDZ0YVItUU5CMVpTVUV0NHczbmRWVjJIS2s?oc=5",
-   "data": "2026-12-09T18:42:07.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "8h9baj",
-   "titulo": "Empresa na B3 aprova grupamento de ações na proporção de 10 para 1",
-   "fonte": "Investidor10",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZjBDXzNMd3JPVTdNZUNrUlBmYkp5bjhYZ0tjWkdBNzdxQWh5ZFVqczVIb1plZzNrd05mTkZINF9LZzg2V3pDWU1nbVpDekdUakdPSm12ZTk5eFYtWEhNejFYVTIybDI0SW1yOUE1dTdPb2l0WDJzdUxfd3lfMzdvN0NmSVY0dk9LX2xwUzlZOU9HSGhqa2JPWkl3V3dQZkJTaDB2ckYzUUFqYnprSldfedIBtgFBVV95cUxPclNBeVRLcGF0NXlWSmVGOVFEcy1odVMzc3dKU1luZzhTWlJBZ1Z3U3duX2ZyQUZVQzdxWHc4c2gyYW9qVTBweE9Oc1JfS3Q3bjRkUkRhMDF2NVQteE5QSGFnUU1yUUxxTG1UVTVCTFEzSTc2V3h3SDNDeU1LektzMFdGT29aMW9DdFNvV2ZaWklJWG5jeWEtR0NOckpQRHp0QlpyY0VhRHgyZjB2Z2JIcEtRMS16UQ?oc=5",
-   "data": "2026-12-09T18:38:56.000Z",
-   "cat": "Corporativo",
-   "empresa": "B3",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1imhaf3",
-   "titulo": "Rockstar revela que Capítulo 2 de GTA 6 tinha salto no tempo original",
-   "fonte": "gamecentral.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWGp1RHNtMGlnS0FqTEliTVpKY2ZFS2YtbUNhWVRjN3FvVEtlNjFuOEJEY3NfV1lTT1g1U09Sc3lfSmxWT0NpOWpGVV9oaktSSVBZVDlLT0o4Mzc1d050TUpsUktOZnhVUXdYQUdaM3JwVVJwdGtBbzZtWG55cHVpWEVZSlpIZ3pzZzFZblpWeUhpc1B3Z3o4dXZNbmNGQXRyc0hV?oc=5",
-   "data": "2026-12-09T18:32:24.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ax93kq",
-   "titulo": "Vale lança campanha de fim de ano com Gaby Amarantos",
-   "fonte": "Propmark",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT2RHcVVSQS1jUjl6cXhRblpsRjFzQ1FRY256NnJaRFNvbVN6NGZucy1qcEtvU2xEUkJtem9RaDY0QWdUTi1kYmhvLUUwOVFkemwxU2ZaSWE3Z012X3pkYnFrTVNwTDQzOTdDVG50MGo1X2hzb01IMXkwb2FQRnJBUXljenNKWGpHTnlMa1ZwV0N6MkU?oc=5",
-   "data": "2026-12-09T18:20:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Vale",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
