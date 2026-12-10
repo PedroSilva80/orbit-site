@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T09:00:31.981Z",
+ "atualizado": "2026-12-10T09:30:31.293Z",
  "agendaCal": "2026-12-10T04:34:37.939Z",
  "eventosAvisados": {
   "dig|2026-11-20": 1795168829696,
@@ -42,6 +42,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "14p140i",
+   "titulo": "Renda fixa após Copom: o desafio agora é dosar o risco",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV3k0Y2tYZkcxcEd6RU9IOC1YeTlTUEQzVHZqeVhXcl9QWDV0ellVU3Y0TTVweXljX0xNUGxaVzUzMjhxTXhiaFNDVkFmVGQ4UmRxdjM4LUFkejN0VndsUTVrekxhcUNvdjdiUWdmV1pQSEIzeVk3VjRQbFZ2S2tBdlFzeEJGQ2pNRC1FdTBibHc3WUdrWjI0ZkRwSjYzODM4a2JoLXh3Z0c?oc=5",
+   "data": "2026-12-10T09:20:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "zmdvc4",
+   "titulo": "Senado aprova regulação do streaming com taxa de até 3% para Netflix, YouTube e TikTok; texto vai à sanção",
+   "fonte": "MEON",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3oza2pSdzFzRjBudjJRMDVkY2NMV2lFOUJra0JWZkRqWU9UOTFaeEpZaGpNcnlJR0xjNGt6a0pDV24zMXhYYXV1dllGNGxkd3B1Q215M3kycFhaSnZTUTkxNUpXVjNaRjBBYXFfLWdfcFdITVpLVDF0eVFELTh6TDdGRjhGc1VNZzhiT2hsUnRPYmJFcUJ0QWZRZkRQVkRrV20zeQ?oc=5",
+   "data": "2026-12-10T08:59:50.000Z",
+   "cat": "Regulação",
+   "empresa": "Netflix",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "ecojp6",
    "titulo": "Meta perde ação judicial em disputa sobre dados com autoridades antitruste da UE",
@@ -1819,30 +1843,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "19d20rs",
-   "titulo": "WEG (WEGE3) compra distribuidora no Canadá, Axia (AXIA3) resgata R$ 2,5 bi e CSN (CSNA3) tem aval do Cade",
-   "fonte": "TradeMap",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mM21fNkxmaGRMaFM1OWdHWTY0UndYMDlvUXQ0b1BuOWlhNU5oamx6RktCRHVvR1AzZ29ibjB5UzJKRTRKTlhCbkxlbTVjaGRmWVNGZk1WU0w?oc=5",
-   "data": "2026-12-09T11:02:00.000Z",
-   "cat": "Regulação",
-   "empresa": "WEG",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "c85vij",
-   "titulo": "Bradesco é condenado por cobrar tarifas bancárias sem autorização de cliente",
-   "fonte": "Estadão MT",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSWp1cHZ4blVabGlicTR4Z1AzUV9JX1lGT2lSeEdnakxTR1cxS1g3REdmRnozaWMwZDdKZ083cDV3NlhZOXZleVp1S0tGLVk3ekpfdExIWXlld214ZU5rdXFfM2h2MTNOMDBUS1FZRFJDTzhKQlZjX2dnVVBGY3JhdGdWZWxRdzBlMTVmbHc0OWFxYm5WM2xxNVkwOUFsZVRPVTVQTzhFRVliWE9nU1FISkhYcTI3RjN6aDFhOTk0NEVGNm92ZldkeTNSZw?oc=5",
-   "data": "2026-12-09T11:00:00.000Z",
-   "cat": "Regulação",
-   "empresa": "Bradesco",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
