@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T23:30:28.017Z",
+ "atualizado": "2026-12-10T00:00:38.783Z",
  "agendaCal": "2026-12-09T22:30:29.097Z",
  "eventosAvisados": {
   "dig|2026-11-20": 1795168829696,
@@ -74,6 +74,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ljdn11",
+   "titulo": "B3 registra alta de 0,23% no Ibovespa aos 168.112,33 pontos e aguarda decisão do Copom",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcWwtcThIVEpYdjRad2Y5bXlYSUF4ME9TUjhOU3I0X2JOWm9iYUdmZXpLVnJ3MzZmVDlKQmV0UVRQNkJkOWowX1Z3SVBzM2JmbS1NWGZTWUxaU21pY0ljM2h5aTUzYW83U3JaVFNYaEVmaWhNMUxKOTJ6TE1lNFQta1N4S2dLT0ZncElERTNnQ2dLbzhvMGtHWDdCZElFQVVIU3ZRMmpoQzNQTTBZdGxudXpPbVg?oc=5",
+   "data": "2026-12-09T23:33:41.000Z",
+   "cat": "Mercado",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1q21hf0",
    "titulo": "Por que o trimestre recorde da Broadcom deixa em dúvida sua meta de IA de US$ 115 bilhões?",
@@ -1865,18 +1877,6 @@
    "cat": "Mercado",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "11urtoj",
-   "titulo": "'Misantropia' e 'farmar aura' são termos com maior alta nas buscas do Google em 2026",
-   "fonte": "Folha de S.Paulo",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdkJ3R3pzRl81RG1vd3dDMlExMWh3cEM4WUlWUnBuTE1tZHZGRmtFSDFBb3Uxa0tGVnU3eF9DVmFVY0IxelFfRzlycGx1T3dtWjI0Vko1VzlPdTRUYVl5blZCLXFTR3ZlWDQ2ejB0dk9fVFljTVN4aHhNRUR0Z2dxT3duWnR4dElaeGlqYXFLdC1TSTJRLVBldWktcm5FbWJ2RUxUclBrQmdObnE1bnJzanJLYUFXTVZ1TUJUTFJaY2lFTGNJbC1n?oc=5",
-   "data": "2026-12-09T08:02:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Google",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
