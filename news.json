@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T02:30:26.195Z",
+ "atualizado": "2026-12-10T03:00:36.197Z",
  "agendaCal": "2026-12-09T22:30:29.097Z",
  "eventosAvisados": {
   "dig|2026-11-20": 1795168829696,
@@ -24,38 +24,6 @@
   "dig|2026-12-09": 1796810436862
  },
  "agenda": [
-  {
-   "data": "2026-12-09",
-   "tipo": "Lançamento",
-   "empresa": "Netflix",
-   "origem": "Terra",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQOWhZdHR2c1ZEb1FCOGlrRTdnMXNhNlJoZXdpcGljYUt5WTZyTUh3ZTI5ekRteVlhYTB5RjdJbzRObmJCdjhDQUNTMnVtYXpjeG5xRWlseVdUT0szVGZKRUVrRWhNSUR2UkNBeVNCWnlBbXQtSUwtdlUtMkVPZWRnbklaVGtsRkZGSm54Q3VuemJOM2RRV1l4WnZUNkpySzAxbTkxM2JVbnZFVW5meGZYSG1xY0htb2l3SHZ3WTRXcDZmR29MNXFrMjBjS19BcS0yWUNJSEpyRGpmUjczd2FQNWFyT3Q3aExYMEZjWjFHR2treWh4UGxuNEhoak5iNENVbi1YNG1JRjZ4cFJQNkotaXppTVdfbUExRGdpeE0tQzNSR3hwNWRvUQ?oc=5",
-   "manchete": "Netflix estreia RAULS em 9 de dezembro com os produtores de Sintonia e uma trama sobre golpes digitais"
-  },
-  {
-   "data": "2026-12-09",
-   "tipo": "Decisão de juros",
-   "empresa": "Copom",
-   "origem": "Opina News",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS293aUtIeGFreURhSnRnWHdoNF9teGRrT3pqTmFzQ2kyRFltUjFodHJzSHdRdzdELXVMX3Y4WDhsdjU1ZE1SZHQ0OS1sS01TSHNNOGxVVTc3UmlseVRna1JBR0JrZU41Z0lzdGpPOTQ5Z29uejZYdDRTLTRTbmVXVTJmQjFjT1VSbkZSSDMxQUEzLVM2WnRvUmdFYW1HR3h6STB0eE1CRWxxRXpLajRLT3JlbV9ETkdk?oc=5",
-   "manchete": "Copom de dezembro: Selic em 13,75% será decidida no dia 9; veja o que muda no bolso"
-  },
-  {
-   "data": "2026-12-09",
-   "tipo": "Decisão de juros",
-   "empresa": "Fed",
-   "origem": "Vero Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX3FXVW02VmIxbWVnVGZGNXhySlZzc0tRNjQwdkd4SlctZkZER0NOcFV0ODVaSmpIemZXbUxzakJFU2VTYkRudjljaGJNam8xVDlaVGpoTlNRMXRRb3A3NkVBWTlaRlRVSFpVQ2RsQ3IyUzhmeEZ5eVV1YnBtM05KUWNfRTlUN3h0a2dfU1N3OTc0Rzg3WVA4Y3lUcnowLXVqbVJhR1pLZWJrYnhIVjBEcF9rRQ?oc=5",
-   "manchete": "Fed decide juros nesta quarta-feira sob pressão de Trump e expectativa de alta"
-  },
-  {
-   "data": "2026-12-09",
-   "tipo": "Decisão de juros",
-   "empresa": "Nvidia",
-   "origem": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZ29CNUpaaVprbW9zQ1I3N05DTjhORDJfZXRRVVo0Z2xjenlwRnN1THN4VU1iQTJILThTUFJiQU12OGp0a254c1VaVXNfZm40ZWM0MklzMGUwb01DOHJva2tJYkhNSUR2U2dqTVFRVFNrZUNCSW1hV2hqM25BRmtibzV0MVd4RnpralpENGl4SFE3VmRtb3lwbm5xYlZGcDJsclBrODV6Rl85TzNlMjkzSW1LQTZsVHFyLWRzaGFVd21IaFJzbUHSAcsBQVVfeXFMTlVyZ2xVaF9hZGx0bkpBM0IzUXlVMy1fV01WX3VKd296aGU3OWVjaVFRR2FwRnNvVGRWM3dHVFJrVDdzX3BiNmU2bUVYLXJsUjROQ0loU1hfZTNXYi1IUGdpRlNqcHRISFE4SUFjLW9UdDZzWk9vQlJCQndzVkRocFBNUlFWMElRVklfQlZ6MGJTd25kSWN1MzhLME5PVk55TG9xSkZtbVVmNDVRMkdSZWpma2ZTQmZaZ0lJQkUxOGNhbjV6M2RTSW15a1U?oc=5",
-   "manchete": "Dow Jones hoje: Wall Street vira para alta com Nvidia e expectativa por decisão do Fed"
-  },
   {
    "data": "2026-12-10",
    "tipo": "Lançamento",
@@ -118,6 +86,18 @@
    "data": "2026-12-10T00:41:00.000Z",
    "cat": "Lançamento",
    "empresa": "Netflix",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "193pavb",
+   "titulo": "Dólar fecha em queda a R$ 5,68 e Ibovespa sobe após decisão do Fed",
+   "fonte": "Canal MyNews",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQckR6Zm1MMTdCTUF6aG9qZ0phRUFsUmlkSUp6bC1JVTZ2MjVYZDZnekdfQlJUN3FySkRPYUFLb1RhbTJBSEI0NTZGWVRKRjlIU1ZlMDcyZnJQS3lWcmFNb0x5aEpsWjJianI0ckl0Yi0zWjdLTzl4bDZ4MVNtM2FQQVpqa2t4Z2VzMi04SkpfUVBuRVpkZ2VRT1lGTDNqcnpqb0lj?oc=5",
+   "data": "2026-12-10T00:18:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -527,6 +507,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "9raot5",
+   "titulo": "Balanço Google: das 10 mortes mais pesquisadas no BR, 2 foram quedas de helicóptero",
+   "fonte": "VEJA RIO",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSGpua0NsUGFzWnlacFRkOEZZOFhLaHZKSjBxVXdIUFJkVXpLV1lfLWJ1eVZIOEwzYW1JcmlWRXdMdGZlbGpjYWNLb0F2U0ZyVTFTc2liWGVVMGRJaFpOblZzZElyZlJUc0J3MTQtbGRpM0o3VXlQc2xPZDZqamZpYVlDSm1rZXZUQzY3OHpneFBpWHJ1S1VLT3Rla2pUVUVKdkxjQlFoS3NPQ3NrODctSVNscGxibFdSSWU0MVVxVG90cm54?oc=5",
+   "data": "2026-12-09T20:53:46.000Z",
+   "cat": "Resultado",
+   "empresa": "Google",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1094,6 +1086,18 @@
    "cat": "Movimento",
    "empresa": "B3",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "84quq8",
+   "titulo": "Cade aprova venda da segunda maior cimenteira do Brasil a grupo chinês por R$ 12,7 bilhões",
+   "fonte": "Gazeta do Povo",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORi16MlFDRWlyZVV4T1hUTWZ2eWE4SFVWbjVBVEpKRFdqYVJ6Qy1WZDZCTTdCNkV4ZDgzRERmd3VudmplUDdhNzdNVkR0c1puQ2JpWFdLNGVLdVQzMm1yNXU2ZFdZMVpsck12SkYzNjYyMGRXa2dDaHB4NXR6VFc5MkVvZXE1Zmd4MHpNaGJ3WHM1Q0JBX0NSb2NDWk9BRS1Gakl6eHJscTk2dmFzUlZvMUZCVHhaVUtfejRfTTNpZzIzejZPSXN0Mg?oc=5",
+   "data": "2026-12-09T14:46:00.000Z",
+   "cat": "Regulação",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1840,42 +1844,6 @@
    "cat": "Regulação",
    "empresa": "Apple",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "w26tp2",
-   "titulo": "Super Quarta: Copom deve manter a Selic em 13,75% e Fed deve elevar os juros",
-   "fonte": "tmc.com.br",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zNXM1aF9SZGFQeWFMN25YQU9IT3M0eC1wZF94MFFlaVIydVVjX1E5dEw5YWgtS3dYMUQ5c3U2Zk14bFVPRDk4ZkFZUW4ta1dvN0ZLR1l1UlpSZ21YakwyOS02Zmd0ZTU4RW9KMWdKd0otUQ?oc=5",
-   "data": "2026-12-09T09:28:32.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xpd1hj",
-   "titulo": "Com compra de revendedora no Canadá por R$ 481 milhões, WEG mira mineração e petróleo",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX2NOR2dFdkFfeTczVW1fUDNwREN5WjFrdHBjYkI3OWdoai1sWjRMSDItaEZ1ektkcHNCSEM5WWxVUllKV3RtaGFReVpYTWJ1c0pfcG1aUnlRUWtDMmdWYmxTR1NkMkNrTFA2QVNjSHhobXQxOHQwSEhEdFdlWVhKZllSRmRhc1VaeUpldTdXOERDYVZmR2V6Y0xsRlVjV1pCTDk5MURWM0ttS2hPbExrRG1md0stcXpYdGc?oc=5",
-   "data": "2026-12-09T09:21:30.000Z",
-   "cat": "Mercado",
-   "empresa": "WEG",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15yglpk",
-   "titulo": "Amazon lança Ergo, modelo de raciocínio aberto de 1,1 trilhão de parâmetros para agentes de código",
-   "fonte": "iMasters",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVkpCMDVfQTRyR2tHSERkRS1XWDktMlZEVXA3YVFJR1hvSG9sel9rYXpoaGZzZWptUjBWNVRSR3M0X3NEcmV6S1RIUnJlVTFSYXNZU0pXcVZoNVA2RUw0d05YcjFRNm5nY3BxMWllclNYOFdOZUZkeFJtREI4cDQ1UXVLSldSRVRTa01FX3UzaHNlbXZIbHZOa3p6cDFMQU5EN29makpxdDZCbHZtSlJPMA?oc=5",
-   "data": "2026-12-09T09:05:24.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
