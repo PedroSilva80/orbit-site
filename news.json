@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T18:00:32.067Z",
+ "atualizado": "2026-12-10T18:30:28.239Z",
  "agendaCal": "2026-12-10T17:00:33.019Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "23ore4",
+   "titulo": "Elon Musk desiste de fusão entre Tesla e SpaceX",
+   "fonte": "Revista Oeste",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVmxTVTZzWFlEcGtQZFJES25fTlhxbUItajhUUWs0Q19iNkNIMG1YbnQwX2loTzUxdTRrUmRCUFN3X2tfSzhCRFVCSUtUUmlxMjBlN0lrYVR2dWVSZ1ZWRVVIMmkydXhya0NoeHQ1eTFHWm9QRklTYnNmeEdmWVlpektHTmE0QQ?oc=5",
+   "data": "2026-12-10T18:03:04.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1j5v9w8",
    "titulo": "Meta lança assinatura paga no Edits com 200 GB na nuvem e mais recursos de IA",
@@ -86,6 +98,18 @@
    "data": "2026-12-10T17:26:45.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1f2tin4",
+   "titulo": "GTA VI no Xbox e mais: selecionamos os melhores jogos em promoção na Amazon",
+   "fonte": "Olhar Digital",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEFWWlhMRGtDM25odjVJRy1uOHZJRVNhcTF1SV84SlZVUGVjWFhlOVQzUnFlaWJfMjJpZXNJbUhEYk1xMkZqcFRLWW1OOG1hT2JEOTBINFVhMFlwM2hjUG4xOGgxZ2N1VEpCaHJDUEhKUUNVSUtLdHdSeXVXUmFPZGFkVm52WnZjT2VhRndqaE9yZlNhU1RkclBxRHBqMWFRSVBXeUQwdHd1ZkZaMW9xYU9xOENvSVRjaEN2VmtJcw?oc=5",
+   "data": "2026-12-10T17:16:50.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -356,6 +380,18 @@
    "avisado": false
   },
   {
+   "id": "1332afq",
+   "titulo": "DeepSeek avalia IPO com valuation de US$250 bi e pedido de registro até início de fevereiro, dizem fontes",
+   "fonte": "Portal do Holanda",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTGlWVHgzYmg4MUNnUmxIdlg5SkUzWnB4Y3h6YlNvQUVwSXpwWGRIYUdfTEdSZ2lkdHlUUFFnSFNZUk1fSkxEYVk1b3c5aFRLTFM0OHFEVUdMRWxoMXZCeG4xMEZ1c3h1eG83VkhoYklQaF95aENYcFJxODFfOV9Dd010ZEFKdVN3OE52SC1nM1V1LTJYWmozeC1tWWxUU3E2TGN1cnZ5cHNKcTZxeUNKYVpJNUh2cmhfRE83dk9PS3I4Qk5UZmZFM1E2eEFlaV9GUnJUUmlqeGsxRl9ucHJYNG1KQQ?oc=5",
+   "data": "2026-12-10T14:16:00.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
+  {
    "id": "2khb98",
    "titulo": "Copom mantém Selic em 13,75% ao ano e reforça cautela com a inflação",
    "fonte": "Portal do Agronegócio",
@@ -617,6 +653,18 @@
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "uovxqd",
+   "titulo": "Google entra na onda e lança os ‘minis’, agentes autônomos para o Workspace",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRU5GTk5yLWRyWDBTUTNtN1djVnFGaTIyYnlrd0Y5TXlMQ2lLRllZSVM1TFg5TkFsQi1ERGg0Vk1QS1htM0Y1MXdrUFg2d2Q4VlRJdTVtTlp6WHhaSUhVa3hNQnNKOFp5UVlVOWxDMGRObzZrQWRTc2tEd2E1QzN3clFFeVF6VlJQZktrZHVtUnN1S0FySXU4OUJPa0s3ZXZreFN4dTVfUnNBbWZWcS15WHNWYjY3SDBNanpRdERaUzdMYVlQOUtfdVlZOWxBd9IB0wFBVV95cUxPZnVfbWh2VUhMSW5KRXJMMW1nMnRfV1hMSUpfaW9uVlZ1d1B0VnBzM0JGRUE0T0ZqZHJGQnczNVQwTDN4dlVwTTNrdVdkMXhjS1Jna3dYSUxfYlRGOFphelpZMHk2WF9oZE5wWWY5c2liVkhWN05ObmdHdlJJMGR3RFkyMUF6emctaEN4bXRHYV9vVng1dEN5OTBYWlVtdXgyaDAzbmpXczlzU0dEWEF1blVSeVJDVkJRNnp4N3hHYVpTLXBDQjllWHpiZFZCUmpGU2VB?oc=5",
+   "data": "2026-12-10T12:30:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1797,54 +1845,6 @@
    "cat": "Mercado",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ajezjv",
-   "titulo": "Boulos defende mudança na meta de inflação e mandato múltiplo pro BC",
-   "fonte": "O Antagonista",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUFJLeUZBZ1Nac25nbzZWQWthYkpfemppTzRmaG00X1h5WTd0dW8wbFc2eDZPQl9fNlZxZU8yaW83Wm04dHI4aHNrWlVuRE4wSWo4NmE0N3VGbEJGV3d4X1JqZHNvZHFqMEh2RkhPMlprMExaVmREbVQ1dEthc1ZTYlhkUldSTG4zTy03ZmxZS3B1MUhaNUNabmlELWw4Rl9Gc1hnSGU1QQ?oc=5",
-   "data": "2026-12-09T19:51:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13dpre3",
-   "titulo": "Google lança Nano Banana 3, que edita cada objeto da imagem separadamente",
-   "fonte": "Mix FM",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DNEZSR2pTZW90MXpsNzE3X3ZZa3pJRldUR0E2LTVNS28tTTVsdmUyUXo0RktJN0dNbDc1aG43VXI2ZUdkZS1SOHJEM1FpdFVsTnRhQzlxMEZlSXJraW9lLUJvb04?oc=5",
-   "data": "2026-12-09T19:45:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ak783o",
-   "titulo": "Iraque proíbe GTA VI e impõe multa por venda ou distribuição do jogo",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0hSd2RTeEkzQ25VZmtVRnlRUWE5alhTZnBoQ1VDRklJUnh5VkxqVVFvbGIxeDZzNTZSNXhqeTFyY2xzaUlLVXU0eVZqRlFBWW9QaTFiRDI3MjhuQy1pTUFpaEhYaVQycng0NU9iWnMwYll6dHNpTDdQRUhBZTJUS0t5ZmZFWl91MkhuZk9Lbm1ySFlKU1NSWmY5d2x5RGRpZDVOVkRuc003TzloZFlFMVdn?oc=5",
-   "data": "2026-12-09T19:36:53.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ll2km3",
-   "titulo": "Banco do Brasil (BBAS3) coloca à venda carteira de R$ 10 bi contra calotes",
-   "fonte": "Investidor10",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM081cWprQ1BpZGFjbk9hd0tBZkF0TF9vci1WUVVqcklBbmRIUTU0bjhqMHZJOXZ5M3JNSFRfMTNZTnY1OUY5bHlIeGFHWFdfMlZoYmV2ZFpfVVNnU1F6WjFCZlJPMWV4dFVGV1NDUF9ER2lJcHlpd1AxZ3dqc1lvLW4xVGpWd09tRTliTFNEQXVORWZPVTJjMEoxTF9QcENFS21FRWJqVTYycHNCSDFvQWFwRkh1LUnSAbwBQVVfeXFMTkFJSUJyblJSNTBXODN6WW15WHpCNklUV3QyVkVpbjJIeUUxVVphaGpjaV9TVDQ4RThfcWRiUFk3Z3E0NHY4bnluVGJ4S0FaVTI0YkpNMEUzNmxSZTNhTk1XYS1idDJjTHZic3pUM0I5allGbWx4SWV0SXpXZVU2TlJtS0ZwZmx6d2pwcEQwOFB4d2VFY2lwT0JMVXBRZUhvYnhjN3JobTRRdFNBQloyLU03VVRaeE01ekJISkw?oc=5",
-   "data": "2026-12-09T19:22:47.000Z",
-   "cat": "Risco grave",
-   "empresa": "Banco do Brasil",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
