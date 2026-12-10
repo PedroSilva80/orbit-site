@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T20:30:31.067Z",
+ "atualizado": "2026-12-10T21:00:31.824Z",
  "agendaCal": "2026-12-10T17:00:33.019Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -42,6 +42,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "frvgss",
+   "titulo": "Dólar sobe 1,69% e fecha aos R$ 5,782 com PEC fiscal e pós-Copom",
+   "fonte": "Poder360",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQanpNM2lSeDRRLU5HcU9jWkt6MWx5X0IxQVZSUDVjLWI3elVjU08xLXl4dnA1b241aVgyNVFpZ0RHZEFRZU9DYVUtMEdnZ0JLY1V4dDZETXkxS0EtYURTdXdtcllXM3VUOUxudEF6ckZuV2Y2T3dFYkZ2TDI4X3F0dlFjaTZiVjFpVFM0UTB4ZTVvZ05LRjl3LW9QQktfbzZqTDdUVkc2OA?oc=5",
+   "data": "2026-12-10T20:29:13.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "mg7maf",
+   "titulo": "Microsoft lança correção de emergência para falha crítica sob ataque ativo",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YcW9XUlZkWXQxd0lEeVJOakpLQWY5R2dGTXEycHJUTkdfRVFrdzBqeXFreVUtYmFCR1dSVER0VUsxMUlxZnFKWWhSRElmcXRQZWdTU25wem1WM3JlcHZkeGFTcVUtU0pzdHN2Sk43ak5sa2RMMnEw?oc=5",
+   "data": "2026-12-10T20:21:28.000Z",
+   "cat": "Lançamento",
+   "empresa": "Microsoft",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "sgjvxn",
    "titulo": "Chinesa DeepSeek mira IPO de US$ 250 bilhoes para entrar de vez no time das gigantes da IA",
@@ -103,6 +127,18 @@
    "avisado": false
   },
   {
+   "id": "fog0w6",
+   "titulo": "Instagram lança novos recursos para ampliar o alcance e a monetização de lives",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONERaZi16eUMxTFNybjVKMkk0NnlwQjNUTlVzZzlYcG1BV0FXLVM0MjZBNVV3Nkw4MktrM2dVZG9qSVVodkNkMjVyUXBlSll1d3ZOSlZySjA0Um1GajJMWDAyWnRCZnR1dGF1ejFCS3FqZ3owSnNWVVUxRzdWSjVZZmhOWnhMekliajJ4MGdQNXdEVnNsOU5mc1h6c0FMcEZEa3lqMnFobEFMRXdVLVFvOFZmS3NkSzQ0Y0hKRGlkZjh0ZGgySkhDbmhWOFjSAdIBQVVfeXFMTTNSMmFISmpienl0NnRkY2VLR3VPeXp6WDNfSHprQU5XSXBZQno3a0V2SDFzaUJMa0hlMktwQS1wUjZBZy1LSFB1ZjZ1bm5CdF9leXZTdGkwOGNSWW1YSWJkeGRORDhVVVgtazByZjBaUlQ0X3NDcy1tNlA2b3dtbzN6Qm9jdEJoQXFFQ2ZvZ042SXUtb1NXS1ExTzJ4LVFBSmk5Sm1SdGdsMmxkYVVWLWJCWjhlRW1LUy1LWmVILUtwSWhGNHpnT3hnaXRSTE9xQURR?oc=5",
+   "data": "2026-12-10T20:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "41of3z",
    "titulo": "Produção de petróleo no Brasil pode atingir pico em 2028, prevê Goldman Sachs",
    "fonte": "InfoMoney",
@@ -147,6 +183,18 @@
    "cat": "Lançamento",
    "empresa": "Google",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "5v2rb1",
+   "titulo": "Wall Street apaga US$ 1 trilhão: Nvidia cai e o Fed promete mais juros",
+   "fonte": "Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5rbDgyOE16WnlFNXFTd2hqMzJndjh3VGZpV1ctN0xodDgtMkc1dUk0RU9OMFJYVkh3TlFj?oc=5",
+   "data": "2026-12-10T18:37:44.000Z",
+   "cat": "Mercado",
+   "empresa": "Nvidia",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1797,54 +1845,6 @@
    "cat": "Mercado",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "131obo3",
-   "titulo": "Polícia localiza denúncia de estupro contra vítima e investiga relato de abuso feito por adolescente",
-   "fonte": "LEIAGORA",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaF9tUUctSEl4VzNDbWtQdnJSa3ZZN2dtLWdQNXl0MnBZYjAxNm0ya0xJcXZkSXRUQTlqTE9lbnU5cUdidTIxWEpkU1dwX1k0NUFpR1FQTmRHdkZocnhianQwaGw3ZS1OZlR0dkQwdFZHTE9PNzlkSHVmTkM0RVVXRkE4dFh6RjVoN2hBS2pyRlB4UzdWakNvdGFYY0haWC1DZ0xhaldVb3ZjdnUxZ2pvTlNMMWY1UjhYdF9jQl8zSFZWX1k?oc=5",
-   "data": "2026-12-09T22:12:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Localiza",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "14zw1m0",
-   "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
-   "fonte": "Diário de Suzano",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNzRfcXZzTHBPbUhrWm1LOFFKQ1o2T0J5UGNfZk1nWEE4MXRiWkZiVnVUU2l5R1ZuRGRlRFNDakwxdzMxeUw1NGVvbmRyZjJ0RmY1bDR0Nk5GWVdPWnY3WW9rTXJqd2lkc2RReklyamdKaVI2Y19fTEhVOUVYR3VyVXQ3b1JzblhiUDlha183dDJaUGwwNkphbHFlZEdLREFQMlcwTUVTZFozSHhCRzVydkIyZUlhcTN1cE9PZEQyQWlrQTA?oc=5",
-   "data": "2026-12-09T22:10:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1i22b58",
-   "titulo": "Copom mantém Selic em 13,75% e eleva projeção de inflação",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOHh3MnVjOVdrU041ajhUaGEzQzdzTTE5b3hMSXljMW52Y09PVW9xbTBveFpyem5lRmdEenFqNHJVODIwQjNRaEh2ZjVpQVk0Zm9TbWp4dmdodGdUT1p4a1ZkM0ZNQ1U3Mm9CbnVqNFh4dTZkNllpbi1XSTNoR3JyMTBISQ?oc=5",
-   "data": "2026-12-09T22:02:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "168u2ad",
-   "titulo": "Petrobras (PETR4) segura IBOV no azul em dia de Fed duro; dólar vai a R$ 5,68",
-   "fonte": "Investidor10",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ2NxWjBpSWFhSThDRndzaGF2M1l0MjFsQ0ZmRGhIYlVxYnJEX21iMDJ5ZEhlNnY0bnZOU3ZvWUVObi16Zm9aYTVRWmRLTEtmLURYLTI4ay1NbUtIeGtOQWVTTlI5TWE1djNPc1QwYnlTc1BHRE9WUWVrVzI4V3V5bXRPOG1lNTdwWEtEcmFldEhuQ2pXbC1QbXNtWW03bGx2U3NFMGhoYjZ5eUNsNGtUblVLaUx2dE02N2fSAb8BQVVfeXFMTVplYlBJYzNlZ09aM1ZLT0ROM0huUkl1T0I2ZU5fR1hISWtsUk5jMXBZT0NVT3RlSjFYQ0RGM0t0bzgzV0VPN1dveERZSS1KUEJtN3YzcGJHS0pTb2c0NTRLTEdOeWVHcU1sazd2VkxOUm9KOXAyTUJGeFFZTmhoeERsbGRQekhaVU9LX0tlLXNybV9zSEJkeHFDT1NBTDFZSkVaUENvakdPeGNZa0tRbHdrRVhMQXd6ZE5CMFZZeU0?oc=5",
-   "data": "2026-12-09T21:57:41.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
