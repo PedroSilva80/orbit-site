@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T17:30:31.623Z",
+ "atualizado": "2026-12-10T18:00:32.067Z",
  "agendaCal": "2026-12-10T17:00:33.019Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -42,6 +42,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "1j5v9w8",
+   "titulo": "Meta lança assinatura paga no Edits com 200 GB na nuvem e mais recursos de IA",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN3R5Vm5nQlhoOU9PTHEzaEtUSDZjalB2bThlQ185VlZ1c2N5d3Vuc0hpOUREbHVxeFJXblczcXdZQ3pfWE9FZFpseUFTTmdpZzUxTDNZSy1rOWlLeFY2SGxVaFYyYXBvX3k5c18zNDlNVFl0dDVqUHZpSm5CVDdTdk9haUNkRE9aX09OcFlKZ0Rob3FyX1lKN3ZpZw?oc=5",
+   "data": "2026-12-10T17:51:27.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1xfmbn",
+   "titulo": "DeepSeek deve fazer IPO na China em fevereiro do ano que vem e busca valuation de US$ 250 bilhões; veja números da empresa",
+   "fonte": "Seu Dinheiro",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdndUNzlSTk1YYm85OGRzZGdzWGQ2cmFIeFhEUFY0YndIaUJjOGxKTThybXVJLWVjNy11YW52akNCXzNMWjlRWG1yeS1zampCTVFXRkpPOVJpemUydjlfdExKWHY0SkVHd3VBckFHbElPT3J1Wms4TTREXzFhaldRNWZLUTFSQjZKcXQ2MVdMSGJMWWstT1BCT2tsU2pVQzQtZnR6UVZQdGY0NkFzOWMtVW1lenJwaUhjLThEeFZqbVJQUDN4YkdsbndhSjhYMnNuVHN4cWp0RVFUQQ?oc=5",
+   "data": "2026-12-10T17:36:00.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "m4w30f",
+   "titulo": "Hotel Transilvânia | Netflix anuncia data e revela primeira imagem de série spin-off da franquia",
+   "fonte": "Omelete",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdkxfcDVyWFlHMlRTclp0ZlVYeFI0N0VTYWdCUXZtdzV3QU1FRnVsZGhkLU1Zam1PY01ycFRpdXlrUHY5dGp2MWwzSEQxQjRTNUpOb3pSelZqVHBUaExldXlBSmNNM0ZIRmN0YnhkOXhpRUVkX0stZTJjSzhXSFZKSXJyelAxNFkzYThyRnBpWjRxSWtOLVpDdlBQNjlCclFtZ19MQjdqajk?oc=5",
+   "data": "2026-12-10T17:28:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Netflix",
+   "score": 7,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "1dbqh0t",
    "titulo": "Rockstar revela que Capítulo 2 de GTA 6 era originalmente muito diferente",
@@ -123,6 +159,18 @@
    "cat": "IPO",
    "empresa": "",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "6lfx1a",
+   "titulo": "Meta lança plano pago para o Edits por US$ 4,99",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYWFUQm1YempwUDU1NGtLT1JwTlFpZXFsZ2RkcGJMdFczOTB2cHZ4OHZKZ1hVVkstazhsazJYNHhCYm5YSE9BR2JIU3B3MHBxekVxSXJzQmJwbUhPY2t6RlJOMGlscU9Xcm1pWWFCWjlka25VOXVldWtvVmNoazhGWnNhRC1PanNvSVFzYllsTlZQaldFQ1FV?oc=5",
+   "data": "2026-12-10T16:05:09.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1797,54 +1845,6 @@
    "cat": "Risco grave",
    "empresa": "Banco do Brasil",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "jb0o9f",
-   "titulo": "Ibovespa vira para queda após Fed elevar juros e projetar mais altas em 2027",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMHZRTDJGdmlDX2JRbWNZbnp6NGtEa0dzRFdLd1VBQnNnRFBXckQzNWVsT2c4TEZGdWF3Z2ZfMDFXUDNOcEE3QTJBSVREQXltWXQwUUI4X3ZrYnphLVBmakhQU1IzZVFzQm1iSks2c0xuRFlXVG9JdjhXd09jRUQ3em5TMzdyN3I2UkZUNzVmU0VZZDhzcTVXdkp3SEJVUnpE0gGmAUFVX3lxTFAtVGxHU3NoMl9ROGxVYWJleVoyOXF2ZVhUYldZeVRUT1dvNG1kejBRcXlNRkxON0VrX0t4eEJ5bldQOXZxaUtuQmpycUNIbmVVaDBvVTYtQWdmTzdIdGVUN05UOGdTUHYzMVJEQWxwaDNUUGQwWEVwTEJDM2hkdGt3bGNzc2hlX0JmNmhMN3F3RU9wVXNxSzJlVE9KemxRV2d2cUZpX0E?oc=5",
-   "data": "2026-12-09T19:18:57.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "gq783k",
-   "titulo": "Ministro da Secretaria-Geral, Boulos defende mudar meta de inflação e mandato múltiplo para o Banco Central",
-   "fonte": "O GLOBO",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRUtMTFk0NGlLQTBpU2FOWEJpNnNzMlpHMGpOMEJHckpvOVR0YjU3UEVueEdCTWN3eXBSbHJSb1VlcmdZRmhqaHJxVmV4QlRmWDlBdzMyZ3RCUWJlMi1nbllqRGtTRGR6VGV1ZjhMWGhWM0o4NmN6a25fNWxEY2FfSTVMZkpoVFZ0MEJiM0taaWxzOThnRDNCYU1QbTdSQ2I3Sm5JMkF1QU8yMTVNbmEwRU11RFAtaUJlMk5NU0hBbkVraHdHYkl1bFcydkp1XzhWNmdHQXQzV1Z2bk9WU1BVRWZxbU11NkNMWm9WbU04X2lxSFJDUk91StIBhwJBVV95cUxQTzhGbGl5Mk0yVTJCa0JwRkhWN0NFYWJaVGVIcXY1VnNvMWVGbl9FZUZGby1sUkhKcUxuTlVma0MyUWNMV1FIcHdJN0FDUWNBMERLSC1DX0dPZTgyX2VNQ0wyQjZaZ1Z6aXpDaE82RmlzU2VzaGxYUENVaVJOdzVpWUhIWGJsRkd1aFRITDhGSHNnUktnX1JVQ1FndVNHZnNwSUZQOXY3eVFOOVJuVnVTUlVSRUlxUjM5RnFLRURpbTRVYTYyZU13djVPZDJnUmRybWNsVWpacmVOOG44aW9BMFN3WFAtcTdsdlVKWUNWU1pLVnNrQXB4ZG8xTHdDMUx0VTBULURZbw?oc=5",
-   "data": "2026-12-09T19:18:10.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "d4rfk3",
-   "titulo": "Google entra na onda de agentes fofinhos e lança Gemini Minis",
-   "fonte": "Tecnoblog",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZU5FVWNReVNfWThUQjRnMEZ6UE5LQ251aDM0V3FNZ0owaE9fN2dEazRCaktsY0FDdTVESGwxVDNvZHI3Qkl1MEFCVnd0YktIdjZUOE1yaDVWejJPQmFDNkhBM0ZJRnlnWjI4bDh0bk41WEtYY3RVVG5RcUxva2lfTnBReVpOM21ueDhVOEl2cmNTeVdYS19FOA?oc=5",
-   "data": "2026-12-09T19:14:05.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "fsj85v",
-   "titulo": "Ibovespa Hoje Ao Vivo: Bolsa vira para queda com decisão do Fed",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZTF0YmlUems2RWE5akp3NW5YX2NOMzVhYTMzOExrTW5UZzFyREpPUU9GMUROSnRoOEJNLVlnRFh5eldBU1pSV2sxLUVBQmlreDczaGtrOXplYWcwUEszalNhdVdxTEJ6UUtkbTVoZEtxcjVPenlmRVl4YjBMc3dmTWF3U0tORlRqOElLMGlxQQ?oc=5",
-   "data": "2026-12-09T19:13:50.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
