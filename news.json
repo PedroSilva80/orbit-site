@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T08:00:35.594Z",
+ "atualizado": "2026-12-10T08:30:28.716Z",
  "agendaCal": "2026-12-10T04:34:37.939Z",
  "eventosAvisados": {
   "dig|2026-11-20": 1795168829696,
@@ -42,6 +42,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "1kblloj",
+   "titulo": "Fed aperta, Copom pausa: o que esperar de Ibovespa e dólar",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOWd0aHBVT2R3clhjWXhHV3ZkdWxkWjJtNTl2dVJDTHh4RTZBYTVCRjFBbllodlNfX1p0b19wZlJEVHJBdGFpNE9UU2YwczV5TExSMDFPUl9GSzJvak1jcWNXZDFVQjgybGw1V0o2ZHRaNkdaMDJ0R3V4Ny15Y2p4VlV0VkM5WXJCTF84aFR0SHZZemhaREE?oc=5",
+   "data": "2026-12-10T08:20:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "jlvf0b",
+   "titulo": "Ibovespa hoje repercute decisões de juros, inflação nos EUA e pacote fiscal nesta quinta",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlR0hVMThpNGhCQ3p0aHBLQUYzOTBtc2FBOWYzNGpTRTZ4bEY2bXM4alRJM1FwTE05alB1aDl1clNDQ3BkdHdpVjVCTXh1RzlGQlVpZ254eUtoVkdaMlFranltUFByNC1TWG13?oc=5",
+   "data": "2026-12-10T08:04:09.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "6xhoq8",
+   "titulo": "Ações europeias recuam com Fed hawkish e riscos da Nvidia",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUUZkbGExTHJGYktSLTRuZjR3WjRCakZDdEFCU1NxakhpZzVqcC1KR083N1pfNTBpbVlSS0t2VEZGeGZvUUVlcGQ5TktNNTZwak1JWWx3c0hnQTNwc2JOVDhEcHhGQ25MX3BjNC1WdTBoaTJLaXpxRkE1dUhOUUFNcXotcUs3S0xtVGx1Zm9pWlNQQlJ0ZGZPb0JVRmlDejhqdHQ3ckxxWV93T00wcDBUQUd2WQ?oc=5",
+   "data": "2026-12-10T08:04:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "lemqcx",
+   "titulo": "WEG compra 51% de distribuidora no Canadá, na 11ª aquisição desde 2023",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdHEyMjJEeTVDRlhwUlZlSWNDUDBoVDgwT094VTlkTm5pRGY3V3VwY0ZUTnl3Q0t4UHBXWEo5VFVRbTR1OVdab3EzT0V3WEpzNnNSemtRS1FkNi1YSVU4Tkw0bmtjOUtvVk05cWVaMXltd2pyWk1Nc3VENDIybU5kWDJWVWtPYnU0ZWRKUlJiRUlyaTFvWk1LbFc5TGhURG5XcjVnbDJVT1plTnl3UU5YQ1hpS3BYaXNYOWZqUk9teUNhcmds0gHTAUFVX3lxTE5XeXRwN29zSDZ5R2lqZkRKbGZ6LWxZY25GWTBxejF3LWF5cVhHYjdmdW9BTDhNX1JKalBXRDFVZUJGa2ZzVTNCcGtldFFPQ1NyUXRPZGRUejduN3V5WGF3aHBVaHc1bDRnNkhjbnBmSjI2MkdObVktdmxBSWNxVHZtMTlGM3N1R3V1MHJKUTZxQTFkS0k2d1o3R0pIV0ZIV1FrOWFZN2ctVWF5V2ZJdmx6djVNbmZtQ3JOWmFHSmdTREJhZFR5ajlGc3NjVU10WF84N1U?oc=5",
+   "data": "2026-12-10T08:00:01.000Z",
+   "cat": "Corporativo",
+   "empresa": "WEG",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "ncqgrp",
    "titulo": "Ibovespa mira inflação dos EUA após a Superquarta. O que está em jogo para os juros?",
@@ -1796,54 +1844,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "gl5wbm",
-   "titulo": "Copom define juros nesta quarta (9); expectativa é de manutenção da taxa",
-   "fonte": "SBT News",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeGJkNTQwb2ttN0dCSzhRWm1EQ1QwSmJTM0VScHNsb09KTV9kMGk5a25qOWNhQzU5d0c2VEMtVzZHN21lLTFWdUJyMF9sR2llOWMySEVCX1hQNXloc3Z0YWlfRzRiU0tPNUZTWUc4NkoxWkdrV2FDbkRscUZsYS01YWpkY3NiUTJWNUdiRUgzNzRuNmMzblZIRl9BZjZwby0zY2kwa2dyZDk4d1AzZkE0MVNzaw?oc=5",
-   "data": "2026-12-09T10:55:40.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "497ers",
-   "titulo": "Fed deve aumentar juros três vezes, e ainda assim não levará inflação à meta, diz BNP Paribas",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWThDTGVSRGFVdE5hZ0VqN3BrUENRSGVVMnItZkxEWWlINV80eHNscGQ0eEhzRG1jaFZnZjZCaHpDcUFIUDBOdTVPSEc2TVgyY3c3LW55RFppU1BjV0x1ZGxyVkRXSnlRM0FoZkdKMEYxcEdhRlk4dThtQ203UWRSUXQ5TjE2UDRlVGRia3hZSFQ4TEZfS0tkWms5dmRhaXd5c0FLQXpEaHAtNWR2MlBwbmNHeVJOb2F1Y081bXp1cEdzQ0dWWUl5eFFrbHRRQ3NPemJVbWc0LS03cHU1dlc3Q09MRHNvVXPSAfYBQVVfeXFMTUFBNHJpOWZOS1NVQUw1RmpOMUNlMFZMaDk4bmNJYUtRSm1ZTHlITXVrZXNFRmtOeEJiTzd0MVVENy1BZl9JOEhBOWZmcDk1YjdpNVlyWVhRWWZrQjFXcTk1QVpFbHpoWGtwLU9RRFhpR0lYa0J6R3NiTjllVHlKYl80V2xNcm8ya3ZrQ3lDX3loTUlONUotdnV5VDVGcnRQcFN5b2QtQ1NKaHBjSHpyeHVRSWtpUVFnWGRIdmZtTmlQMEZ1RmEyS0ZCNTBwX3lUUE1uQms0UVJYQ0paa3VYMmlrREJhUEwtU0ZtU2U3R0pFQ3JIRUZn?oc=5",
-   "data": "2026-12-09T10:54:41.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ddrmlt",
-   "titulo": "GTA 6 no PC: movimentação incomum da Rockstar no Steam levanta suspeitas de lançamento",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUU5yNnBDeEtSeGtQOGxrd3Jybnhoalc2QXRSSDF0SlZuRnRROFN5Q1VWWGxsaklCVzZqR0NQcVpqUnVWOTFEX25hRXlQQl84RTVaWHJxb1ZCd29YTUc1VEFWcjVOemJkbEVSWTVuZUhreVhvcGw1VG41d2Y2UHprUlJKbEVlRWs0a3l2YWVaQmlBVHIzc2VBWjIzT2JCTy16ZGxHSnN6ZHQ?oc=5",
-   "data": "2026-12-09T10:53:18.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "zv9n79",
-   "titulo": "WEG anuncia aquisição de distribuidora no Canadá por R$ 481 milhões",
-   "fonte": "Economia SC",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZXFzRktodUZDbHZOUWx3VzlBVkY3NXhNX0o2Z3RTTjhIeWh6cDlQMGhrU3F0V0RWdnFhNnpUTzlrTkdFckVSVkpiM3M0cUQ3d0xoYzUzOWIyUzJWRy1CMnBtM2xCUUdRdl9udUYwRk0wLUx6b044UmJnOFZ0dzFaWnpfUG5CZlc4S1kzNHJ4VUhjcVlOWWpaT0pOWkh5QV9QVHFj?oc=5",
-   "data": "2026-12-09T10:47:40.000Z",
-   "cat": "Corporativo",
-   "empresa": "WEG",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
