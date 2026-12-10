@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T00:00:38.783Z",
+ "atualizado": "2026-12-10T00:30:31.107Z",
  "agendaCal": "2026-12-09T22:30:29.097Z",
  "eventosAvisados": {
   "dig|2026-11-20": 1795168829696,
@@ -74,6 +74,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "1nuzmj0",
+   "titulo": "Futuros americanos sobem após Nvidia entregar 10-Q atrasado e Fed elevar juros",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeFZONzdpU2VtYU0zeUgwendtbDBaalNxVjZLcEVoendYLTM0bnhkX2JjVDhUbGluVHlhSlpqRXBHaW1QVVN3N1phY0tNVWo5LVVfM1FCZHlSeTgwNzRfek1SeTVzSFlDRmVmSzRYcEphemh2TkZLWnpUTVpNaE5BQzIyc3dpMGU2U1lZN0xNY1NuNzRvQXM0aW51ZXJ6U3MzYVhBdWYtZDJGS0Q1STcyVXVicVRrN3JPOWFsT1JBLVVNSmhZdTJndlZiR05tZw?oc=5",
+   "data": "2026-12-10T00:10:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "tgwsq5",
+   "titulo": "Apple Watch: entenda a investigação sobre a privacidade dos usuários",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMmZ3NkZPS21CUzZyWDJYVlBUaFRGd3dDaEJFVWdkb2t1TUlVd3N1OXBadzhKdXZIMEhvb0lzMmJ1VFZXNjlsTE5UbzRYby1RMUxYYWswWGl1MXBYWGRTYVVtUDZuNFBZdUxSTGVfQmVWeWRHOGdmaUxHNk02d2RWdHg4RDFXMmYyTUJOaXBpNWNlZU9wdHVGWW9KbkpfanBaRzlCX3RqS2lHMEdYSWRDUnlkN0l1dXQzbWtOeWtKY0xqcXZVNGJYSi1aZldkNG1LMF9Z?oc=5",
+   "data": "2026-12-10T00:00:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Apple",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1uayp5i",
+   "titulo": "CEO da Nvidia aceita salário de US$ 1 e renuncia a milhões em ações",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKeVROcTlQRVk2cG8tM01YbmRQTEdZUFN0OVJjLVZWWnRfNjdTVm51ZnU0NDNCcHpEd3JFOGpPUUlCUUNvUmpXV2dOV2c3QUxjMGpKYkt2MHZtOWM2ZjB4Mi1R?oc=5",
+   "data": "2026-12-09T23:56:28.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "1ljdn11",
    "titulo": "B3 registra alta de 0,23% no Ibovespa aos 168.112,33 pontos e aguarda decisão do Copom",
@@ -167,6 +203,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "7m0yf6",
+   "titulo": "13 ações devem pagar dividendos acima do CDI com Selic em 13,75%; veja quais",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOUZmOW5ldHpRRlA5WGJ0OEhkOU1KdC1ENERCLXkyQmF0ZERkYkdGOFdRakJHZWZ5cXY4REYxaGotWnh1WEFaamhoeTFrYzJZOVZGNldyYkVMcHlMY2loQVVFRXhycl9rdld6c293MzE3TDJCS0w5MHAzaGhLejZVYXJSMkh3NWRYZUZ0d3NlczQ3ZG4zMDFIVUhaU2twdld4TWRuUGZYYTN1QktBbVBkOUZB0gG3AUFVX3lxTFBaWl9GN0I2TXJvLTBqUk9xWUF2Qi1Ya0NQSTJOM05mbDJWNXRBSEo5REM3eXdxN2YyVFpVUlJURWlxaUQtTGh0S0RkbXU2bW43T1RPSFNwaUxYekpzX1ZYemktYnJNb19ON3VqSmdlOW03TS1NaFBRbmJ0Q2RsWDNGdmhwbWduNlh1VWk2UnlmeVJaQ2ZFTmpNQVdSQlJFWUtuT2pCUnNSRFo1bzZTanI4Z0FzY2NLOA?oc=5",
+   "data": "2026-12-09T22:24:37.000Z",
+   "cat": "Mercado",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1829,54 +1877,6 @@
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15imczl",
-   "titulo": "Copom e pacote fiscal: como ajustar a carteira agora",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYTJvajUwQmVENEhrclZUN0FNMXp5MmlWNGtKNmg5QkZlVEFTcEEzWUJEbU9PT0N4Qi0xRGthUm9BNnZVVUdIS1g0UUdtYzh6LUZ1Zzgyby1BTkRGdWxjMmliTDhpenlpQW53Wm12dkVXamVvRXJ6WUJ3QkxVLVZnUG1XTEdudkJKb1NVX2tndmw?oc=5",
-   "data": "2026-12-09T08:20:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "o6i1le",
-   "titulo": "Super Quarta: Fed e Copom testam o fôlego do mercado",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1p1RjNDLUN2eE0yQVBvWXc2LTU0OHRUTzJKc2d6RFhnWkRJQnFzVV9LTWI5NkttQzVqcEx4T2xwMGYtUGpzRktiNWxnTUlDcDdKU2tIMUF4dEc4a3VQREgtOER1TmZXcUxjdGx5b1NZWEtOeGVVczc4M1N2RjhKd01CT2psLUU3d1NhM3doMHVrcWM?oc=5",
-   "data": "2026-12-09T08:20:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1363ybw",
-   "titulo": "Ibovespa acompanha decisões do Fed e Copom e votação do ajuste fiscal nesta superquarta",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NQ3UzMjZmY2ptTkxxbXNpY1Z2bGtjSDh5RGJXREhQNDR2a2dwb2J2NnNjV2NxMDFKSWFsRVNRaklvLUlFdmQ2NEc5ME5QVjRQaExMZzk3ZlNfSzBYdDJFRGx2Zklqd2RNeWZB?oc=5",
-   "data": "2026-12-09T08:07:16.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "gnxa64",
-   "titulo": "Superquarta com Fed em alta e Selic parada pode levar o dólar a R$ 5,80",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMzBIREsyUHdqbERKTjlqNEppOUhzQzlzUmtNZlVsUTZwbHRQbXA2WnlvalFpRmYyMDBNMDExdzlwRXAtMlF5Y3p5dkdlOTU0anZ4N3g2cmIzdndmZWhjdG9UR2pFWmFsTXVZU2JYdTVlcjFjMEpvakljU1g3dnN3ODNEa2cwakR4LUFtZFVmaWpvYVl0THQyNVVQQXdkcjlRSnhDODRtYw?oc=5",
-   "data": "2026-12-09T08:02:44.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
