@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T21:00:31.824Z",
+ "atualizado": "2026-12-10T21:30:29.586Z",
  "agendaCal": "2026-12-10T17:00:33.019Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -42,6 +42,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "uo7syu",
+   "titulo": "Aniversário PixPoker: torneio de R$ 4 vale PS5 e GTA 6; confira",
+   "fonte": "Mundo Poker",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNT3UzdnFueGtvZkZ1am9NNXVzZnhZQm5xZzJpSkV4M014eHZfUmFVODUzdUhZTDVuSWhwelVfOVQ3QXgzWVhLdXZtQS1qMi1pSXhoVGtYa2t5NFRzTVUtVENYQXgxY0F3R2hhek0tVGRGUXRoUHJvWnNJbzNMemhFaXA3MEg4V005S2NhQjduNjhGdk5iZnlMVlh4a21fVXJqU2d1QXlKa0dFVS1EOTlMdFlielFjQnV6LXpKczU0cDhicmQyM09PSTNQVjROaTFBd0ZiTlRRNGJsUQ?oc=5",
+   "data": "2026-12-10T21:05:16.000Z",
+   "cat": "Lançamento",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ciky8k",
+   "titulo": "MP investiga Amazon por falhas em entregas e falta de reembolso em João Pessoa",
+   "fonte": "Paraíba Business",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVWhTWEFDVDdOLS1KRXN4UjBicnpqREFkV2hkODd4cV9ZTHZTODZ5NG4tcmxFdnJZM1Nna0xJS2g3NzlJNmtvcWhxaTQtZXlWSXlQRFBWSTFBSS00UEhwckREV0ZGclM4eGwxcDJsQ1dBTVdpNUdrRUpsckxWU01KQ0N0aS1ZVjJLZVJqbnZFbmVzc09tdjQ5MXhOdkdEdV9qQlI0cE1jYnozTnBDb2RV?oc=5",
+   "data": "2026-12-10T21:00:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Amazon",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "uhza6j",
+   "titulo": "Fusão entre Tesla e SpaceX fracassa após impasse sobre avaliação e planos em IA",
+   "fonte": "Paraíba Total",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVEVZdnhLWUpDTEwtTzJLWk5lZlRhTjRSbkUybnh3MkhJUWlDLUZ0MkQzTXdXaVJpSkxocnpna3ZDMWJwS2xibTVTZXIyaEFJcjNRYUx6VEs3aTB2cUdwaHEzWEtqMFpUcm04THEwdnhDZWdhblhUOXBMMnRnR2M2eThBb1JXMDItYnZSREJlNWZYUk5DNFk5VTZYS1F0TE1JYXlVTUZSMVhickQwYzJ1ZUlkMWlqSHRwaTRN?oc=5",
+   "data": "2026-12-10T20:30:15.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "frvgss",
    "titulo": "Dólar sobe 1,69% e fecha aos R$ 5,782 com PEC fiscal e pós-Copom",
@@ -135,6 +171,18 @@
    "cat": "Lançamento",
    "empresa": "",
    "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "6i1m68",
+   "titulo": "De 2015 a GTA VI: o caminho de Carly Rae Jepsen de volta ao Billboard Hot 100",
+   "fonte": "Billboard Brasil",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qZ19wamhJREEzLUN0eE1Dby13a053MHVtdV9scTAxdVY3WWtGQUZvQVBwWURGWmMtODVfbUliTkwxeGVrMFVIdVBJb2IyTHBkZHZ1ZnMycERUelZrbVNmVHJqcWlLV0ZhSVpKZ250T3FISXI0dnFsclRSR0w?oc=5",
+   "data": "2026-12-10T19:45:36.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1797,54 +1845,6 @@
    "cat": "Regulação",
    "empresa": "Petrobras",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1nqww0v",
-   "titulo": "Copom mantém Selic em 13,75% e impacto no mercado financeiro",
-   "fonte": "Diário do Estado",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM3BRd2ZjRE5xQzd0bXdjTUFaMG00VUw1VjVYY0swVmhVbWNGSDNxMUNqaU5MLUhPa1NPY0I4VnlBUVJGWHZUVGZXM1VCZjUybVZTVUdGaExfcVlTMS1jRTNSaEZFQWV3YmI5UWxNblNNWlpyQ3RWSXVhNDI4RFBGblg1YUpseFNyM00tLS1SaFB4bjNhU0E?oc=5",
-   "data": "2026-12-09T22:46:22.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "wr3ixv",
-   "titulo": "Câmara de Mogi das Cruzes elege novo presidente até 2028",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRy1YbXdXd0tXUFV0ZHR6SHVtcS1VU2N3MHpqd3FKc3hSbUlySmo2cDh5TV85UWJVaDdVVlhPaEdEYzAzeEptT0UydDNtUHlkZ2U4eURZNkFnaVI1MjdkOWZmYUJnakRYQWFKV3Zobi04SlhQMlRIOXhJSUR4U29JZlp2R0pUaV83YXl4WEJVaGpTSk5OMS1ENVRjdDdselh5dWhscDRJR3BKemdyeFVLZ1hDSHhFSVk0M0FwYUc4eWMzNU0yMUtJ0gHWAUFVX3lxTE95MjJ4S29oWDEza1d1U09sZHplUTNpYk5kVVl0SjVnam5keWNITUxOTXlZR2tTWlRQdEFXRUdJUXhraUdLS01RWm01YURRQlp5MlY3dHFrSlNUVmRtZlQ5ZjhyR1B3bXVMZFA1WDhhMklxTlZCVHpsYmZWMXJjOTdteU1mb1J4VURuNWE4MDNlRnNtUllKSW1aYVpoNXM5WDkwRTJJRkN6c1NtOGtFaUY2S3cwX0UtYmJCbFlIMTA1anFkQUw5NHhZWnVJTzh5dHQ0WUpnLXc?oc=5",
-   "data": "2026-12-09T22:33:51.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "dtcfan",
-   "titulo": "Como o Ibovespa vai reagir? EWZ tem reação tímida à manutenção da Selic",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOellhRGdOeGRfNG9zUXNQMHRycWdWNzNEb1ZuWmRPWFRKeTJMdG8zYVMtT25KdzVKbWRrT0p6VWlmUHFwc2VJS2xmT3E4SHpncEYxdU1JRHZudzdwLWxndmtLSjAwVTFmWGFlVjdjbmFyRlF5dl8tbmFYSzNuOWY1TGlBcjRJYXg3VzNqTUZfTjNPWUVoQlhjTDI0WDN3ckYtU3Yw?oc=5",
-   "data": "2026-12-09T22:33:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "7m0yf6",
-   "titulo": "13 ações devem pagar dividendos acima do CDI com Selic em 13,75%; veja quais",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOUZmOW5ldHpRRlA5WGJ0OEhkOU1KdC1ENERCLXkyQmF0ZERkYkdGOFdRakJHZWZ5cXY4REYxaGotWnh1WEFaamhoeTFrYzJZOVZGNldyYkVMcHlMY2loQVVFRXhycl9rdld6c293MzE3TDJCS0w5MHAzaGhLejZVYXJSMkh3NWRYZUZ0d3NlczQ3ZG4zMDFIVUhaU2twdld4TWRuUGZYYTN1QktBbVBkOUZB0gG3AUFVX3lxTFBaWl9GN0I2TXJvLTBqUk9xWUF2Qi1Ya0NQSTJOM05mbDJWNXRBSEo5REM3eXdxN2YyVFpVUlJURWlxaUQtTGh0S0RkbXU2bW43T1RPSFNwaUxYekpzX1ZYemktYnJNb19ON3VqSmdlOW03TS1NaFBRbmJ0Q2RsWDNGdmhwbWduNlh1VWk2UnlmeVJaQ2ZFTmpNQVdSQlJFWUtuT2pCUnNSRFo1bzZTanI4Z0FzY2NLOA?oc=5",
-   "data": "2026-12-09T22:24:37.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
