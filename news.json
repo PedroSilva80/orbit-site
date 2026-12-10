@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T16:00:33.146Z",
+ "atualizado": "2026-12-10T16:30:28.479Z",
  "agendaCal": "2026-12-10T11:00:32.571Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -42,6 +42,43 @@
   }
  ],
  "itens": [
+  {
+   "id": "cntxex",
+   "titulo": "DeepSeek entra na lista dos 'IPOs de IA' e busca valuation de US$ 250 bilhões na China, diz jornal",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLUpTTnV2VkJKS3pscEJkdUhJakF0NGNOZnZUdndJNlNJcXJnbHFpdHdHS1NJaXFycmNiLWYybUhQclhqVDJVeXZJNlJJZlhsbE9kaVp4X2dtZzgxMzdST2t3QzVnc3hlQ1FWdXRwX01qR2lmaDdBZktwc2ZoU2t3WkJzSVE0V2drV3g1dC1yYWV1SlFnY2VlYmVVamxQa2E4d3FUazZjUDhUTmtmbDFFcEFWYXp3dXZ1Z0dXczhrU3lvSWtxMkRYVjdn?oc=5",
+   "data": "2026-12-10T16:28:00.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "5xkk4w",
+   "titulo": "DeepSeek planeja IPO em Xangai e pode passar na frente da OpenAI",
+   "fonte": "Startups",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR2ZMUFlGNHlFcWRTcXRKNlFBcHd5aUlod20tNy0zNXR2eVVWc3JmdmstTTZFdVJ4c1dwZ3VVUGdMd2ZoTUY4Y2hnaFpUc0NGMlk4OGhiUjA2SV9VSTg0eXZEVGRQemFxc0lSaHBLRE44LTcwYVRvRFE3bTdrXzItZFA5S2taTnYwLWVOUGxvV3FXUXNCaHE3RWwtOVJFTF9MUUc4QXNjYVlMelNFQ2oxMlBJbDFwaS1EM3ZHSGNINA?oc=5",
+   "data": "2026-12-10T16:00:00.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 9,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1796920228479
+  },
+  {
+   "id": "1vuu4ap",
+   "titulo": "Jensen Huang volta ao comando da Nvidia com salário base de apenas US$ 1 por ano",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUTItRmlEdzAzUGNwZG5VNUZCSXJOZzB3Qnl2dV9xdlJCNWF4cURXT0k0YkQwRFFBb1BPTGN4ejRsdTZpMHBoQXJqT3Y1ampfTW04eFJicjl4WEZlaml0THdDN2xXZThYZjNkSFIySjlOY19TR2NoV2tQdUhMenJDSDhDWFpJdW1Ja24weWpn?oc=5",
+   "data": "2026-12-10T15:56:48.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1rk95fs",
    "titulo": "Fusão de ex-empresas de Queiroz Galvão e Odebrecht cria terceira maior operadora de sondas do mundo",
@@ -88,6 +125,18 @@
    "empresa": "Copom",
    "score": 7,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "9iar9w",
+   "titulo": "CEO da Nvidia renuncia após relato de caso com espiã da China",
+   "fonte": "Gazeta do Povo",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUjE2dE5NLUVxVGhNS3NMRUx3MUNsRVF3MldBUVhWMGM3eDIycXRaTjc3OS1kcTJTaU4wb3lrdlRZd2hySWpuWnpRU2x5RkFhQjAtS3BMeUZXYjdWUDczemRHVDhxa1laQ2UxbXhMNXFXQzV4eVFkNDNiaEY0T2xBN05ST1lkUFpHN2dRM0pTeTlSMkJ3aFJUU0hUSUF5T21IdkE?oc=5",
+   "data": "2026-12-10T14:53:33.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": true,
    "avisado": false
   },
   {
@@ -292,6 +341,18 @@
    "cat": "Risco grave",
    "empresa": "Netflix",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "4lyd1n",
+   "titulo": "GTA VI Online pode chegar somente no inverno de 2027",
+   "fonte": "MeuPlayStation",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTNYbWVZeGZmcF9HcllZQVBRNTlkUVV3VGJsbEY1QTBZV3hZYkZfSlNuQUZ5dHBwT3JwcFNyUlhzYUUwcUF3aE1saFpra3NadnpIdjhsRmdyTE1FaDR0WV9UeDduQ0RCdV80RlBpZGxlX21uZER0bjFRb2lSeUVWNHRUV2lZVXM?oc=5",
+   "data": "2026-12-10T13:24:10.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1786,67 +1847,6 @@
    "score": 7,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "139nj7j",
-   "titulo": "Restrições do Claude à criptoanálise: o que a Anthropic proíbe, o que permite e o que um bloqueio significa",
-   "fonte": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLTVvUHlxT3BtVWZDY0pNbDdxTm5ienhyZ3Y5NkIycC1rTFNCc0FQczVZaDhyRzJzTzJ2SW9leU0tRmkyVWNNZ05mZk82SFVrakFpU3pJNVFSSmRUYV9rS1pma0x1SXNTQlZCcXlpeWRpaFplbE9udlEwMjREQU9GaE4wLTU0MnhseXF2M1ItUlZZQ05DRDFBZlF5dktUOTU1Sk1jRnhobkljZ3MzVk1tWk9MSnZmMzRJN2xzSzVZWUhLOFVxTlZfM05pUQ?oc=5",
-   "data": "2026-12-09T17:32:28.000Z",
-   "cat": "Regulação",
-   "empresa": "Anthropic",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "11j0rhz",
-   "titulo": "Google lança o Nano Banana 3; confira o que muda no novo modelo de geração de imagens com IA",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWDRfRmxHNjhjMGVlNU5BMkk1Mlhlb2ZZMlEwaUVFVDFMRXdnd0M5VVNwNXMxSkt5Rmo4bjdXSnh5S1gwVnhGcFY1YXNpWG9yVmVxckZGRUdCUHI4QW94eThManF3RUJ6dFB2cVNVMWxLdnBRVzR4VnY0THVpQjJRaVJWRDFSY21JZDhwME1QNzBLRWUyczdxN21YaGVXS1hmenFWVm1kZGItVFA4dVpNQldFWkRGdnlUTlV0ZUpqWE51NmEweC1iUG5ydDhuN2hqamhkeDFZY0duQXRVcnFWQVN1b9IB8gFBVV95cUxOZXBnWGE2YVB3MFU2Y2RBN0tsamxDUlRib3hUbklONHBUNzY5RlptN3Rya3h0ZURNVEFKN3VsNEZoblQtZzZVczV5eU5lMzVzaE5VQmE4VHgyMlo4Nlo4WWZFVWZyTW9vWnRqdkxycC1FYUhpaGpWbFZzalZrOGkzSWxyMk9yenlidWFlX09wNDc2TXdJTGMtQ18yRW41VkVfakVmLXlZQll1SW9pWGhsS3lCempQTllXTFRxRmNyT0x1YU5DdjdVc3VIT2hzRDR5djhsVnlMU2d4ZW45VHZDaVA3TUM1Mkpid3ZGWWlUQ25BZw?oc=5",
-   "data": "2026-12-09T17:11:29.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "7odgef",
-   "titulo": "Petrobras diz que Logum chegou a ‘ponto de inflexão’ após anos de prejuízo",
-   "fonte": "Jornal de Brasília",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPczVsc1JzTTlVaFRCazJNQXRLWFNnTlhBelowY1QzTHlhODlIaklSdXBKTlZqVmU5SkFkX2d2ZGZsempoLWRLZjQzdzN6REYyZnB2WGZvYWp0Xzgza2lWalhXNlhwbnBRZWY2YldGVEhnTXVtbzAzUVNDTUhWYllMMkpuLTdHVnV3Z1E3U3J5dzFNSElHanluSi0xS0ZwTVc3Nk1zT2FsY1FRQVRIc3QwNHItS0NFaHdtblp3Q0gyTVI?oc=5",
-   "data": "2026-12-09T17:03:26.000Z",
-   "cat": "Resultado",
-   "empresa": "Petrobras",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "zh7j3f",
-   "titulo": "Reino Unido investiga Meta por bloquear outros assistentes de IA no WhatsApp",
-   "fonte": "UOL Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcHF6anhOU1M1RkhlWDlTZ1FTMDhhQjBUVmwxcWdpdG9URFp3VVJsR0VERXpVcklfZDAwck1teVZqYVphM1BYRkc3WUdYSGRzbVVtSFBWZTF5c2tpZTl0VGxFQkFxdkJiWS1veUpBTTU3dm1acEVYdXJRbmt3R0hITU5IV0txQTlvRDFac0FpcXN0X0xCaTZ1eFpmeUNfd3k1Q3owWWYyNEVfWUVHWW5hMGFfRlBjZDdUbVJoQ1dEYVJ6MUxyRkxsWk1VbjNvTnRSOHprOUZXOA?oc=5",
-   "data": "2026-12-09T17:01:31.000Z",
-   "cat": "Risco grave",
-   "empresa": "Meta",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1yaw2rs",
-   "titulo": "Banco do Brasil (BBSA3): eleições pioraram calotes no agro; 'criou-se a expectativa de melhores condições'",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMUhNXzRMMEJNTEZBOC1zRUQzOXBGS0piU2NXWUVjeXVaazZaMTNncGphMDN1eEFGODcwZk5XdnkzQi1pM3czSGtyNzJSdXdPT3pITjBBdEgyNFlxeFp0eWlXU0dNX0VKUGpQdG5CWmItNTcyZ0tYaVRvUlBQN05TZFRYelhyWHQ4bnBnQUhmZTFkU1VaeTNOeUd5aVZSSldfVjE1U1N6dWs1cW1UU3l3MXpGYTdSaVFpN19qSXVtV0dVdDhLSEJDYVJjQQ?oc=5",
-   "data": "2026-12-09T16:54:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Banco do Brasil",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796841029436
   }
  ]
 }
