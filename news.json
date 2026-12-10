@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T03:30:27.409Z",
+ "atualizado": "2026-12-10T04:00:29.881Z",
  "agendaCal": "2026-12-09T22:30:29.097Z",
  "eventosAvisados": {
   "dig|2026-11-20": 1795168829696,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1xyaaaw",
+   "titulo": "Apple acelera desenvolvimento do robô HomeView e mira lançamento para o fim de 2027 após temores de adiamento para 2028",
+   "fonte": "www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdGNWRkxnNk5xcnNpZlpGSmlhLUc5ZW04Q3F0ME1BeXoyd1B1MGlZajJsaHc1VmlEREdXcDFaS2VPa0ZzUUwwWWVSRGZwa0FEb0JBTWJfb0hMNmtwcGh0eWd4SjlmbHhtSmkwdmFBdWZFbEIzRlA1clFLblBMX2ZlaXdBcFN2NWs?oc=5",
+   "data": "2026-12-10T03:51:21.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1f44ppc",
    "titulo": "Ibovespa sobe, mas perde força após o Fed elevar juros nos EUA",
@@ -1832,18 +1844,6 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xvvfwa",
-   "titulo": "Day Trade hoje (09): Ibovespa sob pressão em Superquarta com decisões do Fed e Copom",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaEFKZDVMNW5tNzZvWnpaRGRIdXVxemtsVnIzX05QLW5WUkczSWk3d0k0eWs0UzZOb2JONXdzVHVMMGZVT0kwYUVsRmFYeXNJeU8tNzJRVDBmTUcxRXNIZG9PV0JkWnF0TGk5eTZZMG40Zy1tUG5Lc1ViRlpFWDNQd0V4UkJiVkxr?oc=5",
-   "data": "2026-12-09T10:03:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
