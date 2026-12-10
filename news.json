@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T20:00:31.477Z",
+ "atualizado": "2026-12-10T20:11:00.388Z",
  "agendaCal": "2026-12-10T17:00:33.019Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -42,6 +42,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "bmys0l",
+   "titulo": "Petrobras e Prio arrematam cargas de petróleo do Campo de Búzios no 11º Leilão Spot da União",
+   "fonte": "ABC Repórter",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV1ZtUmltYVMxQnhuZE5fejh6alNRSG4zSmdIUmxEeXMxN0xLY2R5Z1hrMkFrMzNpdldaRXVackFPNnZtQW5RZEZ2QkNIbkxmckJfZHpJeTF5dlZTUnZIQ3dVOEFUdlR4ZUROcmNrWURfWklhWDFSZk8zNHpxcUo0ZU5jQ001dVNidmxmUzJfclZuMzhuQmUyODNyRGpERFc3aHBrUnFxTnFHSmFZUlJaVjhINVpLSXcyZlhSUVQtWk5hVGVpWTNIZGt4WQ?oc=5",
+   "data": "2026-12-10T20:01:31.000Z",
+   "cat": "Mercado",
+   "empresa": "Petrobras",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "io4s0v",
+   "titulo": "GTA VI: 7 dicas e mecânicas escondidas que vão facilitar sua vida no jogo",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4bThYNDFnZVdydks1MHBIc2NFd2E1SmdRejYyR1BBMDJ6cWxPUTZTeDFwMGJmZGxNb1lEYXY2Y0sxaXNkY1dNWXc3RHJaeGUyUW5aWU1hRlVJLVJUN1Q1OEp0REVTSnNaZExpR1FrQThQbXdabG44RlZjVQ?oc=5",
+   "data": "2026-12-10T20:01:03.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "41of3z",
    "titulo": "Produção de petróleo no Brasil pode atingir pico em 2028, prevê Goldman Sachs",
@@ -136,6 +160,18 @@
    "empresa": "Tesla",
    "score": 7,
    "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "vdhdf2",
+   "titulo": "DeepSeek mira IPO de US$ 250 bilhões e quer entrar para o grupo das gigantes da IA até fevereiro, diz agência",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQaWNVWFVqQTJiVHlnZ1VETG5DVVowdXpCU2NpNm9GM256dEN4UzFhUmdKSTdsT1lVUEhSTEtMNTlOelpVaG93MXhhWmlpMEk0bURHblJmb0oweDVEeWowRzNMUVRMUEZzRl9WUmkyRWV4dXBGTEl3ajJ0UFdyWWhubnFDc1JsOU10M2RPZGczd0U0RHRkYVZRZEtYYjBoX09wUWVaem9HdFQ3WkpfMVFreXp3NldzU2p1VjRBR1VRZlpoTEI2ekZlOFRENFFvV1c2amhrUF9ScVFhYW1zZDVDQ1VDN0JvOVYzYkxnb0VjMkF2a0hZMEtHNWR2ejhIdVNLdTgwZnFn0gGGAkFVX3lxTFBpY1VYVWpBMmJUeWdnVURMbkNVWjB1ekJTY2k2b0Yzbnp0Q3hTMWFSZ0pJN2xPWVVQSFJMS0w1OU56WlVob3cxeGFaaWkwSTRtREduUmZvSjB4NUR5ajBHM0xRVExQRnNGX1ZSaTJFZXh1cEZMSXdqMnRQV3JZaG5ucUNzUmw5TXQzZE9kZzN3RTREdGRhVlFkS1hiMGhfT3BRZVp6b0d0VDdaSl8xUWt5enc2V3NTanVWNEFHVVFmWmhMQjZ6RmU4VEQ0UW9XVzZqaGtQX1JxUWFhbXNkNUNDVUM3Qm85VjNiTGdvRWMyQXZrSFkwS0c1ZHZ6OEh1U0t1ODBmcWc?oc=5",
+   "data": "2026-12-10T18:26:19.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 8,
+   "marco": false,
    "avisado": false
   },
   {
@@ -1810,42 +1846,6 @@
    "empresa": "Copom",
    "score": 6,
    "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1jrktvt",
-   "titulo": "Ibovespa enfim sai do vermelho após seis quedas, mas Fed limita reação",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZZUlnZmliMERFeEY4eXhZX2x3YmRVMTlZWUpITTlKVkN2RzJ0X2hCbmx6eVRRNUc1cDBSdGlxcmhqWS1NZmlxQUk3NkpOcHFwdXBMNzRXdHZfVlE5YXdTQmhfOGg0Z19uSDc5NVNGbVJGU3pGcmYzZ1RWeDVpY0nSAYQBQVVfeXFMT1Q4YXpsYTdVUUFZM3pUZjFwUVlOUlZlU1Z5bHhFYW91ZHVqLWE5QUR1NWNTeTNmbnh6aUFuTFh2enZfWTRUUHZXYXVXMzNPTGduemFsUml0Z3BRRFB2VUloQmtkYVlCWXgwbzIyR09kSFZFWGxSZ2NnNy1uU2ZjSWJ6bE5W?oc=5",
-   "data": "2026-12-09T21:40:03.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3q9po2",
-   "titulo": "Ibovespa B3 sobe 0,23%, à espera do último Copom do ano; dólar cai a R$ 5,68",
-   "fonte": "Bora Investir B3",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVjNBWE1ybk5KSmM3RlFKSmQ5a2VCc2tMc0h0T083MmJQWnJLM1VCN21QUTdwVU9jRXlLckUtdEVaUE54Tmwzb3RQLTNwMGdib1VrTEdjQmZhREdLaE56d2R5Vy1IekcxVnBIV2JjNF9iYkhTV0lmRUVVU3duOWNlQUo5UzFLcWZHTUFrRmE0MFlsc2pPdjBHUDNtMG5DS2x6SXNUZy03UktmdjlZeXEzNDVwTXVlX1owQ21F?oc=5",
-   "data": "2026-12-09T21:35:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "biq0ft",
-   "titulo": "Vale (VALE3) | Temática: Cobre Menor, Plano Mais Lento; Caixa Adiado",
-   "fonte": "Genial Analisa",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeWpnOGkxR1dLZVdSXzNDYlJHN2Y4Q1VjUUtuYVNtZ2dYaEZpUFZzd1JsYmhaYXZpNHhwVDBLU1VJTzlKbW5zOEsySzRwdGNkNGJDTGRGcTFITVJSWlBNcWRjc21KYVgwXzNQOHRNdzlkeGdLLWdWQzhkMEs2SUJ5Um0yTld1X2JGbGFuTW90WmhTM0VrWGkyb3EwVnlTTUF1UTN3em5qajZNd0RFSll1bmV4WU9WSG1R?oc=5",
-   "data": "2026-12-09T21:32:18.000Z",
-   "cat": "Lançamento",
-   "empresa": "Vale",
-   "score": 6,
-   "marco": true,
    "avisado": false
   }
  ]
