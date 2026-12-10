@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T22:00:32.295Z",
+ "atualizado": "2026-12-10T22:30:28.859Z",
  "agendaCal": "2026-12-10T17:00:33.019Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -42,6 +42,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "241gkz",
+   "titulo": "LVBI11 deixa de existir após fusão com HGLG11",
+   "fonte": "Suno - Investimentos Inteligentes",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hSjg3MVkxWXJ6dkNjVjdybk9YOGUzSVZuNkxYbjNwbVZFRUhnYTVucXBrOGFYOXk2WEtPVmUyQlMxTGZCVzZzSWpkdUVYSkt5ay1sZDhkY0RMWWZ0REpMTmdXS2NRRzRhWnN1TzJFeVMxOU5SSXdaX3g0TdIBgAFBVV95cUxQbnJ1akRxNENjekRwT1h6alRMOXc4Z0NOXzExdTdEMzFJcE9mbkZoRGg2dkVnZ092c01rU0tvYU9iMFRMbnJhOE55TVlfNVpobzVxOXUyRDNPc3VqR29oZ01iUTFWNEVvWkcxeXNtTVZIZ0Frb0tTXzBGYmZWejhFOA?oc=5",
+   "data": "2026-12-10T22:15:31.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1criwmt",
+   "titulo": "Ibovespa cai 1,51% e dólar dispara a R$ 5,78 com pacote fiscal",
+   "fonte": "SBT News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRDBuSVZwMm52RlIxVjJ5MmpCUWxwbUtldGQ4WWNqeW5hM05tWE5WRkYxYzN6bVhyc3FfLUJNNGlvYzd4MFBTWEgtSGJfWWRkekhjLTVvdVFNYTM0MlJpWUE3dHVrMlptTWRoS2w2X3QyaHFSRFhjQ3l5dlRrVlNTbDB1XzdkSURrcE56YmdQNTdGcER2Sk9pdXJJd0t3b083OUZyUExoRQ?oc=5",
+   "data": "2026-12-10T22:06:35.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1y7l1qy",
+   "titulo": "Dólar Tem Alta Forte Puxada por Pacote Fiscal e Decisões do Fed e do Copom",
+   "fonte": "Forbes Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWEZ0SmdPaFNFS1VBaF9wdEtPaWpUTjJZUHFWbnliNjhpZllBN0Jqa2t2Rl9ZOTVMTTFCT0lTUjZNTnU3YVpFVTFlRGRlTXY2ZFhjSXZPakRkRDJxYW12QlE5YTNDeUF5cVNBcFRyVjV3b1RaQ2NIMUkyRGpsYXFpZlhNd1ZHck1uTDBuX2RnZDBnNTlMN1ZuSlFfeFZ6RXlhZWtoZjZWR2JCLW5vUDlsXy0tazBJMkJQTnc?oc=5",
+   "data": "2026-12-10T22:01:34.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1y32yl4",
+   "titulo": "Ibovespa cai 1,51% e se aproxima de suporte; dólar salta a R$ 5,78",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdkJPOGFFLUZYVWI2YldiQ0Y1a1p5LWV3cmJZNG85WEhmUXF0Q05YVzBqekhhaVpZTDZVOXBXamRUUHFnYzVxUElEOVN4UDdNdnk4Xzl4Y2Z2N2o5ay1GOWN6ZkNUcmpBME1iUFJXX2t3VXF2alhQdjZ2clhGYjlaUHhfNFljcGlkNnhBN3dGbmJzNmpTM2E5ZHpHVjlad2Rnbjdtc2g1QjRFXzkxVnh5WE9pOU41amt6?oc=5",
+   "data": "2026-12-10T21:57:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "c8trhn",
    "titulo": "Nvidia vê US$ 952 bilhões em ganhos evaporarem após retorno de Jensen Huang",
@@ -123,6 +171,19 @@
    "cat": "Risco grave",
    "empresa": "Amazon",
    "score": 8,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1796941828859
+  },
+  {
+   "id": "11ypwk8",
+   "titulo": "IPO da OpenAI: S-1 confidencial e horizonte de 2027",
+   "fonte": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYVRDTmdZN3c0d2xaZkJIeHlYdjVfQkUzQkptUkNDcXdLbXNjV2FReWFQUWJyZ2ZmalZtTU1hMGJySzJSM19xa3F4UUk3MVppa3hLTDlmRWltYnVQWUtQbDA3aG9tVEdYalJ0M0FlUjh1cm1YeWoyd1hvclFnWEctX1FxVkZJR1psODRVSXJEdFg3X2JkOUlPMVhpWkJsVHFPWHZma2RBWXhNUWJyaUxodWZMbkl4R0Rv?oc=5",
+   "data": "2026-12-10T20:34:31.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 9,
    "marco": false,
    "avisado": false
   },
@@ -1783,67 +1844,6 @@
    "data": "2026-12-10T00:41:00.000Z",
    "cat": "Lançamento",
    "empresa": "Netflix",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "193pavb",
-   "titulo": "Dólar fecha em queda a R$ 5,68 e Ibovespa sobe após decisão do Fed",
-   "fonte": "Canal MyNews",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQckR6Zm1MMTdCTUF6aG9qZ0phRUFsUmlkSUp6bC1JVTZ2MjVYZDZnekdfQlJUN3FySkRPYUFLb1RhbTJBSEI0NTZGWVRKRjlIU1ZlMDcyZnJQS3lWcmFNb0x5aEpsWjJianI0ckl0Yi0zWjdLTzl4bDZ4MVNtM2FQQVpqa2t4Z2VzMi04SkpfUVBuRVpkZ2VRT1lGTDNqcnpqb0lj?oc=5",
-   "data": "2026-12-10T00:18:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1nuzmj0",
-   "titulo": "Futuros americanos sobem após Nvidia entregar 10-Q atrasado e Fed elevar juros",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeFZONzdpU2VtYU0zeUgwendtbDBaalNxVjZLcEVoendYLTM0bnhkX2JjVDhUbGluVHlhSlpqRXBHaW1QVVN3N1phY0tNVWo5LVVfM1FCZHlSeTgwNzRfek1SeTVzSFlDRmVmSzRYcEphemh2TkZLWnpUTVpNaE5BQzIyc3dpMGU2U1lZN0xNY1NuNzRvQXM0aW51ZXJ6U3MzYVhBdWYtZDJGS0Q1STcyVXVicVRrN3JPOWFsT1JBLVVNSmhZdTJndlZiR05tZw?oc=5",
-   "data": "2026-12-10T00:10:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "tgwsq5",
-   "titulo": "Apple Watch: entenda a investigação sobre a privacidade dos usuários",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMmZ3NkZPS21CUzZyWDJYVlBUaFRGd3dDaEJFVWdkb2t1TUlVd3N1OXBadzhKdXZIMEhvb0lzMmJ1VFZXNjlsTE5UbzRYby1RMUxYYWswWGl1MXBYWGRTYVVtUDZuNFBZdUxSTGVfQmVWeWRHOGdmaUxHNk02d2RWdHg4RDFXMmYyTUJOaXBpNWNlZU9wdHVGWW9KbkpfanBaRzlCX3RqS2lHMEdYSWRDUnlkN0l1dXQzbWtOeWtKY0xqcXZVNGJYSi1aZldkNG1LMF9Z?oc=5",
-   "data": "2026-12-10T00:00:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Apple",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796898627168
-  },
-  {
-   "id": "1uayp5i",
-   "titulo": "CEO da Nvidia aceita salário de US$ 1 e renuncia a milhões em ações",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKeVROcTlQRVk2cG8tM01YbmRQTEdZUFN0OVJjLVZWWnRfNjdTVm51ZnU0NDNCcHpEd3JFOGpPUUlCUUNvUmpXV2dOV2c3QUxjMGpKYkt2MHZtOWM2ZjB4Mi1R?oc=5",
-   "data": "2026-12-09T23:56:28.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1ljdn11",
-   "titulo": "B3 registra alta de 0,23% no Ibovespa aos 168.112,33 pontos e aguarda decisão do Copom",
-   "fonte": "Brasil Inovador",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcWwtcThIVEpYdjRad2Y5bXlYSUF4ME9TUjhOU3I0X2JOWm9iYUdmZXpLVnJ3MzZmVDlKQmV0UVRQNkJkOWowX1Z3SVBzM2JmbS1NWGZTWUxaU21pY0ljM2h5aTUzYW83U3JaVFNYaEVmaWhNMUxKOTJ6TE1lNFQta1N4S2dLT0ZncElERTNnQ2dLbzhvMGtHWDdCZElFQVVIU3ZRMmpoQzNQTTBZdGxudXpPbVg?oc=5",
-   "data": "2026-12-09T23:33:41.000Z",
-   "cat": "Mercado",
-   "empresa": "B3",
    "score": 6,
    "marco": false,
    "avisado": false
