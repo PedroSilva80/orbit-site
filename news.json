@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T11:00:32.571Z",
+ "atualizado": "2026-12-10T11:30:33.477Z",
  "agendaCal": "2026-12-10T11:00:32.571Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -42,6 +42,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "yxi2g7",
+   "titulo": "Pacote fiscal e Fed duro testam o Ibovespa nesta quinta",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNTQ1M1B3Q3NWNnhqUHVBYk5nZGhMUEMydnJRWDVKaHl4ZFI4ZVRqZXVSNVJ0RVpySVg5NHYtMEdkekx0OTBRWDVqbXNaTDRPdEhPR01SdWs4NzN4ZHprdGJKUWlXVlgwY1BCNGctaEtQcUJMejN0Wmxwd2ZzZzBmX214Y3RMSmprczJ0Rk1CZ2JPLXBZdTU5MnVVQ253Vld0dGN5UHFMeUJhRGVO?oc=5",
+   "data": "2026-12-10T11:19:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "5gbkbv",
+   "titulo": "Futuros caem após alerta da Nvidia e tom hawkish do Fed afetarem sentimento",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NU05FU3RydFVzTGFubmEyVHRaMVotbGdvQWk0NlpyTDl4T3ZpclRyelF4YXZFUzkyMnpsQkM2Yk9Xa0F2X2F0dXJ2M3ZITXJLMDIxNG1DNi1OMUJMb3M1dVdqbFhDNEd0SXhmRUZOYmQ1THNTOFdZ?oc=5",
+   "data": "2026-12-10T11:10:20.000Z",
+   "cat": "Mercado",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "16p2oh",
    "titulo": "Banco do Brasil lança edital de venda de carteira de crédito",
@@ -115,6 +139,18 @@
    "avisado": false
   },
   {
+   "id": "1wxpevp",
+   "titulo": "GTA 6: Veja por que os jogadores suspeitam que a Rockstar cortou partes da história",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQktSeWpsU0V3UHhVOFIyVWRYblo0SW0wSDV0Q3pVdTBzVklJYUo0V3RPMnN5MEw5Q2Joeml4bXZNVnQ5Ul9jUkdUNDBUWkhBdU1DQXo5LUNJNkVqMXVEeVUwYkZlaXJncjUyVjNvWEVpU0EtNlhINVpfbE81UVlYYUJaNGpGZ3gtSGxmcTFibVdCa0ZSeDB3OWt5SDBUTFZfRnBDbW0ydzhKNjkyQjNGQ0FkeHRpa3NoREs4Rk8tVEtuUG1TNTcw?oc=5",
+   "data": "2026-12-10T10:40:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1u7qigu",
    "titulo": "Tempo real: Ibovespa reage à decisão do Copom",
    "fonte": "Money Times",
@@ -183,6 +219,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "gdy7vm",
+   "titulo": "Rockstar North adiciona várias entradas « ValveTestApp » no Steam, sugerindo possível lançamento de GTA VI para PC",
+   "fonte": "Instant Gaming News",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUXh5Z0JhWFJyNV83SjZrTF96XzA2aFAwbkszRHk0QkdaNnpPYXpKckY4TkRxVjNrZ0l0RFA2UGNaWEZaczF3dk5hTFBYU0FrUU91RFNOZEtsRTAtYnp2VTNGeEFnam5hcVhYaFpMMFZqcExZbVZ4QVRsOFVmaUZJUWcyUnJSZ09jbHdzVWk2Uk9HNUItNEV1NVpNVzhfWXBtVEtHZERfcV9ZV0NUeFk5Y2QtTGp5Tmh0Mnc5d3NRRmpzbTVqLVV5RFM1SjVjZHladDhnbzdGcl9zYWlQNncyQ2ctb09JYktPREQzU3hwWQ?oc=5",
+   "data": "2026-12-10T09:24:52.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1799,54 +1847,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796826627808
-  },
-  {
-   "id": "1s2uoei",
-   "titulo": "Tesla e SpaceX encerram as negociações para a fusão que criaria a maior empresa do mundo",
-   "fonte": "diariodenoticias.com.br",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaXlFVHlZcFdhMUFMYVhQbzhMTVRpM3dpeml6VUtnYTMzUTZnNVRFcl9PbGF1Nk53UUp5SmFLcWkybDZZTS1Mdy0zbElZZ1Z4ZVZpdkNRVEZMbFg0NGszMGh0czZxaXBhRzVBNlBCLV9tSWtuMF9tb0hpVkpLenk0TmVRNmlTV2dVbVdfUDI4ekpHVENiTkczbHJ3SnJ3TmhRaTRSeXhn?oc=5",
-   "data": "2026-12-09T12:17:14.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1rzgrid",
-   "titulo": "Ibovespa Futuro oscila com foco em Copom, Fed e tramitação do pacote fiscal",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUEtN2dtbnp6emp6SXJIdDhoMFNjeUdZMWxHMTRnR0Z2U19hMjF0SkJSMlhCYnlnTHVFcUtHYUprLUZDWE1Kb1ZYTW0yOGJBeUpRLVJMbnV2cXhoaWl0b19lQTdLVjZHcDZDQ09Pb3pWY2lLWGhVOUpxNGFsRVFNYm5Td1NIOEg5NndqV0haTTVCZnZ5WE9lTVdsS0JXV2l5ejZtMXhrMzBIcHJUdFVZ0gG0AUFVX3lxTE9MaHl5YjFqRTZ5V3Z2S0V5RFFfQk0yN2lEYkhNc0Fpc3RWX3ZiR0E4NzJOLTUxQVNKdmY0QzlxM1R4alpEcjhmVkN4ekVRMGdDaVJjRGxjWDFuZHZoZG9kQ2dldVhLTXNEY09UeXNtTDdnVEh4dTRqVnlyWXRSeTRPREhuSjVESVQzZ285d29OWUM0ek16LUlEQndXbjJwMFpmZGNrTUNPejhBT1BvUXF2bGNJOQ?oc=5",
-   "data": "2026-12-09T12:11:40.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "qwi1hp",
-   "titulo": "Aumentam rumores de GTA 6 no PC depois de alterações da Rockstar no Steam",
-   "fonte": "Eurogamer.pt",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUzlIeUloZlhUajI0bG5sb1VSTy1JTlFwY1dUQmZtS0hJWVkyYW5jR1FQN2FGaXhHT28wb2VoOE5EelZqYjN0X2IzTm9tSVdscHJDTjdkX0wxUlFOcFpYeHhQTHVkV3U0WHpJbW9sOEZwZW9jNTJrdEtTMW1ZX1pWNzNqc2xZWk9mREVPMkNIM091MFNyWmQ3d0RkYnZwUm8?oc=5",
-   "data": "2026-12-09T12:07:10.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1li0h7g",
-   "titulo": "GTA 6: Rockstar explica por que os NPCs chamam a polícia",
-   "fonte": "GameHall",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpb2xmVjc2a0tqSkhsNEtFU3FvbjFlY1NBTzcwNzBzY3g5UkVfUDBTNDZlWVdQQXBSeUxHbnByWnRaclJUN0lReFdZOVlSRjhrbUVjNF9kd3VSY3UxanlvLXJnWllNenpSYnRCSTd1RnUwd9IBekFVX3lxTE5XTGY2aDhGMFdSb0liVElsb0xyVGlsRXpfbWxtbi1TZDZ5dmRCZkFPNmdmbFQxaVBZRkZ3dkhOOTM3cUpRaHlwbFlTS2s5MjBaNkZ2WHN4RjFrR1JGZURYVHBRTzc1TmtjQlN3WlhEdTVtMDFHQnhoZ0ln?oc=5",
-   "data": "2026-12-09T12:04:07.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
