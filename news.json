@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T13:30:31.567Z",
+ "atualizado": "2026-12-10T14:00:37.736Z",
  "agendaCal": "2026-12-10T11:00:32.571Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -42,6 +42,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "1dda0qc",
+   "titulo": "Netflix lança ferramenta grátis para consultar se seus dados vazaram e evitar golpes",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa0libzFzOHJrdGNubm1kQlpKdWw4Q2VmcThrbFBHNFZCcll0cXpXUVVvUzc3QVljNTdSS1BBaDhHOEFYRFl2Tnp4NTJNWko2SmM1MWRTSmNhOWdsY3UxMzdRbVRWejlERnhRZUhZMGVpVlpCamJSRDhicGJ4UTNuMXQtZHNCVkM2QkFfWGdTN3dFME9LN2FWTEpIbEdiZTcyVW9B?oc=5",
+   "data": "2026-12-10T13:51:29.000Z",
+   "cat": "Lançamento",
+   "empresa": "Netflix",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "f56g6r",
+   "titulo": "Ibovespa recua 1% em meio a preocupações com pacote fiscal e de olho na inflação dos EUA",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYm1VaWctdHkxc3FmaGVQeVBYUDcwVXpENGszMndHTlNFTWJja3FCSnRqRjBDMTZIMTRKc3ZwWUpRcWRqbDdXRlVsSE4tOE1DOWU5WUVBanhRYkdCSnM4VVRYLVVyNzQyVlBwZlpPN0ZuT2NXdExqbUZXTWg5RjY0b21neklNTlJvR2w0bXByaGF0TktiTHhzZVpxaG9GMTFyMklBSHpIVDRERUxLenhPN2R2NVRiT1VmNFRzbFJOR2J2MUxuNzRhSmh5WGEydEwtVnp2cFhmWmRvbmxUa0twM0xLcXEtcFHSAfYBQVVfeXFMTmNRc194NEJiVTJ5NW5md0o0cUhaeDQtdEZ5Zy04eVFlOFZTU2cyeDBZbDZVekluRTRjeFlCWWlXQVdvS1BNdjJEd3cwUzdCTUpiNzlCdTJRbmRYbWNFS1JNSUtxV21kMnNXUGZVaC1mTnkzWDF4dV96QUZydGUwb05pMUg3eTh4MVJMZS1SczNzckJUREU3ZHVVeUEyTGU3LXBZbENlSTI1ZENQekxENFNQYnZiMXVURVRybjFGQzlxVzJJWWh5NEFQVzZCaG5lQW5nRzBSTTVuS1hwLXN1em5IMWlkSmN4TWNvZEhvdFRibGxOSDVR?oc=5",
+   "data": "2026-12-10T13:34:09.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1i3nv6s",
+   "titulo": "Alta de juros pelo Fed mostra influência cada vez menor de Trump sobre banco central",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdThTODhseWNydkltOF9rMlEzM09mZXJ0cnV5NmZ5NWRHMlBYWld1SjhrcTF3b3VyZkJVQXN2TFVmUlBVWG9MeHB1VUF1MHprV2ZrNXVxRFc0ZUZ3WDV2ZzA3bHNJVFM0NE1LV0tEUkcwcnoxZk1kU25hODVGX2VVd0VyMkhhZDMzWjE1eHpnNlltY3M5WVVDVVZOVTZkaWh0MnZGdDBDUG1kY3BZekpRd3NRdHhQQ0lZdmRwbGZ5MFTSAcYBQVVfeXFMTU1CNjZMRTF0U2dBX09jcEhXeWtOT2lzejkxODhwNmJzZXdfNllUbGJfcUlzWEZ2VVhpTFN3R2xkWGRKZzdZZnpqV2VHWVBIU0dSZXNDMFlIWXFvS1JxRFVZOXRyenhCQl9mWGxRNG9JeDJTcncxYmVZUVliX3Zib20tRVNLMWx0Rlh4U3pyOEYzNkROM2JNcmI0dXE0TGp4QldTVGdCcDRyVjAyMVhWOFBoc3htR2pBcXUtSUlCRG04WFFORHJn?oc=5",
+   "data": "2026-12-10T13:30:43.000Z",
+   "cat": "Mercado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "zm7vhy",
+   "titulo": "Risco Rauls: Netflix divulga ferramenta gratuita que mapeia vulnerabilidades a fraudes na internet",
+   "fonte": "TI INSIDE Online",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORUZEal96Rklaaml1TGJaUlA1SDdzaFhYT2pBZndpVjRsSWJFQ0laNnFCOEVRaGpMQVd6aXR6YWFLNkNFUzNCQjc0TFd2U1ZOXzdiX0pHUURoX2drNkN1UEQ1RS1MbkJfNW41bk1yckEydTlJNFRldjBFR3RaRTNPRlR0eVIxeU5nUGx1OHBuZ2dadFFUR0QwTEs4WG9YSXo2a0s2b3ZDMS1nM0IzbHd1MU8yaE1iWVdjaGpadm4tSVVFWWVlQnoxeWVycEJuZw?oc=5",
+   "data": "2026-12-10T13:30:10.000Z",
+   "cat": "Risco grave",
+   "empresa": "Netflix",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "12tieec",
    "titulo": "Ibovespa hoje: Copom mantém Selic em 13,75%, Fed eleva juros nos EUA e cenário para o PIB mostra piora; veja destaques desta quinta (10)",
@@ -211,6 +259,18 @@
    "avisado": false
   },
   {
+   "id": "15cwwmb",
+   "titulo": "DeepSeek mira IPO de US$ 250 bi: o teste de Xangai",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS0xRTHc2TFdnc2pPUUJYMXpobUhmb3E0VFBrQXNWSWNyblVjM0wtaXcyNnF1b3ZadVNVMVFGR3hsemF2MTdGQU8yYnJNcG5NY3Ayak95cmo2VVVDVlJPOXZEeXdyWElrSzdSRWhZQ2U4dFAwcVZlNUMxT3l5QWxJc3YzNG1xOHhzTm1FM3dfVkdORjJEQjNDREotRQ?oc=5",
+   "data": "2026-12-10T12:02:51.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "o2hw36",
    "titulo": "87 horas no escuro: o ataque hacker que parou a fornecedora de baterias de Tesla e GM",
    "fonte": "AutoPapo",
@@ -363,6 +423,18 @@
    "data": "2026-12-10T11:10:20.000Z",
    "cat": "Mercado",
    "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "34dim1",
+   "titulo": "Ibovespa: Selic e inflação dos EUA devem movimentar o mercado",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUURvQW9aMTdaZlVZOXN6Q0Y4b3Z3SVVCVHNSM3JLZXlKWW9kUkh4N0pGcXZOUG04LWQxRXQwN0I5YVUyS3JNeFE2SHdSZmRZVURHeWZZMGNzXzhwOE81VXpody1veWx3QTBPOEstMkN0VWNzc0ktQkZpV29FWnExeDdRYVk3SzJVb0ZJLVFZNlZTeEFuYzVkbg?oc=5",
+   "data": "2026-12-10T11:00:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1773,78 +1845,6 @@
    "cat": "Regulação",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xknrid",
-   "titulo": "Datas duplas, influenciadores e entrega rápida: a Amazon busca o recorde de vendas",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44b2JGNTN2a3lrVl9vazM2clJtMjBNNGllWFRyZjhzeVhfYk1ScDhSdEdRUUhjRTE5WEJrbXVkTkFwdlZOMzFscGZEcVBHYm1VZVdKc2FjNHpqdFZ3bU8zdDJyM2tWUFpTQkUtTGFBWGRfakNuTHAxM29FY9IBgAFBVV95cUxObk9XWnBvZUJrU3R2T2gyczFkSGl1TzBOQkVHeTkyeDhzSmlXckxKcHFGSHE2LXZfMjh3ckNSR2kzeE1mdWRPX3ZtNF96Ym8yTUQ0T2kxejBScHRVMHBNcmVUTXdTOXVhS2NCODJ4TzZIWGhCSFI5UlNadWZTU2RoMQ?oc=5",
-   "data": "2026-12-09T14:45:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "avdyol",
-   "titulo": "R$ 400 OFF! iPhone 15 de 128 GB despenca de preço no Esquenta 12.12 da Amazon",
-   "fonte": "IGN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLVNHeTE0S2E5dG91VkdNQTMwdnpnYUdoc1N1SG5kYWhoRXVfeUdoZGNSLTFLZEFOQTdlcTFGYzBMQTdvM2dwTXFCMFJlQks0MVRMV1N3Q0ttYUZWRGhjd2tTajVyY1Z2RnNyR3FtU1Vfd3ZYVEJ6REVRZDNHaGNmbl9fVERqY1BNVUdiX3F0TW9sRnhHemMxUTZWOW5DYWxqajVDWGFEMnBhaS10bUZZ?oc=5",
-   "data": "2026-12-09T14:43:39.000Z",
-   "cat": "Movimento",
-   "empresa": "Amazon",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1vg1nyc",
-   "titulo": "Meio-Dia Mercado: Ibovespa operava instável à espera das decisões de juros do Copom e Fed",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMl9icWk1WEcwNU95aVVnanZGNzY3WEk3NVhfNmdvZmgtOUNSQjJ3ZWVMOGtNYWg3bWYydkNYNUNCVnRrR1RCcFBMYkhfTjVfcjZqekNmS1ZZeWp2NXdPU0xqY2hWZ2MxWkJWaVNxMWdqb3RvMFNhN2xSRlJ4eEtRdC1SLWlaUGZGRlhjVER6eWFtZmRmNGVjZVhWX1B2Smk2VXdkdVBBWUhLOTY5N2JBUHZNTmxZUDlRNEpiMHFVcG44UQ?oc=5",
-   "data": "2026-12-09T14:43:27.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ov6mgh",
-   "titulo": "Poupança bate recorde de retirada líquida em novembro; ainda vale a pena investir?",
-   "fonte": "A Crítica de Campo Grande",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOFpKYVlrMldIQXllZXZyYTJsUE9Kb1RmbC1xWjYzaGNacS1hUWZCekp2OG9Wa1NjWV9Ba2dpRE9mNExuWUx5ZXRSUGRtTmY0cGNQM3Bvd0VWb3g3OFNjTjlnQU4xRWJHNW5RYzZQd3k0QnFYZnpJcS1tSlpNamM5VWZtRHh1Z2NqdU42emdvTDNmN3h1ejRNckV0RVktOG5KQlEwS3hlODRtZE9DTGIzRQ?oc=5",
-   "data": "2026-12-09T14:40:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Vale",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1fuwtoz",
-   "titulo": "Ibovespa ensaia reação, dólar e juros cedem antes de Fed e Copom",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeVRCYVVaR3ZyVElvV2E2U2VzM2FRSTU1dl9PaXZzWjd0Q29yZVVHc0tBUWN1bW5HNV8tejYzVmZUVWN4QkM4N0o5WFZlYUV3LWZpTUJvS2daX3ZNU0llLXZMNnB6bkttWXZNRlZ0bE1CT21jd1F5RHVpUExna0JlWDBfa2VaSG4zMVNCc3lQckFFdFU1S1BOTTFONFJOVGY4Nl9IZ0JXWmgzaGFicUZobXhxMmw3NW1Dbjlz?oc=5",
-   "data": "2026-12-09T14:33:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "96ci21",
-   "titulo": "\"Empréstimo urgente\" salta 95% no Google em meio ao aperto do crédito",
-   "fonte": "Consumidor Moderno",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNjRQSnNIT1JpcGJtRWpnVHdTM25qdUREU0p6NWlsUlVfVF9ncUVxb3NpcG1tckNlUnl1Y2RWdGFqSEtuZlJqT1NKblV2Ri1nNHZYSWhveEVEQTR3VGg2T0l6cFRKOVY1TUh1TnN5eGtZOWxwUFVab3AxVkNWVUJHcg?oc=5",
-   "data": "2026-12-09T14:25:22.000Z",
-   "cat": "Movimento",
-   "empresa": "Google",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
