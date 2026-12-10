@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T15:30:28.583Z",
+ "atualizado": "2026-12-10T16:00:33.146Z",
  "agendaCal": "2026-12-10T11:00:32.571Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1rk95fs",
+   "titulo": "Fusão de ex-empresas de Queiroz Galvão e Odebrecht cria terceira maior operadora de sondas do mundo",
+   "fonte": "InvestNews",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVVVtYkEzY21pcnNrZEphRlh5ZFdQOExFRV9VcXJJSkd5MS0zSm1ORUg1OE1icWctczZkajQwZ0hUYThzRzY5ekVNczVpNmIzamNVeVNqWmFfLUx6WlY5T2tMWXBLUGJLUEtMVHBlMFhjYXg5NkMyeTVJUDduWXVORktoY1czQVhmb0pTZ2FHVGZ0emR6ZEIxT1RSUk1pd3lIeDIzYjFsLTM3SGtYX1NlbnV1aVAtRk1aN2hlb3hwN3NHNThBTFJyQjVSQXV3WC1S0gHWAUFVX3lxTE90aVNOa053bVFPUUtIQzBXaG1GZklsLUo3cVpJUnEwUVc4YkpUNEFFYTBDb29taWtZdEtFc3NQREZoaHhKNnpfMkNySkRUa1o5cGJucmhoQ294b2Y1QW1DV0w3VjFwZ2V2OE1idjF6WlA1LVhKLVFXR0xJb3BIYnhxX0dqenhrZ09waWNaRE5EOW5vcWhwX2l2ZU45VjlwMTIwM0dLb0xrU0NpZDNkY3QxRmRRY3lyc3BBTDdFVGVCeG9qNDBrQ1BRVkhwOGljcWZTZWpZWmc?oc=5",
+   "data": "2026-12-10T15:41:55.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "19ggmmw",
    "titulo": "Netflix lança ferramenta de proteção inspirada em Rauls",
@@ -91,6 +103,18 @@
    "avisado": false
   },
   {
+   "id": "1e3zbnk",
+   "titulo": "CEO da Nvidia passa a receber salário de US$ 1 enquanto enfrenta investigação",
+   "fonte": "VEJA",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaHJVaTUxRnpYZDNHRnlBZVJIRnhlRC1hOFBIY2lHbHcyQzBIRExWM0wxZHUyTk1KX0RHTzJFajZYNXZ5ODRJbXF2d0tuRTFqQmktMU5uMUR0MG8wZDJxQ1p0X280SGM2dHJfcmZwa0VRemZ0Q1JqRGxXSERmalFkdnVzX3FVUExjTEo4YlBMRU5GaW11Q0s4MTBEc2wxdXVLQ2hnQWtQR2Z4Z2xZaC1jZDdWSFBzRFBMQmc?oc=5",
+   "data": "2026-12-10T14:45:35.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "10cgawh",
    "titulo": "Meio-Dia Mercado: O Ibovespa afunda com pacote fiscal e decisões do Copom e Fed",
    "fonte": "ADVFN",
@@ -110,6 +134,18 @@
    "data": "2026-12-10T14:37:00.000Z",
    "cat": "Corporativo",
    "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1thzaae",
+   "titulo": "EXCLUSIVE: DeepSeek weighs $250 billion IPO valuation, filing by early February, sources say",
+   "fonte": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFVlbW5IVWRTbGdLWjQ5ejFJdGp0Tkx1Rnh2SUpSVnlpRW9pQkNCTHNRZkpuUnpid3ZINUNmWVJ3X1JuXzN0bF9BZnRTOTlKN2w4QUdoQ0Y3R25oTWtuLWlZcGlnWl9GclJWMmRoLTkzdkc2ME1Fd2FaS0hsaHc3aDFoSXZOcU5DMXVSbmdqSjZCMnFRajJfX3M3NXQ5c05NQ2ZSYkx2LXRZc2I5MEtTRTRLY1diVWZsTGlBaHlZVHVKVUU?oc=5",
+   "data": "2026-12-10T14:34:41.000Z",
+   "cat": "IPO",
+   "empresa": "",
    "score": 7,
    "marco": false,
    "avisado": false
@@ -332,6 +368,18 @@
    "avisado": false
   },
   {
+   "id": "1l7yspd",
+   "titulo": "Rockstar explica por que manteve a reviravolta do prólogo de GTA 6",
+   "fonte": "GameHall",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DVERGRTFfUm0yV0hUbUxWck01ZGdXay0tYXBGY1AzQ0hDMkR3SFF2ZndvSlRVcUVPV1NpaXkzYnpBZ2ZIb1pvNENWWkRXX0dQRldWdUtLZHg4U21Cc04zX3RsQTdUckpkeng40gFzQVVfeXFMUDFwNnlyQmVVenQ3OEwxbjNVQnRST0xjZFljNnNfaUpnSldzR0xtc3pKNHlHVTljb2prZDJPZ0xZLXhXV2h5R2RLUHA4RlBXX1d4NFZLUFpJQ19oSVFEbU5QNTRNc3g4blRvVm9hcVhJdVB6bw?oc=5",
+   "data": "2026-12-10T13:03:33.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1qsxvd6",
    "titulo": "GTA VI vai ganhar tudo no The Game Awards ou teremos alguma surpresa?",
    "fonte": "Terra",
@@ -460,6 +508,18 @@
    "cat": "IPO",
    "empresa": "",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ye690s",
+   "titulo": "Dólar opera em alta, de olho em inflação dos EUA e pacote fiscal no Congresso; Ibovespa cai",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rRzMyblRuUTRkUHRoUVl5MmFSdHRjY3RnSnpoQTNkV29zdUJOb193bi14bjIzVHAySmFKUU9uSjB2TWRQVFZUb0FSZklWc09lX09LY19Telkyd3VnRHNBTW9OY01qMUxnaXh2ekF6RU94VVhNam83ONIBhwFBVV95cUxQbk43VkJ6aERybWlid1h4aXpJRlJwMF9fWmx4b3ExUlBXY2lseGp1M3Jka0RORTlLeEVSWmotLTU4TmQ2Q1drcTdMZ3dYUF9JTGo1RlY0cklvSC1lLWdJcVZhcTVNZGx3Y3FWSVZCdGpzZjR6OGY4bFNrcjdkU0J5aWo5VUs2ZXc?oc=5",
+   "data": "2026-12-10T12:00:20.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -869,6 +929,18 @@
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "mwqr77",
+   "titulo": "IPO da Anthropic tem demanda seis vezes maior que as ações disponíveis",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUmVqSmZTMVFPaWp1b29nMzRPRFhva3NJWkdkUGFpd3JpWmJjZGR4dkcyOUI1b21zWHpuY1k2Q01yREkwN29ZUG1GS2xhSjdSVmRlTnFwdEJ1S3BfcFg4NlQxdzlBOGY3QUMxT2libHBkbDdoaGJEMENMS0VYS1BkM2dkLUhwdklXb21ETXFQbHhDRlY3b3ZncVhvcE5sVXY1QjRJWE1UT0JMLXI2emhPOW05QzMxYkItUGtSbjNzb3RwelE?oc=5",
+   "data": "2026-12-10T08:17:40.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 9,
    "marco": false,
    "avisado": false
   },
@@ -1451,6 +1523,18 @@
    "avisado": false
   },
   {
+   "id": "1yf3a5",
+   "titulo": "GTA VI agora pode ser jogado direto na TV, sem console",
+   "fonte": "Olhar Digital",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3Z2bmtCZmY0RzdJTXNFR1J0OThjbXQ2SlA2WGRubGRrWnY4UUlLLXJQSXp2OU50djhGdm9pSUtXNEE5RXhpVnVxX2RpXzdsMkw4bUFfMk95QnVoSXVuZ2l0dlVabzNfN0s2QW5qQmt4OGU5LVNobW1pX1F1RTF2V1RPcTA1M1ZjNkVhODkzSlgtem05bmZJczk0VVBFUEpBRmdqU2JhRQ?oc=5",
+   "data": "2026-12-09T21:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "18uhcv0",
    "titulo": "Análise: Grand Theft Auto VI (GTA VI)",
    "fonte": "Última Ficha",
@@ -1763,90 +1847,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796841029436
-  },
-  {
-   "id": "1ysup5s",
-   "titulo": "Apple TV lança mais um teaser de \"Neuromancer\", série com Callum Turner",
-   "fonte": "MacMagazine",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdE9ZYXRQNEpTZVNWa1REcFJObms3MExydmZaN05jTllIbEluNmhhaW5vS2M2REtZdDdJUVJoN3NsZnJtUW9OMGdtNjMxWEFkLU5pWDdHM1AzeEx3OXJndTZGNkFaM0lzS2JVOUF1SktJM1VRN0RDVTVfaF9xSGNUU1NsWmQ5azFudURkWUUwLUg3alpzNmVrSkg4YU9aWGxlZk9JaUVJdUFxRnpZQmQwNXFR?oc=5",
-   "data": "2026-12-09T16:49:39.000Z",
-   "cat": "Lançamento",
-   "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "36unbr",
-   "titulo": "Tempo real: Fed eleva juros e prevê duas novas altas em 2027; Ibovespa inverte sinal e cai na esteira de NY",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwcDFlTDRWMUowbkFEUHlSdUo4UWtydGo3TWJGNl9ENFhRT0hYYlpSZnNkZlVGbzM2dTFMcHpXc0xQa3hIcjZjenl0Wm5PeGU5dWRESjMzaTl5ME5IVU1KSXpXY3B6aWlYbS1kY21pRXZfVFNOZGVscw?oc=5",
-   "data": "2026-12-09T16:45:49.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "6aj2r8",
-   "titulo": "Tempo real: Ibovespa interrompe sequência de quedas e fecha no azul à espera de Copom",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwcDFlTDRWMUowbkFEUHlSdUo4UWtydGo3TWJGNl9ENFhRT0hYYlpSZnNkZlVGbzM2dTFMcHpXc0xQa3hIcjZjenl0Wm5PeGU5dWRESjMzaTl5ME5IVU1KSXpXY3B6aWlYbS1kY21pRXZfVFNOZGVscw?oc=5",
-   "data": "2026-12-09T16:45:49.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1yidnm",
-   "titulo": "Google lança Nano Banana 3 e amplia controle sobre imagens geradas por IA",
-   "fonte": "TV Guararapes",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOM2dVQ0VKbDFOSVBENFNoRGZwQlowUW1heHZmZ3pocWd6Q3d4bTVVbkpiSlBCSndRWVNWSkVYVDJaMmFpLUs1V3I5RDhPMVYtaXg5ODU4SWZzMnVyT1cwZnVlcHhpV0lIWUg5YV9TMmlFaE5PcTRtM2FrZlowUnhMeTI4UC1iTThvaVFvam1kRmdKVVR3aWNDSjhxeWpEblFTWGhpOXR1T0pqVVhmWGY1MHluZWFkUXRUYU5HUmhrdHNYVVdISHJxSU5pbTY?oc=5",
-   "data": "2026-12-09T16:38:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "9ypbf0",
-   "titulo": "Samsung compra Modexus por US$ 14,5 bilhões na maior aquisição da história",
-   "fonte": "O Rebate",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNktQSHc4OFc0dm9fdzIzSDUtdUx4OFU5bmRLOFRrTjhCODNzOThJWncxLTlveXA2aVVrQml4X3lENWtnZGxDZUNKUThITEY2MFR5V3ZRangxS0ZkeUNSeFI5aGJpS3Q4ejFRVWQzZEFVc2U5MWw5RFdYZGxNLVRnaHFXOUNESXU3WS1DM3VaZXNvUGV3cEV5Qlg0aDhaUm15WnlpSdIBqgFBVV95cUxOOTlRTnBvbl93NUxXX1lNYllGbXZzSlh2dnAwNEZ6OHM0Vi02bzdjVG4wSkcyRDY3VzhhTDFTRmladVpMWHczWWQ5Umw2am5nb09JMGhZUHJQS05EV25abHZSanFBTUh4VEhZYnFpWmNKeFVNUXQwaTBIdDhMZDlZYUVmams4bFpCQWtIMTIxY2phc3lpYjdrOURRRUtqOGNPRTBhMTdsN2Ntdw?oc=5",
-   "data": "2026-12-09T16:30:44.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "79clo0",
-   "titulo": "Ibovespa sobe após seis sessões e dólar cai antes de decisões do Fed e do BC",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vX25QcE1JZVkxMVlNQzZ3dENjLWRFUUNBdEFYQVRoemMzbkNnZUFHclhnNVFGVDNsbzdOV2ZiV3U2RU0zbXJhVHhiVEVaQXdoOHhQUFpQRlFUMU0ydndDWGNFVHNoVjFqMXc4N0pDbldSa2JHRE5J?oc=5",
-   "data": "2026-12-09T16:29:30.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "11q0xu",
-   "titulo": "Gemini agent: Google lança IA para Workspace e Slack",
-   "fonte": "iMasters",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcmdoWDNkSGtBdGdfdzNqdHlFOFB1TjdBUnYzM21BMTJSZzVkanhoYUlMRkVBYm5OUUdBak1Ib2RNRU02allBLUpMbk9WXzN3cDlCejgtRVBKWGdYYkV6M1NNcnhKbmUwcXFGQ0J2Tl9hSW9Ya2lBZzVNc3BUVnBjUFN4WS1kTkhLWXB2TWowbGJVcmpJQzloT05lSXA?oc=5",
-   "data": "2026-12-09T16:25:56.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
