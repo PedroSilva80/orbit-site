@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T18:30:28.239Z",
+ "atualizado": "2026-12-10T19:00:31.110Z",
  "agendaCal": "2026-12-10T17:00:33.019Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -42,6 +42,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "58w744",
+   "titulo": "Italac compra fábrica de Sergipe e entra no Nordeste na segunda aquisição em quatro meses",
+   "fonte": "AgFeed",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdjFlcnZLQ3FwaWZMSk5WVzRJQzcwMWJoeXc1N1V0dktkUzNOcS1OZjZVa25rZXpFem1MM3phREFLSUFFX08tQkVwTDhHS1hST1NyTmdjNWM4dXBlXzE4VVVXT2FPV0tGYndmTWswTGJUcFJDQ0thVWZMNUF0aUFYWlo2OGE0a3dkV0dXd1ZzZmw3Z3J5MVdMMUxLRWVybnZrakdrZVk0Tkp3RzAteDB2R21wazU2S0Z1UEViS0V3?oc=5",
+   "data": "2026-12-10T18:36:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "4q7m8y",
+   "titulo": "‘2027 é um ano perdido’: Bank of America vê risco de recessão no Brasil e Ibovespa a 190 mil pontos",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQN0szYmJleVVibG5rSUxLUTE1VE9majlydVNoUHVTMV9tZzBzQ3VqeFRmeGhtR21DUE5TXzJKRzZEalB1VVZLZXh2VXluZEpGQ0t4OTMzQlptNGdwRlpyMHVNai1acTVqaW9qUERuNGh3SU5ta3dlWnd6YU4xaEdwYTdOSWZVTzJ1dzA3UjB3Nk9MRUlhV1p0X2FzQXdmTEZFa3h2Q1MxWUJhcnFZeHZyYWtPVGVoYUpJQS1KMXVHQ1RYUW0zZTBHSUhSR1l0QjdXY0daeGpzNHFabk9uLXRlV0FCQ3VGZEJuT1FJ0gHwAUFVX3lxTE5ieXZxeWluVFZ5ZFRUSTQyc09GTkszYklDNnVJR2I5OTRSM0Q5U1RwbFBSSWM0b0YtVzRLUmY3cUNibGFfbkhJcHpwbTduWGZCYlhHY09XTHFLLS1VZjFhdi1LVXY2OGtWYmdWODFiRmNreEJ5b2pMUEJqN09fTmZISW5CSnh6ZXVtLUdoNGJjSzUyUEZlaDZWWm1kMWkxdzAtWnBvSXpJSTdtVFJiSGVUY05nRGVCUnVuMk9aZXdabVhfbTVoWF9BbFdoMWlkVVY4SW5lcXJXamlxNW9kdWFvVjRPMVlfdExVSmVkRXhWSw?oc=5",
+   "data": "2026-12-10T18:34:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1xsdux7",
+   "titulo": "Tesla e SpaceX cancelam fusão após impasse financeiro",
+   "fonte": "40graus.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NS2FnWUNERW5ielJFRUVGcTl2emVzNzVhQjFHaWRMMjNxeGpLWTZPNGVESkhNN0ZJVkRvcHhUTWZIY2h5Y2Z4eERKSlRHaHJvU0ExalVZaWlKUHh0aDEwdw?oc=5",
+   "data": "2026-12-10T18:33:42.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "qkty1v",
+   "titulo": "Ele criou o Claude, alerta para a extinção humana, e agora é a Pessoa do Ano pela Time: quem é Dario Amodei, bilionário que fez IPO de US$ 93,5 bilhões",
+   "fonte": "ND Mais",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU3F5dlFuTFRvZE9aeUNHY3VaMVg3dVZpMll1ekN4aC0zOXdIZGRoTE1tZkNLOVdIUkZMeXViNk9VM0NaYzAwbVZadFJoOEx0Q2NVT1lnX2pNLVlWcVpVenc3cmZEVEVqWU9aREJiLXRkZXRONE1iaEVCZGt1TV9hSS0tSDE0RmhtaG05bDJ0bWVsczBjR3c?oc=5",
+   "data": "2026-12-10T18:13:25.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "23ore4",
    "titulo": "Elon Musk desiste de fusão entre Tesla e SpaceX",
@@ -232,6 +280,18 @@
    "cat": "Liderança",
    "empresa": "Nvidia",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1jz6j6c",
+   "titulo": "Constellation e Foresea anunciam fusão e devem formar a terceira maior empresa de perfuração offshore do mundo",
+   "fonte": "CPG Click Petróleo e Gás",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdmJMMGIxMWF2cVJmSmRwbE9DNks2MWFIT2pnZExtcGQxelZabHMwQmRfUHJyOG9oeUNpUnJHQ2d4QmxoZUZCd3o2T2hiSm5yZzNyeDIxWmE1eWpOUVVTMnZfMjU4QllSVGQtZU1LY0NnTXpsZmpzcFJaUENoeWtsdXZMZG80bC1FekU5V0ZWRkVGbTdzNjJkdHJqT1dNVzV4ckJMTkJqX2VCX2g4dkJVRE44U3NpWkxpU3hpdzBKbmM?oc=5",
+   "data": "2026-12-10T15:44:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1785,66 +1845,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "10aa74x",
-   "titulo": "Doja Cat reclama por ficar de fora da trilha sonora de GTA VI",
-   "fonte": "Moodgate",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcDA5b1o4NWM0WkpvZ0hvU3NOR0FrMUlralpZZ19fMHZITEZhNFNxWGJCcEFjTFJWVlRaSXY2eHVGVExBQTF0QXhjNXpnUWdTLVNBa2RxUXpZaTFuTktxU0o4UG9ZbHZMMFVxaldoVFFwc0thNTctdHU1bUtfX01ycjVodG5GaTlsRk5oOHdObkdsd0M4NHJMRjF5Z3IwUQ?oc=5",
-   "data": "2026-12-09T21:10:34.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1yf3a5",
-   "titulo": "GTA VI agora pode ser jogado direto na TV, sem console",
-   "fonte": "Olhar Digital",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3Z2bmtCZmY0RzdJTXNFR1J0OThjbXQ2SlA2WGRubGRrWnY4UUlLLXJQSXp2OU50djhGdm9pSUtXNEE5RXhpVnVxX2RpXzdsMkw4bUFfMk95QnVoSXVuZ2l0dlVabzNfN0s2QW5qQmt4OGU5LVNobW1pX1F1RTF2V1RPcTA1M1ZjNkVhODkzSlgtem05bmZJczk0VVBFUEpBRmdqU2JhRQ?oc=5",
-   "data": "2026-12-09T21:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "18uhcv0",
-   "titulo": "Análise: Grand Theft Auto VI (GTA VI)",
-   "fonte": "Última Ficha",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11SWotb3VNLTE3dDkzcFZsN2VnLU9zbEstVU1IbFRKOHppSlhMTDdCVm1KZXIwajZLUHplQjdmQUk3T1dfLTVBdy02R3g2WTh2SGNYbWZWOTBiYTRFcDB1blZPNmRVRzdDa19yYXRIZ2h5dWNIekhoQkVVMDI3QQ?oc=5",
-   "data": "2026-12-09T20:58:37.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "9raot5",
-   "titulo": "Balanço Google: das 10 mortes mais pesquisadas no BR, 2 foram quedas de helicóptero",
-   "fonte": "VEJA RIO",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSGpua0NsUGFzWnlacFRkOEZZOFhLaHZKSjBxVXdIUFJkVXpLV1lfLWJ1eVZIOEwzYW1JcmlWRXdMdGZlbGpjYWNLb0F2U0ZyVTFTc2liWGVVMGRJaFpOblZzZElyZlJUc0J3MTQtbGRpM0o3VXlQc2xPZDZqamZpYVlDSm1rZXZUQzY3OHpneFBpWHJ1S1VLT3Rla2pUVUVKdkxjQlFoS3NPQ3NrODctSVNscGxibFdSSWU0MVVxVG90cm54?oc=5",
-   "data": "2026-12-09T20:53:46.000Z",
-   "cat": "Resultado",
-   "empresa": "Google",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13ro4pz",
-   "titulo": "Dólar cai a R$ 5,68 com Fed e à espera de decisão do BC; Bolsa sobe",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU01yX19jSDVOMU5Xc2dMaUZJd3VheHhzNU96alNvRkl5WmhQZkZQSEJpZlozZENmdVB1Tl8xcTJwa0d2OU5nM1VaR0t1VFRjNjMxYWRqSjRnYXBPbUR5UG5uNHhiTzdYV01ER01RWUpiYUVSVEZDSWJOdE5YbURXOFlMNjIyczduSWd1aGIwenN4V0ZEbmxFSE9Qd045VUlhTmRSSw?oc=5",
-   "data": "2026-12-09T20:10:33.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
