@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T22:30:28.859Z",
+ "atualizado": "2026-12-10T23:00:32.830Z",
  "agendaCal": "2026-12-10T17:00:33.019Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -42,6 +42,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "18nfe7v",
+   "titulo": "Ibovespa perde 12,8 mil pontos em oito pregões e dólar dispara a R$ 5,78",
+   "fonte": "Suno - Investimentos Inteligentes",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GUFp6eU5BNHZHRm9pcnFpVTRpZHBKRHFjUmk4TnhRTFB1OVpnMElHbHA0Y1hSU1hiUGQ3WlV3eHZPNFNRYlBseHdxUHRFZy03S2tWOXFCdkozRllXbEh5ZnY4bFhSZWt4MWt6Y3hoX3J2OG9TMnfSAXtBVV95cUxPVUQxSktiUWdWNWxIa3JObUVnU0xGcGtsaXBGeEtweEZ4ako0cjlDa3VWamJuRXBGSEluZ1lZc2o0dEFJSncwdU9NQ3NqMlg0UUM3WnhGNEstbmlaVGRSZzNna3ItWk1HLUFXaUUwdUYzeUY4emxGZ2gyX00?oc=5",
+   "data": "2026-12-10T22:38:13.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1x3gv85",
+   "titulo": "Timbó lança plataforma Alerta Vale para prevenção e Defesa Civil",
+   "fonte": "Timbó Net",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOGpHUUVwMUhnTGpGUWJKSGl4WFpNNGh0UTB6Tll1OWtIazZrYnBKblo2cVNHaVFLR3JteWFSRFpXZjlXUTk5S0pHSDdhWFMyYWlEQ1ZZdjFQdG9rM2x2VnV6bVd0M2JUTnU4ZEgtaWRYbzBjNHpDMlByanlLRnhQMjNJb193YVZBRzlIaVBKdnhYcm9IQ1VGbTdCS0I?oc=5",
+   "data": "2026-12-10T22:31:43.000Z",
+   "cat": "Lançamento",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "241gkz",
    "titulo": "LVBI11 deixa de existir após fusão com HGLG11",
@@ -185,6 +209,18 @@
    "empresa": "OpenAI",
    "score": 9,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "18dcqa3",
+   "titulo": "Tom Hanks investiga um assassinato cuja única testemunha é um cachorro babão em suspense na Netflix",
+   "fonte": "Revista Bula",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQWtCYUZ0ZU5NWUVtZ0YxT2tuMVZ3dm0zTlZUQlh3dVhIM1J2eHUtZXgyZnZfT19EUnZzQUFIdnc1akZucFNHcGNwVUdrNUEtZ1R3SlNiSFltQi16V1RlajhfMmszMHh3eUFnYnd4dVlMSXU5TW9UdE1tSVVDMjFrQjhJQ1lDSndzM0JjSnZNTlgycHNpUk1iNHN6UUVpb01xcnZuZ1ktaTY4VEtNVWxXUDV2RDdJZkloSXpzU0RMTjdwdFdiOGY5RndhdU1aWHRv?oc=5",
+   "data": "2026-12-10T20:31:21.000Z",
+   "cat": "Risco grave",
+   "empresa": "Netflix",
+   "score": 8,
+   "marco": true,
    "avisado": false
   },
   {
@@ -1808,42 +1844,6 @@
    "data": "2026-12-10T02:04:42.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "w939wj",
-   "titulo": "Cade vê abuso de Banco do Brasil, Caixa, Santander e Bradesco contra o Nubank e recomenda arquivar processo do Itaú",
-   "fonte": "Gazeta de São Paulo",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSU1uWkR6UTFLYVhvdTNDSEg3WTM2ODNRQl9KbXNYZTYzeFo2Ni1SRENVMHZaN1Nyb1hNVW9SSUlNUGs4WUN4SkVCa0ZfdVRQX2V6RUJGbzhiekNCS1B5VUZaanQ0WnVXbVN0cmxLLXRtbDJ4Z2dqU3FLSnZHV1lMcnpOWEpsRXFRQ0N6VVMwUmNka09VNlBScE9fMjB6SjRnd0NMWTdfUTNxaUwzcWMtOFFHMTlMVS1PX2xyakQ1S0NLNWFxYkVnbUNOdDR3V01sYU55NFN6UlhzY1I3RmQxYS1WZElJZw?oc=5",
-   "data": "2026-12-10T01:30:00.000Z",
-   "cat": "Regulação",
-   "empresa": "Banco do Brasil",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1rockwm",
-   "titulo": "Mercados asiáticos registram alta de alívio após aumento das taxas pelo Fed; Nvidia apresenta o formulário 10-Q",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xVmNsV1J1aThpV3lWeFl5MDZPSHJ6Z3VZejBTU21wMEF2YU9Yd0lwSUMtdG5ZdkVadjk3bkUzM3dHaXZHWTVxSWNqcjVMSktMQjluLWNGdlhIMjRjQmh2Qy0xNU56c0RublRwMVk0R2hBOHlHWFlV?oc=5",
-   "data": "2026-12-10T01:17:10.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1c9cfze",
-   "titulo": "Netflix reúne elenco e convidados em evento de lançamento da série brasileira 'RAULS' em São Paulo",
-   "fonte": "O Universo da TV",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORy1CRkt4NWduQWRLbDJBdXJkN0VsemFMSnZ3TDNXNGYtODd0Vzg1N3pidGstTlptdFd0WjZ1cXNJQ3ZaNVdMTFF6LU5WSWhCZjlOUkRGeHRPVVhJTVl6RW9PNTRUNldaODAwaF9wMk9jR2lDSXh6WFgzdkwzc0lXeWRlSU5vdw?oc=5",
-   "data": "2026-12-10T00:41:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Netflix",
    "score": 6,
    "marco": false,
    "avisado": false
