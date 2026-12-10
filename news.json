@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-10T23:00:32.830Z",
- "agendaCal": "2026-12-10T17:00:33.019Z",
+ "atualizado": "2026-12-10T23:30:28.862Z",
+ "agendaCal": "2026-12-10T23:30:28.862Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
   "dig|2026-11-22": 1795341630768,
@@ -43,6 +43,30 @@
  ],
  "itens": [
   {
+   "id": "15kl0zk",
+   "titulo": "Itaú obtém aval para operar como banco completo nos EUA e aguarda aprovação do Fed",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONnYzVTJpTHk2M3J1bE0yTDRSNTczc0ZxMkxKajF1RlM0OHJ0OVpNZXlRMkRQNWllbzgzM2FJVVdTQ1d0QlBiUDdnYkNFUTBodWdQbVJvN0VlakFhQ3dwYzNSdHhTOU9BaF9kSklCSnJiUHZvb2paTTdQT0kwR1p1ZFAycjB6RV9qNTUzYy1KT0FXZ3d3bFNRZjNHaXJNb2hHNkFCckVPdENHRWZnTDNIdmNDUlFrQ2FPWUFONGdUUjVHeDRGYjN5MGFvYk5ZWmR2ZUHSAeABQVVfeXFMT3ZfVzZBTGEzWV8zTWlIYjRtZjZKeWtQN3hZSUhCd3NyRDhaaGtMWnlaLWdFMC13MXhUTFJVTElEaUlpd09wRWFrd0NsV1FmX1pmRDdFNjZlWFowNHZDNDBUR2x6MUVnSHQzSWFHUzFKN0tfdDczSE5EUVhta1RDOTNPVnJGNi00ZngtUFRJZ0hGWG1Td0pMdzd1NmNpUWR1YWtVeGVzZ0s5dWdrNXZfQVhjVUVKcEZfSW5kNHNPOTB0M1J0S0NTbms5Y212bjdJZWM5NlJSTGFLSkRJQmRvMmM?oc=5",
+   "data": "2026-12-10T23:03:23.000Z",
+   "cat": "Mercado",
+   "empresa": "Itaú",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1c80xkq",
+   "titulo": "Previsões da Rockstar Games para versão de PC do GTA VI: veja o que se sabe",
+   "fonte": "Administradores",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNjQ2MEhjX0Y4aEV4dk1JbjR6OEg3TnVlLUFjVVZEaC1IaWpxUmlDM1JxVE5JNmJMR292WUQwS0J4V051ZFNrSlE2UGRKdDhRZ0NYY3BBZEh2ZDk1VWtxemNEMkdxYms3YjVncmtOYlJBOTJHbFh1cmdwWXJfOERpQWowM0VrT0FqWll6SHNpdTlLRUxUdXc1M01fQ1ZMSmk0eFczUGRydzVCdm9PaVVKOEZCYkIxRURmQUE?oc=5",
+   "data": "2026-12-10T22:49:50.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "18nfe7v",
    "titulo": "Ibovespa perde 12,8 mil pontos em oito pregões e dólar dispara a R$ 5,78",
    "fonte": "Suno - Investimentos Inteligentes",
@@ -63,6 +87,18 @@
    "cat": "Lançamento",
    "empresa": "Vale",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "10s358j",
+   "titulo": "Após fusão com Foresea, Constellation mira listagem na bolsa do EUA",
+   "fonte": "Pipeline",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR0hQUG9VZ1FJUFNXME1hbTJON243WmRzYXdqWk5TZi00Z1E3cHg2dFJvN1NKVk15T0UzR2pza092YjlkRWFBRmRLWlFLYmk5Z3ZiSW5JdHFJSXJmaGZfNkJLSW05cGJUdXp4MW5zX29RRnlnZHlpQ0xTdnotcFlYYlVCbFpQOV9EdU1YY1RnRUdLbWVrczd3OFh2WmVXbDB6QzQzUjZCYkxER1ZnemMzLWpYejVkU1B2REJtcXlRY2taT19DcTBNYWdTckjSAcwBQVVfeXFMTUdIUFBvVWdRSVBTVzBNYW0yTjduN1pkc2F3alpOU2YtNGdRN3B4NnRSbzdTSlZNeU9FM0dqc2tPdmI5ZEVhQUZkS1pRS2JpOWd2YkluSXRxSUlyZmhmXzZCS0ltOXBiVHV6eDFuc19vUUZ5Z2R5aUNMU3Z6LXBZWGJVQmxaUDlfRHVNWGNUZ0VHS21la3M3dzhYdlplV2wwekM0M1I2QmJMREdWZ3pjMy1qWHo1ZFNQdkRCbXF5UWNrWk9fQ3EwTWFnU3JI?oc=5",
+   "data": "2026-12-10T22:24:20.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1808,42 +1844,6 @@
    "data": "2026-12-10T03:51:21.000Z",
    "cat": "Lançamento",
    "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1f44ppc",
-   "titulo": "Ibovespa sobe, mas perde força após o Fed elevar juros nos EUA",
-   "fonte": "Revista Investidor Institucional",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYWJTZ0lER0htaExWVGZQUzExcE9WdWpuUHdUZGtzamZSeE1xTFhBMk9DNFFNLTRwdXlnQXloWTRaR1laU2xBYXlQVmdsRTdFdnVqTzZsRlRHSDF0OE1EaHdyYjlLZ0g4WHhTbzRTOWlPMHFTYkRnbU1aRDlsM0FoR1hEbUdTXzQ0RU05X3U1SHZDcWhqbDdFY185c29KOFVQcjNSSlM1cTd4MWhqSFR2NUltUTB0d0xXMHVmMXlSUVNGZHE5aGhqSlpn?oc=5",
-   "data": "2026-12-10T03:08:41.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "f0f37b",
-   "titulo": "GTA VI já está disponível nas Smart TVs Samsung através da aplicação Xbox",
-   "fonte": "Instant Gaming News",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMEU2SFJPQUxid1FXSVNRcVh0OG40cllRZGE0SHF0MkZTNW9uVmNSdHdpblRQTlRWVk5nUmRmMHBmVDdURVpUakwxbVk5WlVYN3dEVXBvMEpNZExYZGFQSUk3UDZrUUYzLWNOZ3M5eW9SRUxDck1uVVRuQVFialNVTkcxUzVlR0NtZlVTaHVGcC1mVDQ5TjhPaTdnWnI3LW5yUXNlTXotV0lqMHl0b1htY3Y3VXk3eWNiQ0M2TXJYWQ?oc=5",
-   "data": "2026-12-10T02:42:02.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "5hcleq",
-   "titulo": "GTA VI: o Online pode não chegar antes do verão de 2027 ou mais tarde",
-   "fonte": "Instant Gaming News",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdWJLdUlnb2pkZkgzWHhpeUVlenJqeElqTGNtaGRKbW5SNnFEV3R5N1NrdmNiV0dFQlg1cHI4aE8xNWpTQ3Ribmx5NzZ0a3V5NGVaZERXTTZHcUZRWlVrRVV0R3hFaFZvY1U5MFBfNlhudklRaW1oTzloTENGeDZtaVFtd1E1UUNNVTRLMmpaMnFNQVkzdldHMXV1amhkUnloTEV2MzQ3ZzR1c2tBN2lEYzJlNDBPdXBI?oc=5",
-   "data": "2026-12-10T02:04:42.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
