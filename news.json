@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T00:30:31.107Z",
+ "atualizado": "2026-12-10T01:30:28.997Z",
  "agendaCal": "2026-12-09T22:30:29.097Z",
  "eventosAvisados": {
   "dig|2026-11-20": 1795168829696,
@@ -119,6 +119,18 @@
    "cat": "Mercado",
    "empresa": "B3",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1mdqexw",
+   "titulo": "Wissner-Gross vê engenharia de controle de Musk no colapso da fusão Tesla-SpaceX",
+   "fonte": "O Cafezinho",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOHZYXzNjaDVHTUkwYXJHa09JMmxxSXNDcm40b3RpLW9BYS1iRnhiTHUwRGRwcENlc0RjUzFkajJZVk8yRHlsdDNBWmJDc2hBMzAtUS1BZnQzMml0T0tHVWhvSmRQMmdvYWdYOGNsV2cyakwyd3N5dFE2eVNfTDE0OVI4RmtzemhaeVVBeGlUZ185QUF4WXdEclBDQjJ0TmM3QnVMdV9LemR5QklsQUhDUG9NaW5JRmVObmJr0gHAAUFVX3lxTE16RGNOTW1RU1NIdFpibmtOWGZmVmhOSk9RaTA0XzVHZzZqSncxUGxELU5JU19jQkM0VzNRUk9nZUFCOFY0dGVZMzRnRlcwWURwUGMySkZKWXFlNGpIcGtQMTNQWDZTQndaYldXNEt5RTJSTEpmSERaYlJhdTB2THU3ZmxON2JEYXdjdnJFTl9UbXNQeE92bG9TdXhjc2l4enVyeF92b0hvVHNaTk56OWlfMjRMa3JaaDluc0oxQlU0Uw?oc=5",
+   "data": "2026-12-09T23:28:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1867,18 +1879,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796839234036
-  },
-  {
-   "id": "nq6apk",
-   "titulo": "Super Quarta: Copom e Fed devem seguir rumos diferentes na última decisão de juros do ano",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUzhURXF6U3NjZEdNWGY1bXNjT2dDaW1CMXV1SFFSX05URWNaQ2hVYV82bW1YdXg0UFdCVWdyUnRxNHpwZlAwdkU2RFdSaWd4RjEzNEg5aFVHRl9oSEs5TUFQVmMzeVNVYXdZc0NvTmt5MVdWZ1ByV0k4cDF5TkZDSlVFRy1kc1E0OVB3MlNsaGZ0a2N0dkJOakQyejlDbTJCU25qSjhpSlpPUjNWaTNjNzZGYWZPWWtJU01TeUgyLVlBTXB1azZKcF9MYlVRa0xqVTV6NlVnU1RnUTB0WmdpR9IB5gFBVV95cUxQTjV5dm1LaGtFMmhCUlo0LS0xb0xPOUQxdjJOQ0N0NFFYT2J0bWF6WGF5SF8tMmd4Q2lNVG42SUkwMktmT0ZpNWtKRVgwSGlRY0ZrbzdtWlo4M0RKdFlURXBveml0Mm1WRC1IRUVWV0prNHl6WW5wYnRYMUhONTI0Yk5WdXFLWEp5d0ZjWlpNTk16bGRua3gxa1lrRk15T3Z1VlptdVZFbDlCUjlCMWxuQnpWTGtjeE81OFBPUmxSSzBQLWtxWl93ZGFETFluSUhVTl94REM0UmEwMzJMMFJxNlQyLXBFZw?oc=5",
-   "data": "2026-12-09T08:30:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 7,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
