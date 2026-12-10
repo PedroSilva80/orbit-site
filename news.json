@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T14:00:37.736Z",
+ "atualizado": "2026-12-10T14:30:29.652Z",
  "agendaCal": "2026-12-10T11:00:32.571Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -42,6 +42,79 @@
   }
  ],
  "itens": [
+  {
+   "id": "2khb98",
+   "titulo": "Copom mantém Selic em 13,75% ao ano e reforça cautela com a inflação",
+   "fonte": "Portal do Agronegócio",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYmpFU3dtODRLcENlcE1ZamN3X01fSkFLcHA3bU1acHZlM2NjcmVnZHcwRnk3R3NiR0tGWkFDZjkxRXNRYlppSUhEUG5VbjQ0TFl1dFp3Ui1pYjMyVUZ4cEhsVlppZ3F1aFJOZ1dtdWtvaDBuQjZqdllFaHRwcXFBVjA5RzQyb3lDU0hWWTlsUy1senJEWjlJVHI2c0l1ZVVyVWIteXh4RzhRelJrYjhORC04a0VhZmhuZ1hZTXNXZk0temE4dkVDdzBVWnEyOE1hdFY5RHVvOGhfYlk?oc=5",
+   "data": "2026-12-10T14:15:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "o5omj2",
+   "titulo": "Nvidia: após caso com suposta espiã chinesa, Huang volta ao comando, mas com salário de US$ 1",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZlpLNU80YXMtWk5sdzJTZVJMUEctM0lVMFVXeF96bTdFRGdsaDdyaEpXUm1Bcng2MTdCN1RKZGRxTndCLWVNSW1LcnZySzlRWW5XektNdlV5S0RBZDVXUGtuVVlzaVdYS1c3bURPeWZ6Yi11aFExZEYzVm5HcTMydWZaVlAwMHo2MlQwaGNQLTBhdw?oc=5",
+   "data": "2026-12-10T14:11:00.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 9,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1796913029652
+  },
+  {
+   "id": "cyt0nt",
+   "titulo": "PIF da Arábia Saudita se aproxima de fusão entre EA e Savvy Games, acendendo alerta sobre concentração corporativa",
+   "fonte": "gamepad.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBsLUNkYW1CMXFEZy15dmJrNEc2NFZBWGZvQmQwU1htUERFR0dyS3hqdnYtcFJtdFptNzN2NkZiN1dCOEh1N0E?oc=5",
+   "data": "2026-12-10T14:10:07.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1cdaisv",
+   "titulo": "Ibovespa abre em queda com pressão de decisão do Fed e cenário fiscal doméstico",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaDV2YWo2dnhXcG4yRk9xX0JDQWl0U0ptb2VVc2FZSU82UV9vMUpJSFYtUU0wc0hQYzlnbzZNMTdXbWtnTy1kUXM2R1VKU0hqUkZNdGVqQkN4NWttOEM1ZGJqYi1yUjlWN0NhUGk0cDFaYmlQZ1Jya3ZoZ1ludDJFazJRM2xUMTlKNkJkRDA1enVHT0V1WVp4YzJvZ0ZkcEI0cDZNTkNQWUREdThRak5NTFVENlg3bTRqSktLcjU5VWM2eW9KdERqQllBSlF0RWxhdFlONEh2ZjF6Y2ZyWHhfYWt3?oc=5",
+   "data": "2026-12-10T14:04:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "jq96kj",
+   "titulo": "Ibovespa cai com fiscal no radar após Copom; dólar passa de R$ 5,70",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlR0hVMThpNGhCQ3p0aHBLQUYzOTBtc2FBOWYzNGpTRTZ4bEY2bXM4alRJM1FwTE05alB1aDl1clNDQ3BkdHdpVjVCTXh1RzlGQlVpZ254eUtoVkdaMlFranltUFByNC1TWG13?oc=5",
+   "data": "2026-12-10T14:01:01.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1su07cu",
+   "titulo": "PRIO3: PRIO vai furar 20 poços de petróleo até 2028",
+   "fonte": "Safra",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPalNfLWhCcDF5TlFfYVRnMFNaYk95SVVYYjhOeW4xQjA2SThVTWtvRzdlT1Fjd1JidjJPaEV4ZDIySDRkR1FOeE8ybnhzaHg4aXRKUUhjNVRIRno3azl4ZUV2TVRXV1F0eGh2WThSeS1pTVRPeHRDNjhSdnhmSmlOMmtnamRHNFJucjc0M1QwQQ?oc=5",
+   "data": "2026-12-10T13:56:15.000Z",
+   "cat": "Mercado",
+   "empresa": "PRIO",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1dda0qc",
    "titulo": "Netflix lança ferramenta grátis para consultar se seus dados vazaram e evitar golpes",
@@ -127,6 +200,18 @@
    "avisado": false
   },
   {
+   "id": "4f2x5k",
+   "titulo": "DeepSeek mira avaliação de R$ 1,4 trilhão em possível IPO na China",
+   "fonte": "Olhar Digital",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ0xXa2RreEMybXNIeUlxRW1zY3NJWF9rbFVHNTh2M2FUX1BpZTFNdjVXWWdCR29yeV9ZTWg5NGlIeGdxeTdLdERpRUVnWERiOExlWlVtd01aTmdyU0Z2MFVKM25pYTVMWTdyc3RUOS15aFd6LTY0bXNJaE8tWnFUcEdpMXF2djRqZTd0UXZaU3pwbl9ZbmFfaVByQzFmelpNSENHVlgtZV9WVGVf?oc=5",
+   "data": "2026-12-10T13:08:00.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "g54r7",
    "titulo": "Ibovespa abre em queda com mercado repercutindo a manutenção da Selic e a alta de juros nos EUA",
    "fonte": "TradeMap",
@@ -182,6 +267,18 @@
    "data": "2026-12-10T12:25:41.000Z",
    "cat": "Mercado",
    "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "asq8dz",
+   "titulo": "Futuros de Wall Street recuam com alerta da Nvidia e tom duro do Fed prejudicando o ânimo",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQSGtXSlBsNWtEQ2NpbGNwZ1U0TlYzVXV3ZEZxeHgtcDJiV0hJcU9iU1ZzLUJpR2o0Qm55dWZlLVMtVTVJaEZ5cTY3Y0djeHRDNUtFUWdyRlpGdXFEeFUtRU8yOENDeGYxbUtiOHlfWVlYRDR3MFFZ?oc=5",
+   "data": "2026-12-10T12:20:08.000Z",
+   "cat": "Mercado",
+   "empresa": "Nvidia",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1748,103 +1845,6 @@
    "cat": "Lançamento",
    "empresa": "Google",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "vs5iga",
-   "titulo": "Dólar cai abaixo de R$ 5,70 e aguarda Fed e Copom",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVGJlUGRYZVJpbHBJYjJKVkJkdVNwNWdLN0RPWDNDUjlTX3dLNWlIT1VPUU44S3UxR3F6NHZxbjNfNDRNWElvb3lqQzU2ZjNyTHJiaFYxOEZPcWE4R010NGpDUDZIR2ZHajUxRHAwU19wdGdSUDBRbkpLbUNhdTVoeUQzZlh0d1BmZDJ1SnQyRnZKMlhvUHlv?oc=5",
-   "data": "2026-12-09T15:20:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "tiysj2",
-   "titulo": "Cade aprova aquisição de bloco da Bacia de Campos pela Petrobras",
-   "fonte": "Agência iNFRA",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNWZmbE5VSGs1NE8xQ3NBUXFERkFINVFWZnpqVklkY19jLUxvblhhLWo1dUdFTmY5NXp0aXFfdFBNSHlFeFVnNGFVS0Q2SVQxbThzVm93V1BndGMyRjVpWW1DLVR3ZERmNDhRbzVTQ2lZc3JpS0p5eGNDY1laS1V0ZW1iZzlDTjhYTWtfV3hOM1NsOC1FTnQxVHBXOA?oc=5",
-   "data": "2026-12-09T15:13:28.000Z",
-   "cat": "Corporativo",
-   "empresa": "Petrobras",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796844628557
-  },
-  {
-   "id": "1qvpoub",
-   "titulo": "Jogada de US$ 55 bilhões: fundo saudita PIF negocia fusão da EA com o Savvy Games Group",
-   "fonte": "gamepad.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9SdjI4dWZHVlNsbjl2YVVVY19xUk5TTDdTS0NBWENZNWMwM25vTWR5QWczU3Jrc2pfZFJIMkZnOVJVNG9CS3c?oc=5",
-   "data": "2026-12-09T15:09:59.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "tnl003",
-   "titulo": "WEG reforça presença na América do Norte, mas aquisição deve ter impacto limitado",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNG1RSHdTdjJkQlVHbEx0QS1WRHdaNDFUQ2dRaG5nMXhnWHhjZ2I2UlBqSHlEYTdIQkpESkxaMkoxalk1WnVybERhSlo0eFNiSFJrYUZHWFBYbDZXWnlveTY4WmxWOVVPcU8zS210aWlnaDhaUUN5WlRFMkpzMFlpWFM0Ymp0M3g3eDB0WGx1MG1qeGRKNTF4bTd1QnA5Slc1MzMyZUk0VDN2blNlbW15VjE5RWhsdHZFMXlz0gHAAUFVX3lxTE1sYTZZOTRyT2p2THlpRGZrWmxDYjItUWxtdnlHSG9zRVB1NWNMUmxHb29xeWR2T2NNOW5qSVJxMnVCZlNPaUNYaTVqSWN6bTJvTUVTeTJOXzdsWnNFdm10LTRuUUhTVTFvVW1Xb3BEQTJGT1JNbkVSNWhrOV9aaVRnX2FRN29ILVd0RUtGa2hpNGhYY2pfMWJsLW9sM1AxUzBZT0t5NDViOGNRZE5mTk1uLUtYVmxkTjZmaFRBZ1JuUg?oc=5",
-   "data": "2026-12-09T15:00:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "WEG",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "18yrrfo",
-   "titulo": "Consórcio saudita mira compra do Manchester United, diz jornal",
-   "fonte": "tmc.com.br",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTHBZc1l3dXRJYlYyd054a1dnZTBINmRYWVdPRlBmQm9EUGRXblZaTEE5bWFJaURpSmxHUXdGM0VXbXFhdUIyUzdWR1U3UkxveW5udTBZZnBUVmtidjZ5MEJTVFVxcVpISXlSRnJpYVRoaV80ZlFyOEF4bEZRWTBOVA?oc=5",
-   "data": "2026-12-09T14:51:28.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1cl2on9",
-   "titulo": "Ibovespa sobe com mercado à espera do Fed e do Copom",
-   "fonte": "VEJA",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTkZZTXkxOHNhMHZTTVY0RGVVU3VtYmQ5QnBhOTFaVE5iRkxLOWhLbmx2U0o2ZlZOOEltOU1SMlBXY3kybENPRVhyTGR2N1RKZE9EbEl0UUI5dEh4LXhZNUEzUEUwN0lIdVhxZnJPcGk4MW9SN21Mbmk1OFNvVkdobnlabC1Va3dCRnNkSW5fQ2I?oc=5",
-   "data": "2026-12-09T14:48:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1hd5g81",
-   "titulo": "ID CTVM analisa o recorde de R$ 10 trilhões em renda fixa na B3",
-   "fonte": "www.band.com.br",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUXoxMlhlZ2hsRzFEODRQZGt0djdjNDltaXRzQnVwb3VPYjN1cVM0czFrd2EzaUNKWmQtM0F2SlRhOXFNT01sOUFySHY0QjZsZFItMjgzUUo1WlpVRnRNbkJIMy1kSmFFUUJVNTFta001a3MyejhTUzFPQmJNcnJUNEY2R184NmVlNEhxTllUUnktcEdsUURhSmYtZw?oc=5",
-   "data": "2026-12-09T14:47:34.000Z",
-   "cat": "Movimento",
-   "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "84quq8",
-   "titulo": "Cade aprova venda da segunda maior cimenteira do Brasil a grupo chinês por R$ 12,7 bilhões",
-   "fonte": "Gazeta do Povo",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORi16MlFDRWlyZVV4T1hUTWZ2eWE4SFVWbjVBVEpKRFdqYVJ6Qy1WZDZCTTdCNkV4ZDgzRERmd3VudmplUDdhNzdNVkR0c1puQ2JpWFdLNGVLdVQzMm1yNXU2ZFdZMVpsck12SkYzNjYyMGRXa2dDaHB4NXR6VFc5MkVvZXE1Zmd4MHpNaGJ3WHM1Q0JBX0NSb2NDWk9BRS1Gakl6eHJscTk2dmFzUlZvMUZCVHhaVUtfejRfTTNpZzIzejZPSXN0Mg?oc=5",
-   "data": "2026-12-09T14:46:00.000Z",
-   "cat": "Regulação",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
