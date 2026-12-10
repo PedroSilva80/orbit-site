@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T14:30:29.652Z",
+ "atualizado": "2026-12-10T15:00:36.170Z",
  "agendaCal": "2026-12-10T11:00:32.571Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -42,6 +42,66 @@
   }
  ],
  "itens": [
+  {
+   "id": "4sxn41",
+   "titulo": "Agência de Comunicação - Copom mantém a Selic em 13,75% pela segunda vez seguida, com inflação acima da meta e atividade em desaceleração",
+   "fonte": "Estadão Blue Studio",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQZy1xNUpzdjdjZXB2UzMzSmZTd1NJYktzcDhfOEpsX3ZVdk1pR3ZjZnBtMnpQT0E2aGVWVmhiNlJrUVBTajRiYnFLR0c3QVBqQ3NVRW82YXd0R3BHU3RQR2tJQy15RzU0MzlGY3BhWG1ONnByZkhURFJtMDhEQ0x0VjZqRnJmZ1Q1ZVZabFgzSkRMNm9DRXVNNmhlXy1FekVtR1JZVVh1YlF5MFVOa0JraTJ0RUxMNWloOTR6RGYtazFUQXRLYUhHX2ExeElabE16bWg1aUpvQUZ6dXhLQk1RUEd3UXVMZDFRenFtMEV2RE9TRFdWc1pfcXEyNU9xMDdwWXV2Ty11UDNFc2xMTWF3NGEzOEJTR0ljZDVHOW0xVXdjbTExVVBZUQ?oc=5",
+   "data": "2026-12-10T14:57:44.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "vchxl3",
+   "titulo": "Com meta de alcançar 3 mil homens, PM lança projeto de combate à violência doméstica em parceria com instituições religiosas",
+   "fonte": "Cleber Toledo",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVEZvbERMUFJhUFhWQk82cXJETTFfeHpXMFZ6ZTBoV0U2ZmVVRnM2U0oxejZVUVlRSlZkNGJoaHNHS0JVRUxqeGJ4T2V3TVkwVEhNZGJxUGU5bE9WR2RTWmFZNWxOT3QzMndVcGNjOFZfQzRkTVdjQ0F0Vk9JdU1TVmRFMDc2S2FpR3F0SkZCYzFjVlBJOEk5MjJEb0NCVEREbmItOVNZaXhOYWZQQ3UwakZqT1RXZzRLNWQ3djlHMTQ5TklZUmJQMVV6RVM1dGlCWjFYeDlwVzlNdG1MaVhiRkg5OFllWG1kS09XTFlXM2ZhbG1E?oc=5",
+   "data": "2026-12-10T14:51:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "10cgawh",
+   "titulo": "Meio-Dia Mercado: O Ibovespa afunda com pacote fiscal e decisões do Copom e Fed",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONXZlRGdNNWY0eG9KMmI3cktDT2xwWE5JbjdXOElsTDYyUHZzcnJSY1RWZDNqTG1lT3BXYkd4ck4yeC15VUFhNUFnTHVlamF2QmxKTjQ1Nk15UWFvNWFlOTFqbFc0SGtnQ0N5VGdpYUsyN0p1a2M3RmJ5T2FNRlY3dHBJZGphUEJjRHhmeGV3ZlZFNWxydlZtS2djZS1jdGRNNEdIRW5vbFBaWW5QRGgtaDQxSGg?oc=5",
+   "data": "2026-12-10T14:40:24.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ds76rr",
+   "titulo": "StoneX reitera recomendação de compra da Tesla com preço-alvo de US$ 475 após fracasso do acordo com a SPCX",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcHZwckRjNlJTaVpKVXI0OHVod2MzYlhLaUU1M0owa05SdzBJNXpTUnUwZlBydy1XT1NrXzFJczFrVHkxcnZfTXVPUlZfSW5jUElnQXRlYXJpbWlfbXQtSEdSV0V5dmRZWm5HSXptdnJOMmZLTlF5WnZhUkVSNnNKRldQVjBxbGVseEFYdmk5RlRXUm80SHQ1V3Ftb3JMaHV0eTAxd0E0MVhieHpGTE9lM0R1dm9pMm42U2VqTl84cWxBVVRzaUYzNFFzUzBNWEFLcGlTazZZR0dWT3lHbkxKcDdfVzNsXzFvbDRxS0wySGJ1d2s3VmtV?oc=5",
+   "data": "2026-12-10T14:37:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ilpinj",
+   "titulo": "Fenômeno mundial, GTA VI tira público da televisão e do streaming",
+   "fonte": "NaTelinha",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdENEWnJBLVVsLVRqbHZlZExoT2xKVks2Z1RnZ2JuSXhBNGRqaG1nRi1SbG5SZV9PQl9RZ0xyLWpTRnp2Vmp6VXYxM3BsTXJhb1hsQWNDd25QanBoYVA4Ri1vUXFmS1UzRnJadGN3SGhtbEhmX21Dc3BRdVV2R0tzNU9OWFh3S2VMX0RNbVN4R2xlLTNtekdfLU9qOE9pNmtRVjVLdDlKNFJ0Um9nUjduRVh4M012UUo3N3JhcGNvVjdLZ9IBxwFBVV95cUxNTmI4OUNOdTFMWmNORmV0eXJ0NHlPc2NrSUx5bkJhOTZuZkNrNVJzRUVKR1ZfYWZ0bDIza2JQMEtVOE1nMXNnN1BGbTRfYzFKMDJfSGQtVU9tSWVLVUN3czM1SjVRNUFLOFZWeHpKUE1uc05zSXlrYVhwUS1jRlNyZ1dSMlZmWWhucmRjU3NIMENuaXc2clRVQmF3cGFYTXF5ZXlGdnpIYlBCS3c3QVJTY1lPQUpKT0J2V1owOURpaTFlZzN4bHI0?oc=5",
+   "data": "2026-12-10T14:32:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "2khb98",
    "titulo": "Copom mantém Selic em 13,75% ao ano e reforça cautela com a inflação",
@@ -506,6 +566,18 @@
    "fonte": "SpaceMoney",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNTQ1M1B3Q3NWNnhqUHVBYk5nZGhMUEMydnJRWDVKaHl4ZFI4ZVRqZXVSNVJ0RVpySVg5NHYtMEdkekx0OTBRWDVqbXNaTDRPdEhPR01SdWs4NzN4ZHprdGJKUWlXVlgwY1BCNGctaEtQcUJMejN0Wmxwd2ZzZzBmX214Y3RMSmprczJ0Rk1CZ2JPLXBZdTU5MnVVQ253Vld0dGN5UHFMeUJhRGVO?oc=5",
    "data": "2026-12-10T11:19:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "48a98o",
+   "titulo": "Ibovespa Hoje: bolsas globais caem com juros dos EUA e decisão do Fed",
+   "fonte": "Agora Litoral",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWjJFT3pJZkxMYWtIV2VUd2ttX0UxOXU4U1gtV3U1TV9qM0pKSWljTjlvd2hpdGx2UHZEMHdCSFlWd0o3TGZtemp6dndJTFFNTlZuZlZsSU9zX0tZTFRmelhBaGFxZFNkdDNVLXhOY3NlSDRfczBiT3pyb3F0MzRMX0dodEJMV1BMRmd5Z3NOMGxzOWZQdGJmcWIySnNXWDRyQWZlWTdSTm1QVHN0cjlYTGpCZWxsbVdRZFM1Wg?oc=5",
+   "data": "2026-12-10T11:18:29.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 6,
@@ -1027,6 +1099,18 @@
    "cat": "Lançamento",
    "empresa": "",
    "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1t081fx",
+   "titulo": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
+   "fonte": "Agência Brasil",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUDlzV0IwcXE0UnQ1MlZFeUNTazRpaXdvc3RscFFxZm9sR1FJUVBDdWZPa3Rrb3U4Uy1oaU5zSm9fRDJINjFfek1OeHByTnljaGhjVGlUU1RScEFjUF9rVXV3a0xiRkR5cS1jcUlYd2trWl80M2dBNmdid3QzWi1oSmdNUEpMSEFpODFIVURfQXkxZnVLYWRtT3N2MFRlc3NzYlpiWTRtU1hVY1hzSFJjWA?oc=5",
+   "data": "2026-12-09T22:58:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1760,90 +1844,6 @@
    "data": "2026-12-09T16:18:44.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "chu5uu",
-   "titulo": "Boulos defende mudar meta de inflação e diz que chantagem levou governo a propor ajuste fiscal",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZEYySG51dDlwX1pGTldYbEpaOGdsY0t6Qi1vNlBGMlNWQ01tQzFCX255V1lTNHd4cmpiUHVnSlhEZmpyWjh4OE9WNDFTUmg3M3N5d0lEZmRoZDQyQnFhU3FCM0doRklqbjlNbGdVWHpvUmJKb0lPWmdjanNCbGsyN29zWU12dVVGNHVwMXFQNzN6YU9wZ0RUZnI4ZmhaeV9CUTBLdkVZRFliNnJoODd4RE1BTnRRS0pudTZaZkpzbHpUd2J3clVfQ001b3lqTkpUcDZRWnFmVlNRR1NmQ1pIMVR5c1IyNFp3ek9US0RWdGxMQTNGOEE?oc=5",
-   "data": "2026-12-09T16:13:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "t4tpxe",
-   "titulo": "O calcanhar de aquiles do Banco do Brasil (BBSA3): CFO revela plano em três frentes para conter rombo do crédito",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUE04NVdKbUlmeTMyVnNYNkRSRHgxWGE1SHp1eVo5WGJfbW1LdExoTzVZMTBZOXFXMVA5YnVDR1lURFVkUm1xeV9aR0NTY05ETzE3cHpqcTZsZW5SWkQwaExQbFhnSFVzZWdhMEgtME5STnpmUWNEX3BtMi05QTAzYTFvaVJhamhnbXFNbzNqZWFVaDJtcFRlekxjb1E1ZVhQU2ltZWlhVHVpMkllQ29nWFIxYVFsbERtUFB3TzlGR2ZEbzNIUzJhOWVQQllqby1WY0JiNXRjcw?oc=5",
-   "data": "2026-12-09T16:12:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Banco do Brasil",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ng7zwy",
-   "titulo": "GTA VI impulsiona “Money for Nothing”, do Dire Straits, e Mark Knopfler revela influência do ZZ Top",
-   "fonte": "Guitarload",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT0pxTGRqRTduOUt3SDhIbldMNWppRGhabTJlNnVoSG9FOW5iQjd4NUpKb3hjTnlHNDJQVjNKYlFzWlRnNFNsN1U3YTg0YnFQcmVWYllvQ29FTXplTVhwMXdNZnIyN3R1andQd29QbnV0M0RMd3ZnZ0JZLTVWY1pZcDEtZlJnUk91WHJPaGNXNHJsemR1bnB0RUJuemdkTTdMdFZBSzdEY1haOTZsenRrQjNoTV9xcDFYN2xTUVFiVDBTYXE4djUwVzZB?oc=5",
-   "data": "2026-12-09T16:01:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "d0gz50",
-   "titulo": "Google lança agente para toda empresa e o Nano Banana 3, entrega o agente, a imagem e a nota na mesma semana",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWlkyMFhjckVhU0w5TEVQU2NhVnVqcmFLRDZrM0pfcHBubTdpT1pyZG1XWEJOSzQ0WklQUlZ5WUdVNUIzbC1vdmJob0s3MUo1b3B3d2djRWJmSUdHZnhXLUVSVkpxZlJWdWhDUTRGRmczQnFjcjFKeG9PSkZ2RFNlaG9YZHZZbmRKaDRfUlJnOA?oc=5",
-   "data": "2026-12-09T15:48:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "m15a33",
-   "titulo": "Google lança agente para toda empresa e o Nano Banana 3, que promete editar as imagens geradas em camadas, mas ainda se confunde com as mãos",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWlkyMFhjckVhU0w5TEVQU2NhVnVqcmFLRDZrM0pfcHBubTdpT1pyZG1XWEJOSzQ0WklQUlZ5WUdVNUIzbC1vdmJob0s3MUo1b3B3d2djRWJmSUdHZnhXLUVSVkpxZlJWdWhDUTRGRmczQnFjcjFKeG9PSkZ2RFNlaG9YZHZZbmRKaDRfUlJnOA?oc=5",
-   "data": "2026-12-09T15:48:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1szpgea",
-   "titulo": "B3 projeta Selic em 13,75% e alta de 0,25% nos EUA durante Super Quarta",
-   "fonte": "Brasil Inovador",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbU1aVHJtd3VxMGlDdmFUeWhGYW5QS3lBVUN4SFJETnB1a1ZnTjFNa2xkdFY3TXFaUHpMZlZkMWhaTGIteVVWY1BYTEJzSWJ5NEtxTXJ5WEN6bG1nZE9JQ3lBS1U0dl9UVzVUVmpKdGtWUDlCdmVuWlNhOXpHVG05V1pGamNqR1ExcEtaeDM3cHNxQ0JDcW52LWVLS0dQRTg?oc=5",
-   "data": "2026-12-09T15:36:07.000Z",
-   "cat": "Mercado",
-   "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1stml0i",
-   "titulo": "Fórmula E lança programa para mulheres pilotos com apoio de Bridgestone, Google Cloud e TDK",
-   "fonte": "AdNews Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOclM3Q3BQSmJYc2VEVVpGOUVTemFLbG8wV05oR0hmcnB5SnN5M05Za19LbFd1TS1uUDF6VXJ6LTdMdlN5dXA3NFFSblZDaUV6UGx4VE9odW5mdHVRVjZDUWVHRnBqbWIxbHJtUUUyWUZXT09heFlXd0xzS1F4WTVHYUxuaFpaM2RJdFI0X1dtamQydlZxRFBsZmVRb2JNVGV3Nzg3NFIyUUZwNElFcm1tWnBUWEdLLUsz?oc=5",
-   "data": "2026-12-09T15:28:38.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
    "score": 6,
    "marco": false,
    "avisado": false
