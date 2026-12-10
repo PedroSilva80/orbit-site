@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T13:00:36.700Z",
+ "atualizado": "2026-12-10T13:30:31.567Z",
  "agendaCal": "2026-12-10T11:00:32.571Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -42,6 +42,66 @@
   }
  ],
  "itens": [
+  {
+   "id": "12tieec",
+   "titulo": "Ibovespa hoje: Copom mantém Selic em 13,75%, Fed eleva juros nos EUA e cenário para o PIB mostra piora; veja destaques desta quinta (10)",
+   "fonte": "Empiricus",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQajhwZ2YtS05DV3o0LV9zOVduaHotazBrMVR1ZFppQmh6UEJqQ0U3aVQtNjdXN21xbEFmNWZMel9OZDN6UENTZGUtUUlrc25VbU9udC1la2E0blFRSHFZUGNGNU1hbW9qdHJYa2xkTTc0NFNiMEduUzNiaC04am04ck0xM0dvMWVXaTdYY21PNDdhZWMzOExQY2NUWnhfUkE0VXBjODd1SzRxUk1Xcmd2M05QUWYtRVBXZ2JzOXlGbjVNS1cxYnpIT1ZSYVNTaS1iVnJqTmpPUFkxanVZX0hzS3JTNVM4dVBKUzBrTG5SV0pENGJOSUdHNVREWExWM0ZwUGZDNXlqZmVCZ21oVG9HLXVuTEU?oc=5",
+   "data": "2026-12-10T13:20:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1w14ozg",
+   "titulo": "The Game Awards 2026: onde assistir à premiação que tem ‘GTA VI’ na liderança",
+   "fonte": "VEJA",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcEpRemVCZTBfeS1aWXJsd3E4SUpyM2EwV3dKOW96c2lRSkVYMUQ5VjZMWlZDMFNZaXp4TmRYM2JRR2RNNHRnLW9MblM2ak0yclcwSFVQR0Y0SXYyQ2dBZHhIWnJ0S250QU5JRWtNLVQ5cGl0REdzd1IzNTFOcFE4RlljbXFPT1hMNnlaQm9rVTJ6S1BPUnBRalFnNTFzT05XUV9QSEk0dlZXbDF5N3BNenhR?oc=5",
+   "data": "2026-12-10T13:14:45.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1yrb2ek",
+   "titulo": "B3 permite negociar cenários para inflação antes da divulgação do último IPCA de 2026",
+   "fonte": "VEJA",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY3RSREZsbXF3TllSSThjZ1BGMzZKVTcwVUNlempHWW5zQXhvVFU5SFFUZDdvVlMwV3czdVlFNWQ2ZldDaVFueUxpZXJVNWN1eVE3Nl8xamFIbUttN25xYWZtdk9MaU5FODVzakx4Q1Zfc0Y3LTJxa09WQ25uNmV2bzdBWThmUjA3OXdOQ1ZfdFhUeVp2YXQtd1R3VTM3Qkp2cmF3cXFDU212TGFDWUtWQ3BxUWhLb3h4amxBZDBn?oc=5",
+   "data": "2026-12-10T13:11:05.000Z",
+   "cat": "Mercado",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "g54r7",
+   "titulo": "Ibovespa abre em queda com mercado repercutindo a manutenção da Selic e a alta de juros nos EUA",
+   "fonte": "TradeMap",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NLVR6OFp6RWgtQXA0V2QtTGJVZG9KM1gyc3FMYnM2SXhsd2h1MGxiel9mQ2xJTXpoTnBrWGhyUFk0Sjk1VEl0V3FaWFFXODNoNDlMczZNRlU?oc=5",
+   "data": "2026-12-10T13:07:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1sh0ba5",
+   "titulo": "Amazon lança modelo agêntico Ergo com pesos abertos",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdGpqN2xrRWg4X0FvNnNBZXZNOUM0aTJTSjVRdkY1S05zOXg5VndKZlpzUUF0eExadE5SamlPYnpNc0p4WDY0VGVxVEpVTjZoeG81cGQxT0M1LXpxLW1kNUdSSWMtNHNkM3V6RTRPeEZybWdBaWdKZjM5eUVWX3doRXZYcDZFMlhlMy1HSE9mOVF6NHA3V0NYUzI4bnpseG5STEhWRGhqVnd5dmpkSVV4N2h0YTdHTkpoYzJZ0gHKAUFVX3lxTFBRN1ZXY3I4cU9sc005dTR6LVhERG5NNFZyNUFacUJVaUVfejJsT1VyUmNwTTJ3MmdjM0ZTd2I1V2JHdWc1UG1DQ2hqVjg3SFRWVS1QWlNoS09LQWM0Q0dzUG5oNEl5eTJjMGE4WE0tdmJWWjdEWkZDTWJDQjRYUWdTa2liNWFBRWFNV05rcHZsN1ptLXNBaE52RmpybW1KaDBrYzBTSlJXS3RLUnA5S1dGR21EVFhoOUZveUxRN2JmREJpMjFYcGM2LXc?oc=5",
+   "data": "2026-12-10T13:06:50.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1qsxvd6",
    "titulo": "GTA VI vai ganhar tudo no The Game Awards ou teremos alguma surpresa?",
@@ -593,6 +653,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "15hs9q3",
+   "titulo": "DeepSeek mira IPO de US$ 250 bi após desafiar gigantes de IA com modelos de baixo custo",
+   "fonte": "Bloomberg Línea Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOFBxUFMwbGJjb0xtQVRkMTV0Nngya3lQakNVV1FBSThfV1d6T0pSLVZsdUZGZE5yLUxoZ2R0M3ZkVVZla3o0VEZXcWlXSk9zd0pCcFZUbTVaVy1leEVLNkxibjVDaFFJYXV1SXoyUUFIN3VZVjB5MWtsejhxeS13T2tuMl9LRlNNMDhvNnhjZllhdF9nLV9lanQ0RHozdTNKZzVjUFpUcHJoTGlOSnFZbW5mcy1nUzNCaGxjNVduXzZCUVg3cjBZbWhUSEtSUFJSTVU5ZDBDSHBvUVhpVFHSAd4BQVVfeXFMTzhQcVBTMGxiY29MbUFUZDE1dDZ4Mmt5UGpDVVdRQUk4X1dXek9KUi1WbHVGRmROci1MaGdkdDN2ZFVWZWt6NFRGV3FpV0pPc3dKQnBWVG01WlctZXhFSzZMYm41Q2hRSWF1dUl6MlFBSDd1WVYweTFrbHo4cXktd09rbjJfS0ZTTTA4bzZ4Y2ZZYXRfZy1fZWp0NER6M3UzSmc1Y1BaVHByaExpTkpxWW1uZnMtZ1MzQmhsYzVXbl82QlFYN3IwWW1oVEhLUlBSUk1VOWQwQ0hwb1FYaVRR?oc=5",
+   "data": "2026-12-10T07:16:00.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1774,78 +1846,6 @@
    "empresa": "Google",
    "score": 5,
    "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1efjpg5",
-   "titulo": "Google lança Nano Banana 3; veja as novas funcionalidades",
-   "fonte": "LeiaJá",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM1oyWllrbGw5WmFLenNXRVp1NVFNUnEycUc4NlhZMTVaTU40QzZnSjVyUWJLTFU0R0hrdDJmZUFjYnlSS09RSGFodVVvb2VkeS0zVk9ZNFhwMGNoeVFUQ09FeDNxNFdXVlhHNGktUTlTUllMY0Z4aHlYMG1hMWxmV1Z0d3hWZVFoR1dqcGtoOC1FdUg1RU9jVWdSeFNfUmRaNTJrYg?oc=5",
-   "data": "2026-12-09T14:13:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "zxjnb0",
-   "titulo": "Banco do Brasil (BBAS3) projeta Selic de 13,75% no fim de 2026 e IPCA de 5,8% em 2027",
-   "fonte": "Visno Invest",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPODl1QTUzNWRHTkItTmNlWkRHeU9PU0hqM3VTN19MRGJCUFdlOU5BMlFQMmwyYjlEblpGYk9WSkxRQ3MyTkRyUl9fd2R2Nlg5S2dvazRjaG5DNU44RXNWOGw5VWYwSTM1Ujl2US1FYU43VXNEX3dqY2Vaa2hDR3p5dTFOdkltaThDZXpIb1psTkMzYVYxNk5scDFNVUNJZlE1UGxlTC1jTVNoV0tqd0NVWnFHdEFONmVv?oc=5",
-   "data": "2026-12-09T14:12:33.000Z",
-   "cat": "Mercado",
-   "empresa": "Banco do Brasil",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "19fbt80",
-   "titulo": "Melrose Industries recebe oferta de aquisição de US$ 11,4 bi de consórcio liderado pela Advent",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLTR3RUdtSkJxOGlMdlhIV2xDSElNZ3BVUEJxTHVPWlhlckNMa2lxa2VoWXZaTUx1cERXUGxDYzQxQlRoYjF0T0xFMnZXMnhBb25ZQk1LeVZFeVZVblBYZ3VReElaUURuSnlfcldVbllUbGJKNHphZmlxcXNkeS1JNWZiMzRLajlzNGtWdWhSMVVzMzBTWjJESERCdmpQZ3p5Tm9IbUx2MVRhNTRBYjVWY0ozdmM0THlRYXZpUzBMQmpaUHFpOGluNG85SE00UzBCdXVkV1EzU25sZTRsWW9KTtIB7wFBVV95cUxPOEtOUHZHRURET1U3QWhXQXExVURoVHFhTWpKSDBHMGw4RnlIdEpYbldmakNMRTNjN1lVbHlzckduV2ZLMjF5MXd4aHNpYl9RNmczdTFXbDBYUWZrNUZwV3VCQmNwemhTM3BTTlo0VGgxbGFwbnhTZUpVQTBKeExyb2RtT3djbGhOV2ZWMjZrZ0JrejZ5OUM2T3BzLXlPNEtxZ29RYk1IWlFhZGRPYlFRTG1sNFp2QjZsaXhoQmJSWjVWelctVllPeXpZWE8ycWpJZk90MW9XWF9GcE5oYWRUYWxxX0Y0Z3BXZmVfQ1A5bw?oc=5",
-   "data": "2026-12-09T14:05:51.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xg23t2",
-   "titulo": "GTA VI poderá ser jogado via streaming em TVs Samsung pelo app da Xbox",
-   "fonte": "arkade.com.br",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdjFEWlFReTAwaVAxNnJlM0t0dWRpcEJjNlVvNVdMWld5Q3dtOEsyMjF0OTJDNmdNWXR5ZHB1Q0J2aU9PNWhsQ2pTajIteEYzWUdoQXZ5YVdJVHQ4bGl0Q1FjV0l4YTM1cHc0RkE0T0pZdTVGc0xVY1BicFVFNUROSU5QOTFQXzctVVBxOU9uZVBOdm9yUlpsVQ?oc=5",
-   "data": "2026-12-09T14:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "bd1sqo",
-   "titulo": "Google lança Nano Banana 3; descubra o que a IA permite criar e editar",
-   "fonte": "Fast Company Brasil",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTmlNa3dKTnRsY29ROVR6Z0FpN1pKcjVmREJhZFotQUprVE1aQkhSS25VTXM1MDBReEpnOEFlNGhza0NRZFUwZXFTVDh5QXBqRlBIOXdaR3pkR18wWTBPMThjZks3dmc5SjhWbXFNZUp1WFB0SlBZZW1tdTNXMU5JM19RNkh1QUs2aTlLRGJrVnA?oc=5",
-   "data": "2026-12-09T13:59:29.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "bgwqmx",
-   "titulo": "Samsung compra a Modexus por US$ 14,5 bilhões e aposta no resfriamento de data centers",
-   "fonte": "Pasquale Pillitteri",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc3JsbVk5SExBTGZVSExIclZPRlhYbHlzM25SWEFQeU9KeUlrRjhoZHhfa2k5Z3VlMjlIWWlockFwNklyS0xRX0N0MW9Ra2h6SXdFV2ItZWMwUVdEN1VjVFpZUDFqSFpfYUsyOFc0dkF4MUN6eDk3M0F2MEYxaUFrVWZyVmFhTHoxeWIycFMxYjUyQjliNHc?oc=5",
-   "data": "2026-12-09T13:52:56.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": true,
    "avisado": false
   }
  ]
