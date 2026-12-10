@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T04:34:37.939Z",
+ "atualizado": "2026-12-10T08:00:35.594Z",
  "agendaCal": "2026-12-10T04:34:37.939Z",
  "eventosAvisados": {
   "dig|2026-11-20": 1795168829696,
@@ -42,6 +42,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "ncqgrp",
+   "titulo": "Ibovespa mira inflação dos EUA após a Superquarta. O que está em jogo para os juros?",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOGZUS19mVVpOTTdqeHg1NUFfbWJ2anhkQ0prYVRaWDlwWVcwRnNXM001X0Q4NUptUThzQkdIOFFnSk5zVTVESkliZTJUaGlYbEdsY1pLQ1ZNVVVTYUNMaU00NS1kNjVsZjJpbmtuRl9fWDhXeW96d2d4aHBNRUFhM0J0Mm0zQ1RvMV9BTVBienhjMm5vT3hBX1dQelUxMHhjZWxPZ0twajVVSEdoT1RWTHpudkVPNkZHREViRHp0eU5ZR0VkME4zSzA1MF96V1RJVU10dEZ5b09BNU05dk5KU2lHQQ?oc=5",
+   "data": "2026-12-10T07:38:29.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "177nbe5",
+   "titulo": "Travis Scott acaba de se juntar a Manni L. Perez, a atriz por trás de Lucia, para um clipe de 'GTA VI'",
+   "fonte": "Hypebeast",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMEZRbllnTHk0djd0SGtYNFRlRk5FVUJKY2FNTFhYeldlZ09Za3RrNTZ5SFF2SG9rNUdwaHpSaS1rcUxZczkyLUlKSGt6ZXFkOFE5OGt0OG5KSUhySVdydHNFNUxCazN5SFRIV1NhQXBsWVE2RmVXcWdfbmc0ZFJSbnhlVlY4VGN4eVdGY0djWHlVVFN2Y3pfSTl5bE9yMmg4OEpGdHd4cTkyeUg3Vjl1T1ZqSQ?oc=5",
+   "data": "2026-12-10T07:17:44.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1xyaaaw",
    "titulo": "Apple acelera desenvolvimento do robô HomeView e mira lançamento para o fim de 2027 após temores de adiamento para 2028",
@@ -1820,30 +1844,6 @@
    "cat": "Corporativo",
    "empresa": "WEG",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1rcgcfq",
-   "titulo": "Bom dia ADVFN – Fed anuncia decisão de política monetária, Nvidia no radar, Copom anuncia decisão sobre a Selic e mais",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd1Q5WUhLcUNfYWVWSDY2Rml3dUdyRDRCb2dwQlRWNjByZDd1UVNnUkx2MnlfYjFvODV3eVlsbTdnOGlmQTRfdkhIQ3E5bE5GSmJVcU5QOHN2b3EySDNfejMyR1pPREcya2U5Wm85cnNpcXpwVmE3UXBOMmtGekhTZWhCdUpwdE53aGhMRFdOQ091R3hDREgwcDl6TWdQMzRwekdLalNjdTJkLTdtMVpUbFVOSnN2TWZZTUJRYXdiakRHS2k2dHo3el85V3c4Rld2Z2hIaDBWZTZXLVJ5UjVwenUzWEs?oc=5",
-   "data": "2026-12-09T10:32:08.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1t8r72t",
-   "titulo": "Emissões ligadas a grandes produtoras de fósseis batem recorde; Petrobras está entre as 20 maiores",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZng5ZDRXZ19hS05EbFFZZWVkSUxYZ1dYRnZZRGItUUtzMm8wa1Y2cDRLS0dBeERIV3VmMjRKUlNCcDZlaGZqOVlLZXg3LTY3d0RNX2Z6SlFZYUs4TGJaYTlrMFJxcmNvd0RSSG50X0Q5MlQycndId2hRS0tXel9iZXhES0JvWXRKVm0wWVdDejFDczRMOG9LRnZzc9IBqgFBVV95cUxOVnlTQU1fQXZ2Yk0wMlVRTjJCaTVVdy1DREppSENsUThhbll1anNqN05GM0hEZ3pNRmJndUpPNDk2dDN0MktzRWZ2ODd5aEk0QnJJWllIYU04SlB6c0g5NDAxQmJMTWY2dHc0ZWxLbm5kNE4zVEdNWVBaYTV6TWRwRlRPcjhJSm44b2pKR2wxVmF3cUpGNW1OYmo1Sm5OZXIyUDFJdGtRWVM3dw?oc=5",
-   "data": "2026-12-09T10:13:17.000Z",
-   "cat": "Movimento",
-   "empresa": "Petrobras",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
