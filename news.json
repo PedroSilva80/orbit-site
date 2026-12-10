@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T21:30:29.586Z",
+ "atualizado": "2026-12-10T22:00:32.295Z",
  "agendaCal": "2026-12-10T17:00:33.019Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -43,6 +43,66 @@
  ],
  "itens": [
   {
+   "id": "c8trhn",
+   "titulo": "Nvidia vê US$ 952 bilhões em ganhos evaporarem após retorno de Jensen Huang",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNakRPdk1nQkVjY0hIaHJqUTUyMWZtd1dmbXVzeXJYRm5fNEJOa3NzdS1aOEZBWlpBRm1uNDVJTjNqVV9LM0hFSHJyc2VRdnIwSDN1dVBiTDllZ1JIY0NpdmtRUEFPYkNfb09WUV9hTmFNVndpWjhqeFFkTWRSU3dKTkxwZktFSGFfSGk1QUY4Wkgyd0UtbG42dWd2TTBjSTROUklvZFg1WE9jekl1UjBrcnBjY9IBuAFBVV95cUxONEJfRkpsUnZDSmNGR0VJWXJ0cXd3S3lfa2lRdS11a0Z3dFdqTmJZc3lmSzZIR0tCTV8wN1BGc3ozSEdVdjFwSURvU2E2Z2N4YjZXcGVGemZSc2ZfOHlTbzZwb1I5RFFpSXA3dV9rb1daWDI0SGJCZGNGTmhtM1RSUkFia2tuVFoxVHlZUHZiRHdoRVpDVVFpXzRIdDhMNU12R1VoTndJOEdHQ2hIVWlMb0lnZlhpVzVx?oc=5",
+   "data": "2026-12-10T21:41:19.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 10,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1t1fpqo",
+   "titulo": "Ibovespa despenca 1,51% e dólar dispara a R$ 5,78; Senado aprova ajuste fiscal com menos economia",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcmpldzhoLUpYMjB5QVlLV0VnbG9fbEQ0NjNyYUtYZGZPTGoyeENWMEtRN0kxaFZ5bzlIZGMxVlVlVWdUNC1xLTZ5MHFtMjFxX2tZQ285VURBd2lYZmY2el8td0RNMGFzRzJJWXUtNGlCczJIbjZaYnRLeXd3S0Zib05yV2NPNXExa1ZUNmg5aHNMaVlnZ18wUi1aT2VkMHNBWnRWbUp6NWFBR29LNUFiTkpaSHl3SDVHdDlKZmtlM1VjRzhnY1A2bkZoVDBLZWEtLVlB?oc=5",
+   "data": "2026-12-10T21:39:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ug83kl",
+   "titulo": "Ibovespa despenca com pacote fiscal e Fed; CSN e Cosan caem mais de 8%",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUnRieFl4alpXWkNNN1VYMmY1d3VUS1BjTGlmMFdCX215dGpfVXBLSHVTdi1SSVpXd3YwZ1diZ0d0bk9lYXhMZU9SRnRVZ1paVUhLd1lvZmdld3pwRUxNNDNiWmF6dWJZWW1UZDgxVnBmUGN1V3ZLNWl3aFFhZTJtRXFJbC1FM1FtUmowalBiQmNjYWF0TkV5eTZ3?oc=5",
+   "data": "2026-12-10T21:35:40.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1w78j5y",
+   "titulo": "Microsoft lança correção de emergência para falha que está sendo alvo de ataques",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jdHBFSXNMQjhNWHZfTHRfYS1haGlSNFB4MFdhTUJ2akFaYW5CRGUxTlBwTXlQUTE2cWx6OXFMWTVXalJqdzhhclFLeFBDN2R0STViNjMzY3BiVWdjWWFySGhXU19LY18wWW9qaHBLMElkdGl3YmZV?oc=5",
+   "data": "2026-12-10T21:21:09.000Z",
+   "cat": "Lançamento",
+   "empresa": "Microsoft",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1oyybeb",
+   "titulo": "Google lança novos modelos de áudio no Gemini com transcrição de até 8 horas",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNXNOWC1hWTE4Y0pjNXBKLU9OQU5HRmk0Tnl1V0U1U2o3aU9COWdDSzUzdi03d1lERDc4TXZzUmcxeElUdmF6b1BLME80WVh6RlMyX1ZmY0JQNHl3eHRQWEtFTTZuc1pXZlFGYUNfbWU1d0tzdFpDdEdlb0ZPWDVVeVpxSjZUd1F6Xy1iOG03eUY5RFZhUjhYYk0wMUdxSzZVRWJiYk1B?oc=5",
+   "data": "2026-12-10T21:11:24.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "uo7syu",
    "titulo": "Aniversário PixPoker: torneio de R$ 4 vale PS5 e GTA 6; confira",
    "fonte": "Mundo Poker",
@@ -63,6 +123,18 @@
    "cat": "Risco grave",
    "empresa": "Amazon",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "295xj6",
+   "titulo": "Microsoft lança correção emergencial para falha crítica explorada ativamente",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWWXczWXNiTDVzTkdBamd0Ynl2MTNPcjVyd1MxallGeWZJRW9GdnVPRWg5ZjkzejJYbVpUcUd3OXVkRjJDRDRNNHd3RGdVOGZmNG5xTVFsSDhSU2ZIT05FNGNXcm51ck9kOHZRMWlOME5fZFltNHpZ?oc=5",
+   "data": "2026-12-10T20:30:33.000Z",
+   "cat": "Lançamento",
+   "empresa": "Microsoft",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1450,6 +1522,18 @@
    "avisado": false
   },
   {
+   "id": "1cayay0",
+   "titulo": "Ibovespa B3 sobe 0,23%, à espera do último Copom do ano, e dólar cai a R$ 5,68",
+   "fonte": "Rádio Guaíba",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOWRWaU9KTVhDSm9mTnF4NDhSTkVpblExZk5vMmZRNXRQUXllMGNYTTZDQ2I2VDNjWXIyeXJ3UEZYdXZweHUydkFyUkRZcXE0Xy1uclkwTzJ5SkNKTGM4RzZFU0pXVGNERXRuWmczeGJHZVQzUjE3UWVVSHdTektGSF9wanVfQlRMUFc5TGtkSVZFck1fOENYUE5ZSQ?oc=5",
+   "data": "2026-12-10T10:00:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1qpkvp4",
    "titulo": "Iraque proíbe GTA VI e ameaça multar em R$ 110 mil quem distribuir o jogo no país",
    "fonte": "www.radio96fmns.com.br",
@@ -1761,90 +1845,6 @@
    "cat": "Mercado",
    "empresa": "B3",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1mdqexw",
-   "titulo": "Wissner-Gross vê engenharia de controle de Musk no colapso da fusão Tesla-SpaceX",
-   "fonte": "O Cafezinho",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOHZYXzNjaDVHTUkwYXJHa09JMmxxSXNDcm40b3RpLW9BYS1iRnhiTHUwRGRwcENlc0RjUzFkajJZVk8yRHlsdDNBWmJDc2hBMzAtUS1BZnQzMml0T0tHVWhvSmRQMmdvYWdYOGNsV2cyakwyd3N5dFE2eVNfTDE0OVI4RmtzemhaeVVBeGlUZ185QUF4WXdEclBDQjJ0TmM3QnVMdV9LemR5QklsQUhDUG9NaW5JRmVObmJr0gHAAUFVX3lxTE16RGNOTW1RU1NIdFpibmtOWGZmVmhOSk9RaTA0XzVHZzZqSncxUGxELU5JU19jQkM0VzNRUk9nZUFCOFY0dGVZMzRnRlcwWURwUGMySkZKWXFlNGpIcGtQMTNQWDZTQndaYldXNEt5RTJSTEpmSERaYlJhdTB2THU3ZmxON2JEYXdjdnJFTl9UbXNQeE92bG9TdXhjc2l4enVyeF92b0hvVHNaTk56OWlfMjRMa3JaaDluc0oxQlU0Uw?oc=5",
-   "data": "2026-12-09T23:28:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "sbqui9",
-   "titulo": "Selic a 13,75%: o que muda no Ibovespa, DI e dólar",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWU9VeWYtUXRvMGw2alpKSVhFc0J2bTdxdEhVdXlHWThOSDh3NUhxVDRHRzgtZHloOW90XzlEd0ZvNFlTb1h6dnBhYjd5LUpQWGRvcTZjSGx6Unluc2QxMTVSOEp5dm1XTXBGQTVvWEI2c2FjZktVS0h3Y2tlVDhNRUNLcEYzQlJEYzQwRktLVHQyTWlRNnlrTA?oc=5",
-   "data": "2026-12-09T23:18:30.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1q21hf0",
-   "titulo": "Por que o trimestre recorde da Broadcom deixa em dúvida sua meta de IA de US$ 115 bilhões?",
-   "fonte": "BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpM0JTZVYtU3o1MHVIQ0YxY0J2UkV5WVloeUJHbGRPNFY0RjNPV0NlNDRlZkE5OWNTeUhpeGJwWFhKcVdjWk9ZS3ZteGV5MG93R2s0dDY3aUVsNjdVblROblo4d1hRSy13TDJoM2VKRDVSVWk4eHJDMUF3?oc=5",
-   "data": "2026-12-09T23:15:49.000Z",
-   "cat": "Movimento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "kp1g1e",
-   "titulo": "Quando GTA 6 será lançado no PC? Movimentação na Steam sugere anúncio no The Game Awards 2026",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRm1JaFNfTVh2a1ptZHd6ZUhUNXM3U3JPTTc0OWNyU0lqaS1QZXdPWmp2TmZzelU4SU1CSmFNVHdFWEpUbk1DMnlMVkYxVThSVWlXQlh5MUU1UFc2TmhWUTh4bndEcmttTW5aQk53cVdRbm9aT3RjeW0xWVBfazVmS2ZFdWl5UVlLYWEtb2lLb2lrTEJHRWUzT1ZsM2IwZGRReWlPN2xYV0RjWjlMUi10NDgzYXA2UVVOQkc3TnJLTXhpbktDdDl2VDdVRFpmc2FJ0gHWAUFVX3lxTE9GcC1SeGkzLUZjTzJmQnpTNHhTekZFSUpOZFN1NERUUHNrT0J2TFRpa2hlNE5XY1RUMnI0MXlqNVB2VDNSMTNwM3lNZXNud1pNR1NRUTBFN0VMZm9ld184MHlFakZXTmVEOXU3Ujl3OVgtcE1yZ1FBUUtab19tdGhjeG5Zb2VBcF9Xd0JhdXdZdTFHX29CbW82WVhsQm00NlA2YjVybVJJejc4cEo4Rmt2SDVZZ0xsOHV4VFRnVHZPaHhOUFUtci1kcHo2QU5kcUNpdUJRYmc?oc=5",
-   "data": "2026-12-09T23:15:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1t081fx",
-   "titulo": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
-   "fonte": "Agência Brasil",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUDlzV0IwcXE0UnQ1MlZFeUNTazRpaXdvc3RscFFxZm9sR1FJUVBDdWZPa3Rrb3U4Uy1oaU5zSm9fRDJINjFfek1OeHByTnljaGhjVGlUU1RScEFjUF9rVXV3a0xiRkR5cS1jcUlYd2trWl80M2dBNmdid3QzWi1oSmdNUEpMSEFpODFIVURfQXkxZnVLYWRtT3N2MFRlc3NzYlpiWTRtU1hVY1hzSFJjWA?oc=5",
-   "data": "2026-12-09T22:58:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1qlj9ji",
-   "titulo": "Selic a 13,75%: Como o Ibovespa, os juros futuros e o dólar devem reagir ao Copom",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRVFXbG40dHkyRF9HNmpzRXhGQ1EwM3dWemtjdGtqRVc5VzcwWnlFX1VybkllaTJVdVZFY3RBemhiU2VadWZISXF6Y0JWclFnNi1IenhCRkdITUhncFl4QVV5Q3lVTUFMa2YwZnl3VU93QVRlZUFHS1ZEakJqVXVEU1JFQzR6RHdoRHZMamFDUzZSdUFneGJ6T3lNRnJoN2h1ck9Ib1puWExlWTVLN2RLUkUyWHE2UQ?oc=5",
-   "data": "2026-12-09T22:57:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "16m2dwh",
-   "titulo": "Planalto amplia ajuda humanitária a Cuba, mas evita envio direto de petróleo por risco de sanções à Petrobras",
-   "fonte": "Brasil de Fato",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa1l5RkQwOXdWMFNHODFJcmhGVVdIeHA5R3VaTTZRYnA5VEZEX2JTQ3gtWlBHdWF2R3plS005eWJqci1iOTNaYkFFYVFqM1R3Q0NwdHdIRFdiUUpadEc3M2p2TEozZWg5cXpzT3g5MFNTeFFQUE1wVHhhSjJGT0szdGdTS3NkUy1zSEV5cUI5VGpHQkpKazZtMmpIcURIV0h6UFpEUmZBWUhEX3FHQkxEY1lPNW9PMUJ2T1lkZlhiUzMxdUV3RV9TakpqSm1VTVVuVlFIa3VmOVZhYVMzcVBRS0c3ZWJYSm8?oc=5",
-   "data": "2026-12-09T22:49:00.000Z",
-   "cat": "Regulação",
-   "empresa": "Petrobras",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
