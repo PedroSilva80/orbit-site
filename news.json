@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-10T09:30:31.293Z",
+ "atualizado": "2026-12-10T10:00:31.316Z",
  "agendaCal": "2026-12-10T04:34:37.939Z",
  "eventosAvisados": {
-  "dig|2026-11-20": 1795168829696,
   "dig|2026-11-21": 1795255227115,
   "dig|2026-11-22": 1795341630768,
   "dig|2026-11-23": 1795428029253,
@@ -21,7 +20,8 @@
   "dig|2026-12-06": 1796551227739,
   "dig|2026-12-07": 1796637635501,
   "dig|2026-12-08": 1796724037572,
-  "dig|2026-12-09": 1796810436862
+  "dig|2026-12-09": 1796810436862,
+  "dig|2026-12-10": 1796896831316
  },
  "agenda": [
   {
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1qpkvp4",
+   "titulo": "Iraque proíbe GTA VI e ameaça multar em R$ 110 mil quem distribuir o jogo no país",
+   "fonte": "www.radio96fmns.com.br",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcUs1VmVxREh2YUFLNjRzZDZsNnIyTHhjVkNMWTlkNHluUElmYTJOMFl1VEc2ZUwyV2Ntb1kwb1RfWkhVOEZBSk5SOWZiV0Mxalpjc3VYOTh4NnkwM0ZvM0huaUFMMU1IS2h2Zjl2enVYVEwxSEh4TFVBOWFtbkMwUHd1Yk5qUE5NR2ZYSF9tSkpzdmR6bmltNGhYQlB2MVBudGdGY0JBQTFqeHRlMlpaQnNCV3lPbEphOVVMcV93c3hFdHpfQ3c?oc=5",
+   "data": "2026-12-10T09:59:54.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "14p140i",
    "titulo": "Renda fixa após Copom: o desafio agora é dosar o risco",
@@ -124,7 +136,8 @@
    "empresa": "WEG",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796896831316
   },
   {
    "id": "ncqgrp",
@@ -1830,18 +1843,6 @@
    "data": "2026-12-09T11:13:29.000Z",
    "cat": "Lançamento",
    "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "njibie",
-   "titulo": "Ibovespa: 6ª queda seguida em dia de Copom e Fed",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSnZsb2FQcGNXem1fWXhva2FNWHVSX1ZyMjViRmhnT1NzNFZHNDJlamNPZXIyaHdWcEJBWFlkeHUzMDJlTXlXQklZMDVIM3FyV2NDTm5NNmhJSTVPUU9RU3JzQ3NRNVZhZERzRkNxYU1fYkUyVTh5X3MxWHAwNkNtUHlvblFocllYR3FOcnlVX0V0dmMwY3FrUw?oc=5",
-   "data": "2026-12-09T11:04:47.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
    "avisado": false
