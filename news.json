@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T19:30:26.338Z",
+ "atualizado": "2026-12-10T20:00:31.477Z",
  "agendaCal": "2026-12-10T17:00:33.019Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "41of3z",
+   "titulo": "Produção de petróleo no Brasil pode atingir pico em 2028, prevê Goldman Sachs",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRy04dnNkNXBqR3dLT1hHdEZYc2hvcVVMT1BveFYySWkzQ29jRTlwdjVieU5SWS1fbHBBekhGYnBTVnZKUWxjREFNaExiajI2bUxONDZFMGRXNTJtdUVqOG9vRU0ydkNHdEROT3VsVDJNWFNEbHBISmZDXzFma2MxRGk1MnBMSVdCZHp1X1EzN1doM2FJREpSQVUwSnBodl9hbHZZVm96NHlOakxONFljbTkxeFhZZ9IBuwFBVV95cUxNSVpaSDFLOFVmSjBjQUJ5RmpqZnR5R3FkaTd3Q1BVeTFqWXFYaFkyUHNKaHRfWjBEWDFGaGZYQmZ5cnI2OTF6ZnB2SjVGdVJENDNkYVRmLUNqcHg1dWRza3N5UTk2Z0VhcXpQMGE0U3dXeGtRNUpCOVdFcUFMWUVWbUlwX0k1cjJEN1I2NEdlTEVTcF81T21HTmh1TnRUUzVuM29LNEpiVFAwMGVHOEcwVzRIdWx1amc0UUJj?oc=5",
+   "data": "2026-12-10T19:30:00.000Z",
+   "cat": "Mercado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1wdn7t8",
    "titulo": "GTA VI foi feito à mão: o que isso ensina sobre a IA na sua empresa?",
@@ -87,6 +99,18 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1hwnbp0",
+   "titulo": "IPO da xFusion: o que foi reportado sobre Axight e a oferta",
+   "fonte": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNVpFYkt3Vl9WbjVtd3JJVFhzMHk2b2VVRTBhWFpscjhFWjB2OVpOQl9UU3c5Y3FqcXNHTk1DVmlwWlZJSW9RemVZNWpLbEFkQnpiV1JSWEJnd05zUXQtNmVCU0M1ek1YTkxpajZURC10OUFjNUh4Rjk3MmhrZTFEd2JoWkJBUHFrb0hqTw?oc=5",
+   "data": "2026-12-10T18:35:44.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -146,6 +170,18 @@
    "data": "2026-12-10T17:51:27.000Z",
    "cat": "Lançamento",
    "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "8b55ar",
+   "titulo": "Rockstar escolheu a Flórida para a ambientação de GTA 6 por sua diversidade",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORURFTEtVV1N5bU9KbnlQVGlTdndCc3RkU3cyRHN3UWdHM1ZBYjk4MUFCR3ExRDEwYURFSkdXSWFmNE13SjBJYzFxTzQxVmhWNUNmcXRxQUVhRVVmLVZuU3JMVVBYWE9iREh4Q3lpdEREWW5DdnZVWGc0Y1RRRENZdTJEbWZFSHZkdmpWUkF0c3BpdXdLWHJ3eW8xZWt6UFpvY3VtdXJURkthYVpoZWJV?oc=5",
+   "data": "2026-12-10T17:45:37.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -256,6 +292,18 @@
    "empresa": "OpenAI",
    "score": 9,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "fjbt0",
+   "titulo": "GTA 6 Online ainda sem data: o que a Rockstar diz",
+   "fonte": "Real News",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlNHN0OWJDaU10cWxtVm43LWJxNmlmM3ZSU0JaUnNuV1V2SXdvdVQ1alhYTEhjVGZYaDNNa09UenBDNmlBVlMwMThnQVVVc2hLZWJ3VmlWdWg5ZWZyQVlReE4xNmpxc0k1a1gwTnRIaWNvQl9I?oc=5",
+   "data": "2026-12-10T16:30:18.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": true,
    "avisado": false
   },
   {
@@ -784,6 +832,18 @@
    "data": "2026-12-10T12:20:08.000Z",
    "cat": "Mercado",
    "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ymkalj",
+   "titulo": "Rockstar quase mudou a reviravolta de GTA 6 por causa do filho de Lucia",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlJIampKZlV3OGFRVmdsNkhFSnFKcERFQk95VDROQWVYZ0U3UnV4QmFteGN4Um5nLUJuNGh4VjJOMFRSSUNUQWdjVk90U0Jmc2syZDRNckp6Q1FoMTBET2NwclhfVEd5TlJEOVdJZDRjQ0V5alBFdms1UGJNWjlfT0I0c1dPTXk0eVh5MjNGUUhwYXRQUGUxQTVIZ2c1bHdHelJIQ3Y2NnZ4Zw?oc=5",
+   "data": "2026-12-10T12:16:38.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1786,66 +1846,6 @@
    "empresa": "Vale",
    "score": 6,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "31eafc",
-   "titulo": "Ibovespa tem 1ª alta de dezembro com Petrobras em dia de Fed, Copom e tramitação de medidas fiscais",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VeGtKOTAyQ25jcnlSNU5mZHVmNUtkRVhKbWl0Rzhxa1gwc3JkaW43NWFyOEhmSnoycS1VbVlQLU5lcDA1aFJmUmV0VW90YU5uLVZBb2lUOU1KM21XZ2tnRDdrbmg0c1lKd0ZXel9vTUFncFJrVEQ0?oc=5",
-   "data": "2026-12-09T21:31:14.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1l34lup",
-   "titulo": "Ibovespa fecha em alta com decisão do Fed e expectativas pela Selic",
-   "fonte": "trademap.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MUWVVeUI5RGlIQV9MMUgxbVRzelVBeFA0b096QUlrR1lnOEIwaHdnQm9mQU1xZGlrQzMyeDIxbmJha1czZHJCd0o3eVdRV2NQbDZfb211UHY?oc=5",
-   "data": "2026-12-09T21:28:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xuppfb",
-   "titulo": "De olho no Copom, Ibovespa sobe 0,23% após alta dos juros nos EUA e avanço do ajuste fiscal",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaHpjaEYzaXhMT0dnYnJKTHBrM1Q3ZVZhWFRxNlpzOU16c2lEUWFabVE4YW1yY2VlakxHNzRPQlI4LURqTUcxNEU1WVNlVWdLTkQxaVNFNFRUOWsxaWE3LTIxcVA2NUN0blU5eGwyTFhTZTJTTmZMX2Jva3pWVDVaaVlXaFEwQWlOOXotWHFiRUtjV054RDgxS01ZWFY5TF9ueTFUYkIyRFpGdThwYXFldG1say1xMVUwTTZqZ2JVUC0?oc=5",
-   "data": "2026-12-09T21:28:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "5otsr",
-   "titulo": "Ibovespa fecha com primeira alta de dezembro, após Fed; dólar cai a R$ 5,68",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZTF0YmlUems2RWE5akp3NW5YX2NOMzVhYTMzOExrTW5UZzFyREpPUU9GMUROSnRoOEJNLVlnRFh5eldBU1pSV2sxLUVBQmlreDczaGtrOXplYWcwUEszalNhdVdxTEJ6UUtkbTVoZEtxcjVPenlmRVl4YjBMc3dmTWF3U0tORlRqOElLMGlxQQ?oc=5",
-   "data": "2026-12-09T21:27:43.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1kwwmj",
-   "titulo": "Ibovespa ganha fôlego com Petrobras (PETR4) e fecha em alta; dólar cai à espera de Copom",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SdDUxV29ucHVEdzZlMm96X3lYYjhwVHBZdGtEZWx0b2xWQmJWRlRmQVZOMmw4Qk1RSGZ3ZFpZWG5mV20tM2dvQUs3R0R2dkZhdV82MmZqcDFDT0V5aERzdXRR?oc=5",
-   "data": "2026-12-09T21:25:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
    "avisado": false
   }
  ]
