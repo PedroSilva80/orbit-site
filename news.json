@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-11T05:00:36.367Z",
- "agendaCal": "2026-12-10T23:30:28.862Z",
+ "atualizado": "2026-12-11T05:30:30.996Z",
+ "agendaCal": "2026-12-11T05:30:30.996Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
   "dig|2026-11-22": 1795341630768,
@@ -35,6 +35,18 @@
  ],
  "itens": [
   {
+   "id": "5i47fo",
+   "titulo": "GTA VI: como encontrar o hotel inspirado em Silent Hill e abrir seu cofre",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObGdZMG9mVlVxSlhCVmp3cHNWWjVhOUJNUloyVEcwYnRfSGtCcVJfNWl6QXRhZnRpX3FKeDc0Uk5FSUpRQUp1VkRlWHdYaktjTWhsWXhveGd6eFRaVWFjdVNzUnloMjl1d0RKTThZV24yc3drTmZPZ1A0RmVCTlMzN3Vn?oc=5",
+   "data": "2026-12-11T05:19:25.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1ynkby1",
    "titulo": "Ações da Take-Two caíram 6% antes de GTA 6 vencer o GOTY: vai se recuperar?",
    "fonte": "BeInCrypto",
@@ -43,6 +55,18 @@
    "cat": "Lançamento",
    "empresa": "Take-Two",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1hyftfo",
+   "titulo": "GTA 6 leva oito prêmios e Zelda somente um no TGA 2026; confira os maiores vencedores do evento",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRklwYW5hbmhXX0xHSm9nc1dwcjJ0WHRnM3JWS0NQdkticmFVdV9lSHpiM1pFa0ZHdU1ESkhZWm14cVMtNXlJM2c4aUhVQ1lJQS1paWQ3T2g2ZkRVUnFYYzZjNEhpTlo0WHd5YXJ3MTdEeXFCTVprX3lCTWlZcnN1NlliM0MyTVdnMkpzVkp3VTc0NEpoYTRmYnlHUlNJS2dKX29wLXdjTG00OTVWR3A2bTZxR1pKU0ludzRlM2RSVk5ic19RWkxGTHU3a1ZZLVdoSmlR0gHYAUFVX3lxTE5pUHYtWDR2dWxxVE5KeG1JZnNtMDd1bTNrWFZHMmZBMTk2TFpuU0I4MjFGcURBbWhXdjNCT0FIS2VZejZOcVUyM3MtUzRobTVKcU1ZNkgwbVZwUjNSQWFRQ0JsS0xkQVdhTl9GY080bmFFVEMxTFlnaU1fbTZaS29YeGVlRFlSVEhyNzFvd2VHVTJHZTRxRlc3R3BBMVlaaDFWT3dQcUF6Y25Ra05YYjZCVEhtQkx1SzZPTE9uY0JFUll3MDNZT3RrUU9JbTVTYzhLbXVmUDREOQ?oc=5",
+   "data": "2026-12-11T04:46:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -78,6 +102,18 @@
    "data": "2026-12-11T04:11:28.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1pa3b80",
+   "titulo": "GTA 6 é o GOTY e Rockstar enfileira troféus no The Game Awards 2026",
+   "fonte": "TechTudo",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4cFpRMEJUNUVTbXAza2o4QWhiY01IT2ZNdGRFUEFZamFyUGU4N0dXWmRvMy1zWmFmWXRiNERKeFVHWlFFN0RUdm5aZzJZendkQ2I2WkhNSllsSGZ3VXJwSlRxd0ZQdDlwSmpSTGdETlJtLU1YS0VKNdIBhwFBVV95cUxNY2FLdEwyRlI1Zlkyb2RXZ3FBWTZoNFNMTk9xNV9wblI0QUt6M0NHTzVlZG1NNU5aNkdaQ1Bmc3lHOXZsMjRFM0twbUNENnotU053ZGc4WW1Id1NhVkRaTUNFOHhNczhzeFQ0aTlTWG53Ny1ieHJSbEhESkx5bHVtbk1KTk01Y2M?oc=5",
+   "data": "2026-12-11T04:11:18.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1801,42 +1837,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "j0caz",
-   "titulo": "Preços de chips Nvidia disparam no mercado negro da China",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaGZvazYzLTcxdTNMTjlkM1BIMzJDUkJGV18zWWdHVE1YREc5M0Iwdzcza1JZOERlTXIxaEszb1d3ck94aDZjV2hYOTg4em5kRUtDZmxaODhuMnFIT2NzdElseTdfSG1CQ1FscXJyRXNJNHh5WWJZS2RPYXVHSjBIZnBsem40dXRSYVQ2YVdDeDgxVTBfd0VINlhFT1lLNEtRS0Q0LWtBOU5ITEJaN3VNSWZ0OA?oc=5",
-   "data": "2026-12-10T10:43:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Nvidia",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ttu9r6",
-   "titulo": "Bolsas da Europa caem com alta de juros do Fed e alerta da Nvidia",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZHV0SWY1VjVFVmRHUUZteFZXSXc1UzlyOG4tVFdndWRXVTBtMHQ3VUtjQi1xeU9kMEZ0MFh5UDR6Q21XdkUwWU0zWFV5bUQybDBfNlFjSFA3empIOEt6Yzl6bHhQNXlvdnJQazV0THR1em92bTVjb09NdWl6N3dsUGYzT3ZaRGxveGlR?oc=5",
-   "data": "2026-12-10T10:42:59.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1wxpevp",
-   "titulo": "GTA 6: Veja por que os jogadores suspeitam que a Rockstar cortou partes da história",
-   "fonte": "Notebookcheck.info",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQktSeWpsU0V3UHhVOFIyVWRYblo0SW0wSDV0Q3pVdTBzVklJYUo0V3RPMnN5MEw5Q2Joeml4bXZNVnQ5Ul9jUkdUNDBUWkhBdU1DQXo5LUNJNkVqMXVEeVUwYkZlaXJncjUyVjNvWEVpU0EtNlhINVpfbE81UVlYYUJaNGpGZ3gtSGxmcTFibVdCa0ZSeDB3OWt5SDBUTFZfRnBDbW0ydzhKNjkyQjNGQ0FkeHRpa3NoREs4Rk8tVEtuUG1TNTcw?oc=5",
-   "data": "2026-12-10T10:40:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
