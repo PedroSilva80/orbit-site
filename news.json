@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-11T11:30:29.532Z",
- "agendaCal": "2026-12-11T05:30:30.996Z",
+ "atualizado": "2026-12-11T12:00:36.987Z",
+ "agendaCal": "2026-12-11T12:00:36.987Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
   "dig|2026-11-23": 1795428029253,
@@ -25,6 +25,14 @@
  },
  "agenda": [
   {
+   "data": "2026-12-11",
+   "tipo": "Lançamento",
+   "empresa": "Apple",
+   "origem": "MacMagazine",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbVRvakl6YnhEXzJtR0JrUkZFSUFOeFhTRXZ2Wm5vX3VRTDFCNnRyTVBlV0lTWDU5WTBGLU5LYVhwU3pkbW5CT1pSdGZEXzN3VVM5QVdGSmtlVkZreUhGb0VndW8zU2Z0dGxhOEVxcUNTekxuc1F2UmQzYmh1SElKbE9VMlh2YkJmUFBqT1EyS1Q1RFh0akEyZ3pFMDQ?oc=5",
+   "manchete": "Série documental \"TIMBERLAKE\" estreia hoje no Apple TV"
+  },
+  {
    "data": "2026-12-12",
    "tipo": "Estreia na bolsa",
    "empresa": "SpaceX",
@@ -34,6 +42,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "10q8xkp",
+   "titulo": "Ibovespa e dólar hoje: IPCA, ajuste fiscal e tombo do petróleo no radar",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZENjSkNuVDZRVkxjeWp6M09LbWdoTFdBWUc3NmQ4TjNqMG5QZzNrYlFSWHEtbEF1SERJUkxsaEE4MjlwRGZNY2k1alczcWY2NzRkekZhVVZWTHY1dm5RcmJWTTI4VE5PZzlIZGFUcjN4bklIQzAxLUZHQnQ0OTJhSHE1ekh3bEZoQTV6aG9yX09RNHRreUxwN3BpRmZzQmJUdTJvT3FRQ1NsZUVuNmhzZ2ltN2ZFN25EMnZXVVBaVHdEN0E?oc=5",
+   "data": "2026-12-11T11:46:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "18wg8g2",
+   "titulo": "GTA VI reabre o debate sobre dublagem e Rockstar tem algo a dizer: não é falta de vontade, são as \"cerca de 500 horas de diálogos\"",
+   "fonte": "Terra",
+   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPRGlCQ3JDUDE4NC1CUm15cTdQWHpramVnbWU5NmFyWGpJbXVELWh3VzBLUlNIRnA2cTdZMlR3VWhjdjJFTlF0WnlQYTAwUnRmemFtdlE1M3phaS1ENFNlYUktdmxCUnk3YXhrQ09NSWFXSkl5aUkxN2FoYXRUUjVpdTRxVzZGcFpIQXNJNElrZ0NiaFRqeGo5NnBOYkxNdVh4TWtWQ2NWSjh5TTFjZW9KV2VWN2ozZzZ4eXVwTUxFQ3gtZXhEODlHQUl0RjJXcTN2YW1WclloN05kSVJDb2NMVjBReGU4SlVCWTFmQWF5UFdTQTlZcFYwd3lqWWdjSHFvOXMwcm5EY2cxNEdnTGxYSzZOMFg0SDIzMlRfTGM1UURISjJUUkNVc3dB?oc=5",
+   "data": "2026-12-11T11:35:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "o9qo93",
+   "titulo": "GTA VI: fenômeno dos videogames tem ofertas a partir de R$ 418 no Mercado Livre",
+   "fonte": "Espaço do Povo",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd3BZX0J0a1p4WWQzV0o1TE1YUDEwd1FmbFdWczVaX1pXRldhQWZXUE5zck56SWZLRmo1anBzakNKR2tXZEpzYUtrZFZPS1Mxb2tsemNDTXdsTlBVVEFfMmFKZWY2bUowNzNsQkphSFkxX1JLOVJwYTJsQTJCT0RRTGM1eC1EMVdXMFdnOEo4U3NRYVZIMnFiR0ZNUlR5Rk5qb0lQczNpekxDdw?oc=5",
+   "data": "2026-12-11T11:31:34.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "3ncur6",
    "titulo": "Inflação oficial, prévia do PIB, petróleo, pacote fiscal 2, dólar, Ibovespa e mais pílulas da economia 11.12",
@@ -139,6 +183,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "qd5vys",
+   "titulo": "DeepSeek avalia IPO em Xangai com valuation de US$ 250 bilhões e pode ir à bolsa antes da OpenAI",
+   "fonte": "iMasters",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTVzRXlsVFozZjU4ak9iR2Q3cGwtQ2RTZ1U2czBtLXZseUtLRERCbGZLY1AtRDVCelFOa1prd0o4aDNCcEpnT3FXOW83QXBZclBHTFNibkFlNHV1OVk5Z1dhalVVbi00VFBsYjZiVEZvcTMwXzhkMnhZX0lwM0ZnbER3UGREU1drcmVCcXdDaFNBS2RfamtpamJySzMyRnVCMEFEVzZIZHk3cGh3dnJFUw?oc=5",
+   "data": "2026-12-11T09:04:57.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 10,
    "marco": false,
    "avisado": false
   },
@@ -533,6 +589,18 @@
    "fonte": "Administradores",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNjQ2MEhjX0Y4aEV4dk1JbjR6OEg3TnVlLUFjVVZEaC1IaWpxUmlDM1JxVE5JNmJMR292WUQwS0J4V051ZFNrSlE2UGRKdDhRZ0NYY3BBZEh2ZDk1VWtxemNEMkdxYms3YjVncmtOYlJBOTJHbFh1cmdwWXJfOERpQWowM0VrT0FqWll6SHNpdTlLRUxUdXc1M01fQ1ZMSmk0eFczUGRydzVCdm9PaVVKOEZCYkIxRURmQUE?oc=5",
    "data": "2026-12-10T22:49:50.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "z6ejfi",
+   "titulo": "Rockstar Games: GTA VI recebe grande atualização; veja o que muda",
+   "fonte": "Administradores",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb2xINjE3MnU1c3V2dm9vaEpvODA1VTdZTl82clM1d0ZvQ0g0bTJrTThzc09wVUcxbk5hRkxESFh5OFNva3FvSkM2VEJqa1FiUzg1cmFCdU9pazNwWWhoamZQMjhET1JKbnNWRWhQWHFScS1wQTJIOUpMRHN0SHQ0NlFyN1VHUW83TGFSQ28tRVBCNWRvVmhkeTg5blRoUmFxa2pXRDk2N2hvQVU?oc=5",
+   "data": "2026-12-10T22:46:45.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
@@ -1576,6 +1644,18 @@
    "avisado": false
   },
   {
+   "id": "cgnxdw",
+   "titulo": "Taxas do Tesouro Direto divergem após Copom",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb0laUlh5cWI5ZG9ySnVqQmZ6Z3pHdmVqeVcyTVlQTG45dW55YzVjVWVPc0xSZEkxeGFGOXZocmFwZ2xFMTNJaXI1dTNadVlIU25pY2pFVXMwVzExU2k4TU9xUm8yakhWQ2VlaEI3N1I0Nmpqc0syTGlxMTJBa0hXM2IwQUFtbE5V?oc=5",
+   "data": "2026-12-10T13:59:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1su07cu",
    "titulo": "PRIO3: PRIO vai furar 20 poços de petróleo até 2028",
    "fonte": "Safra",
@@ -1764,78 +1844,6 @@
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "8f37i9",
-   "titulo": "Mercados hoje: após Copom, dados de serviços e pacote fiscal estão no radar",
-   "fonte": "Bora Investir B3",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPak8yVTFoVGVaRzk4amtzd1FDLUpYakN3NjJOOTRMWDlfYmNjV1F4UUVhWGpRNy1Rc2Q5d18zYUFoSlQ0VFJTZWZWLXBhdHpSeWM5VjNFeHBNbUtxY1RHamhibHlqUmhXc29SUkMwRFpONjYzQ1JvZkdIbDBWbWN0UlpUdmhCYktwS2s3Vk52anY3bjhRcVdyVS1KdGJSZGpjUlBqV05hRWlSQlAzOUVBVHVwN3RTVmRYRFBQY1p1dw?oc=5",
-   "data": "2026-12-10T12:30:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "uovxqd",
-   "titulo": "Google entra na onda e lança os ‘minis’, agentes autônomos para o Workspace",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRU5GTk5yLWRyWDBTUTNtN1djVnFGaTIyYnlrd0Y5TXlMQ2lLRllZSVM1TFg5TkFsQi1ERGg0Vk1QS1htM0Y1MXdrUFg2d2Q4VlRJdTVtTlp6WHhaSUhVa3hNQnNKOFp5UVlVOWxDMGRObzZrQWRTc2tEd2E1QzN3clFFeVF6VlJQZktrZHVtUnN1S0FySXU4OUJPa0s3ZXZreFN4dTVfUnNBbWZWcS15WHNWYjY3SDBNanpRdERaUzdMYVlQOUtfdVlZOWxBd9IB0wFBVV95cUxPZnVfbWh2VUhMSW5KRXJMMW1nMnRfV1hMSUpfaW9uVlZ1d1B0VnBzM0JGRUE0T0ZqZHJGQnczNVQwTDN4dlVwTTNrdVdkMXhjS1Jna3dYSUxfYlRGOFphelpZMHk2WF9oZE5wWWY5c2liVkhWN05ObmdHdlJJMGR3RFkyMUF6emctaEN4bXRHYV9vVng1dEN5OTBYWlVtdXgyaDAzbmpXczlzU0dEWEF1blVSeVJDVkJRNnp4N3hHYVpTLXBDQjllWHpiZFZCUmpGU2VB?oc=5",
-   "data": "2026-12-10T12:30:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "efednk",
-   "titulo": "Dólar começa sessão em alta com Copom, pacote fiscal e inflação nos EUA",
-   "fonte": "Revista Oeste",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ha21fMU5uT2M1djhremhJSnRpZkpIRXRWaEE4V09oVDVfR2RfUEJRMWpUakxUYjZObHgwcTdPdm53ck54Q2tyRWNMODJBVUZIbFBhNkJIdDFIcnEtaU1mQkpOa0t6VjQyVFZqNUo3UzhfbEEtT1hGdEotd182dw?oc=5",
-   "data": "2026-12-10T12:25:41.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "asq8dz",
-   "titulo": "Futuros de Wall Street recuam com alerta da Nvidia e tom duro do Fed prejudicando o ânimo",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQSGtXSlBsNWtEQ2NpbGNwZ1U0TlYzVXV3ZEZxeHgtcDJiV0hJcU9iU1ZzLUJpR2o0Qm55dWZlLVMtVTVJaEZ5cTY3Y0djeHRDNUtFUWdyRlpGdXFEeFUtRU8yOENDeGYxbUtiOHlfWVlYRDR3MFFZ?oc=5",
-   "data": "2026-12-10T12:20:08.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15hs9q3",
-   "titulo": "DeepSeek mira IPO de US$ 250 bi após desafiar gigantes de IA com modelos de baixo custo",
-   "fonte": "Bloomberg Línea Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdFNMOGlwaTNVMm1rX2NieU5WSEJFOVctbEJhZ3ZINGk1Y2w3aUZsekRPdEhFdmpJa21nVVZvRUU2RUVxOS11SFVvTHd1TUJHSzlBRU5iTFFKcTZVRE9kQjZaM3dJMzBCNXZ1RWs0Z2w1UUhqei1hTnRJT3Zsd1Mta0g3WDJuTkxQX20zSGlLWFMyak9GOXhNeXlHNGZEZGFjX3J0SlZFb2d3REgzSGNQVlozOTdtVzVrTFpMMlNDdGNBXzR4cHFTbUNR0gHeAUFVX3lxTE84UHFQUzBsYmNvTG1BVGQxNXQ2eDJreVBqQ1VXUUFJOF9XV3pPSlItVmx1RkZkTnItTGhnZHQzdmRVVmVrejRURldxaVdKT3N3SkJwVlRtNVpXLWV4RUs2TGJuNUNoUUlhdXVJejJRQUg3dVlWMHkxa2x6OHF5LXdPa24yX0tGU00wOG82eGNmWWF0X2ctX2VqdDREejN1M0pnNWNQWlRwcmhMaU5KcVltbmZzLWdTM0JobGM1V25fNkJRWDdyMFltaFRIS1JQUlJNVTlkMENIcG9RWGlUUQ?oc=5",
-   "data": "2026-12-10T12:16:54.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ymkalj",
-   "titulo": "Rockstar quase mudou a reviravolta de GTA 6 por causa do filho de Lucia",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlJIampKZlV3OGFRVmdsNkhFSnFKcERFQk95VDROQWVYZ0U3UnV4QmFteGN4Um5nLUJuNGh4VjJOMFRSSUNUQWdjVk90U0Jmc2syZDRNckp6Q1FoMTBET2NwclhfVEd5TlJEOVdJZDRjQ0V5alBFdms1UGJNWjlfT0I0c1dPTXk0eVh5MjNGUUhwYXRQUGUxQTVIZ2c1bHdHelJIQ3Y2NnZ4Zw?oc=5",
-   "data": "2026-12-10T12:16:38.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
