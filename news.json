@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T04:30:27.921Z",
+ "atualizado": "2026-12-11T05:00:36.367Z",
  "agendaCal": "2026-12-10T23:30:28.862Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ynkby1",
+   "titulo": "Ações da Take-Two caíram 6% antes de GTA 6 vencer o GOTY: vai se recuperar?",
+   "fonte": "BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wMHpkZXN6ZENXY1pha291UjZPY0VmakR2a3ZRZEkyN3NjWEtZcjJuZTI5S2ZzSC1ZMUNWdUF4Q05mekYtT3NOdkN2ZmdxY09jZVJvQUp4UEZhVlptLWdQQ1p3azZBR2VPTUE?oc=5",
+   "data": "2026-12-11T04:57:50.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1si36i",
    "titulo": "GTA VI conquista o prêmio de Jogo do Ano no The Game Awards",
@@ -1825,18 +1837,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1u7qigu",
-   "titulo": "Tempo real: Ibovespa reage à decisão do Copom",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ2YyZC1jbXNyUlhhSnV2YmtVNk05ZUNmeXZSeVRJWEZPZ3R2LWFLRVNYbXBPemNqLW9SUDBtTmtDVzNVSmNwS0FhSG1JcV84bV93N0ZaNmJ0MVBlZ1RhZVhGOVRyRzRFVWRXMjhPQmhwUWpKaUxJSTNsZVhZUnZFRVhyazdOc1pLbFZYX3lzWWduRzAxZ2g4emdveXZfVGd6bWw3TmVucjktMXhGUUQ0Z3dFTDc1NURSQWhrc1luUDdSOXc?oc=5",
-   "data": "2026-12-10T10:38:50.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
