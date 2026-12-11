@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T13:00:34.757Z",
+ "atualizado": "2026-12-11T13:30:28.350Z",
  "agendaCal": "2026-12-11T12:00:36.987Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -43,6 +43,90 @@
  ],
  "itens": [
   {
+   "id": "wi6dzh",
+   "titulo": "Ibovespa sobe com IPCA e avanço do ajuste fiscal; dólar cai a R$ 5,72",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcFowNHV0Vk8yZFhNWEs1ZXZ5dDFkNnRIeDloOEhfYm1KSENOOHlfLU9EYVp4ZW96dk5UeVMzNTIwQmRmd0pqb1BuZE1iZE9uSV9fMHQxVDVhLThqZjRRRFRUSXp2QWZkWm5xaDh0WXVGb1E4ZE52VTI1bjE5SFdOeHpvQ2l4MjlmZG9yNkp6b3FDNlB3NzdOdENmMXhENi13?oc=5",
+   "data": "2026-12-11T13:22:54.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ze36uf",
+   "titulo": "IPCA sobe 0,36% em novembro e supera teto da meta de inflação",
+   "fonte": "Portal ABC do ABC",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9SMVcwNXBKRE9vekxJdHJjSUQzX0Zab3l6UjdDUDVNTy1uek9Wb2VhNEFwTTVoeE1uc243aHJLc0RieW1DOUhSRjVwXzZOdThPLVQtdG12OFB4eW5ReUN5aWx1SmFOZ01Ld0trdGdKeURNNzBvWlRzQg?oc=5",
+   "data": "2026-12-11T13:19:43.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "bjz6tu",
+   "titulo": "Ibovespa avança com IPCA 'sem surpresas' e melhora do humor global; 5 coisas para saber antes de investir hoje (11)",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92dWk3b3FPWGQwWmI5YWNFX2pzenZCV0JIbUVvZm1JLWhldXFZOXlOWUVBUXNQQU9WY2g5ejV2bzZCTXAzWEY3bUJMVHJxdEtqUXZlYlhSaGtrN21FRlZaT1VuNU5GLUFULUZyV2xicw?oc=5",
+   "data": "2026-12-11T13:15:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "88avd6",
+   "titulo": "GTA 6 é eleito Jogo do Ano no The Game Awards e leva oito troféus em noite de domínio da Rockstar",
+   "fonte": "Pretessências",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYzJvdGJGVEhwN3NRaENUelRhUGlSeXNZSzNkR3F1OTB6NDI2enhCTlYzWElpdlRuSHFqc3FneXdtckR4R0NuWmlPVGlkV3RPMXFfdlQ5a3NDbVBhQURJQ3VBUHZ1T09aaDZMWnRBb1I2THJjT2NsdFNSeFRwZHRiZ3h2dmxiSTRENUthYkUwTWRhV1lNYlpkeGVoN0dBYkFDTHg1UjFfV2JqbG4ydGhjTnoyaGdBNVExYWhEQjMyS1VhU2dwQjVmV3BqdTZSVEFFQXVvUkNpdHd6VExwTTlRWE5QZmY?oc=5",
+   "data": "2026-12-11T13:11:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "t5ycrx",
+   "titulo": "Alimentos Pressionam Inflação e Levam IPCA a 4,82% em 12 Meses, Acima do Teto da Meta",
+   "fonte": "Forbes Brasil",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTWJPbDYxZk01OWw5VThDR3JtMllvamJSZ2hfQnNISnlYQ3BLYjRjSHRJMjVJWWo3LTBKZk9mRkJWakRvODE5WWdTckd2ZXF6ZFhYaGxLNUdvQWxXUUd2aG9JSUZYTTNoUUpyMms4V3hEYm00X2xIbUtxSnlIdUwtRWVteTBEdDJHYU9hN25hUHprdjFTa3lNUlVjWW9uTnZWYjVOWDhRNkY5d25LSGlBM3ZEMUp0U3BGcUdWOFEwdWJDYng1?oc=5",
+   "data": "2026-12-11T13:10:12.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "swj5bg",
+   "titulo": "Meta lança no Brasil inteligência artificial que executa tarefas e funciona como assistente pessoal",
+   "fonte": "CBN Ribeirão",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY0RGaG8waWtYRFl2V0pUMjZENWR3YlRaY0hfRXpjTnlNSjlyZVlNMl8xQjdZOXdLZ3hYSmVXZng0bVR0azZPcjNvQWl3TWRsNUVpcHVMYzRsd2VQQXk1SUIweG5sU2RSbUtsTG5kX3hjNzFuTy0zWmNiMnQ1TE10NVc1anJybDZHT1gtc2RTLUFmS3hnWWMxbGhxeGttY3dFSUlYcHNnM2lUckxEWFNTNXlLcUVoRmx1OTY3NWxIaUNEZTBjeEE?oc=5",
+   "data": "2026-12-11T13:09:45.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1xts80w",
+   "titulo": "IPCA de dezembro não pode passar de 0,03% para inflação ficar no teto da meta em 2026",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV0NtMy1ieHN6MW1HcGNzb1JOaVJaYmZkZFJIZEhfR3k2aE1Ja3hEaElxNWNvQ2I4VFFrNjY4eVpJWE1YVFdFLXVHMjVueWdwSWE5SDlXMzBJQXg0T0JTYm5ZUWswVWZQVE5qMC1uWTdYTzN2YmNkejdHZ01fZ1RxeXRFdl9GRm5UVzM1Umw3V1hFY084RG5PT3kxRTlJZFFFNzB0ampsTzBCTG10Ymp5OGVUU1A4dWRlbUZqLUc5eEQ5TzlydzlMd2twS3dvUnFBTkpIUVphWENSSFhleTJZ0gHuAUFVX3lxTE1RbTRienJDdElKQnNjdDJHaVRMVzlYUlBoQkRSUU9tbjFzN0d4Q2xkX203ZnBkcDBpOHBDSWlLRDQ3SW9DUDJOc3NCWWd2ajlzT3BLLVdwN1B0QTh1TkVyVkI1a2tELXFKTjFDdElXbGcwNnU0YWstMFR0NFpUcmltRzF4cHVLbWZOMEQwUVpHRmRBNHFaLVRleXlSdDdtMXplVmZSXzhkZnlTVmg0V0dqdmVVazZ1cFhGRmR6X0k5aG5ReDlxWV9raW1QX19oS01GeXFjTFR5RFZJYjB3eWJNVnpmWWZqdUphVTRUT1E?oc=5",
+   "data": "2026-12-11T13:08:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "10by0ca",
    "titulo": "IPO da Anthropic: bancos preparam novos relatórios",
    "fonte": "ISTOÉ DINHEIRO",
@@ -51,6 +135,18 @@
    "cat": "IPO",
    "empresa": "Anthropic",
    "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1vomhgr",
+   "titulo": "Ibovespa hoje: Mudanças tributárias em LCI e LCA, IPCA de novembro e prévia do PIB; veja destaques desta sexta (11)",
+   "fonte": "Empiricus",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTS16U3l1X09TMEhRRkF1U2Z3UlNpRUp6ZGc4QlU1WnVlQmxyN2ExYURLWWpmbXozMmFKZkZXWmhRQnNmajlNNVg3U3c2bXh1SXIzRjAzS3BWM0R0QXJrN01xZTJHeFNJbGt5M01IRGY4Mm4yMkhpNmZtNmcwSDFmM0ViOFJGd0dRVWswOG9XbFRlRXJDbU9QZWJ6YlV6NUdnTmE1T0N0YW9BRUUyOWdtUXBxZVc4X0wxZWlRNzFoWTlZNnA5dV95WTB0S2R4MmUwZU5BU3JLeE9ISVRLUkZVZFhDdmJsWlFfVlRiekFVUS11eHJJYUl0VTlUcnN2dw?oc=5",
+   "data": "2026-12-11T12:57:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -79,6 +175,30 @@
    "avisado": false
   },
   {
+   "id": "4lt306",
+   "titulo": "Ibovespa Futuro avança 0,63% com inflação e pacote fiscal no radar",
+   "fonte": "ISTOÉ DINHEIRO",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVmlsZWhwZU1kaEVLZmluQ1g2NG5ST18zeXJXUmJVVGl1am1IRE1OekR0a2dMdm1LeDR4dktrc2F3VmZXZHc5RW9ZNWhreW53LVpKS2JqNFd2RjYyTE4wT19La3hnZFJZZEpzenBrM0NPckdSbl9fZENYeS16c0VOem45Y3lMUQ?oc=5",
+   "data": "2026-12-11T12:43:46.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "g66yrb",
+   "titulo": "Tempo real: Ibovespa sobe com IPCA e melhora do humor externo; dólar cai",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrQm9LQTltWnhZdW12LTBqSU1LcDFwbGotRW9kWERCREJwVXVFYTJRazUwZGV0bFJ4MU5lVUF5a3IyQk9YcFJVYzNRaVZSOU1mbTZQSVNCa2tFaUVUN3NyYVNjOFlOOHk1bk5WdnFyQjZ6RUtCZ0t6Sw?oc=5",
+   "data": "2026-12-11T12:38:10.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1yjysiq",
    "titulo": "Dólar recua para menos de R$ 5,70 após decisão do Fed e antes de anúncio do Copom; Ibovespa sobe",
    "fonte": "Colatina em Ação",
@@ -100,7 +220,8 @@
    "empresa": "Anthropic",
    "score": 10,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796995828350
   },
   {
    "id": "lowbmb",
@@ -211,6 +332,18 @@
    "avisado": false
   },
   {
+   "id": "168nu46",
+   "titulo": "A DeepSeek está considerando uma avaliação de US$ 250 bilhões para seu IPO planejado em Xangai.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeEVNRjZGV2gtUk0tQkhweHF6Q1FabVdfZDM1Zzc0RGQ3R01yeUJQeVdpa1VxZzRXS1c5TlNhM0ZTQkpoNDBlMDNSLTFWTUczb2xKUE1BZWtYQmxCcUVEOWpueTBjME5LWDdVdHJkYldlM3NJd1ZjSE9uVjFnSDhKRXJ6ZVVwRmVTWFlZUHpWaVlZd3BTVWZUWVZtWQ?oc=5",
+   "data": "2026-12-11T11:55:22.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "10q8xkp",
    "titulo": "Ibovespa e dólar hoje: IPCA, ajuste fiscal e tombo do petróleo no radar",
    "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
@@ -279,6 +412,18 @@
    "cat": "Resultado",
    "empresa": "Vale",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "k2geef",
+   "titulo": "Microsoft lança atualização para corrigir falha crítica no Windows",
+   "fonte": "Olhar Digital",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX0VZbzY2M2lQRUx6TmU5M1lsNzl2UHliS1BEbjBFaXVIbDlyTkxITjBKWThuZ0FQVldubGZsT1FRM2R3X2VKR3czc1ZIakd3QmRjMjJrU3M1R1JIWER0al9XTnlod1E5b2JoZm5PNlZrd0I3b3dINHlvQjZXVDJaN0R2cXlUMlZpSDI4NGRwbTU0WE5hdGFZcTBubzhaZ1VxUGs3TE1jRTd1UzlKLXhnS3JSOEE0RW8?oc=5",
+   "data": "2026-12-11T11:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Microsoft",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1699,151 +1844,6 @@
    "data": "2026-12-10T14:40:24.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ds76rr",
-   "titulo": "StoneX reitera recomendação de compra da Tesla com preço-alvo de US$ 475 após fracasso do acordo com a SPCX",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcHZwckRjNlJTaVpKVXI0OHVod2MzYlhLaUU1M0owa05SdzBJNXpTUnUwZlBydy1XT1NrXzFJczFrVHkxcnZfTXVPUlZfSW5jUElnQXRlYXJpbWlfbXQtSEdSV0V5dmRZWm5HSXptdnJOMmZLTlF5WnZhUkVSNnNKRldQVjBxbGVseEFYdmk5RlRXUm80SHQ1V3Ftb3JMaHV0eTAxd0E0MVhieHpGTE9lM0R1dm9pMm42U2VqTl84cWxBVVRzaUYzNFFzUzBNWEFLcGlTazZZR0dWT3lHbkxKcDdfVzNsXzFvbDRxS0wySGJ1d2s3VmtV?oc=5",
-   "data": "2026-12-10T14:37:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1thzaae",
-   "titulo": "EXCLUSIVE: DeepSeek weighs $250 billion IPO valuation, filing by early February, sources say",
-   "fonte": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFVlbW5IVWRTbGdLWjQ5ejFJdGp0Tkx1Rnh2SUpSVnlpRW9pQkNCTHNRZkpuUnpid3ZINUNmWVJ3X1JuXzN0bF9BZnRTOTlKN2w4QUdoQ0Y3R25oTWtuLWlZcGlnWl9GclJWMmRoLTkzdkc2ME1Fd2FaS0hsaHc3aDFoSXZOcU5DMXVSbmdqSjZCMnFRajJfX3M3NXQ5c05NQ2ZSYkx2LXRZc2I5MEtTRTRLY1diVWZsTGlBaHlZVHVKVUU?oc=5",
-   "data": "2026-12-10T14:34:41.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ilpinj",
-   "titulo": "Fenômeno mundial, GTA VI tira público da televisão e do streaming",
-   "fonte": "NaTelinha",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdENEWnJBLVVsLVRqbHZlZExoT2xKVks2Z1RnZ2JuSXhBNGRqaG1nRi1SbG5SZV9PQl9RZ0xyLWpTRnp2Vmp6VXYxM3BsTXJhb1hsQWNDd25QanBoYVA4Ri1vUXFmS1UzRnJadGN3SGhtbEhmX21Dc3BRdVV2R0tzNU9OWFh3S2VMX0RNbVN4R2xlLTNtekdfLU9qOE9pNmtRVjVLdDlKNFJ0Um9nUjduRVh4M012UUo3N3JhcGNvVjdLZ9IBxwFBVV95cUxNTmI4OUNOdTFMWmNORmV0eXJ0NHlPc2NrSUx5bkJhOTZuZkNrNVJzRUVKR1ZfYWZ0bDIza2JQMEtVOE1nMXNnN1BGbTRfYzFKMDJfSGQtVU9tSWVLVUN3czM1SjVRNUFLOFZWeHpKUE1uc05zSXlrYVhwUS1jRlNyZ1dSMlZmWWhucmRjU3NIMENuaXc2clRVQmF3cGFYTXF5ZXlGdnpIYlBCS3c3QVJTY1lPQUpKT0J2V1owOURpaTFlZzN4bHI0?oc=5",
-   "data": "2026-12-10T14:32:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1332afq",
-   "titulo": "DeepSeek avalia IPO com valuation de US$250 bi e pedido de registro até início de fevereiro, dizem fontes",
-   "fonte": "Portal do Holanda",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTGlWVHgzYmg4MUNnUmxIdlg5SkUzWnB4Y3h6YlNvQUVwSXpwWGRIYUdfTEdSZ2lkdHlUUFFnSFNZUk1fSkxEYVk1b3c5aFRLTFM0OHFEVUdMRWxoMXZCeG4xMEZ1c3h1eG83VkhoYklQaF95aENYcFJxODFfOV9Dd010ZEFKdVN3OE52SC1nM1V1LTJYWmozeC1tWWxUU3E2TGN1cnZ5cHNKcTZxeUNKYVpJNUh2cmhfRE83dk9PS3I4Qk5UZmZFM1E2eEFlaV9GUnJUUmlqeGsxRl9ucHJYNG1KQQ?oc=5",
-   "data": "2026-12-10T14:16:00.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 6,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "2khb98",
-   "titulo": "Copom mantém Selic em 13,75% ao ano e reforça cautela com a inflação",
-   "fonte": "Portal do Agronegócio",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYmpFU3dtODRLcENlcE1ZamN3X01fSkFLcHA3bU1acHZlM2NjcmVnZHcwRnk3R3NiR0tGWkFDZjkxRXNRYlppSUhEUG5VbjQ0TFl1dFp3Ui1pYjMyVUZ4cEhsVlppZ3F1aFJOZ1dtdWtvaDBuQjZqdllFaHRwcXFBVjA5RzQyb3lDU0hWWTlsUy1senJEWjlJVHI2c0l1ZVVyVWIteXh4RzhRelJrYjhORC04a0VhZmhuZ1hZTXNXZk0temE4dkVDdzBVWnEyOE1hdFY5RHVvOGhfYlk?oc=5",
-   "data": "2026-12-10T14:15:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17k1gg8",
-   "titulo": "Scott Galloway: GTA VI Cost “About $1.4 Billion to Make.” Day One Paid It Back. Netflix Should Worry",
-   "fonte": "TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYkFyN19TLWxObG5XOWh5cWhrR1ktRU9hNEdoREt6OGEtSFVTWnRXczVDOEZlZ1lNcmxoaUhrcWdoWldFVTBPd25tLTlHX1JmcWFfRTBZelQ1MkMwQnhZUWYxVDAxVU44eVRuZGpfcmdNREJkUFRqUVFlWmhSTVoyV1ZuejlIYV9VNDBIM0x5S3p0QVZ3TjdxTGN1U3RYZ2FqeTNtRVBzdGp2MDBlaFZmcmt4N1ZkOG1qdEV5em5pVVU?oc=5",
-   "data": "2026-12-10T14:13:23.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "o5omj2",
-   "titulo": "Nvidia: após caso com suposta espiã chinesa, Huang volta ao comando, mas com salário de US$ 1",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZlpLNU80YXMtWk5sdzJTZVJMUEctM0lVMFVXeF96bTdFRGdsaDdyaEpXUm1Bcng2MTdCN1RKZGRxTndCLWVNSW1LcnZySzlRWW5XektNdlV5S0RBZDVXUGtuVVlzaVdYS1c3bURPeWZ6Yi11aFExZEYzVm5HcTMydWZaVlAwMHo2MlQwaGNQLTBhdw?oc=5",
-   "data": "2026-12-10T14:11:00.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796913029652
-  },
-  {
-   "id": "cyt0nt",
-   "titulo": "PIF da Arábia Saudita se aproxima de fusão entre EA e Savvy Games, acendendo alerta sobre concentração corporativa",
-   "fonte": "gamepad.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBsLUNkYW1CMXFEZy15dmJrNEc2NFZBWGZvQmQwU1htUERFR0dyS3hqdnYtcFJtdFptNzN2NkZiN1dCOEh1N0E?oc=5",
-   "data": "2026-12-10T14:10:07.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1cdaisv",
-   "titulo": "Ibovespa abre em queda com pressão de decisão do Fed e cenário fiscal doméstico",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaDV2YWo2dnhXcG4yRk9xX0JDQWl0U0ptb2VVc2FZSU82UV9vMUpJSFYtUU0wc0hQYzlnbzZNMTdXbWtnTy1kUXM2R1VKU0hqUkZNdGVqQkN4NWttOEM1ZGJqYi1yUjlWN0NhUGk0cDFaYmlQZ1Jya3ZoZ1ludDJFazJRM2xUMTlKNkJkRDA1enVHT0V1WVp4YzJvZ0ZkcEI0cDZNTkNQWUREdThRak5NTFVENlg3bTRqSktLcjU5VWM2eW9KdERqQllBSlF0RWxhdFlONEh2ZjF6Y2ZyWHhfYWt3?oc=5",
-   "data": "2026-12-10T14:04:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "jq96kj",
-   "titulo": "Ibovespa cai com fiscal no radar após Copom; dólar passa de R$ 5,70",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlR0hVMThpNGhCQ3p0aHBLQUYzOTBtc2FBOWYzNGpTRTZ4bEY2bXM4alRJM1FwTE05alB1aDl1clNDQ3BkdHdpVjVCTXh1RzlGQlVpZ254eUtoVkdaMlFranltUFByNC1TWG13?oc=5",
-   "data": "2026-12-10T14:01:01.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "cgnxdw",
-   "titulo": "Taxas do Tesouro Direto divergem após Copom",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb0laUlh5cWI5ZG9ySnVqQmZ6Z3pHdmVqeVcyTVlQTG45dW55YzVjVWVPc0xSZEkxeGFGOXZocmFwZ2xFMTNJaXI1dTNadVlIU25pY2pFVXMwVzExU2k4TU9xUm8yakhWQ2VlaEI3N1I0Nmpqc0syTGlxMTJBa0hXM2IwQUFtbE5V?oc=5",
-   "data": "2026-12-10T13:59:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1su07cu",
-   "titulo": "PRIO3: PRIO vai furar 20 poços de petróleo até 2028",
-   "fonte": "Safra",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPalNfLWhCcDF5TlFfYVRnMFNaYk95SVVYYjhOeW4xQjA2SThVTWtvRzdlT1Fjd1JidjJPaEV4ZDIySDRkR1FOeE8ybnhzaHg4aXRKUUhjNVRIRno3azl4ZUV2TVRXV1F0eGh2WThSeS1pTVRPeHRDNjhSdnhmSmlOMmtnamRHNFJucjc0M1QwQQ?oc=5",
-   "data": "2026-12-10T13:56:15.000Z",
-   "cat": "Mercado",
-   "empresa": "PRIO",
    "score": 6,
    "marco": false,
    "avisado": false
