@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T00:30:29.528Z",
+ "atualizado": "2026-12-11T01:00:35.029Z",
  "agendaCal": "2026-12-10T23:30:28.862Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -64,7 +64,8 @@
    "empresa": "Banco do Brasil",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796950835029
   },
   {
    "id": "15kl0zk",
@@ -434,6 +435,18 @@
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONERaZi16eUMxTFNybjVKMkk0NnlwQjNUTlVzZzlYcG1BV0FXLVM0MjZBNVV3Nkw4MktrM2dVZG9qSVVodkNkMjVyUXBlSll1d3ZOSlZySjA0Um1GajJMWDAyWnRCZnR1dGF1ejFCS3FqZ3owSnNWVVUxRzdWSjVZZmhOWnhMekliajJ4MGdQNXdEVnNsOU5mc1h6c0FMcEZEa3lqMnFobEFMRXdVLVFvOFZmS3NkSzQ0Y0hKRGlkZjh0ZGgySkhDbmhWOFjSAdIBQVVfeXFMTTNSMmFISmpienl0NnRkY2VLR3VPeXp6WDNfSHprQU5XSXBZQno3a0V2SDFzaUJMa0hlMktwQS1wUjZBZy1LSFB1ZjZ1bm5CdF9leXZTdGkwOGNSWW1YSWJkeGRORDhVVVgtazByZjBaUlQ0X3NDcy1tNlA2b3dtbzN6Qm9jdEJoQXFFQ2ZvZ042SXUtb1NXS1ExTzJ4LVFBSmk5Sm1SdGdsMmxkYVVWLWJCWjhlRW1LUy1LWmVILUtwSWhGNHpnT3hnaXRSTE9xQURR?oc=5",
    "data": "2026-12-10T20:00:00.000Z",
    "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1bkj6b1",
+   "titulo": "F1 pode ser vendida: TKO Group nega negociações para aquisição da Liberty Media",
+   "fonte": "F1ingenerale",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTmVTc3dDdVY2YmlqaTY4SGJFeUlzN213Y2dYYnNoZ0VfQU5yS1YxZm5kTGhEWDB3cHN4QTMzYXFUTE1yUUg4YTdNaFAyOTBPczR1S0hOc1VLQjlBZTFkSmRnZGtWM1hfVlZxbnJWUGRJZzV6bVc0UEozbDFRVTVQUmxZd1ItQVhxMUcxNHRheUprcWZGMzQw?oc=5",
+   "data": "2026-12-10T19:58:24.000Z",
+   "cat": "Corporativo",
    "empresa": "",
    "score": 4,
    "marco": false,
@@ -1834,18 +1847,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796922033019
-  },
-  {
-   "id": "jlvf0b",
-   "titulo": "Ibovespa hoje repercute decisões de juros, inflação nos EUA e pacote fiscal nesta quinta",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlR0hVMThpNGhCQ3p0aHBLQUYzOTBtc2FBOWYzNGpTRTZ4bEY2bXM4alRJM1FwTE05alB1aDl1clNDQ3BkdHdpVjVCTXh1RzlGQlVpZ254eUtoVkdaMlFranltUFByNC1TWG13?oc=5",
-   "data": "2026-12-10T08:04:09.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
