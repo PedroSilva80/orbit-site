@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T22:00:31.154Z",
+ "atualizado": "2026-12-11T22:30:29.364Z",
  "agendaCal": "2026-12-11T18:00:37.302Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -50,6 +50,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "1fkkiy1",
+   "titulo": "Ibovespa perde 13 mil pontos em dezembro e Petrobras (PETR4) despenca 4%",
+   "fonte": "Suno - Investimentos Inteligentes",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcDhXbzhnek9PM3lGakVhUTBlQ1J2R2VJdkhPQXBqZjFZZXg2dWg4ZnZsWHFEZlRwSUY5ZFV3NHo5WXNiZzhWSWthR3NBWEhjNkxYSTJEbHlrejB1MHZvZmIwcmNaWlN5UUJoQjV1V2pLWFhMQW4tamxZczQtRXVuSDFJbm1oWHNlOW440gGQAUFVX3lxTE5LSmduZ3ZWampkUkRCVFhiNjNDQ3VtWEtVbXBVb1p6SFdLeDZYc0ZGemtqZjNfejNURENtS2NUN1lhdGxBUVIxQ0hMblhkckpLMTMtakJMeldzbk5rdzdpNXluRXRCb2JNSVo1NzV2XzVpOExyOFlaYUV4cXdReUU0aEVrTUNoSE43QWtINEZlQQ?oc=5",
+   "data": "2026-12-11T21:59:50.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "4lxooj",
+   "titulo": "Rauls: Netflix lança ferramenta para checar se seus dados pessoais estão em risco",
+   "fonte": "Capricho",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa09KZTJlZzVEQThHaHZaQU1vUUVEc1NUQnR6OU1tclJxSkZXdHp1SEp3cDZMdERkODZWNXRYSDRGLWxvVlRRTERoZllnSGdDX0dya3lPVVhVY3FycnhNTDZYNlA5WnlqX0NwM1dMTTlSOXpsN3ZuLTRaOHMtUERDT3J1ckhqVXIxaHZ1cHhkVWs0RGV2QnpjeWpwZENVVjEtWDB2UThqWWl0VGdDM0ZKZE1mZUZpanhBYklISkNCQlBtdlY5?oc=5",
+   "data": "2026-12-11T21:58:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Netflix",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "j06902",
+   "titulo": "Golpes digitais: Netflix lança site que mapeia vulnerabilidades a fraudes após estreia de série",
+   "fonte": "Folha de Pernambuco",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaGpsUWd0M3FTTE9idjVpWWhFRlFRcEpXXzNwZkJoSGg2Z0stczcwZEUtSUxhZUZkZU53eEVlSGpyQ0JKM2xxVU5QQkpwdzdVeExyS3NSMHhxX1VwendOUGZ2OWd4Qk9JLWw3UnpRYi1FWXR2dUZOdnVkVEtvRXJrREpMdGxTV3huR2FKZkwwWXp5QjdxaWE0cTJnbTNZckNRR3dwV3FJdWt3RUHSAbABQVVfeXFMT2JvWF83eExjcDY4UFlrUGR4Q3NtMzFzZjdkem95T01rdUV4U3VKRmNmSlNsa05QejVSemlvX2xfM0ZDb3dxUENmOGtoMzBqTFlkdnF4SFJKZE1FdTlDU2N5ak5HNmFmSDl6TEdMLUNXbFZYblBqU0RBNU9WbkxrY2pidm9YLUVWX0p6QW5Ka0ZvTlQ5M3lzZks4bm9OR3ZBVi03Y3o4TWw5Rm5lMGtQeUY?oc=5",
+   "data": "2026-12-11T21:57:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Netflix",
+   "score": 10,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "yibk55",
    "titulo": "Mesh se expande no Brasil com aquisição da Aurex e acesso à rede de pagamentos Pix",
@@ -107,6 +143,18 @@
    "cat": "Regulação",
    "empresa": "Meta",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1mvtmam",
+   "titulo": "Desenvolvedor transforma celular do jogo GTA VI em iPhone virtual",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeXhtTXljODJWbUVJRmtlMmRjV3pmNXFaaGlWdkhSWkVvaHRQbVF0SXFPNVI5X2tUU3R3VnA5dUxoeFZ4ajI0WGlYT2UzOFdtc3pXeV81V0xRbGxPRUVxMEdoUTlfOVV4ajcza3hXblpkMkpZcEpWSXlkQ0VIZ2ZYYXVZOTZ3SmdZQVYtdWM5VzVLYXFxeGlyQWwxcmtrX2RBaUVfeHZqb0FheFdlNnc?oc=5",
+   "data": "2026-12-11T21:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -458,6 +506,18 @@
    "cat": "Lançamento",
    "empresa": "Vale",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1mj6ya1",
+   "titulo": "Ações da Tesla se recuperam após fim das negociações de fusão com a SpaceX",
+   "fonte": "dfmobilidade.com.br",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdGVNZHduUGNTcE81eVVfV1BCdlBBcGM5ZTNENDMzOUYxMGNvWktBQ2VEUDk1dUVydGw5VVlFNU9nUWM2ZFFac0hoc0ZPX0R3clhvTjN1NTFPODJSZmdzdzBTNmlTSFlEZDVRWGJSUE1WNklCMzF6N0lhM09TNjVqRHBFaHlWME1oVHNUYVVNaks2Q1pMeXNqOEZwaFFxallEcTVpYnkwa3FjNThsVGF3UlZR?oc=5",
+   "data": "2026-12-11T17:21:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1790,66 +1850,6 @@
    "fonte": "MeuPlayStation",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13R3J3QjJPeDYwLVEtSWktb24ybVJTQU1mUjRUamdEWE8ybVJXMkRnM3ZFcW1TZDg5bVU3NXUwb1pqR0lJeXgxZ0ZxS05PQ3NfZm9oWVpsRWFiQ3lSbS1ZZEd2VjR1djB5M0lwQXJ0T0hnUzkyenVncmZwak0?oc=5",
    "data": "2026-12-11T04:11:28.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1pa3b80",
-   "titulo": "GTA 6 é o GOTY e Rockstar enfileira troféus no The Game Awards 2026",
-   "fonte": "TechTudo",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4cFpRMEJUNUVTbXAza2o4QWhiY01IT2ZNdGRFUEFZamFyUGU4N0dXWmRvMy1zWmFmWXRiNERKeFVHWlFFN0RUdm5aZzJZendkQ2I2WkhNSllsSGZ3VXJwSlRxd0ZQdDlwSmpSTGdETlJtLU1YS0VKNdIBhwFBVV95cUxNY2FLdEwyRlI1Zlkyb2RXZ3FBWTZoNFNMTk9xNV9wblI0QUt6M0NHTzVlZG1NNU5aNkdaQ1Bmc3lHOXZsMjRFM0twbUNENnotU053ZGc4WW1Id1NhVkRaTUNFOHhNczhzeFQ0aTlTWG53Ny1ieHJSbEhESkx5bHVtbk1KTk01Y2M?oc=5",
-   "data": "2026-12-11T04:11:18.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1rcfwoh",
-   "titulo": "GTA VI é o grande vencedor do The Game Awards 2026; veja a lista",
-   "fonte": "poltronanerd.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTnV0R25JX3RUTjFmMGJCQWp4NWVlTDlIbDhYZVJJUzNXcmJIeEtFSUpXR0hJU1EzOXRZX1drT2ktZ2ZzdGxWZUZmcEw1Z2FkeVRIUWJVLU9UM3RNNUFxMm5HRzNud2YzWVE2R3RuVGJFUG12TVNaNllTd2VCWXhOQ3VGdE81a0trdWhXeTFuN1loeUJ4VTVkaWFoVFE4QWloeGhRV1UwTXptUQ?oc=5",
-   "data": "2026-12-11T03:47:04.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1qkl5mx",
-   "titulo": "Fintech Plaid mira IPO no início de 2027 com avaliação de US$ 15 bilhões",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaXBZMExEV1pCNmJObTV4SWhqOXFaOTYwN3V5ZXRMRWZmOUV5c0RhNWFQd3hpV0lpQlZwWlhzZEVhZDBpZUdFMUVKRy1QTVhtWEdEY0RnRUJjb3QwM1RWdXhzd2laeFo1c2tHM3AzZ1ZIM3lPbVJHejdLaVdmNUJlNUpibjVZdjN5SkFfR29hbTFNVXFDTnhDTkstajhzZXZkeUtXMDlwTWgwMWpxZ2MycklndjNSSzM2cENELTY3Wmhwbm9PVnc?oc=5",
-   "data": "2026-12-11T03:05:00.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1lgd4av",
-   "titulo": "GTA 6 foi inspirado em GTA 4 e Red Dead Redemption 2; Rockstar revela bastidores do jogo",
-   "fonte": "Central Xbox",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTWRoaEpoWEZSRHRZa1ctQ1NISHpYNWowcTB3Y192S09ibVlFay1DMm5NS3JiQUlVYjdTRV9lZml1Z3hWbFZ3TkxkMUNLLXFnWWI0TjVGS0YxNE9KX2lxNi1JMVIwQ01RWWtQcVhjdVFjNTVwa2RYRVhOVDFfd0dfNUp5OWNqU0JMRjJfM3lXeWx4VUNvODNjb2FMMFpvYXZnVTc1b2prM1JPMzV0S0dHS1JRdnRxT01YbEdPOS1YbUJPR0JC?oc=5",
-   "data": "2026-12-11T02:40:55.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1dib0m6",
-   "titulo": "Alinea Analytics estima que GTA VI já vendeu 60 milhões de cópias",
-   "fonte": "Instant Gaming News",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOREZSZlhHMy00WGNrdzY5SzhzWTJqbW4zMWxfUHpiaU5Iak1oeGFtQ25KanpOYkZBRE4xS056cE9tSkdrOUtqVXM3VEVQMVl4SHhiN2RmQ0tEU2JGU2FJcFZjR1A2SWlNeUotSFFYRHo5RklSYV80X25Tc0dGbndGTHp1MElYRU9pV0c2SVZoYThfUkJsWWxaWmZyVkFCTGFvRGZYbkNTd0xOSV9Yc2NxUGdKMkM?oc=5",
-   "data": "2026-12-11T02:28:56.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
