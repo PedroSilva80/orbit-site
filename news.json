@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T15:00:33.432Z",
+ "atualizado": "2026-12-11T15:30:31.753Z",
  "agendaCal": "2026-12-11T12:00:36.987Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -51,6 +51,42 @@
  ],
  "itens": [
   {
+   "id": "18foxcy",
+   "titulo": "MANGA/CEPEA: Preços disparam no Vale, e procura aquecida impulsiona preços no País",
+   "fonte": "HF Brasil",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc2NoazNMM1NjMC1lTThUVXNHWWlWYlRscHIxRU5sLVJwM3lmQ3g1M3RCV2lPY0VXREpZRlY0dVdkUk9mMU1rYmV2c3ppeldWa25HeXkwT0hBdlROMWhmMmhKMS1QMkRSWGF1N3RQcmZQcDlrRTNrNEZHXzBYMHU4QWJjRTVaREs1WU56U3NRTUtNdGJ4UjhVXzJ4eU5SdDU0S0Z0eXp1bzFmTmNzYVBGaS1tdzNHQk0?oc=5",
+   "data": "2026-12-11T15:29:04.000Z",
+   "cat": "Movimento",
+   "empresa": "Vale",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1td77wq",
+   "titulo": "Cade aprova compra dos 70% restantes da Logum pela Petrobras",
+   "fonte": "Agência iNFRA",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVkNxTmhRcExLYU0xTDAyS1hXRkdIcXpDUkRVZENtUnMxdEU3RXFVdUh0VGdhWlJHVWhxWHNCMzBJN2JoMkNCSzZTY04xVUE3dS1YNl8xVmdSaHJXazBfLVhsN3RZNGxIMjBzcG5PbDN1Sy1QNVlLX2xUa0h0YUVyaUU1eUFwZkRNdXpNbTUxNXlZa1BR?oc=5",
+   "data": "2026-12-11T15:15:14.000Z",
+   "cat": "Regulação",
+   "empresa": "Petrobras",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "112brdx",
+   "titulo": "Petrobras e PRIO lideram perdas na Bolsa com queda de mais de 6% do petróleo",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03SHMyeDFNZUZWWFRZZndtZTNIZFNuMjdnRUNxUXE5a0dzLWV5OWRSRnd2X19YZkNUdXdGYkRKbGZDS0ItU1kxbGVPNEx0RzBKdkl4NUtvbFl5bHNPLURWLWlZbFR5ZW9rWWF0UTdTOFJCNTd4VzU0SzR2X0c?oc=5",
+   "data": "2026-12-11T15:13:59.000Z",
+   "cat": "Mercado",
+   "empresa": "Petrobras",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1rcahmz",
    "titulo": "Natal gamer! Resident Evil Generation Pack para Switch 2 despenca de preço no 12.12 da Amazon",
    "fonte": "IGN Brasil",
@@ -59,6 +95,30 @@
    "cat": "Movimento",
    "empresa": "Amazon",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1lc7q2b",
+   "titulo": "Meio-Dia Mercado: Ibovespa opera em alta com recuo do petróleo, Wall Street cai diante do receio de juros elevados por mais tempo pelo Federal Reserve",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPQmFWV1YyTW9rMUMtT1lvTlRscGU4amlfeE14MWlNaVRObXIwNHVLekhhS2theldzTUt1cVV1TWRTSWJDSTNmS0Y3ekFpXzlBMllPR3lvdlZITUlxTk9GVGFoNzdndlhyb3Z2WXpTOThiam9hZE9HaTk2VHBKSTVUdjZ5al9DdnI0ellCVlVKUjNSZUk5T2xoVUt1WWc0Vko3YnR2TjRYcmM1ZnVmU252ekJJcXQtQll4azVTbFJQUnZ5VEtwV3BaNm1RbldHSDZyNUVObnBEcDA5eXl0UTVCcGtObzF0N0tHN0dTU1dmQVhKeFlqODBVOXRMd09BdFJQTUpmTUtlNWY2X2NfazFqZG9n?oc=5",
+   "data": "2026-12-11T14:55:31.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1wp87hq",
+   "titulo": "DeepSeek planeja abertura de capital de US$ 250 bi em Xangai até fevereiro",
+   "fonte": "UOL",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa2RodW9JSzZ1MXJ2QzNSSzczWUxTdEhXQ2t6UTllTjBFNkpMd0xZazh4VGNXOTBONEFMNm50SVhBT1pnRzJ1ZlhnNlc5ajlFbFNxOXkyYVktbURIT1J3ZXRPMU0wQS1FWlpGR1MyYVg0V1VvTzUyNGdiaFVQU3AzUWV1c3NCUkN4cE5wMnh4VFlQRVdaeXg2d294Vzg0aktCNjNIX1NXa25ULW1Sa1lldXItQjRSR254UlFuc2NVcw?oc=5",
+   "data": "2026-12-11T14:49:13.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1792,66 +1852,6 @@
    "data": "2026-12-10T17:53:44.000Z",
    "cat": "Lançamento",
    "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1j5v9w8",
-   "titulo": "Meta lança assinatura paga no Edits com 200 GB na nuvem e mais recursos de IA",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN3R5Vm5nQlhoOU9PTHEzaEtUSDZjalB2bThlQ185VlZ1c2N5d3Vuc0hpOUREbHVxeFJXblczcXdZQ3pfWE9FZFpseUFTTmdpZzUxTDNZSy1rOWlLeFY2SGxVaFYyYXBvX3k5c18zNDlNVFl0dDVqUHZpSm5CVDdTdk9haUNkRE9aX09OcFlKZ0Rob3FyX1lKN3ZpZw?oc=5",
-   "data": "2026-12-10T17:51:27.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "8b55ar",
-   "titulo": "Rockstar escolheu a Flórida para a ambientação de GTA 6 por sua diversidade",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORURFTEtVV1N5bU9KbnlQVGlTdndCc3RkU3cyRHN3UWdHM1ZBYjk4MUFCR3ExRDEwYURFSkdXSWFmNE13SjBJYzFxTzQxVmhWNUNmcXRxQUVhRVVmLVZuU3JMVVBYWE9iREh4Q3lpdEREWW5DdnZVWGc0Y1RRRENZdTJEbWZFSHZkdmpWUkF0c3BpdXdLWHJ3eW8xZWt6UFpvY3VtdXJURkthYVpoZWJV?oc=5",
-   "data": "2026-12-10T17:45:37.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xfmbn",
-   "titulo": "DeepSeek deve fazer IPO na China em fevereiro do ano que vem e busca valuation de US$ 250 bilhões; veja números da empresa",
-   "fonte": "Seu Dinheiro",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdndUNzlSTk1YYm85OGRzZGdzWGQ2cmFIeFhEUFY0YndIaUJjOGxKTThybXVJLWVjNy11YW52akNCXzNMWjlRWG1yeS1zampCTVFXRkpPOVJpemUydjlfdExKWHY0SkVHd3VBckFHbElPT3J1Wms4TTREXzFhaldRNWZLUTFSQjZKcXQ2MVdMSGJMWWstT1BCT2tsU2pVQzQtZnR6UVZQdGY0NkFzOWMtVW1lenJwaUhjLThEeFZqbVJQUDN4YkdsbndhSjhYMnNuVHN4cWp0RVFUQQ?oc=5",
-   "data": "2026-12-10T17:36:00.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "m4w30f",
-   "titulo": "Hotel Transilvânia | Netflix anuncia data e revela primeira imagem de série spin-off da franquia",
-   "fonte": "Omelete",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdkxfcDVyWFlHMlRTclp0ZlVYeFI0N0VTYWdCUXZtdzV3QU1FRnVsZGhkLU1Zam1PY01ycFRpdXlrUHY5dGp2MWwzSEQxQjRTNUpOb3pSelZqVHBUaExldXlBSmNNM0ZIRmN0YnhkOXhpRUVkX0stZTJjSzhXSFZKSXJyelAxNFkzYThyRnBpWjRxSWtOLVpDdlBQNjlCclFtZ19MQjdqajk?oc=5",
-   "data": "2026-12-10T17:28:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Netflix",
-   "score": 7,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1dbqh0t",
-   "titulo": "Rockstar revela que Capítulo 2 de GTA 6 era originalmente muito diferente",
-   "fonte": "IGN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQmtROE5id1dTdXMtRUFIVG1XNEI2SEhzVjJQUFU5TWYtUHAwMThYOGQzWTdSNTBRS3hrNTlxLU04Vy1jWDZLUU1LSW84QXdxR2NtUzFEWjVYc0ZEd1NMdEZ0NmR2Vl9fRzh3NFZwUjZvcWpmVVNOZFh1bldjSDNkTlB2bndHZ21KdlJFbnZ3c1JWUXRsMWZubEY2OGkyemVFTElxNGRWcTE4S1dwTExVVnp4RTlfQ21Cd2RZ?oc=5",
-   "data": "2026-12-10T17:26:45.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
    "score": 6,
    "marco": false,
    "avisado": false
