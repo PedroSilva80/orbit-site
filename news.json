@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T03:00:31.570Z",
+ "atualizado": "2026-12-11T04:00:29.344Z",
  "agendaCal": "2026-12-10T23:30:28.862Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -260,6 +260,18 @@
    "cat": "Movimento",
    "empresa": "Ibovespa",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "19l46i",
+   "titulo": "DeepSeek pode buscar avaliação de US$ 250 bilhões em IPO e intensifica disputa global pela inteligência artificial",
+   "fonte": "Gazeta Mercantil",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxMmhpMUJPdU1vVWdNamYwQ19zNUpzeTgtdVpHWEtkbU1DT3NNZHU5RFpCRW5wcEk1RG9GMUhnNU13TW1rZGhHM2VNWUI4ekJTYWl6NXhhTDFVcEJQZUg1YVgyTTFGVmF1X0FDeU5KdkNpRnM1eDAyNk5n?oc=5",
+   "data": "2026-12-10T21:36:39.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1825,18 +1837,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1cayay0",
-   "titulo": "Ibovespa B3 sobe 0,23%, à espera do último Copom do ano, e dólar cai a R$ 5,68",
-   "fonte": "Rádio Guaíba",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOWRWaU9KTVhDSm9mTnF4NDhSTkVpblExZk5vMmZRNXRQUXllMGNYTTZDQ2I2VDNjWXIyeXJ3UEZYdXZweHUydkFyUkRZcXE0Xy1uclkwTzJ5SkNKTGM4RzZFU0pXVGNERXRuWmczeGJHZVQzUjE3UWVVSHdTektGSF9wanVfQlRMUFc5TGtkSVZFck1fOENYUE5ZSQ?oc=5",
-   "data": "2026-12-10T10:00:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
