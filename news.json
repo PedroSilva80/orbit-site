@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T07:30:26.952Z",
+ "atualizado": "2026-12-11T08:00:33.389Z",
  "agendaCal": "2026-12-11T05:30:30.996Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -34,6 +34,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "g8n2wc",
+   "titulo": "Do risco fiscal ao futuro da Selic: Ibovespa enfrenta mais um teste após semana turbulenta",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdllhejROMGFLbUx2ZXoxT0U4aWtUNVNjeUptaWFDYVZPUWlNOEw2RW1YTHBwcVRES2s3RldmeHM1WFNyekxaOHZENDR6VzdYRmdsZ2RTamUzcXFfMVBobGdmeUlBV2F3STZ6NWVRZWxXek5iQmdTVkk2MG10QlFvbWpUQ1RyOWxEdFJtaDBBcDZZaEhyQVJ3cERYRk5oSmFPY09TdmttZWhJY2QwOWNwVmtBR3V4WGpJMk50WEZjUWFZM3lVYWV4SFZCM3FuSE1GNk5CYjYzQXhLbkxlQ2pRWndxUGFwSDh1Y1lQVA?oc=5",
+   "data": "2026-12-11T07:37:07.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1kwtovz",
+   "titulo": "Inflação da Suécia chega a 1,9% em novembro, perto da meta do banco central",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSlBwbWo2LXIzU2d4Y3F3cGQ4cWJQUXY0ajhITHUzS3RnYWJVMEkyRWZiZHNqWG9YSVM4NjQ0WXgzMnNra3JCQ0kxUzRLRmJWdVRBS0FzRmMtckdsUGpzY3MzX1YwNWJxdS1tYjJQMXJEZ2M4SDQ2ajB2VmJPTVM2YnZPdW4xVUgxNmNnLUNJSDRjTy0tNUNFa21hXzlQVjFDaE16Y1FIb0M4dmtVRTE1OUNWTGNIX0pVOTVidGlnQ3g5VXVVUmZEc2dEbUVvTUtH?oc=5",
+   "data": "2026-12-11T07:30:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1q58ub2",
    "titulo": "GTA VI vira a estrela em casa de repouso na França",
@@ -1812,30 +1836,6 @@
    "data": "2026-12-10T11:19:00.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "48a98o",
-   "titulo": "Ibovespa Hoje: bolsas globais caem com juros dos EUA e decisão do Fed",
-   "fonte": "Agora Litoral",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWjJFT3pJZkxMYWtIV2VUd2ttX0UxOXU4U1gtV3U1TV9qM0pKSWljTjlvd2hpdGx2UHZEMHdCSFlWd0o3TGZtemp6dndJTFFNTlZuZlZsSU9zX0tZTFRmelhBaGFxZFNkdDNVLXhOY3NlSDRfczBiT3pyb3F0MzRMX0dodEJMV1BMRmd5Z3NOMGxzOWZQdGJmcWIySnNXWDRyQWZlWTdSTm1QVHN0cjlYTGpCZWxsbVdRZFM1Wg?oc=5",
-   "data": "2026-12-10T11:18:29.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "5gbkbv",
-   "titulo": "Futuros caem após alerta da Nvidia e tom hawkish do Fed afetarem sentimento",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NU05FU3RydFVzTGFubmEyVHRaMVotbGdvQWk0NlpyTDl4T3ZpclRyelF4YXZFUzkyMnpsQkM2Yk9Xa0F2X2F0dXJ2M3ZITXJLMDIxNG1DNi1OMUJMb3M1dVdqbFhDNEd0SXhmRUZOYmQ1THNTOFdZ?oc=5",
-   "data": "2026-12-10T11:10:20.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
    "score": 6,
    "marco": false,
    "avisado": false
