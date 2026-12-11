@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T21:00:31.357Z",
+ "atualizado": "2026-12-11T21:30:28.002Z",
  "agendaCal": "2026-12-11T18:00:37.302Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -50,6 +50,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "b1uhyk",
+   "titulo": "Ibovespa fecha em queda com inflação e ajuste fiscal no radar",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWURINXJnQTktU2NTOTBEazNSdUY0LXlGN2FDc2J0VkwzX2o4SVFyVGdsSkF1aTZBZkVXc3ZTX3IwOE91Z2xuaWdIZ21yUThSVURfODBsX1dVVklVbl8xcW0wc1FuMFJ5OHp1eE9CMG9SdGFfNldqVXRFakhZcGRUTTgxSzlUamV5UjlnV1ZtaGEwdVRuamRleg?oc=5",
+   "data": "2026-12-11T21:21:52.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "vioijz",
+   "titulo": "Desenvolvedor roda iOS 27 no smartphone de Lucia e Jason de GTA VI",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSDNMM3hMTUZpYVNuRE92NUxCWThxVDZOZEZnUjE0YTBGTENlVXluMTItZWtOQ3RJc0x6OVR4Q3llU1ZSb09sUFFxOUdUWmp0X3NrN0VUOWg3QTY2QkZ6UzZCRHZtd3J0VDhPUmJYQTdjeEVNRzM1d0Y5STgyU25DZUFuazRGSEpqTHYwTUpvVTRCSWMyaEFSbElGdDZOanJ4UzhjajFLcFU5bEFPUWV6Wm1Hd1daendH?oc=5",
+   "data": "2026-12-11T21:07:09.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ce9me0",
+   "titulo": "Cade instaura processo administrativo contra a Meta por restrições à oferta de serviços de inteligência artificial no WhatsApp",
+   "fonte": "Governo Federal",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQa0ZadmJFUUpUZHBLZ19qVUtCa1J3ajVjVFZjMERNVExGbm1YRE5UYWR6N1B2d1ByMF91ajRmTjZDakhHSkVhY1VjUldCS1Q3X0dFUWFXNU0xZ1QtMDl4QjFPVndHZDVQWlR2WFhKSVdTeWx3T3JqREp0d3pEUl9Pd25tU0VpWE5ZbUtHQVBSelBqQUVseW5VR25jaHVEUndlODAwam1HNVdSZmdMeS16Tml2eTE2WUhKNjdMMEU1Y3JYcmsxQ2hZaUowU1ROdkRHVjFyalhKT1hZcVZjZGJJZXhaRGlMTTlFUjF0aG5WRG9wVFkzMmg2aVNfZ1ExSWpZalBYTw?oc=5",
+   "data": "2026-12-11T21:06:28.000Z",
+   "cat": "Regulação",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "vyommz",
    "titulo": "GTA VI é coroado jogo do ano no The Game Awards e vira o maior vencedor da história da premiação",
@@ -131,6 +167,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "10ssvd8",
+   "titulo": "OpenAI lança GPT-6.3 Astra: limites três vezes maiores que os do GPT-6.2 Astra",
+   "fonte": "mobidevices.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HSDhPZUVoWm1BaVJ3TWFGbF9HVWJFYXA3dDk1WHlDS01aeWExZlc2b2t0eENQcXlOM1VaUWtKaGUzNWhGVExhVWc1V2Zfcl9KckVFR2lKa3FRcGM?oc=5",
+   "data": "2026-12-11T20:04:08.000Z",
+   "cat": "Lançamento",
+   "empresa": "OpenAI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1805,54 +1853,6 @@
    "cat": "Corporativo",
    "empresa": "Netflix",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "6oy52l",
-   "titulo": "The Game Awards dá SPOILER gigante de GTA VI a quem não acabou",
-   "fonte": "Geekinout",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbUxSN1diTFJmNzFNdFd3SmhsdlZvbzlmQkZ4NzV2N1FoOEh1MnBNMzYzcVM5dmhmMFdOSzBXU0JCaFdqNDc4UHF1RWRPei1wdUktcURzaFB0LTZoc3Y1ZkExRzhYb1dTYWJPVTNpZnJFTXJGLXo0VmNVS1lvSVY2aUs0N2wxeV8xM3Jkek5BZmZOR2NtclE?oc=5",
-   "data": "2026-12-11T01:20:09.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1dv3yce",
-   "titulo": "Dólar sobe 1,69% e Bolsa cai 1,51% com PEC fiscal e pós-Copom",
-   "fonte": "Poder360",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQanpNM2lSeDRRLU5HcU9jWkt6MWx5X0IxQVZSUDVjLWI3elVjU08xLXl4dnA1b241aVgyNVFpZ0RHZEFRZU9DYVUtMEdnZ0JLY1V4dDZETXkxS0EtYURTdXdtcllXM3VUOUxudEF6ckZuV2Y2T3dFYkZ2TDI4X3F0dlFjaTZiVjFpVFM0UTB4ZTVvZ05LRjl3LW9QQktfbzZqTDdUVkc2OA?oc=5",
-   "data": "2026-12-11T00:08:28.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "2ly3q7",
-   "titulo": "Dólar dispara 1,71% e fecha próximo de R$ 5,80; Ibovespa recua 1,51% nesta quinta-feira",
-   "fonte": "Itabira Online",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd01xTllOOTdmRWw3YmNUYkJ6R2FEVnVDX1NqdUxOTVdXMC15eVREVTFYUU9oTVFSOEhmV2psc3Naa2liNExfMThIYURUUVExRDd3RmF5dHoxZXRLTkJtenJnVTJmX1JUU2tLeS1kd21hRU51M2xGak9sbmQtTXhmMWhXeEJSbzRGUGNTRmxja3pNMHFmaXU3OTVuSUNYeEdRYjMzRXJ5S281dWM2VEJtV1dJTU5uMXMwR1F4ZExB?oc=5",
-   "data": "2026-12-10T23:57:17.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "9vg46o",
-   "titulo": "GTA VI é proibido no Iraque por cenas de violência e práticas criminosas | #JornaldoSBTNews",
-   "fonte": "SBT News",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TSld6cnNQNG84TUQzemV1N1k2Y3FTUlBmbklVaXlBWmplYnZoMjVDbGtNNzBvSFpEbHR1cC1UNHNBY2R4cXc3WDRBS2U5ZHRuMGNQS3FXX3A?oc=5",
-   "data": "2026-12-10T23:50:49.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
