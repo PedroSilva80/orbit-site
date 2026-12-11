@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T20:00:33.370Z",
+ "atualizado": "2026-12-11T20:30:26.592Z",
  "agendaCal": "2026-12-11T18:00:37.302Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -50,6 +50,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1eas2tu",
+   "titulo": "NVIDIA lança Reflex 2, que reduz o atraso nos jogos em até 74%",
+   "fonte": "Mix FM",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05VHdScVlsSnBUR1ZQbEN6Y014ZXJnZ2d5WGdfZ3J0WHZWRUwweXhwdXBqdkxBWlgtNVdJZ2ZkT1pIQTlBUVozNUtMVkZScDk3enY2R3hpdExRZ3NGelVnaTBCTQ?oc=5",
+   "data": "2026-12-11T20:20:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "76utmr",
+   "titulo": "GTA VI: trilha sonora original composta por Justice já está disponível",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZQmExb3k1MnJFOC1iMDRnRjRQRHo3QVpsRk5PdC1XYWxsZlgzek5uQ25iemVJandKUXlYZFhmdVRHbkc0SklJSUN1cXFOdlVIc01qMjlEeVRFd1k4UndEd2dfcUFCclg5dFZQY2NBcTR0R1JNdmYxTTNRV3hEaDg?oc=5",
+   "data": "2026-12-11T20:10:46.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "11t93u",
    "titulo": "OpenAI lança GPT-6.3 Astra após críticas ao modelo anterior",
@@ -590,6 +614,18 @@
    "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1vmj8r",
+   "titulo": "Anthropic expõe os “riscos catastróficos” da IA em registro para lançamento trilionário de ações nos EUA",
+   "fonte": "UOL",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObFZXLTNSZ2V1Z2F5OTJoRDBaYktiTTJxelFWa0J3X0tQRWRqYnAzTDA2TU9DTjBwc0NFOVVxT2VKWld0TlQwdkZUaFB5b1hHWWRWSWIxOTF5dkQtNUhBZ1IzWlNGcWtxdmFTMWpPbFRJOWhuXy1ENVlXYVpzZnZkaXZDa0NMMXZpMTRQakYzU1lHZjhmaTJNRFVHNy1WLXFjZlJZdG5Dck1iUzB2T2FLZzRJejEwWVladDMyTHJ1aEN5X3pWX3U5VTB30gHPAUFVX3lxTE4zcUhLSk1FU0dEMG9TYU1uTWFQd2U3RDBxVE5pOENWZW1XN0xMcEc1aXcxM29reEVXYXYyLTB2VUN1NHRPcjJfZENjcnlhWnpZcENZUlROQnplU2RrbkFpb0d0SFRJMldkUFBsaDgtVktUVzFYR2pZcjNoRFhlbVJhLUNNdzU4bG4yTWUxYVBZRmlXOGpEdThUZTdYX1hDUWJpaXZiSThpVXR1cElXYWRuWlczN3d0dXpWUHB0dW4xbFZjVFdXYWFXVnRfV2lSSQ?oc=5",
+   "data": "2026-12-11T14:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Anthropic",
+   "score": 6,
+   "marco": true,
    "avisado": false
   },
   {
@@ -1154,6 +1190,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "8nwcki",
+   "titulo": "Lucro da B3 fica dentro do esperado no 3º tri, a R$ 1,4 bilhão",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWUVqVTh3cktCT1FMQlRONzlJcEVwbnZwQ3I3ZUdsWFZsM3NHbEtzTld6bENFRFBzM1E4UjJfLXR6dmk1cF9TaG0yeG5JSk16QXMwb0d2eVVNQS1GS3lObXQ4Wk1oTGpMX1dGZGJqSnlrMmQtUERoZ3VMT19CYUxyYTZiRmU5c193MURUckhmRzBwVGQtOUZUVVVZWFhLMGJEcDVKbDhWeGU3UUNSQ0hpSEhmdw?oc=5",
+   "data": "2026-12-11T11:07:49.000Z",
+   "cat": "Resultado",
+   "empresa": "B3",
+   "score": 9,
    "marco": false,
    "avisado": false
   },
@@ -1805,54 +1853,6 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "241gkz",
-   "titulo": "LVBI11 deixa de existir após fusão com HGLG11",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hSjg3MVkxWXJ6dkNjVjdybk9YOGUzSVZuNkxYbjNwbVZFRUhnYTVucXBrOGFYOXk2WEtPVmUyQlMxTGZCVzZzSWpkdUVYSkt5ay1sZDhkY0RMWWZ0REpMTmdXS2NRRzRhWnN1TzJFeVMxOU5SSXdaX3g0TdIBgAFBVV95cUxQbnJ1akRxNENjekRwT1h6alRMOXc4Z0NOXzExdTdEMzFJcE9mbkZoRGg2dkVnZ092c01rU0tvYU9iMFRMbnJhOE55TVlfNVpobzVxOXUyRDNPc3VqR29oZ01iUTFWNEVvWkcxeXNtTVZIZ0Frb0tTXzBGYmZWejhFOA?oc=5",
-   "data": "2026-12-10T22:15:31.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1criwmt",
-   "titulo": "Ibovespa cai 1,51% e dólar dispara a R$ 5,78 com pacote fiscal",
-   "fonte": "SBT News",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRDBuSVZwMm52RlIxVjJ5MmpCUWxwbUtldGQ4WWNqeW5hM05tWE5WRkYxYzN6bVhyc3FfLUJNNGlvYzd4MFBTWEgtSGJfWWRkekhjLTVvdVFNYTM0MlJpWUE3dHVrMlptTWRoS2w2X3QyaHFSRFhjQ3l5dlRrVlNTbDB1XzdkSURrcE56YmdQNTdGcER2Sk9pdXJJd0t3b083OUZyUExoRQ?oc=5",
-   "data": "2026-12-10T22:06:35.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1y7l1qy",
-   "titulo": "Dólar Tem Alta Forte Puxada por Pacote Fiscal e Decisões do Fed e do Copom",
-   "fonte": "Forbes Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWEZ0SmdPaFNFS1VBaF9wdEtPaWpUTjJZUHFWbnliNjhpZllBN0Jqa2t2Rl9ZOTVMTTFCT0lTUjZNTnU3YVpFVTFlRGRlTXY2ZFhjSXZPakRkRDJxYW12QlE5YTNDeUF5cVNBcFRyVjV3b1RaQ2NIMUkyRGpsYXFpZlhNd1ZHck1uTDBuX2RnZDBnNTlMN1ZuSlFfeFZ6RXlhZWtoZjZWR2JCLW5vUDlsXy0tazBJMkJQTnc?oc=5",
-   "data": "2026-12-10T22:01:34.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1y32yl4",
-   "titulo": "Ibovespa cai 1,51% e se aproxima de suporte; dólar salta a R$ 5,78",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdkJPOGFFLUZYVWI2YldiQ0Y1a1p5LWV3cmJZNG85WEhmUXF0Q05YVzBqekhhaVpZTDZVOXBXamRUUHFnYzVxUElEOVN4UDdNdnk4Xzl4Y2Z2N2o5ay1GOWN6ZkNUcmpBME1iUFJXX2t3VXF2alhQdjZ2clhGYjlaUHhfNFljcGlkNnhBN3dGbmJzNmpTM2E5ZHpHVjlad2Rnbjdtc2g1QjRFXzkxVnh5WE9pOU41amt6?oc=5",
-   "data": "2026-12-10T21:57:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
