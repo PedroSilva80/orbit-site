@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T19:30:27.541Z",
+ "atualizado": "2026-12-11T20:00:33.370Z",
  "agendaCal": "2026-12-11T18:00:37.302Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -50,6 +50,66 @@
   }
  ],
  "itens": [
+  {
+   "id": "11t93u",
+   "titulo": "OpenAI lança GPT-6.3 Astra após críticas ao modelo anterior",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mVmdEVzFiMElPX3JLNVE4Zk1TSGdTVmRxZmM3R0s3bnFsY29PS0xoaWtUNlhIa1hTcmlBeW42dlFoQ045blVyaHJLUWw5NDROaElJc1p2YlBQalVERGF0b0pfQ1dPM0ZGa0kyZjlHVTJPV3BZbnZn?oc=5",
+   "data": "2026-12-11T19:49:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "OpenAI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ers1vv",
+   "titulo": "MP-SP investiga lavagem de dinheiro ligada ao PCC e transações de mais de R$ 100 milhões no Alto Tietê",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNV29FMXJXQ084a1d6LXRab1pQeE1jTUhUQ01tMzdnWVpFWmN4OXpRU2s0Z0dYcTJSWnpaOXE2cXFkT0VCLS15X2gyYmdUdUhJMHlybXZpMDNsS1VPUWVtYks1SmJjeUxOT181ZThPZWdwMi1tUDlhTm5MWTQzMlBWVEVzUVhsQTVUUUtoSXJRSHNfNWlSYWxmRWN5bXAtdnFMS1Y4VkRnRmlEQld6SGxQeDhOcFQ3NXBoTExJd3pYTUNYOElqUjEzNVozb2hqd1VYY1hVRXZKNTVLNWwzaWUwMlhFc00zT3Z1Wk5iUkZTZmVJU2lmRFNBUHU4S2phcXNiVFJr0gGSAkFVX3lxTE5KSkIxMFc3TnhMSEg3WHM3RFphOHAwRDRzUWIycVVjVnJFcHVnN245bzFyTXB4ZHFhd1V4cVEzNUJmaGJRNlg2cEhpRjZyYndEZjlrcEhuQkRKZXFCajdHTWZVVkhjOVQyVnc0NEo2V3g4WG9rdXNzZVlMajVfMHF6Mlh5QVV2aVFOelhnTklhc0JOSWRhdmpJdzU4TjlNMUlmMUpDZlZMenVmVG9CV0c1aXRacnljRHl0Y3BRaGRFWjVMZEJNUEhsOEtRdEZXNTlXUWNJb2xvT190OVplS1RRUnFCWldWcTRjNGZvTWpIaGNGVmlTWXNZSFZhT2ZoRkZrV1BoQTE5bjF6Q0FaMWtOQmc?oc=5",
+   "data": "2026-12-11T19:44:52.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "j2u0xd",
+   "titulo": "Um milagre de Natal: o que precisaria acontecer para a inflação brasileira não estourar a meta em 2026?",
+   "fonte": "Seu Dinheiro",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYkdMai00c0dRM0lhZGZEa3ZRRzZvdDVnRlh1NXIwcnV4NEJHeUZjUEZ0akdJYjFlUW9JLWtSRzY5cDZpU2JYVTFfR3RDQ3c0VHROTDZkQW1LQjd0cm5UaW4xV2RXMmU3U01qeXluY1I2a3A5YWl0U21ITDJDYldQTFYxODdIcmtIRE5rd1FXMTYxTlVJelJuWTh4Rndud1paOC0tSk9oZ25IeHlQdVVxMGFsZm0wbFp4b2ZIdmFRRDhXMU1BN3RwbEtqeHFtUnBCeWdFVTNaN3M3OEV4d3BYSVM1WQ?oc=5",
+   "data": "2026-12-11T19:44:01.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "15f63d3",
+   "titulo": "B3 (B3SA3) surpreende com plano de devolver até 110% do lucro aos acionistas em 2027",
+   "fonte": "Suno - Investimentos Inteligentes",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vdkV5THczclVxOC1Iclh1SkVETngzX0JPU3RiU1ZkbkhxZ3lVaXBtOWhuVDZ5S29nQmZyQzFKcG9ONS1iY0lZM3VpMXEweGotNzdhRGxJblVYRUhqenhZUVlqcko4MXpzSkpndVlmakNNOHZ2ajVjYm1ScXXSAYIBQVVfeXFMTzV1NjgtLWRmMEp0MG9SYjFEcHpRanU2UWswYWhKZDhOZW9YMXhrSnFYTFg5S19sb3dHRS05VTQwUUlnc3dJMUlGX096czFIbGFlYWcyNFpjQkQtOFE1R25RT1hHZm9tTENaTmtjRWNwZUtWYUFtU3RTUDFsSUFsNXhqdw?oc=5",
+   "data": "2026-12-11T19:41:53.000Z",
+   "cat": "Resultado",
+   "empresa": "B3",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "16dwwz1",
+   "titulo": "Balanço 2023-2026: DER-MG soma cerca de R$ 755 milhões em obras de estradas no Vale do Rio Doce",
+   "fonte": "REDE BRASIL DE TELEVISÃO",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSFVhWlktWTZTeGpuRnpqMHN6M29iNUdqN2RFbnRBSDhCMldfM2hzdkpKMFRMQjlTUmdGVzZUWGs4NFdLbVdnMnpPUEpJWFV0aUY2QlF6bVFaZzRKejJnWTBCbEg4RWlmVUVSdW9hSFI1cUp5Rm90SXFKbVZETklMaGlzYV9UMmMtbWVlTjlTQXY0MjVfRWMtM1J6YnB2SjRDOVBkUEZ6RS1jNHV2cVp0ZzJ5MWlLWHNONEotWDJobTdpUmxPV0E?oc=5",
+   "data": "2026-12-11T19:36:07.000Z",
+   "cat": "Resultado",
+   "empresa": "Vale",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "prmbin",
    "titulo": "Aos 82 anos, francesa encontra no GTA VI uma forma de combater a solidão",
@@ -1793,66 +1853,6 @@
    "cat": "Movimento",
    "empresa": "Ibovespa",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "uw14tz",
-   "titulo": "Minecraft supera GTA VI no ranking de jogos da G2A em 2026",
-   "fonte": "GameHall",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OWDdnTFlxaEk2SEExa2hmc0dpeXByWHluZDlwcXRqZWFYYko1WjNDOHpLQndVZnYweHdHVElFMnJpVzZxWi1POTgxQXBwM281dkgxUGlpa0RXd09HYlZTclY3WnI3RjNIZ1HSAXJBVV95cUxNV2xubjZDWlRfSi1RcnduRnFyaFV5eVJDUmpnSk9lczQwV3dmUDF2M0hQMlFsUVJPUXl2QWFOR0lNMU5FckstekE0anMwbERnM1hOal9hWF9aaEQwZTJTMXFaVmpFNnRQX0dYQnJKRGFhSVE?oc=5",
-   "data": "2026-12-10T21:45:25.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "c8trhn",
-   "titulo": "Nvidia vê US$ 952 bilhões em ganhos evaporarem após retorno de Jensen Huang",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNakRPdk1nQkVjY0hIaHJqUTUyMWZtd1dmbXVzeXJYRm5fNEJOa3NzdS1aOEZBWlpBRm1uNDVJTjNqVV9LM0hFSHJyc2VRdnIwSDN1dVBiTDllZ1JIY0NpdmtRUEFPYkNfb09WUV9hTmFNVndpWjhqeFFkTWRSU3dKTkxwZktFSGFfSGk1QUY4Wkgyd0UtbG42dWd2TTBjSTROUklvZFg1WE9jekl1UjBrcnBjY9IBuAFBVV95cUxONEJfRkpsUnZDSmNGR0VJWXJ0cXd3S3lfa2lRdS11a0Z3dFdqTmJZc3lmSzZIR0tCTV8wN1BGc3ozSEdVdjFwSURvU2E2Z2N4YjZXcGVGemZSc2ZfOHlTbzZwb1I5RFFpSXA3dV9rb1daWDI0SGJCZGNGTmhtM1RSUkFia2tuVFoxVHlZUHZiRHdoRVpDVVFpXzRIdDhMNU12R1VoTndJOEdHQ2hIVWlMb0lnZlhpVzVx?oc=5",
-   "data": "2026-12-10T21:41:19.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 10,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1t1fpqo",
-   "titulo": "Ibovespa despenca 1,51% e dólar dispara a R$ 5,78; Senado aprova ajuste fiscal com menos economia",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcmpldzhoLUpYMjB5QVlLV0VnbG9fbEQ0NjNyYUtYZGZPTGoyeENWMEtRN0kxaFZ5bzlIZGMxVlVlVWdUNC1xLTZ5MHFtMjFxX2tZQ285VURBd2lYZmY2el8td0RNMGFzRzJJWXUtNGlCczJIbjZaYnRLeXd3S0Zib05yV2NPNXExa1ZUNmg5aHNMaVlnZ18wUi1aT2VkMHNBWnRWbUp6NWFBR29LNUFiTkpaSHl3SDVHdDlKZmtlM1VjRzhnY1A2bkZoVDBLZWEtLVlB?oc=5",
-   "data": "2026-12-10T21:39:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "19l46i",
-   "titulo": "DeepSeek pode buscar avaliação de US$ 250 bilhões em IPO e intensifica disputa global pela inteligência artificial",
-   "fonte": "Gazeta Mercantil",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxMmhpMUJPdU1vVWdNamYwQ19zNUpzeTgtdVpHWEtkbU1DT3NNZHU5RFpCRW5wcEk1RG9GMUhnNU13TW1rZGhHM2VNWUI4ekJTYWl6NXhhTDFVcEJQZUg1YVgyTTFGVmF1X0FDeU5KdkNpRnM1eDAyNk5n?oc=5",
-   "data": "2026-12-10T21:36:39.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ug83kl",
-   "titulo": "Ibovespa despenca com pacote fiscal e Fed; CSN e Cosan caem mais de 8%",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUnRieFl4alpXWkNNN1VYMmY1d3VUS1BjTGlmMFdCX215dGpfVXBLSHVTdi1SSVpXd3YwZ1diZ0d0bk9lYXhMZU9SRnRVZ1paVUhLd1lvZmdld3pwRUxNNDNiWmF6dWJZWW1UZDgxVnBmUGN1V3ZLNWl3aFFhZTJtRXFJbC1FM1FtUmowalBiQmNjYWF0TkV5eTZ3?oc=5",
-   "data": "2026-12-10T21:35:40.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
