@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T01:00:35.029Z",
+ "atualizado": "2026-12-11T01:30:30.393Z",
  "agendaCal": "2026-12-10T23:30:28.862Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "6oy52l",
+   "titulo": "The Game Awards dá SPOILER gigante de GTA VI a quem não acabou",
+   "fonte": "Geekinout",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbUxSN1diTFJmNzFNdFd3SmhsdlZvbzlmQkZ4NzV2N1FoOEh1MnBNMzYzcVM5dmhmMFdOSzBXU0JCaFdqNDc4UHF1RWRPei1wdUktcURzaFB0LTZoc3Y1ZkExRzhYb1dTYWJPVTNpZnJFTXJGLXo0VmNVS1lvSVY2aUs0N2wxeV8xM3Jkek5BZmZOR2NtclE?oc=5",
+   "data": "2026-12-11T01:20:09.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "9vg46o",
    "titulo": "GTA VI é proibido no Iraque por cenas de violência e práticas criminosas | #JornaldoSBTNews",
@@ -318,7 +330,8 @@
    "empresa": "Netflix",
    "score": 8,
    "marco": true,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1796952630393
   },
   {
    "id": "295xj6",
@@ -605,6 +618,18 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "164v9un",
+   "titulo": "Emoção no lançamento de “Travessia”, o filme do Sertões Petrobras 2026",
+   "fonte": "Sertões",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaHRmT2trcC1JeUxRdElHRjNwYmxOR1dzdUxQakZEN0dDLXhiRVltdTRXR283NnpCa0QxakwyMzZQOXp6VEhVbE5maElNR21RWDFQclFJUkFwbW5GeVY4bWhZY0pBZ3VpUzNlN2RUWklPSWNLZk9hbjZzd0NNSWI3bW94NEx6OGNoNU1zQi1EczJaemdpTFhMVUVuQjJfYm1tX2tiZDlselE?oc=5",
+   "data": "2026-12-10T17:53:44.000Z",
+   "cat": "Lançamento",
+   "empresa": "Petrobras",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1822,31 +1847,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "1kblloj",
-   "titulo": "Fed aperta, Copom pausa: o que esperar de Ibovespa e dólar",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOWd0aHBVT2R3clhjWXhHV3ZkdWxkWjJtNTl2dVJDTHh4RTZBYTVCRjFBbllodlNfX1p0b19wZlJEVHJBdGFpNE9UU2YwczV5TExSMDFPUl9GSzJvak1jcWNXZDFVQjgybGw1V0o2ZHRaNkdaMDJ0R3V4Ny15Y2p4VlV0VkM5WXJCTF84aFR0SHZZemhaREE?oc=5",
-   "data": "2026-12-10T08:20:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "mwqr77",
-   "titulo": "IPO da Anthropic tem demanda seis vezes maior que as ações disponíveis",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUmVqSmZTMVFPaWp1b29nMzRPRFhva3NJWkdkUGFpd3JpWmJjZGR4dkcyOUI1b21zWHpuY1k2Q01yREkwN29ZUG1GS2xhSjdSVmRlTnFwdEJ1S3BfcFg4NlQxdzlBOGY3QUMxT2libHBkbDdoaGJEMENMS0VYS1BkM2dkLUhwdklXb21ETXFQbHhDRlY3b3ZncVhvcE5sVXY1QjRJWE1UT0JMLXI2emhPOW05QzMxYkItUGtSbjNzb3RwelE?oc=5",
-   "data": "2026-12-10T08:17:40.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796922033019
   }
  ]
 }
