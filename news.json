@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T15:30:31.753Z",
+ "atualizado": "2026-12-11T16:00:31.821Z",
  "agendaCal": "2026-12-11T12:00:36.987Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -51,6 +51,18 @@
  ],
  "itens": [
   {
+   "id": "pyempe",
+   "titulo": "PF investiga possível ação criminosa em incêndios florestais no Vale do Jari — Polícia Federal",
+   "fonte": "Governo Federal",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTmxXWjlteXN5QU81Z3ZpUVFYNmtLUzlwWDNiLWg5ZWE1aC1YTHlwcHhlbF9MRkJKeExVWkF5cnFWYWI0WmZDT1hjWGlQbUhLamNnSzZzN2hIcTJwY0xjdXRXSVQxaTBURkJYSVdmbml2bkE5MDE1NzN6RG41ZmVxTjd2NXJIMlFoQUVnWVdvNGlwQXgzYVNnLTUwbmlONHV3bm9VT3dCR2NqenB3SEdnTEZsZW05cElZa1l4LTh5MzFXMGNOdEN1ekpR?oc=5",
+   "data": "2026-12-11T15:31:37.000Z",
+   "cat": "Risco grave",
+   "empresa": "Vale",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "18foxcy",
    "titulo": "MANGA/CEPEA: Preços disparam no Vale, e procura aquecida impulsiona preços no País",
    "fonte": "HF Brasil",
@@ -82,6 +94,18 @@
    "data": "2026-12-11T15:13:59.000Z",
    "cat": "Mercado",
    "empresa": "Petrobras",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1x9m92u",
+   "titulo": "Bolsas de Nova York abrem mistas com petróleo em queda e Nvidia no radar",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZHlzWThQcUVhWkhCbjBxd0ctVnRrQXRNRWQzdkI1clNiWU5hR1NJLU5SZEljR18zUmFPeXdMUHNBTVNfTHRYRXYtREhhZ2tPNmU5Mm5WSm9UT0RiLXlJMkhUUG5hejhaTUlwLUI2NGFjcVJLNTJiVzFQaFNwd0dtUl9ZeTY1TENjdDlsY0RxZWNVRlE?oc=5",
+   "data": "2026-12-11T15:03:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Nvidia",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -250,6 +274,18 @@
    "data": "2026-12-11T13:33:45.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "fygt53",
+   "titulo": "Meta lança plano pago do Edits com 200 GB na nuvem e mais recursos de IA",
+   "fonte": "Canaltech",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRld5UmI1WU5fS2ZQdGd0MmxrUUZfUGRiRUFYTHhMdi1DQ1Fha1YxcWNJdFNNMWp5R2VhYmxqQ2Q2RUpkT3pnWXRlYWVwd0xDa2U1eDZrYUNTSlhLSFNreG5FSktuWXhOWkZpNl9pb1g3MEJ0a09nSE52MU9PSGI4RUtzVHozWE1LbDlGV1lCaWhFUEVhR1g4c0pWUGlXbEJWZ05JVkFR?oc=5",
+   "data": "2026-12-11T13:31:07.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -435,6 +471,18 @@
    "avisado": false
   },
   {
+   "id": "bj1g58",
+   "titulo": "Ibovespa avança enquanto dólar cai junto do exterior; petróleo bate mínima",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTTRIMVY1ckgwYlZ6SHRDRmtieFNMTmV3RXRqMTdxdFB6T09MaU8yMkUyOU5Tdk9yVkJxcXJ6RWU1YS1VbXYyVndBajQta29McDVqMmM3UnB3NUNBMXdIVkdDSk1vbEUxcUJvbzlobFRWd1lkTnVyQWREVWk5LUZsdnU2NFU2Y0pKSlFMVVUtUklJbGpPNXhYcmNMVTAyVndxbnR0U1l3?oc=5",
+   "data": "2026-12-11T12:38:53.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "g66yrb",
    "titulo": "Tempo real: Ibovespa sobe com IPCA e melhora do humor externo; dólar cai",
    "fonte": "Money Times",
@@ -491,6 +539,18 @@
    "data": "2026-12-11T12:34:18.000Z",
    "cat": "Resultado",
    "empresa": "B3",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ly4qwq",
+   "titulo": "GTA VI quebra recorde no The Game Awards 2026: confira todos os vencedores",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0piWjdmeGY4ejdWS0UzU0M1aVhRbVo2Ymx6bkUtZldlZW03UWFwT3BsRlhLVXRPTnhKMnJaNUJXTHhtSWZRN0oydlNyd3JLNG9QbllVMHE4dVZVQ1R2N2xvVlJMUXlOd184NjVQZ29iRVJfbmFwaTNDaTVXcF9UeVJmbklhN3QtRmphZ29CYUNqcmtpTzFmZl84TExiZU9JY0lHdFNQVVVPTVk?oc=5",
+   "data": "2026-12-11T12:31:16.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 8,
    "marco": false,
    "avisado": false
@@ -1794,66 +1854,6 @@
    "empresa": "Tesla",
    "score": 7,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "vdhdf2",
-   "titulo": "DeepSeek mira IPO de US$ 250 bilhões e quer entrar para o grupo das gigantes da IA até fevereiro, diz agência",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQaWNVWFVqQTJiVHlnZ1VETG5DVVowdXpCU2NpNm9GM256dEN4UzFhUmdKSTdsT1lVUEhSTEtMNTlOelpVaG93MXhhWmlpMEk0bURHblJmb0oweDVEeWowRzNMUVRMUEZzRl9WUmkyRWV4dXBGTEl3ajJ0UFdyWWhubnFDc1JsOU10M2RPZGczd0U0RHRkYVZRZEtYYjBoX09wUWVaem9HdFQ3WkpfMVFreXp3NldzU2p1VjRBR1VRZlpoTEI2ekZlOFRENFFvV1c2amhrUF9ScVFhYW1zZDVDQ1VDN0JvOVYzYkxnb0VjMkF2a0hZMEtHNWR2ejhIdVNLdTgwZnFn0gGGAkFVX3lxTFBpY1VYVWpBMmJUeWdnVURMbkNVWjB1ekJTY2k2b0Yzbnp0Q3hTMWFSZ0pJN2xPWVVQSFJMS0w1OU56WlVob3cxeGFaaWkwSTRtREduUmZvSjB4NUR5ajBHM0xRVExQRnNGX1ZSaTJFZXh1cEZMSXdqMnRQV3JZaG5ucUNzUmw5TXQzZE9kZzN3RTREdGRhVlFkS1hiMGhfT3BRZVp6b0d0VDdaSl8xUWt5enc2V3NTanVWNEFHVVFmWmhMQjZ6RmU4VEQ0UW9XVzZqaGtQX1JxUWFhbXNkNUNDVUM3Qm85VjNiTGdvRWMyQXZrSFkwS0c1ZHZ6OEh1U0t1ODBmcWc?oc=5",
-   "data": "2026-12-10T18:26:19.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "qkty1v",
-   "titulo": "Ele criou o Claude, alerta para a extinção humana, e agora é a Pessoa do Ano pela Time: quem é Dario Amodei, bilionário que fez IPO de US$ 93,5 bilhões",
-   "fonte": "ND Mais",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU3F5dlFuTFRvZE9aeUNHY3VaMVg3dVZpMll1ekN4aC0zOXdIZGRoTE1tZkNLOVdIUkZMeXViNk9VM0NaYzAwbVZadFJoOEx0Q2NVT1lnX2pNLVlWcVpVenc3cmZEVEVqWU9aREJiLXRkZXRONE1iaEVCZGt1TV9hSS0tSDE0RmhtaG05bDJ0bWVsczBjR3c?oc=5",
-   "data": "2026-12-10T18:13:25.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "23ore4",
-   "titulo": "Elon Musk desiste de fusão entre Tesla e SpaceX",
-   "fonte": "Revista Oeste",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVmxTVTZzWFlEcGtQZFJES25fTlhxbUItajhUUWs0Q19iNkNIMG1YbnQwX2loTzUxdTRrUmRCUFN3X2tfSzhCRFVCSUtUUmlxMjBlN0lrYVR2dWVSZ1ZWRVVIMmkydXhya0NoeHQ1eTFHWm9QRklTYnNmeEdmWVlpektHTmE0QQ?oc=5",
-   "data": "2026-12-10T18:03:04.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "54kypk",
-   "titulo": "DeepSeek prepara IPO em Xangai e mira valuation de US$ 250 bilhões",
-   "fonte": "Investidor10",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQTVDemUwd3VLUlZwejFNdzdSdjRSRFBmWExNQTU2VF9ocWhJc0NDZmhGYm1PLVRuMW1aMzVOQ2ZtMkJkRXBqUEZNU1RCdG5jSDhoV1BNNS1wTzR2WDNnUVFUZU90YWNVcDNpeEZUUDV0ZGRDWHpadVVXdVBYYU1xT3F0UWs1M2dPRFQzaFYxNmtoa2N6NzNLNjlEeVVmUmp0MVlINGJqREFJU3RMa3JHQ2dfY3DSAbQBQVVfeXFMT0E1Q3plMHd1S1JWcHoxTXc3UnY0UkRQZlhMTUE1NlRfaHFoSXNDQ2ZoRmJtTy1UbjFtWjM1TkNmbTJCZEVwalBGTVNUQnRuY0g4aFdQTTUtcE80dlgzZ1FRVGVPdGFjVXAzaXhGVFA1dGRkQ1h6WnVVV3VQWGFNcU9xdFFrNTNnT0RUM2hWMTZraGtjejczSzY5RHlVZlJqdDFZSDRiakRBSVN0TGtyR0NnX2Nw?oc=5",
-   "data": "2026-12-10T17:55:24.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "164v9un",
-   "titulo": "Emoção no lançamento de “Travessia”, o filme do Sertões Petrobras 2026",
-   "fonte": "Sertões",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaHRmT2trcC1JeUxRdElHRjNwYmxOR1dzdUxQakZEN0dDLXhiRVltdTRXR283NnpCa0QxakwyMzZQOXp6VEhVbE5maElNR21RWDFQclFJUkFwbW5GeVY4bWhZY0pBZ3VpUzNlN2RUWklPSWNLZk9hbjZzd0NNSWI3bW94NEx6OGNoNU1zQi1EczJaemdpTFhMVUVuQjJfYm1tX2tiZDlselE?oc=5",
-   "data": "2026-12-10T17:53:44.000Z",
-   "cat": "Lançamento",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
    "avisado": false
   }
  ]
