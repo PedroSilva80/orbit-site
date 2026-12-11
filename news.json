@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T18:30:34.734Z",
+ "atualizado": "2026-12-11T19:00:31.418Z",
  "agendaCal": "2026-12-11T18:00:37.302Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -50,6 +50,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1bt6ibd",
+   "titulo": "Kerry King revela que vetou bandas de sua rádio em ‘GTA VI’",
+   "fonte": "Wikimetal",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT3d5YVc1RU1LUGNYVm1jRWN6bGtfX3JTZnZrWUVuaTREY1dBQzVueFE3Tk8yb3E2QUNWWHNDR1dYbjRGTFZDanNpdkZOeU9KZUgxVkpCeTFWOXhuMW9USF9jcFVQMVNTWlh1SWJoYUVHdjd1NG5kYW5neHhQSnBocWVWenRxbmNGbDNvc2tkdG7SAXpBVV95cUxOOWNHaEVFeURhZ2xnY25FS3ZGaTczc3RIaVBKSjA4c0RFNV9zN0gtUm9DZV9HYnVudm0zbHg0d1BlRG5nM21RcUZqLWVpcFB6VEFKNzEzZXNxTEZ6M0JMUjBGMGZ0OHVicC1RUkh2QXlhRUFnYk1RNEtlQQ?oc=5",
+   "data": "2026-12-11T18:50:36.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "10lw6oj",
+   "titulo": "GTA VI e a ilusão da rebeldia",
+   "fonte": "Revista Opera",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWlU2N2lqZlh6eDl1MzRXdDdTTFhZTFdBdFNweEtZNVg5bVBGTUszOWs5UnhYMmdvRHV5MXJwRjczSHlqWGtnY2dET3JxWktLZDdSVW1BTmVQajk4TGN6QVlJSDBDckxHR1JySVJ5YThfSGhVUk14N2pmZ2lNVnJrbTJ6THJ0NHN0LXljQw?oc=5",
+   "data": "2026-12-11T18:47:23.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "86nujk",
    "titulo": "B3 (B3SA3): guidance para 2027; disciplina de custos permanece",
@@ -109,7 +133,8 @@
    "empresa": "Nvidia",
    "score": 8,
    "marco": true,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797015631418
   },
   {
    "id": "1gxqmb2",
@@ -1830,31 +1855,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "uo7syu",
-   "titulo": "Aniversário PixPoker: torneio de R$ 4 vale PS5 e GTA 6; confira",
-   "fonte": "Mundo Poker",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNT3UzdnFueGtvZkZ1am9NNXVzZnhZQm5xZzJpSkV4M014eHZfUmFVODUzdUhZTDVuSWhwelVfOVQ3QXgzWVhLdXZtQS1qMi1pSXhoVGtYa2t5NFRzTVUtVENYQXgxY0F3R2hhek0tVGRGUXRoUHJvWnNJbzNMemhFaXA3MEg4V005S2NhQjduNjhGdk5iZnlMVlh4a21fVXJqU2d1QXlKa0dFVS1EOTlMdFlielFjQnV6LXpKczU0cDhicmQyM09PSTNQVjROaTFBd0ZiTlRRNGJsUQ?oc=5",
-   "data": "2026-12-10T21:05:16.000Z",
-   "cat": "Lançamento",
-   "empresa": "Vale",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ciky8k",
-   "titulo": "MP investiga Amazon por falhas em entregas e falta de reembolso em João Pessoa",
-   "fonte": "Paraíba Business",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVWhTWEFDVDdOLS1KRXN4UjBicnpqREFkV2hkODd4cV9ZTHZTODZ5NG4tcmxFdnJZM1Nna0xJS2g3NzlJNmtvcWhxaTQtZXlWSXlQRFBWSTFBSS00UEhwckREV0ZGclM4eGwxcDJsQ1dBTVdpNUdrRUpsckxWU01KQ0N0aS1ZVjJLZVJqbnZFbmVzc09tdjQ5MXhOdkdEdV9qQlI0cE1jYnozTnBDb2RV?oc=5",
-   "data": "2026-12-10T21:00:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Amazon",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796941828859
   }
  ]
 }
