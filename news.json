@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T02:00:32.539Z",
+ "atualizado": "2026-12-11T02:30:27.623Z",
  "agendaCal": "2026-12-10T23:30:28.862Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -43,6 +43,30 @@
  ],
  "itens": [
   {
+   "id": "1dib0m6",
+   "titulo": "Alinea Analytics estima que GTA VI já vendeu 60 milhões de cópias",
+   "fonte": "Instant Gaming News",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOREZSZlhHMy00WGNrdzY5SzhzWTJqbW4zMWxfUHpiaU5Iak1oeGFtQ25KanpOYkZBRE4xS056cE9tSkdrOUtqVXM3VEVQMVl4SHhiN2RmQ0tEU2JGU2FJcFZjR1A2SWlNeUotSFFYRHo5RklSYV80X25Tc0dGbndGTHp1MElYRU9pV0c2SVZoYThfUkJsWWxaWmZyVkFCTGFvRGZYbkNTd0xOSV9Yc2NxUGdKMkM?oc=5",
+   "data": "2026-12-11T02:28:56.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "wwzvsu",
+   "titulo": "Microsoft lança MAI Code 2.1 com desempenho do GPT-6.2 Astra a um décimo do custo",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNEhZQVNqVzFhMXRveGtxODZNUVRNV3o2Y1VpWHVESWZNSlNTRXF1bF9jeWNsMnVSblJ5MW8xRDV0TnRIQnN3TmJfdXdyWkNqdlRQU0pEVEZfbHlOYXZVSkhjWi0zRWlOUHlkZFpMcVZDampPLTRCMktqVnNHOTBpQ1NfZ2x6T1VvZFNwZGU4T1RIWkZHQ2ZrS25B?oc=5",
+   "data": "2026-12-11T02:15:33.000Z",
+   "cat": "Lançamento",
+   "empresa": "Microsoft",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1qb290v",
    "titulo": "“Hotel Transilvânia” ganhará série spin-off na Netflix; veja detalhes",
    "fonte": "Tracklist",
@@ -63,6 +87,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "2ly3q7",
+   "titulo": "Dólar dispara 1,71% e fecha próximo de R$ 5,80; Ibovespa recua 1,51% nesta quinta-feira",
+   "fonte": "Itabira Online",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd01xTllOOTdmRWw3YmNUYkJ6R2FEVnVDX1NqdUxOTVdXMC15eVREVTFYUU9oTVFSOEhmV2psc3Naa2liNExfMThIYURUUVExRDd3RmF5dHoxZXRLTkJtenJnVTJmX1JUU2tLeS1kd21hRU51M2xGak9sbmQtTXhmMWhXeEJSbzRGUGNTRmxja3pNMHFmaXU3OTVuSUNYeEdRYjMzRXJ5S281dWM2VEJtV1dJTU5uMXMwR1F4ZExB?oc=5",
+   "data": "2026-12-10T23:57:17.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1645,6 +1681,18 @@
    "avisado": false
   },
   {
+   "id": "6nnzpf",
+   "titulo": "Radar Econômico: Copom mantém Selic em 13,75% ao ano, Fed sobe juros nos EUA e dólar fecha a R$ 5,68; veja como proteger o bolso nas compras de fim de ano",
+   "fonte": "realfm.com.br",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQUDNQaGZmOHBjWlhjMEFkQXpGeGhiU1BhV01HUUVDWUJGbHpmcVplQWp4aUpUVVhGMFYyTm5uRzEyRE1MZ2loZ1VsRFdXUTU1WHhNMUR0Z2ltQlI5dE50ZUE5d0tVREd2dlVBMW0yYU5VOGx3UkFpNXR0RzY4VGcwamNxS0EtVjg5Q1dWOGw0Z29ma0tkbkRWYXFRNmQyNHdfOUhrcUdrbU9JbEFSTEkxQkhMTU9ZRG5IenM5bERoajFFV2RNakFYYVZoUGlXbHRiOGp1MXM2Ny0zMXd5aW1EQno4TGNtNjBna1M4aExqUDhUam5VLW1iYzdFOEVGLTlSSWg1OTBzT2pfTWpZY1lZ?oc=5",
+   "data": "2026-12-10T10:57:57.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "16p2oh",
    "titulo": "Banco do Brasil lança edital de venda de carteira de crédito",
    "fonte": "Let's Money",
@@ -1796,54 +1844,6 @@
    "data": "2026-12-10T10:00:00.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1qpkvp4",
-   "titulo": "Iraque proíbe GTA VI e ameaça multar em R$ 110 mil quem distribuir o jogo no país",
-   "fonte": "www.radio96fmns.com.br",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcUs1VmVxREh2YUFLNjRzZDZsNnIyTHhjVkNMWTlkNHluUElmYTJOMFl1VEc2ZUwyV2Ntb1kwb1RfWkhVOEZBSk5SOWZiV0Mxalpjc3VYOTh4NnkwM0ZvM0huaUFMMU1IS2h2Zjl2enVYVEwxSEh4TFVBOWFtbkMwUHd1Yk5qUE5NR2ZYSF9tSkpzdmR6bmltNGhYQlB2MVBudGdGY0JBQTFqeHRlMlpaQnNCV3lPbEphOVVMcV93c3hFdHpfQ3c?oc=5",
-   "data": "2026-12-10T09:59:54.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "gdy7vm",
-   "titulo": "Rockstar North adiciona várias entradas « ValveTestApp » no Steam, sugerindo possível lançamento de GTA VI para PC",
-   "fonte": "Instant Gaming News",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUXh5Z0JhWFJyNV83SjZrTF96XzA2aFAwbkszRHk0QkdaNnpPYXpKckY4TkRxVjNrZ0l0RFA2UGNaWEZaczF3dk5hTFBYU0FrUU91RFNOZEtsRTAtYnp2VTNGeEFnam5hcVhYaFpMMFZqcExZbVZ4QVRsOFVmaUZJUWcyUnJSZ09jbHdzVWk2Uk9HNUItNEV1NVpNVzhfWXBtVEtHZERfcV9ZV0NUeFk5Y2QtTGp5Tmh0Mnc5d3NRRmpzbTVqLVV5RFM1SjVjZHladDhnbzdGcl9zYWlQNncyQ2ctb09JYktPREQzU3hwWQ?oc=5",
-   "data": "2026-12-10T09:24:52.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "14p140i",
-   "titulo": "Renda fixa após Copom: o desafio agora é dosar o risco",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV3k0Y2tYZkcxcEd6RU9IOC1YeTlTUEQzVHZqeVhXcl9QWDV0ellVU3Y0TTVweXljX0xNUGxaVzUzMjhxTXhiaFNDVkFmVGQ4UmRxdjM4LUFkejN0VndsUTVrekxhcUNvdjdiUWdmV1pQSEIzeVk3VjRQbFZ2S2tBdlFzeEJGQ2pNRC1FdTBibHc3WUdrWjI0ZkRwSjYzODM4a2JoLXh3Z0c?oc=5",
-   "data": "2026-12-10T09:20:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1r1kp8f",
-   "titulo": "Apple após o Fed: resultados e opções",
-   "fonte": "Phemex",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qMnFTY293VU5hR3MxRmhscXR2V19sRm91MTdtZm8tU1REaTNvRzhta1FxSVNOY0M2MlpTMzB5TWlDOXFOTEZkWGNlMEk4clFnRHgxV2lVMm5xazBBd0thVVlxS1B2NDN0WXJuZjc1cFZjUXJsTVFXWjdkazc1aVk?oc=5",
-   "data": "2026-12-10T09:16:48.000Z",
-   "cat": "Mercado",
-   "empresa": "Apple",
    "score": 6,
    "marco": false,
    "avisado": false
