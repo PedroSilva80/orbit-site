@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T12:00:36.987Z",
+ "atualizado": "2026-12-11T12:30:28.796Z",
  "agendaCal": "2026-12-11T12:00:36.987Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -42,6 +42,78 @@
   }
  ],
  "itens": [
+  {
+   "id": "d4veaf",
+   "titulo": "Inflação acelera a 0,36% em novembro e se distancia do teto da meta",
+   "fonte": "Rádio Itatiaia",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZG4wdWVPcVY2aWtEUENUd2lhX1lNbG9XY0ZOQUhQaS1md0FRdDNxRWdFQTR2YzF1RW91MjNId0E3V3pMQUpMRm1hUDQ5VmQ2cGY4TTlnUXVwQVNIenNoUUtzWmlPeGUwSE96MjhCeUFaZGZpYUt6bkk4cEJNRWZ6bWJOemowNEhSanVCLVpVc3dqUF9PUF9vT2UwQWx3MDhseVd1Vldn?oc=5",
+   "data": "2026-12-11T12:21:11.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1yu8dns",
+   "titulo": "GTA VI é destaque no Game Awards; veja lista de vencedores",
+   "fonte": "O GLOBO",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdldZYTR6M1RyQnFIT3F3R0lrcnhzYmlVV0dqVlFFTldyRkVlZ2E0WXVDcC1fVk5xc3VYblRMclFMQjFQNFdMQWpuX180MXFQSWFTLWxLeV9vM3UxdE5PSk96dUlzTnZfZzdqc0RZWXNvVU8xY1dkcWJjbDZLUHl0RjFZVkN4U3dlei1qLWg1T21KeGRjSXhUUmZPYkJWM1FfQXRVTjJLMHl6WXNOUDlfdi1zTjN6QdIBxAFBVV95cUxPUjFNUzBGVW5pRnRuZXg1bHRNbXo2N3pvSHpoNi00V3RmRVY1QjFYX29jRW9wWmtwV3cyMG45dHYwYl8xOHh3aXBVVy1YcTU3TVAtUTNoNm9ONk4xMjhobnM4U1VLdmdMTDJIM01VeHlaZlItdldJRmhCTGhSRVllaWdwRUlHRUZMaElOcTNaZUdRSUdsamNLSjNmcW1nTnlfZlBXM2JGYVNzNkliX2dMZW1WZnF5WjV0RWtjcmdUOGNjWXpG?oc=5",
+   "data": "2026-12-11T12:17:38.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "6z65vl",
+   "titulo": "Nvidia perde quase US$ 1 trilhão em valor de mercado após retorno de Jensen Huang",
+   "fonte": "Vero Notícias",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFVWWFlTcUppaktfb1BOWEhZWngxb1l6XzRJU29LZGFSbDl2dlBqTTdMWXk3Z0F3MVRTR0VPM2xRa0tyUGRmcTJ1VVd0VkJEaUI0Q3dHTi1xcVE2NGlLcVhHUUM0Y3pKcEFMRE9VMV9LamZQckI0b004d0ZRdzQyMUFwV0dOcDAzYUR3cEJ6ZjJQRjVvNVdhSWt3S3FPOWg4UVdjbWhYOGJDZnZRQUszM1gzNkkxZw?oc=5",
+   "data": "2026-12-11T12:17:18.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "92ffks",
+   "titulo": "IPCA acelera alta em novembro e fica acima do teto da meta da inflação nos 12 meses",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SeWMzbkJWSzVZUFJxc1pDUEdXVGIwWUNtblppN1ZYeWM3VjNjZGxGNncxVjlWcmhvSEpDR3Rlbjl1czVobzZDLXVMUlI1YUtVVVFkcTlKczlnR0NTTEtLWW5SaVIwMEplQTZTNy1wSDI4elFvUDB3WFJBdw?oc=5",
+   "data": "2026-12-11T12:09:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "5y9pz9",
+   "titulo": "B3 (B3SA3) prepara recompra de até 195 milhões de ações e prevê distribuir até 110% do lucro em 2027",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYmc5dlprMld6ZFNPZE5UYTZUVXE5UXNaTjFPLURYRUFmdnFSY1BNYUhjVFN5SVFSanAzRzlWeDV3QXNnNEl0NkNmc3VIbVR3LVNSSzBGSDU5MjVuVkpDczM3dTFjTTBMVW5WeHpwdkJYYkRkcEJreFBsSlNjRm9kYWdvYXBpbGRsRzIzbGRYNWJMT1hQT2w2TV9vdG9sNGk3UTJiV2xvU2s5VlhrSGZtME1kdFJWM1c2S0sydUtOTm9GSWlNZjFUQjFGel9sQQ?oc=5",
+   "data": "2026-12-11T11:59:00.000Z",
+   "cat": "Resultado",
+   "empresa": "B3",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1rcbd6a",
+   "titulo": "Atriz de Lucia em GTA VI conquista prêmio de Melhor Performance no TGA 2026",
+   "fonte": "BNews Alagoas",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQkVHSVhXS3dtSXpsVWw0eVZydUg1dVR3SXNqZWFvaGIyVlozT092Sks3QUJmaVRwQlRyZXdkX2xkM3JxZXhvaURYdFVhMFpCUkFlTTdMLXdmb1lJRGFiVHFwWEpZZThtZ2l5d3BiZnlQOEFmRTd4Q2tVX3F6SDUtbHhkS3Z2MlNKUVN1THdsZDZueDRHZG96TkhuVUNDZFZ0SHdBOF8xM2YwTHBnN2pGRFhxamtsQ3JiNmlMRkNadHNfQk9iUXVLUG95WUljRU9RSlHSAdcBQVVfeXFMTnJyYjJFOGd4MVhSeWpMWGdqcV9FOWNLc1UwZ3hMMnVRLWpab3JacUxIbEVxeE14QXJMNGJMZ2RwWGFSSHQ1MEtYNHY0TFJqazgzZVQtVG1xRTVWZlJaczNIMWE1eHdWN2RTa284MHNGbUdPbFNtRFBraU41Y0tJaDB2d3hsRjZROFJrZUV4YWlKWEdCY3hHVGxEQy1aR3NGVHdLdU1yOWNadUxjZ3ZUTDRVSWdYRHZIZ1B0VV9CSzNla25WWnJtdFl1YzJDN05KaS1oOEY3WWM?oc=5",
+   "data": "2026-12-11T11:59:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "10q8xkp",
    "titulo": "Ibovespa e dólar hoje: IPCA, ajuste fiscal e tombo do petróleo no radar",
@@ -113,6 +185,19 @@
    "score": 7,
    "marco": false,
    "avisado": false
+  },
+  {
+   "id": "kihztu",
+   "titulo": "Jensen Huang anuncia renúncia como CEO da Nvidia após crise",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHNuTmxZWkpBZlJTSzFrR1RuTzRYM2E1ZEc3NmwwWXg2LUFxZWRsWmFJQWU2T3RjMkt4RlcxM3BreWN0UmpWM2dxTEF3V2N1M0laLU5reER1REFqWGdmQXNIVFBvVTRPWU54NmJ3SG10aFhULXdHRk5Ga29HckpqTTNBSDFGWkZGdDd0OEdYVXl6NXk2MVpQX1lWMGNBSUFwLWZ2N2ZjNHoydGhxQW5OVWdB?oc=5",
+   "data": "2026-12-11T10:47:01.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 9,
+   "marco": true,
+   "avisado": true,
+   "avisadoEm": 1796992228796
   },
   {
    "id": "18rhhpt",
@@ -1760,90 +1845,6 @@
    "cat": "Mercado",
    "empresa": "B3",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "4f2x5k",
-   "titulo": "DeepSeek mira avaliação de R$ 1,4 trilhão em possível IPO na China",
-   "fonte": "Olhar Digital",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ0xXa2RreEMybXNIeUlxRW1zY3NJWF9rbFVHNTh2M2FUX1BpZTFNdjVXWWdCR29yeV9ZTWg5NGlIeGdxeTdLdERpRUVnWERiOExlWlVtd01aTmdyU0Z2MFVKM25pYTVMWTdyc3RUOS15aFd6LTY0bXNJaE8tWnFUcEdpMXF2djRqZTd0UXZaU3pwbl9ZbmFfaVByQzFmelpNSENHVlgtZV9WVGVf?oc=5",
-   "data": "2026-12-10T13:08:00.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "g54r7",
-   "titulo": "Ibovespa abre em queda com mercado repercutindo a manutenção da Selic e a alta de juros nos EUA",
-   "fonte": "TradeMap",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NLVR6OFp6RWgtQXA0V2QtTGJVZG9KM1gyc3FMYnM2SXhsd2h1MGxiel9mQ2xJTXpoTnBrWGhyUFk0Sjk1VEl0V3FaWFFXODNoNDlMczZNRlU?oc=5",
-   "data": "2026-12-10T13:07:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1sh0ba5",
-   "titulo": "Amazon lança modelo agêntico Ergo com pesos abertos",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdGpqN2xrRWg4X0FvNnNBZXZNOUM0aTJTSjVRdkY1S05zOXg5VndKZlpzUUF0eExadE5SamlPYnpNc0p4WDY0VGVxVEpVTjZoeG81cGQxT0M1LXpxLW1kNUdSSWMtNHNkM3V6RTRPeEZybWdBaWdKZjM5eUVWX3doRXZYcDZFMlhlMy1HSE9mOVF6NHA3V0NYUzI4bnpseG5STEhWRGhqVnd5dmpkSVV4N2h0YTdHTkpoYzJZ0gHKAUFVX3lxTFBRN1ZXY3I4cU9sc005dTR6LVhERG5NNFZyNUFacUJVaUVfejJsT1VyUmNwTTJ3MmdjM0ZTd2I1V2JHdWc1UG1DQ2hqVjg3SFRWVS1QWlNoS09LQWM0Q0dzUG5oNEl5eTJjMGE4WE0tdmJWWjdEWkZDTWJDQjRYUWdTa2liNWFBRWFNV05rcHZsN1ptLXNBaE52RmpybW1KaDBrYzBTSlJXS3RLUnA5S1dGR21EVFhoOUZveUxRN2JmREJpMjFYcGM2LXc?oc=5",
-   "data": "2026-12-10T13:06:50.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1t081fx",
-   "titulo": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
-   "fonte": "Gazeta de Palmeira",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUWFYbHotVHVxSThXN3ZfeUtuZGRnb0ZkTGRjeWtnbU85TmRIbjVrclE5T0JlU2MxdTZUbHB4YkctYTRlc2dzaHVMRVhlZFRDVWVXQUVyMGw2ZVJxeEtFNHBpa3lPS3A4RGNvX1NMRGNxRlhRUGZXSnM4TFhybmhGcFB3Y1lUMlNsRkZ4RmdzN19WMHNYcEtpbUU4Z1k?oc=5",
-   "data": "2026-12-10T13:04:50.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1l7yspd",
-   "titulo": "Rockstar explica por que manteve a reviravolta do prólogo de GTA 6",
-   "fonte": "GameHall",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DVERGRTFfUm0yV0hUbUxWck01ZGdXay0tYXBGY1AzQ0hDMkR3SFF2ZndvSlRVcUVPV1NpaXkzYnpBZ2ZIb1pvNENWWkRXX0dQRldWdUtLZHg4U21Cc04zX3RsQTdUckpkeng40gFzQVVfeXFMUDFwNnlyQmVVenQ3OEwxbjNVQnRST0xjZFljNnNfaUpnSldzR0xtc3pKNHlHVTljb2prZDJPZ0xZLXhXV2h5R2RLUHA4RlBXX1d4NFZLUFpJQ19oSVFEbU5QNTRNc3g4blRvVm9hcVhJdVB6bw?oc=5",
-   "data": "2026-12-10T13:03:33.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1qsxvd6",
-   "titulo": "GTA VI vai ganhar tudo no The Game Awards ou teremos alguma surpresa?",
-   "fonte": "Terra",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSkE2NmUzZFZkaDNQaHJXMDYzczZ3VnNpbXk0QXo5SVJUaWtIYURlVDc1bWU5WVp2Y1ZuVkVlNzJYR0tYSnU3RHo0aWxhdXdIVmhfNzNqaXdhYzI3eTVxTGtPTnJCWWtNbVNIWUhLOTJ3czVfbW95ek0xZVY4RUktaUFvam40QlRrSDdyUDdkdVZKU3BNZUF5eHFUVDAzOTFPbFYyRzFCaFpLR1pCdEw3eWdNYVBXd2FfLXI2Y24ybmNtd1F3eF9wZE5rQXY3bjdRcDNScU5Cb3NJdHpxS1dz?oc=5",
-   "data": "2026-12-10T12:50:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1b0pu9o",
-   "titulo": "Chefe da Nvidia volta ao Congresso dos EUA em investigação sobre chips",
-   "fonte": "UOL Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR0YxZHRaU2FpTUJDX1BPamhkT1BUMFFRbGtSMmR1MHJ2b1pzSDFSRE4yWGR2X0pTVEIzaWx6bmRoMmk4NXVfR2RkeS0zVldCbWE1dl9VMVoyVXZHX3VXUU0zVnlBdnB2NnJ1WkVCTzRDUTlCT1pJNzFZeEhlemxPMkZ2MmUtcnV3TG5vSlBabGNHV3dReTdaUFBmUVl3MDhYYURZQjZvN28wdTcwNWo4WmJJdllheC1ub1ZhRnFORnhDYmVXU0s1Q1A4OUV0OUZNaGNSQVNpLW1yd19Damc?oc=5",
-   "data": "2026-12-10T12:45:48.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
