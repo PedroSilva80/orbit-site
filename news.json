@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-11T09:30:26.657Z",
+ "atualizado": "2026-12-11T10:00:29.993Z",
  "agendaCal": "2026-12-11T05:30:30.996Z",
  "eventosAvisados": {
-  "dig|2026-11-21": 1795255227115,
   "dig|2026-11-22": 1795341630768,
   "dig|2026-11-23": 1795428029253,
   "dig|2026-11-24": 1795514432234,
@@ -21,7 +20,8 @@
   "dig|2026-12-07": 1796637635501,
   "dig|2026-12-08": 1796724037572,
   "dig|2026-12-09": 1796810436862,
-  "dig|2026-12-10": 1796896831316
+  "dig|2026-12-10": 1796896831316,
+  "dig|2026-12-11": 1796983229993
  },
  "agenda": [
   {
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "we0efu",
+   "titulo": "THE GAME AWARDS: GTA VI DOMINA E LEVA OITO TROFÉUS (VÍDEO)",
+   "fonte": "24Horas.pt",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQzZ3T18wWmdncUtHM3A5Q00yUlRxR0FCOGpzdTZBNk5pakhTSEd6M01NZVNsWGpWWlBQTEJCZVYyOEVtcUotU1BBM0t4UjFZbUk2ekxnOHg1VWRqYlFoTXQtUGdwZ083TncwRjF2azUtVlNGaWU1WnRNazZJWjJJMjdGUjNxM3JPVHc?oc=5",
+   "data": "2026-12-11T09:57:13.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "tk8w9p",
    "titulo": "GTA VI e a protagonista que mudou o jogo",
@@ -1827,18 +1839,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796904033594
-  },
-  {
-   "id": "i2lvaz",
-   "titulo": "Meta perde ação contra reguladores antitruste da União Europeia",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3ZkZ0locThZYV9LYi1ocExJLWFWcE5idG9rU3cxd2NPUVhmb21HWFNwSS1mVzJHa0NWcnBCMkhhQVZLOG5wYW50akg4TnZ1bmlhN0RzTzM2a18xLTFDczZBN3o3WUZHU3hUMWhyTXctd3RjUjlxelIyVUw3N29WVEJrNWQ2UkFpcXlPMXdIUWI4cFE?oc=5",
-   "data": "2026-12-10T11:44:33.000Z",
-   "cat": "Regulação",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
