@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T19:00:31.418Z",
+ "atualizado": "2026-12-11T19:30:27.541Z",
  "agendaCal": "2026-12-11T18:00:37.302Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -50,6 +50,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "prmbin",
+   "titulo": "Aos 82 anos, francesa encontra no GTA VI uma forma de combater a solidão",
+   "fonte": "REDE BRASIL DE TELEVISÃO",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZlhqbVJzRUx6ak40c1JsSXF0Yld5al9pTWxPNlo4MVB2VGlNaTVtT2QyNFp2azR4b1ZVVEMtX0tqbVlLVkVKeS1BYmRMekk4LXBhQVJ6V1dWel9LUGNCY0VZZGtKdDVWM3hrN3FmV2ZPNjdhdFBjTVlxQ055RUl4eWlpREdmaU9zWjI0MnNJeHhjSnZ4N09qQmh2TEtkTzVrVnpkeXFjcW0?oc=5",
+   "data": "2026-12-11T19:16:40.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1v4idgo",
+   "titulo": "Ex-CEO da Disney entra em disputa por gigante do esqui",
+   "fonte": "InvestNews",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObWpubXFlVTZNZUZiMkl2WlloTEx3Y0pNbHFSd1lpb3hqY1l6NmJxcU9nQnE1OUJxcjBJM1lqNWVMdWFob2cyMnFTY2VhcWtKV0wyOVN0bkhqajh6OFR4RXJtMF9FWE9qa3BzcnVPZkJDSUtjQlVQenhwZHNkUzVBUGdNTjVYYjFOcEVtaUlwdVdubFQ20gGaAUFVX3lxTE1wVTU0UEdkZThLV2NDWGdBbGpyR09IMWgwUXdHODE1WmtNcmlSNWxUY3BxaEs2ZkVOTElHdTNlNm1Na0FwZEhmTm1MZmU1aUlYc1hxVTdDMm93LUF6cUQ1SW9VT3ZITWdRSXBDYWtUMGxqODFXbEZSYjBoMEEzYTBCVmZmenVwelZoQkVIdWU3QmF5bG03d0t1ekE?oc=5",
+   "data": "2026-12-11T19:01:53.000Z",
+   "cat": "Liderança",
+   "empresa": "Disney",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "rne64j",
+   "titulo": "O que o IPCA fora da meta muda para quem quer financiar um imóvel",
+   "fonte": "Seu Dinheiro",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY2tDXzdrUUhjb1JQNEVXc3k1Z2pkVEJGSUtBTE00VUJ1YmJQUXV1RTZFU3FXNFdPQ2xkX3pxWnRpaG1NaXRKcHk3RlpQeGtOSXVTR3o1V1RnM3ZMcE5kMGV2NTBUX1czWks4Z2pCRktNUzI1SDJ0R3QyS3pwUVpNTzJPc0xLSEo1NVR2eXhnZ2lZeDlWYzJFeUhHS0NTd3F0YTNmNU1rSG9OSWZTVlRzeWhrQ3B3R291dUhLVnE0Yw?oc=5",
+   "data": "2026-12-11T18:59:21.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1bt6ibd",
    "titulo": "Kerry King revela que vetou bandas de sua rádio em ‘GTA VI’",
@@ -1817,42 +1853,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1fb80ep",
-   "titulo": "B3 e CVM firmam acordo com Ministério da Fazenda para mercado regulado de carbono | Café com ESG, 07/12",
-   "fonte": "XP Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSVVBaEY1cVRsclEwRGR5SUhzemhKWF96WmM5TFNVdkNpbDFrLWF3aWVDVXJaZVZzUmlSTFUwZXduRnNqcDljR3YyQ3VCb3JGWXJpOXZ5eUNpSVE3b2JqY2NIeWprRFJ5bXJFMVAzY1YzeEsxSmlMMW9JYVlySGh4V2oxWnZOQXpCZzRfVjhmR2xLdXdzWjlJRzBQQURpMFVmMXY5Q1IzSGtIMkViNVdMMWZSU2RaeXhHSmE0QmUzM3NLWEpZRVJtM0IxU0UyMVE?oc=5",
-   "data": "2026-12-10T21:23:55.000Z",
-   "cat": "Regulação",
-   "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1w78j5y",
-   "titulo": "Microsoft lança correção de emergência para falha que está sendo alvo de ataques",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jdHBFSXNMQjhNWHZfTHRfYS1haGlSNFB4MFdhTUJ2akFaYW5CRGUxTlBwTXlQUTE2cWx6OXFMWTVXalJqdzhhclFLeFBDN2R0STViNjMzY3BiVWdjWWFySGhXU19LY18wWW9qaHBLMElkdGl3YmZV?oc=5",
-   "data": "2026-12-10T21:21:09.000Z",
-   "cat": "Lançamento",
-   "empresa": "Microsoft",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1oyybeb",
-   "titulo": "Google lança novos modelos de áudio no Gemini com transcrição de até 8 horas",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNXNOWC1hWTE4Y0pjNXBKLU9OQU5HRmk0Tnl1V0U1U2o3aU9COWdDSzUzdi03d1lERDc4TXZzUmcxeElUdmF6b1BLME80WVh6RlMyX1ZmY0JQNHl3eHRQWEtFTTZuc1pXZlFGYUNfbWU1d0tzdFpDdEdlb0ZPWDVVeVpxSjZUd1F6Xy1iOG03eUY5RFZhUjhYYk0wMUdxSzZVRWJiYk1B?oc=5",
-   "data": "2026-12-10T21:11:24.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
