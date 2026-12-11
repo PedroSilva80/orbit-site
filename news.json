@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T11:00:31.216Z",
+ "atualizado": "2026-12-11T11:30:29.532Z",
  "agendaCal": "2026-12-11T05:30:30.996Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -34,6 +34,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "3ncur6",
+   "titulo": "Inflação oficial, prévia do PIB, petróleo, pacote fiscal 2, dólar, Ibovespa e mais pílulas da economia 11.12",
+   "fonte": "GZH",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNRDRMcHZid2NsdFRGc2xLQzl4OTlEbkdsUUpNV3dRVzRzZS1qX2NXMTZ4cmNLSExuN0Q5TktlN0lLQ3FpZHRtcVNQaFRGZUZPZlVXZDFqZGdkVnQyRllWWmJHVHVzTV9XUEpXUW9QcmRYX3l6VHRMVmJpUmJ6WTA3bzVueW1ESVl5ZzdtamVHaXQ3NW96RllqR2VDVU1CRFV0WlZOdVZvazVCS2RFSHIwUE5oMWVyaVMyaS1GT3RSNkFtZFNyYndWNjVIVnM5bGlSLTZKNlNzXzB2TjBPUDcxNzFtdmw5blNJLXQ2YVJidEFuWFozUGNMYjVVLUFIdFctZm1GWXZ1RXFOaFo4UGVoZndLOUg4VDVyRXpwQW9PWTRBNXV4M0NELVM4SXZPTTA?oc=5",
+   "data": "2026-12-11T11:11:09.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "9rutge",
+   "titulo": "Google lança Gemini minis, agentes de IA com e-mail próprio para trabalhar em equipe",
+   "fonte": "Canaltech",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQU9OLXVxR1BqNll2alpScXhBRTlvZjZ0RldsTGkxZW9ibHZBWnltQUpHZzJldVN4YnEtQWtIdDdqWWZMUE1tNHFFV2xkdFBZdXRUWEVzYlkwOUhLdVFUWVJ2Z2E1ZnJxaDFFdU5zQ3h6T3Jyc3pDdHJPRGt1NXJTUnJpNW9EZmFlVHpldUlNelZPYVprVnByRHdyWHZhME5hSlhUTWJfQmNubUxpQ25EOVhncnlFbDZsV1dRMmFvQU9IUUoxU0JTTk1CbHN5UQ?oc=5",
+   "data": "2026-12-11T11:03:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "k51mnb",
+   "titulo": "O bioma Pampa vale mais que o lucro de uma multinacional (por Denise Narli da Silveira)",
+   "fonte": "Sul 21",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa1BITVVtZ0hXQzkzSXcxWW96azJVb09WNjlVZjRlMUd2NzFYTUZ2YUdrQ0xJYUEzcVpfR1VrTXFPN1prMV9MUzJqbHlIaTQ3U1F1ZjE2M1ViWjhPX25FdGNwcDhSVE9DaEExbUFfaU1RYW1ySld2bHBIQ0tha29mVFlQNlhNRWZnTGtGRlBDZmNFeU9nTzQwd3ItMldHLXBsVUduM3JtWTFFSThicGRTVFhJTENySXQtaVJlRDlHSEw?oc=5",
+   "data": "2026-12-11T11:00:00.000Z",
+   "cat": "Resultado",
+   "empresa": "Vale",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "18rhhpt",
    "titulo": "TGA 2026: GTA VI vence Zelda e é o Jogo do Ano",
@@ -468,6 +504,18 @@
    "avisadoEm": 1796950835029
   },
   {
+   "id": "i7zfva",
+   "titulo": "DIs fecham estáveis com Copom cauteloso e Fed mais duro",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUHBUMTFxRVl3UFVYRkxxcVFseDd5ODJsS3Y2NWpGRF9na2piRkQzcFk4X0RqUnN0WkZaamt1LVdIeTVCN3ltelRrNk8tYTQ1bmFMZThTeUFhQXMydnZlMXQtSG9HcVRrTEI1TEtENW9iejEydzNjeV96V2IzOGVVOHRZWHA0RDNudURTN1ZxUUpqbkt2SC0yZ3NXc3Y4Zw?oc=5",
+   "data": "2026-12-10T23:20:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "15kl0zk",
    "titulo": "Itaú obtém aval para operar como banco completo nos EUA e aguarda aprovação do Fed",
    "fonte": "Valor Econômico",
@@ -695,6 +743,18 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796941828859
+  },
+  {
+   "id": "1x1rn8r",
+   "titulo": "Fed sobe juros e Copom mantém Selic: impacto no mercado",
+   "fonte": "Seu Crédito Digital",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DRlpLMmRNZDlpRk1GOVZJaktkRTJjR0syVEVKTlladU5WQjBGQmViR2tYUTAtSUlMMm9wVDZDUlFjbXpLX1V1WS0xVlhLd0VNLUUzengtN0JpLTE0NEFXWkkwSWx3dnZUZjB5dzdUaXJwTkNWVWtRVmd3?oc=5",
+   "data": "2026-12-10T21:00:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
   },
   {
    "id": "1mkkuzr",
@@ -1041,6 +1101,18 @@
    "data": "2026-12-10T18:03:04.000Z",
    "cat": "Corporativo",
    "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "54kypk",
+   "titulo": "DeepSeek prepara IPO em Xangai e mira valuation de US$ 250 bilhões",
+   "fonte": "Investidor10",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQTVDemUwd3VLUlZwejFNdzdSdjRSRFBmWExNQTU2VF9ocWhJc0NDZmhGYm1PLVRuMW1aMzVOQ2ZtMkJkRXBqUEZNU1RCdG5jSDhoV1BNNS1wTzR2WDNnUVFUZU90YWNVcDNpeEZUUDV0ZGRDWHpadVVXdVBYYU1xT3F0UWs1M2dPRFQzaFYxNmtoa2N6NzNLNjlEeVVmUmp0MVlINGJqREFJU3RMa3JHQ2dfY3DSAbQBQVVfeXFMT0E1Q3plMHd1S1JWcHoxTXc3UnY0UkRQZlhMTUE1NlRfaHFoSXNDQ2ZoRmJtTy1UbjFtWjM1TkNmbTJCZEVwalBGTVNUQnRuY0g4aFdQTTUtcE80dlgzZ1FRVGVPdGFjVXAzaXhGVFA1dGRkQ1h6WnVVV3VQWGFNcU9xdFFrNTNnT0RUM2hWMTZraGtjejczSzY5RHlVZlJqdDFZSDRiakRBSVN0TGtyR0NnX2Nw?oc=5",
+   "data": "2026-12-10T17:55:24.000Z",
+   "cat": "IPO",
+   "empresa": "",
    "score": 7,
    "marco": false,
    "avisado": false
@@ -1764,78 +1836,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1o4hzpv",
-   "titulo": "Ibovespa e dólar hoje: mercado digere Copom, Fed e impasses no ajuste fiscal",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOEl1UV95QUZ5ZUJ1LUFxcWVXWk5lRHlROWJWSWl2MW5sUTFvNHUwNFVNQ0NjeDZLRDc5clZLZ1JPTjJ2R1hTdHo0M1lkTzhrcl9meV9IM1lmOUN2WVRvLVRPODVFcVdCcVNpSTg1YTlzQ1JZWENIUVFtMXhYTXVET29JcWV5LXN3WGRTT1JaVTlPMkYzcmlLc3hvQjYzWDFTdVpSNlZONE96YTZrMHllb0psdldqSVBlbVE4WUI2TF81T0NqMWlERnRB?oc=5",
-   "data": "2026-12-10T12:15:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "90pt7f",
-   "titulo": "Ibovespa Futuro recua após decisões de juros e antes de inflação nos EUA",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa2pXLV9DVnFVWnEtZkh5Z1c5VXhSQjBkSnk1UEVlY09XazYwajFNTDlHVFNOMDlOVDdPZkEwdFhWTU1Kdi1TLWFSdVAzdDhGQml5ZDVGZnk0cHBiS0tBZ2k1azhKeF9qVmhRcS1TM1lYbWtlNE1kUDBXMFJ6blVEWXJNcF9QaTRMaHg4SHQzc3EwaC1TbmlCMDJFTjU5dWtYWkJqTTN3ajNxYnFNbndPd9IBtgFBVV95cUxQdTJSZFV5bTNhSWhGUHZiV0tkRGxpSGQ4VEtUT3VkZjE1dE5pRDRvQnlELVozSWEyY0NRM3N1dHFMeV9VQzZQbl96S2FjMFVMVXdJc3ZBcjJ1ZHdaOV96c29tQjdLNl9NcFM0c1BxYk1yLUcwWkVlZ0VSNWpRRUVMc2dOR3J2dnhEaThQYy1hQTVoWk04UVVMMVRVSU0wOFRENzJzUzhoRGMxOXBmZ2VpU3ZaWFZqdw?oc=5",
-   "data": "2026-12-10T12:14:33.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1yo9qx2",
-   "titulo": "DeepSeek avalia IPO em US$ 250 bilhões com registro previsto para fevereiro",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX2RSV2xLaU9vMmhZRWZucm9jSFpaaU42MXhmTmxKc2xGMGlyWnhHWHlhb29iX0xmV3JjakpELWFaajFJVjl6REpWVUZMajE2cVpfTDJKTFI2UXpTeFFsVmVudzVUaC1QTTN1T2d5WVZtWkRZaFYyaDFON09xb0w0emdYR1ZDNzRfRHlFWHhabTlHN05KMmVoYkpNWUxXbnp4aWhxNW05clY5N25rTWRBZEVPdVptRUhoRGNDZ0NPMjZUOVdTRUc0Q2RydWxRaG1pZUE?oc=5",
-   "data": "2026-12-10T12:09:00.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 7,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "lk4076",
-   "titulo": "GTA VI recebe a primeira grande atualização; veja o que muda",
-   "fonte": "Rolling Stone Brasil",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa3lNWGRQa29rcG5TbHNFaW1saVFVZXIwaWZ1OHF1UllSMUVJYkl3YjVJUl9vMjRES1I2WW1FTm5HYXpKNkZlSUs2TEFPaXAzclNoUDlaUFJzb1BURW1kdFZTSWdKRXBycG9ad3pQMTN3b2hVLWxFa1dRRzFpYjRYWGVQeXYwdDBSRmZHLVpWWFNWYkJPNmxhWGtINzJXZ2s?oc=5",
-   "data": "2026-12-10T12:08:35.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "izmh97",
-   "titulo": "Piso dos 164k sob cerco após Copom: Ibovespa vira ou afunda hoje?",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNalF5UW1rVG5CZmFkeWtmVmVqNHdNMFhJdUhMRlZfWUVjR1U2amFrcGlUVThzOV9adzhYNkxqVDhhc3gya0tDRFdpZEFWanN6LWVFR29NVUVwZERvdXdCM3lWNDhzemtrTWFaaVIzYmt6MWlhNlJUbDJjVjVyakZjVEpEb1NjM0Z4X0pRMWZ1MXdValNGdEFwMzFaZ0tXV0cxYnQ1XzlzdXloaEllM1dFMXA4bW0?oc=5",
-   "data": "2026-12-10T12:06:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "6nx7fk",
-   "titulo": "Honda troca CEO e redefine estratégia após prejuízo histórico com aposta em elétricos",
-   "fonte": "Bloomberg Línea Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTnRveVowWkwxcXZ6YUwxdXMzcy03a09hR1JuMEdXUkw4bjA1S0JpOXEzVlZ1R0NLRnFLWHhZSHk1bXlGcFQyTDg4ek9hOGVZSE5xa1JJUHBfRXh2QzJsRU9vNWdUVDN3aWpqQmVzeDk0cWx0QWlzclN3Z0FmZGo3VFJFRjZ3and6WmpHQWsyS29reEpuR0I5bWlNRFFFNWlnbjZEQ2pITkFPUGRCZVc4UWFBMGlmMjZNMzc4ay1JX0JMY0dpcnpYVNIB3AFBVV95cUxOME4yTkNnNjluYnpIbEd2ZlpYbm1rTFhZTzdtcURkTzJnaVAyNVU3YzFEeGtKYjNWSU84UG83eVhiOFdfSDNxa1E3S1dNTXRRVndBdnFfZllnamhWMzZyLWhZXzkxS2kyNngxVmg0Vm14aWVuaktOWU81LXFVUXpxMDBPUUgyZHZkSy1DbHhvTWN2eUs4c01VbGo1Q1FGY1VMZTNteG1lTGFsemU1V0dTUVRqQXRCNnlaNDJuTlFHalpKd1Z4Tjg5aU5kQ1pwMFB6QjdFLU0weG5Hc3FK?oc=5",
-   "data": "2026-12-10T12:03:36.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
