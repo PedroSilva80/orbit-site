@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T10:36:21.700Z",
+ "atualizado": "2026-12-11T11:00:31.216Z",
  "agendaCal": "2026-12-11T05:30:30.996Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "18rhhpt",
+   "titulo": "TGA 2026: GTA VI vence Zelda e é o Jogo do Ano",
+   "fonte": "Project N",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSWFqakJTekZXV08weGpwUHp3bU5rYnBpUjl3YWNDb003MTdyM3VDdTFLXzhvdTA3V2FMZXNLNDZxSEY0NUhWbWZRSnNjc0JsOXpDX05FS3NPTXpyZm9zdGlBNDJnX3VqREF0MS1ubU82YXlkQWUyWm56Rjh1aThvMjhTRmNxYkxwS2JveUN2cw?oc=5",
+   "data": "2026-12-11T10:35:21.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1w2p7wi",
    "titulo": "Investidores repercutem votação do pacote fiscal e IPCA; Ibovespa em dólar sobe nesta sexta-feira (10)",
@@ -138,6 +150,18 @@
    "data": "2026-12-11T08:49:59.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ya6zql",
+   "titulo": "CVM reúne B3, Abcripto e BEE4 para debater ações tokenizadas e Piloto DLT em 3º encontro",
+   "fonte": "Livecoins",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZE01TzlaaUYwZXJONDZoeTYyTWc1MUt3S3VFdGJjTFF3dUpyVEhVTGttN2dBLWxBSVZqellwbzZqY1BFMUpOMmxuTEotMXJmSlhkTjFTdEdySW5zSGdwTGZpU0UwQmNicTRRbUJad3B0UEd0V2FFcEtUN2pBUTdkeGpKMmxUM252clpra09jOTdaZkdNLVZGNkk3QVdOXzRYZF9wb2R5b2NDX2Z3NHZINnJDNjdBWUhY0gG4AUFVX3lxTFBkTTVPOVppRjBlck40Nmh5NjJNZzUxS3dLdUV0YmNMUXd1SnJUSFVMa203Z0EtbEFJVmp6WXBvNmpjUEUxSk4ybG5MSi0xcmZKWGROMVN0R3JJbnNIZ3BMZmlTRTBCY2JxNFFtQlp3cHRQR3RXYUVwS1Q3akFRN2R4akoybFQzbnZyWmtrT2M5N1pmR00tVkY2STdBV05fNFhkX3BvZHlvY0NfZnc0dkg2ckM2N0FZSFg?oc=5",
+   "data": "2026-12-11T08:44:34.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1812,30 +1836,6 @@
    "cat": "Resultado",
    "empresa": "",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15cwwmb",
-   "titulo": "DeepSeek mira IPO de US$ 250 bi: o teste de Xangai",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS0xRTHc2TFdnc2pPUUJYMXpobUhmb3E0VFBrQXNWSWNyblVjM0wtaXcyNnF1b3ZadVNVMVFGR3hsemF2MTdGQU8yYnJNcG5NY3Ayak95cmo2VVVDVlJPOXZEeXdyWElrSzdSRWhZQ2U4dFAwcVZlNUMxT3l5QWxJc3YzNG1xOHhzTm1FM3dfVkdORjJEQjNDREotRQ?oc=5",
-   "data": "2026-12-10T12:02:51.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ye690s",
-   "titulo": "Dólar opera em alta, de olho em inflação dos EUA e pacote fiscal no Congresso; Ibovespa cai",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rRzMyblRuUTRkUHRoUVl5MmFSdHRjY3RnSnpoQTNkV29zdUJOb193bi14bjIzVHAySmFKUU9uSjB2TWRQVFZUb0FSZklWc09lX09LY19Telkyd3VnRHNBTW9OY01qMUxnaXh2ekF6RU94VVhNam83ONIBhwFBVV95cUxQbk43VkJ6aERybWlid1h4aXpJRlJwMF9fWmx4b3ExUlBXY2lseGp1M3Jka0RORTlLeEVSWmotLTU4TmQ2Q1drcTdMZ3dYUF9JTGo1RlY0cklvSC1lLWdJcVZhcTVNZGx3Y3FWSVZCdGpzZjR6OGY4bFNrcjdkU0J5aWo5VUs2ZXc?oc=5",
-   "data": "2026-12-10T12:00:20.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
