@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T06:30:27.436Z",
+ "atualizado": "2026-12-11T07:30:26.952Z",
  "agendaCal": "2026-12-11T05:30:30.996Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -54,6 +54,18 @@
    "data": "2026-12-11T06:00:00.000Z",
    "cat": "Movimento",
    "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "153iqtq",
+   "titulo": "Copom anuncia a Selic hoje, com mercado apostando em pausa e dólar no maior valor do ano",
+   "fonte": "diariodenoticias.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFYxSHh0T3lmQmlza3V1a2x1WEh4RkRuQ0VnVWNlN3RWZy16ZEFSTEIxMDNGUk9JSDJSalZjVkhTOTVJSnhuRVUxUWhrNTlzT3NhNjRvU2puY2piNU1JTXpOTEN2cmV3M3hIUGtFU3JOSjdKdFJYRXNpS29NZlBMa08zUG42M0pZclVaczcyYURYZEpwbHlmTWdYMU1WQmNHemc?oc=5",
+   "data": "2026-12-11T05:50:11.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1825,18 +1837,6 @@
    "cat": "Mercado",
    "empresa": "Nvidia",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "7odgef",
-   "titulo": "Petrobras diz que Logum chegou a ‘ponto de inflexão’ após anos de prejuízo",
-   "fonte": "Visão Agro",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVnhZUjlZTlFoTWpORWR3OXVjVGd3N1Z5ZUJZZEg5NFB3RElGLTAxRXVpbmZiVm1jYldnM2RuT3kzdDRPc0FjeWJYS0QxaEkyZkZFclpTWEdmQ1FBNHJPSUtsX3ZNV3NhOEY5WXNyZkFyb1ZxR0cxMFB6Tk80VW9nZjY2SUFCUjRqdU4yc3FkMktyYkxVVF91QUZqTkNibjA?oc=5",
-   "data": "2026-12-10T11:06:12.000Z",
-   "cat": "Resultado",
-   "empresa": "Petrobras",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
