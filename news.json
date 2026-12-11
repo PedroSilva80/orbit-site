@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T21:30:28.002Z",
+ "atualizado": "2026-12-11T22:00:31.154Z",
  "agendaCal": "2026-12-11T18:00:37.302Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -51,6 +51,30 @@
  ],
  "itens": [
   {
+   "id": "yibk55",
+   "titulo": "Mesh se expande no Brasil com aquisição da Aurex e acesso à rede de pagamentos Pix",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBocVUyTExGWkZpdWx1N2NMUHlFOU4ycDl3ejdsYzM4TElmTG1SSjdDRGJpNTJxa0xuNVlJMFVNMjNNWWpLeW9yYmljS01BY3NpOTJxbFk2eVJ6RnI4VUhRbmhmSXdIWW1MbWFWVkpRdw?oc=5",
+   "data": "2026-12-11T21:32:38.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1irf1ke",
+   "titulo": "Ibovespa fecha em queda pressionado pelo tombo do petróleo, com IPCA e IBC-Br em foco",
+   "fonte": "TradeMap",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lNHZEMmRBeEpLUEtyeWtkS0lCRW13ZnZ2OEh4RXZTbGNqNHFDeTRCUU1aOHU1MThjX0k4dlViZUVGZUJ1Tm10WlE0Y0pDVWtoYVNGN2dlSHY?oc=5",
+   "data": "2026-12-11T21:25:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "b1uhyk",
    "titulo": "Ibovespa fecha em queda com inflação e ajuste fiscal no radar",
    "fonte": "BPMoney",
@@ -95,6 +119,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "k5gu97",
+   "titulo": "OpenAI lança modelo GPT-6.3 Astra e amplia uso para assinantes - IT Forum",
+   "fonte": "IT Forum",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BajVYSEpmQ2o1ZVZraDNIdVVzUVNkMDMyY3NzamE2WTZsbXg1N2FrU0t3VTlsRERzUV95amJ4ckd4ZXpJS2FSZkdpSF9uQzBIX0hLZVQ5T2FiZmRnbENWMjZDMjEwZzlEZ3JaUDhuNUVBTzNReFVGcVFn0gF6QVVfeXFMT0FqNVhISmZDajVlVmtoM0h1VXNRU2QwMzJjc3NqYTZZNmxteDU3YWtTS3dVOWxERHNRX3lqYnhyR3hleklLYVJmR2lIX25DMEhfSEtlVDlPYWJmZGdsQ1YyNkMyMTBnOURnclpQOG41RUFPM1F4VUZxUWc?oc=5",
+   "data": "2026-12-11T20:45:34.000Z",
+   "cat": "Lançamento",
+   "empresa": "OpenAI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -410,6 +446,18 @@
    "cat": "Risco grave",
    "empresa": "Meta",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1539mx3",
+   "titulo": "Timbó lança plataforma Alerta Vale para fortalecer a prevenção e aproximar população da Defesa Civil",
+   "fonte": "Jornal Café Impresso",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdmFEd19SM2tvX1hsa0hIV1U2bXFaRFEzMHh6WXM4NnUzdkFZYnQyY0xJUmhDUk1aMklCZS1jMUJlcklZeE1famhqOXN3YmlPTV9iRGtaVlo1NnJKbzRmQkUwVGZ5cHlxUWllSlpkNEJNQnJLTGoxb0psVm03NUlkd1FNWkhWSTlhSEJnRkM1Q1BWQ1FjYVpjTHI1RHVvUlhSUldJWEROdkNVRDRnWEF2M3ZfSWpMTFREYUtDbURfQnR4eFJiY1JycnVMQXAwcDhKWnJsLXFxM0pUV3Nia0lhMkc1QmhCOTlTaUcxaG9R?oc=5",
+   "data": "2026-12-11T17:25:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Vale",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1805,54 +1853,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "wwzvsu",
-   "titulo": "Microsoft lança MAI Code 2.1 com desempenho do GPT-6.2 Astra a um décimo do custo",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNEhZQVNqVzFhMXRveGtxODZNUVRNV3o2Y1VpWHVESWZNSlNTRXF1bF9jeWNsMnVSblJ5MW8xRDV0TnRIQnN3TmJfdXdyWkNqdlRQU0pEVEZfbHlOYXZVSkhjWi0zRWlOUHlkZFpMcVZDampPLTRCMktqVnNHOTBpQ1NfZ2x6T1VvZFNwZGU4T1RIWkZHQ2ZrS25B?oc=5",
-   "data": "2026-12-11T02:15:33.000Z",
-   "cat": "Lançamento",
-   "empresa": "Microsoft",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "fjbt0",
-   "titulo": "GTA 6 Online ainda sem data: o que a Rockstar diz",
-   "fonte": "Real News",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlNHN0OWJDaU10cWxtVm43LWJxNmlmM3ZSU0JaUnNuV1V2SXdvdVQ1alhYTEhjVGZYaDNNa09UenBDNmlBVlMwMThnQVVVc2hLZWJ3VmlWdWg5ZWZyQVlReE4xNmpxc0k1a1gwTnRIaWNvQl9I?oc=5",
-   "data": "2026-12-11T01:59:21.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "qq8loc",
-   "titulo": "Manni L. Perez, a Lucia de GTA VI, vence Melhor Atuação no The Game Awards",
-   "fonte": "GameHall",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV1VjYnhuaDlXdm9RNzNNYWdZd2JGMW9VQmFjaXdzb0ZrSGxwQm1PZ21TZ2ItUmFnbXJXT2YwUVNwR0FZRjlwa1hGakh0OWJ5Um85cmY4UW5mc0lSN1lUbTZ3eVlnVzdielByQkk1NzJvb21ZSEJlTUU4NElqX3pVNXZUVmhMQ0tfZVHSAZIBQVVfeXFMUFdhblVJMWpobHFYZlF3X25aTWs0bFpNdllxLU55RXBublBkb1RQOGVsR2lSNHZEVHpzaHVzNkhIT1gyWEVXTmwzeVdKRmdZMzBPTUIteGd2M2JtVkJiN2RaUTlLTmdITk5ULVUxOTdERHl5a1hpYUJwOTl6XzdnaFdUQ09rNkRlQTgyczd2LXNHbUE?oc=5",
-   "data": "2026-12-11T01:47:38.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1qb290v",
-   "titulo": "“Hotel Transilvânia” ganhará série spin-off na Netflix; veja detalhes",
-   "fonte": "Tracklist",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ0hhdlhnVlpDcktpVGpmc25wNkx4R0JrNTF0bHFHcGlkSk1iYS1Cd002WV83QmIzN1p4TkNrbUpWdFRBekpidERtOXBRQVdNZDB6NUVZS0JZaDNwM1lad1NXaHB1UTM2S1hfdnlSWFpIUHdiNVVhemx4djhsTFczM0Q3RTNic0p5YV9yS2NYalotdmw1UFNn?oc=5",
-   "data": "2026-12-11T01:30:33.000Z",
-   "cat": "Corporativo",
-   "empresa": "Netflix",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
