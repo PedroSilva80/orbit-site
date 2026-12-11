@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T08:30:25.421Z",
+ "atualizado": "2026-12-11T09:00:33.924Z",
  "agendaCal": "2026-12-11T05:30:30.996Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "9v0r1y",
+   "titulo": "GTA VI feito à mão: o que negócios de periferia aprendem com a Rockstar",
+   "fonte": "Espaço do Povo",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OUnpzSHlPdDRKUThnUWxna3BtdHBzVERmTWExS0twYW1CcmktdDEzdHpBVTEyeDJEem1KS2NqcGNKeE9XTHFjZTU5N19FMTA5aGR3TmRDcHNIV2JFaEQ4dXVKdnJuVURLWTVMRlhkLS0?oc=5",
+   "data": "2026-12-11T08:49:59.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "q6ggb1",
    "titulo": "Ibovespa hoje acompanha IPCA, prévia do PIB e discursos do Fed nesta sexta, 11",
@@ -1825,18 +1837,6 @@
    "cat": "Lançamento",
    "empresa": "Take-Two",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "s35jz2",
-   "titulo": "Emissoras francesas TF1 e M6 retomam plano de fusão em negócio de US$ 2,1 bi",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQTRGUUhqSGhZUVoxYXBMRDdsYVNtWldvdGU5WnpBaXpiSk9lT0Z0X0F5VzJMZlJabDBqbkZKR3daY1NYMlBsSUdQcWhqTmpFeU5DdGxTVUYtWHYtQ190dkxjc2oxYVBndldNeEY2THRVYWVnVDFDMmhESy1wdUg0ampmZVF4LWtQVG5DVGEwdzhwZm9keFVhbzR4Y0JZc2VEOXNEOVFUYU5FYzBBbUFlS0JTZTVGRDhXeXRkZThBeDZqYjhSdERVdjJn0gHYAUFVX3lxTE05UUN5RHBfN01pci1mdWIwY3Y2cW00M3NqU09Vbm9vMXhHSTJMSHpxWXByeVk4cTdtTk4tVGFuLThOVF9iMlhmT0V3djFXbDNyNkcwQi02OFRMbDFCOFgwRGRnM1dRYWZPM2VlSGlhb0pvVkZOalVRZXZlcVlldDBnZlhhdXVYeldRME4zOEVJUGI2OF9iS3dJV09vekVyNG9zZlcxbGJEV2dXaU1acTRmTzQ3NzlTVjlOVy1YeVhhQXpGTTQzVHNIWjIwcjVZUWY5d2NINzJQWA?oc=5",
-   "data": "2026-12-10T11:26:19.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
