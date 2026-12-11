@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T16:30:28.928Z",
+ "atualizado": "2026-12-11T17:00:38.307Z",
  "agendaCal": "2026-12-11T12:00:36.987Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -50,6 +50,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "rqyzqt",
+   "titulo": "B3 (B3SA3) permite negociar cenários de inflação com contratos a partir de R$ 0,01",
+   "fonte": "Suno - Investimentos Inteligentes",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hYUZYbi1va0tXTW9uNDNqOVo4cVVDZlFVZ2RUd3kzNnIyc0kxT25wWVBocGpoT3gzc2dYV1ljc3QxeEdQOGphdi16R1FvZENPMkZzN3I5OEl4YmNqc3ZiSUdjUk9wcXZiZGJQOEpqbmpqSjlpU0hRTUlreUN5a2PSAYQBQVVfeXFMUGx6NHZnTUxnQjlES3ZURVR5RXFqUGdPWnZnU05NdURIOW9XbEt3aGpzbHIyenktb3hZbkgtd1F3OE1YWk9kZXFMTW5SRFdBSENUR1I0N0dFSmlVYWNsRjlyV25iakRidFdDdE1mRHlXQnJhZi02UmUtWVZCMGRpNnBBMmt3?oc=5",
+   "data": "2026-12-11T16:30:10.000Z",
+   "cat": "Mercado",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1450zdo",
    "titulo": "Dólar Sobe com Decisão do Copom, Pacote Fiscal e Inflação nos EUA em Destaque",
@@ -111,6 +123,18 @@
    "avisado": false
   },
   {
+   "id": "1smjmcl",
+   "titulo": "Google lança agente Gemini no Workspace com minis e suporte a Claude e OpenAI",
+   "fonte": "Paraíba Business",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEJjOU4wVFpscjU3Uk1qenR3TDNfeXo1cVdMQ1VmV1NHZFY5dXFzRlRiaXJMcldzOS1kTGo0WjBJZy1XeVlKZmMxY1lKMmhmYU9mZ0JLaXJOZy1xUThqWjg1d014TWlsS2IzYWp4YjAtSnd3N2tqR3I5M1p3cWFaaHVYbGJueVN0V2p5RXl3emktVmVrUkVjbmU2WWppTHRLUFZmdFFPbVhkOURXNGc?oc=5",
+   "data": "2026-12-11T15:40:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "pyempe",
    "titulo": "PF investiga possível ação criminosa em incêndios florestais no Vale do Jari — Polícia Federal",
    "fonte": "Governo Federal",
@@ -167,6 +191,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "s6ayun",
+   "titulo": "Fato relevante B3 (B3SA3): o que o guidance de 2027 sinaliza ao acionista",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTGRzdmNBM0FUZU9hdHIyM1I4LTlwaWtTQlpVU0pkVWluNnplZFc2SmJQdm1VaHB6QTBLSFJHcU0xYzBMN09aUUZwX0lqYmdKYlZJQkl5ak0zczNMTXNRWU56d050VVhzQkNLWEFST3YwMHpMYm84Yk5BbDlFaFBTZWhCWmJxcGZiYWNZT19QZFFYRjltajZ5MjJfSjFYemFVaVdNdXYxNEVoM0xfMG1UWVdNNWR0V0th?oc=5",
+   "data": "2026-12-11T15:03:49.000Z",
+   "cat": "Resultado",
+   "empresa": "B3",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -323,6 +359,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1751um8",
+   "titulo": "Clair Obscur lidera em prêmios em uma única edição do TGA, mas GTA VI tem mais troféus ao todo",
+   "fonte": "MeuPlayStation",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaTJFRUp1MjFDUTdpMnhyRkhHeXdaSmpWekJFZERXekpHS1JxNHIzNWFTRUE5eW9LWTlTbS1va2VpZU9QbVZUQWZ0ZFdTT25uZ0plMjg0dkJlVXc3MnlRMWh6RFMwMTFtNE9XN09kcjFEZFhaV0xDcG4xM1d0aHFaOXZ1alRod3FtSm1RSW9MZ2JwV2pqUHltR0NFb2h0clU?oc=5",
+   "data": "2026-12-11T13:42:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1805,54 +1853,6 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "6i1m68",
-   "titulo": "De 2015 a GTA VI: o caminho de Carly Rae Jepsen de volta ao Billboard Hot 100",
-   "fonte": "Billboard Brasil",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qZ19wamhJREEzLUN0eE1Dby13a053MHVtdV9scTAxdVY3WWtGQUZvQVBwWURGWmMtODVfbUliTkwxeGVrMFVIdVBJb2IyTHBkZHZ1ZnMycERUelZrbVNmVHJqcWlLV0ZhSVpKZ250T3FISXI0dnFsclRSR0w?oc=5",
-   "data": "2026-12-10T19:45:36.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "41of3z",
-   "titulo": "Produção de petróleo no Brasil pode atingir pico em 2028, prevê Goldman Sachs",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRy04dnNkNXBqR3dLT1hHdEZYc2hvcVVMT1BveFYySWkzQ29jRTlwdjVieU5SWS1fbHBBekhGYnBTVnZKUWxjREFNaExiajI2bUxONDZFMGRXNTJtdUVqOG9vRU0ydkNHdEROT3VsVDJNWFNEbHBISmZDXzFma2MxRGk1MnBMSVdCZHp1X1EzN1doM2FJREpSQVUwSnBodl9hbHZZVm96NHlOakxONFljbTkxeFhZZ9IBuwFBVV95cUxNSVpaSDFLOFVmSjBjQUJ5RmpqZnR5R3FkaTd3Q1BVeTFqWXFYaFkyUHNKaHRfWjBEWDFGaGZYQmZ5cnI2OTF6ZnB2SjVGdVJENDNkYVRmLUNqcHg1dWRza3N5UTk2Z0VhcXpQMGE0U3dXeGtRNUpCOVdFcUFMWUVWbUlwX0k1cjJEN1I2NEdlTEVTcF81T21HTmh1TnRUUzVuM29LNEpiVFAwMGVHOEcwVzRIdWx1amc0UUJj?oc=5",
-   "data": "2026-12-10T19:30:00.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1wdn7t8",
-   "titulo": "GTA VI foi feito à mão: o que isso ensina sobre a IA na sua empresa?",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZTlucGJ3V2NvckVEZFkzYmQxekNzWEV5VVVKYldpRnRDck5mLUlObDlqZXBGeWFvb2pzNkVnZUVOMEtEYkxNMGhCTFFMZUZhdVVNQjdCeERoOGo0UDBnYVRmc19zazhIUlVSOHdFNEVzVndzZE4xcFJQcTNaWnQwWTktY2psSk1VcHYyamtwOGtJMDBYekRpdDVn?oc=5",
-   "data": "2026-12-10T19:11:16.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "e3pqmq",
-   "titulo": "GTA VI no Game Awards: o que o show tem a ver com a trilha de Justice",
-   "fonte": "Site GLP4",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUWVpQmZnLTVKODhpTE5MS0QwUGJoYUZxV1ZMWGNlekNMT2J3NkphSUtpY3VJSXQzdDQ1ZWthOXNMR2gwMnVpekx1MzFfcFVUa3l4NXNoSjFXY2thamd6Q2d5Nk5pMVVJZlo3Rk4weFlHY0pTY3g1bFBGem5qV0dvNGpEdWVwTkRiWURqcXowekdkWjZ1NDd1VQ?oc=5",
-   "data": "2026-12-10T19:10:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
