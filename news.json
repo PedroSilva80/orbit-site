@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T23:30:28.862Z",
+ "atualizado": "2026-12-11T00:00:33.680Z",
  "agendaCal": "2026-12-10T23:30:28.862Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "9vg46o",
+   "titulo": "GTA VI é proibido no Iraque por cenas de violência e práticas criminosas | #JornaldoSBTNews",
+   "fonte": "SBT News",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TSld6cnNQNG84TUQzemV1N1k2Y3FTUlBmbklVaXlBWmplYnZoMjVDbGtNNzBvSFpEbHR1cC1UNHNBY2R4cXc3WDRBS2U5ZHRuMGNQS3FXX3A?oc=5",
+   "data": "2026-12-10T23:50:49.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "15kl0zk",
    "titulo": "Itaú obtém aval para operar como banco completo nos EUA e aguarda aprovação do Fed",
@@ -234,6 +246,18 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796941828859
+  },
+  {
+   "id": "1mkkuzr",
+   "titulo": "Atriz de Lucia em GTA VI é vista em gravação com Travis Scott",
+   "fonte": "GameHall",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uQWRVOFdMUDYxZDdYNWg1VU8tS1ZRdVh5bkg5bWVfSWlBemN2RWhGa1ZweF85NjRHRUdXd1gtYTdKM2ZTR0RhdFdjVXpZQUtjbHhvU3RiRmRLenZDUXRtaDZBOWVKMFBlZkRiRVN2NUdLYlXSAXtBVV95cUxQNU9JdFhLSkI2S0xFTjMyUGpMQXEySUJvMWU0emdXelo2b05BMWtnd1U0WTJzZnByM3Q5d3ltcUVBOEJCWC1ZSnp5bnJ3MEl2T3pHUGs3dDBlUkphc3BsNlRNR1hrLUpvZmVVczJnUmIzQ0hkVFFDdWE3UUk?oc=5",
+   "data": "2026-12-10T20:45:41.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
   },
   {
    "id": "11ypwk8",
@@ -1820,30 +1844,6 @@
    "data": "2026-12-10T07:17:44.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15hs9q3",
-   "titulo": "DeepSeek mira IPO de US$ 250 bi após desafiar gigantes de IA com modelos de baixo custo",
-   "fonte": "Bloomberg Línea Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOFBxUFMwbGJjb0xtQVRkMTV0Nngya3lQakNVV1FBSThfV1d6T0pSLVZsdUZGZE5yLUxoZ2R0M3ZkVVZla3o0VEZXcWlXSk9zd0pCcFZUbTVaVy1leEVLNkxibjVDaFFJYXV1SXoyUUFIN3VZVjB5MWtsejhxeS13T2tuMl9LRlNNMDhvNnhjZllhdF9nLV9lanQ0RHozdTNKZzVjUFpUcHJoTGlOSnFZbW5mcy1nUzNCaGxjNVduXzZCUVg3cjBZbWhUSEtSUFJSTVU5ZDBDSHBvUVhpVFHSAd4BQVVfeXFMTzhQcVBTMGxiY29MbUFUZDE1dDZ4Mmt5UGpDVVdRQUk4X1dXek9KUi1WbHVGRmROci1MaGdkdDN2ZFVWZWt6NFRGV3FpV0pPc3dKQnBWVG01WlctZXhFSzZMYm41Q2hRSWF1dUl6MlFBSDd1WVYweTFrbHo4cXktd09rbjJfS0ZTTTA4bzZ4Y2ZZYXRfZy1fZWp0NER6M3UzSmc1Y1BaVHByaExpTkpxWW1uZnMtZ1MzQmhsYzVXbl82QlFYN3IwWW1oVEhLUlBSUk1VOWQwQ0hwb1FYaVRR?oc=5",
-   "data": "2026-12-10T07:16:00.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xyaaaw",
-   "titulo": "Apple acelera desenvolvimento do robô HomeView e mira lançamento para o fim de 2027 após temores de adiamento para 2028",
-   "fonte": "www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdGNWRkxnNk5xcnNpZlpGSmlhLUc5ZW04Q3F0ME1BeXoyd1B1MGlZajJsaHc1VmlEREdXcDFaS2VPa0ZzUUwwWWVSRGZwa0FEb0JBTWJfb0hMNmtwcGh0eWd4SjlmbHhtSmkwdmFBdWZFbEIzRlA1clFLblBMX2ZlaXdBcFN2NWs?oc=5",
-   "data": "2026-12-10T03:51:21.000Z",
-   "cat": "Lançamento",
-   "empresa": "Apple",
    "score": 6,
    "marco": false,
    "avisado": false
