@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T00:00:33.680Z",
+ "atualizado": "2026-12-11T00:30:29.528Z",
  "agendaCal": "2026-12-10T23:30:28.862Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -51,6 +51,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1hog54g",
+   "titulo": "Banco do Brasil (BBAS3) ganha ajuda do Senado contra calotes do agronegócio",
+   "fonte": "Investidor10",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZWVFdEtYamdCTzFZSTVTWVQyMmFmeUMwWlJqQmFtQ2VocXhmWFdQYi10V0UzQ0xjWlJsZmZ2akNvdDFqSEJzdEtPd05WOEVnVEl2Q21rLUc3NG1jalFZSG9hbWktNVdFOTc5TkNEMDlVUndDczNxb294ek4tcHJYOTlkZG9vNkFRWi03Z1R2X3RLRzlmbGF2YWdGYnluUHp6ZjNUSG5zN3FDNkRlLS1UbHd4R2l6U2NYc3fSAb8BQVVfeXFMTmg2ZVpNYTFjcTc0blZZdkRubW9MdTVxTUFOZVdBLWdJUlk0Q3dtbnJadHFNWjhzODRkanhSRG9iYS1aVzVOZzF3cTZkc2VGekN5Y2NUb0hVXzhySldkTGt3aUJOOEotWGNxSVBDTTVja1JGQkh2ZkFZc085cXhBY3dmWjJyM2l3ZnQzcW1yVEFMMGJWZmFpbmR1WFJOcWdWSHFzUEUwODA0R3F4cmR6VkNZb0QzeWVHMVRSamtlREE?oc=5",
+   "data": "2026-12-10T23:21:07.000Z",
+   "cat": "Risco grave",
+   "empresa": "Banco do Brasil",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -163,6 +175,18 @@
    "avisado": false
   },
   {
+   "id": "uw14tz",
+   "titulo": "Minecraft supera GTA VI no ranking de jogos da G2A em 2026",
+   "fonte": "GameHall",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OWDdnTFlxaEk2SEExa2hmc0dpeXByWHluZDlwcXRqZWFYYko1WjNDOHpLQndVZnYweHdHVElFMnJpVzZxWi1POTgxQXBwM281dkgxUGlpa0RXd09HYlZTclY3WnI3RjNIZ1HSAXJBVV95cUxNV2xubjZDWlRfSi1RcnduRnFyaFV5eVJDUmpnSk9lczQwV3dmUDF2M0hQMlFsUVJPUXl2QWFOR0lNMU5FckstekE0anMwbERnM1hOal9hWF9aaEQwZTJTMXFaVmpFNnRQX0dYQnJKRGFhSVE?oc=5",
+   "data": "2026-12-10T21:45:25.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "c8trhn",
    "titulo": "Nvidia vê US$ 952 bilhões em ganhos evaporarem após retorno de Jensen Huang",
    "fonte": "InfoMoney",
@@ -195,6 +219,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1fb80ep",
+   "titulo": "B3 e CVM firmam acordo com Ministério da Fazenda para mercado regulado de carbono | Café com ESG, 07/12",
+   "fonte": "XP Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSVVBaEY1cVRsclEwRGR5SUhzemhKWF96WmM5TFNVdkNpbDFrLWF3aWVDVXJaZVZzUmlSTFUwZXduRnNqcDljR3YyQ3VCb3JGWXJpOXZ5eUNpSVE3b2JqY2NIeWprRFJ5bXJFMVAzY1YzeEsxSmlMMW9JYVlySGh4V2oxWnZOQXpCZzRfVjhmR2xLdXdzWjlJRzBQQURpMFVmMXY5Q1IzSGtIMkViNVdMMWZSU2RaeXhHSmE0QmUzM3NLWEpZRVJtM0IxU0UyMVE?oc=5",
+   "data": "2026-12-10T21:23:55.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1234,6 +1270,18 @@
    "avisado": false
   },
   {
+   "id": "15hs9q3",
+   "titulo": "DeepSeek mira IPO de US$ 250 bi após desafiar gigantes de IA com modelos de baixo custo",
+   "fonte": "Bloomberg Línea Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdFNMOGlwaTNVMm1rX2NieU5WSEJFOVctbEJhZ3ZINGk1Y2w3aUZsekRPdEhFdmpJa21nVVZvRUU2RUVxOS11SFVvTHd1TUJHSzlBRU5iTFFKcTZVRE9kQjZaM3dJMzBCNXZ1RWs0Z2w1UUhqei1hTnRJT3Zsd1Mta0g3WDJuTkxQX20zSGlLWFMyak9GOXhNeXlHNGZEZGFjX3J0SlZFb2d3REgzSGNQVlozOTdtVzVrTFpMMlNDdGNBXzR4cHFTbUNR0gHeAUFVX3lxTE84UHFQUzBsYmNvTG1BVGQxNXQ2eDJreVBqQ1VXUUFJOF9XV3pPSlItVmx1RkZkTnItTGhnZHQzdmRVVmVrejRURldxaVdKT3N3SkJwVlRtNVpXLWV4RUs2TGJuNUNoUUlhdXVJejJRQUg3dVlWMHkxa2x6OHF5LXdPa24yX0tGU00wOG82eGNmWWF0X2ctX2VqdDREejN1M0pnNWNQWlRwcmhMaU5KcVltbmZzLWdTM0JobGM1V25fNkJRWDdyMFltaFRIS1JQUlJNVTlkMENIcG9RWGlUUQ?oc=5",
+   "data": "2026-12-10T12:16:54.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "ymkalj",
    "titulo": "Rockstar quase mudou a reviravolta de GTA 6 por causa do filho de Lucia",
    "fonte": "Critical Hits",
@@ -1796,55 +1844,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "6xhoq8",
-   "titulo": "Ações europeias recuam com Fed hawkish e riscos da Nvidia",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUUZkbGExTHJGYktSLTRuZjR3WjRCakZDdEFCU1NxakhpZzVqcC1KR083N1pfNTBpbVlSS0t2VEZGeGZvUUVlcGQ5TktNNTZwak1JWWx3c0hnQTNwc2JOVDhEcHhGQ25MX3BjNC1WdTBoaTJLaXpxRkE1dUhOUUFNcXotcUs3S0xtVGx1Zm9pWlNQQlJ0ZGZPb0JVRmlDejhqdHQ3ckxxWV93T00wcDBUQUd2WQ?oc=5",
-   "data": "2026-12-10T08:04:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "lemqcx",
-   "titulo": "WEG compra 51% de distribuidora no Canadá, na 11ª aquisição desde 2023",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdHEyMjJEeTVDRlhwUlZlSWNDUDBoVDgwT094VTlkTm5pRGY3V3VwY0ZUTnl3Q0t4UHBXWEo5VFVRbTR1OVdab3EzT0V3WEpzNnNSemtRS1FkNi1YSVU4Tkw0bmtjOUtvVk05cWVaMXltd2pyWk1Nc3VENDIybU5kWDJWVWtPYnU0ZWRKUlJiRUlyaTFvWk1LbFc5TGhURG5XcjVnbDJVT1plTnl3UU5YQ1hpS3BYaXNYOWZqUk9teUNhcmds0gHTAUFVX3lxTE5XeXRwN29zSDZ5R2lqZkRKbGZ6LWxZY25GWTBxejF3LWF5cVhHYjdmdW9BTDhNX1JKalBXRDFVZUJGa2ZzVTNCcGtldFFPQ1NyUXRPZGRUejduN3V5WGF3aHBVaHc1bDRnNkhjbnBmSjI2MkdObVktdmxBSWNxVHZtMTlGM3N1R3V1MHJKUTZxQTFkS0k2d1o3R0pIV0ZIV1FrOWFZN2ctVWF5V2ZJdmx6djVNbmZtQ3JOWmFHSmdTREJhZFR5ajlGc3NjVU10WF84N1U?oc=5",
-   "data": "2026-12-10T08:00:01.000Z",
-   "cat": "Corporativo",
-   "empresa": "WEG",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796896831316
-  },
-  {
-   "id": "ncqgrp",
-   "titulo": "Ibovespa mira inflação dos EUA após a Superquarta. O que está em jogo para os juros?",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOGZUS19mVVpOTTdqeHg1NUFfbWJ2anhkQ0prYVRaWDlwWVcwRnNXM001X0Q4NUptUThzQkdIOFFnSk5zVTVESkliZTJUaGlYbEdsY1pLQ1ZNVVVTYUNMaU00NS1kNjVsZjJpbmtuRl9fWDhXeW96d2d4aHBNRUFhM0J0Mm0zQ1RvMV9BTVBienhjMm5vT3hBX1dQelUxMHhjZWxPZ0twajVVSEdoT1RWTHpudkVPNkZHREViRHp0eU5ZR0VkME4zSzA1MF96V1RJVU10dEZ5b09BNU05dk5KU2lHQQ?oc=5",
-   "data": "2026-12-10T07:38:29.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "177nbe5",
-   "titulo": "Travis Scott acaba de se juntar a Manni L. Perez, a atriz por trás de Lucia, para um clipe de 'GTA VI'",
-   "fonte": "Hypebeast",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMEZRbllnTHk0djd0SGtYNFRlRk5FVUJKY2FNTFhYeldlZ09Za3RrNTZ5SFF2SG9rNUdwaHpSaS1rcUxZczkyLUlKSGt6ZXFkOFE5OGt0OG5KSUhySVdydHNFNUxCazN5SFRIV1NhQXBsWVE2RmVXcWdfbmc0ZFJSbnhlVlY4VGN4eVdGY0djWHlVVFN2Y3pfSTl5bE9yMmg4OEpGdHd4cTkyeUg3Vjl1T1ZqSQ?oc=5",
-   "data": "2026-12-10T07:17:44.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
