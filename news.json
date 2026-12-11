@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T09:00:33.924Z",
+ "atualizado": "2026-12-11T09:30:26.657Z",
  "agendaCal": "2026-12-11T05:30:30.996Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -34,6 +34,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "tk8w9p",
+   "titulo": "GTA VI e a protagonista que mudou o jogo",
+   "fonte": "Máquina do Esporte",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNUh6SEs0cTJ2LVRSS0NJYWd6NjR6NXNZT2FFYVlZd2E4NFBhdHdibU1WM3diQVZCLU9QbXRoc0VLbExYUHcwcmNSMjNfUEVOQzlHR0dNZG10RWF1c3NQNzA2WXk4N3ZuWVhmTVJIR21SNENhcGMyaTM3dEdmeGQ5bUVXMVFfN2c1?oc=5",
+   "data": "2026-12-11T09:15:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "10bojm6",
+   "titulo": "Tempo real: Ibovespa reage a novos dados de inflação e prévia do PIB, enquanto fiscal segue no radar",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrQm9LQTltWnhZdW12LTBqSU1LcDFwbGotRW9kWERCREJwVXVFYTJRazUwZGV0bFJ4MU5lVUF5a3IyQk9YcFJVYzNRaVZSOU1mbTZQSVNCa2tFaUVUN3NyYVNjOFlOOHk1bk5WdnFyQjZ6RUtCZ0t6Sw?oc=5",
+   "data": "2026-12-11T09:00:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1blxmvi",
+   "titulo": "GTA VI - Manni L. Perez é premiada após anos de silêncio",
+   "fonte": "Korben",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMk9LWktaYTl5SVBsZERJOWlZb0hzbjQ4aEdSSThycXJDMDNPRmpaQy0wYkxXOXJVZHFfY0hJVHQ3U19uWGVwV1RBTkRTSERSWkRRNzU0VE03Z1lUenQyc2dQYmNiM1JJRGJMNG5qcEhsUnNjc3p5ZFI1NG5nLTFVaFlRM3pHVUlIckE?oc=5",
+   "data": "2026-12-11T08:51:22.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "7x6z9v",
+   "titulo": "GTA VI: o jogo adiado mais uma vez... Vê o novo trailer!",
+   "fonte": "Sortir à Paris",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeU5KeGpOZjFEXzRselZfWWJiY0pnVVV0RVA0Mmp6b2c4dk8xNnZaUjBtZVQxTHB6M2trZTVvUmk0M2RMQjdBZFltU0F2VG9tZUFNRGJFV2VvZmxESTctSEFvU0pXWEJMV19Rd182bE8xbUo2WkxPcmVqdFlQWDgzcFRhc1dETG9MU1JnSnZpZkQwdmh1WDBnZWE5U2pKQW1CazhUdi1McVJDbExwRFFTYmQ4OEdmb05aVTNvTmk3cnZNRDA4VmhvaEdVakVfbmtR?oc=5",
+   "data": "2026-12-11T08:51:20.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "9v0r1y",
    "titulo": "GTA VI feito à mão: o que negócios de periferia aprendem com a Rockstar",
@@ -1516,6 +1564,18 @@
    "avisado": false
   },
   {
+   "id": "1t081fx",
+   "titulo": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
+   "fonte": "Gazeta de Palmeira",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUWFYbHotVHVxSThXN3ZfeUtuZGRnb0ZkTGRjeWtnbU85TmRIbjVrclE5T0JlU2MxdTZUbHB4YkctYTRlc2dzaHVMRVhlZFRDVWVXQUVyMGw2ZVJxeEtFNHBpa3lPS3A4RGNvX1NMRGNxRlhRUGZXSnM4TFhybmhGcFB3Y1lUMlNsRkZ4RmdzN19WMHNYcEtpbUU4Z1k?oc=5",
+   "data": "2026-12-10T13:04:50.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1l7yspd",
    "titulo": "Rockstar explica por que manteve a reviravolta do prólogo de GTA 6",
    "fonte": "GameHall",
@@ -1776,66 +1836,6 @@
    "data": "2026-12-10T11:44:33.000Z",
    "cat": "Regulação",
    "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "pg1mnq",
-   "titulo": "Mercado vê BC cauteloso com inflação fora da meta e incerteza fiscal, dizem economistas",
-   "fonte": "Revista Oeste",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTHZ2eGM2RVZfUVZaWDkwcmlpNUZlVks4VEd5OTZxSWR6amRxZkRjSUthVWxXdmdsZkZTNXlvRG40QVhIM29fMEU0LVJ2RkFodEhiN2R2d2RvR1hLek5jb1ptM1dtYloycU5uQ1RiVlhEQlEycDB5TmQ2bFo0Tkt6NGFuczJ5WHZHZGFPQ0d0MThmQm9lUk0xYThSWUg1VVlvYzA2c09lZEc5NFJUUm9DOFpRckYzRHA4LUpaU1p3?oc=5",
-   "data": "2026-12-10T11:37:42.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hqak9a",
-   "titulo": "Consórcio imobiliário cresce 37,1% no Brasil e ganha espaço no planejamento para aquisição de imóveis em Goiânia",
-   "fonte": "Expresso 360 |",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaDlwNW1xMUs3Zy1xRXZtVWtZemVoa2dDTUNiMlRZcE5wYkVLNjh3akxNTmxhOUE4dmRTR2N1bG9aRmpyWFlEQVAxT2k0azR4LTdUMjhodmo0X2R5T0djQXN0alVvLWlRSEZjTmFLdkNXWUxvaGY1Mk5jaXJDdF9MVUxZSXIxVHh3aGR1dFktby1CdVZuVk5LOUxFU09zbDZXWVVkOFBvcGVvUTAxWkIyT0lDYkF1VkxkLTJBMUtVNkd0UmsyNjYyX2JPRE5wNURoNGtJbg?oc=5",
-   "data": "2026-12-10T11:29:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ltqgcl",
-   "titulo": "Melius reitera recomendação de compra da NVIDIA em meio a riscos de conformidade",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMUY4WTZNMXdhcnNoQzFBVlA0aWx2ME9HeHFwN1o1VC1UMm9WZkU1eUxybXYyaWNIaTBHTnVHZmNuUFUxbUFUT3pTQXNRaHpRRVF3Rk13dFpOcnM1MTJ4Yi1LTW1lVElTcVJpWWRMcmI3eHgzel9EN0hubmhXQjNrOVBZQmVIMkRkUWRtZVJ0TlFYb1pzSVkwN0VQM2ZpUGRwbVUtRnpuN2JXOE5KVVNxSWdiV0oxdTZMcFR0NWQxZ2tBV0dkTW5JclhScHYxRW9tMzdiYndB?oc=5",
-   "data": "2026-12-10T11:28:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Nvidia",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "h1aofm",
-   "titulo": "Fed sobe juros e Copom mantém Selic a 13,75%",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNVJTMllPTXFDSTBhNXpEejZ3S05pVFBqSHdSaGxwODF0alVtaVJOTFJDVzhGZWhBZEt0OEgwUFc2TWlSRkR4Z2ZkVFpvVG54X2VxSFdJRVpYVVpPTUpNamJWMlhVY3Vma2RnTVVnWU9UMGFaakRzUGlMcUtHUUNncG5GZlFsRGp5d3BZa3RVMXI?oc=5",
-   "data": "2026-12-10T11:28:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "b3rsxf",
-   "titulo": "Take-Two derruba 7.800 repositórios de GTA 6 para PC no GitHub em ofensiva contra projetos não oficiais",
-   "fonte": "oobservador.com",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVThvSDdZMnNGd0RfRWtOTnVhMUFfZFFPUVdIV2VNSXJZNGY1LWVSMUtFRjdQcDFYYXhrUWl2MlQxMndnU2I2S1htaDJRZEg3U0l5QVBYN0k3dWVpMVJ1VFVYMUotVmJBMlVGbmNsNGo0enN3MUx2RVdTR3AwdHVoanhicWg?oc=5",
-   "data": "2026-12-10T11:27:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
    "score": 6,
    "marco": false,
    "avisado": false
