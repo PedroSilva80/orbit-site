@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T05:30:30.996Z",
+ "atualizado": "2026-12-11T06:00:35.699Z",
  "agendaCal": "2026-12-11T05:30:30.996Z",
  "eventosAvisados": {
   "dig|2026-11-21": 1795255227115,
@@ -131,6 +131,18 @@
    "avisado": false
   },
   {
+   "id": "1lgd4av",
+   "titulo": "GTA 6 foi inspirado em GTA 4 e Red Dead Redemption 2; Rockstar revela bastidores do jogo",
+   "fonte": "Central Xbox",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTWRoaEpoWEZSRHRZa1ctQ1NISHpYNWowcTB3Y192S09ibVlFay1DMm5NS3JiQUlVYjdTRV9lZml1Z3hWbFZ3TkxkMUNLLXFnWWI0TjVGS0YxNE9KX2lxNi1JMVIwQ01RWWtQcVhjdVFjNTVwa2RYRVhOVDFfd0dfNUp5OWNqU0JMRjJfM3lXeWx4VUNvODNjb2FMMFpvYXZnVTc1b2prM1JPMzV0S0dHS1JRdnRxT01YbEdPOS1YbUJPR0JC?oc=5",
+   "data": "2026-12-11T02:40:55.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1dib0m6",
    "titulo": "Alinea Analytics estima que GTA VI já vendeu 60 milhões de cópias",
    "fonte": "Instant Gaming News",
@@ -150,6 +162,18 @@
    "data": "2026-12-11T02:15:33.000Z",
    "cat": "Lançamento",
    "empresa": "Microsoft",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "qq8loc",
+   "titulo": "Manni L. Perez, a Lucia de GTA VI, vence Melhor Atuação no The Game Awards",
+   "fonte": "GameHall",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV1VjYnhuaDlXdm9RNzNNYWdZd2JGMW9VQmFjaXdzb0ZrSGxwQm1PZ21TZ2ItUmFnbXJXT2YwUVNwR0FZRjlwa1hGakh0OWJ5Um85cmY4UW5mc0lSN1lUbTZ3eVlnVzdielByQkk1NzJvb21ZSEJlTUU4NElqX3pVNXZUVmhMQ0tfZVHSAZIBQVVfeXFMUFdhblVJMWpobHFYZlF3X25aTWs0bFpNdllxLU55RXBublBkb1RQOGVsR2lSNHZEVHpzaHVzNkhIT1gyWEVXTmwzeVdKRmdZMzBPTUIteGd2M2JtVkJiN2RaUTlLTmdITk5ULVUxOTdERHl5a1hpYUJwOTl6XzdnaFdUQ09rNkRlQTgyczd2LXNHbUE?oc=5",
+   "data": "2026-12-11T01:47:38.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1813,30 +1837,6 @@
    "cat": "Regulação",
    "empresa": "Bradesco",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "oxk2j",
-   "titulo": "Futuros de Wall Street caem com alerta da Nvidia e postura hawkish do Fed afetando o ânimo do mercado",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjdDBKSTN4dVRabWRzX1I4LXVWNlFXMXJOZXdnUmJWUmg1UnJYVUJvOE1KWkdDVVF6RGNkVy1KSGdfeUlVbkVtV1BCTnNsYm9vS0M0UkxsamQwQWxZTEtWVTFieE5sS3UxaloyUzNSWTFZemZXak1B?oc=5",
-   "data": "2026-12-10T10:48:47.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "y96x6i",
-   "titulo": "Após Super Quarta, inflação americana e pacote fiscal dominam as atenções; Ibovespa em dólar cai nesta quinta-feira (10)",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUkxOVXpHbTBmalMyNGJwWVRSYkdJQVhORzd2QWdpWklGVllXUW5fUVB6ZFc5VjdOSm5nS2FmX2Z0a2dSLWpucm15RENHR01kNDZQX0hhNS1jM2QwQkE5N2J3NHhwS1piSUduNHFGa0dtQjdPTkxNU3VJZm9JZ3JOMWYwRWhqT3RTaUpldVVtYUhScnBCaUNVV3Vnck1Yc1lIX0t6bnBnWmd0X2lzcHo2cTA1M3MtdkNBVmVIQ2JLa2xXTEtjbEF2azJ2R1R5Z3NjSDY4U1VJSGNXdEYxV1NXZg?oc=5",
-   "data": "2026-12-10T10:47:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
