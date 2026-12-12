@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T08:00:33.165Z",
+ "atualizado": "2026-12-12T10:00:28.017Z",
  "agendaCal": "2026-12-12T06:30:28.806Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -21,7 +21,8 @@
   "dig|2026-12-08": 1796724037572,
   "dig|2026-12-09": 1796810436862,
   "dig|2026-12-10": 1796896831316,
-  "dig|2026-12-11": 1796983229993
+  "dig|2026-12-11": 1796983229993,
+  "dig|2026-12-12": 1797069628017
  },
  "agenda": [
   {
@@ -34,6 +35,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "19uxydg",
+   "titulo": "Google core update: volatilidade dispara antes do anúncio",
+   "fonte": "iMasters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRFJpUFpyLWROWC1OQmNBdi1xVXphQXNVclBZMzVHNEpqek8xWndieXNGaW5WX2RxdlhoX3FLNXBNVHZ4VFZGRzRkYk1IR2lTSGdHdnpmZmpvMnBrcVVVM3REYXM2WUlzSWMxMW0wNVBhcWRxZnlLc2ZGWlk4NUk5T09xOHd0MnpMMnBmcTNXaEtsNmFvNUc4OXdEQ1NvZ0g3ZUNlaVFPV21TNklk?oc=5",
+   "data": "2026-12-12T09:07:57.000Z",
+   "cat": "Movimento",
+   "empresa": "Google",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "m429s0",
    "titulo": "GTA VI leva todos os prêmios do Oscar na indústria dos jogos.",
@@ -80,7 +93,8 @@
    "empresa": "Nvidia",
    "score": 9,
    "marco": true,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797069628017
   },
   {
    "id": "qygpl6",
@@ -1823,18 +1837,6 @@
    "data": "2026-12-11T11:31:34.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "34go9z",
-   "titulo": "Copom mantém a Selic em 13,75% pela segunda vez seguida, com inflação acima da meta e atividade em desaceleração",
-   "fonte": "Contadores.cnt.br",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSDhkWFBTS0R3bm5lOFJ4VVBlZDctd010bEVDMm41bjFyYnJRSTdOWk9uRzJqTHpVY2tZYzdWTWZDYWM5dHpKRlQzcDVDUVdITFF5OERubm4tT3ktNW44bm0tcE11Z3JTenRsUk9RcDVOYUtuR3NYdzNJVmZqNzhJaDNCdk9aalJEZC1LN0tMbkd1WWt6by1MeEJ3ZkZMT1FJNC10alRucXI2TldqSlFFcnNfYjVtZmR2OElzTU9BeENQVG85UktoUGZRbWxXRkxGbVNPZzRhcm95LUpteU4wTWdjVjM2Ri1TOFFxWWxqYmRLWHFDSEhMLVRCZ3NISncwRmtz?oc=5",
-   "data": "2026-12-11T11:31:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
    "score": 6,
    "marco": false,
    "avisado": false
