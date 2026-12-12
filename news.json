@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T17:30:27.453Z",
+ "atualizado": "2026-12-12T18:00:29.932Z",
  "agendaCal": "2026-12-12T13:00:28.534Z",
  "eventosAvisados": {
   "dig|2026-11-23": 1795428029253,
@@ -754,6 +754,18 @@
    "cat": "Lançamento",
    "empresa": "OpenAI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1rsf3yn",
+   "titulo": "Anthropic aguarda relatórios de Wall Street após alta de 40% pós-IPO",
+   "fonte": "Jornal Opinião",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLVZ5U1BRWWptUzEzVFd5cXRmNG13RXJxLTQ2MzJVWWU3WWNRZVhpX3RDVVVyMjNncUtBYlQ1S1lSNkVycVExdHNRbGtEamIxOGhwTmVtMHR2OW9SZko0djNON1lwNFpMRnJVNHBQTmlxcFVmOEZ5LW5rNUo0ZmR6TEV6VzFvLUp2Wkd1NEVmS19NU3NDcU15NWhn?oc=5",
+   "data": "2026-12-11T20:03:31.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 9,
    "marco": false,
    "avisado": false
   },
@@ -1825,18 +1837,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1yjysiq",
-   "titulo": "Dólar recua para menos de R$ 5,70 após decisão do Fed e antes de anúncio do Copom; Ibovespa sobe",
-   "fonte": "Colatina em Ação",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdFhSY2p0R09BdWY5TWJWaFN2ajladkF3aVZZRTF1Qzd3NGo5VlRieWF5WGthNUFMWXhsZ3E1RXVFRU5SWHFEd2doZUhLcTMtTE5ob1pVcHE5ZVdGS2N3UEdxSS1FMlFmWjZBRTVFUldhWkNmd3hSTFhpLXJmd0llZWJLQWZKVVZhSmZKLWlHc0xXdnlYLXBxSVRsVVRpbXpJM0YyUTdPUWJtMHhiMnJrYTFpQS1PdUE4TjUwaGUtbUpvRUJpeFFyUnY4M05VQ2Jr?oc=5",
-   "data": "2026-12-11T12:37:21.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
