@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-12T00:00:32.462Z",
- "agendaCal": "2026-12-11T18:00:37.302Z",
+ "atualizado": "2026-12-12T00:30:24.668Z",
+ "agendaCal": "2026-12-12T00:30:24.668Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
   "dig|2026-11-23": 1795428029253,
@@ -51,6 +51,18 @@
  ],
  "itens": [
   {
+   "id": "ia0vpi",
+   "titulo": "Apple planeja lançamento de oito novos modelos de iphone em 2027",
+   "fonte": "Agora Litoral",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaU1uR21vSFhzRnBjZm1VQ2plWnYwUzktQUhVVVBYbXAxOHMyV0x2UDdTM0NMcFRNS04yUzJ0NXlxWWV1TFJNdWs4QjU3dUVsNExsWUxGZGRCVjRaeF93bVlNNmZTV1FsRlZuQkRadkg0LWlETUx1d1JhUmxuRnlsdHhBZW9IYXA5eDRIV3RzM1hVdWFXdFNIQ1ZiNThoc1cybDZzWDZBQWdXVGs?oc=5",
+   "data": "2026-12-11T23:47:45.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "13evvcd",
    "titulo": "OpenAI planeja IPO bilionário no primeiro semestre de 2027",
    "fonte": "Agora Litoral",
@@ -59,6 +71,18 @@
    "cat": "IPO",
    "empresa": "OpenAI",
    "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1g8cxyc",
+   "titulo": "Cade abre investigação contra a Meta por restrições à oferta de serviços de IA no WhatsApp | Empresas",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONlZCZmNGcWJESk1DTFhCcXlDajdyZG9JMEtuWWVYd25GMmNsclZKczJ0eTZJN1JqTmRqMU1qdTVZZktmSHdEMUplN2JqalEzbEdUZ2FOa29XUjJFVmxCazJybkxONEJndlR4eUl4R3ZPZzBlbTJFakJZazJOdEF2NnVwOVdJdVlYb2FxS3ZKNjVJT25UN3JCWm5Nd05kaVZMODlQeTJMSlJvTS1HMUF4WjhLaHdlYkZOT2hXY0NWSTA3b1d2TW5YQW9BNUJTcVd4OS1sT2prNkQ?oc=5",
+   "data": "2026-12-11T23:27:39.000Z",
+   "cat": "Risco grave",
+   "empresa": "Meta",
+   "score": 10,
    "marco": false,
    "avisado": false
   },
@@ -131,6 +155,18 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "wq6omv",
+   "titulo": "PRIO, Petrobras e Brava caem até 6,5% com derrocada do petróleo na sessão",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BMzBMSDFyanpMdUk1WTY1Q0hMMExIWjdpSHhhQXBJbW4wMllkY3FHb19lQzJLc09IcW1VRVNpYm5oU3ZBS1pLa09nSHpMNmZJNi1yMXN6WXhULUxaOG5ZOS1HcnI0QnlocUdYSVVtREZoUzIzSjlFaFAxR3d5SWvSAYQBQVVfeXFMTUgtcG5tZU1JaVdkYU1oUEF4UVhWV1VieTVmX3gxZU8yV2tocTdiREd5cTJuTm5hTzZzNDZlRDhWRmllR3BoT3d6d3JvU1NmVkZNOG5qQ1FxcmNUVDRBU0VMc1M0aVQ4MXUyYjJYQ190TDRNaGZERnRqR25JUTFxZTlMcEhT?oc=5",
+   "data": "2026-12-11T21:32:12.000Z",
+   "cat": "Mercado",
+   "empresa": "PRIO",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -581,6 +617,18 @@
    "avisadoEm": 1797013834734
   },
   {
+   "id": "cqcio0",
+   "titulo": "Dólar cai para R$ 5,75 e Ibovespa sobe com inflação e cenário fiscal no radar",
+   "fonte": "Diário de São Paulo",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZWRvR3F1cFQ5ZVIzX2VGWDRVZ010X2ZRaUZ5MUVfdWJ5QkFqMU0waEF2RVhiLUNLc2R3eG5XWnpNTW1yd09SREl0em42ZFdjLVMzeFVxZ0QyYmRmY01kWnBDbEthRDVMS3NhV3MxWVotdWJ2bDJKa0JqM0VBM1lBcWRqaWtmT2ZLQ1V4cGhaSmY2R3ctOUVWZWo2cU5XbEhkNXk4OUtja3FkbkZ2d24xczIxeGZFNmFDRkxQZXFiQdIBxAFBVV95cUxNSlp1Q3J4Zmg1ckpZWWxfQjMxMHlvR3JhdXpvOGotUzBlSVBjNjJMUnZteW1rdmdYQzI2LTBVTGdkd1ZtNmw4akdMSEkyRkRwTzNjV052dVdfQ1JrcnVWU1NIaXZkX2hFUURDSEZOcmZPQXRIV3pmOTJaWVk0Z2NHMWtQNHdxdnlUNy05T0pKZGhRV2w3MExSUjVJd3ViVHhTV0c5SjRPcXlpREdiX2Q1VG80WmVkT0ZXRy1WRFdyX2lPSzlS?oc=5",
+   "data": "2026-12-11T17:44:52.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "scad72",
    "titulo": "Ouça a música \"My Only Vice\" de The Weeknd e Justice, do filme GTA VI, do lado de fora de Vice City",
    "fonte": "Rolling Stone Brasil",
@@ -783,6 +831,18 @@
    "empresa": "GTA VI",
    "score": 6,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "r1wabe",
+   "titulo": "CEO da Nvidia renuncia em meio a escândalo e ações desabam mais de 13%",
+   "fonte": "Mais Goiás",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWWlDcDRFZFc1SEpFNmtwM3dUZlZyU19zT3ViUW5IVjdobkJ2dmZsZjRiMGNSM2Y2YklXOFgzQmdUUk1SSTBYT2g5SV9KNlNGbDNlY3NUYUNndnM2MS05V2RWV2FNS2VONHgxNXRoTjFRRWR0cnIxb3U3eFVNMEJoUzVGaU11NWRQT2ltTVowaEN5OUdWNDRiZjNQZmpGWHFDV1lYM29zcG03ckNHWXpyLUhreTByWVdm?oc=5",
+   "data": "2026-12-11T15:54:23.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 9,
+   "marco": true,
    "avisado": false
   },
   {
@@ -1793,66 +1853,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1blxmvi",
-   "titulo": "GTA VI - Manni L. Perez é premiada após anos de silêncio",
-   "fonte": "Korben",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMk9LWktaYTl5SVBsZERJOWlZb0hzbjQ4aEdSSThycXJDMDNPRmpaQy0wYkxXOXJVZHFfY0hJVHQ3U19uWGVwV1RBTkRTSERSWkRRNzU0VE03Z1lUenQyc2dQYmNiM1JJRGJMNG5qcEhsUnNjc3p5ZFI1NG5nLTFVaFlRM3pHVUlIckE?oc=5",
-   "data": "2026-12-11T08:51:22.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "7x6z9v",
-   "titulo": "GTA VI: o jogo adiado mais uma vez... Vê o novo trailer!",
-   "fonte": "Sortir à Paris",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeU5KeGpOZjFEXzRselZfWWJiY0pnVVV0RVA0Mmp6b2c4dk8xNnZaUjBtZVQxTHB6M2trZTVvUmk0M2RMQjdBZFltU0F2VG9tZUFNRGJFV2VvZmxESTctSEFvU0pXWEJMV19Rd182bE8xbUo2WkxPcmVqdFlQWDgzcFRhc1dETG9MU1JnSnZpZkQwdmh1WDBnZWE5U2pKQW1CazhUdi1McVJDbExwRFFTYmQ4OEdmb05aVTNvTmk3cnZNRDA4VmhvaEdVakVfbmtR?oc=5",
-   "data": "2026-12-11T08:51:20.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "9v0r1y",
-   "titulo": "GTA VI feito à mão: o que negócios de periferia aprendem com a Rockstar",
-   "fonte": "Espaço do Povo",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OUnpzSHlPdDRKUThnUWxna3BtdHBzVERmTWExS0twYW1CcmktdDEzdHpBVTEyeDJEem1KS2NqcGNKeE9XTHFjZTU5N19FMTA5aGR3TmRDcHNIV2JFaEQ4dXVKdnJuVURLWTVMRlhkLS0?oc=5",
-   "data": "2026-12-11T08:49:59.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1p0er01",
-   "titulo": "GTA VI à mão: o que a IA nos negócios pode ensinar",
-   "fonte": "Espaço do Povo",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OUnpzSHlPdDRKUThnUWxna3BtdHBzVERmTWExS0twYW1CcmktdDEzdHpBVTEyeDJEem1KS2NqcGNKeE9XTHFjZTU5N19FMTA5aGR3TmRDcHNIV2JFaEQ4dXVKdnJuVURLWTVMRlhkLS0?oc=5",
-   "data": "2026-12-11T08:49:59.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ya6zql",
-   "titulo": "CVM reúne B3, Abcripto e BEE4 para debater ações tokenizadas e Piloto DLT em 3º encontro",
-   "fonte": "Livecoins",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZE01TzlaaUYwZXJONDZoeTYyTWc1MUt3S3VFdGJjTFF3dUpyVEhVTGttN2dBLWxBSVZqellwbzZqY1BFMUpOMmxuTEotMXJmSlhkTjFTdEdySW5zSGdwTGZpU0UwQmNicTRRbUJad3B0UEd0V2FFcEtUN2pBUTdkeGpKMmxUM252clpra09jOTdaZkdNLVZGNkk3QVdOXzRYZF9wb2R5b2NDX2Z3NHZINnJDNjdBWUhY0gG4AUFVX3lxTFBkTTVPOVppRjBlck40Nmh5NjJNZzUxS3dLdUV0YmNMUXd1SnJUSFVMa203Z0EtbEFJVmp6WXBvNmpjUEUxSk4ybG5MSi0xcmZKWGROMVN0R3JJbnNIZ3BMZmlTRTBCY2JxNFFtQlp3cHRQR3RXYUVwS1Q3akFRN2R4akoybFQzbnZyWmtrT2M5N1pmR00tVkY2STdBV05fNFhkX3BvZHlvY0NfZnc0dkg2ckM2N0FZSFg?oc=5",
-   "data": "2026-12-11T08:44:34.000Z",
-   "cat": "Regulação",
-   "empresa": "B3",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
