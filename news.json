@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T16:30:26.936Z",
+ "atualizado": "2026-12-12T17:00:29.424Z",
  "agendaCal": "2026-12-12T13:00:28.534Z",
  "eventosAvisados": {
   "dig|2026-11-23": 1795428029253,
@@ -69,6 +69,19 @@
    "score": 6,
    "marco": false,
    "avisado": false
+  },
+  {
+   "id": "1s5p0h4",
+   "titulo": "Reino Unido: agência nuclear suspende serviços da Microsoft após ataque hacker",
+   "fonte": "Jornal de Brasília",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaE5vTHY3S21FRzEwU2YzU1VXYTlSYWZ5bWF0NGdCRllNaGZmNGJEd3BOSGpaWXRqM2c5NmJOOFF2SmF3ZzA0bFdub3hyWkpDV0hOWXh2Zk5DQkxSNHJ5b2E0REJmVS1Bc3VSZDRtZUJKdEZiTjhmT1duTzV4VlNGY0lscVBPemRWTFljQzZHQkoxenV0LXJPa25vTUdlUDVkUEE2eUR4LUtUWXdrTGZVbkI3Z1pmeEF4aU9obU1wVG1aYkE?oc=5",
+   "data": "2026-12-12T14:37:55.000Z",
+   "cat": "Risco grave",
+   "empresa": "Microsoft",
+   "score": 8,
+   "marco": true,
+   "avisado": true,
+   "avisadoEm": 1797094829424
   },
   {
    "id": "reraog",
@@ -1827,18 +1840,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796995828350
-  },
-  {
-   "id": "lowbmb",
-   "titulo": "IPCA de novembro acelera para 4,82% em 12 meses, estoura o teto da meta e pressiona a Selic em 2027",
-   "fonte": "BlockTrends",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdERkSFU4VkF4VFB6N3UwSGlaWEFxc0Q1VHlNNkhKX0FyYjhUQk5GNEQzaEc1RDJJX1F1a3BuLUNlcW9VTGppOW5XXzJxeGpUWXdtd3RMUXVPYUsxRXVQRjJQUWdNRWdPLVhneDZUSmNjY2w1YlNfNUZVemlpZVNqMngwSXIyejlaajJacFNxUHZDZw?oc=5",
-   "data": "2026-12-11T12:35:38.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
