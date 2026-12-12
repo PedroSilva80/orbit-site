@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T12:00:29.380Z",
+ "atualizado": "2026-12-12T12:30:27.762Z",
  "agendaCal": "2026-12-12T06:30:28.806Z",
  "eventosAvisados": {
   "dig|2026-11-23": 1795428029253,
@@ -34,6 +34,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "gvm0bg",
+   "titulo": "Cade abre processo contra Meta por restringir acesso de IA ao WhatsApp",
+   "fonte": "Migalhas",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaWNvU3d6SWxIT0g0UEt5SjlXZ2liQ0oxYk9XUXBfZzFsOEx1Mk9NVGF1RUxXUjMteF82NTZpeEtPVUtRb0FGSk84enppRW5TdDh1ZzZyYmd1cE40QXozV1NRLXBCbTdzN1VxZXFDN2xwSW0yOFZBRU5BXzNqTnhNeEpsOHd5MEw2MHlmMFdtajR2a0g3VTV6Ti1nSG9neVR3Wm5aUnprS1cxVGZocUFseGZlTQ?oc=5",
+   "data": "2026-12-12T12:06:41.000Z",
+   "cat": "Regulação",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "yuw618",
+   "titulo": "Petrobras recebe plataforma P-80 no pré-sal de Búzios e prevê produção de 225 mil barris de petróleo por dia a partir de 2027",
+   "fonte": "Jornal Grande Bahia",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZk0wbERpODZIZ0J2TG5PN1RHUnpMQ29hMjY4MTZackVxcVZXVlAxblU5R0ZnSldvWlNlbkF5em00VjFCLTEzTEhta0FuS3lfVHc3b3NZVWpyTTJOY2N1SDBVdUZoRUp3MjZsT1NUVnVWN1pVN0FOZ2xjcDZQMkUwdmVwRW4ya1hjdTRING9jRkhXWHNDbUlzYnRmWTZDSnZIc1MxY3BvTjIxWGZlVzhUYlB5eVhMc3Fzb2xDX05fb2hSWFpDeGhLaVo3TkhfV2dnNTVuc1huN002SmFZcXNTREZoRWk2Zy1BR3pZTW1QeW4xR0lva2I2Q1dtQQ?oc=5",
+   "data": "2026-12-12T12:00:23.000Z",
+   "cat": "Mercado",
+   "empresa": "Petrobras",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "rv6ps9",
    "titulo": "GTA VI é eleito Jogo do Ano no The Game Awards 2026 e leva oito prêmios em Los Angeles; Mina the Hollower é o melhor indie e Zelda vence direção de arte.",
@@ -1813,30 +1837,6 @@
    "cat": "Resultado",
    "empresa": "B3",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1rcbd6a",
-   "titulo": "Atriz de Lucia em GTA VI conquista prêmio de Melhor Performance no TGA 2026",
-   "fonte": "BNews Alagoas",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQkVHSVhXS3dtSXpsVWw0eVZydUg1dVR3SXNqZWFvaGIyVlozT092Sks3QUJmaVRwQlRyZXdkX2xkM3JxZXhvaURYdFVhMFpCUkFlTTdMLXdmb1lJRGFiVHFwWEpZZThtZ2l5d3BiZnlQOEFmRTd4Q2tVX3F6SDUtbHhkS3Z2MlNKUVN1THdsZDZueDRHZG96TkhuVUNDZFZ0SHdBOF8xM2YwTHBnN2pGRFhxamtsQ3JiNmlMRkNadHNfQk9iUXVLUG95WUljRU9RSlHSAdcBQVVfeXFMTnJyYjJFOGd4MVhSeWpMWGdqcV9FOWNLc1UwZ3hMMnVRLWpab3JacUxIbEVxeE14QXJMNGJMZ2RwWGFSSHQ1MEtYNHY0TFJqazgzZVQtVG1xRTVWZlJaczNIMWE1eHdWN2RTa284MHNGbUdPbFNtRFBraU41Y0tJaDB2d3hsRjZROFJrZUV4YWlKWEdCY3hHVGxEQy1aR3NGVHdLdU1yOWNadUxjZ3ZUTDRVSWdYRHZIZ1B0VV9CSzNla25WWnJtdFl1YzJDN05KaS1oOEY3WWM?oc=5",
-   "data": "2026-12-11T11:59:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "168nu46",
-   "titulo": "A DeepSeek está considerando uma avaliação de US$ 250 bilhões para seu IPO planejado em Xangai.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeEVNRjZGV2gtUk0tQkhweHF6Q1FabVdfZDM1Zzc0RGQ3R01yeUJQeVdpa1VxZzRXS1c5TlNhM0ZTQkpoNDBlMDNSLTFWTUczb2xKUE1BZWtYQmxCcUVEOWpueTBjME5LWDdVdHJkYldlM3NJd1ZjSE9uVjFnSDhKRXJ6ZVVwRmVTWFlZUHpWaVlZd3BTVWZUWVZtWQ?oc=5",
-   "data": "2026-12-11T11:55:22.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
