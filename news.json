@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-12T18:30:29.656Z",
- "agendaCal": "2026-12-12T13:00:28.534Z",
+ "atualizado": "2026-12-12T19:00:29.532Z",
+ "agendaCal": "2026-12-12T19:00:29.532Z",
  "eventosAvisados": {
   "dig|2026-11-23": 1795428029253,
   "dig|2026-11-24": 1795514432234,
@@ -213,7 +213,8 @@
    "empresa": "Anthropic",
    "score": 10,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797102029532
   },
   {
    "id": "19uxydg",
