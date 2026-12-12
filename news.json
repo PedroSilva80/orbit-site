@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T07:00:29.081Z",
+ "atualizado": "2026-12-12T08:00:33.165Z",
  "agendaCal": "2026-12-12T06:30:28.806Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "m429s0",
+   "titulo": "GTA VI leva todos os prêmios do Oscar na indústria dos jogos.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zNWp1V29XQ0ZpY0xjZ2JwTzBOSXhZYS1sVXVYMFdXZlg5d2ZNdnlHVkVXb19tTkM2SU5fZGNVQ1ppNm16NkpWeWYwVWZhVU1TZERKanh6a0JtRkFCeHRYcEFFbnNDbXpaUHc?oc=5",
+   "data": "2026-12-12T07:56:06.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "qk77oc",
    "titulo": "B3 registra queda semanal de 3% no Ibovespa aos 165.174 pontos com recuo do petróleo e inflação",
@@ -356,6 +368,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1rgbr1k",
+   "titulo": "Cade aprova Petrobras comprar participações da ExxonMobil e Qatar na Bacvia de Campos",
+   "fonte": "Editora Brasil Energia",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNejlsYjJtcHp2WXRFRVlCWUZyeFZmb0p6UFpiTDlWZ0NRaU1uTHFjM0UwbnEwdTU5dFNiaHhhZlgyMVlLemdPajF5dHZFd1FzYXNYa0p6d2lIaEVpR2RUN2Joenk3UnppMVJsX0U5Q3puclhKeDFHMDVjUUVKcDkyVWtObzYxeGsyTnJCVTlHMWpTNWpZRXhQZjJLNkxycHVKLS1TRUFhWkZMelFBVUtR?oc=5",
+   "data": "2026-12-11T20:53:04.000Z",
+   "cat": "Regulação",
+   "empresa": "Petrobras",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1812,30 +1836,6 @@
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3ncur6",
-   "titulo": "Inflação oficial, prévia do PIB, petróleo, pacote fiscal 2, dólar, Ibovespa e mais pílulas da economia 11.12",
-   "fonte": "GZH",
-   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNRDRMcHZid2NsdFRGc2xLQzl4OTlEbkdsUUpNV3dRVzRzZS1qX2NXMTZ4cmNLSExuN0Q5TktlN0lLQ3FpZHRtcVNQaFRGZUZPZlVXZDFqZGdkVnQyRllWWmJHVHVzTV9XUEpXUW9QcmRYX3l6VHRMVmJpUmJ6WTA3bzVueW1ESVl5ZzdtamVHaXQ3NW96RllqR2VDVU1CRFV0WlZOdVZvazVCS2RFSHIwUE5oMWVyaVMyaS1GT3RSNkFtZFNyYndWNjVIVnM5bGlSLTZKNlNzXzB2TjBPUDcxNzFtdmw5blNJLXQ2YVJidEFuWFozUGNMYjVVLUFIdFctZm1GWXZ1RXFOaFo4UGVoZndLOUg4VDVyRXpwQW9PWTRBNXV4M0NELVM4SXZPTTA?oc=5",
-   "data": "2026-12-11T11:11:09.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "8nwcki",
-   "titulo": "Lucro da B3 fica dentro do esperado no 3º tri, a R$ 1,4 bilhão",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWUVqVTh3cktCT1FMQlRONzlJcEVwbnZwQ3I3ZUdsWFZsM3NHbEtzTld6bENFRFBzM1E4UjJfLXR6dmk1cF9TaG0yeG5JSk16QXMwb0d2eVVNQS1GS3lObXQ4Wk1oTGpMX1dGZGJqSnlrMmQtUERoZ3VMT19CYUxyYTZiRmU5c193MURUckhmRzBwVGQtOUZUVVVZWFhLMGJEcDVKbDhWeGU3UUNSQ0hpSEhmdw?oc=5",
-   "data": "2026-12-11T11:07:49.000Z",
-   "cat": "Resultado",
-   "empresa": "B3",
-   "score": 9,
    "marco": false,
    "avisado": false
   }
