@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T23:30:28.501Z",
+ "atualizado": "2026-12-12T00:00:32.462Z",
  "agendaCal": "2026-12-11T18:00:37.302Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -51,6 +51,18 @@
  ],
  "itens": [
   {
+   "id": "13evvcd",
+   "titulo": "OpenAI planeja IPO bilionário no primeiro semestre de 2027",
+   "fonte": "Agora Litoral",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSDJMN3podnRkQk4tYllqVkJsRE96RkQ5RlJXZjl3UGxveExweFJGVTdRSldWZ3VOR1YyOXhvaHFkSmRlMkx4Z04zVXliVWk2NkJMLURJQko0Y2dmNDZmb3R3bkJpbXdyWjEtYlp6RlhxUmNacl9ZeUpBNHZTRGZVRWhWVGFVcGVlbEJPVWYwYlBVbjI4YzBqdzhOdw?oc=5",
+   "data": "2026-12-11T23:43:37.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "ynoo6i",
    "titulo": "Dólar cai a R$ 5,75 com ajuste fiscal e petróleo no radar; Bolsa recua",
    "fonte": "CNN Brasil",
@@ -59,6 +71,18 @@
    "cat": "Mercado",
    "empresa": "",
    "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "zpgw98",
+   "titulo": "Fundador da Nvidia deixa comando da empresa após série de escândalos",
+   "fonte": "GPS Brasília",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSE1VS3d5NVhGV19TWHVFN2JhM2x4Rjh6Q1dKWWN3UmZERE9CYUxibjRZbUw4dEFySlJzQlcxQmxZVE5RcXdTX2xNSHhFakNmVTk4WVJsYlNsaG5MQXpWNGFTdmphUmNRWEV0ek9zWTcwNDhlWEpZVTBjTWxZQU9hdTFQLUNCbERjMHdWMFV2ZGZHUzNxQlZrRDVuYlM?oc=5",
+   "data": "2026-12-11T22:01:11.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -406,6 +430,18 @@
    "data": "2026-12-11T19:33:00.000Z",
    "cat": "Resultado",
    "empresa": "Netflix",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "l8y7tu",
+   "titulo": "Trilha de GTA VI feita pelo Justice já saiu: veja onde ouvir",
+   "fonte": "GameHall",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kb2VzRGpFM3NiYmctdmxoaFFSWlFqVUJic3pMNktlaXNvbWhpSVBxbEtVOFJvMHpyTVlERnNnb2RGQlJmdU91SThsSGlxbXM0ZE5ocUtxRWtxNDlOMG9pY082bEpkcXNO0gFwQVVfeXFMT01HdVktb1pfWFVzdXZHSEZRSlBIcFc0T3JVZDh6dFg1bGlFU3pMYWN2b3VCQkZKdlN6R1BoaFlydDA4Rm5QQ3ZsQ0xBME45aVBDLURFNVQwVHdGUzAwbDJsUXVLcE1qd2VlSlRiVkE4Yw?oc=5",
+   "data": "2026-12-11T19:24:48.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 7,
    "marco": false,
    "avisado": false
@@ -1817,42 +1853,6 @@
    "cat": "Regulação",
    "empresa": "B3",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "q6ggb1",
-   "titulo": "Ibovespa hoje acompanha IPCA, prévia do PIB e discursos do Fed nesta sexta, 11",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvaEZld2FVVjhnUmlBM2lySTRSQ3JBLUNzWXhpd3lrb1pCaTZjVDJoMDlvUDdvTHpCSk5nOUVqNi1Wcy1scWpORE9OcmpLeThleHpxMXFRemFoLUlJNTVpaFdmc1padkpyREZn?oc=5",
-   "data": "2026-12-11T08:06:06.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "g8n2wc",
-   "titulo": "Do risco fiscal ao futuro da Selic: Ibovespa enfrenta mais um teste após semana turbulenta",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdllhejROMGFLbUx2ZXoxT0U4aWtUNVNjeUptaWFDYVZPUWlNOEw2RW1YTHBwcVRES2s3RldmeHM1WFNyekxaOHZENDR6VzdYRmdsZ2RTamUzcXFfMVBobGdmeUlBV2F3STZ6NWVRZWxXek5iQmdTVkk2MG10QlFvbWpUQ1RyOWxEdFJtaDBBcDZZaEhyQVJ3cERYRk5oSmFPY09TdmttZWhJY2QwOWNwVmtBR3V4WGpJMk50WEZjUWFZM3lVYWV4SFZCM3FuSE1GNk5CYjYzQXhLbkxlQ2pRWndxUGFwSDh1Y1lQVA?oc=5",
-   "data": "2026-12-11T07:37:07.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "a4n15l",
-   "titulo": "Ibovespa sobe e dólar cai a R$ 5,73 com mercado de olho em inflação e tramitação do pacote fiscal",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdllhejROMGFLbUx2ZXoxT0U4aWtUNVNjeUptaWFDYVZPUWlNOEw2RW1YTHBwcVRES2s3RldmeHM1WFNyekxaOHZENDR6VzdYRmdsZ2RTamUzcXFfMVBobGdmeUlBV2F3STZ6NWVRZWxXek5iQmdTVkk2MG10QlFvbWpUQ1RyOWxEdFJtaDBBcDZZaEhyQVJ3cERYRk5oSmFPY09TdmttZWhJY2QwOWNwVmtBR3V4WGpJMk50WEZjUWFZM3lVYWV4SFZCM3FuSE1GNk5CYjYzQXhLbkxlQ2pRWndxUGFwSDh1Y1lQVA?oc=5",
-   "data": "2026-12-11T07:37:07.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
