@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T19:00:29.532Z",
+ "atualizado": "2026-12-12T19:30:03.873Z",
  "agendaCal": "2026-12-12T19:00:29.532Z",
  "eventosAvisados": {
   "dig|2026-11-23": 1795428029253,
@@ -34,6 +34,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1fyi6wl",
+   "titulo": "GTA VI: 10 atividades que você pode fazer depois de zerar o jogo",
+   "fonte": "MeuPlayStation",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeE1TLU1RRkJMTmd1Q0tmZjA4b2xaTlM1Yk04d2p5M3NxZ2JaNVlvcm96dGZudzRYOG5jdU9jNzRvbXY3VVRJVkdQQWl0MG41dFBab1h2QkZXZXlGVWNpd1J6bmtYcHR3aG9TLUhBQjhMYm5BMGJYaTN2M05zQVdCOG9SYzQ2dndU?oc=5",
+   "data": "2026-12-12T19:05:26.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1m1kh6",
+   "titulo": "Ports de fãs de GTA 6 não ameaçam os planos da Rockstar",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRG50NjlXU0xDMjBOZ2Y3TlhIS3p3TmMyUHJaVEU4Q2Q5OWd2ZnZvbTVTSk5rQ2FVRlNjOE1ETl9XT3VvNjk0UHd4S2IzcWdkM254bVFjWkJNNnFJUEFkN2ZacVg0UUdKNGZXVVREZHZLMU80ZGN3bmw5dlFJSTZxcFRCdGZkMjNTWjlTenJuY3NvU1Nm?oc=5",
+   "data": "2026-12-12T18:23:39.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1p9nwju",
    "titulo": "GTA 6 no PC: Ports feitos por fãs estão longe de ameaçar os planos da Rockstar",
@@ -78,6 +102,18 @@
    "data": "2026-12-12T15:57:43.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "otgv5b",
+   "titulo": "Executivo da Rockstar diz que orçamento de GTA 6 não foi ilimitado",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSWtpYzMzUHZ2VWZiZHpEcFNJQkljeHhFZUlsRjRzYjRJQ3ZTeE15MUoyQW9VREl3VWdnZDFvSEN4YXNnRmstM1JtZW9qVHVjQzFfRGZYb0FhWVF0bUlURHF0cW5ab185VGxyZ2ppNnRMbFowM0c0dkVlNjdpbmtXZ2dVRmFDc0EtV1QwWHNHMVp1NzFiSzZrX2pzWFVBUGJkNWlJ?oc=5",
+   "data": "2026-12-12T15:38:16.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1802,42 +1838,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1kv5iyd",
-   "titulo": "Ibovespa Futuro sobe 0,63% com IPCA e fiscal no radar",
-   "fonte": "ISTOÉ DINHEIRO",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVmlsZWhwZU1kaEVLZmluQ1g2NG5ST18zeXJXUmJVVGl1am1IRE1OekR0a2dMdm1LeDR4dktrc2F3VmZXZHc5RW9ZNWhreW53LVpKS2JqNFd2RjYyTE4wT19La3hnZFJZZEpzenBrM0NPckdSbl9fZENYeS16c0VOem45Y3lMUQ?oc=5",
-   "data": "2026-12-11T12:43:46.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "4lt306",
-   "titulo": "Ibovespa Futuro avança 0,63% com inflação e pacote fiscal no radar",
-   "fonte": "ISTOÉ DINHEIRO",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVmlsZWhwZU1kaEVLZmluQ1g2NG5ST18zeXJXUmJVVGl1am1IRE1OekR0a2dMdm1LeDR4dktrc2F3VmZXZHc5RW9ZNWhreW53LVpKS2JqNFd2RjYyTE4wT19La3hnZFJZZEpzenBrM0NPckdSbl9fZENYeS16c0VOem45Y3lMUQ?oc=5",
-   "data": "2026-12-11T12:43:46.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1azs7c",
-   "titulo": "Dólar cai com IPCA e pacote fiscal em foco; petróleo recua 6% no exterior",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTTRIMVY1ckgwYlZ6SHRDRmtieFNMTmV3RXRqMTdxdFB6T09MaU8yMkUyOU5Tdk9yVkJxcXJ6RWU1YS1VbXYyVndBajQta29McDVqMmM3UnB3NUNBMXdIVkdDSk1vbEUxcUJvbzlobFRWd1lkTnVyQWREVWk5LUZsdnU2NFU2Y0pKSlFMVVUtUklJbGpPNXhYcmNMVTAyVndxbnR0U1l3?oc=5",
-   "data": "2026-12-11T12:38:53.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
