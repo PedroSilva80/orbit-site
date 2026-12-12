@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T06:30:28.806Z",
+ "atualizado": "2026-12-12T07:00:29.081Z",
  "agendaCal": "2026-12-12T06:30:28.806Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -272,6 +272,18 @@
    "cat": "Mercado",
    "empresa": "PRIO",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "p1u2mb",
+   "titulo": "META - Bolsas de NY fecham mistas com alta do Nasdaq e queda de 6% do petróleo",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWkNWQldFVF82NDVrRGNVWjFyWmRIWU5CVUxYUU5IbUE2YVFXWldBQkxQZTd6bTlOTmtLXzBsazBxTjBQUHl6bWVxZ0tSY0VQTkNFZDVqRG1BNEV0cFQtOVJJdjVXNzBRaV84WUprT0hKV0NhdmtIZUd6R2NmQUNhTURFUVloZjZCblNGTTRRdERFbUlxb09uRnhMMjRYTThvS3NMUkFfdW5xQmNiUmluellySkMyR0dhVEVhNmV6cUpYa0dWcmhuMlY2ZzNlS0xtUDdVOEV3UQ?oc=5",
+   "data": "2026-12-11T21:31:49.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1824,18 +1836,6 @@
    "cat": "Resultado",
    "empresa": "B3",
    "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "9rutge",
-   "titulo": "Google lança Gemini minis, agentes de IA com e-mail próprio para trabalhar em equipe",
-   "fonte": "Canaltech",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQU9OLXVxR1BqNll2alpScXhBRTlvZjZ0RldsTGkxZW9ibHZBWnltQUpHZzJldVN4YnEtQWtIdDdqWWZMUE1tNHFFV2xkdFBZdXRUWEVzYlkwOUhLdVFUWVJ2Z2E1ZnJxaDFFdU5zQ3h6T3Jyc3pDdHJPRGt1NXJTUnJpNW9EZmFlVHpldUlNelZPYVprVnByRHdyWHZhME5hSlhUTWJfQmNubUxpQ25EOVhncnlFbDZsV1dRMmFvQU9IUUoxU0JTTk1CbHN5UQ?oc=5",
-   "data": "2026-12-11T11:03:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
