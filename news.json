@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T16:00:28.459Z",
+ "atualizado": "2026-12-12T16:30:26.936Z",
  "agendaCal": "2026-12-12T13:00:28.534Z",
  "eventosAvisados": {
   "dig|2026-11-23": 1795428029253,
@@ -296,6 +296,18 @@
    "cat": "Lançamento",
    "empresa": "Itaú",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "8nwcki",
+   "titulo": "Lucro da B3 fica dentro do esperado no 3º tri, a R$ 1,4 bilhão",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWUVqVTh3cktCT1FMQlRONzlJcEVwbnZwQ3I3ZUdsWFZsM3NHbEtzTld6bENFRFBzM1E4UjJfLXR6dmk1cF9TaG0yeG5JSk16QXMwb0d2eVVNQS1GS3lObXQ4Wk1oTGpMX1dGZGJqSnlrMmQtUERoZ3VMT19CYUxyYTZiRmU5c193MURUckhmRzBwVGQtOUZUVVVZWFhLMGJEcDVKbDhWeGU3UUNSQ0hpSEhmdw?oc=5",
+   "data": "2026-12-12T00:00:09.000Z",
+   "cat": "Resultado",
+   "empresa": "B3",
+   "score": 9,
    "marco": false,
    "avisado": false
   },
@@ -1825,18 +1837,6 @@
    "cat": "Mercado",
    "empresa": "Meta",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "18anu9f",
-   "titulo": "B3 aprova novo programa de recompra de ações e guidance para 2027",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZnFoVkRaMWZYb1JmWmhpcm1fYS1ZeDlPUHVzX2JCc3Vja3gtT2tqcVFONXp6UHlzZHNRZGxWOHNNS2lCSmQ5N3pVUTVvczJIUlh0OWZwNkRVUnRRUHoxMUZZTzdNMGdnUXFaNVhjN1RRdzV0NUltVXB0M0pTRXRjVmpyX1B6RVlpOV92TmhQbjlaN01Ud3lrWWc1Ukh1SWF1MGJLZ2lYeDA4WFpkbEZJZEVPeVJWYU9qLTU0MXBpeVZvVWlS?oc=5",
-   "data": "2026-12-11T12:34:18.000Z",
-   "cat": "Resultado",
-   "empresa": "B3",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
