@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T11:30:27.190Z",
+ "atualizado": "2026-12-12T12:00:29.380Z",
  "agendaCal": "2026-12-12T06:30:28.806Z",
  "eventosAvisados": {
   "dig|2026-11-23": 1795428029253,
@@ -390,6 +390,18 @@
    "fonte": "Governo Federal",
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQa0ZadmJFUUpUZHBLZ19qVUtCa1J3ajVjVFZjMERNVExGbm1YRE5UYWR6N1B2d1ByMF91ajRmTjZDakhHSkVhY1VjUldCS1Q3X0dFUWFXNU0xZ1QtMDl4QjFPVndHZDVQWlR2WFhKSVdTeWx3T3JqREp0d3pEUl9Pd25tU0VpWE5ZbUtHQVBSelBqQUVseW5VR25jaHVEUndlODAwam1HNVdSZmdMeS16Tml2eTE2WUhKNjdMMEU1Y3JYcmsxQ2hZaUowU1ROdkRHVjFyalhKT1hZcVZjZGJJZXhaRGlMTTlFUjF0aG5WRG9wVFkzMmg2aVNfZ1ExSWpZalBYTw?oc=5",
    "data": "2026-12-11T21:06:28.000Z",
+   "cat": "Regulação",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "9ahwa4",
+   "titulo": "Meta restringe rivais no WhatsApp, e Sinagências cobra cooperação entre Cade, Anatel e ANPD",
+   "fonte": "Sinagências",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3NmNzJDeDNxMG5qOG9IWWowNW5CVmEwaUVJTzNEeENjVG5KZ0JxTTB4RGwxcDBMWjU1YVR2MHNPTnMzTm05VVBOaFNNbnQwclB2dTdNSWxkaG4xTDhPc3l6ZmRlMlQ2djNNa2hrNG1GWllscWl4NnVyVUJDYUVVVVpTRktNRExsOUt1bzNUVUhRVzdoVTVocTdTcERJWUFqa2Nkb05LQlF1Mmh2MDFsNlp4WE5LM0dx?oc=5",
+   "data": "2026-12-11T21:01:00.000Z",
    "cat": "Regulação",
    "empresa": "Meta",
    "score": 6,
@@ -1825,18 +1837,6 @@
    "cat": "IPO",
    "empresa": "",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "10q8xkp",
-   "titulo": "Ibovespa e dólar hoje: IPCA, ajuste fiscal e tombo do petróleo no radar",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZENjSkNuVDZRVkxjeWp6M09LbWdoTFdBWUc3NmQ4TjNqMG5QZzNrYlFSWHEtbEF1SERJUkxsaEE4MjlwRGZNY2k1alczcWY2NzRkekZhVVZWTHY1dm5RcmJWTTI4VE5PZzlIZGFUcjN4bklIQzAxLUZHQnQ0OTJhSHE1ekh3bEZoQTV6aG9yX09RNHRreUxwN3BpRmZzQmJUdTJvT3FRQ1NsZUVuNmhzZ2ltN2ZFN25EMnZXVVBaVHdEN0E?oc=5",
-   "data": "2026-12-11T11:46:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
