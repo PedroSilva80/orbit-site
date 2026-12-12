@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T03:00:35.884Z",
+ "atualizado": "2026-12-12T03:44:46.629Z",
  "agendaCal": "2026-12-12T00:30:24.668Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -35,6 +35,18 @@
  ],
  "itens": [
   {
+   "id": "qk77oc",
+   "titulo": "B3 registra queda semanal de 3% no Ibovespa aos 165.174 pontos com recuo do petróleo e inflação",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWV9WUHVRaHFnSzViWm5EdjMydUhxSjNpWjBxVzh1Q3NUUmNZT0xJdThWbGNqaEV0R0Q5S2NHMTNwa3VvLVZoTnA5OVJWSjEwNEZCWmI4clZzLTVocUFDS1g3VXpDWU5ldF93STlaYXdLbC1IYy1BdGpnVlJIUDZQUWlaaDZocld0b3FzbU05OUtUVXFneVp5QWNNQWlZTlNfdWlZTHZPRFFSLWFQU21qMG9jbm5USVJuU2tnTnVIV3RWems?oc=5",
+   "data": "2026-12-12T03:29:53.000Z",
+   "cat": "Mercado",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "qygpl6",
    "titulo": "Itaú lança renegociação de dívidas com inteligência artificial",
    "fonte": "Vero Notícias",
@@ -43,6 +55,18 @@
    "cat": "Lançamento",
    "empresa": "Itaú",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "wemmh3",
+   "titulo": "Jensen Huang deixa cargo de CEO da Nvidia após escândalos",
+   "fonte": "Fast Company Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVUZiUXV1NGxOREtyc2ttR05QYUNDUmFaVVNWYndfZWdLeFJobnFpVnItRnpUbGtxRGFheG1ZYzJ5VjJNV2l5QzNxbVk5RjNXbDBoZEpxaVduWUZwR3ctUXZZUUlaRGEyLXRzV1BJR2UyM01oRnpFZFNtRnRqWjZBQ25nby00N2VIV3hKaUlnQ3E3M0s2dzQyRG4wOXdGMWVhTlZKMFc1M2tZZDE2c0Fucms5aXNjS2lWYkl3Y0tZZXAyelU?oc=5",
+   "data": "2026-12-12T02:02:44.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -1815,30 +1839,6 @@
    "marco": true,
    "avisado": true,
    "avisadoEm": 1796992228796
-  },
-  {
-   "id": "18rhhpt",
-   "titulo": "TGA 2026: GTA VI vence Zelda e é o Jogo do Ano",
-   "fonte": "Project N",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSWFqakJTekZXV08weGpwUHp3bU5rYnBpUjl3YWNDb003MTdyM3VDdTFLXzhvdTA3V2FMZXNLNDZxSEY0NUhWbWZRSnNjc0JsOXpDX05FS3NPTXpyZm9zdGlBNDJnX3VqREF0MS1ubU82YXlkQWUyWm56Rjh1aThvMjhTRmNxYkxwS2JveUN2cw?oc=5",
-   "data": "2026-12-11T10:35:21.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1w2p7wi",
-   "titulo": "Investidores repercutem votação do pacote fiscal e IPCA; Ibovespa em dólar sobe nesta sexta-feira (10)",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRGo5dFphMmNMMkFrMmtvQ2xoc1VHWGFQMDZQOWdSWjRZR2lkQVQ3cGdqMFFkanFwN0ttUUNjbVpQbDZkeXVCVldnTGxLd1MzZzNKN1BGNnoxSm5SWXF2QjdYdFpoaUx6amQwZWk1cGwzemxyTnhUOWxEZm5WbzRRRXpjRFhleENpY2RVMlZYQWgxWm9qMVJHaTZLYWhrOUtfQ1NLaEdJN095T21lX3JabkRvbFRRRHpqbkxkZ2p1Rm9PNTVaYm5aNXpsUTZ2NnNx?oc=5",
-   "data": "2026-12-11T10:35:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
