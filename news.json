@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T17:00:29.424Z",
+ "atualizado": "2026-12-12T17:30:27.453Z",
  "agendaCal": "2026-12-12T13:00:28.534Z",
  "eventosAvisados": {
   "dig|2026-11-23": 1795428029253,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "2ag0hi",
+   "titulo": "Após 200 horas em GTA 6, gamer brasileiro lista o que a Rockstar deveria melhorar em futuras atualizações",
+   "fonte": "Hardware.com.br",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZm1xZTAxMDFpSUU0dDlQeWVHQ3BBUWQ4TVdlN053Mll1ZngwOXhhLXUydnphaU9kZkRZcVEtR0hTaHZqVjdPenA5TXduWGtuRHJSTUV1M3FuemFPdTNyZlVYRkhRZzhyb3pyZjRJZWpEOXlLRUlRREFxY2dtSTBZLWhBTmNJTEE?oc=5",
+   "data": "2026-12-12T17:06:42.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "lcrw3i",
    "titulo": "Versão oficial de GTA VI para PC deve estar longe",
@@ -1827,19 +1839,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "18vvvcf",
-   "titulo": "Anthropic aguarda veredicto de Wall Street à medida que dúvidas pós-IPO diminuem",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR3JVZ2JmVFdPUjdaV1E0aF9Xa3h5VnlPOWZJclFlMGs2clZrU0xSTzVZUmxva3hLZmxLOEhNOXdqOVd2VVQ3QVlUVzJiUDJGRUZaUzhTSnJUdmF4X0gwUkkyQ3JYODdPUnhpOFluZzhHTjR1MWtGcl84cWNpSWR2dHozMkNybjdBZjRSRGJDQ3pudFltZmlienJObUlFSWoyNHpJN01VbEkzZ0dCMWMybTRsajRtTTFBYUR30gHAAUFVX3lxTE1Id3RQVDI1ZkxnMGVMeUVvcVhqQ2k2SDJCRVBiNmNRYlhFVU5ucDVYS0ljNlZ3Y2FaS1VVNUExblVRRHU5QmFyZzhLaWtjc3d1dXJpMmt0Sk5NLWNfRzN0Q1RJYTBrMExJNjUtbUs5UGx5ZUVVUURDTndXSzZ1WUhJTk9Gd1J3VnFZRlVnS00yYlBDanc5SlozNUFaWHItek5GWXp0SFFLVFRhR2RMNWthRlZJY1pQZngxdHJZQjlpZg?oc=5",
-   "data": "2026-12-11T12:35:54.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 10,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796995828350
   }
  ]
 }
