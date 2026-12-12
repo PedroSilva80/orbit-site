@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T01:30:25.875Z",
+ "atualizado": "2026-12-12T02:00:28.816Z",
  "agendaCal": "2026-12-12T00:30:24.668Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -63,6 +63,18 @@
    "avisado": false
   },
   {
+   "id": "ynlfny",
+   "titulo": "A Deo Ca (HHV) reduziu sua oferta pública inicial de ações em 20 milhões de ações em uma colocação privada, mantendo o plano de investir 370 bilhões de VND na ICV Vietnam.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN3ZYNFcyd1BzbHFGNi1tRXh1cUNyOUJNYzUzOTltZUJoWU1yZ1lnRG80anVUUXh6M01ZSENyLXZ3ZUdYZExiWkdUQzhwMUpzdnJKYjBBSlhkT19zZVRPU2ptMlJUOXdkV3lEUkVId2tyemZfampNRkVxLUcyS3BTNVlDaDZ3Q1hEclJXLWZ3RXhDNUNnZUpaNkpvaFZlQzlqQWRXZU9xS3RDSWpWXzhHTFdCMmFva0ZsaEVLWGlWVTZORWhieGtpcA?oc=5",
+   "data": "2026-12-12T00:57:18.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "ia0vpi",
    "titulo": "Apple planeja lançamento de oito novos modelos de iphone em 2027",
    "fonte": "Agora Litoral",
@@ -98,6 +110,18 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1797039025875
+  },
+  {
+   "id": "1iukn3w",
+   "titulo": "Cade vê indícios de abuso da Meta na briga dos chatbots e abre processo",
+   "fonte": "Pipeline",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWEFzM1pQQTRLTTVSSWRweWNOS05qNFhGZWFpc3dLTTlvVFRHankxUWdVM3hVQU0yUVNRQWtLMnZfUlMwcElQRENjbUYxaTE5eEhGYmVENkcxckx4QkRFdTNEc0NIT1ZFZTJBclluM29MM0FjNUtLUjQ3U3hiQl9VOE9RRy12NUQzS2hFRFBZOGRPNVJBdFdWRGN5VlMtU1VjZS16ZmFFWVVHTWdqRks2Rjdlb3FkVWg4U251Z0N2R3FPZ0wx0gHTAUFVX3lxTE1rZGRmRmk1aGFZM0xOdV9vUmo5WWtuY2szVUxjQldBMkRjdzF1dzhmVHhLVzBwTFFlVnRrVklEWXBkNmpMWHo5Zk1WTWlwcE5Ob29GUXFZRVhHQjAwVFZXeTZtZ1N6Z051YXJTMWR5dW1xOW5rMFY0NFdnYTV3VURMM2ptajloRl95VUwwTkxJZzdidzFGUjRVb2I3Q05BOXFFY2lORTRGY1hKeUpndW4wUWQzcmdfaDRuNUY4LVU4RHNDOEU4SGtIc0ZtelhXb2dHZjQ?oc=5",
+   "data": "2026-12-11T23:19:54.000Z",
+   "cat": "Regulação",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
   },
   {
    "id": "ynoo6i",
@@ -1829,30 +1853,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "tk8w9p",
-   "titulo": "GTA VI e a protagonista que mudou o jogo",
-   "fonte": "Máquina do Esporte",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNUh6SEs0cTJ2LVRSS0NJYWd6NjR6NXNZT2FFYVlZd2E4NFBhdHdibU1WM3diQVZCLU9QbXRoc0VLbExYUHcwcmNSMjNfUEVOQzlHR0dNZG10RWF1c3NQNzA2WXk4N3ZuWVhmTVJIR21SNENhcGMyaTM3dEdmeGQ5bUVXMVFfN2c1?oc=5",
-   "data": "2026-12-11T09:15:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1vwcu7j",
-   "titulo": "Inflação acelera 4,82% em novembro, pressionada pelo aumento de alimentos e bebidas",
-   "fonte": "Bloomberg Línea Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZTNzeHQ4TkNTelVRNDBFX01TbHNqb040X1RsRDhPV1lPQ3NvNm5sNkR6bkdUSlZhVlQybWgzSFJ5OHpieGdYMklmMG1IRzNRcm05aHZsaGRVTS1GSzM1QTdtM0Z0UndtelZUMTRKUHNSYkp5ZzRWVUNIMlRWY1FpTTFrVmxKWTRVSlBQbFFrcG80NUt3OTZzQVlIcDZrRmdVZ2U5cmNES3QzZF9WcnJSQ0I5dGxKS1lYSC04UVduSFJpNUtQNnFGVFljdlRVS2VTLVNZ0gHTAUFVX3lxTFBlM3N4dDhOQ1N6VVE0MEVfTVNsc2pvTjRfVGxEOE9XWU9Dc282bmw2RHpuR1RKVmFWVDJtaDNIUnk4emJ4Z1gySWYwbUhHM1FybTlodmxoZFVNLUZLMzVBN20zRnRSd216VlQxNEpQc1JiSnlnNFZVQ0gyVFZjUWlNMWtWbEpZNFVKUFBsUWtwbzQ1S3c5NnNBWUhwNmtGZ1VnZTlyY0RLdDNkX1ZyclJDQjl0bEpLWVhILThRV25IUmk1S1A2cUZUWWN2VFVLZVMtU1k?oc=5",
-   "data": "2026-12-11T09:10:00.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
