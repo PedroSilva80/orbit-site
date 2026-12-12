@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T13:30:29.813Z",
+ "atualizado": "2026-12-12T14:00:34.493Z",
  "agendaCal": "2026-12-12T13:00:28.534Z",
  "eventosAvisados": {
   "dig|2026-11-23": 1795428029253,
@@ -103,6 +103,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "vip2rq",
+   "titulo": "Anthropic busca avaliação de US$ 1,4 tri em IPO em teste para Wall Street",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSlhvMy1XcG1aQXU0cVFQMTQwVEM3dzNWV1JQV29rX0RzS3NVbXd0eTJaT01jS1JNa0RQU21Kc1lmVUFmb1dXcWJkOWZ5YnhDb1UyczBFMllLc284M0U2cDhqVVkwME9Kby0ySEVDUXdNRzRwc3FHaXJjN3J3c1UxMXBZVzAwTS05YXF2dTBJaHZjWlpEU044aE1pQTlhS2NjZTZtZEdBd2MwUC1RR2oxQjRYWWtKZjdsQ3VscmZxTjlSRkU?oc=5",
+   "data": "2026-12-12T09:23:47.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 10,
    "marco": false,
    "avisado": false
   },
@@ -452,6 +464,18 @@
    "data": "2026-12-11T21:06:28.000Z",
    "cat": "Regulação",
    "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "g2obtp",
+   "titulo": "Dólar cai a R$5,75, com inflação e ajuste fiscal no foco; Ibovespa continua em queda",
+   "fonte": "MundoBA",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM0ZlblhCZE02OU9NWDdIT0tFWUNqaWkwYjBNMnlsZ0huQkFEcDU0WU5XcmVmRXpmaVI2Q1kzakwzQkVQcVpDZFpxWVB0c2pKemRlcUpCajBiU2wxVmZ5bzdfQ1p5M1ctRnNhUU1ZQnVaZG1JY05vMHVHVGg3V1YzLUNDaU9XVmZHZjJWeS1seDA2SE85LWh2NXJ6LVZ1MVdzWHoyRW1GUWZPNzJJSFlHVC1vaw?oc=5",
+   "data": "2026-12-11T21:05:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1812,30 +1836,6 @@
    "data": "2026-12-11T12:17:38.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "6z65vl",
-   "titulo": "Nvidia perde quase US$ 1 trilhão em valor de mercado após retorno de Jensen Huang",
-   "fonte": "Vero Notícias",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFVWWFlTcUppaktfb1BOWEhZWngxb1l6XzRJU29LZGFSbDl2dlBqTTdMWXk3Z0F3MVRTR0VPM2xRa0tyUGRmcTJ1VVd0VkJEaUI0Q3dHTi1xcVE2NGlLcVhHUUM0Y3pKcEFMRE9VMV9LamZQckI0b004d0ZRdzQyMUFwV0dOcDAzYUR3cEJ6ZjJQRjVvNVdhSWt3S3FPOWg4UVdjbWhYOGJDZnZRQUszM1gzNkkxZw?oc=5",
-   "data": "2026-12-11T12:17:18.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1vbh7hx",
-   "titulo": "B3 anuncia programa de recompra de ações",
-   "fonte": "Finance News",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYWlZU1QxUHliWU5PR21JYVUyVTA1ckU2ZExwY3ZWZWt6VE5KNUY5NXFURm5yd0J2VFkyWnRkQzFBRHItcnBNWHctQXdkWVRSRm5OZGUxazQ0NC1laEpiNlJiblFTWWd3T1pyOGFfS2NVeFZxNFUzODNkT2c5RU5jRGx3?oc=5",
-   "data": "2026-12-11T12:16:11.000Z",
-   "cat": "Corporativo",
-   "empresa": "B3",
    "score": 7,
    "marco": false,
    "avisado": false
