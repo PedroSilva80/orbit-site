@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-12T10:00:28.017Z",
+ "atualizado": "2026-12-12T10:30:24.422Z",
  "agendaCal": "2026-12-12T06:30:28.806Z",
  "eventosAvisados": {
-  "dig|2026-11-22": 1795341630768,
   "dig|2026-11-23": 1795428029253,
   "dig|2026-11-24": 1795514432234,
   "dig|2026-11-25": 1795600834137,
@@ -35,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "rv6ps9",
+   "titulo": "GTA VI é eleito Jogo do Ano no The Game Awards 2026 e leva oito prêmios em Los Angeles; Mina the Hollower é o melhor indie e Zelda vence direção de arte.",
+   "fonte": "www.portalviu.com.br",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ1FjaEVteXBXSUgyMjA0LWp6N1A5WGdlVmFJaDZjT2d4eTRaYWNrcm1xNzl1bFVNMmVzcjZUZ0lzRFUzOFlVWFNBT041Ynl0cHZqeXBmY0NxVHlWU1FnbnRBbFFoWVRZMzJCQTJUclh4MWZXT0pFd3lIRHV4QXUySlNKTE1KTllZdTVaWUNNaGtqRVloWi14Nk9ObzdKaUF2NFBneQ?oc=5",
+   "data": "2026-12-12T10:14:37.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "19uxydg",
    "titulo": "Google core update: volatilidade dispara antes do anúncio",
@@ -1823,18 +1834,6 @@
    "fonte": "Terra",
    "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPRGlCQ3JDUDE4NC1CUm15cTdQWHpramVnbWU5NmFyWGpJbXVELWh3VzBLUlNIRnA2cTdZMlR3VWhjdjJFTlF0WnlQYTAwUnRmemFtdlE1M3phaS1ENFNlYUktdmxCUnk3YXhrQ09NSWFXSkl5aUkxN2FoYXRUUjVpdTRxVzZGcFpIQXNJNElrZ0NiaFRqeGo5NnBOYkxNdVh4TWtWQ2NWSjh5TTFjZW9KV2VWN2ozZzZ4eXVwTUxFQ3gtZXhEODlHQUl0RjJXcTN2YW1WclloN05kSVJDb2NMVjBReGU4SlVCWTFmQWF5UFdTQTlZcFYwd3lqWWdjSHFvOXMwcm5EY2cxNEdnTGxYSzZOMFg0SDIzMlRfTGM1UURISjJUUkNVc3dB?oc=5",
    "data": "2026-12-11T11:35:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "o9qo93",
-   "titulo": "GTA VI: fenômeno dos videogames tem ofertas a partir de R$ 418 no Mercado Livre",
-   "fonte": "Espaço do Povo",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd3BZX0J0a1p4WWQzV0o1TE1YUDEwd1FmbFdWczVaX1pXRldhQWZXUE5zck56SWZLRmo1anBzakNKR2tXZEpzYUtrZFZPS1Mxb2tsemNDTXdsTlBVVEFfMmFKZWY2bUowNzNsQkphSFkxX1JLOVJwYTJsQTJCT0RRTGM1eC1EMVdXMFdnOEo4U3NRYVZIMnFiR0ZNUlR5Rk5qb0lQczNpekxDdw?oc=5",
-   "data": "2026-12-11T11:31:34.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
