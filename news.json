@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T05:30:28.018Z",
+ "atualizado": "2026-12-12T06:00:30.653Z",
  "agendaCal": "2026-12-12T00:30:24.668Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -398,6 +398,18 @@
   {
    "id": "17bkctv",
    "titulo": "Dólar e Ibovespa recuam com queda do petróleo nesta sexta",
+   "fonte": "NCNews",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKcDZyVDlqSy1OcmdLdXVkZWc4elhQX2tSU3B6a0gtOUZLS1BxdU5jWG9yT09IaWpjcndRRGxSVHdFeklEUHRMX01YSG9qdVJOR1hzSmEwZEQwNjRwdTVhOE04SENnbnV2eHo1YmVDLVA5alFaQ1E?oc=5",
+   "data": "2026-12-11T20:35:13.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1dgez7s",
+   "titulo": "Dólar fecha a R$ 5,75 e Ibovespa recua com queda do petróleo e inflação acima da meta",
    "fonte": "NCNews",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKcDZyVDlqSy1OcmdLdXVkZWc4elhQX2tSU3B6a0gtOUZLS1BxdU5jWG9yT09IaWpjcndRRGxSVHdFeklEUHRMX01YSG9qdVJOR1hzSmEwZEQwNjRwdTVhOE04SENnbnV2eHo1YmVDLVA5alFaQ1E?oc=5",
    "data": "2026-12-11T20:35:13.000Z",
@@ -1824,18 +1836,6 @@
    "cat": "Lançamento",
    "empresa": "Google",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "k51mnb",
-   "titulo": "O bioma Pampa vale mais que o lucro de uma multinacional (por Denise Narli da Silveira)",
-   "fonte": "Sul 21",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa1BITVVtZ0hXQzkzSXcxWW96azJVb09WNjlVZjRlMUd2NzFYTUZ2YUdrQ0xJYUEzcVpfR1VrTXFPN1prMV9MUzJqbHlIaTQ3U1F1ZjE2M1ViWjhPX25FdGNwcDhSVE9DaEExbUFfaU1RYW1ySld2bHBIQ0tha29mVFlQNlhNRWZnTGtGRlBDZmNFeU9nTzQwd3ItMldHLXBsVUduM3JtWTFFSThicGRTVFhJTENySXQtaVJlRDlHSEw?oc=5",
-   "data": "2026-12-11T11:00:00.000Z",
-   "cat": "Resultado",
-   "empresa": "Vale",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
