@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T03:44:46.629Z",
+ "atualizado": "2026-12-12T05:00:29.543Z",
  "agendaCal": "2026-12-12T00:30:24.668Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -963,6 +963,18 @@
    "avisado": false
   },
   {
+   "id": "1n7vxyb",
+   "titulo": "Jensen Huang deixa comando da Nvidia após escândalo envolvendo suspeita de espionagem chinesa",
+   "fonte": "Mais Goiás",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM3JVQVBYVF92WWtMaDNlQmUyeHJLd2hyamt4RmtKcGdPZE5wV1NkdTExWi1OTE1WSllFS3RaVlJIQUczZjBoVUlmMlhxMkxoODZyZlFzamxCMG9fQUFqd1UwV2VRcVpNUWJ5aVNQMEV1T3g0VzFIaEp1bXRpY3VYOGlFbGFTRThXTEZUaXBEY2w?oc=5",
+   "data": "2026-12-11T15:39:20.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1g6fy2i",
    "titulo": "GTA VI no Xbox e mais: seleção de jogos em promoção na Amazon",
    "fonte": "Olhar Digital",
@@ -1826,19 +1838,6 @@
    "score": 5,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "kihztu",
-   "titulo": "Jensen Huang anuncia renúncia como CEO da Nvidia após crise",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHNuTmxZWkpBZlJTSzFrR1RuTzRYM2E1ZEc3NmwwWXg2LUFxZWRsWmFJQWU2T3RjMkt4RlcxM3BreWN0UmpWM2dxTEF3V2N1M0laLU5reER1REFqWGdmQXNIVFBvVTRPWU54NmJ3SG10aFhULXdHRk5Ga29HckpqTTNBSDFGWkZGdDd0OEdYVXl6NXk2MVpQX1lWMGNBSUFwLWZ2N2ZjNHoydGhxQW5OVWdB?oc=5",
-   "data": "2026-12-11T10:47:01.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 9,
-   "marco": true,
-   "avisado": true,
-   "avisadoEm": 1796992228796
   }
  ]
 }
