@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T00:30:24.668Z",
+ "atualizado": "2026-12-12T01:00:31.036Z",
  "agendaCal": "2026-12-12T00:30:24.668Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -144,6 +144,18 @@
    "empresa": "Netflix",
    "score": 10,
    "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "xxq6jn",
+   "titulo": "Fechamento (11/12) | Ibovespa perde 0,24%, aos 165.174 pontos, em meio ao tombo de 6% do petróleo",
+   "fonte": "InvesTalk",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ESVJSSGZTcjNXRTlDX2dMaVdSVy1hTk1TclBFR3N0d3FFTFVCUlVER1B0T3hjdUFJZ29iLTdmak1kMF9Cek51N0MyVTNuSkQxYXI3U3NNMkhqNHg1ZTBrYU12RFlIc3hjNkRwODJwX0RBZnBVVWc?oc=5",
+   "data": "2026-12-11T21:35:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
    "avisado": false
   },
   {
@@ -1843,18 +1855,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1796999434316
-  },
-  {
-   "id": "10bojm6",
-   "titulo": "Tempo real: Ibovespa reage a novos dados de inflação e prévia do PIB, enquanto fiscal segue no radar",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrQm9LQTltWnhZdW12LTBqSU1LcDFwbGotRW9kWERCREJwVXVFYTJRazUwZGV0bFJ4MU5lVUF5a3IyQk9YcFJVYzNRaVZSOU1mbTZQSVNCa2tFaUVUN3NyYVNjOFlOOHk1bk5WdnFyQjZ6RUtCZ0t6Sw?oc=5",
-   "data": "2026-12-11T09:00:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
