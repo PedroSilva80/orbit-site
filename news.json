@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T13:00:28.534Z",
+ "atualizado": "2026-12-12T13:30:29.813Z",
  "agendaCal": "2026-12-12T13:00:28.534Z",
  "eventosAvisados": {
   "dig|2026-11-23": 1795428029253,
@@ -34,6 +34,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "1p0461h",
+   "titulo": "Francisco Beltrão revitaliza monumento histórico e lança vale de R$ 150 para material escolar",
+   "fonte": "Grupo RBJ de Comunicação",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZGtLbkdBemQ4VWFCRGZ4S0NSQVpOb3ZsTGFMWVBYaDhVUGlzdnV6R2lIS0tVeEZ5RC1HWWtQeHZVNkgxdXdzdm84YUZEendueWdHemthZFR2NTQ3OTgwYTExWktnZXZTQ2lyWXoyWE9wZGl6Z0paVHBCLTk3bnpnaGFQVjBFUzFaVDloWnQteU1KNTNpaGRKb2tpcWx4amdwMTQ4OVFQRWgzejJISkFxUFFB?oc=5",
+   "data": "2026-12-12T13:11:44.000Z",
+   "cat": "Lançamento",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1au5wsf",
+   "titulo": "Meta lança versão paga do Edits para concorrer com CapCut",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV3pWSVlZa1BfVU1icVVJYUVncUhtbmZjWXQtZWNVUDJWWG4zc01xOHh1akxJREptN1NmSl9YcnduXzJ2Y3BiUmY3UVR3ZHJBS2NNZ1FjWHJhUjNqMFNWMWVfaXZqMjBmUnJBaTVOZl9VMy1Ka0ZtZXl1NkRBNDFNUU56cTJla09MWk1zSVNXX2EtNWhqekZYZU00MW9WNEloTUNPRkJwZnhtWG1QSFZBOGlKQzhaOUZCQjNv?oc=5",
+   "data": "2026-12-12T13:03:49.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "75qjp1",
+   "titulo": "Opinião - Ricardo Araújo Pereira: Se os gráficos do 'GTA VI' são bons, garanto que os da vida real são melhores",
+   "fonte": "Folha de S.Paulo",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnpPdjQtaDhmWC1JTVM1S2UySmxGRU5zeEhoSndXR01sTnBzNzJKUDJPT0tLdUpYQUVJZHlDcFVpdGI1ckl5TGRSckxlcGFVamZHNkR6LXkzeXRXTEtwZ3NTWFY0bTc3WXBfYVRmYUVtOXo3ODIxTGhraE51ZjlJMVZ6X2M1VmZtNmozb0pOUlI2YWduUE9TdzdabU1pQThRVGx2ODk4TGVSX0lmU1JzVnMwNGU4aUtoSFdwTGxneEpFOGVIMkJ6MlZwN1A1YVRSbW9sTjJJMXhNV1I4NjRQcmxSdw?oc=5",
+   "data": "2026-12-12T13:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "gvm0bg",
    "titulo": "Cade abre processo contra Meta por restringir acesso de IA ao WhatsApp",
@@ -1801,42 +1837,6 @@
    "cat": "Corporativo",
    "empresa": "B3",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "92ffks",
-   "titulo": "IPCA acelera alta em novembro e fica acima do teto da meta da inflação nos 12 meses",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SeWMzbkJWSzVZUFJxc1pDUEdXVGIwWUNtblppN1ZYeWM3VjNjZGxGNncxVjlWcmhvSEpDR3Rlbjl1czVobzZDLXVMUlI1YUtVVVFkcTlKczlnR0NTTEtLWW5SaVIwMEplQTZTNy1wSDI4elFvUDB3WFJBdw?oc=5",
-   "data": "2026-12-11T12:09:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "uk6yb1",
-   "titulo": "Dólar opera em queda, com inflação e ajuste fiscal no foco; Ibovespa sobe",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5TWpMMVdOXzAxUWtmd29NQzJTc0hLamlkSlJrYWlvaDFWai16ZXlzU21jNV9Ydy14LWRWMzRfcC00bk82S1NuQzA1eE8xc2F3QnFXSTVjVFJRVk9HSTJ5OVpqVmExbjFzUkVPSXN1V09qaXNxOU1qYtIBhwFBVV95cUxQMzh2eGZnYXd2QndoeU1SMWNLdUl3eGw0VVJrMzRjVFVHeUxDalhpT1ZQUXBqbGxGdFB3SUVvV0d6S2V6VlFmejVKd3l6dTdfdEFqckxkV1pxc1ZQODdpSDRWTWJpRU1hcXJiTERNeGdDa09FSllqSnJteGtoVDdGWDJDLVhISDg?oc=5",
-   "data": "2026-12-11T12:00:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "5y9pz9",
-   "titulo": "B3 (B3SA3) prepara recompra de até 195 milhões de ações e prevê distribuir até 110% do lucro em 2027",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYmc5dlprMld6ZFNPZE5UYTZUVXE5UXNaTjFPLURYRUFmdnFSY1BNYUhjVFN5SVFSanAzRzlWeDV3QXNnNEl0NkNmc3VIbVR3LVNSSzBGSDU5MjVuVkpDczM3dTFjTTBMVW5WeHpwdkJYYkRkcEJreFBsSlNjRm9kYWdvYXBpbGRsRzIzbGRYNWJMT1hQT2w2TV9vdG9sNGk3UTJiV2xvU2s5VlhrSGZtME1kdFJWM1c2S0sydUtOTm9GSWlNZjFUQjFGel9sQQ?oc=5",
-   "data": "2026-12-11T11:59:00.000Z",
-   "cat": "Resultado",
-   "empresa": "B3",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
