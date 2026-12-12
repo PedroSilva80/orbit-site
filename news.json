@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T14:00:34.493Z",
+ "atualizado": "2026-12-12T15:00:35.015Z",
  "agendaCal": "2026-12-12T13:00:28.534Z",
  "eventosAvisados": {
   "dig|2026-11-23": 1795428029253,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "reraog",
+   "titulo": "GTA 6: Lenda do metal irrita milhares de jogadores – fãs querem que a Rockstar tome uma atitude",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQN2xWNDBxdWtqYVNlWGtGNFdxM2wyWnJfakt5azYyM3NOX3FteUpDV0NjZm9fbV9MN1d5aG1ROXVHVEdjdUtLTFgzS0g1NGR5MzJKcUp0STFQcDdmdGhpY2FMZG9YaDNVdV84Ym1HSFlPUVJBRnlEaFRyWlM1U2JwU3h2YjBFMGNab2tucUM3N3A1VHVROWpFQmFFV0VuNHNNcXNxVGlUUlF1NFViVzFrMnZmV1hqZ3RFSVI5MWVWUHpxYzJibGw2RUI3SEx3dnpqOTdNVQ?oc=5",
+   "data": "2026-12-12T14:33:45.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1p0461h",
    "titulo": "Francisco Beltrão revitaliza monumento histórico e lança vale de R$ 150 para material escolar",
@@ -1825,18 +1837,6 @@
    "cat": "Mercado",
    "empresa": "Meta",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1yu8dns",
-   "titulo": "GTA VI é destaque no Game Awards; veja lista de vencedores",
-   "fonte": "O GLOBO",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdldZYTR6M1RyQnFIT3F3R0lrcnhzYmlVV0dqVlFFTldyRkVlZ2E0WXVDcC1fVk5xc3VYblRMclFMQjFQNFdMQWpuX180MXFQSWFTLWxLeV9vM3UxdE5PSk96dUlzTnZfZzdqc0RZWXNvVU8xY1dkcWJjbDZLUHl0RjFZVkN4U3dlei1qLWg1T21KeGRjSXhUUmZPYkJWM1FfQXRVTjJLMHl6WXNOUDlfdi1zTjN6QdIBxAFBVV95cUxPUjFNUzBGVW5pRnRuZXg1bHRNbXo2N3pvSHpoNi00V3RmRVY1QjFYX29jRW9wWmtwV3cyMG45dHYwYl8xOHh3aXBVVy1YcTU3TVAtUTNoNm9ONk4xMjhobnM4U1VLdmdMTDJIM01VeHlaZlItdldJRmhCTGhSRVllaWdwRUlHRUZMaElOcTNaZUdRSUdsamNLSjNmcW1nTnlfZlBXM2JGYVNzNkliX2dMZW1WZnF5WjV0RWtjcmdUOGNjWXpG?oc=5",
-   "data": "2026-12-11T12:17:38.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
