@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T20:00:30.629Z",
+ "atualizado": "2026-12-12T20:30:29.636Z",
  "agendaCal": "2026-12-12T19:00:29.532Z",
  "eventosAvisados": {
   "dig|2026-11-23": 1795428029253,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1e6f1du",
+   "titulo": "Cade investiga Meta por restrições de IA no WhatsApp",
+   "fonte": "DOL",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX1FNM29uQkRBQzZPUEp1RG4zLVowX3c2ZHFwOFNySHJldGIydXFHaV8zdUNaaTV5N180ZFo0VFE2Z0k1SzlNc2Rjb3dxRi1mZDNfcS13UWNLZ2kzRmVINjFJVl90VDh6UDBmR0gwMVIwUkVlS2tPa2I0S1dnTUMtTlBmZGthRnFPTHBETXZUTmxHZEJNTkNQa0k5ck5oaHNpSGdpQnNnaWVTd9IBsgFBVV95cUxPTVBJRjFhV29VY0JWUWFTY1hHTTBDUW8tWDV1Y2pmVDJvZC1TZnNnUXNmUTFURlg0akpYTjhmRWxXVm8wWmpNZGFSMF9XQk1oVV9wX3VPRWpMX2V0YWpIN25VNDBSeWZzSHNXcG1IcFFOUjAwMWtoWWVFY2VrT05XUG11NUd3aDBCS3BFR0RGTzZUdUpLVHljaU9UNG1Lc2Z0WGZCb1JCbkxSX3ZYSjFLUHB3?oc=5",
+   "data": "2026-12-12T20:03:51.000Z",
+   "cat": "Risco grave",
+   "empresa": "Meta",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "16t8toc",
    "titulo": "Fato relevante B3 S.A. (B3SA3): recompra de ações que pode alterar a estrutura de capital",
@@ -362,6 +374,18 @@
    "avisado": false
   },
   {
+   "id": "3we8re",
+   "titulo": "Missões silenciosas de GTA 6 foram as mais difíceis de criar, segundo Rockstar",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYk5ZaUNJOTBhcU1KR1ctSzlUOGxFd0pkOFQtZlZqTmY0TGRFTzhlNjYzRGlOQTNvUVRJaUI3R2kya2JxVmQ4Z0ppeHVwQmV6MjczYTlXRFlta0UwRjdXbzJoUDJnMDh6WHJkNDN6MXNnYzc4Q1lqaTVIcG9TM25xWER5V2dHdUxOQ1hremF3dE50ZzRsTWt1VWg2Uzc4Ty1qMHp5VXRkclRfMHhLWXlmZ3B5SVR4dnAxTVcxcHpkZkFVSWhldTBz?oc=5",
+   "data": "2026-12-12T02:06:11.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "wemmh3",
    "titulo": "Jensen Huang deixa cargo de CEO da Nvidia após escândalos",
    "fonte": "Fast Company Brasil",
@@ -442,6 +466,18 @@
    "cat": "IPO",
    "empresa": "OpenAI",
    "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "19o48su",
+   "titulo": "Wall Street sofre com tombo de Tesla e Nvidia às vésperas da última decisão de juros do Fed",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTWV1OXpOS192aXIyV3YxclZaeDFqcU43d1diMURyRTNYaEItTy1tSjdobktRTjRadkpaNTBtLWx4S2p5MGdOazFnTENiRjM3dWFUV2RvcUtDQmN5MXhLcG9aZG1ac2pNTU82dTBNTE9LTEwtM2ktTWJPR1dJV2d0Zk5iQlFPaXowaXc2NWhXZ3FGZUNxdUs1R1RENnVCTEZCcl9LblZkWVpzSmdPenU3bXBrR2cyc3NyTS1DaElseWRRbFlwUjFpUXF3?oc=5",
+   "data": "2026-12-11T23:28:51.000Z",
+   "cat": "Mercado",
+   "empresa": "Tesla",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1802,42 +1838,6 @@
    "cat": "Lançamento",
    "empresa": "Meta",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xts80w",
-   "titulo": "IPCA de dezembro não pode passar de 0,03% para inflação ficar no teto da meta em 2026",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV0NtMy1ieHN6MW1HcGNzb1JOaVJaYmZkZFJIZEhfR3k2aE1Ja3hEaElxNWNvQ2I4VFFrNjY4eVpJWE1YVFdFLXVHMjVueWdwSWE5SDlXMzBJQXg0T0JTYm5ZUWswVWZQVE5qMC1uWTdYTzN2YmNkejdHZ01fZ1RxeXRFdl9GRm5UVzM1Umw3V1hFY084RG5PT3kxRTlJZFFFNzB0ampsTzBCTG10Ymp5OGVUU1A4dWRlbUZqLUc5eEQ5TzlydzlMd2twS3dvUnFBTkpIUVphWENSSFhleTJZ0gHuAUFVX3lxTE1RbTRienJDdElKQnNjdDJHaVRMVzlYUlBoQkRSUU9tbjFzN0d4Q2xkX203ZnBkcDBpOHBDSWlLRDQ3SW9DUDJOc3NCWWd2ajlzT3BLLVdwN1B0QTh1TkVyVkI1a2tELXFKTjFDdElXbGcwNnU0YWstMFR0NFpUcmltRzF4cHVLbWZOMEQwUVpHRmRBNHFaLVRleXlSdDdtMXplVmZSXzhkZnlTVmg0V0dqdmVVazZ1cFhGRmR6X0k5aG5ReDlxWV9raW1QX19oS01GeXFjTFR5RFZJYjB3eWJNVnpmWWZqdUphVTRUT1E?oc=5",
-   "data": "2026-12-11T13:08:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xl0k2f",
-   "titulo": "Em resposta à CVM, Banco do Brasil diz não ter aviso do Planalto sobre novo presidente",
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNk9zMC1LOWJ4MTF1MEpEaGZVTlpoNEh4RnhRZmtqQW5xclJ0dFEtS0RBN05fbld4MllDaU5JZ2RUNGljMXlVUldtUURKYnpHczcydXNBR04tZjQ0UXJ0ZXNzUlNZNE5CQVYtWWtVb2NiOHd5RlJyM2tPSEYySDY4R1FYam01RFl3Umt2X19PMklJLThJSjg3bGxZZlVpTjV2dzN2Xw?oc=5",
-   "data": "2026-12-11T13:01:51.000Z",
-   "cat": "Liderança",
-   "empresa": "Banco do Brasil",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "10by0ca",
-   "titulo": "IPO da Anthropic: bancos preparam novos relatórios",
-   "fonte": "ISTOÉ DINHEIRO",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXWFZyR19xX1lEb3ptbWtyX3lNUXhBbFZiNzZ3REwzTWJYTF9NMWkyOHFZeXZhQ3hfd2c1UVM5NEFSekNFUk5MQjVoT1l4ZDVSd0VpWnhzbWZRT0M4YWFPbUp6MjdaMkpXbUhodUhoVVVka0t1dUNzTUxTaw?oc=5",
-   "data": "2026-12-11T12:57:32.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 9,
    "marco": false,
    "avisado": false
   }
