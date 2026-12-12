@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T01:00:31.036Z",
+ "atualizado": "2026-12-12T01:30:25.875Z",
  "agendaCal": "2026-12-12T00:30:24.668Z",
  "eventosAvisados": {
   "dig|2026-11-22": 1795341630768,
@@ -51,6 +51,18 @@
  ],
  "itens": [
   {
+   "id": "yga4bo",
+   "titulo": "Crise da Nvidia amplia pressão sobre Trump por participação no retorno de Jensen Huang",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTzAyV0JVM0txZHhJckh1UWVCcGNRNzRBMWh3Z05nUU82bE9Nc3dkeWhPUDJxUUxlRVhwZG0tUy1NS3J1TlJBT2VyZW5YVFVBanlqZmhYUGx4TXVBWlJIQjM3T0hRa2ZSZmZUUV9UTXl0WXNyVHp5X0pfdXAtYkhXNGJzZVROZjhqVVJsbA?oc=5",
+   "data": "2026-12-12T01:00:00.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "ia0vpi",
    "titulo": "Apple planeja lançamento de oito novos modelos de iphone em 2027",
    "fonte": "Agora Litoral",
@@ -84,7 +96,8 @@
    "empresa": "Meta",
    "score": 10,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797039025875
   },
   {
    "id": "ynoo6i",
@@ -1842,19 +1855,6 @@
    "score": 4,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "qd5vys",
-   "titulo": "DeepSeek avalia IPO em Xangai com valuation de US$ 250 bilhões e pode ir à bolsa antes da OpenAI",
-   "fonte": "iMasters",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTVzRXlsVFozZjU4ak9iR2Q3cGwtQ2RTZ1U2czBtLXZseUtLRERCbGZLY1AtRDVCelFOa1prd0o4aDNCcEpnT3FXOW83QXBZclBHTFNibkFlNHV1OVk5Z1dhalVVbi00VFBsYjZiVEZvcTMwXzhkMnhZX0lwM0ZnbER3UGREU1drcmVCcXdDaFNBS2RfamtpamJySzMyRnVCMEFEVzZIZHk3cGh3dnJFUw?oc=5",
-   "data": "2026-12-11T09:04:57.000Z",
-   "cat": "IPO",
-   "empresa": "OpenAI",
-   "score": 10,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1796999434316
   }
  ]
 }
