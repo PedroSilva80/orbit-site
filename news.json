@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T10:30:24.422Z",
+ "atualizado": "2026-12-12T11:30:27.190Z",
  "agendaCal": "2026-12-12T06:30:28.806Z",
  "eventosAvisados": {
   "dig|2026-11-23": 1795428029253,
@@ -55,6 +55,18 @@
    "cat": "Movimento",
    "empresa": "Google",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "vhnlfs",
+   "titulo": "Anthropic entrará no Nasdaq 100 apenas um mês após o IPO",
+   "fonte": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORzd5TUtZa3l1dEV5dlJqdUtYSnRwa2Z4ZnVpSXBvUU1VbWRobk1xVFBQOHd3VGpKQ0wtdUZ1YVk1b3Q5Y0F0ZllrYjRkZnVCSXpTV2w5bHp5SGVWTXhUcWRXWS1GTUY2eGR3RF95ZmxSUUUzeXdXRldoYUo2Y0M5RlNHb3ltMkhX?oc=5",
+   "data": "2026-12-12T08:32:21.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 9,
    "marco": false,
    "avisado": false
   },
@@ -1824,18 +1836,6 @@
    "data": "2026-12-11T11:46:00.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "18wg8g2",
-   "titulo": "GTA VI reabre o debate sobre dublagem e Rockstar tem algo a dizer: não é falta de vontade, são as \"cerca de 500 horas de diálogos\"",
-   "fonte": "Terra",
-   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPRGlCQ3JDUDE4NC1CUm15cTdQWHpramVnbWU5NmFyWGpJbXVELWh3VzBLUlNIRnA2cTdZMlR3VWhjdjJFTlF0WnlQYTAwUnRmemFtdlE1M3phaS1ENFNlYUktdmxCUnk3YXhrQ09NSWFXSkl5aUkxN2FoYXRUUjVpdTRxVzZGcFpIQXNJNElrZ0NiaFRqeGo5NnBOYkxNdVh4TWtWQ2NWSjh5TTFjZW9KV2VWN2ozZzZ4eXVwTUxFQ3gtZXhEODlHQUl0RjJXcTN2YW1WclloN05kSVJDb2NMVjBReGU4SlVCWTFmQWF5UFdTQTlZcFYwd3lqWWdjSHFvOXMwcm5EY2cxNEdnTGxYSzZOMFg0SDIzMlRfTGM1UURISjJUUkNVc3dB?oc=5",
-   "data": "2026-12-11T11:35:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
