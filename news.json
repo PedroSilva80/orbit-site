@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T23:00:32.599Z",
+ "atualizado": "2026-12-12T23:30:26.276Z",
  "agendaCal": "2026-12-12T19:00:29.532Z",
  "eventosAvisados": {
   "dig|2026-11-23": 1795428029253,
@@ -51,6 +51,18 @@
    "cat": "Mercado",
    "empresa": "Itaú",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1et08zu",
+   "titulo": "Microsoft alerta para grande ciberataque com AI em 60 dias",
+   "fonte": "Showmetech",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55engxcU0xSU1HWUIwczdpS2VXa3lqdFgtUk1uOXNlQTNEaXZXOTVQZ29rQWl5X21PeVUyVnlaTG1xclJwWGV3WjRvUmZ1cXJJdWlVOF9SNzFaRlgzNXJlcHU4cTJXeUYyVklmVDl2ZDUtaE5H?oc=5",
+   "data": "2026-12-12T20:10:47.000Z",
+   "cat": "Risco grave",
+   "empresa": "Microsoft",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -1834,18 +1846,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "t5ycrx",
-   "titulo": "Alimentos Pressionam Inflação e Levam IPCA a 4,82% em 12 Meses, Acima do Teto da Meta",
-   "fonte": "Forbes Brasil",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTWJPbDYxZk01OWw5VThDR3JtMllvamJSZ2hfQnNISnlYQ3BLYjRjSHRJMjVJWWo3LTBKZk9mRkJWakRvODE5WWdTckd2ZXF6ZFhYaGxLNUdvQWxXUUd2aG9JSUZYTTNoUUpyMms4V3hEYm00X2xIbUtxSnlIdUwtRWVteTBEdDJHYU9hN25hUHprdjFTa3lNUlVjWW9uTnZWYjVOWDhRNkY5d25LSGlBM3ZEMUp0U3BGcUdWOFEwdWJDYng1?oc=5",
-   "data": "2026-12-11T13:10:12.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
