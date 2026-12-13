@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T05:00:34.994Z",
+ "atualizado": "2026-12-13T05:30:29.595Z",
  "agendaCal": "2026-12-13T01:00:34.849Z",
  "eventosAvisados": {
   "dig|2026-11-23": 1795428029253,
@@ -248,6 +248,18 @@
    "data": "2026-12-12T17:06:42.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "t3u20d",
+   "titulo": "GTA VI domina a premiação do The Game Awards 2026",
+   "fonte": "Terra",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT2JBVUJOMm9tTVk3RkFhdHZ4bUlsOVhjZEY0QjFRb2Q0Y0FpVm1QY2o4dTRuWHY2aHBHNFRCMXNNLUdidmZWaWJ1V0Ntb2h1c2g2bG1MUE5uRDRQMkJqWUVPc0hKV1AtRXAzRTVfV2NmUVdDWE50aVJjNGQ0YU9uQXdDVjdCZnV2VFVuWTA0QzRtSUxNNXlxbkoyNzhEUzFuWS1wdWZwUHhYTkhDUXMwZlMyZjJwdzBIbXJBeWYweUhGYVkwdGdhdQ?oc=5",
+   "data": "2026-12-12T16:26:57.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1828,18 +1840,6 @@
    "cat": "IPO",
    "empresa": "Anthropic",
    "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "t9wkwu",
-   "titulo": "Inflação brasileira registra alta de 0,36% em novembro e supera teto da meta pelo terceiro mês consecutivo",
-   "fonte": "Portal VV8",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMnVHU0REY2lYQkpteW9hejhWLVhwT0ltZ0FBR3NzNktodjFUTnU1ZEtXXzc3cVY1Tm1XMmV2alc3Y0Z2dEJtREtGLUhTTm9BTHhQVHNpM0hPSFhHY1UwTjZRLVZYbFk1SDZtbUpWcEVzMy1OMW9VcTVOckVDM0N1ZkdVdXFJU19rZGRLaEpXaGxIY3JKMEpKYllIdmQ5clduLWFNd29mdWFWVXlSU0FYc1d5Z3FOY3BVUFJNLXE0MF83eWk0Z1hjUjZtMEVuUTBNbEhmYmRUeTdWQms5?oc=5",
-   "data": "2026-12-11T13:34:41.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
