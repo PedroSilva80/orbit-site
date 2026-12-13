@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T22:00:33.239Z",
+ "atualizado": "2026-12-13T22:30:26.541Z",
  "agendaCal": "2026-12-13T20:30:26.731Z",
  "eventosAvisados": {
   "dig|2026-11-24": 1795514432234,
@@ -88,6 +88,18 @@
    "cat": "IPO",
    "empresa": "SpaceX",
    "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "16h8o22",
+   "titulo": "Red Dead Redemption 2 ensinou a Rockstar a equilibrar o mundo de GTA VI, diz chefe do estúdio",
+   "fonte": "MeuPlayStation",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcmpWaFI3NnFaU0otZF9zVXR2XzFMVHUtQXZSZVRwSkpHS2F0QWRJQ0tkb3UtcVBLWnhHcFNoR21VekloVkNlRnI0NEpLV3ZkRDZCV0NzdkZTMy0wT1ZldXlDanNfYUNpa3JmNzJXTEx6N21tRjdoUkxhMkR2WHdRa2k1eFk?oc=5",
+   "data": "2026-12-13T20:30:26.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -184,6 +196,18 @@
    "cat": "Risco grave",
    "empresa": "Microsoft",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "8nj90x",
+   "titulo": "GTA VI cai para 98 no Metacritic após receber análise com nota baixa",
+   "fonte": "MeuPlayStation",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdlp1ZkwxakhtaXFwVFFrbV9vMGJOUkdYRUt6NjNMTjdCVE4wbXp3RWlCNk5TUnpWcFZWcmlCb2o5VlpyaHgxY29sTGFsaEN4bjRTT2VwWC01djRuT2tpdGR2cWQyeEh6QWJwYngtbFBWUGdkc1Z4TW9HOHBxREF5X0hyc0I2Nm9Zanc?oc=5",
+   "data": "2026-12-13T18:54:15.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1825,30 +1849,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1yr41fv",
-   "titulo": "Trilha sonora original de GTA VI é lançada; Ouça a \"My Only Vice\"",
-   "fonte": "O Vício",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYjRQZzVvbkE1Rk9ubi1hQkUtbEJJZ25pQ3NfY3U1eXRXX2RWaEFJeHp2S3JEeXktYkN6YUd3NUp3aUN0WDhNSmRmZXRxazQzaUJETTNqSWZDeGVmZ2RaejRXTmxES1ZYQ3BRckJKUUN4amg1UGFidGl3WFl4UDk5UGtwZ2dORzFaTFE1Nkhn?oc=5",
-   "data": "2026-12-11T18:08:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "86nujk",
-   "titulo": "B3 (B3SA3): guidance para 2027; disciplina de custos permanece",
-   "fonte": "XP Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOUZabDRORWkwVHhfb0x2UVk3YS1oc3hXRDUwOHY3cm8yc2tITFRUNUtXVjBLbEhYRWs1c1NIRGQ5amNNc0dQVUMtODI1VVkyMFNSTkM0XzA4XzZqQ0R6OURYaGVQdDc3SkhKQTl5R3JRZDNKY2VDVHlCOGNMSkJSdzkzb1dHRURKOERzeVZabzc4ZUY4d3VzaW5mWUVNTlgzLVYwMDYwb1Y?oc=5",
-   "data": "2026-12-11T17:57:54.000Z",
-   "cat": "Resultado",
-   "empresa": "B3",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
