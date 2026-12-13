@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T17:30:27.014Z",
+ "atualizado": "2026-12-13T18:00:32.045Z",
  "agendaCal": "2026-12-13T14:00:33.474Z",
  "eventosAvisados": {
   "dig|2026-11-24": 1795514432234,
@@ -42,6 +42,31 @@
   }
  ],
  "itens": [
+  {
+   "id": "chsnem",
+   "titulo": "Kashkari, do Fed, diz que ainda há trabalho a fazer para levar inflação de volta à meta",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQY00zcXNpQ0M2d3lUOUlvNmFtOGtmUHVpZkRSVnFiUGhMNjM4QzV5bFNtX0tTd2hvbmtKcVRoNExmTU1uMzNteXZzMzZaQzRpQXJ1Z0s4VFdMeVI5NXJCd1ZXYUprWTRPd2tpWGc0VDl0a3VQTUF5QVpFd3dzNGNpaThFbzhKejlwN0tOMjh5UW9FeFgwMnlUQi01SVZiQW1iSnJFaWIzbHFFclBtcG5wRVhySmNNYW1WU3c0YmlhMVVnbjNfc1ZoWUowdWNSZWx0dHlybTJ4MTBpb0XSAeoBQVVfeXFMUFNNVWxsU2p1VHFFNGd1UlRQS1NxYkFoMGJfdU0tU2RSYkhhUWhnN2NEU2NnRTVLSS1PVUlER092M3k3UWVaWDhMMGpjdXV0NlNUaEY3SmloZk9tbGM1S2Q2ek5wSE91SFpJazhXemhLUEh2ekZDOFJuOFg3SVoxTzdocVlJR19RU1BYS1cxbkwyV2RXWkl0aE5UZjZGbFMyZ3RHd0dIektwb1BrbVFnVzZ2SWwwRzY4bGw3cnVIdG16Q2VvaXpPMFdIeXlDUkVOVTVDZndDSGlHaWNHczBHTXozZFpuRnpjTm93?oc=5",
+   "data": "2026-12-13T17:45:46.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1u2d3u",
+   "titulo": "Após IPO, Anthropic tem data marcada para virar uma gigante de tecnologia",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOekVQNXdJQTNYWHdFNUwycjQ4YlBwR3lMZ0h0MEJTeWg3ZTdPNFlkVXRvQ1JnQUhJZmNSNFRKZG41QWQ4NUlDT1J1QW9GUk1jS3NIdUZsbHNKQnBlbVE0bDVSekVuYkZjMEowbWtuSmpVWHVHNV9aM2VRWW9NcHVrZVFHYWFMbFFMaFQtcXFJNEUxTlFlNDhxdWpqOG9iZzlhSjZzV3NmM01BMDZueUJLLWVuZkRYOERpME9uQ3hmcGk1eWN4S0RPaDE0UHRQbEd6eGtUYXRRX3I?oc=5",
+   "data": "2026-12-13T17:30:00.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 10,
+   "marco": true,
+   "avisado": true,
+   "avisadoEm": 1797184832045
+  },
   {
    "id": "6xrsn",
    "titulo": "GTA VI já foi zerado no PC por jogadores usando ports não oficiais",
@@ -1824,30 +1849,6 @@
    "data": "2026-12-11T16:30:10.000Z",
    "cat": "Mercado",
    "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1450zdo",
-   "titulo": "Dólar Sobe com Decisão do Copom, Pacote Fiscal e Inflação nos EUA em Destaque",
-   "fonte": "politiza brasil",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmUTRGMjNlU2M3VHFMWHk4Y3VLWGtTamRDeXVTNWQwZFF2ZFFKR25DTjAwd2VNYmdrZGxra3FvaWJTcEwwOTNpajdXajZac3ZsQlZ3TWtrMV8tZWRKek4yeDBfZ3IzVzRUZi1XbWo2UU5JQUJ4b0VMZA?oc=5",
-   "data": "2026-12-11T16:21:30.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "2q06sj",
-   "titulo": "Programa Autonomia e Renda Petrobras: IFBA firma parceria e ofertará formação profissional gratuita nas áreas de petróleo e gás e mecânica",
-   "fonte": "IFBA",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPZlV0MGdNMTFScDl6NzBtejdleDdTZFhXaEdhSGt1WkhsZkZjTEVMcHJPRTVDc1VDZi1tLTM0aXFvOUVlSkJiWkctbm5NX1ltZXhuNjNRVlVtTDVRR3Y0OEpVX1U1VU9hMnNTQk05MGNPSHNZRTVNY1Q1UDVvT2kxUWNucndUQ0tsanZQSGttaTRMbm1pa0p5Xy12cDR2RzMybDBJMVBJdGZTR0VlZmg2TWdHUjZib2hFeUNrUFptUkNCTWhyYm9wVFdxcGhnWWE5MzBLNWNxMGNPOTdDenRlVHhGb3k2Q1pualVKbnFkVzFMdXVKZ1R1N3ctV3lGaklra2ZmRndLT1NPQQ?oc=5",
-   "data": "2026-12-11T16:05:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
    "score": 6,
    "marco": false,
    "avisado": false
