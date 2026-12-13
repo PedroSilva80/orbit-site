@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T15:30:30.868Z",
+ "atualizado": "2026-12-13T16:00:29.787Z",
  "agendaCal": "2026-12-13T14:00:33.474Z",
  "eventosAvisados": {
   "dig|2026-11-24": 1795514432234,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1c01s3u",
+   "titulo": "Cade investiga Meta por bloquear inteligências artificiais rivais no WhatsApp",
+   "fonte": "MundoBA",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUlhYT2NVS1F5a19TU2xKbkRBa1FUdG52UDZQU2lRdnRmTDRuWDB5RkxhRnZFbVN4OFowOWs5czNKU3NmVk1PaURwYlBDdVBLSnptcFk1bm5xQnljN1hCdlhRTmtaT0x2d3hXQnM2cENhQm5SMzdtRjFFRG00MzlvbTM5X2k2QjhBcUhxVFctWDFJZ1lZYnpjWGhGcG1ZQm03WlJNVzR4RFRJMXVVREE?oc=5",
+   "data": "2026-12-13T15:30:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Meta",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "az4xqq",
    "titulo": "Copom: ata e RPM detalham Selic a 13,75% na semana",
@@ -1835,18 +1847,6 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVkNxTmhRcExLYU0xTDAyS1hXRkdIcXpDUkRVZENtUnMxdEU3RXFVdUh0VGdhWlJHVWhxWHNCMzBJN2JoMkNCSzZTY04xVUE3dS1YNl8xVmdSaHJXazBfLVhsN3RZNGxIMjBzcG5PbDN1Sy1QNVlLX2xUa0h0YUVyaUU1eUFwZkRNdXpNbTUxNXlZa1BR?oc=5",
    "data": "2026-12-11T15:15:14.000Z",
    "cat": "Regulação",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "112brdx",
-   "titulo": "Petrobras e PRIO lideram perdas na Bolsa com queda de mais de 6% do petróleo",
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03SHMyeDFNZUZWWFRZZndtZTNIZFNuMjdnRUNxUXE5a0dzLWV5OWRSRnd2X19YZkNUdXdGYkRKbGZDS0ItU1kxbGVPNEx0RzBKdkl4NUtvbFl5bHNPLURWLWlZbFR5ZW9rWWF0UTdTOFJCNTd4VzU0SzR2X0c?oc=5",
-   "data": "2026-12-11T15:13:59.000Z",
-   "cat": "Mercado",
    "empresa": "Petrobras",
    "score": 6,
    "marco": false,
