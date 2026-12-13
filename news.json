@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T14:00:33.474Z",
+ "atualizado": "2026-12-13T15:00:33.917Z",
  "agendaCal": "2026-12-13T14:00:33.474Z",
  "eventosAvisados": {
   "dig|2026-11-24": 1795514432234,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1pnmxqx",
+   "titulo": "GTA 6 no PC antes da Rockstar: fã conclui jogo; veja desempenho",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUEhGa25xVHB5MXhpQkdyNXZyX3F6TEdhUEs3VW9mU29XMjZ4cVpOUDRlV3o4RkdsOWRJSUEwMl9kZEdkQVlGU05MVTZGb0NtSElLOWxidmlWa21BdEtYWlVJcjBfOFhLUzRab2JielZFS0dtTHhndnlUZElGODh6NER2VVJ5LTRrTVhkdVNPSXF5QTQ5Umo5bTNhZm9ZM1FfUXRnVnU2UkkxSUtx?oc=5",
+   "data": "2026-12-13T14:22:29.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1c54mir",
    "titulo": "Meta da inflação está longe e BC deve manter Selic alta, diz economista",
@@ -1836,18 +1848,6 @@
    "cat": "Movimento",
    "empresa": "Amazon",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1lc7q2b",
-   "titulo": "Meio-Dia Mercado: Ibovespa opera em alta com recuo do petróleo, Wall Street cai diante do receio de juros elevados por mais tempo pelo Federal Reserve",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPQmFWV1YyTW9rMUMtT1lvTlRscGU4amlfeE14MWlNaVRObXIwNHVLekhhS2theldzTUt1cVV1TWRTSWJDSTNmS0Y3ekFpXzlBMllPR3lvdlZITUlxTk9GVGFoNzdndlhyb3Z2WXpTOThiam9hZE9HaTk2VHBKSTVUdjZ5al9DdnI0ellCVlVKUjNSZUk5T2xoVUt1WWc0Vko3YnR2TjRYcmM1ZnVmU252ekJJcXQtQll4azVTbFJQUnZ5VEtwV3BaNm1RbldHSDZyNUVObnBEcDA5eXl0UTVCcGtObzF0N0tHN0dTU1dmQVhKeFlqODBVOXRMd09BdFJQTUpmTUtlNWY2X2NfazFqZG9n?oc=5",
-   "data": "2026-12-11T14:55:31.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
