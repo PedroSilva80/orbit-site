@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T19:00:29.641Z",
+ "atualizado": "2026-12-13T19:30:25.476Z",
  "agendaCal": "2026-12-13T14:00:33.474Z",
  "eventosAvisados": {
   "dig|2026-11-24": 1795514432234,
@@ -42,6 +42,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "r25405",
+   "titulo": "AstraZeneca negocia compra da Rhythm por US$ 10 bi, diz Financial Times",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLUU3eTcyOVlpaHNMc0hEREk3WEs0S2VRSGI0OVRMMlZjZGcyS3JOT3FqZ0JFLXdkXzFZczVGZkJVUjkyMUNwSUR6M1Izd0Q2ZFVGVlpWblZlM0tiMnR4STE4YUNnVjBPNks1N29vTWYySk01VWUwVHVXUDc2RnFBSVBKRTF0bFdXeXZYZm5YVWNMUGplSXVYRC15NHlZT3l2b0RJeVFqbjZIRENtSXJaSVJuMGF0d2tlYlBYdGl4aWpIQkZnZk1LaV93?oc=5",
+   "data": "2026-12-13T19:12:20.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "8ojlw1",
+   "titulo": "Anthropic entra no Nasdaq 100 em 21 de dezembro após IPO recorde",
+   "fonte": "sentidohorario.com.br",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVWNibnFqRnV3R3Yyb0NuZlJJT2JaLWIwYUpyVHRVTkozcmVhZENPU2RKS0lrNGtsdV9McUt5UDJBZW5VMEQ1UFVXQ2dKdU5EbldvdXBhNWhUVHA5Tmd3cnpPN2FoQ0IyaXVMMW9nT2szZmdLdkFBbGJiczh2bkR6dUNEMXRPNkV2ZlNjRFVZNkMyTllXMDhYNWprSQ?oc=5",
+   "data": "2026-12-13T19:01:55.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 10,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "chsnem",
    "titulo": "Kashkari, do Fed, diz que ainda há trabalho a fazer para levar inflação de volta à meta",
@@ -1826,30 +1850,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1e277hb",
-   "titulo": "GTA 6: por que a Rockstar escolheu a Flórida como cenário",
-   "fonte": "Espaço do Povo",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RSXdmTFpBd3phdms3eEw3TWJaakhmVUIyUGdwTkNTenlGNnliT3VVSGctVFQwYm5YNVZwaXpkVHdwZ2hROVdUVWo5VGk4bjJER1luakFiSXI3ZG5zQnFidndFQmNfdUdUaENJ?oc=5",
-   "data": "2026-12-11T16:50:06.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "312tqf",
-   "titulo": "Petrobras despenca na Bolsa: PETR4 pode voltar aos R$ 36 com queda do petróleo?",
-   "fonte": "O Petróleo",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejFLQ1dqVTFOX3p2bWpRNXY4TXRLT0RvWmFRUnBaREhpM0JyeS1uVmdlZWVqakM1UWV0M0E4MmZGWUZyaGllMkhLZzBjZy1HbFZOZ3hGSllYTTNIc0hoaHBLTlREaFlwODFWTXpaSVd0TFhTajhWZHAyMVlIMTVLTVdfRWZ3VlNQX2luWEpYWU94bEIzdHJEQ214WXZvcDR3dlRiMw?oc=5",
-   "data": "2026-12-11T16:45:16.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
