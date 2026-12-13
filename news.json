@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T19:30:25.476Z",
+ "atualizado": "2026-12-13T20:00:29.053Z",
  "agendaCal": "2026-12-13T14:00:33.474Z",
  "eventosAvisados": {
   "dig|2026-11-24": 1795514432234,
@@ -43,6 +43,42 @@
  ],
  "itens": [
   {
+   "id": "1jw8gkm",
+   "titulo": "Fusões e aquisições na indústria de defesa batem recorde de US$ 74,4 bilhões",
+   "fonte": "InvestNews",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82Y1RjRFpFZnVMZGNJNC0tZVE3R01KOG54M2RESUY5blNIV1RZemFJS3lNLVhPVDd2dzZoOHBqT0ZIVlVhcUdUR2I2TTBmbEY3dHE1VUNBOGRBYkpPV2ZvSTd4cVdJTFNqYWptbEFrXzlyWm9RbVlRT0hB0gF_QVVfeXFMTk0wU3luYmg3Nzhxd3gwd1h4X1ZFQmN6eFpHSFlzRjA1YXJHWkRmRU91dVUyMUJfdk5fUDNEMGlFczBDQUZYQURONTg0QTg1TklhanFtbG9zM2FtMVk4N21LS0VWZjE3VGFTazdCTnFLWGpfZ19reE1GaWM1cG9KMA?oc=5",
+   "data": "2026-12-13T19:28:00.000Z",
+   "cat": "Movimento",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1hgp3tm",
+   "titulo": "Incêndio em estufa de fumo causa prejuízo de R$ 80 mil em Rio do Campo",
+   "fonte": "Portal GCD",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYnVva1VRbk9uTlJzWW5jdkI0T012ZEZTUkJkOGVTRkZkTEhTM1lEM3JjTDhYdkdnRFhrU3RKenVocThSMm9FZ0JZZVkxWEY5eWx1VjVKZVFUbGUzQUg0c3BwTERHSEMzeE9aRVVzNXVncURuWXVRXzd3Q2pVanN2S29PSHFaNER1TXl0ZHV2VGhMb3Q4aldmTDZkZ2FuTGpoYVhrV3pn?oc=5",
+   "data": "2026-12-13T19:27:00.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1s0u9z6",
+   "titulo": "Ceará lança projeto-piloto de IA para unidades de saúde do Litoral Leste/ Vale do Jaguaribe",
+   "fonte": "Blog do Eliomar",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaHprWWF5QTMyMnY5djRxaWc1Q0NCUzZVZUhrWXFKcWpVMS0tVEpwRkoxaUJRelBsZ2R6a1RmVF95SkFkeVFKTGZVSU81UkI3TS1ibG0ydkNfdVZuSHNJNHM2ZnhKWmloeDRYc0tOaGxmTldRXzRjcS1UemhlR2xMdjh1OFVURkY0aGdKeFZ1TExERGh4ZDR2cUVKVW9jc1ZuTHcxajVCNktCVzV2ZFVCc200b1ZuOUd2?oc=5",
+   "data": "2026-12-13T19:26:18.000Z",
+   "cat": "Lançamento",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "r25405",
    "titulo": "AstraZeneca negocia compra da Rhythm por US$ 10 bi, diz Financial Times",
    "fonte": "UOL Economia",
@@ -63,6 +99,18 @@
    "cat": "IPO",
    "empresa": "Anthropic",
    "score": 10,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1h4x9eu",
+   "titulo": "Ciberataque na França usa falha em sistema da Microsoft para invadir órgão do governo",
+   "fonte": "ND Mais",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdTdKZTVUOVlBUDFENUU4TEk0RHdFMlIwbnRRbDBQekNMaXp1bEpQYzFFaFBRRUFiWmtNMkN5VWgyQ3JFZTUzU2M1c3Z2NEtjR0NVM0pOQXFpVTBtT1VabGVhbVk5WmdBUFY1ZDlUWWFJZFQ4LTU5TkprdlUxZTgyRHpCcGpwbmN2ZmZJZW5OMzI0d0E?oc=5",
+   "data": "2026-12-13T18:54:28.000Z",
+   "cat": "Risco grave",
+   "empresa": "Microsoft",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -247,6 +295,18 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1797175830868
+  },
+  {
+   "id": "49hf74",
+   "titulo": "Retorno de Jensen Huang à Nvidia expõe vulnerabilidade e dependência dos Estados Unidos",
+   "fonte": "Sobral Online",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83dVRKRTgwa0RsZ1c0cTFpREZoQVJyaEVRQWEwUk5jeGFxWUNjYm44M3ZDQXRYTFpBRUk3OVVTSzktTW5zVzJSQmdFM01UOV9EV1FhTzEtcGRmUHI1VUQ0YmFEdDJIVVh1clNXU3pZdTBKSnBSdHJsX0dKVnE?oc=5",
+   "data": "2026-12-13T14:31:14.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
   },
   {
    "id": "1pnmxqx",
@@ -1792,66 +1852,6 @@
    "marco": true,
    "avisado": true,
    "avisadoEm": 1797015631418
-  },
-  {
-   "id": "1gxqmb2",
-   "titulo": "Investigação contra Meta no Reino Unido acende alerta para quem vende por WhatsApp",
-   "fonte": "Monitor Mercantil",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQTltaFRHOVM2SUd2VjFfaVZhTkdqcm9PRDBoZkNLTHpXMTMxNWhqRXA3UGVuWVNlaFFXOHRwWGk3dTBqb1c2bW03Rmd3NkJqcGszbmpaY2JaY2UtcDZjVkZzdFlrckRxOUJxRGtnV3hYb0RsdngzY2JfX2xqZF8wV2ZPSUd5ZUZlMUxYSnQxTlpQaGMtaG1QeTRkSlluR2VGTGVqMG9VUUJ0cTFfbDl0NlgyUi1mTmU2ZVpwVVM1aWZrRVk0TnpfWWFvZGVkTlc3b09oVQ?oc=5",
-   "data": "2026-12-11T17:29:55.000Z",
-   "cat": "Risco grave",
-   "empresa": "Meta",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1539mx3",
-   "titulo": "Timbó lança plataforma Alerta Vale para fortalecer a prevenção e aproximar população da Defesa Civil",
-   "fonte": "Jornal Café Impresso",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdmFEd19SM2tvX1hsa0hIV1U2bXFaRFEzMHh6WXM4NnUzdkFZYnQyY0xJUmhDUk1aMklCZS1jMUJlcklZeE1famhqOXN3YmlPTV9iRGtaVlo1NnJKbzRmQkUwVGZ5cHlxUWllSlpkNEJNQnJLTGoxb0psVm03NUlkd1FNWkhWSTlhSEJnRkM1Q1BWQ1FjYVpjTHI1RHVvUlhSUldJWEROdkNVRDRnWEF2M3ZfSWpMTFREYUtDbURfQnR4eFJiY1JycnVMQXAwcDhKWnJsLXFxM0pUV3Nia0lhMkc1QmhCOTlTaUcxaG9R?oc=5",
-   "data": "2026-12-11T17:25:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Vale",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1mj6ya1",
-   "titulo": "Ações da Tesla se recuperam após fim das negociações de fusão com a SpaceX",
-   "fonte": "dfmobilidade.com.br",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdGVNZHduUGNTcE81eVVfV1BCdlBBcGM5ZTNENDMzOUYxMGNvWktBQ2VEUDk1dUVydGw5VVlFNU9nUWM2ZFFac0hoc0ZPX0R3clhvTjN1NTFPODJSZmdzdzBTNmlTSFlEZDVRWGJSUE1WNklCMzF6N0lhM09TNjVqRHBFaHlWME1oVHNUYVVNaks2Q1pMeXNqOEZwaFFxallEcTVpYnkwa3FjNThsVGF3UlZR?oc=5",
-   "data": "2026-12-11T17:21:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "6hre2s",
-   "titulo": "De Anitta a Sepultura: 6 momentos musicais que definem GTA VI",
-   "fonte": "www.noize.com.br",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVHBURC11UlFiMEt5ZW1CYjdLbnoyV3BuU210ZEF4c2pLaFg3YzRxUldWNGhPeWUzV2pVTG56aUhZX19HVFF3aTNKSW1OQmRxYVhrZlpwbEdkTmtsa2dIclpWNTg2SUoyem53ZmJjaE9UUVkxSktzX1NSV2d0bHZGVU43Q1VKRmFDby1mdDFn?oc=5",
-   "data": "2026-12-11T17:06:33.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "102uq85",
-   "titulo": "GTA VI domina The Game Awards 2026, leva Jogo do Ano e quebra recorde histórico",
-   "fonte": "Folha de Irati",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUVB1RGh6WEROOG1RU0Q1VjNpVlV1TnBCdU9SUkdYZDhudVgtRUFFZWZYVU12Z1J2cGVXeUQwTXhYUjhST2FGYWZLbG5RSmR2RWxuNW13S3JpRDNYZzA2WWlNRnVoWFltUEpIMmQxRzVrQlQwZjVZQXkwckFnRGZtQ2Vsc0VNelZqaU51VDJuUGs0T054czhORHRWRS1sNmxmWTFRQ251Y21ZT1E?oc=5",
-   "data": "2026-12-11T17:01:04.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 8,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
