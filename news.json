@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T07:30:28.841Z",
+ "atualizado": "2026-12-13T08:30:27.814Z",
  "agendaCal": "2026-12-13T07:30:28.841Z",
  "eventosAvisados": {
   "dig|2026-11-23": 1795428029253,
@@ -35,6 +35,18 @@
  ],
  "itens": [
   {
+   "id": "1ju0bal",
+   "titulo": "AstraZeneca mira aquisição de US$ 10 bilhões da Rhythm para expandir negócios de doenças raras",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLVktRElzaUhMU2hhOGhTQzFLNHk0eGNCb2V4TTN4NWpsSGlsMWtQMVhCT2h2eFhCMEpUbG1NQS1LWnVOUHJpczcyc0JaLTc1QmFTcEhReUk2YXdSemVTZWpxaVN6el9lWnc2RHdTWkNrR1VkNmdvYzZSU3JGbUVSdy0xaU8telVJYlYyUTZneHhqTDVoVWJMRUtyODF4ZTNrcUVuU0k1aFBzRkhaQXRnUGJWVTQxSmZnMXVtOXFiSUhFa09RdXZzZHNWbXlfSFp5NDFuN1BkYWNTWHJ2?oc=5",
+   "data": "2026-12-13T08:06:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1mwvmd8",
    "titulo": "Meta de inflação do BNA superada em Novembro",
    "fonte": "Jornal de Angola",
@@ -43,6 +55,18 @@
    "cat": "Mercado",
    "empresa": "Meta",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "4q7m8y",
+   "titulo": "‘2027 é um ano perdido’: Bank of America vê risco de recessão no Brasil e Ibovespa a 190 mil pontos",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQlF0VmZYTEhHMnhPU2JTeEhxYU5XYzVYOTJLZU9FU3Fpam5Tb1N4SC12VnlUVzdIMjl1RnFNUEMweTN1VVFQazd6TzZGWjc3TC1qRl9fRTRaeV9JRWZQNExPVjd5VmJ2blF4dWdXNDlwVHd2RHZCMHlQYlJxc3hldXNHREZua3k2aVMtUm9WUExUcFd2dWNJN3FNb09wNHdsN2lCZDNBT0xmLW9pcnNneHRWRFYxUUNLOWtDVmdhdk9NQS11X2N2cU9Oc1lHUXJNb1ZNM3Fzby1ORWhfcDg4Q2loQmhxYlU4Ni1iNF9YcEZlQzF4c0E?oc=5",
+   "data": "2026-12-13T06:18:44.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1816,30 +1840,6 @@
    "cat": "Mercado",
    "empresa": "Meta",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1r2wl61",
-   "titulo": "Ibovespa avança com alívio no petróleo e nos juros futuros; Petrobras cai mais de 2%",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWDg0R2VnYVl6U3E3dFp2anRGamhaa3JiaGpjV3hKai01SlZZdUs5M2NodU11aHlwYlI5aGFYVHoteHd5QWtWZVlaYVFCS0RIVWJkRDlFTGxYYUJtazdpa25OSEhTR0kwb1MwT2ctYVhtUGJybUUxTHpiMVlIZGhhNHgtR3Rxcy1nWlRXQ1NOc2tRaUt4Yk05V0NLaW8zWURxVGp1cjEzZ0pybmNzMUVONVN4VXRZd3lHYUM0b0tlc1lKM0dybUhiaFA2WS1pbTZCOUJvRU55VGtHb1VZeFhCUNIB7wFBVV95cUxQaUZ4SC1JVGk2dHZ2NFotYmRNM3lHSTR4bnVSbzFaQ3l3MUJZSy1fY19OY3ptWU9GeUktM3dIUUxfMG4zc0NLSGl4NzU5WVFHUWVPY3JCbEdEUEpoMlJ0T01OTEE1bk93dlpEZ2ZIQ0FLeS1TV3A2SW9GRkRQRExpWG82eTdQeVFWS2ptdV9hemZqLVNyWmlTakpsZXJtaUd6dGhqTFBuWVdrMlBsOFJIY3E4VEdOZm9aWXFUQnM3c3ZIRVhjRVhYaGNwY0FTTVQ3T2JVR1NVbUF3ekE0VUpGMThoeXB0M3pCcUxxdENjVQ?oc=5",
-   "data": "2026-12-11T13:42:51.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1751um8",
-   "titulo": "Clair Obscur lidera em prêmios em uma única edição do TGA, mas GTA VI tem mais troféus ao todo",
-   "fonte": "MeuPlayStation",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaTJFRUp1MjFDUTdpMnhyRkhHeXdaSmpWekJFZERXekpHS1JxNHIzNWFTRUE5eW9LWTlTbS1va2VpZU9QbVZUQWZ0ZFdTT25uZ0plMjg0dkJlVXc3MnlRMWh6RFMwMTFtNE9XN09kcjFEZFhaV0xDcG4xM1d0aHFaOXZ1alRod3FtSm1RSW9MZ2JwV2pqUHltR0NFb2h0clU?oc=5",
-   "data": "2026-12-11T13:42:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
