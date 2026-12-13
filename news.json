@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T10:00:30.630Z",
+ "atualizado": "2026-12-13T10:30:28.241Z",
  "agendaCal": "2026-12-13T07:30:28.841Z",
  "eventosAvisados": {
   "dig|2026-11-24": 1795514432234,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "17ea4zy",
+   "titulo": "Soja mais cara para produzir: agricultores do Vale do Arinos enfrentam redução na margem de lucro",
+   "fonte": "Rádio Tucunaré",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUm1xVFNQcFdVZmFWNzV6LU5zOVlUaExMdDdEM3h2WWZnQWRrOEVUQW9CbjBISWRYQUhMQTc4UTU5dDRsMDFEam8yRFJfMC1tNGRyeTVfOXhSREluZWppZzdzdEJLZVZiRFNOT09GWTlWQ3QyazFNTndIemE2Z0NZWnZiYm5HWGkya2F0M1JaUGxqekdYaXl3dHlPdmtxdExvWjBvWV9xNk5iY0ZybFBYUkgtcnNTZkd0Y1BBM2NSRmhxdHlW?oc=5",
+   "data": "2026-12-13T10:15:00.000Z",
+   "cat": "Resultado",
+   "empresa": "Vale",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1ju0bal",
    "titulo": "AstraZeneca mira aquisição de US$ 10 bilhões da Rhythm para expandir negócios de doenças raras",
@@ -1828,18 +1840,6 @@
    "cat": "Mercado",
    "empresa": "Meta",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "19n4w4m",
-   "titulo": "B3 (B3SA3) vai às compras: bolsa autoriza recompra de 195 milhões de ações e mira distribuir até 110% do lucro aos acionistas",
-   "fonte": "Seu Dinheiro",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSlBOQjh0S1gyYXFiVUdPSkZhVkpYOEpXRDF2WjR3UmRRVlk0RG80UGVhRzAwWncxT1JNZGRnV2FyNU4xRGlhLUdjTkxSN1lDY2J6b3Y4TC1NVDQ1R2NqSnhFRE03bmJYekpvUkNsSzFxd1kwV3dpNF9QS0hzM0RrRnFsU0FjbE1rc0FHVHFOa1JVWlEtS2JaSGw1SXJVVktyTzhDNzU5UmtROTB1Q0hXZzFoUEVNSmpTb1BRV0s4R2JWamYzcHhPZ0tBdDZ0Z3ZPdTFoOHNfdmxfZlhvRTVjVEE3TDFtLU9sbzR6LXVPSUFuc2poQ3BjcXA2dFFZdw?oc=5",
-   "data": "2026-12-11T13:56:01.000Z",
-   "cat": "Resultado",
-   "empresa": "B3",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
