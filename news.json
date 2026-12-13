@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T21:00:29.598Z",
+ "atualizado": "2026-12-13T21:30:30.539Z",
  "agendaCal": "2026-12-13T20:30:26.731Z",
  "eventosAvisados": {
   "dig|2026-11-24": 1795514432234,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1s5f9fr",
+   "titulo": "GTA VI: 16 monstros e criaturas misteriosas e onde encontrá-los",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNTZmTF9RY01YLTVXdGY5c3pDZjFYeTZBOTBkTkM0SFU0ODNmZUR5UzB2WEQwMTctRFhuaXZ3MkYyY2xjWUpia0Z4RkFRUk5FZS1sMXAzSk1OcGdRTWQ4ZlZiSmh2VFYtdThlQm5wUEJYMTctRi04TXZaYnh5NnppYk1B?oc=5",
+   "data": "2026-12-13T21:02:30.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "w8n061",
    "titulo": "GTA VI: onde encontrar a caverna secreta de Stranger Things",
@@ -1838,19 +1850,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "lmnxc7",
-   "titulo": "PF investiga incêndios criminosos no Vale do Jari e monta base no Sul do Amapá",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLWxwQW1tR3BoTDJnMmVHLTRpZENPaVlPVHVqSHR2TWxMYm5wWG9TbXZ1bEVLSlpzZlVMTWlSeUdIaW0tZXp2a254S2J2QTVnSGJpQXlFN3FYWlBQck9xaU5mZU5DSzN1ZEE2UGdYNTFlUkxNNThSUlBYWjlYWG1Xb1BsUnVTTFVGU19XbmZsUEZzN3Q0SXktVWlaWnNzZjdNdkU4U3FWTE43QmNIZVdaeGcxRHhsR2t5LVJFWlBSMEMzX0MwY2IwYWtKWW1TQdIB3AFBVV95cUxPUlVWVEppTi1XZUtzSDNtSF82SVB5VW9GVmdfQVlYeXNYZktFbklma1ZHY1ZPVGRaQ0ZJYXJoc2paR3FleEFLdzJDYXg1eHZWZS0yOG90djk5UjJ3RUhiUV93YVNLZUhLaVBrNFU3ajhKc1FmeHFTQnRtZWhDbDg2WEJaQXYyRWpnUEZIWmxWUGwza09wbzZtRFZlS1dpYkZpOVJBYzBYNjQtbTFkWEo4U19OOFdibGRhTV9qUmVDSEtJUm1NZUhuR2FYc3VYNVJ1bUxVMlpOcFM1TFV4?oc=5",
-   "data": "2026-12-11T17:47:50.000Z",
-   "cat": "Risco grave",
-   "empresa": "Vale",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797013834734
   }
  ]
 }
