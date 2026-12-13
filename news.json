@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T23:30:26.276Z",
+ "atualizado": "2026-12-13T00:30:28.111Z",
  "agendaCal": "2026-12-12T19:00:29.532Z",
  "eventosAvisados": {
   "dig|2026-11-23": 1795428029253,
@@ -43,6 +43,18 @@
  ],
  "itens": [
   {
+   "id": "t9a9pa",
+   "titulo": "B3 apoia 20ª edição do Prêmio CVM de Educação ao Investidor com inscrições até 2027",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNG5yZGFQRzZBeGVBT0lLQVZWa09VM3EtZ1FwcFM1Qy03Sld4dEx1cWFKMWRTTFVtT1BXaU5YNUtNZXVtUGprWVE1MWRjdEttalRscHZ1ZHdGX1ROdzNZR3RiYlRVLTQ2dEFtOXoxVG9JWi1kXzRRdGc3U19hUnV5R0dha0p1TXRpTWZWX1RtLXRZWTVHcG1NX09oUF9peDZ3MnUyWjhzamNKNDhyblAxamp5UXk?oc=5",
+   "data": "2026-12-12T23:40:07.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "ef2zuw",
    "titulo": "Itaú avança nos EUA, mas ainda depende do Fed para abrir banco",
    "fonte": "Guia do Investidor",
@@ -51,6 +63,30 @@
    "cat": "Mercado",
    "empresa": "Itaú",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1dgldtw",
+   "titulo": "Marco temporal, emendas e balanço de gestão são temas do Agenda da Semana deste domingo, 13",
+   "fonte": "Folha BV",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTzNYOVphYTNtN0tyNzQtWDhoczBQYnA3RVVFdFFhVVNyaDM0RHNXTHJienJWd1hOUTN2ZW1ONzYxdWRGVnE5RjFrVUZfS1dadlZpOXAtV3Y1NVF1eHZqUHViM1hpSERPYUR0ekdKVkhpS0pzNW81V0pJR2ZNMWQyRDRxU0pKbkRHM2lDYnRLNXA4T2dQeGpjSDFab2VrUEVwdVlsXzRGZU41UkFwalVhcncxcnc5Rlk1d1VWLXE0TzkxTGtkNlE?oc=5",
+   "data": "2026-12-12T22:05:46.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "a2kh8e",
+   "titulo": "Buscas pelo Palmeiras disparam no Google com eliminação no Mundial",
+   "fonte": "Brasil 247",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcTN6X19NUWV5eDlHOVBsWFA2cWhvMlNIN2FQV3FkY1NiOVlmeHg0enJ4cW5pOWExcVJ0cmc1d0YzTTN4Mmh2clhUaTd2ZE02UTlCNW4wWkZNT2xFcDY2Y3pNQkx1YlZhcnJma1JfamszS0loVU1Pd2ZpNmpwZlFuanF0SlhsU2x4Q2JEdW15b09SSXRGdzBRTGpqblR6NWpnZEdz?oc=5",
+   "data": "2026-12-12T20:39:16.000Z",
+   "cat": "Movimento",
+   "empresa": "Google",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1809,42 +1845,6 @@
    "data": "2026-12-11T13:19:43.000Z",
    "cat": "Mercado",
    "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "bjz6tu",
-   "titulo": "Ibovespa avança com IPCA 'sem surpresas' e melhora do humor global; 5 coisas para saber antes de investir hoje (11)",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92dWk3b3FPWGQwWmI5YWNFX2pzenZCV0JIbUVvZm1JLWhldXFZOXlOWUVBUXNQQU9WY2g5ejV2bzZCTXAzWEY3bUJMVHJxdEtqUXZlYlhSaGtrN21FRlZaT1VuNU5GLUFULUZyV2xicw?oc=5",
-   "data": "2026-12-11T13:15:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "niwvps",
-   "titulo": "O único jogo que desbancou ‘GTA VI’ no Game Awards 2026",
-   "fonte": "VEJA",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa1Z3d2w2TDVRYlptTUZoUVBMUG1oY2ZkRXg2dTgtZkhqQ2VNaEpJTHppZ0VEU2pYUXZjU2hkNFJCYnlnbDF1czZTZlJlWUlmOVpPNVdfclgzUEFkRFZOYkt2U1BBNjJzLXdUbFBGWHRaZVU5dGRVQXZ0VWtCZkRzREFPRkZDcG5xNEd2UlBUelc2RDV6a0E?oc=5",
-   "data": "2026-12-11T13:11:47.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "88avd6",
-   "titulo": "GTA 6 é eleito Jogo do Ano no The Game Awards e leva oito troféus em noite de domínio da Rockstar",
-   "fonte": "Pretessências",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYzJvdGJGVEhwN3NRaENUelRhUGlSeXNZSzNkR3F1OTB6NDI2enhCTlYzWElpdlRuSHFqc3FneXdtckR4R0NuWmlPVGlkV3RPMXFfdlQ5a3NDbVBhQURJQ3VBUHZ1T09aaDZMWnRBb1I2THJjT2NsdFNSeFRwZHRiZ3h2dmxiSTRENUthYkUwTWRhV1lNYlpkeGVoN0dBYkFDTHg1UjFfV2JqbG4ydGhjTnoyaGdBNVExYWhEQjMyS1VhU2dwQjVmV3BqdTZSVEFFQXVvUkNpdHd6VExwTTlRWE5QZmY?oc=5",
-   "data": "2026-12-11T13:11:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
    "score": 6,
    "marco": false,
    "avisado": false
