@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-13T20:00:29.053Z",
- "agendaCal": "2026-12-13T14:00:33.474Z",
+ "atualizado": "2026-12-13T20:30:26.731Z",
+ "agendaCal": "2026-12-13T20:30:26.731Z",
  "eventosAvisados": {
   "dig|2026-11-24": 1795514432234,
   "dig|2026-11-25": 1795600834137,
@@ -99,6 +99,18 @@
    "cat": "IPO",
    "empresa": "Anthropic",
    "score": 10,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "9n5kav",
+   "titulo": "HUAWEI DESAFIA APPLE COM NOVO LANÇAMENTO (VÍDEO)",
+   "fonte": "24Horas.pt",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9LN2g1STMzR2d3dWJHaGZVY0p5M05KRU9YclJob1d2R0F6TkE3TFRvUlc3YkVFejNraHZZWHZfeHdVYjJxUnhfSC1DRUZVVmlaYng4YXhUS1czdm1sdTVJa0tiTjdUZFA1eldrd0F3QnRmcm1CaUQwNUluVjRvdw?oc=5",
+   "data": "2026-12-13T19:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1839,19 +1851,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "15dpjyz",
-   "titulo": "Após renúncia de Jensen Huang, Trump defende Tim Cook como novo CEO da Nvidia",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRlhGVnA2dzVzbUMxakdsaWkzTFk4MGVCdW9tRWxMNEttWURZX2pYVDBXVFAwaTM1MGtXVm9uRUFDeWFONDV3RTdRUzhrWFNLdnF2SkxQUTBBSU9tNWJ6UXAzRjFISi1yYlJKcGlEeGZ0eWstTU9qYUM2SGZHclhKVWlxbXlKaGRXNGNTelRLVTRHcFZpR3djbVVrcHFqa09jX1dDNEM0OEREWDFqRVZEMnp5a01yTDc3Sm5NMktnckVVdw?oc=5",
-   "data": "2026-12-11T17:30:29.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": true,
-   "avisado": true,
-   "avisadoEm": 1797015631418
   }
  ]
 }
