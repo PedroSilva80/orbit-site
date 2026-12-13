@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T01:00:34.849Z",
+ "atualizado": "2026-12-13T01:30:27.333Z",
  "agendaCal": "2026-12-13T01:00:34.849Z",
  "eventosAvisados": {
   "dig|2026-11-23": 1795428029253,
@@ -101,7 +101,8 @@
    "empresa": "OpenAI",
    "score": 9,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797125427333
   },
   {
    "id": "1dgldtw",
