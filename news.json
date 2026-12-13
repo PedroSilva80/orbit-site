@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T08:30:27.814Z",
+ "atualizado": "2026-12-13T09:00:33.793Z",
  "agendaCal": "2026-12-13T07:30:28.841Z",
  "eventosAvisados": {
   "dig|2026-11-23": 1795428029253,
@@ -55,6 +55,18 @@
    "cat": "Mercado",
    "empresa": "Meta",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1s2uoei",
+   "titulo": "Tesla e SpaceX encerram as negociações para a fusão que criaria a maior empresa do mundo",
+   "fonte": "diariodenoticias.com.br",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaXlFVHlZcFdhMUFMYVhQbzhMTVRpM3dpeml6VUtnYTMzUTZnNVRFcl9PbGF1Nk53UUp5SmFLcWkybDZZTS1Mdy0zbElZZ1Z4ZVZpdkNRVEZMbFg0NGszMGh0czZxaXBhRzVBNlBCLV9tSWtuMF9tb0hpVkpLenk0TmVRNmlTV2dVbVdfUDI4ekpHVENiTkczbHJ3SnJ3TmhRaTRSeXhn?oc=5",
+   "data": "2026-12-13T06:45:55.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1828,18 +1840,6 @@
    "cat": "Resultado",
    "empresa": "B3",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "vggg3g",
-   "titulo": "IPCA estoura teto da meta e coloca BC em dilema entre juros altos e PIB fraco",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQblpJUDhxWGFLTURwcl9nZi1XTXFCd3RtOE9YSHNpenJZVjB1SnhTR2ltOEdGSkNkN0J3a2lMM3VBOC1aN00zOWxFUmNRcDhfZzBIVHZmcGZlc2RHdGhsc3BWWldILW5mZm5vM2JORFRGVjdLWXRNc2V5dXZfYmk2Ni10d3lubDhobFhyVTFUQ1FvUTlzYkJBeEtOemtrYVR40gGmAUFVX3lxTE9pWFZIcVpXRFJKZHZlcnRWQXplQTdpa2ZROHNfSl9PSWlNWUNYTTZaVGpjMnBLclpmRDlPN3k4VG9HQkljVG4zeGMxaTk2TEtwOXJYZFF1MWdHY3V6Z2RLVUZQMTdaV3pJMi1xczliY3U2cFhNOVY3bkdNaVlXY3FZVVFrV29fU0lMN0U3OGNOSlZjaDY5UHU5WDdRR3lRR0Z1UWJKNlE?oc=5",
-   "data": "2026-12-11T13:49:14.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
