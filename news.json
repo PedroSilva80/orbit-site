@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T10:30:28.241Z",
+ "atualizado": "2026-12-13T11:30:26.998Z",
  "agendaCal": "2026-12-13T07:30:28.841Z",
  "eventosAvisados": {
   "dig|2026-11-24": 1795514432234,
@@ -43,6 +43,18 @@
    "cat": "Resultado",
    "empresa": "Vale",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1mqjkri",
+   "titulo": "CloudFront atinge 122 Tbps durante o lançamento de GTA VI, 4 vezes o pico normal",
+   "fonte": "news.lavx.hu",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYmdDVmRjZ1FNSkVXMG84bGFmSGdKVXJ5WkZuclpfdmwwNGdPRmVVVEN3aGEtXzJxYzRwSllIOEZmZmF2TTctTmFKelJsLTVlbDJlel8wY3UzcWpUaF9LcWxjMkNzMjlVSWhIeWtHbWZJdXRLRkhEMUJmczJCZHNvSTBLc2VoVTNpampVdDVVQ3RoT1ZUMFNfSlNlXzBURkE4ZUZKb3QxT3NnZXZPaFNHQlpxREE?oc=5",
+   "data": "2026-12-13T09:26:30.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1829,18 +1841,6 @@
    "empresa": "Anthropic",
    "score": 6,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "116jjcx",
-   "titulo": "Berzoini defende elevar meta de inflação para 4,5% e critica transferência de R$ 1 trilhão a rentistas",
-   "fonte": "Brasil 247",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUFREQmFoQ1IzRERCZFdyOUh3aUVjZ091N0M3TXhNRmRoX1FrWlVSazJ0bTI5MGJqMlY3WFlSMnBmOENnUDRQSGgwZGpWOEtEbTYtZFNoeE1sRGVLUlFUOGdUREQtOThlZFEzNWFwN3NtNHFTRXdIRC1TTzZWX05tZlZlNk1fQ2xrbGFTRVNNbTc4ZS1sUUpEcVozOC1LRkhMZTI1MWNjSXpyWnRoXzR2d1RpSmh2cjBwV0VSQ25aN3VrZDc5NWJpOTJ3eHk3V3JUT2ljTQ?oc=5",
-   "data": "2026-12-11T13:57:41.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 7,
-   "marco": false,
    "avisado": false
   }
  ]
