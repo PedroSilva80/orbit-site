@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T15:00:33.917Z",
+ "atualizado": "2026-12-13T15:30:30.868Z",
  "agendaCal": "2026-12-13T14:00:33.474Z",
  "eventosAvisados": {
   "dig|2026-11-24": 1795514432234,
@@ -43,6 +43,43 @@
  ],
  "itens": [
   {
+   "id": "az4xqq",
+   "titulo": "Copom: ata e RPM detalham Selic a 13,75% na semana",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYWhZaGZPUC1TblVVTTN2NkE0OEQtYUdQZW9Ic0NyYmExYkt4Q0lVclp2WVFxTDlvTzFCWTE4eEl1MzAwWTI4Z25lQURpWlc0UmdsZ0RPYVlVVlZGN2VQT0thaEtTOTFnWS02RnFCejhySFZQOFRYUVZ0RF9MLXozZDQtcERuVGpUblVnSDNWVThfbVctb0szWlVn?oc=5",
+   "data": "2026-12-13T15:03:33.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "nf4k3r",
+   "titulo": "QR Code de GTA 6 leva a site apreendido pela Rockstar",
+   "fonte": "Arkade",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWkpERmRMeENfM3VqYXlGWFg2TjBDVm9kYkp5eXctcVBFdUFFSDBHY0k1dU1pWl8yb21yZGEzYlN4bWF4cmpTVnI2a3AyVG13LUVSTTNDTDQ4NTFCeVFUYVBGYjJzLURaR0NoVVlKTWtNUnU4Yy1JY05ESEtvaTY3cGowWDQxNHItdzhaY3FYZzYteU9HaDJXVmphZnRUUUE?oc=5",
+   "data": "2026-12-13T15:00:36.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1nku2xv",
+   "titulo": "Polícia Civil investiga tentativa de furto a agência do Banco do Brasil em Novo Hamburgo",
+   "fonte": "DuduNews",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYWI4MXQ2V0RBdVYwZ1phX2lmZ2tzY2h3RTh6MEljbXdmMFdLZG1WcE4wZjhoaEFCU244NEsxeWRuWXkzTzRYSzBNUjBCY2ZrRm5QMFpMTTlpVEFTT29ISnNFeW5XVzdPbEh5Z0tmZDFxcUVITmhlMmM4RmxQYXQwbGF5R21yNXpVNzRUd3RWZUlvLU9WUkpyaElUc2pNYWRKWXRESDlycHVUem1Jb0taMElmZw?oc=5",
+   "data": "2026-12-13T14:43:30.000Z",
+   "cat": "Risco grave",
+   "empresa": "Banco do Brasil",
+   "score": 8,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1797175830868
+  },
+  {
    "id": "1pnmxqx",
    "titulo": "GTA 6 no PC antes da Rockstar: fã conclui jogo; veja desempenho",
    "fonte": "TudoCelular.com",
@@ -50,6 +87,18 @@
    "data": "2026-12-13T14:22:29.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "tumas7",
+   "titulo": "The Simpsons: Hit & Run pode ser o primeiro jogo do Xbox fora do Game Pass no lançamento por decisão da Disney",
+   "fonte": "Central Xbox",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYzUwWF9wdVhVN19qeWE5WWxjT1dQaWRISXBhcDB0QXEzN2NVZVpseFZmVThYYlpSejdDTExIMnpMTFVjbUQ1WVN4SjFSdGF1dG5oYnF3VHkyTFl6bkQwM2FrYlVQTGhyMXJjQVVQZUxzSTZrd1dQVHdZUVUyOEZZbGJ5SkpLaVFhY1VQbE9XMU1yUl9LTzZXU1ZJYXpZUFVCQ3hyWFd6M0M2S1VfMVZBS0Y2SFJQRGVHQnN0d2Y1NlJEd3ZqSllqeXYzUVl1VlAza3ZSbldoWkpaR29JaURj?oc=5",
+   "data": "2026-12-13T13:26:42.000Z",
+   "cat": "Lançamento",
+   "empresa": "Disney",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1800,54 +1849,6 @@
    "cat": "Mercado",
    "empresa": "Petrobras",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "9i2i0n",
-   "titulo": "GTA VI domina o The Game Awards 2026 com 8 prêmios; veja a lista completa de ganhadores e os anúncios da noite",
-   "fonte": "Os Garotos de Liverpool",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX3V5UE05N3NVdGs3ckZyWlBUNE4yY1g0MjZqZ3o4QzFURGppSElCZkdjU0VLaDI1U3BMSGtzUFN6cVRxZUg0aGNQQUFiNll0b3JlYTQtSy1yQnFjbm9RWTRwSlVsUGtxTkFqRmpMaVRoVktNaXBsVTRMUGRUTGdYVEtGSUVUZkRUbFpoOHVwM0tSaFMzb1E?oc=5",
-   "data": "2026-12-11T15:06:50.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "s6ayun",
-   "titulo": "Fato relevante B3 (B3SA3): o que o guidance de 2027 sinaliza ao acionista",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTGRzdmNBM0FUZU9hdHIyM1I4LTlwaWtTQlpVU0pkVWluNnplZFc2SmJQdm1VaHB6QTBLSFJHcU0xYzBMN09aUUZwX0lqYmdKYlZJQkl5ak0zczNMTXNRWU56d050VVhzQkNLWEFST3YwMHpMYm84Yk5BbDlFaFBTZWhCWmJxcGZiYWNZT19QZFFYRjltajZ5MjJfSjFYemFVaVdNdXYxNEVoM0xfMG1UWVdNNWR0V0th?oc=5",
-   "data": "2026-12-11T15:03:49.000Z",
-   "cat": "Resultado",
-   "empresa": "B3",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1x9m92u",
-   "titulo": "Bolsas de Nova York abrem mistas com petróleo em queda e Nvidia no radar",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZHlzWThQcUVhWkhCbjBxd0ctVnRrQXRNRWQzdkI1clNiWU5hR1NJLU5SZEljR18zUmFPeXdMUHNBTVNfTHRYRXYtREhhZ2tPNmU5Mm5WSm9UT0RiLXlJMkhUUG5hejhaTUlwLUI2NGFjcVJLNTJiVzFQaFNwd0dtUl9ZeTY1TENjdDlsY0RxZWNVRlE?oc=5",
-   "data": "2026-12-11T15:03:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1rcahmz",
-   "titulo": "Natal gamer! Resident Evil Generation Pack para Switch 2 despenca de preço no 12.12 da Amazon",
-   "fonte": "IGN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdVFva0xsN2twTzJWM0VudHNpTE1Oa2dlemlJWUpRZ19vSmpXNkpuVWxaZWhaSG92aHVDQTQyMm8wQnpZLTNzcnR1UXJDUmIwQWsyd1dCdmU0TXJJbjctdjZZNk10amNRdGJMM1FaOFVCZUlYOFRlbEN6ZDZQTkVvMnZkRVA1TUxHWmxUTU5HU29iUXpnN2swS1pUZFVZUnBjYS1iTDJzOXJJWjFEWE1fdXNsQXoydjNuaFZnZmpaNDRpZFI5S0E?oc=5",
-   "data": "2026-12-11T14:56:15.000Z",
-   "cat": "Movimento",
-   "empresa": "Amazon",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
