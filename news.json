@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-13T07:00:30.621Z",
- "agendaCal": "2026-12-13T01:00:34.849Z",
+ "atualizado": "2026-12-13T07:30:28.841Z",
+ "agendaCal": "2026-12-13T07:30:28.841Z",
  "eventosAvisados": {
   "dig|2026-11-23": 1795428029253,
   "dig|2026-11-24": 1795514432234,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1mwvmd8",
+   "titulo": "Meta de inflação do BNA superada em Novembro",
+   "fonte": "Jornal de Angola",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWF9xS2lJb0JJVTYzUU5ac2NRM3Fhb25fRXpWaUlxb2VnMnFpc1NNbF9jQ2NzNjFkTjVVWldobkZsWk1OVkpndjAtWE5QMm9xZEZVb3JFYmhkQm5vVXpEWk9IYlNNWjJ6MEdSVU4zS013dzdidlVwX0FTUFlkMVcza0t1VFBOZV9TV0c2clM1dUxCLWlldk41MkJsWEhSZUVBZlFJOXpRanNuemJDV0tnMQ?oc=5",
+   "data": "2026-12-13T07:02:50.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "opoy4b",
    "titulo": "GTA VI é eleito o melhor jogo de 2026 e entra para a história dos videogames",
@@ -1827,18 +1839,6 @@
    "data": "2026-12-11T13:42:00.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "rwptoz",
-   "titulo": "Google lança Nano Banana 3; veja o que a nova IA consegue fazer",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSjBMTDNlMENVclNUSElNRm16S082aGdzUml6TnBXdGlLUDNHMktGcDVPSXFpdU1ady1ZcnhmNFlqTEpFZDFiNXRmNlN3aXFjcWZoZ1JUX2hTYThHTXhrNzlkOWhLRk1UeldVSWNZTlhPdE4xN3lYbUF3U0UxbjNJM0JxLWxIZUd0RlYzSEVFTGNHaFk2OXdTMHI0eVRFZjRRR3pwMtIBpAFBVV95cUxPSjBMTDNlMENVclNUSElNRm16S082aGdzUml6TnBXdGlLUDNHMktGcDVPSXFpdU1ady1ZcnhmNFlqTEpFZDFiNXRmNlN3aXFjcWZoZ1JUX2hTYThHTXhrNzlkOWhLRk1UeldVSWNZTlhPdE4xN3lYbUF3U0UxbjNJM0JxLWxIZUd0RlYzSEVFTGNHaFk2OXdTMHI0eVRFZjRRR3pwMg?oc=5",
-   "data": "2026-12-11T13:36:35.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
    "score": 6,
    "marco": false,
    "avisado": false
