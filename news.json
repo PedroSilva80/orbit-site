@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T11:30:26.998Z",
+ "atualizado": "2026-12-13T12:00:30.315Z",
  "agendaCal": "2026-12-13T07:30:28.841Z",
  "eventosAvisados": {
   "dig|2026-11-24": 1795514432234,
@@ -392,6 +392,18 @@
    "data": "2026-12-12T15:17:01.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "71it5d",
+   "titulo": "Cade dá publicidade a ato de concentração de Facebook Overseas, Google International e AppsFlyer",
+   "fonte": "atlaspublico.com.br",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNkFoVXY1VUtJWVctTWxsMFdXZVgzd29VMXAzSnNMUlRvb2dVZHZ5dVdweDlabWM0MEVqcFRsVkZ1Nm9DQjZ1d3F1X3REZlFJWFBJX1RJQjN5Qlg2SDR4VV9SYVpUR0puX3dpNURyeEpRYVBBNnIzWFpwWVZmQXd3TVNGUWM4Y1BWdU9qOTdqTHByRVkxYm83TEhnR0Y5QQ?oc=5",
+   "data": "2026-12-12T15:07:41.000Z",
+   "cat": "Regulação",
+   "empresa": "Google",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1829,18 +1841,6 @@
    "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1vmj8r",
-   "titulo": "Anthropic expõe os “riscos catastróficos” da IA em registro para lançamento trilionário de ações nos EUA",
-   "fonte": "UOL",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObFZXLTNSZ2V1Z2F5OTJoRDBaYktiTTJxelFWa0J3X0tQRWRqYnAzTDA2TU9DTjBwc0NFOVVxT2VKWld0TlQwdkZUaFB5b1hHWWRWSWIxOTF5dkQtNUhBZ1IzWlNGcWtxdmFTMWpPbFRJOWhuXy1ENVlXYVpzZnZkaXZDa0NMMXZpMTRQakYzU1lHZjhmaTJNRFVHNy1WLXFjZlJZdG5Dck1iUzB2T2FLZzRJejEwWVladDMyTHJ1aEN5X3pWX3U5VTB30gHPAUFVX3lxTE4zcUhLSk1FU0dEMG9TYU1uTWFQd2U3RDBxVE5pOENWZW1XN0xMcEc1aXcxM29reEVXYXYyLTB2VUN1NHRPcjJfZENjcnlhWnpZcENZUlROQnplU2RrbkFpb0d0SFRJMldkUFBsaDgtVktUVzFYR2pZcjNoRFhlbVJhLUNNdzU4bG4yTWUxYVBZRmlXOGpEdThUZTdYX1hDUWJpaXZiSThpVXR1cElXYWRuWlczN3d0dXpWUHB0dW4xbFZjVFdXYWFXVnRfV2lSSQ?oc=5",
-   "data": "2026-12-11T14:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Anthropic",
-   "score": 6,
-   "marco": true,
    "avisado": false
   }
  ]
