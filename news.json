@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T01:30:27.333Z",
+ "atualizado": "2026-12-13T03:00:33.085Z",
  "agendaCal": "2026-12-13T01:00:34.849Z",
  "eventosAvisados": {
   "dig|2026-11-23": 1795428029253,
@@ -25,14 +25,6 @@
  },
  "agenda": [
   {
-   "data": "2026-12-12",
-   "tipo": "Estreia na bolsa",
-   "empresa": "SpaceX",
-   "origem": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUHBVMFUzTDhpc05LOXA1YWJDX0NGT0t3Mjl3SGdFbUs5ZnhqVWF0TXlRS1dRSXg5dUZCVXFOX3UwR2pINzJLWDNZbktJY1JNVktNaW10akJWU1M1aW4wUU9sOU5ON0pZRE4weV9JRDl1QkUxZnhtdGVZdXFSbFJCRUQ4aGd1Njl2bDFTWFZrVDNKa2dDdE10aHF1WVpLRm0zekI4eXRlSElzOGxoVFd4dEw3RHV2M1NBb3NBWDVtMFo?oc=5",
-   "manchete": "SpaceX estreia em Wall Street nesta sexta (12) com maior IPO da história"
-  },
-  {
    "data": "2026-12-16",
    "tipo": "Decisão de juros",
    "empresa": "Fed",
@@ -42,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1jpfuby",
+   "titulo": "GTA VI: game gera oportunidades para impulsionar músicas no streaming",
+   "fonte": "Novo Momento",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONGY5dVhoQ0VjZlM0Mkt6YV9jY2J0Wl9CNDNIUFQxMUNOdjRqWEpMVmJSYXNIMDBRaGpNM0JYS3RwTlpXcGhCa2lmT2lhU2xSM05IXzVKLVA5ZDlIWVdiR3NoejNyYnJ0eENfV0FQcE9OWjlxQVkwUGdIWXA0Z1pUOA?oc=5",
+   "data": "2026-12-13T01:29:34.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "17ffq0p",
    "titulo": "Como será o desempenho das 5 principais ações de IPO para acompanhar em 2026, lideradas por SpaceX e Anthropic?",
@@ -1835,18 +1839,6 @@
    "data": "2026-12-11T13:33:45.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "fygt53",
-   "titulo": "Meta lança plano pago do Edits com 200 GB na nuvem e mais recursos de IA",
-   "fonte": "Canaltech",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRld5UmI1WU5fS2ZQdGd0MmxrUUZfUGRiRUFYTHhMdi1DQ1Fha1YxcWNJdFNNMWp5R2VhYmxqQ2Q2RUpkT3pnWXRlYWVwd0xDa2U1eDZrYUNTSlhLSFNreG5FSktuWXhOWkZpNl9pb1g3MEJ0a09nSE52MU9PSGI4RUtzVHozWE1LbDlGV1lCaWhFUEVhR1g4c0pWUGlXbEJWZ05JVkFR?oc=5",
-   "data": "2026-12-11T13:31:07.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
    "score": 6,
    "marco": false,
    "avisado": false
