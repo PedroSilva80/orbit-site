@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-13T00:30:28.111Z",
- "agendaCal": "2026-12-12T19:00:29.532Z",
+ "atualizado": "2026-12-13T01:00:34.849Z",
+ "agendaCal": "2026-12-13T01:00:34.849Z",
  "eventosAvisados": {
   "dig|2026-11-23": 1795428029253,
   "dig|2026-11-24": 1795514432234,
@@ -43,6 +43,31 @@
  ],
  "itens": [
   {
+   "id": "17ffq0p",
+   "titulo": "Como será o desempenho das 5 principais ações de IPO para acompanhar em 2026, lideradas por SpaceX e Anthropic?",
+   "fonte": "TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMTE5eVVuRl9rV093MHN5N0hzQmdNMjhNblJ0V2xZRG9GUHJmVkpUMWVEQ3ZSbndIbFVTb1lOZmFGWHk2NmRWemJfYjY3OXYzdWpnSjc4eUNUclRwWUZGc2lqdl9hYUl1LWxhS3I5TjFHb2pUNU9id0lIdG03WFJ4S0R0eW9fdHJIT3hnZldfdmViQWJOU3B3N1Byb3o4SmV1eXlTRHNrUkZUQTltcmp3MjZHZ1FPdlQ3SWtoTkRkZWpQTUE3S1lrT2I4aG0?oc=5",
+   "data": "2026-12-13T00:38:24.000Z",
+   "cat": "IPO",
+   "empresa": "SpaceX",
+   "score": 9,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1797123634849
+  },
+  {
+   "id": "ffdq86",
+   "titulo": "Personagem de GTA 6 fala sobre DLC de história em meio a notícia de que a Rockstar não vai apressar o modo online",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRVpId2k2aXJycG5zNTN4bFVlNFFUNXFERHlUY1NzMGhMbXlDXzZFOE01Wng0cXRIa1BFYmxncE1WQk85VnpvM0JHaWNVakhhR2xGUXJuS2hiQl9KZW9RMHhmSXZtVkUzdjNDdExUSmtsOE5CMmtPNEV3cWxOY0FFajdRREhQWVVBWFlZMHdjdEVuLTZrQVNMTEFuUm16SHhTbURkTXF1aXQ2VnN6OG9VUGs5ZVVIVFJyYnFrWWY0WGgyVFRSX3cyQWY2OG5LTUxCLVpSWlNDSll1bFdTeWhhSk5Ea2JjQk5hSlBlaUw0ZE0?oc=5",
+   "data": "2026-12-12T23:44:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "t9a9pa",
    "titulo": "B3 apoia 20ª edição do Prêmio CVM de Educação ao Investidor com inscrições até 2027",
    "fonte": "Brasil Inovador",
@@ -63,6 +88,18 @@
    "cat": "Mercado",
    "empresa": "Itaú",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "89q0ay",
+   "titulo": "O presidente da OpenAI descreve a qualidade dos assistentes de IA pagos em comparação com os concorrentes gratuitos, deixando em aberto a possibilidade de um IPO em 2027.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON3A3RHhGN2EzY0FHZGFKTUNsREtwcHNCRnJ4cnRuQm5HUHFYZzYzUHJ1NDV5OF83dkhNbnUwNzVvTWlMU0hZTVhfOTM2RTJKckRuclJYN05DNW1IZzc4SU0zUlhTZ0w5ZlZTZHRpazA1ZFNHQ2o3SEJ5dG44M0Iwc0hXUkZCemR5X29peURHb3NMQ2haZjF0aTdJb0s0dUVfTWZFUFJra2VHWUpHdllnRVVNVG1EcnFsMXlTdWk4MDdKNHBmTFZXbVZn?oc=5",
+   "data": "2026-12-12T22:23:29.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 9,
    "marco": false,
    "avisado": false
   },
@@ -1808,42 +1845,6 @@
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRld5UmI1WU5fS2ZQdGd0MmxrUUZfUGRiRUFYTHhMdi1DQ1Fha1YxcWNJdFNNMWp5R2VhYmxqQ2Q2RUpkT3pnWXRlYWVwd0xDa2U1eDZrYUNTSlhLSFNreG5FSktuWXhOWkZpNl9pb1g3MEJ0a09nSE52MU9PSGI4RUtzVHozWE1LbDlGV1lCaWhFUEVhR1g4c0pWUGlXbEJWZ05JVkFR?oc=5",
    "data": "2026-12-11T13:31:07.000Z",
    "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "is7lm9",
-   "titulo": "Ibovespa abre em alta em meio à aprovação de projetos do ajuste fiscal na Câmara e a dados de inflação e atividade",
-   "fonte": "trademap.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwdGZ2aE5Va0MyTjBFbWRFeWRvRmFqam5xRW04TGNtTHp2cFl0NTJ4NDJnV1U1REJNQm9DdHAzM2FtYUdnT2MzYi1uZEFKYkJqWE5BQ250aFE?oc=5",
-   "data": "2026-12-11T13:23:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "wi6dzh",
-   "titulo": "Ibovespa sobe com IPCA e avanço do ajuste fiscal; dólar cai a R$ 5,72",
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcFowNHV0Vk8yZFhNWEs1ZXZ5dDFkNnRIeDloOEhfYm1KSENOOHlfLU9EYVp4ZW96dk5UeVMzNTIwQmRmd0pqb1BuZE1iZE9uSV9fMHQxVDVhLThqZjRRRFRUSXp2QWZkWm5xaDh0WXVGb1E4ZE52VTI1bjE5SFdOeHpvQ2l4MjlmZG9yNkp6b3FDNlB3NzdOdENmMXhENi13?oc=5",
-   "data": "2026-12-11T13:22:54.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ze36uf",
-   "titulo": "IPCA sobe 0,36% em novembro e supera teto da meta de inflação",
-   "fonte": "Portal ABC do ABC",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9SMVcwNXBKRE9vekxJdHJjSUQzX0Zab3l6UjdDUDVNTy1uek9Wb2VhNEFwTTVoeE1uc243aHJLc0RieW1DOUhSRjVwXzZOdThPLVQtdG12OFB4eW5ReUN5aWx1SmFOZ01Ld0trdGdKeURNNzBvWlRzQg?oc=5",
-   "data": "2026-12-11T13:19:43.000Z",
-   "cat": "Mercado",
    "empresa": "Meta",
    "score": 6,
    "marco": false,
