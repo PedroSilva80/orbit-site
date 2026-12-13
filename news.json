@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T16:30:26.715Z",
+ "atualizado": "2026-12-13T17:00:35.472Z",
  "agendaCal": "2026-12-13T14:00:33.474Z",
  "eventosAvisados": {
   "dig|2026-11-24": 1795514432234,
@@ -42,6 +42,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "prlu5n",
+   "titulo": "Dots Don’t Panic: Saylor sinaliza mais compras de Bitcoin, apesar do prejuízo de US$ 23 bilhões",
+   "fonte": "Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRkpFVjlUR3gwOXZNbU8yOWtSeWJyNG5fTmItUV9wSkZBZTgzRDZTRFBTMFRLNERjY2Fic3doaVBBLWlma2IyS210QzVtUEJDa2FTRXdZLWlZbVROVktWMl95Y1JDZXlLekpuOE5Xay1fdzQ4VFZGZXJCR2dzWDNpaVZ3RnM3LVpFSWxqenVVdngwbzVWWHg2OXhWT1dnZnpxUWMxZ2ZMdGJoNDVndEt4ZzcycWEzWUZhN1lNWXZSLW9zMGtRa2tTQndaSTY?oc=5",
+   "data": "2026-12-13T16:50:14.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1mo9cfr",
+   "titulo": "Inflação acima da meta deve manter Selic elevada por mais tempo",
+   "fonte": "Vero Notícias",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOGtlMW5JNVozQlRmalA0OWRfQ2pKMHdnNGFJUExvaENEN3RuNG1NbWVqU251VXVNSEF4cm5ONnEyb1hteG9NRWVyV2J1QUVxdERESUJBS2xPemdfSUdvUU5Pb0puTVhBOC1xVl9mSWxsNHo0bWpqQ2RfUWhyWmlFRkpjdTd0d2ptcE9OcFVQVGZTWlNNZGVlVGxOc3hqd1k?oc=5",
+   "data": "2026-12-13T16:45:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "4jwcpx",
    "titulo": "MotoGP no GTA VI: confira como encontrar réplicas das pinturas de Marc Márquez e Quartararo",
@@ -320,6 +344,18 @@
    "avisado": false
   },
   {
+   "id": "pi37xo",
+   "titulo": "GTA VI no Xbox e mais: confira uma seleção de jogos em oferta na Amazon",
+   "fonte": "Portal Revista Kdea 360",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVU1RMmJmWjhvS0VYVVhwOEQtVTNaMmtiVHhXYnRiTldhOTlLM0JlTFFsRExOVFVRRHE0V0RFOVVxOF9RMmhvbUIwMWJHRFJVZkptRXlLaTVKRlRORU9MZjE3dXRNSHpWVk5VMEJMQUlvUVY3a2l3akt3RUpmM2M5dk9va2psVDVfYlpIRjYwRlR1VkF4SU16SG9rSWdVRUpZMkdDYmo1Y2FfS0FITTBpWlh1RTcwQQ?oc=5",
+   "data": "2026-12-13T03:04:30.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1jpfuby",
    "titulo": "GTA VI: game gera oportunidades para impulsionar músicas no streaming",
    "fonte": "Novo Momento",
@@ -414,6 +450,18 @@
    "cat": "Resultado",
    "empresa": "",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1qnrwrq",
+   "titulo": "Spider-Man 2, GTA VI e mais: seleção de jogos PS5 em promoção na Amazon",
+   "fonte": "Olhar Digital",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeW02NE82bUlVaXdHNE9vdW1KY1JhUFRxX3I4ZmRpbTJKNWl1azUyOFRsUDhuUzlEUDgzbDFWRE1MQklGX3lZUUVoYU1ZSm4weE56SHpWWlBwRVpiZnhIeHVtTHFpblB3eFZxUDdmWXNIX3pfTE5ORWZqeE5QWXhKejgtaU9uOEI1dW4zUXZycVlXZ2dsNUNITHVVY2NmZ0dOYmFNbnBwT012eVJSNVFQclhCREZGREFKNnJr?oc=5",
+   "data": "2026-12-12T21:03:28.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1801,54 +1849,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "r1wabe",
-   "titulo": "CEO da Nvidia renuncia em meio a escândalo e ações desabam mais de 13%",
-   "fonte": "Mais Goiás",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWWlDcDRFZFc1SEpFNmtwM3dUZlZyU19zT3ViUW5IVjdobkJ2dmZsZjRiMGNSM2Y2YklXOFgzQmdUUk1SSTBYT2g5SV9KNlNGbDNlY3NUYUNndnM2MS05V2RWV2FNS2VONHgxNXRoTjFRRWR0cnIxb3U3eFVNMEJoUzVGaU11NWRQT2ltTVowaEN5OUdWNDRiZjNQZmpGWHFDV1lYM29zcG03ckNHWXpyLUhreTByWVdm?oc=5",
-   "data": "2026-12-11T15:54:23.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 9,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1ejbvku",
-   "titulo": "Opções de Copom da B3 indicam 97% de chance de manutenção da Selic em dezembro",
-   "fonte": "Rádio Guaíba",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON0wwX3pmeHpPOExkRUJ1aWNCNkhQNDkyTGVJaWlFVGM0bUlfSzBGbi12ZmNiY1YtSjQxaWNFQmEwelNpWmszSVM1bC00MWNsdjBsWkFVNW9vcEZjUEhpdjB4UzlOaG9qeVZTZEtkMzU0Q3l6X2RvUGF1UXJlZzk3bDZfemd1T0dlWFA3cXdmbW11dUpwc1huMVhxdHlsczg2R1E?oc=5",
-   "data": "2026-12-11T15:42:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1smjmcl",
-   "titulo": "Google lança agente Gemini no Workspace com minis e suporte a Claude e OpenAI",
-   "fonte": "Paraíba Business",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEJjOU4wVFpscjU3Uk1qenR3TDNfeXo1cVdMQ1VmV1NHZFY5dXFzRlRiaXJMcldzOS1kTGo0WjBJZy1XeVlKZmMxY1lKMmhmYU9mZ0JLaXJOZy1xUThqWjg1d014TWlsS2IzYWp4YjAtSnd3N2tqR3I5M1p3cWFaaHVYbGJueVN0V2p5RXl3emktVmVrUkVjbmU2WWppTHRLUFZmdFFPbVhkOURXNGc?oc=5",
-   "data": "2026-12-11T15:40:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1n7vxyb",
-   "titulo": "Jensen Huang deixa comando da Nvidia após escândalo envolvendo suspeita de espionagem chinesa",
-   "fonte": "Mais Goiás",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM3JVQVBYVF92WWtMaDNlQmUyeHJLd2hyamt4RmtKcGdPZE5wV1NkdTExWi1OTE1WSllFS3RaVlJIQUczZjBoVUlmMlhxMkxoODZyZlFzamxCMG9fQUFqd1UwV2VRcVpNUWJ5aVNQMEV1T3g0VzFIaEp1bXRpY3VYOGlFbGFTRThXTEZUaXBEY2w?oc=5",
-   "data": "2026-12-11T15:39:20.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
