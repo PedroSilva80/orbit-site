@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T16:00:29.787Z",
+ "atualizado": "2026-12-13T16:30:26.715Z",
  "agendaCal": "2026-12-13T14:00:33.474Z",
  "eventosAvisados": {
   "dig|2026-11-24": 1795514432234,
@@ -43,6 +43,30 @@
  ],
  "itens": [
   {
+   "id": "4jwcpx",
+   "titulo": "MotoGP no GTA VI: confira como encontrar réplicas das pinturas de Marc Márquez e Quartararo",
+   "fonte": "Grande Prêmio",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTGJlTklVRVhLMXZlRU9rM0U2TkF2NEg3TXBXT3RibUx6cHFrR3VRMERqOWRETTVPUWNyVHJVV3BmLWNWRndyZTF0NFJBa0lpQ3BRSVBmQ1B6ZmwwU1IxTHJkc0xqTVJCZ2kydmxzWjdaV3ZsWTNyS3I3TEVZWklOMGV2NVMzeTBFb1IydXlrck9xVXRFLW42eXB2V1VpUU5TczFHUkVpQXY1alhQTXVFa2hHN2pXYnJoYlBBdXNVTk4zczVs?oc=5",
+   "data": "2026-12-13T16:15:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "gdgka6",
+   "titulo": "GTA VI chega às smart TVs sem precisar de Playstation 5; veja como jogar direto da nuvem",
+   "fonte": "Jornal Correio",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRGlhRDdJdDBWdFRUUGw2OTBIWlh2Q1k1VnhlUzVTS3NJMFpHWlpvUnJUcHpka3h6TnRnS09OWVFrTEVibUhod1JnTGxEcktGNzM0VkNwSEJ3YWRkSmdhbERXbE5fX1VuQVBDSjhuUXppblBJeTFqZjYxQ3JDR05wVk9mT2RmaVdZbVhSdkptUzZJMjZheXpUVW01VXczUnZXaTBFUGgwdXpZa19RUG9nWGtzcG1weUxIMks0clFWOWJaSmJBRUlzdllmdVdMUjdieFNv?oc=5",
+   "data": "2026-12-13T16:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1c01s3u",
    "titulo": "Cade investiga Meta por bloquear inteligências artificiais rivais no WhatsApp",
    "fonte": "MundoBA",
@@ -69,6 +93,18 @@
   {
    "id": "nf4k3r",
    "titulo": "QR Code de GTA 6 leva a site apreendido pela Rockstar",
+   "fonte": "Arkade",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWkpERmRMeENfM3VqYXlGWFg2TjBDVm9kYkp5eXctcVBFdUFFSDBHY0k1dU1pWl8yb21yZGEzYlN4bWF4cmpTVnI2a3AyVG13LUVSTTNDTDQ4NTFCeVFUYVBGYjJzLURaR0NoVVlKTWtNUnU4Yy1JY05ESEtvaTY3cGowWDQxNHItdzhaY3FYZzYteU9HaDJXVmphZnRUUUE?oc=5",
+   "data": "2026-12-13T15:00:36.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1q6ppn3",
+   "titulo": "QR Code da AudaCity em GTA 6 abre site real da Rockstar “apreendido” pelo FIB",
    "fonte": "Arkade",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWkpERmRMeENfM3VqYXlGWFg2TjBDVm9kYkp5eXctcVBFdUFFSDBHY0k1dU1pWl8yb21yZGEzYlN4bWF4cmpTVnI2a3AyVG13LUVSTTNDTDQ4NTFCeVFUYVBGYjJzLURaR0NoVVlKTWtNUnU4Yy1JY05ESEtvaTY3cGowWDQxNHItdzhaY3FYZzYteU9HaDJXVmphZnRUUUE?oc=5",
    "data": "2026-12-13T15:00:36.000Z",
@@ -147,6 +183,18 @@
    "data": "2026-12-13T12:34:51.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "stkvzz",
+   "titulo": "Nano Banana 3: Google lança edição em camadas",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTjVhOTE1Q1Z4S1JDUVFUQnFyUUxwVHZkUUVZdWpfSmY0c3Utb1l0Q3RWNU5GNGFaT1A2UC10NVpKYjE3SWNQS01UQllSczVyeXcxNHUxa25PRXBmVklsOHJoYm1uMTRNb3RHTkZrbmZCbTZEWFNXOW02NERETXktS1IwR2RNbzlxaEFuZ1NQZ0JSdlJXNHc?oc=5",
+   "data": "2026-12-13T12:18:09.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1801,54 +1849,6 @@
    "cat": "Liderança",
    "empresa": "Nvidia",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1g6fy2i",
-   "titulo": "GTA VI no Xbox e mais: seleção de jogos em promoção na Amazon",
-   "fonte": "Olhar Digital",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcU9FbEhseXVwbmdQdU0zWkJjTUlZUUduTUlDOHJFY1FKS2t2R01DdGhnM1E0V1JuTEFGT3ZnSHVNVHNSd0tQNGJBajZpNjdBS2xDSF93SmhlMkI3TDNST3pLRkVJX21FUVRaZV96NXRJdEU5UXhWT3lpbGwyc1lzX1hWS280M0Fsb0xoUVFMbHV4bTNXTUM3Q3BVcmZGYlJYeE1talpIMC1PZGhW?oc=5",
-   "data": "2026-12-11T15:37:47.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "pyempe",
-   "titulo": "PF investiga possível ação criminosa em incêndios florestais no Vale do Jari — Polícia Federal",
-   "fonte": "Governo Federal",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTmxXWjlteXN5QU81Z3ZpUVFYNmtLUzlwWDNiLWg5ZWE1aC1YTHlwcHhlbF9MRkJKeExVWkF5cnFWYWI0WmZDT1hjWGlQbUhLamNnSzZzN2hIcTJwY0xjdXRXSVQxaTBURkJYSVdmbml2bkE5MDE1NzN6RG41ZmVxTjd2NXJIMlFoQUVnWVdvNGlwQXgzYVNnLTUwbmlONHV3bm9VT3dCR2NqenB3SEdnTEZsZW05cElZa1l4LTh5MzFXMGNOdEN1ekpR?oc=5",
-   "data": "2026-12-11T15:31:37.000Z",
-   "cat": "Risco grave",
-   "empresa": "Vale",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "18foxcy",
-   "titulo": "MANGA/CEPEA: Preços disparam no Vale, e procura aquecida impulsiona preços no País",
-   "fonte": "HF Brasil",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc2NoazNMM1NjMC1lTThUVXNHWWlWYlRscHIxRU5sLVJwM3lmQ3g1M3RCV2lPY0VXREpZRlY0dVdkUk9mMU1rYmV2c3ppeldWa25HeXkwT0hBdlROMWhmMmhKMS1QMkRSWGF1N3RQcmZQcDlrRTNrNEZHXzBYMHU4QWJjRTVaREs1WU56U3NRTUtNdGJ4UjhVXzJ4eU5SdDU0S0Z0eXp1bzFmTmNzYVBGaS1tdzNHQk0?oc=5",
-   "data": "2026-12-11T15:29:04.000Z",
-   "cat": "Movimento",
-   "empresa": "Vale",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1td77wq",
-   "titulo": "Cade aprova compra dos 70% restantes da Logum pela Petrobras",
-   "fonte": "Agência iNFRA",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVkNxTmhRcExLYU0xTDAyS1hXRkdIcXpDUkRVZENtUnMxdEU3RXFVdUh0VGdhWlJHVWhxWHNCMzBJN2JoMkNCSzZTY04xVUE3dS1YNl8xVmdSaHJXazBfLVhsN3RZNGxIMjBzcG5PbDN1Sy1QNVlLX2xUa0h0YUVyaUU1eUFwZkRNdXpNbTUxNXlZa1BR?oc=5",
-   "data": "2026-12-11T15:15:14.000Z",
-   "cat": "Regulação",
-   "empresa": "Petrobras",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
