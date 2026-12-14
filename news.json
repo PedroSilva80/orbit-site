@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T14:30:28.538Z",
+ "atualizado": "2026-12-14T15:00:33.761Z",
  "agendaCal": "2026-12-14T09:30:28.096Z",
  "eventosAvisados": {
   "dig|2026-11-25": 1795600834137,
@@ -49,6 +49,14 @@
    "manchete": "BC divulga nesta terça ata da última reunião do Copom de 2026"
   },
   {
+   "data": "2026-12-15",
+   "tipo": "Lançamento",
+   "empresa": "Netflix",
+   "origem": "DOL",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWTFzRWRRYXUwZklBUkQtR0NlY2Z1bDg0MkxQZHdsUFItQ2JlR2EyaVVaVFpQenBLS1ZpbmhhYnhETERhMXJwOHAyeFBodWtVWVI1Ykp4STVEcFB5N0NRN29FVVNLX2VhUXdHQlhoR1BXZnZrQUdRLUFfc0E1VTZNczIzUktyZ04zSUdabEEyQ3g1T2h3eDl5X2RHQTlXZEZIVWRFbDhQQXppcHJiak1R0gG3AUFVX3lxTE95bUFZc3NCc01oSDAwWmJKdm1YUFloWVFleDQyekhtNzBCblRKZ1hPV0NJUEZqMldXRi1UaG42bGJCSXU2T3dSVUY1WkVuZW14NVFCc0E1ZFFCYnBvWTJsVVZMUXVIVkdrM2V6QlE5Y1lnVDdzOUJ2Q1E1SnBnZmgyYUV2eVRxSU1qTV9JTl81cWNKWVd4WGFEdFZOVndJdmpielhKcm00cjJuY2dOTWlSY0s4dnpNcw?oc=5",
+   "manchete": "One Piece: Netflix lança nova leva dublada nesta terça-feira (15)"
+  },
+  {
    "data": "2026-12-16",
    "tipo": "Decisão de juros",
    "empresa": "Fed",
@@ -58,6 +66,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1sj1dlo",
+   "titulo": "Durigan descarta compra do BRB pela Caixa",
+   "fonte": "Diário Carioca",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdElfVUdFSTBTZVZoMXkxeWVXWmEtdVMxNkJSaVVrc01SZG9zaEhUMGprMlRBN2JFdUpHNWxiTHJZaWZjQndXZTdRMUVzRnRKS0dJc2RvMkRFM0xqNHk1Z0tWdnRwUm1Ra25ESTF0cWFhSDc2UHhOUzI0TWlYNHFOXzVLb2EtUk1vS3pnYQ?oc=5",
+   "data": "2026-12-14T14:50:23.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ravzr3",
+   "titulo": "One Piece: Netflix lança nova leva dublada nesta terça-feira (15)",
+   "fonte": "DOL",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWTFzRWRRYXUwZklBUkQtR0NlY2Z1bDg0MkxQZHdsUFItQ2JlR2EyaVVaVFpQenBLS1ZpbmhhYnhETERhMXJwOHAyeFBodWtVWVI1Ykp4STVEcFB5N0NRN29FVVNLX2VhUXdHQlhoR1BXZnZrQUdRLUFfc0E1VTZNczIzUktyZ04zSUdabEEyQ3g1T2h3eDl5X2RHQTlXZEZIVWRFbDhQQXppcHJiak1R0gG3AUFVX3lxTE95bUFZc3NCc01oSDAwWmJKdm1YUFloWVFleDQyekhtNzBCblRKZ1hPV0NJUEZqMldXRi1UaG42bGJCSXU2T3dSVUY1WkVuZW14NVFCc0E1ZFFCYnBvWTJsVVZMUXVIVkdrM2V6QlE5Y1lnVDdzOUJ2Q1E1SnBnZmgyYUV2eVRxSU1qTV9JTl81cWNKWVd4WGFEdFZOVndJdmpielhKcm00cjJuY2dOTWlSY0s4dnpNcw?oc=5",
+   "data": "2026-12-14T14:37:50.000Z",
+   "cat": "Lançamento",
+   "empresa": "Netflix",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1p5qg8j",
    "titulo": "Cade processa Meta por coibir IA de terceiros no WhatsApp",
@@ -263,6 +295,18 @@
    "avisado": false
   },
   {
+   "id": "c8to2r",
+   "titulo": "Ibovespa Hoje Ao Vivo: Bolsa cai com pressão de VALE3 e preocupações com inflação",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQazdPWVJEMEdaMWRrVkJQSTJheHVVYjJvbldPRnBfN0dqVE0wcVlBQ1NQbERWU3E0NXhvT1hnam1fc0hSZG9iOTd2QlMwN0VMMjRxQTdRaldkQnA2bExtNjRxemNjeEI2blRhZldvdmY0R1A0RzVRUVJTem1jSmRqZVhobV9aS3MySmY1SU8waw?oc=5",
+   "data": "2026-12-14T13:07:14.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "ylqzx7",
    "titulo": "BBAS3: Fazenda diz não ter informações sobre novo presidente do BB",
    "fonte": "Suno - Investimentos Inteligentes",
@@ -271,6 +315,18 @@
    "cat": "Liderança",
    "empresa": "",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "h93mac",
+   "titulo": "Cade investiga Meta por prática ligada à oferta de IA no Brasil",
+   "fonte": "Business Moment",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOUdTNzR4d3FqeDZOVkM2ODl4U0hoLTJDTThnQ1VveUt4eEwyUC1nc3d6LW5OUDB4VzdxYmJqR29tT3pwV1QtQ1RhVENDMGRSbkhUTjRNdlBVTEI4dU15Vzk2eUNnMFVfQXdVb1lZM0ZYdjBWTmVidW1zeWpxRkY3ckpKRHptOFliMHdNUG9iSHRsY0lqNFlwOEl30gGiAUFVX3lxTFBrd21mSjBWUGUyWW9PY3d2Y2wwRkotSnJBcnlOTnZyRUQzdWxra2k5Ym1FdVBJYU9XVHNydHJLMXlsQ3lwTk9xeG9nN2VHUzVMWk83Y0M4dGFLSXZvX3BJbHFQTDNuWHBPaWlaYUNoTnVQazBVc2c2STNDRWpEV0Nka0hfN3BnV3lZWHdQeVlxUE53X0tLcjhMbDM2YVM3cUx3dw?oc=5",
+   "data": "2026-12-14T12:53:49.000Z",
+   "cat": "Risco grave",
+   "empresa": "Meta",
+   "score": 9,
    "marco": false,
    "avisado": false
   },
@@ -1816,54 +1872,6 @@
    "cat": "Lançamento",
    "empresa": "Meta",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "75qjp1",
-   "titulo": "Opinião - Ricardo Araújo Pereira: Se os gráficos do 'GTA VI' são bons, garanto que os da vida real são melhores",
-   "fonte": "Folha de S.Paulo",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnpPdjQtaDhmWC1JTVM1S2UySmxGRU5zeEhoSndXR01sTnBzNzJKUDJPT0tLdUpYQUVJZHlDcFVpdGI1ckl5TGRSckxlcGFVamZHNkR6LXkzeXRXTEtwZ3NTWFY0bTc3WXBfYVRmYUVtOXo3ODIxTGhraE51ZjlJMVZ6X2M1VmZtNmozb0pOUlI2YWduUE9TdzdabU1pQThRVGx2ODk4TGVSX0lmU1JzVnMwNGU4aUtoSFdwTGxneEpFOGVIMkJ6MlZwN1A1YVRSbW9sTjJJMXhNV1I4NjRQcmxSdw?oc=5",
-   "data": "2026-12-12T13:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "gvm0bg",
-   "titulo": "Cade abre processo contra Meta por restringir acesso de IA ao WhatsApp",
-   "fonte": "Migalhas",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaWNvU3d6SWxIT0g0UEt5SjlXZ2liQ0oxYk9XUXBfZzFsOEx1Mk9NVGF1RUxXUjMteF82NTZpeEtPVUtRb0FGSk84enppRW5TdDh1ZzZyYmd1cE40QXozV1NRLXBCbTdzN1VxZXFDN2xwSW0yOFZBRU5BXzNqTnhNeEpsOHd5MEw2MHlmMFdtajR2a0g3VTV6Ti1nSG9neVR3Wm5aUnprS1cxVGZocUFseGZlTQ?oc=5",
-   "data": "2026-12-12T12:06:41.000Z",
-   "cat": "Regulação",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "yuw618",
-   "titulo": "Petrobras recebe plataforma P-80 no pré-sal de Búzios e prevê produção de 225 mil barris de petróleo por dia a partir de 2027",
-   "fonte": "Jornal Grande Bahia",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZk0wbERpODZIZ0J2TG5PN1RHUnpMQ29hMjY4MTZackVxcVZXVlAxblU5R0ZnSldvWlNlbkF5em00VjFCLTEzTEhta0FuS3lfVHc3b3NZVWpyTTJOY2N1SDBVdUZoRUp3MjZsT1NUVnVWN1pVN0FOZ2xjcDZQMkUwdmVwRW4ya1hjdTRING9jRkhXWHNDbUlzYnRmWTZDSnZIc1MxY3BvTjIxWGZlVzhUYlB5eVhMc3Fzb2xDX05fb2hSWFpDeGhLaVo3TkhfV2dnNTVuc1huN002SmFZcXNTREZoRWk2Zy1BR3pZTW1QeW4xR0lva2I2Q1dtQQ?oc=5",
-   "data": "2026-12-12T12:00:23.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "rv6ps9",
-   "titulo": "GTA VI é eleito Jogo do Ano no The Game Awards 2026 e leva oito prêmios em Los Angeles; Mina the Hollower é o melhor indie e Zelda vence direção de arte.",
-   "fonte": "www.portalviu.com.br",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ1FjaEVteXBXSUgyMjA0LWp6N1A5WGdlVmFJaDZjT2d4eTRaYWNrcm1xNzl1bFVNMmVzcjZUZ0lzRFUzOFlVWFNBT041Ynl0cHZqeXBmY0NxVHlWU1FnbnRBbFFoWVRZMzJCQTJUclh4MWZXT0pFd3lIRHV4QXUySlNKTE1KTllZdTVaWUNNaGtqRVloWi14Nk9ObzdKaUF2NFBneQ?oc=5",
-   "data": "2026-12-12T10:14:37.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
