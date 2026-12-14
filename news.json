@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-14T21:30:25.500Z",
- "agendaCal": "2026-12-14T16:00:34.745Z",
+ "atualizado": "2026-12-14T22:00:45.798Z",
+ "agendaCal": "2026-12-14T22:00:45.798Z",
  "eventosAvisados": {
   "dig|2026-11-25": 1795600834137,
   "dig|2026-11-26": 1795687232371,
@@ -90,6 +90,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "e2h4fu",
+   "titulo": "Kerry King teria vetado Avenged Sevenfold de rádio metal do GTA VI, segundo M. Shadows",
+   "fonte": "Igor Miranda",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRUhadzVTY1FwRmhHejBOQ251X1dSOVloR1B6OWJjZ1RLT3h6U2NlcS1xNzg2OVVNTkVtMVVuTEt0cEtyVFl6c015WUpFbFdMWEJFNU5oQURPUzZhNWxjcTJSdVBtV1NoZHpxNnNYcXJubWphUnZVUFp4a2lRZ1hmN3pYLXZ2LTloUkxwZklYZmhoN0dmWVdYZFZXcVFBNmhSa19jejhnVU5fdi1HQmEwVjRoUnltZEJhREhaUg?oc=5",
+   "data": "2026-12-14T21:49:58.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1cqq1qc",
+   "titulo": "OpenAI lança Skydive, IA que controla computadores por comandos de voz",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTkNxeUNoUy02MTE1eFpudmVoampPbUlUYzBiUmRSZnQ2SzlzOUFCMHAtSV9zZlNSN0d1ZEFWZlVpaGgyRW9mTHdKR19ibVRlSWpYNlc0cG5hN3FQVjN0TEtsWWx6Q1Q0dTlsVTFvaEtfU2x6TzV5MElURUFaV0xQUVgySjJCejJMQU1nWWdaY2ktVVlNX0g2Q196WnZFbXdfdS1BU1NjY0FlNm9lRkJaZFlpZTZpUGla?oc=5",
+   "data": "2026-12-14T21:36:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "OpenAI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1bb1b27",
+   "titulo": "OpenAI lança Skydive, ferramenta que controla o computador por voz e promete ser 26x mais rápida",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM21GS2wxcVExMEw3LVdEaU9iaktWZFlrcXZyTGpGV2ZsbzNFejlxUEZyTFBpQl80MDY1RWVubXRabTdrb3AwVXFOWW1xekpvSmtNM1NHMnRZZEJmeHctcklmY2daWG5FWS15NDVCNTFvb3BBbFVNZDhUaXA1Y3J6YzhlMmlYVkZkN09zeEgyV0dybWRsaFpTZi1CV3ZZRHpwVGl6OHlBNXhFSzlt?oc=5",
+   "data": "2026-12-14T21:34:32.000Z",
+   "cat": "Lançamento",
+   "empresa": "OpenAI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "tlfcf2",
    "titulo": "UBS BB vê janela para fusões e IPOs no Brasil em 2027",
@@ -328,7 +364,8 @@
    "empresa": "OpenAI",
    "score": 11,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797285645798
   },
   {
    "id": "12zxutf",
@@ -1858,42 +1895,6 @@
    "cat": "Resultado",
    "empresa": "",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1mo9cfr",
-   "titulo": "Inflação acima da meta deve manter Selic elevada por mais tempo",
-   "fonte": "Vero Notícias",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOGtlMW5JNVozQlRmalA0OWRfQ2pKMHdnNGFJUExvaENEN3RuNG1NbWVqU251VXVNSEF4cm5ONnEyb1hteG9NRWVyV2J1QUVxdERESUJBS2xPemdfSUdvUU5Pb0puTVhBOC1xVl9mSWxsNHo0bWpqQ2RfUWhyWmlFRkpjdTd0d2ptcE9OcFVQVGZTWlNNZGVlVGxOc3hqd1k?oc=5",
-   "data": "2026-12-13T16:45:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "10q25if",
-   "titulo": "Como a Pemex, parceira da Petrobras, acumula prejuízos mesmo com a escalada do petróleo",
-   "fonte": "Bloomberg Línea Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQUlOTjlWWlZqTkItQ21CTFpTTmtwN3JicE5nOGFHVjczQUlXamw3T29LTHRmWjdpQTd5T2hHNlNlb2tnWXZkaUlONGdYNDFiUGtIRDBWRnBROFc5TWxiMEdPaTZkYmxxUTl2NWg1S183YXMwMEloel93ZTZKMThkVWdBUk02MHhYdlg2LTlpY2RsVlRuWjhYYVp5a1VJTG9PdVBxSTRIWksyOGNaaVN5bFNENGxaYWlUZ2Zhc3JMbGJnYkVDZjI4ctIB3AFBVV95cUxPajdWQXV4WlNKUW81Q0J5U2UydEFWZ3VKa3lJNGF0SFprVmlPRUlfRjd6VmJxaGpPUzNsTThzNnVaUEpYOFJLSXpQN3pQdFotYnR4bTJEM1hTZFpUVkI1ai1vR1dQV2RkNlVra21GV2VYbjJONzU1MXpCa0haTEVCTnBUX2loWVc3U0ZRcURDRzZiMEZRUXE3Y25VMU9ybzFCOWFTcE84NFdSLXZxb1NaQ1pLT1J5R3RjM3dDN2xHOUpJVTNLM3lLcjZPV0Q2NWc4THRGdlNKNFBOSFpY?oc=5",
-   "data": "2026-12-13T16:25:05.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "4jwcpx",
-   "titulo": "MotoGP no GTA VI: confira como encontrar réplicas das pinturas de Marc Márquez e Quartararo",
-   "fonte": "Grande Prêmio",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTGJlTklVRVhLMXZlRU9rM0U2TkF2NEg3TXBXT3RibUx6cHFrR3VRMERqOWRETTVPUWNyVHJVV3BmLWNWRndyZTF0NFJBa0lpQ3BRSVBmQ1B6ZmwwU1IxTHJkc0xqTVJCZ2kydmxzWjdaV3ZsWTNyS3I3TEVZWklOMGV2NVMzeTBFb1IydXlrck9xVXRFLW42eXB2V1VpUU5TczFHUkVpQXY1alhQTXVFa2hHN2pXYnJoYlBBdXNVTk4zczVs?oc=5",
-   "data": "2026-12-13T16:15:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
