@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-14T09:00:30.249Z",
- "agendaCal": "2026-12-14T03:00:30.943Z",
+ "atualizado": "2026-12-14T09:30:28.096Z",
+ "agendaCal": "2026-12-14T09:30:28.096Z",
  "eventosAvisados": {
   "dig|2026-11-24": 1795514432234,
   "dig|2026-11-25": 1795600834137,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "mhvtxx",
+   "titulo": "Tempo real: Ibovespa acompanha primeiro Focus após Copom manter Selic a 13,75%",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGYnp4cl9jNHZWUW13a0ZSRlNad3lVWDZ2MGZybXJiZEthekZ3Ym1mTkMtVElpbUVDeDYtX3VydlVjMkJsWWdsNEphbW1ZV0dwcUtjYzQwOVN0N3V3aVZLRGVhTFBhWHVtVVdNdg?oc=5",
+   "data": "2026-12-14T09:00:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "19d7gq3",
    "titulo": "Golpe ou ficção? Teste da Netflix mede sua exposição a fraudes digitais",
@@ -1836,18 +1848,6 @@
    "cat": "Lançamento",
    "empresa": "Nvidia",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "76utmr",
-   "titulo": "GTA VI: trilha sonora original composta por Justice já está disponível",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZQmExb3k1MnJFOC1iMDRnRjRQRHo3QVpsRk5PdC1XYWxsZlgzek5uQ25iemVJandKUXlYZFhmdVRHbkc0SklJSUN1cXFOdlVIc01qMjlEeVRFd1k4UndEd2dfcUFCclg5dFZQY2NBcTR0R1JNdmYxTTNRV3hEaDg?oc=5",
-   "data": "2026-12-11T20:10:46.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
