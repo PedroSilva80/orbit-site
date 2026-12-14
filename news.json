@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T08:30:26.629Z",
+ "atualizado": "2026-12-14T09:00:30.249Z",
  "agendaCal": "2026-12-14T03:00:30.943Z",
  "eventosAvisados": {
   "dig|2026-11-24": 1795514432234,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "19d7gq3",
+   "titulo": "Golpe ou ficção? Teste da Netflix mede sua exposição a fraudes digitais",
+   "fonte": "UOL",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KbjlMbl8wc20yRElKSFo3RlhWdmJ3Y2xPUGdIaVRlVXU0b3BLMHlmdEJIR3hES1JFOGd5Ykh4YjA3VzZtSC12NE9BT0xMY3pIRkduMDRNbWJtZU10Rm9QYlNtRnA3dHc?oc=5",
+   "data": "2026-12-14T08:31:42.000Z",
+   "cat": "Risco grave",
+   "empresa": "Netflix",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1gav91k",
    "titulo": "Ibovespa acompanha hoje encontro do G20, Focus e relatório da Opep",
@@ -1836,18 +1848,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "10ssvd8",
-   "titulo": "OpenAI lança GPT-6.3 Astra: limites três vezes maiores que os do GPT-6.2 Astra",
-   "fonte": "mobidevices.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HSDhPZUVoWm1BaVJ3TWFGbF9HVWJFYXA3dDk1WHlDS01aeWExZlc2b2t0eENQcXlOM1VaUWtKaGUzNWhGVExhVWc1V2Zfcl9KckVFR2lKa3FRcGM?oc=5",
-   "data": "2026-12-11T20:04:08.000Z",
-   "cat": "Lançamento",
-   "empresa": "OpenAI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
