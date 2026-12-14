@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T18:00:37.654Z",
+ "atualizado": "2026-12-14T18:30:37.254Z",
  "agendaCal": "2026-12-14T16:00:34.745Z",
  "eventosAvisados": {
   "dig|2026-11-25": 1795600834137,
@@ -74,6 +74,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "1di0znd",
+   "titulo": "IPOs nos EUA batem recorde de US$ 258 bilhões, e Wall Street mira a OpenAI",
+   "fonte": "VEJA",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNlctWERFYTF2RDdGaWo2QUdvdHFmRTJfa1RKaFplb2M0Z3FCODhOQW1HaVkwal9yY29yblFsYXdfOEJXUmlRQVNXdldRbWxzZDNOQUhiX1hvbFBMaU8zZVhFMDdSVENQY2x4bkNiUGdnTWcyY1JGcHlTeVB2SlFjY0F4V29wLWVMMXNYSVd5V0ZRTDEtRGpxVzBrSnZkT3VabGh6YUd1VGNVMGNf?oc=5",
+   "data": "2026-12-14T18:24:46.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 11,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "12zxutf",
+   "titulo": "MP investiga contrato emergencial de coleta de lixo em Suzano após valor quase dobrar",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQlV0NVNOelRTaXp6cE5oNGluWC0xTVhNQ3NobnF0dldKNVIyaUNhVGFmXzc0ZzMyQ0lONnRwXzZ5T1NDSjIwZ3B5U3psakE0WHkzR0hCNmQ3d251QTFUeXk5SmJsLU1BZEcwTkhhTUttdUFnR1FuTTBNWS1CcUc1c0ZrMnJwX3lfWFRSaUJub1E2NE9jaVNfLTF4R1dVY1l1aXdjQWlwSGMtQXNQclNHdE9hVmthN1E2aUlGSGJaUmVSMXNuZDQ2eUZxT0ctQ0hmRVkzT0h0ZlJrN3FNT2dubXFnS3BDdDVSZGgyb29B0gH8AUFVX3lxTE9XQnVudlZCd1RtVUlOR0dwd1RoQ1ZHVVhhMU5tYmI4bTBwbGs4MXVDWWZGZUZ1R2t1bEowSkJQdjU0SExSMnFzVW1TQmg4WWNNVVN6ckFBRXFzNmcyeUMxOGxaNXJ3OUk2TTVoYkpiMkZ4RVJXN0Z6Y0E2YXN0X05SdmNPR0U1ak9EelBBbEs4bkdha0xyY0JkWUFoMC1STE9xUEZYRU5lWGNTY2pnZ0RKOUw3WE5aR3Z4NFlLQ1NrLU5hLVVVZjF1OXpuc0J2MjdfYV9qdTFIYThIbXNYNk56V3lONDVDdl9NVjR5dVBVWWtNeWJBVXFtUklGNw?oc=5",
+   "data": "2026-12-14T18:14:54.000Z",
+   "cat": "Risco grave",
+   "empresa": "Suzano",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "wpnxgr",
+   "titulo": "Google lança assistente de IA Gemini para gerenciar emails e tarefas",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CZ3Y3YUFwN25EQ2tlY0l0ZE03dGFSNGJIcDB2cUJQR25Xdm02UVhTSjFZc2l5UC1aZmcyMy1LUnJBcjVkVnQ4UEtrelZPT3dEUlptSUM2cVptMWc0ZG1xVzdyX25mV0k3dG5DS3FjQ2dsZEs5Vlc4?oc=5",
+   "data": "2026-12-14T18:10:06.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "5okx4h",
+   "titulo": "Nubank: processo que pede condenação de Banco do Brasil, Bradesco, Santander e Caixa avança no Cade",
+   "fonte": "BitNotícias",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmNnc1N2bWJ5QWs2VHJiMm1kNVRzU1EzMGN4TGVlS0JsWFNaVXgxa1pDQ25qMDd5ZC1HZ21JbVhtWmdwVmdueENtZ0VmS2FjNkpJUnByeTYtMzE4dHhRSmpuT1Z6TDhDa2xIQ0ZjbzJrekNsQk8ybEp2R1I4OEVTSTFidU9vUnM?oc=5",
+   "data": "2026-12-14T18:00:51.000Z",
+   "cat": "Regulação",
+   "empresa": "Banco do Brasil",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "n3s26u",
    "titulo": "Google lança agente do Gemini para disputar com o Muse, da Meta",
@@ -1831,54 +1879,6 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "4q7m8y",
-   "titulo": "‘2027 é um ano perdido’: Bank of America vê risco de recessão no Brasil e Ibovespa a 190 mil pontos",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQlF0VmZYTEhHMnhPU2JTeEhxYU5XYzVYOTJLZU9FU3Fpam5Tb1N4SC12VnlUVzdIMjl1RnFNUEMweTN1VVFQazd6TzZGWjc3TC1qRl9fRTRaeV9JRWZQNExPVjd5VmJ2blF4dWdXNDlwVHd2RHZCMHlQYlJxc3hldXNHREZua3k2aVMtUm9WUExUcFd2dWNJN3FNb09wNHdsN2lCZDNBT0xmLW9pcnNneHRWRFYxUUNLOWtDVmdhdk9NQS11X2N2cU9Oc1lHUXJNb1ZNM3Fzby1ORWhfcDg4Q2loQmhxYlU4Ni1iNF9YcEZlQzF4c0E?oc=5",
-   "data": "2026-12-13T06:18:44.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "opoy4b",
-   "titulo": "GTA VI é eleito o melhor jogo de 2026 e entra para a história dos videogames",
-   "fonte": "Notícia Já",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSzhJS1U4LVJPQlpBVDNGTzZPd0JYTl9ZV3NOMXZPa0JUeVF4M3ZUNEw4cWZCSTFaM2VUaDVSTThQMTdVazUxUHVvOWFscTVxQV9iSm1pNWZFd1RON0Utc3g2Zi1IbFAwT3JITVhzT3BoRkgwU2tqLUpmaUNZbXFmLU1HbmNPeG1xZGVGYzJfQkhKazVtNklMeHFkMG1ZUlVsWjh0dkxFVnVUTVhPRDEw?oc=5",
-   "data": "2026-12-13T04:43:57.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "pi37xo",
-   "titulo": "GTA VI no Xbox e mais: confira uma seleção de jogos em oferta na Amazon",
-   "fonte": "Portal Revista Kdea 360",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVU1RMmJmWjhvS0VYVVhwOEQtVTNaMmtiVHhXYnRiTldhOTlLM0JlTFFsRExOVFVRRHE0V0RFOVVxOF9RMmhvbUIwMWJHRFJVZkptRXlLaTVKRlRORU9MZjE3dXRNSHpWVk5VMEJMQUlvUVY3a2l3akt3RUpmM2M5dk9va2psVDVfYlpIRjYwRlR1VkF4SU16SG9rSWdVRUpZMkdDYmo1Y2FfS0FITTBpWlh1RTcwQQ?oc=5",
-   "data": "2026-12-13T03:04:30.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1jpfuby",
-   "titulo": "GTA VI: game gera oportunidades para impulsionar músicas no streaming",
-   "fonte": "Novo Momento",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONGY5dVhoQ0VjZlM0Mkt6YV9jY2J0Wl9CNDNIUFQxMUNOdjRqWEpMVmJSYXNIMDBRaGpNM0JYS3RwTlpXcGhCa2lmT2lhU2xSM05IXzVKLVA5ZDlIWVdiR3NoejNyYnJ0eENfV0FQcE9OWjlxQVkwUGdIWXA0Z1pUOA?oc=5",
-   "data": "2026-12-13T01:29:34.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
