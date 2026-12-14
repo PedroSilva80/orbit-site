@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T05:00:35.844Z",
+ "atualizado": "2026-12-14T06:00:30.146Z",
  "agendaCal": "2026-12-14T03:00:30.943Z",
  "eventosAvisados": {
   "dig|2026-11-24": 1795514432234,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ibplyi",
+   "titulo": "Albanese cobra de Anthropic, OpenAI e Google ação contra ciberataques com IA",
+   "fonte": "Gazeta do Povo",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQm1ISGU5ZnhHVTVwN1lVUDZtNWRDLWozZ203T1B4eTRyMC1QcnkxSHZlM2pkVWhySzBXb2EtdjU0aVB1YlZudWRKVGtzTE9ZTlBVcVJrQW5jbmtEdXVHRFQ3eGxjalk2VHVvcks4bUg4U1pxcmU4MHd5RkJ3cmpEdWZzM3FpM2Z6d1BDM0ozUThBV1FBVGNsTW85Ulp1dWxCdmEzb2tIXy10YnNrSE1NODJyb28xbWgt?oc=5",
+   "data": "2026-12-14T05:01:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Anthropic",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1ilryh",
    "titulo": "GTA 5 supera GTA 6 na Twitch enquanto a Rockstar permanece em silêncio sobre o modo Online e a versão para PC",
@@ -1835,18 +1847,6 @@
    "data": "2026-12-11T19:44:01.000Z",
    "cat": "Mercado",
    "empresa": "Meta",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15f63d3",
-   "titulo": "B3 (B3SA3) surpreende com plano de devolver até 110% do lucro aos acionistas em 2027",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vdkV5THczclVxOC1Iclh1SkVETngzX0JPU3RiU1ZkbkhxZ3lVaXBtOWhuVDZ5S29nQmZyQzFKcG9ONS1iY0lZM3VpMXEweGotNzdhRGxJblVYRUhqenhZUVlqcko4MXpzSkpndVlmakNNOHZ2ajVjYm1ScXXSAYIBQVVfeXFMTzV1NjgtLWRmMEp0MG9SYjFEcHpRanU2UWswYWhKZDhOZW9YMXhrSnFYTFg5S19sb3dHRS05VTQwUUlnc3dJMUlGX096czFIbGFlYWcyNFpjQkQtOFE1R25RT1hHZm9tTENaTmtjRWNwZUtWYUFtU3RTUDFsSUFsNXhqdw?oc=5",
-   "data": "2026-12-11T19:41:53.000Z",
-   "cat": "Resultado",
-   "empresa": "B3",
    "score": 7,
    "marco": false,
    "avisado": false
