@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T04:00:33.902Z",
+ "atualizado": "2026-12-14T05:00:35.844Z",
  "agendaCal": "2026-12-14T03:00:30.943Z",
  "eventosAvisados": {
   "dig|2026-11-24": 1795514432234,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ilryh",
+   "titulo": "GTA 5 supera GTA 6 na Twitch enquanto a Rockstar permanece em silêncio sobre o modo Online e a versão para PC",
+   "fonte": "news.lavx.hu",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQX3RfOTBJby0wS0pvVnpTRDc3c3FWWlBPVGJVY3RuNXIxdXcxa3NCamowbHIyUTJYa0F2a09LSmhxb3MwaU9DZlRWdDVZU1BkY0xKYUE2eGhxM1pDcHZMOFQ1OWtPN0tjNWJCVDRHcC1SYzZVemhwb1h4VjZyZ29sZnBFS2lRM0gteGY3aTR1U2U5djlDck9iNGRLMmF1bEItUURPVFEtUm4zN01xNjlDQnNtbldYOUxlMnhtdFpQZVRTQ2dGcTRsZE0yLTJ4NHBDT29WeHRTUjdRZkdj?oc=5",
+   "data": "2026-12-14T04:32:20.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1ijelrb",
    "titulo": "Ações da Anthropic caem com vencimento de lockup pós-IPO",
@@ -1835,18 +1847,6 @@
    "data": "2026-12-11T19:41:53.000Z",
    "cat": "Resultado",
    "empresa": "B3",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "16dwwz1",
-   "titulo": "Balanço 2023-2026: DER-MG soma cerca de R$ 755 milhões em obras de estradas no Vale do Rio Doce",
-   "fonte": "REDE BRASIL DE TELEVISÃO",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSFVhWlktWTZTeGpuRnpqMHN6M29iNUdqN2RFbnRBSDhCMldfM2hzdkpKMFRMQjlTUmdGVzZUWGs4NFdLbVdnMnpPUEpJWFV0aUY2QlF6bVFaZzRKejJnWTBCbEg4RWlmVUVSdW9hSFI1cUp5Rm90SXFKbVZETklMaGlzYV9UMmMtbWVlTjlTQXY0MjVfRWMtM1J6YnB2SjRDOVBkUEZ6RS1jNHV2cVp0ZzJ5MWlLWHNONEotWDJobTdpUmxPV0E?oc=5",
-   "data": "2026-12-11T19:36:07.000Z",
-   "cat": "Resultado",
-   "empresa": "Vale",
    "score": 7,
    "marco": false,
    "avisado": false
