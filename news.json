@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T08:00:31.454Z",
+ "atualizado": "2026-12-14T08:30:26.629Z",
  "agendaCal": "2026-12-14T03:00:30.943Z",
  "eventosAvisados": {
   "dig|2026-11-24": 1795514432234,
@@ -42,6 +42,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1gav91k",
+   "titulo": "Ibovespa acompanha hoje encontro do G20, Focus e relatório da Opep",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DVGxqOUJJNkRabFpuRDdYTFJURHczWXFaV0NhcmtzaXNmd05kelNQakxJYmNmbWdxNklZYldWenpzbWxmckVqOHhOLXNWLU5LRjhEb3NYelZ2ZXl0LTVCR2Z1a042aXJtcDJv?oc=5",
+   "data": "2026-12-14T08:01:49.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "12uqct4",
+   "titulo": "CMA bloqueia aquisição de £ 2 bi da Nexfibre sobre a Netomnia",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVDZiOTJZNmRmeDZQcVdidzViN2taNDlrb1lvSnhMWUo0YTg1UmxWRW9QejdRVGVvbVBqMndodDBGXzFNQzNnbVNnUTZrY0FuWlJMc2l5cElyUC1UOHNjLTFjLW5fWndwQmw3VXptRVVFQjJBc1Ffa3pwSl9naVdaNk4tSVJBRHh4TEFRcEh5QkNHNXZvVHV1Qy04bFotNGV5MGpVRzZFWVZXdWJ4Y09ySkNxbV9mZS1Wa2pyU3lB?oc=5",
+   "data": "2026-12-14T07:15:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "45fdry",
    "titulo": "IPO da OpenAI: relato aponta uma intenção para 2027",
@@ -111,6 +135,30 @@
    "cat": "Mercado",
    "empresa": "Netflix",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1t2nfjt",
+   "titulo": "Banco do Brasil (BBAS3) dispara 7,45% e prepara plano bilionário para recuperação em 2027",
+   "fonte": "O Petróleo",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDl4MnR5Q1pnNHZWcnFpUEdmWm0wR01iQXJEdGc2MzF5YTFvQkRJYXBGcVF0OC1VbWdLWlpVeXdJNUtlUjN3MGF0OWZsa2xqYzBzS0FCNWNSU1BXTzhfTC12Ty1tRjZTa1JpZ0JZa3ZLenYxTkpRcFRxaW42djk2V3NxNlh4TktROGJ5VldTdFpkU1YxQVVsUDdrSjBRdmF6NzNPbmR2a05WN3kzM015SA?oc=5",
+   "data": "2026-12-14T00:31:44.000Z",
+   "cat": "Movimento",
+   "empresa": "Banco do Brasil",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1encq0y",
+   "titulo": "Petrobras (PETR4): petróleo despenca mais de 6% e acende alerta sobre dividendos em 2027",
+   "fonte": "O Petróleo",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcGpDQnVlX2VlenNieGVVQmhKdmNHdUN4VFVVWklKaHJnMmlNTmlrRHB3SGphdldzbjdLQ3NzaUNodjJ6N3BlODJoNG50RHRXb0tNUEdVdVZUdkMwZHo1NEJ2bGFJSGgzNjd3dnctODBNcmw1VWxIV3B4YTF1VEVQcTh6SFU0UHczcVNnbUV4eWc1SjNmRHZ5RzNVNTVWSjFWaGtvNkFHcjh2eXowbFBJ?oc=5",
+   "data": "2026-12-14T00:24:09.000Z",
+   "cat": "Mercado",
+   "empresa": "Petrobras",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1799,54 +1847,6 @@
    "data": "2026-12-11T20:04:08.000Z",
    "cat": "Lançamento",
    "empresa": "OpenAI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1rsf3yn",
-   "titulo": "Anthropic aguarda relatórios de Wall Street após alta de 40% pós-IPO",
-   "fonte": "Jornal Opinião",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLVZ5U1BRWWptUzEzVFd5cXRmNG13RXJxLTQ2MzJVWWU3WWNRZVhpX3RDVVVyMjNncUtBYlQ1S1lSNkVycVExdHNRbGtEamIxOGhwTmVtMHR2OW9SZko0djNON1lwNFpMRnJVNHBQTmlxcFVmOEZ5LW5rNUo0ZmR6TEV6VzFvLUp2Wkd1NEVmS19NU3NDcU15NWhn?oc=5",
-   "data": "2026-12-11T20:03:31.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "sw5ije",
-   "titulo": "“GTA VI” confirma favoritismo e leva prêmio de jogo do ano no The Game Awards",
-   "fonte": "Superinteressante",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPXzhPbUN6YS1qT1RkUVR2UU9rdjRlVmxjcWF0YjFjeHV2emhSVWFRdzVLbGhFMjhuckhrRHVsZDZqbFpab1BTMlFwRDJRU0FkSXlUb0xkRDFFTzVFVVNqR2ROLUNtNm1MZ0o4RXRON1M3dlFOUHN2WmRXRjlrYlpoNG5wTlJXZTdjM21FTFY5OVpPM1VrZk9kVmliMjkxenJjZVVEU1FvSHFXSTV6UzRWbw?oc=5",
-   "data": "2026-12-11T19:58:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "11t93u",
-   "titulo": "OpenAI lança GPT-6.3 Astra após críticas ao modelo anterior",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mVmdEVzFiMElPX3JLNVE4Zk1TSGdTVmRxZmM3R0s3bnFsY29PS0xoaWtUNlhIa1hTcmlBeW42dlFoQ045blVyaHJLUWw5NDROaElJc1p2YlBQalVERGF0b0pfQ1dPM0ZGa0kyZjlHVTJPV3BZbnZn?oc=5",
-   "data": "2026-12-11T19:49:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "OpenAI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15z7634",
-   "titulo": "IPCA: 0,03% em dezembro separa meta do estouro",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZGwtdC12TlJCRERZWEtoNk5PZE91YXAyblVJd3hHVEJmaFU2amFiVVk3eElkRHNVT0hkMjVEYWNFdHNTUUY5NnctcFN0R2pCSjhZb2VzRFFRTDlkbzE4QzdVWG0wVDQ1QU45bmVfcmxLWWFUWXhrQUVQZjJoN1lWT3NaUDBSbGtNbDJpRW9SVE5XVnRr?oc=5",
-   "data": "2026-12-11T19:47:44.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
    "score": 6,
    "marco": false,
    "avisado": false
