@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T12:30:27.572Z",
+ "atualizado": "2026-12-14T13:00:34.579Z",
  "agendaCal": "2026-12-14T09:30:28.096Z",
  "eventosAvisados": {
   "dig|2026-11-25": 1795600834137,
@@ -836,6 +836,18 @@
    "cat": "Mercado",
    "empresa": "Meta",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "10q25if",
+   "titulo": "Como a Pemex, parceira da Petrobras, acumula prejuízos mesmo com a escalada do petróleo",
+   "fonte": "Bloomberg Línea Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQUlOTjlWWlZqTkItQ21CTFpTTmtwN3JicE5nOGFHVjczQUlXamw3T29LTHRmWjdpQTd5T2hHNlNlb2tnWXZkaUlONGdYNDFiUGtIRDBWRnBROFc5TWxiMEdPaTZkYmxxUTl2NWg1S183YXMwMEloel93ZTZKMThkVWdBUk02MHhYdlg2LTlpY2RsVlRuWjhYYVp5a1VJTG9PdVBxSTRIWksyOGNaaVN5bFNENGxaYWlUZ2Zhc3JMbGJnYkVDZjI4ctIB3AFBVV95cUxPajdWQXV4WlNKUW81Q0J5U2UydEFWZ3VKa3lJNGF0SFprVmlPRUlfRjd6VmJxaGpPUzNsTThzNnVaUEpYOFJLSXpQN3pQdFotYnR4bTJEM1hTZFpUVkI1ai1vR1dQV2RkNlVra21GV2VYbjJONzU1MXpCa0haTEVCTnBUX2loWVc3U0ZRcURDRzZiMEZRUXE3Y25VMU9ybzFCOWFTcE84NFdSLXZxb1NaQ1pLT1J5R3RjM3dDN2xHOUpJVTNLM3lLcjZPV0Q2NWc4THRGdlNKNFBOSFpY?oc=5",
+   "data": "2026-12-13T16:25:05.000Z",
+   "cat": "Mercado",
+   "empresa": "Petrobras",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1839,18 +1851,6 @@
    "cat": "Mercado",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "zpgw98",
-   "titulo": "Fundador da Nvidia deixa comando da empresa após série de escândalos",
-   "fonte": "GPS Brasília",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSE1VS3d5NVhGV19TWHVFN2JhM2x4Rjh6Q1dKWWN3UmZERE9CYUxibjRZbUw4dEFySlJzQlcxQmxZVE5RcXdTX2xNSHhFakNmVTk4WVJsYlNsaG5MQXpWNGFTdmphUmNRWEV0ek9zWTcwNDhlWEpZVTBjTWxZQU9hdTFQLUNCbERjMHdWMFV2ZGZHUzNxQlZrRDVuYlM?oc=5",
-   "data": "2026-12-11T22:01:11.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
