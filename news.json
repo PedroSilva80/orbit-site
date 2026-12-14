@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T13:57:59.170Z",
+ "atualizado": "2026-12-14T14:00:39.005Z",
  "agendaCal": "2026-12-14T09:30:28.096Z",
  "eventosAvisados": {
   "dig|2026-11-25": 1795600834137,
@@ -50,6 +50,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1xxg8l5",
+   "titulo": "Ibovespa despenca na abertura e perde os 165 mil pontos",
+   "fonte": "Capital Política",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYNC1naE5KeFFZQ1ZFYzNmLVZJeE9vbGxDY1FlTlYtTVVhWnBsS2E1RmVTUVdIY3ZvdUpqT1ZIV2ZTemxUZUVjLS12OWlWU1dQampXSHpqNVBjODBtN3RLMkhWTUQzQVpRMHV0cQ?oc=5",
+   "data": "2026-12-14T14:00:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "4tifvq",
    "titulo": "Strategy compra mais 500 bitcoins apesar de prejuízo de US$ 24,44 bi",
@@ -227,6 +239,18 @@
    "cat": "Lançamento",
    "empresa": "Microsoft",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "17vgm8z",
+   "titulo": "Na Netflix: Uma minissérie de 8 episódios sobre uma fraude bilionária – só a presença do protagonista já faz valer a pena assistir",
+   "fonte": "AdoroCinema",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iVk1kaHFXMUZGLTdhRTRTWThUM1R0aFpXT19MSWQ2enJnX215N3g3REkwdmFFRVhydHFkVkZYTHRQVUVpbkV4NFpDTXpacGZpaFFTOTZLem1VOFdocXNWLXZKYVlsbDdLcmk4MXZfejfSAXZBVV95cUxNQTZKQXl6YkhUMjhCZTJBamdfZTlHQkV1aThsUU5FVEFCeGpjdTZsN0F2a1B3eVlWai1NU0U5b1pXMEFZdnJJTzYxZ3FnWE9UdnpWNFo2X3NxSjM5N2dIREMtcXNQRGdscy1UbXcwcG1qa1J5aTJB?oc=5",
+   "data": "2026-12-14T12:00:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Netflix",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -1836,30 +1860,6 @@
    "marco": true,
    "avisado": true,
    "avisadoEm": 1797069628017
-  },
-  {
-   "id": "qygpl6",
-   "titulo": "Itaú lança renegociação de dívidas com inteligência artificial",
-   "fonte": "Vero Notícias",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSzRKYXgwZ2sxMDRiR25FRy1mbHNPQTlMdW9uT2ZPMV9YRmMxMHBPVml4TDlhYmJobGY5MFBoWUF0eHZpa1l3bzd1OFV5SWh6MW5oQ3M2Qzh6NkkzVjRzYjdvOEZsS0NJV1JqUlA3NGZweDlkV3k1QVpRTHlRcDR1Vk80LS1zMzlUWFNxeVZLQ3VZV04ydGdRdThDLVBvZw?oc=5",
-   "data": "2026-12-12T02:15:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Itaú",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3we8re",
-   "titulo": "Missões silenciosas de GTA 6 foram as mais difíceis de criar, segundo Rockstar",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYk5ZaUNJOTBhcU1KR1ctSzlUOGxFd0pkOFQtZlZqTmY0TGRFTzhlNjYzRGlOQTNvUVRJaUI3R2kya2JxVmQ4Z0ppeHVwQmV6MjczYTlXRFlta0UwRjdXbzJoUDJnMDh6WHJkNDN6MXNnYzc4Q1lqaTVIcG9TM25xWER5V2dHdUxOQ1hremF3dE50ZzRsTWt1VWg2Uzc4Ty1qMHp5VXRkclRfMHhLWXlmZ3B5SVR4dnAxTVcxcHpkZkFVSWhldTBz?oc=5",
-   "data": "2026-12-12T02:06:11.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 7,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
