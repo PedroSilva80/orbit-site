@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T23:00:34.405Z",
+ "atualizado": "2026-12-14T23:30:27.624Z",
  "agendaCal": "2026-12-14T22:00:45.798Z",
  "eventosAvisados": {
   "dig|2026-11-25": 1795600834137,
@@ -123,6 +123,18 @@
    "cat": "Movimento",
    "empresa": "Ibovespa",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1qkji4f",
+   "titulo": "Santander: '2027 será com sabor estagflação', diz economista-chefe; o que esperar da Selic e dólar?",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeGdpZmR4cWUwaFpic2lNVkRoV3dlUmxEa3diWVlvNTNXQ0tUbnN6aFZ2MGdwMlQtdkpWQXppOG9YZnk4SU1QSk5fYjYzenM0eGJlNm1ySlM1Q0ZyaWJ2YWdnbUJhZVJYZ21NcFJvRDV0S1poZEVqZUp5NURPVnZGWVd3MmFVVHlvQ2JZNWotSmEwV29rWWd1UG9OQWNPZWpEczJhNFBTYXQyMlRfOGRJXzgxeWZZYTZlaE93azdoZTZaNnlWWVE?oc=5",
+   "data": "2026-12-14T22:10:00.000Z",
+   "cat": "Mercado",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1882,18 +1894,6 @@
    "cat": "Movimento",
    "empresa": "Tesla",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1jw8gkm",
-   "titulo": "Fusões e aquisições na indústria de defesa batem recorde de US$ 74,4 bilhões",
-   "fonte": "InvestNews",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82Y1RjRFpFZnVMZGNJNC0tZVE3R01KOG54M2RESUY5blNIV1RZemFJS3lNLVhPVDd2dzZoOHBqT0ZIVlVhcUdUR2I2TTBmbEY3dHE1VUNBOGRBYkpPV2ZvSTd4cVdJTFNqYWptbEFrXzlyWm9RbVlRT0hB0gF_QVVfeXFMTk0wU3luYmg3Nzhxd3gwd1h4X1ZFQmN6eFpHSFlzRjA1YXJHWkRmRU91dVUyMUJfdk5fUDNEMGlFczBDQUZYQURONTg0QTg1TklhanFtbG9zM2FtMVk4N21LS0VWZjE3VGFTazdCTnFLWGpfZ19reE1GaWM1cG9KMA?oc=5",
-   "data": "2026-12-13T19:28:00.000Z",
-   "cat": "Movimento",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
