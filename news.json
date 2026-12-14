@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T21:00:30.244Z",
+ "atualizado": "2026-12-14T21:30:25.500Z",
  "agendaCal": "2026-12-14T16:00:34.745Z",
  "eventosAvisados": {
   "dig|2026-11-25": 1795600834137,
@@ -90,6 +90,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "tlfcf2",
+   "titulo": "UBS BB vê janela para fusões e IPOs no Brasil em 2027",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOHgzRzlJQjZLcU5JYm4xc1FOcEc4VmhvLXBuWGhxM2xJZ2dlak4ySGVEY3dPako4bWs0MmhzQTZXQnQ3UnFISFdKQVpDaW4td0FPeFBKOHpqMFJPWHpFcFI2ektQZkh1d3NBS1FxMXlUWm5MRUN2WTUzb0pBTWREYmtOVnFYVmw1?oc=5",
+   "data": "2026-12-14T21:16:47.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "mga4vp",
    "titulo": "Apple lança iOS 27.3 com novidades no app Saúde, Siri AI, Safari e mais; confira",
@@ -415,6 +427,18 @@
    "avisado": false
   },
   {
+   "id": "o07wsy",
+   "titulo": "Travis Scott, Rockstar e Nike: o que se sabe do pack Air Force 1 Low GTA 6",
+   "fonte": "D24AM",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVHRTa0E5ZWtJUVVGR1NKV2E3SkZlalNQU0N4ZHdfTFhlYWtveXFZNVN6ak14TVpURkNpOEthLTVrTkYxekxXOVFqV1dLNzhYMDVpTWFxMkFCVTgwVm1rMnRPMjVZOS12dkM2LVBsZUlhbkRYTWNiN05vNTk2eGEyalpXd0dmTnI5ekxyOTV4N3N5V3oyYmxVWUlueTVCY0ZONEE?oc=5",
+   "data": "2026-12-14T17:21:55.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1y0cmhk",
    "titulo": "Vinícola da Serra lança degustação de sucos de uva para toda a família no Vale dos Vinhedos",
    "fonte": "GZH",
@@ -472,6 +496,18 @@
    "empresa": "",
    "score": 5,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1b7skin",
+   "titulo": "Conquista de GTA VI causa suspensões de jogadores do XBOX; Entenda",
+   "fonte": "O Vício",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONENGWlczRkRfR0xoaE9kVGJYR1RfSTdFUHg1VjFXS0tIN181Z1RmcFFMSlluSTczLTUyUUx0UTlXYlpTWGZOSE5iLS1zS1FMV0pRZXlyZnhiQUNwcVNhYTRESjhFLVhsdTFYUXRtbFJjeV9WZ21STlBLVmcyWHZnOVJ5dGNJRkdLMzVZX0RhNkF5Z9IBlwFBVV95cUxON2IyOHg4TE92bGx4Q0RFZ1IxVGxOS3JSWWxiTVlQUUFWVE5tTDJ0dlVTUjVCYUlsUGZDNk5WY3VqN1dpd3hXSkwxbTJEMWNkcmh6WmpPbnFTM01WWmF5Q2FXX1k0VU9RRjBKWEpYeE9hSU5ERlNnRmFrZFFWWHpqaG5oUGdQbkVSbW9nMnJ6Xy02QThsSmZV?oc=5",
+   "data": "2026-12-14T16:43:44.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": true,
    "avisado": false
   },
   {
@@ -1858,42 +1894,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "gdgka6",
-   "titulo": "GTA VI chega às smart TVs sem precisar de Playstation 5; veja como jogar direto da nuvem",
-   "fonte": "Jornal Correio",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRGlhRDdJdDBWdFRUUGw2OTBIWlh2Q1k1VnhlUzVTS3NJMFpHWlpvUnJUcHpka3h6TnRnS09OWVFrTEVibUhod1JnTGxEcktGNzM0VkNwSEJ3YWRkSmdhbERXbE5fX1VuQVBDSjhuUXppblBJeTFqZjYxQ3JDR05wVk9mT2RmaVdZbVhSdkptUzZJMjZheXpUVW01VXczUnZXaTBFUGgwdXpZa19RUG9nWGtzcG1weUxIMks0clFWOWJaSmJBRUlzdllmdVdMUjdieFNv?oc=5",
-   "data": "2026-12-13T16:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1c01s3u",
-   "titulo": "Cade investiga Meta por bloquear inteligências artificiais rivais no WhatsApp",
-   "fonte": "MundoBA",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUlhYT2NVS1F5a19TU2xKbkRBa1FUdG52UDZQU2lRdnRmTDRuWDB5RkxhRnZFbVN4OFowOWs5czNKU3NmVk1PaURwYlBDdVBLSnptcFk1bm5xQnljN1hCdlhRTmtaT0x2d3hXQnM2cENhQm5SMzdtRjFFRG00MzlvbTM5X2k2QjhBcUhxVFctWDFJZ1lZYnpjWGhGcG1ZQm03WlJNVzR4RFRJMXVVREE?oc=5",
-   "data": "2026-12-13T15:30:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Meta",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "18gnprx",
-   "titulo": "Como a guerra no Irã ameaça a aposta bilionária da Arábia Saudita para além do petróleo",
-   "fonte": "InvestNews",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mMFdJVFljQ2RKUEpLN0xaOEh6ZUJVd2NpNmt5Ukk4eXIxbkxPVkstakVCNmFUdld6ekdFYWZXeXV0SFVVR3djTXZSRy1Tb0JvNlUwYk9aREhRcHRfSzF3dUZoaUxoOVdPekZDS3pNTHMydVdRU3NV0gF8QVVfeXFMUExnTFBBbWlyVlJlSS1CR0ZNVXFHclJLQVJoS2tLdFRPOVhqV3JNVXAyaWp1dER4bzU4WUZrX0RLTzZSeWlFaVF4aDRtZUJWME5VZEk2TFU0cU82LTl5T3RFX1JZbmhvRTlVakdyRjFqRW91Q3lfOUczcGMyLQ?oc=5",
-   "data": "2026-12-13T15:10:59.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
