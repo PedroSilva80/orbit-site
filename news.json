@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T06:00:30.146Z",
+ "atualizado": "2026-12-14T06:30:27.422Z",
  "agendaCal": "2026-12-14T03:00:30.943Z",
  "eventosAvisados": {
   "dig|2026-11-24": 1795514432234,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "45fdry",
+   "titulo": "IPO da OpenAI: relato aponta uma intenção para 2027",
+   "fonte": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeHB0SjFaT0lCM0dhb2hHSkp3cHV2MUo1R1VkTC1ZVllPQ1ZadUtuTVRDcDBoZmczN1NkczRBcjNxdHRFQmxfZlprcEVFUHJFMVMzb0Faa2w3azZKeHBNaWpJYWh2UXQ5QWlQMW1PLWgyNnhIZVJnSV9EMmhKN2swLUVYMG43Mml0U2htQ1JtMnF5MTQ?oc=5",
+   "data": "2026-12-14T05:31:33.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1ibplyi",
    "titulo": "Albanese cobra de Anthropic, OpenAI e Google ação contra ciberataques com IA",
@@ -1836,18 +1848,6 @@
    "cat": "Risco grave",
    "empresa": "",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "j2u0xd",
-   "titulo": "Um milagre de Natal: o que precisaria acontecer para a inflação brasileira não estourar a meta em 2026?",
-   "fonte": "Seu Dinheiro",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYkdMai00c0dRM0lhZGZEa3ZRRzZvdDVnRlh1NXIwcnV4NEJHeUZjUEZ0akdJYjFlUW9JLWtSRzY5cDZpU2JYVTFfR3RDQ3c0VHROTDZkQW1LQjd0cm5UaW4xV2RXMmU3U01qeXluY1I2a3A5YWl0U21ITDJDYldQTFYxODdIcmtIRE5rd1FXMTYxTlVJelJuWTh4Rndud1paOC0tSk9oZ25IeHlQdVVxMGFsZm0wbFp4b2ZIdmFRRDhXMU1BN3RwbEtqeHFtUnBCeWdFVTNaN3M3OEV4d3BYSVM1WQ?oc=5",
-   "data": "2026-12-11T19:44:01.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
