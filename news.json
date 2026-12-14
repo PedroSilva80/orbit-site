@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T14:00:39.005Z",
+ "atualizado": "2026-12-14T14:30:28.538Z",
  "agendaCal": "2026-12-14T09:30:28.096Z",
  "eventosAvisados": {
   "dig|2026-11-25": 1795600834137,
@@ -41,6 +41,14 @@
    "manchete": "Nvidia (NVDC34) divulga resultados nesta terça; o que está em jogo para as ações?"
   },
   {
+   "data": "2026-12-15",
+   "tipo": "Decisão de juros",
+   "empresa": "Copom",
+   "origem": "Rádio Guaíba",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUWdvQndLR1BSVUt4WW1KUHFwQ3pUSVBkbDkwSW5sQXh4eUdVLWw3UC1XNjdnLVRKc0Utbl9zbU15Zk83OHpQMm5RX2RGbUJtT0IydjVDdGI1QVJoU2trYUI4UFdxMWktc1VldmZjTTdaVGxvdzlIdlR3WGpUU09keXhRbEVCTlVGX3VxMw?oc=5",
+   "manchete": "BC divulga nesta terça ata da última reunião do Copom de 2026"
+  },
+  {
    "data": "2026-12-16",
    "tipo": "Decisão de juros",
    "empresa": "Fed",
@@ -50,6 +58,90 @@
   }
  ],
  "itens": [
+  {
+   "id": "1p5qg8j",
+   "titulo": "Cade processa Meta por coibir IA de terceiros no WhatsApp",
+   "fonte": "Meio e Mensagem",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPalItblBRY1B2OW04QWt2MVhxZklhakFMRXo3ZFRoSVMtWDA3cFhrRU5XZTlVOTdHd25MeWtTempNM0tTeXV5U0lrQTdDM2Z0Y2ViS09lRXFNSlhBZURQT3VTekRqa2FaQ2RudFJ5U21wY3ZkckhFZ1RIU3JBUlUtWUp5dkFlWGdSR2dqSXVaZTBaT3pyczdOWlo5TGc?oc=5",
+   "data": "2026-12-14T14:23:00.000Z",
+   "cat": "Regulação",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "3ys9b2",
+   "titulo": "Vendas de motos elétricas disparam 97% e Yadea lança consórcio para facilitar compra",
+   "fonte": "www.bra1.com.br",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR2RqcjF2Zjl2N0pfc09DSmpZUktubDFfZHJrTEZfVnZhX0hKTXVDcUNPdG1qcHVZRFlYTHpTanR5RVNJMUtEMlN0ckRlMEw2Yk4wYVBfejQ5bEVXX2Q0TXNsbUx1NFZLUGJVb0d2cmVvUmY0OGpnT0FfSENrTHJ3LS02RGJjeGtSMDNBVmd4V0Q0Y3NrdmM5bWpHMHlEd1hISkcwQ01JR1JySWpmRVR2d1BKSEU1MGFvMUM0elJwV3NQejROVlE?oc=5",
+   "data": "2026-12-14T14:22:13.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "18qr1wd",
+   "titulo": "CADE sustenta investigação contra Meta por abuso de posição dominante contra chatbots de IA no WhatsApp",
+   "fonte": "ConvergenciaDigital",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPelZXaG9nV2pvTHVQQmVMX0ZRZEhmWF9qS0dGQmhsTWd6TkhxbkJRT2ZNdkxER2puaGhvb0NwdWROQ1ZlNHItSWk2MW5ZN0ZETnlxR094Yl83TEVLWFp3TEc4NVVfU29PQXNCam9sc25YbHNnREFYUVhjbS1ZeThiS2QtY2J3Ymtadi0xekJKUlBwNzdjOUJBMDhqZllFT1ZvYk5Yd1FIRmk1VGJiR0JLYXVuR0JpSWRGb09FNzBXakEtV2o5MHltc2tSaEFTcXFIR21EOHhMTm90cFplc196Ug?oc=5",
+   "data": "2026-12-14T14:15:19.000Z",
+   "cat": "Risco grave",
+   "empresa": "Meta",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "7rkqer",
+   "titulo": "Strategy compra mais 500 Bitcoins, mas gasta 13 vezes mais com recompra de ações",
+   "fonte": "Portal do Bitcoin",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONDk1M1lYbXpZQXRKQlhXUXVvN3lteFh3T3dUSkR3M0g3bVZpR3poWTZJUzdLM3VkV3dxX1lWZVliRGJPX2NRYmJBcE0yVmdCU0FDNzhRWFB3WnhEU2piLWRSLVhqLWRzTDRGcFdGNGFyU1BLUmV6cnRQc01aR0JCQ0l0TkFmbjlQRWkwYWJoQmtHMFZSdXktSUluV3d5ZktGUDhpMW5BV0VWMTQwbW5LeG5iUEo2QdIBuwFBVV95cUxNODdnMGNBcGdhdERyZUQ1X3pqa2lneWc5NUlhUGdETXg1clJPbUJOY05fTC1Oa20ydVA5RENiYi1SYm11bG51NTJVQTZyUnlkcVdfOG8wblRiVjZ3Ql9oM1RSbGFEZXp1NXFwVEpraDJEUzZkaEROUG9VNDAtZ2dLdVFYWUNnX05NV21kNVJwckVfZDFaSy1fTnJEUnZoM3oyZnk4cFhKMnFmTVRhU1VVR0pHZ0lKMGc2dUdJ?oc=5",
+   "data": "2026-12-14T14:12:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1nmxenf",
+   "titulo": "Microsoft reverte banimentos no Xbox relacionados a GTA 6 e motivados por uma conquista com palavrão",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSUlvX1diSC1xaUtNUmF3R21CRi1wV0lNeEVDLUJObUZ3QTdFWllKUXNjMGViQTI4Qm1vejBpd0ttbVhmM1loRVVjSGd2THFmLW1iWG9QVHYtenBaODM5WnpfTElKNnBsU1cxOG1YcFdueDNGeW5VS2VNSXhORUoydnNzeUFFM1dmdDdxWnExbWt6V19VMnRQYVVicXViNEw3YUI4MDVlRVZobHpYQzR0WktPQ0hCZEJwcU1aOHFQdGJZN3lEdGVTeWtjVl9PWXpyRl80aWlkSGJ3bndSN25Z?oc=5",
+   "data": "2026-12-14T14:05:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Microsoft",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ny1s8p",
+   "titulo": "Ibovespa: Cúpula do G20, ata do Copom e decisões de juros na Europa e no Japão; veja o que esperar desta semana",
+   "fonte": "Empiricus",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZUdoZUpNcHl0QUxQaU80a1NaclNudmIwZ0JtQWl5YUxXcVUxZ2hyeVU4YnFsRTgyTVhFdjBpZU84NVRnWER4SjRQMXBJMEU2MW9EMzlOR2tRWEZZeVd3VFVWOFdBX2NSQ1BOZTNhaEZHbF80ZDFOQk42SXhQVmF4WC1CUV9sNUlsSnhTeGQwV3F0YzRNbi05NXVnMHR1bzdDY1RocVBZUkNITHEzWldkaDM5RVZ0VkZqcVJ1UGpRV2RfSDNmYjllYXJsYl9aTjZDTTlBd2ZTVnlndXltc205dkFUd0NNbFcyQ2pWY0hzZGJxbGlFSGdDMw?oc=5",
+   "data": "2026-12-14T14:03:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "5oa2ho",
+   "titulo": "Apple mira maior lançamento de sua história para comemorar 20 anos do iPhone",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5reXZ2anZHUkhJamljSHNfSzRIb2RGd1dZdUJtUnBCRjJUeWFWQml4MW1BN09OYzVCRHhNdElma3lBVHQ1aWJFcWNwVVQ3OWwyNEdBcU96VjVRQ2dMNEl3WWJVSVBCTGo3eFRpUTRvZERnS0V4d2c?oc=5",
+   "data": "2026-12-14T14:00:26.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1xxg8l5",
    "titulo": "Ibovespa despenca na abertura e perde os 165 mil pontos",
@@ -1774,92 +1866,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "vip2rq",
-   "titulo": "Anthropic busca avaliação de US$ 1,4 tri em IPO em teste para Wall Street",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSlhvMy1XcG1aQXU0cVFQMTQwVEM3dzNWV1JQV29rX0RzS3NVbXd0eTJaT01jS1JNa0RQU21Kc1lmVUFmb1dXcWJkOWZ5YnhDb1UyczBFMllLc284M0U2cDhqVVkwME9Kby0ySEVDUXdNRzRwc3FHaXJjN3J3c1UxMXBZVzAwTS05YXF2dTBJaHZjWlpEU044aE1pQTlhS2NjZTZtZEdBd2MwUC1RR2oxQjRYWWtKZjdsQ3VscmZxTjlSRkU?oc=5",
-   "data": "2026-12-12T09:23:47.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 10,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797102029532
-  },
-  {
-   "id": "19uxydg",
-   "titulo": "Google core update: volatilidade dispara antes do anúncio",
-   "fonte": "iMasters",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRFJpUFpyLWROWC1OQmNBdi1xVXphQXNVclBZMzVHNEpqek8xWndieXNGaW5WX2RxdlhoX3FLNXBNVHZ4VFZGRzRkYk1IR2lTSGdHdnpmZmpvMnBrcVVVM3REYXM2WUlzSWMxMW0wNVBhcWRxZnlLc2ZGWlk4NUk5T09xOHd0MnpMMnBmcTNXaEtsNmFvNUc4OXdEQ1NvZ0g3ZUNlaVFPV21TNklk?oc=5",
-   "data": "2026-12-12T09:07:57.000Z",
-   "cat": "Movimento",
-   "empresa": "Google",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "vhnlfs",
-   "titulo": "Anthropic entrará no Nasdaq 100 apenas um mês após o IPO",
-   "fonte": "Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORzd5TUtZa3l1dEV5dlJqdUtYSnRwa2Z4ZnVpSXBvUU1VbWRobk1xVFBQOHd3VGpKQ0wtdUZ1YVk1b3Q5Y0F0ZllrYjRkZnVCSXpTV2w5bHp5SGVWTXhUcWRXWS1GTUY2eGR3RF95ZmxSUUUzeXdXRldoYUo2Y0M5RlNHb3ltMkhX?oc=5",
-   "data": "2026-12-12T08:32:21.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "m429s0",
-   "titulo": "GTA VI leva todos os prêmios do Oscar na indústria dos jogos.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zNWp1V29XQ0ZpY0xjZ2JwTzBOSXhZYS1sVXVYMFdXZlg5d2ZNdnlHVkVXb19tTkM2SU5fZGNVQ1ppNm16NkpWeWYwVWZhVU1TZERKanh6a0JtRkFCeHRYcEFFbnNDbXpaUHc?oc=5",
-   "data": "2026-12-12T07:56:06.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "qk77oc",
-   "titulo": "B3 registra queda semanal de 3% no Ibovespa aos 165.174 pontos com recuo do petróleo e inflação",
-   "fonte": "Brasil Inovador",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWV9WUHVRaHFnSzViWm5EdjMydUhxSjNpWjBxVzh1Q3NUUmNZT0xJdThWbGNqaEV0R0Q5S2NHMTNwa3VvLVZoTnA5OVJWSjEwNEZCWmI4clZzLTVocUFDS1g3VXpDWU5ldF93STlaYXdLbC1IYy1BdGpnVlJIUDZQUWlaaDZocld0b3FzbU05OUtUVXFneVp5QWNNQWlZTlNfdWlZTHZPRFFSLWFQU21qMG9jbm5USVJuU2tnTnVIV3RWems?oc=5",
-   "data": "2026-12-12T03:29:53.000Z",
-   "cat": "Mercado",
-   "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13avfuu",
-   "titulo": "CEO da Nvidia renuncia após escândalo envolvendo suposta espiã chinesa e revelação de segunda amante",
-   "fonte": "Brazilian Times",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQnZRMXJ1NGdSUjhOU29NeGhTX0xWbFhCUXU3dk9sdy1NdHdqUGZCVVBfRVZvQklaWFNkcTdDTjlRbG5SRlh4Nzh1eUhFb0FMOGpna1VEYkJvcXpqRzlab2NjcUJLQ3dzRFFzejl5M0xMQnlhOElZNEVjaG0tb2NranUzLXZOMHdLd2d6c0U2WU9CdmtWOWxEQkNrVld5d01hV1pkdGJpZG5GUEZna0Fralhzc2hsbnMzQkI0SWl1S09GQVpPd2FpcVdkVkVRbHFyVWc?oc=5",
-   "data": "2026-12-12T03:29:36.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "kihztu",
-   "titulo": "Jensen Huang anuncia renúncia como CEO da Nvidia após crise",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHNuTmxZWkpBZlJTSzFrR1RuTzRYM2E1ZEc3NmwwWXg2LUFxZWRsWmFJQWU2T3RjMkt4RlcxM3BreWN0UmpWM2dxTEF3V2N1M0laLU5reER1REFqWGdmQXNIVFBvVTRPWU54NmJ3SG10aFhULXdHRk5Ga29HckpqTTNBSDFGWkZGdDd0OEdYVXl6NXk2MVpQX1lWMGNBSUFwLWZ2N2ZjNHoydGhxQW5OVWdB?oc=5",
-   "data": "2026-12-12T03:08:52.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 9,
-   "marco": true,
-   "avisado": true,
-   "avisadoEm": 1797069628017
   }
  ]
 }
