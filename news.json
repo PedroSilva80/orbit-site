@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T12:00:36.206Z",
+ "atualizado": "2026-12-14T12:30:27.572Z",
  "agendaCal": "2026-12-14T09:30:28.096Z",
  "eventosAvisados": {
   "dig|2026-11-25": 1795600834137,
@@ -43,6 +43,66 @@
  ],
  "itens": [
   {
+   "id": "1rjttw6",
+   "titulo": "Mercados hoje: ata do Copom no Brasil e reunião do G20 ficam no radar",
+   "fonte": "Bora Investir",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbUM3MHlGYTFzb1QzZ2RGT1JFbmJ5b29iOGNyREJUV2pvVUc1RVM3WWZ6ZlkzTTRaLXJoVDIyMUJLbmwzX2FfSVJLQ1M5NEw5MmpXMm5QWVFlWUxvenhqSHgzcHF5WEhvVWVPNEF2alB6OUFFaUlXZnIwRDVIMHFNR0VpYVhPaTF6NWlYOF9pam9YOXd3Y0xlRVdfWGFhN3h1WVpKOEN1RnF5clZEQVRXOWttcDlpLUlw?oc=5",
+   "data": "2026-12-14T12:24:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "7d7tit",
+   "titulo": "Focus: mercado eleva previsão de inflação e mantém aposta em juros de dois dígitos até 2029",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVFUzZkhOT2gtRzJwNnozM1g4QUNkUldrUkhhNEk0NE1OVXprOHdOSFF2NEp5UzlRZmI1S3lsVkN1cnlFMDU0XzhEdFl0R0VxSnlnYk9yOFZEODIzX0xQeVZLVUcyMUw4UmN4OXp5YXN2ZVAtQnRPNlNObUJSYzE3UUF6MGo1SVlRLTFuMmotM0ZzN0REU2M5VlNhcXhFYjdPbFIzeHV3bFVlVWJZTTA4VXR0WWFMcVlLTElSV19oUmVObmh2amV4ei15WEMzYnpkVXVieWVhVHNKV1FDMjF1YlBZUdIB6AFBVV95cUxPcVZRUXN5Z2tCNU1YU2ZyUnAyOXBvNy1WMWJieEo4UmJBRWVpZlpSeUVJNW5rS1lpam9Rc2RNYnFjNTJNREhSVnNuQUpoYXlGSksybGx6RFBLZ1o4cHI0dGRlRWFtYlFmajdsUzdrT05OODdaRmRwUXZwVnk5dDNzNFE4N3FpemV6TnN1cG93S3dDWWpONWtyX3pIM3dYSjY5Mmw2ZjdoMlFPb2RTbHFIdDhUcEFUWEZiVlNwM1FtYWRVbWtxbWJMcm1CU084VlJxREc2V1doZmpKckxkNGs0QnlUZm02ZUxJ?oc=5",
+   "data": "2026-12-14T12:11:19.000Z",
+   "cat": "Mercado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "u44vdf",
+   "titulo": "Ações hoje: Ibovespa tenta reagir após queda de 3% na semana, com Petrobras ajudada pelo petróleo e Vale pressionada pelo minério – Portal Canaã | Notícias de Canaã dos Carajás e todo o Pará",
+   "fonte": "Portal Canaã",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRHN4bnVmdTNNazRvLUFscVBaZmhDMmdJMEhjS1dXMlBBTHhNT0ZDQnI4TWJrYjhXZy1xNFMxQnhaZ25lSHdjbEx0Z1hDOGVnSjFlZkZjeXA0V2VCeVg3aks3UzVERzNoN1N4TGE2b0l1UXRjTDZ0NEE2RXQwczIydHlQSmVDMXZRZy0xOGJLblVucTE4VTZpTnFlMUxFQWYwZ0NUZWh3YlI2ZUhvZFgzRkRxZGdvTHNQRmI2UUpFUE02anBjM2I5bzBhVHZDT1BPS0QwY1pyV2Vjbk1iOWI3NTFvSmpuZ3B4S2pXSDQyS0JXblBrVk5WUWttRm5WVjlf?oc=5",
+   "data": "2026-12-14T12:08:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1vz507p",
+   "titulo": "Inflação pode atingir 5,6% e superar teto da meta em 2027",
+   "fonte": "Carta de Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS3hBNzlLdjZFVlR3cjNpdncyR2R0bUJJM1Y3dnpRcGxfczJLekZMX0x1UmcybTBlMzBEZEc0UHhnVWZERjAwQ1hRZUxiZVpRQUE2WTR5WDdQczhGd1JBYmxlY0F4dVhUMDlDcFAxMTU0MkFiUWNfNnVDQzBqNDVUVk5pUFFBQnotd0cxSWt3azd0YUkyT0lCVHFpR3lBLUZrV0NOWlhoT0xVUTV3eUJwLWhyLUlrZkNoS3lhM2JySUxRRWc?oc=5",
+   "data": "2026-12-14T12:07:11.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1kdf50g",
+   "titulo": "Microsoft lança novos papéis de parede para o Windows 11; veja como baixar",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZHJKRXhNbzVETVFsVF9vMy1TR0cwWmJ5clFTY3J5aHVjaTlPb0tYWXJnQlRkWTRTakhMLWFoN3ZHUGFSQWZ0alNwZjdrdnM0NGR2Yy1Ld013QUlQVDBXbXhSLVJzcmhNUmZ0Q0RQNEZQa1RibG5KRTE0VzFKeHZoeHpsMzYwUGpsT1BSQ1JMbUxfUk9WdFRwckI4OXB1MTY2RS1LdndCVDVRWkplR3JjQV9BdlRHT1hsWlQ0NlVIaGNtYW9Ta3h0OTBzb1RYbXVw?oc=5",
+   "data": "2026-12-14T12:05:53.000Z",
+   "cat": "Lançamento",
+   "empresa": "Microsoft",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1sk3q7g",
    "titulo": "Microsoft defende regulação de modelos avançados de IA e alerta para perda de controle humano",
    "fonte": "A Tribuna",
@@ -67,6 +127,18 @@
    "avisado": false
   },
   {
+   "id": "gffl30",
+   "titulo": "Cade instaura processo contra a Meta por oferta de IA",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWjJtblE2cnNRc2dIcm5qNjRQV3NCYlBSR2ZPVk1QaDFPdlhveEQ2VXAwUm5vSm9XQUVib3hpMS1XMUpTSU9qTE1CbXdhRWUwQV8zTFZVTk9GVngyMnU1b2RpUE91UEhtQkVqSDVVSkQwa1NLeE0yanNsNVllZjdhc01uMU9oUGYzQUxOY0RocTBqVElEMjk0TVJaSG9YbGJ4Yk5oNzJwaTJidVloTnRVTTd3?oc=5",
+   "data": "2026-12-14T11:42:40.000Z",
+   "cat": "Regulação",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1g18csx",
    "titulo": "GTA 6: Microsoft revoga suspensões do XBOX após conquista com palavrão",
    "fonte": "TudoCelular.com",
@@ -76,6 +148,18 @@
    "empresa": "Microsoft",
    "score": 6,
    "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "p775rg",
+   "titulo": "Google Workspace lança os minis, agentes Gemini que trabalham por você",
+   "fonte": "Korben",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wOTcwN1FfcjBVb0NDWEpUN1FpRjYwSngweEVpRndvY21kX2FsMHZnSHlidkI4ZzVsajQ2cmdBRnRjWGViNDlxNW5QT2t5eEJfbGE3TUEtUWJGdlZaMlA1bDY5YVhaNFEwdDNoMGdzRzBVNy1qTlJB?oc=5",
+   "data": "2026-12-14T11:21:07.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
    "avisado": false
   },
   {
@@ -149,6 +233,18 @@
    "empresa": "",
    "score": 5,
    "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "1dfaiv5",
+   "titulo": "IA na China: investigação política abala Xangai",
+   "fonte": "www.ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWEZnRTN0bUVjM3loRU56c3VoOHUzQy04ajF3cV9BS191R1ZNaDJUMmI5a2REQ1ZfR1JyRTRXMlpGNFd6OGoxeXREUU9WV3AtNVBTc1ZiVkJLVWN2b00tZ0VVNnlKeEdDQVNRQTRuMFJuZGpYVjBkd2pkSjNsZ2pNTVBTSDZod253ajZpUldhdDVKZDhKbjNySg?oc=5",
+   "data": "2026-12-14T10:33:35.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
    "avisado": false
   },
   {
@@ -294,6 +390,18 @@
    "cat": "Risco grave",
    "empresa": "Microsoft",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1weoo3c",
+   "titulo": "Dólar cai a R$ 5,75, com inflação e ajuste fiscal; Ibovespa passa a cair",
+   "fonte": "brasilagro.com.br",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONDBxcDFYX2F3WkJYQmhCTE1SVHB0SWVEYXFrU0wzSVZ2elc1VFNhUzFobjRFVUlSSTQtbTNJenFKbjFHdkxrTkdkNFExdEM2MFl0ZjhWTlJSaEVCOWY1dGtxcmcyZk8tbmFfbEQta1p1VlZfU1FtckRaRGcyXzV6b2hFVVpWM0gwMXQxczVRODJzM1NYSk00ajN3c1NWZElITXA5ZEtUcUxnanpGWWJ0b1Jn?oc=5",
+   "data": "2026-12-14T06:27:42.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1743,114 +1851,6 @@
    "cat": "Liderança",
    "empresa": "Nvidia",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1fkkiy1",
-   "titulo": "Ibovespa perde 13 mil pontos em dezembro e Petrobras (PETR4) despenca 4%",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcDhXbzhnek9PM3lGakVhUTBlQ1J2R2VJdkhPQXBqZjFZZXg2dWg4ZnZsWHFEZlRwSUY5ZFV3NHo5WXNiZzhWSWthR3NBWEhjNkxYSTJEbHlrejB1MHZvZmIwcmNaWlN5UUJoQjV1V2pLWFhMQW4tamxZczQtRXVuSDFJbm1oWHNlOW440gGQAUFVX3lxTE5LSmduZ3ZWampkUkRCVFhiNjNDQ3VtWEtVbXBVb1p6SFdLeDZYc0ZGemtqZjNfejNURENtS2NUN1lhdGxBUVIxQ0hMblhkckpLMTMtakJMeldzbk5rdzdpNXluRXRCb2JNSVo1NzV2XzVpOExyOFlaYUV4cXdReUU0aEVrTUNoSE43QWtINEZlQQ?oc=5",
-   "data": "2026-12-11T21:59:50.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "4lxooj",
-   "titulo": "Rauls: Netflix lança ferramenta para checar se seus dados pessoais estão em risco",
-   "fonte": "Capricho",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa09KZTJlZzVEQThHaHZaQU1vUUVEc1NUQnR6OU1tclJxSkZXdHp1SEp3cDZMdERkODZWNXRYSDRGLWxvVlRRTERoZllnSGdDX0dya3lPVVhVY3FycnhNTDZYNlA5WnlqX0NwM1dMTTlSOXpsN3ZuLTRaOHMtUERDT3J1ckhqVXIxaHZ1cHhkVWs0RGV2QnpjeWpwZENVVjEtWDB2UThqWWl0VGdDM0ZKZE1mZUZpanhBYklISkNCQlBtdlY5?oc=5",
-   "data": "2026-12-11T21:58:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Netflix",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1g3dh82",
-   "titulo": "Compra da Fidium pela Verizon: entenda o acordo",
-   "fonte": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UR0wxQzVGYUtSdHNoQ0VzTzI2WEhyTWlPb3Z5LThEUjRpYWpibmw0ZTMySXpHQ0xzTEVkQ3VKMUZFVkV1TXFCWW14Tjc0Q0YyeFRfNzRFZFRNYXpPSlBrWTNhOGIwbXhCaTlDWS1kdy04Z1FubkJQQTZWMA?oc=5",
-   "data": "2026-12-11T21:57:33.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "j06902",
-   "titulo": "Golpes digitais: Netflix lança site que mapeia vulnerabilidades a fraudes após estreia de série",
-   "fonte": "Folha de Pernambuco",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaGpsUWd0M3FTTE9idjVpWWhFRlFRcEpXXzNwZkJoSGg2Z0stczcwZEUtSUxhZUZkZU53eEVlSGpyQ0JKM2xxVU5QQkpwdzdVeExyS3NSMHhxX1VwendOUGZ2OWd4Qk9JLWw3UnpRYi1FWXR2dUZOdnVkVEtvRXJrREpMdGxTV3huR2FKZkwwWXp5QjdxaWE0cTJnbTNZckNRR3dwV3FJdWt3RUHSAbABQVVfeXFMT2JvWF83eExjcDY4UFlrUGR4Q3NtMzFzZjdkem95T01rdUV4U3VKRmNmSlNsa05QejVSemlvX2xfM0ZDb3dxUENmOGtoMzBqTFlkdnF4SFJKZE1FdTlDU2N5ak5HNmFmSDl6TEdMLUNXbFZYblBqU0RBNU9WbkxrY2pidm9YLUVWX0p6QW5Ka0ZvTlQ5M3lzZks4bm9OR3ZBVi03Y3o4TWw5Rm5lMGtQeUY?oc=5",
-   "data": "2026-12-11T21:57:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Netflix",
-   "score": 10,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "xxq6jn",
-   "titulo": "Fechamento (11/12) | Ibovespa perde 0,24%, aos 165.174 pontos, em meio ao tombo de 6% do petróleo",
-   "fonte": "InvesTalk",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ESVJSSGZTcjNXRTlDX2dMaVdSVy1hTk1TclBFR3N0d3FFTFVCUlVER1B0T3hjdUFJZ29iLTdmak1kMF9Cek51N0MyVTNuSkQxYXI3U3NNMkhqNHg1ZTBrYU12RFlIc3hjNkRwODJwX0RBZnBVVWc?oc=5",
-   "data": "2026-12-11T21:35:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "yibk55",
-   "titulo": "Mesh se expande no Brasil com aquisição da Aurex e acesso à rede de pagamentos Pix",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBocVUyTExGWkZpdWx1N2NMUHlFOU4ycDl3ejdsYzM4TElmTG1SSjdDRGJpNTJxa0xuNVlJMFVNMjNNWWpLeW9yYmljS01BY3NpOTJxbFk2eVJ6RnI4VUhRbmhmSXdIWW1MbWFWVkpRdw?oc=5",
-   "data": "2026-12-11T21:32:38.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "wq6omv",
-   "titulo": "PRIO, Petrobras e Brava caem até 6,5% com derrocada do petróleo na sessão",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BMzBMSDFyanpMdUk1WTY1Q0hMMExIWjdpSHhhQXBJbW4wMllkY3FHb19lQzJLc09IcW1VRVNpYm5oU3ZBS1pLa09nSHpMNmZJNi1yMXN6WXhULUxaOG5ZOS1HcnI0QnlocUdYSVVtREZoUzIzSjlFaFAxR3d5SWvSAYQBQVVfeXFMTUgtcG5tZU1JaVdkYU1oUEF4UVhWV1VieTVmX3gxZU8yV2tocTdiREd5cTJuTm5hTzZzNDZlRDhWRmllR3BoT3d6d3JvU1NmVkZNOG5qQ1FxcmNUVDRBU0VMc1M0aVQ4MXUyYjJYQ190TDRNaGZERnRqR25JUTFxZTlMcEhT?oc=5",
-   "data": "2026-12-11T21:32:12.000Z",
-   "cat": "Mercado",
-   "empresa": "PRIO",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "p1u2mb",
-   "titulo": "META - Bolsas de NY fecham mistas com alta do Nasdaq e queda de 6% do petróleo",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWkNWQldFVF82NDVrRGNVWjFyWmRIWU5CVUxYUU5IbUE2YVFXWldBQkxQZTd6bTlOTmtLXzBsazBxTjBQUHl6bWVxZ0tSY0VQTkNFZDVqRG1BNEV0cFQtOVJJdjVXNzBRaV84WUprT0hKV0NhdmtIZUd6R2NmQUNhTURFUVloZjZCblNGTTRRdERFbUlxb09uRnhMMjRYTThvS3NMUkFfdW5xQmNiUmluellySkMyR0dhVEVhNmV6cUpYa0dWcmhuMlY2ZzNlS0xtUDdVOEV3UQ?oc=5",
-   "data": "2026-12-11T21:31:49.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1irf1ke",
-   "titulo": "Ibovespa fecha em queda pressionado pelo tombo do petróleo, com IPCA e IBC-Br em foco",
-   "fonte": "TradeMap",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lNHZEMmRBeEpLUEtyeWtkS0lCRW13ZnZ2OEh4RXZTbGNqNHFDeTRCUU1aOHU1MThjX0k4dlViZUVGZUJ1Tm10WlE0Y0pDVWtoYVNGN2dlSHY?oc=5",
-   "data": "2026-12-11T21:25:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
