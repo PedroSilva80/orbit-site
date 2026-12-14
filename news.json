@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T20:30:28.579Z",
+ "atualizado": "2026-12-14T21:00:30.244Z",
  "agendaCal": "2026-12-14T16:00:34.745Z",
  "eventosAvisados": {
   "dig|2026-11-25": 1795600834137,
@@ -91,6 +91,42 @@
  ],
  "itens": [
   {
+   "id": "mga4vp",
+   "titulo": "Apple lança iOS 27.3 com novidades no app Saúde, Siri AI, Safari e mais; confira",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT1QyWGFySnNua0E5aVl1bU1JUWR2dk9oWi16X20tZ3F3Qjg3Yk5aVGdaNE5pcHpwSVpXeXF5VDJBd1FBZ2l0ZHNHUVJlYWdSNlVobHJ0NEhZNlFaYmMxMVVVNnJlcWV3aEhXNjN1Si1JTGJfRUVDeEdWaGZ5Q2dBSjlxX011T3FaN0FXQTM5Uzl1Z1FCQXFVT0JiN0ZXbWM2QWxXNHN1YWNISk5LZW1OaDhVd0xId0RYaUFiUVAxY3lnZlZsYV9Qd3lSQlVHQVFBcXgzMQ?oc=5",
+   "data": "2026-12-14T20:49:30.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "m8ai3k",
+   "titulo": "Apple adia lançamento de ferramentas de IA para o Watch por preocupações com privacidade",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRF9UMlpjRjdxdlEyUW1hTFZUWmFDcFBRM2taR1UyUUhVZW1GVV92ZmdCRi1pUEZQdW94ZElvcVI4dEVMNU42NjFod0lTTW5TbWRLQllFODNpV2h5Z1BPaUd5UWZNeTNiakV0cEp4X290cnZtRWlmWDlZekJoTV9WRndvS0N0ZG1EUjJUd3ljWWg0TGxwa3BfbmU1VzAta2hERzBpby1xVjRhU05qSWFHOFBoc2JCcHBvSm81cEx5bVhNUXRTcUtSZ1dtdUItOTk2QkJ0NWYwRUFJNmQ4?oc=5",
+   "data": "2026-12-14T20:37:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1vbyyna",
+   "titulo": "5 séries de ação e investigação para assistir na Netflix",
+   "fonte": "Oficina da Net",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQXNLX2VjUmxmNjkxVUpQa2kwS1lsMFVORllJdEtwWld1Vk1pVk5YTm1mQ3RNb1RiZUl6alMwUVFRV2E2Sk5RUXZabm8tMXl2LVNXTGRubmRtSzVYMnZVdnlmZWNHa3JhWDZWcVVhTUtHdUpvX3VISFhpWC1HQUhZbGRtOTVoTzVRdVQ0aURSZFlqUjN0MEFV?oc=5",
+   "data": "2026-12-14T20:22:51.000Z",
+   "cat": "Risco grave",
+   "empresa": "Netflix",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "mbxs5h",
    "titulo": "Cade: Meta deixa de cobrar concorrentes de IA na Europa, mas tarifa no Brasil continua",
    "fonte": "ParaibaOnline",
@@ -170,6 +206,18 @@
    "data": "2026-12-14T19:04:42.000Z",
    "cat": "Lançamento",
    "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1i4gbcx",
+   "titulo": "GTA VI no Xbox e muito mais: confira uma seleção de jogos em promoção na Amazon",
+   "fonte": "Olhar Digital",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLVkxaFNoUlU4QkFPdDNGbEdsbF9OU2dVOEdJV191bzVzYlJSS1JDVXRjcElOOE15TXFTLWs2R0k3M3ZhdHZyNEN6enEtX1RZbEZydzU3ejhRdXJDVXRnUFREcEFtSFNrVHZsOE5wbDlrYjJfMFVoVXFaNGlIMlZhTGxPay1SVk9lZDRod0dBNHktOGQwb1FwUlRkaldJa0poZ2thTlRPYUk4c0M1Zk9WTFAxazVWWGdRdDY1VVBOMzRFcmIz?oc=5",
+   "data": "2026-12-14T19:03:21.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1846,54 +1894,6 @@
    "cat": "Mercado",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "az4xqq",
-   "titulo": "Copom: ata e RPM detalham Selic a 13,75% na semana",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYWhZaGZPUC1TblVVTTN2NkE0OEQtYUdQZW9Ic0NyYmExYkt4Q0lVclp2WVFxTDlvTzFCWTE4eEl1MzAwWTI4Z25lQURpWlc0UmdsZ0RPYVlVVlZGN2VQT0thaEtTOTFnWS02RnFCejhySFZQOFRYUVZ0RF9MLXozZDQtcERuVGpUblVnSDNWVThfbVctb0szWlVn?oc=5",
-   "data": "2026-12-13T15:03:33.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "nf4k3r",
-   "titulo": "QR Code de GTA 6 leva a site apreendido pela Rockstar",
-   "fonte": "Arkade",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWkpERmRMeENfM3VqYXlGWFg2TjBDVm9kYkp5eXctcVBFdUFFSDBHY0k1dU1pWl8yb21yZGEzYlN4bWF4cmpTVnI2a3AyVG13LUVSTTNDTDQ4NTFCeVFUYVBGYjJzLURaR0NoVVlKTWtNUnU4Yy1JY05ESEtvaTY3cGowWDQxNHItdzhaY3FYZzYteU9HaDJXVmphZnRUUUE?oc=5",
-   "data": "2026-12-13T15:00:36.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1q6ppn3",
-   "titulo": "QR Code da AudaCity em GTA 6 abre site real da Rockstar “apreendido” pelo FIB",
-   "fonte": "Arkade",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWkpERmRMeENfM3VqYXlGWFg2TjBDVm9kYkp5eXctcVBFdUFFSDBHY0k1dU1pWl8yb21yZGEzYlN4bWF4cmpTVnI2a3AyVG13LUVSTTNDTDQ4NTFCeVFUYVBGYjJzLURaR0NoVVlKTWtNUnU4Yy1JY05ESEtvaTY3cGowWDQxNHItdzhaY3FYZzYteU9HaDJXVmphZnRUUUE?oc=5",
-   "data": "2026-12-13T15:00:36.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ahk4sp",
-   "titulo": "Após mais de 100 horas em GTA VI, chefe da Rockstar ainda não descobriu tudo",
-   "fonte": "O Vício",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUNzVUpZUzQyaE95Q1dtZlFGUzZEY3dPN21USVlWbWcxR0hrRkxkME94RG81SnFXS2I1dHRRSkRGQTdRQ01rZTlISjl3WDc1MHNLVE9BOENCd3l2ZDJTWlZYS2hxY1pOV1BKQmROYzd3TF8yOGxsY0wyOXR5NkxtNE1iRkVTcUhKX0ZDUEpGM3JWejZnNC0tY0ZPMmdWa2_SAaQBQVVfeXFMUFlmcnRIcjd1QjVRUk13eVR5LWpTUXpUUmZlQk1rTDFxMi0zLWZteG15a0hDb2ZlOFIzT21qYU8xcnhSUm9XZk0yb0JlWTZHSnZHQXpWM2tsbTR0SGkwa2hXd0VKdTVhZDZXOEhJUjFNWk0zajdudVE2Zm54OUhFUUJzRG4zMnVMSklPeHRteDBkRk9JaGRwYUlpV0ktc2NVbUtJOXU?oc=5",
-   "data": "2026-12-13T14:55:14.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
