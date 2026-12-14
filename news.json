@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T11:00:33.198Z",
+ "atualizado": "2026-12-14T11:30:26.974Z",
  "agendaCal": "2026-12-14T09:30:28.096Z",
  "eventosAvisados": {
   "dig|2026-11-25": 1795600834137,
@@ -42,6 +42,67 @@
   }
  ],
  "itens": [
+  {
+   "id": "153fqub",
+   "titulo": "Fernando Bezerra vai renunciar prefeitura de Acari em março",
+   "fonte": "Saulo Vale",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOFg5ajdYYU83bmI5blZ2aDZGQ3lQb1N4RVFZTEVqRlAzZHpmV0RWMVN2QnB6M2xHdHlhenMtaHp0d2pXNENtRkR2ZXFCLW1NN281RjVWNXZ5SnQ5bkkwMkJNcDNLWlpwOElCTHRHRUF1ZUlXeDJjcjdPeG5jSEhqRFZXNVA5ZmxyUThyV1pn?oc=5",
+   "data": "2026-12-14T11:15:00.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "c112ft",
+   "titulo": "Wall Street aposta forte na Anthropic com o fim do período de silêncio pós-IPO",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWFRuZkhnYXAyTjVmX3BBVHFBeFR0Q1pXX3hfMldlc3hPUTBSbmkxSEsybmFMWXROLVM5Yk0xNDJKSmQ4aUIxdnhKVVhfLWVleVNqTy1KQVkxVWFyLTh5TkJST2xtWlp5WnRBSVlOWWR4OW1CeVc0MXlLZEhxY0JDUWNsSzM4UU51M3RrZ1FVQ1RyWHZZSExicFd3ZHp4UWJ3ZG1BLVMtRE9OU2lwWnVNSG9yME5EYnNGQUE5U1MwdEhOOEFuVGk4RUNsSUZPUQ?oc=5",
+   "data": "2026-12-14T11:13:00.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "13wa8pn",
+   "titulo": "Índia adverte Myntra, subsidiária do Walmart, e Tiger Global sobre penalidades em investigação sobre comércio eletrônico",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZTnoyNnVVcGFLdnlyUFpXSFNLUm9zS3pSa0VpOEpmMklpMklIRVZSMW5DMG9WYjhxRU1VOEhydUhJYkFZa0xjU3Z4YVRGYllydE1Nclc5YmhDc1ZXVnNjYTNQbFJxOWMySFBEbGJsT09wYXVsdnc4?oc=5",
+   "data": "2026-12-14T11:01:32.000Z",
+   "cat": "Risco grave",
+   "empresa": "Walmart",
+   "score": 8,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1797247826974
+  },
+  {
+   "id": "1s72cx8",
+   "titulo": "Fusão com Netflix segue como prioridade para Warner",
+   "fonte": "Diário de São Paulo",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUThNVUhnSk9PYlpOM3RUeWVHVnRnVGNmMXFFOXlaM3I5WEJYQUR0Nnk3emk0XzFKR0VlM2VpTTU1QmNtbjZfbVVpVWVZdTEzSFlHVnp4Si02Ulc1aHloWUNUdnZXZVNEcjY1XzcwT2NfLVBGMVhiM0tRRlZPZHZwLTFtTTZrcW1VUEVEQm42YzZRdnJ6eFhpVzlORDREeGlCbTEw0gGoAUFVX3lxTFB4RlJxUk5wbVhSd2xWdmxfZ2syY2dYYm1hblpTMTMwNEZFazU1VmhQb2thWjFfbzdObFlYTmJaaC1OMnJYTzhoTTBjLUFzaFUzSGlteFdZZTBuNmJjU09ISzBnUTBhMGhQMHBhWGR4bEVkQlZ1RTY4N00yY1MxUlNwQ0hBb3hLdXNxcjFBZ3JFbGVsRURPS25xM3JNU1FnNVB3UllwaGtEZg?oc=5",
+   "data": "2026-12-14T11:00:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Netflix",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "awjrgc",
+   "titulo": "Vasseur renuncia ao cargo de chefe de equipe da Ferrari",
+   "fonte": "Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAzcVJZZWxJdHdvTVpFRTFfS05BTHE2WTdqaDkwLUZjRXYzVnp5MVdvOHBXUGU1V0djaE00?oc=5",
+   "data": "2026-12-14T10:39:36.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "1g5jfex",
    "titulo": "Fred Vasseur deixa comando da Ferrari após quatro temporadas na Fórmula 1",
@@ -100,6 +161,18 @@
    "cat": "Liderança",
    "empresa": "",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "16dwwz1",
+   "titulo": "Balanço 2023-2026: DER-MG soma cerca de R$ 755 milhões em obras de estradas no Vale do Rio Doce",
+   "fonte": "Grupo Portal de Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRnAwRnYyLXY5UGE3a3NSeDdTZmJIOFV3TUR2S1lUcnk3cDNORElobmJFSHFmZW1jLWNTenNuOF9MNHdCQi1QWTRkM256TkFnRUF2NVQteTdQendVbDQ5SE1JSF83MTU5bWM5VTBvbWhjb3dqaTIwNTVGQ2VyZWJzS3NTaWlJSllXaWJiVDliV01QOUc1eTZLcEtwX05uN0NaSTNMOUhqd1o5TGxSdklpRVBDYU5vUTFTeWlvamJBUVVyT0ktaHc3QzJoVQ?oc=5",
+   "data": "2026-12-14T09:10:56.000Z",
+   "cat": "Resultado",
+   "empresa": "Vale",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1777,78 +1850,6 @@
    "data": "2026-12-11T21:05:00.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "9ahwa4",
-   "titulo": "Meta restringe rivais no WhatsApp, e Sinagências cobra cooperação entre Cade, Anatel e ANPD",
-   "fonte": "Sinagências",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3NmNzJDeDNxMG5qOG9IWWowNW5CVmEwaUVJTzNEeENjVG5KZ0JxTTB4RGwxcDBMWjU1YVR2MHNPTnMzTm05VVBOaFNNbnQwclB2dTdNSWxkaG4xTDhPc3l6ZmRlMlQ2djNNa2hrNG1GWllscWl4NnVyVUJDYUVVVVpTRktNRExsOUt1bzNUVUhRVzdoVTVocTdTcERJWUFqa2Nkb05LQlF1Mmh2MDFsNlp4WE5LM0dx?oc=5",
-   "data": "2026-12-11T21:01:00.000Z",
-   "cat": "Regulação",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1mvtmam",
-   "titulo": "Desenvolvedor transforma celular do jogo GTA VI em iPhone virtual",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeXhtTXljODJWbUVJRmtlMmRjV3pmNXFaaGlWdkhSWkVvaHRQbVF0SXFPNVI5X2tUU3R3VnA5dUxoeFZ4ajI0WGlYT2UzOFdtc3pXeV81V0xRbGxPRUVxMEdoUTlfOVV4ajcza3hXblpkMkpZcEpWSXlkQ0VIZ2ZYYXVZOTZ3SmdZQVYtdWM5VzVLYXFxeGlyQWwxcmtrX2RBaUVfeHZqb0FheFdlNnc?oc=5",
-   "data": "2026-12-11T21:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1rgbr1k",
-   "titulo": "Cade aprova Petrobras comprar participações da ExxonMobil e Qatar na Bacvia de Campos",
-   "fonte": "Editora Brasil Energia",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNejlsYjJtcHp2WXRFRVlCWUZyeFZmb0p6UFpiTDlWZ0NRaU1uTHFjM0UwbnEwdTU5dFNiaHhhZlgyMVlLemdPajF5dHZFd1FzYXNYa0p6d2lIaEVpR2RUN2Joenk3UnppMVJsX0U5Q3puclhKeDFHMDVjUUVKcDkyVWtObzYxeGsyTnJCVTlHMWpTNWpZRXhQZjJLNkxycHVKLS1TRUFhWkZMelFBVUtR?oc=5",
-   "data": "2026-12-11T20:53:04.000Z",
-   "cat": "Regulação",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "vyommz",
-   "titulo": "GTA VI é coroado jogo do ano no The Game Awards e vira o maior vencedor da história da premiação",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQR3QwWlo3NmEyckNpcExrX0xpU1JxNVRhN2ZxM1hIeEVqQjZPOWFrbEJpdFR3bFhFT0pUQi1oNkVqNjRvYkFVbXg3N0NkV3IxYzUxZTNaaTFKWkljbVIyeEFmMzBRZFVuLTZjZklWU0VfaEQtRzdHbTljNldyQng2cjUzNW9feEJTSlhDNHk0Mms3SE1vYm5HVnBSRDJWZUNOWk53STd0WnVBTHdXdTdNb3JyWVZhTUVCaTk4VmREUTVGcG10eDl0XzJjcWY5X0N4X1FseUQ4RnYyWTNuWWpTbVVDN2lqeTBVUHfSAfgBQVVfeXFMUHdnSzBXcE1kdW8tcXZoV01HRmpPOFdkQzg5SmFsSnRJcldwc0ZBSGdVeFA5M0RLRHhNcWN0dWhRRHptMzlXdDRnb080UnZ5bDg2SjBaM3k3dUlXT01DYnp3RVFmakhYVTd5VkRrSzM4UG5oOV9wWnRPUjJ2MkJ0Y0ZEeWJhLXNmdE5CSEFyOTVOSTZjaXNuUjJ1Wi1nZ05BT2ZfR29BWjNjOF9hQjlYZmF6aVQzMGpkcHRLY0VucjdLZW1vSHIwZjJPdFhSSGk5eFRCeER6QWM1aXdNalVnMk9WYUp2QjBHLVk0cDBud3cwVndHckpIZ1o?oc=5",
-   "data": "2026-12-11T20:47:34.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "k5gu97",
-   "titulo": "OpenAI lança modelo GPT-6.3 Astra e amplia uso para assinantes - IT Forum",
-   "fonte": "IT Forum",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BajVYSEpmQ2o1ZVZraDNIdVVzUVNkMDMyY3NzamE2WTZsbXg1N2FrU0t3VTlsRERzUV95amJ4ckd4ZXpJS2FSZkdpSF9uQzBIX0hLZVQ5T2FiZmRnbENWMjZDMjEwZzlEZ3JaUDhuNUVBTzNReFVGcVFn0gF6QVVfeXFMT0FqNVhISmZDajVlVmtoM0h1VXNRU2QwMzJjc3NqYTZZNmxteDU3YWtTS3dVOWxERHNRX3lqYnhyR3hleklLYVJmR2lIX25DMEhfSEtlVDlPYWJmZGdsQ1YyNkMyMTBnOURnclpQOG41RUFPM1F4VUZxUWc?oc=5",
-   "data": "2026-12-11T20:45:34.000Z",
-   "cat": "Lançamento",
-   "empresa": "OpenAI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "e5bx30",
-   "titulo": "Petrobras assume controle total da Logum após aval do Cade por R$ 620 milhões",
-   "fonte": "MundoBA",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWGFlTDdGSE5nX2M0LU9oVVlTMFNXcjNHYTJtOXRTWUZFVTROVEhCT0Y0VUUxdVBGYmkwdENwSE1Ic2tlMjVuUHoxS3F2UWtfR29pWmNneE9RSGM0a180Y3BlRTBVZ21nM0FuUkEtUFZOYWk4VVBzM3UzMk1wdGZQMTktWkI5dklCUEIwckd1TVBvWFZKT0dDdFdxdklPS1ZkajBrblV5UTFlOVNpUGc?oc=5",
-   "data": "2026-12-11T20:42:00.000Z",
-   "cat": "Regulação",
-   "empresa": "Petrobras",
    "score": 6,
    "marco": false,
    "avisado": false
