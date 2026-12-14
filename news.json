@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T10:30:30.269Z",
+ "atualizado": "2026-12-14T11:00:33.198Z",
  "agendaCal": "2026-12-14T09:30:28.096Z",
  "eventosAvisados": {
   "dig|2026-11-25": 1795600834137,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1g5jfex",
+   "titulo": "Fred Vasseur deixa comando da Ferrari após quatro temporadas na Fórmula 1",
+   "fonte": "Bahia Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVVFSRFVyVUFMZ0VIRzZHV0w1Wk1HTlBWVFZ2NDFtcW5NWmNYX3J0eG45V2NrbTB6N1pjRDA1b0E2bkNBbERMT09uX2tfQlFGSXgweERXRGljVEVjZFBpdkhaQXZWWmgyQ09ubFBQZUEwUjlSenVRTjZfTlhSSmtrSlRyV2Y4alFCRm4wYmhLdVE2YkRTdmVjbkFPYjktWWtTTHF4WHBEWkRwQkVfV0p6RHJYOTFiVkVOcVZoampWQTdBckJJTllrUw?oc=5",
+   "data": "2026-12-14T10:30:00.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1b3lbbl",
    "titulo": "GTA VI: entenda a tecnologia e a psicologia por trás do fenômeno mundial dos games Grand Theft Auto VI",
@@ -220,6 +232,18 @@
    "data": "2026-12-14T02:42:59.000Z",
    "cat": "Mercado",
    "empresa": "Netflix",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ffb7f1",
+   "titulo": "GTA VI vence o prêmio de jogo do ano no Game Awards; veja lista dos ganhadores",
+   "fonte": "GZH",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaEJ2RE93SzBrMmxxS25ZQkh0UFJIZzFUWFBBYmozeHJDOEQwVklUMTRqNGhpWkR0QjctOGVoQmZGY1NNQXJPbV9NSlNkNUVYRkJ5RFlEWHNGRFRJVU53U2loTWxsa3VuMy1fOTZFZVZ6dnpmeXJWc3JMNEFLdG94b05VM2NsMnJtSGZuOFc4YWw4UnRHekpRclpjMHBBX2RLcS1hVWRjVjgyNXZ2b2hNVlItbVNZdkxHUWFjendYRzlkTE5zdWJ0amZyU2RxZm1Eenc?oc=5",
+   "data": "2026-12-14T02:03:57.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1825,30 +1849,6 @@
    "data": "2026-12-11T20:42:00.000Z",
    "cat": "Regulação",
    "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1a62wvq",
-   "titulo": "Pixel Drop quase pronto: Google lança Beta 5.1 do Android 17 QPR3 para seus celulares",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbk12anpHTDVoeHlvN2FPdzdRbGlvSkhTYzE3R1pPSHNWU0VSVWRjN0pNTHlBMnFZZ3NxSk1mbXNudm9TVFZwRW1QMjZyXzVGaUJpVk5jcHlLRmVoOE1aeGF6SnVWNThpRGpLM0drazhIVkxXWFEtOTVPdnpOS0tpVEN2cFIyRV92Tm5uOE15ekpfMG9qTFYyUA?oc=5",
-   "data": "2026-12-11T20:37:36.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17bkctv",
-   "titulo": "Dólar e Ibovespa recuam com queda do petróleo nesta sexta",
-   "fonte": "NCNews",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKcDZyVDlqSy1OcmdLdXVkZWc4elhQX2tSU3B6a0gtOUZLS1BxdU5jWG9yT09IaWpjcndRRGxSVHdFeklEUHRMX01YSG9qdVJOR1hzSmEwZEQwNjRwdTVhOE04SENnbnV2eHo1YmVDLVA5alFaQ1E?oc=5",
-   "data": "2026-12-11T20:35:13.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
    "avisado": false
