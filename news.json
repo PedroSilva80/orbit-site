@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T22:30:26.132Z",
+ "atualizado": "2026-12-14T23:00:34.405Z",
  "agendaCal": "2026-12-14T22:00:45.798Z",
  "eventosAvisados": {
   "dig|2026-11-25": 1795600834137,
@@ -91,6 +91,30 @@
  ],
  "itens": [
   {
+   "id": "1eaorn0",
+   "titulo": "Ação \"barata\" e lucro em alta: o que faz o Itaú apostar na disparada da WEG, a \"fábrica de bilionários\", até 2027",
+   "fonte": "NSC Total",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNalRlTGFQbDFaMWtvY0YtdWhDaDdnRTlSMy10TU15bFg5WEZOSGstRTZQdTlQNlNrWEFHNGZfN2F1RllJdERFZWFZNng5eDhpREdzMjM0NlhoS1diRzBnbEdmLUs5ZjMtR2VDR1ZWdnJ5QnRxekc2Q21wWDdybWxnTDNoNUlfVUlkLVhrQ1cxT2VMTmFsaGNJblpCWDh4RjlPa1FzcTBmbTNodG5EQzJTTU0yclF3anliRWtydGw2WjNfaGJZX1JHcU4yWlRSM09YdmdmVnktSVJWUkk?oc=5",
+   "data": "2026-12-14T22:44:58.000Z",
+   "cat": "Resultado",
+   "empresa": "Itaú",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "16m231g",
+   "titulo": "Marca de Franciny Ehlke bate meta em poucos dias e registra recorde na Sephora",
+   "fonte": "ISTOÉ Independente",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMS1IWXdsWU5ZWXExQmo1ZGVVS1lsOXNrejhLUzNjQjhxUFRUdnlxVkY3eVVTMXEyRkVPTHFlUm9NZXJSSU9WZ1g1THk3Q2ZmNDhiM1ZVaDZCYlo3V1VKaEdoTGVEZnhOWkFGZ2xubWkxbmFWQlYyUXV4LVVJenA1RlRvdk95ejZmZG5QdXFGZXdiekVzX0dhTFBBTDNuaWJ2?oc=5",
+   "data": "2026-12-14T22:44:49.000Z",
+   "cat": "Movimento",
+   "empresa": "Meta",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "x5fh0o",
    "titulo": "Ibovespa perde quase 15 mil pontos em dezembro e Vale (VALE3) despenca 4,33%",
    "fonte": "Suno - Investimentos Inteligentes",
@@ -111,6 +135,18 @@
    "cat": "Mercado",
    "empresa": "Meta",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "3o5if",
+   "titulo": "Ataque hacker ao Etherscan explora falhas da Microsoft",
+   "fonte": "BitNotícias",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTkNORGxQeE1WUHJJQXJsMTh6Y2NTLTZpOHVIb1BBTTZRMTFDNndWVGhEamZTMTI3ZHJxSGJNTGRQZmJ5STluZFpQMkJBMFd2dU9YNUpWZWtyeHEtWl92YU9leE9SbU5UVWpjYXh5aVVfMVduS0RCdWhTdjF0bFB4MXVucGFkdFgzQkxr?oc=5",
+   "data": "2026-12-14T22:00:40.000Z",
+   "cat": "Risco grave",
+   "empresa": "Microsoft",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -1856,42 +1892,6 @@
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82Y1RjRFpFZnVMZGNJNC0tZVE3R01KOG54M2RESUY5blNIV1RZemFJS3lNLVhPVDd2dzZoOHBqT0ZIVlVhcUdUR2I2TTBmbEY3dHE1VUNBOGRBYkpPV2ZvSTd4cVdJTFNqYWptbEFrXzlyWm9RbVlRT0hB0gF_QVVfeXFMTk0wU3luYmg3Nzhxd3gwd1h4X1ZFQmN6eFpHSFlzRjA1YXJHWkRmRU91dVUyMUJfdk5fUDNEMGlFczBDQUZYQURONTg0QTg1TklhanFtbG9zM2FtMVk4N21LS0VWZjE3VGFTazdCTnFLWGpfZ19reE1GaWM1cG9KMA?oc=5",
    "data": "2026-12-13T19:28:00.000Z",
    "cat": "Movimento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1hgp3tm",
-   "titulo": "Incêndio em estufa de fumo causa prejuízo de R$ 80 mil em Rio do Campo",
-   "fonte": "Portal GCD",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYnVva1VRbk9uTlJzWW5jdkI0T012ZEZTUkJkOGVTRkZkTEhTM1lEM3JjTDhYdkdnRFhrU3RKenVocThSMm9FZ0JZZVkxWEY5eWx1VjVKZVFUbGUzQUg0c3BwTERHSEMzeE9aRVVzNXVncURuWXVRXzd3Q2pVanN2S29PSHFaNER1TXl0ZHV2VGhMb3Q4aldmTDZkZ2FuTGpoYVhrV3pn?oc=5",
-   "data": "2026-12-13T19:27:00.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1s0u9z6",
-   "titulo": "Ceará lança projeto-piloto de IA para unidades de saúde do Litoral Leste/ Vale do Jaguaribe",
-   "fonte": "Blog do Eliomar",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaHprWWF5QTMyMnY5djRxaWc1Q0NCUzZVZUhrWXFKcWpVMS0tVEpwRkoxaUJRelBsZ2R6a1RmVF95SkFkeVFKTGZVSU81UkI3TS1ibG0ydkNfdVZuSHNJNHM2ZnhKWmloeDRYc0tOaGxmTldRXzRjcS1UemhlR2xMdjh1OFVURkY0aGdKeFZ1TExERGh4ZDR2cUVKVW9jc1ZuTHcxajVCNktCVzV2ZFVCc200b1ZuOUd2?oc=5",
-   "data": "2026-12-13T19:26:18.000Z",
-   "cat": "Lançamento",
-   "empresa": "Vale",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "r25405",
-   "titulo": "AstraZeneca negocia compra da Rhythm por US$ 10 bi, diz Financial Times",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLUU3eTcyOVlpaHNMc0hEREk3WEs0S2VRSGI0OVRMMlZjZGcyS3JOT3FqZ0JFLXdkXzFZczVGZkJVUjkyMUNwSUR6M1Izd0Q2ZFVGVlpWblZlM0tiMnR4STE4YUNnVjBPNks1N29vTWYySk01VWUwVHVXUDc2RnFBSVBKRTF0bFdXeXZYZm5YVWNMUGplSXVYRC15NHlZT3l2b0RJeVFqbjZIRENtSXJaSVJuMGF0d2tlYlBYdGl4aWpIQkZnZk1LaV93?oc=5",
-   "data": "2026-12-13T19:12:20.000Z",
-   "cat": "Corporativo",
    "empresa": "",
    "score": 4,
    "marco": false,
