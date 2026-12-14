@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T17:30:29.045Z",
+ "atualizado": "2026-12-14T18:00:37.654Z",
  "agendaCal": "2026-12-14T16:00:34.745Z",
  "eventosAvisados": {
   "dig|2026-11-25": 1795600834137,
@@ -74,6 +74,66 @@
   }
  ],
  "itens": [
+  {
+   "id": "n3s26u",
+   "titulo": "Google lança agente do Gemini para disputar com o Muse, da Meta",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13UDVlQXFQTUJiUGkxcHVnQzE3UHVjWlBBNXNmTU9GWjR2eTJGU0lNbkJhNzFxVnFMZ3VlUXAxNjE0TUd6bUZVLUU0aVBrQkpERUxqOXRuUllVTzFpRzZwdzIyMnpzWGxBWmVkdlh3OUZJVGp6SkRr?oc=5",
+   "data": "2026-12-14T17:55:26.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "7ulobk",
+   "titulo": "Microsoft lança prévia do WSL 3.1.0 com kernel Linux 6.18 e melhorias em segurança",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc0Jhek5GQzVMVlVJc2NQZTlSNldXTnNUMEU3RkFucUU5d2M0UW50X3ctYmJQZ3V5TmpmWUlMTGkyUVJ5REtENHNsRjlyUGlLMUxYNWktNzJjdnZhNEJzUnBXUmVYM0JKQnR5UDZXTU85OEY3NmN3VFhRWjBfV3JzbmNNWDh6QWFudC0xY0dHRmFhNjg1VmlVZ29fMFdOQ0dVMTB4QzNLa2hTSERHQmc?oc=5",
+   "data": "2026-12-14T17:42:48.000Z",
+   "cat": "Lançamento",
+   "empresa": "Microsoft",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "r5crxv",
+   "titulo": "Justice lança trilha completa de “GTA VI”, com 51 faixas e mais de 3 horas",
+   "fonte": "Mix FM",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rMU1fV1FhWWktYkQ3RUJDWTFqSVByUTlIcUlVNkhFemFvZlRGbjQyWWhEZ09ZSnlkemFROEliZFZ0b2lZdnZERG13Nl8xWXgweS1rbC1HcXBqM01OS1J4V3VBRHAyNUNOWVE?oc=5",
+   "data": "2026-12-14T17:38:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "13xdnen",
+   "titulo": "GTA 6 alcança 60 milhões de cópias e está quase no top 10 jogos mais vendidos, segundo agência",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaUh3Wlpici1TcmRaeklMd1dUZGprWTViTlhvcWNEQmtuSGl3emRaX1pmTWl4N3NsVUs3QUdWcUZpelViS3pzbkdhY040ZjduQmFjX21HOWI2YjB6X3NDaG4yeTc2S1hyUUl3b2VZN2EtNXRsMFg0bTczNk1SLS1nQkhQSVFaQkYyWXdKSHBDTzk2emRXVjM1WTJYczVVZmRLVndOVW9yX3hGZnhOcktPdjlJWDcxWEplTzVpc0NYRzBhb1BKeUVhOWEtdFdldDhxTnfSAdcBQVVfeXFMT1B5eVRHdjl3SHAtd1ktc3FlY1VfWllUYVQ0cmNpM3dUNThqSWZVMzRiTTBuZXdfRlNOdmJNSkl6VmlmcDdQRUNlVDJSc2FheDNkeDZhWmZIYWk0RHZScHdYaGEwOGpaZUxmYjhnaE5HMldscWlzWHNzQmk2bHQ2MWk1ZWZjU0VRZUdyQVpDZ2lLRTBxUmpnaGF6cUYwandHci1oUllRNnotekY1MndZVW9BdWFwVE1kN0xJWG1fWk1GNDdIN05pMzVVWGNrN2llelpCSnBIZjg?oc=5",
+   "data": "2026-12-14T17:30:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "nrs6l5",
+   "titulo": "Bancos do IPO recomendam compra de Anthropic às vésperas da liberação de 303 milhões de ações",
+   "fonte": "Gazeta do Povo",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZUJaeUV6VXN5cUNkVVp1dUZLTzYyZl84RlR2Zk5sdWJaUzViUWxxVTd1QmlCZjRXMll0djlRV3JGQ3dWLWxZYWJkaFd2U0VPbm9oNUwyUWtGNl9xQ1hWeTVHMk5mbi1WQnFwZWc5LWZtVk5jN2J4ZzA5dUZyNnMtNDM3SWJ0Q3ljU25Na1V6MllMS2hNZVc2TFZGZ0lMLW45clhtNFE0eHdSYjFvSXJyRWVaLXlpdTEwcFpvVldsUzJscmRneE9iX3NqckFZZDVE?oc=5",
+   "data": "2026-12-14T17:25:00.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1y0cmhk",
    "titulo": "Vinícola da Serra lança degustação de sucos de uva para toda a família no Vale dos Vinhedos",
@@ -1000,7 +1060,8 @@
    "empresa": "Microsoft",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797271237654
   },
   {
    "id": "1weoo3c",
@@ -1817,67 +1878,6 @@
    "data": "2026-12-13T01:29:34.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17ffq0p",
-   "titulo": "Como será o desempenho das 5 principais ações de IPO para acompanhar em 2026, lideradas por SpaceX e Anthropic?",
-   "fonte": "TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMTE5eVVuRl9rV093MHN5N0hzQmdNMjhNblJ0V2xZRG9GUHJmVkpUMWVEQ3ZSbndIbFVTb1lOZmFGWHk2NmRWemJfYjY3OXYzdWpnSjc4eUNUclRwWUZGc2lqdl9hYUl1LWxhS3I5TjFHb2pUNU9id0lIdG03WFJ4S0R0eW9fdHJIT3hnZldfdmViQWJOU3B3N1Byb3o4SmV1eXlTRHNrUkZUQTltcmp3MjZHZ1FPdlQ3SWtoTkRkZWpQTUE3S1lrT2I4aG0?oc=5",
-   "data": "2026-12-13T00:38:24.000Z",
-   "cat": "IPO",
-   "empresa": "SpaceX",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797123634849
-  },
-  {
-   "id": "ffdq86",
-   "titulo": "Personagem de GTA 6 fala sobre DLC de história em meio a notícia de que a Rockstar não vai apressar o modo online",
-   "fonte": "Notebookcheck.info",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRVpId2k2aXJycG5zNTN4bFVlNFFUNXFERHlUY1NzMGhMbXlDXzZFOE01Wng0cXRIa1BFYmxncE1WQk85VnpvM0JHaWNVakhhR2xGUXJuS2hiQl9KZW9RMHhmSXZtVkUzdjNDdExUSmtsOE5CMmtPNEV3cWxOY0FFajdRREhQWVVBWFlZMHdjdEVuLTZrQVNMTEFuUm16SHhTbURkTXF1aXQ2VnN6OG9VUGs5ZVVIVFJyYnFrWWY0WGgyVFRSX3cyQWY2OG5LTUxCLVpSWlNDSll1bFdTeWhhSk5Ea2JjQk5hSlBlaUw0ZE0?oc=5",
-   "data": "2026-12-12T23:44:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "t9a9pa",
-   "titulo": "B3 apoia 20ª edição do Prêmio CVM de Educação ao Investidor com inscrições até 2027",
-   "fonte": "Brasil Inovador",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNG5yZGFQRzZBeGVBT0lLQVZWa09VM3EtZ1FwcFM1Qy03Sld4dEx1cWFKMWRTTFVtT1BXaU5YNUtNZXVtUGprWVE1MWRjdEttalRscHZ1ZHdGX1ROdzNZR3RiYlRVLTQ2dEFtOXoxVG9JWi1kXzRRdGc3U19hUnV5R0dha0p1TXRpTWZWX1RtLXRZWTVHcG1NX09oUF9peDZ3MnUyWjhzamNKNDhyblAxamp5UXk?oc=5",
-   "data": "2026-12-12T23:40:07.000Z",
-   "cat": "Regulação",
-   "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1gk0oxz",
-   "titulo": "Google Gemini 5: data de lançamento e o que já se sabe",
-   "fonte": "Fello AI",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE45LUtuOHRDd3R0cEZ3NkY3T1Q4VTMyUkdKRFI4QzFhVVViUDV3TjI5RnI4WEhxVWdWbVBYYlNJS3NiUlI2SnhB?oc=5",
-   "data": "2026-12-12T22:49:43.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "ef2zuw",
-   "titulo": "Itaú avança nos EUA, mas ainda depende do Fed para abrir banco",
-   "fonte": "Guia do Investidor",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeDh1VTFqaENPNEJjcGtCLUFxU044Q1FaaWV2WnZjS3AtOHpFQmFMdThuMWRxOFFBSndrdHVNbC1peHl0aFl4SlJoR3AzQ01NTWZvTmtZSHZGaVBITlZmN0ZiS09uM05reEpWSjhaTXdna0J3T0Q1TjV1bERyc081eVBCTTNuWjNuZUNsZlRLbGZRUQ?oc=5",
-   "data": "2026-12-12T22:38:21.000Z",
-   "cat": "Mercado",
-   "empresa": "Itaú",
    "score": 6,
    "marco": false,
    "avisado": false
