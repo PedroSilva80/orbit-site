@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T19:30:31.874Z",
+ "atualizado": "2026-12-14T20:00:29.794Z",
  "agendaCal": "2026-12-14T16:00:34.745Z",
  "eventosAvisados": {
   "dig|2026-11-25": 1795600834137,
@@ -31,6 +31,14 @@
    "origem": "Money Times",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nRmMxNEk3bTJhMVQ5SjhEUThRQ3pPaW5Sc2ZyM0NYZ3pUVlN6bzF4YTl6RV92LURUVmUxQkN1REhsZkdZdVAxUGJOU2N1UEtnNXVkQWI0VVdXWE9iV3d0WEhjVUxSU21HWFpsdkpLZw?oc=5",
    "manchete": "Ibovespa cai com piora das expectativas para inflação; 5 coisas para saber antes de investir hoje (14)"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "Lançamento",
+   "empresa": "Vale",
+   "origem": "Diário da Guanabara",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZW9UaENIMDJNTWJrSV9BMk5udi1TUVRQLTk0RG4xNHBqX3pMcTRSOXNLc003eGFBQWEtSV9qX3IwekFRdldiXzByaUNtbkhMdXNmbWY1b3lBSDRSdXJNMGhLMUFTUjMyMUhLcEM2TjM5VWZuMUxZcGl5YThYd0prTw?oc=5",
+   "manchete": "Expansão The Surge de Frostpunk 2 chega hoje com campanha no Vale de Tesla"
   },
   {
    "data": "2026-12-15",
@@ -82,6 +90,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "buff4t",
+   "titulo": "Kodak volta a fabricar microfilme e vê ações dispararem com a busca por proteção contra ciberataques",
+   "fonte": "Startups",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNUdkVFlIRFZ6dmVrbTNTVEFybnhCNUZQUmpWVDBOaGNQWHZIeVVieDVHMUxVV29TblJ5TDJsRTY5MlpNb2ljSDMtV3ZMZjJucjdIRWE1NG40a2c5cjk5Z1F5R2d2dVlZQ1FFc2V3eU8zZzU4WHFWamszODU0dEMyWDlabm5OR0NtbVp2SV9KTXZZVjFnZGw3V2E2SHN3QWlOZ0R0clBySjBZc28?oc=5",
+   "data": "2026-12-14T19:35:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ttkojn",
+   "titulo": "Google lança agente pessoal de IA e nova geração do Gemini Live",
+   "fonte": "MacMagazine",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTEFJSERCd3l2TG9yRWs5NUxOcXZxQlJ0RUowMUVCTWgyMk5YRGZnYWUwR0psUDd4UkpHZVE2VjlkZW03dk1zd1FCZnp3ZHlkbXFURDdqeGswaFFzSXp5aVdGNF9Kcl9zZzA5WjZ3QS0wYXVJRXVZelV1MlVXdGVSdUdtVGdsT2dOLUVId21fMThLb3J5WlU4VjlLcWdHSUNLY3BGSkVZTnVlTDQ?oc=5",
+   "data": "2026-12-14T19:34:58.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "x2gka3",
    "titulo": "Cade apura conduta da Meta que limita concorrência em IA",
@@ -136,6 +168,18 @@
    "fonte": "UOL Economia",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc193enlqT0FFS2R1N28ta2puX3M2SU1CYXRYYzVSM0VzUjJxYkUtVE5QaUNhd1R4OEdHZTdaN3NZQng2TU5VZEtUZ19HYlJCV0NHMEVZdWJCb2VWLXB1MlVfamNoaDNQYnVUSzNJVFZtcGRFbFpNcFA3dnhNRDZibk0yNTFyLW5scU01a08xOUdzR3ZyMVkxWFFhZ2FHQmF0QjZTMHZjSkFOZTdiRFd2dy14SlRtLURyUmxTTmVTNXJXX25oaHNZV2lOTzBmMGZX?oc=5",
    "data": "2026-12-14T18:53:05.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1i4kakb",
+   "titulo": "LVBI11: extinção confirmada com fusão ao HGLG11",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXlUQzBpNnhiOG43QUFDczZqbzFWbm1nQ0h5bmxZM2hNT3NaSmN3RjZGYmtfS0hYX0VQZmh6ZHNoY2owbHhzZXp0aVJOUmZQcWI5Ni1LWFFaNGVJQjhPWW14MlladzlBNDV0VVFTaGFtWE9rRk5lMEF4a1I2Zlc4Ukl0c3VpTHFYYVR3QWJFREdoX3JRMERudA?oc=5",
+   "data": "2026-12-14T18:47:53.000Z",
    "cat": "Corporativo",
    "empresa": "",
    "score": 4,
@@ -539,6 +583,18 @@
    "avisado": false
   },
   {
+   "id": "1yuoy26",
+   "titulo": "CMA bloqueia compra da Netomnia pela Virgin Media O2 por £2 bilhões devido a preocupações com concorrência e preços",
+   "fonte": "IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNejlHbFJES1RuQXVTbE8xbkRsOU9jcDgtaWFIMTNReEt4ZUx4cHowV2tvVElpeTRfS0gxa2hjVDktQ3kyWnAzcmZzbEU4MTNHWlBlSDlveDlSd25OMWFHZ0ZiTlFDNGw0LWplWWtfZk9taHdFNE9SV1BhOEg0VVhYTGJVU19ZQ3FoSjYzVE15VUpxVnJZMTgteUhLZDFtS3lyNlk1SmtXVUxncHNabDItd1hjUTZLSzhaLTlDRV9B?oc=5",
+   "data": "2026-12-14T14:21:34.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "18qr1wd",
    "titulo": "CADE sustenta investigação contra Meta por abuso de posição dominante contra chatbots de IA no WhatsApp",
    "fonte": "ConvergenciaDigital",
@@ -812,6 +868,18 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "rzs6lx",
+   "titulo": "CloudFront: pico de 122 Tbps no lançamento de GTA VI",
+   "fonte": "iMasters",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRzBETTgzcjBGaVBaZjN3dGJiNk1DMFJNb3QtQWprM2hZYnlodXRmUldjb0xDVF90eVFwX25XMEE3d19XZFBuR25IdVROTnVUcElqRDA0TjBDclNqejVZM21jWmhhRXZKU3RuelZ1U0V6dFo5WlpQX0hDRHBGOVNyaHdiazV2c2pCNEZNcmNlSHpmZnBsckhhVlJFa25CVW9FRjlmOWpPZlVfamZDNG0zQU5R?oc=5",
+   "data": "2026-12-14T12:41:37.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1827,66 +1895,6 @@
    "cat": "Risco grave",
    "empresa": "",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "tumas7",
-   "titulo": "The Simpsons: Hit & Run pode ser o primeiro jogo do Xbox fora do Game Pass no lançamento por decisão da Disney",
-   "fonte": "Central Xbox",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYzUwWF9wdVhVN19qeWE5WWxjT1dQaWRISXBhcDB0QXEzN2NVZVpseFZmVThYYlpSejdDTExIMnpMTFVjbUQ1WVN4SjFSdGF1dG5oYnF3VHkyTFl6bkQwM2FrYlVQTGhyMXJjQVVQZUxzSTZrd1dQVHdZUVUyOEZZbGJ5SkpLaVFhY1VQbE9XMU1yUl9LTzZXU1ZJYXpZUFVCQ3hyWFd6M0M2S1VfMVZBS0Y2SFJQRGVHQnN0d2Y1NlJEd3ZqSllqeXYzUVl1VlAza3ZSbldoWkpaR29JaURj?oc=5",
-   "data": "2026-12-13T13:26:42.000Z",
-   "cat": "Lançamento",
-   "empresa": "Disney",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1c54mir",
-   "titulo": "Meta da inflação está longe e BC deve manter Selic alta, diz economista",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY2wwdEg2R09Ebi1fbTc1MzVOMUJZWFlBWkFsNkNKeHBiYWwwckZpeEFNSkNjRXpCUUlQLXEtZXA5OEp1TURZZTNlaEt4T3E2T0N2MXg5MmttdEFVd0hBMjJhUWMyWDgteHprdlZmaXVZWEtobGdObnFGb2xpbnltZGU1aVZZbmhnTkN3V2thODJ6MXJPMWJSSTl6WV9NTkNHU3VSRENMZUg4eVpqeHZSTW5JWlZmdlFLZGdJSTdUMVE2aU5YTXZqTQ?oc=5",
-   "data": "2026-12-13T13:05:58.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1oou5dx",
-   "titulo": "Itaú estima em 0,55 ponto porcentual o impacto da reforma tributária no IPCA de 2027",
-   "fonte": "Jornal de Brasília",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcGFUaE1oWThJQU5jTFUxMEgzVEVFbjVzN2gyeUI0d2poV2xEQjhrZmx3di02c1JwYmotclotUS1hWWJsNUszTmlzNU9jcDJLbUd5U3JMcXJ0cENVeFZKc1NyZWVHanFXLWNtN0xpWGR4VXRXQlFfT3dMNk5yalFKcmprOW51RktQX2JmSVhKa1Nab3FJSGVxbmFYWGZDaWhNX1Q2d1U1ZmFQUURFbFlLV2trMnh4dEdLLUpPUTZCai1uS2NPaHBPZnZQVVNZZGM?oc=5",
-   "data": "2026-12-13T13:01:40.000Z",
-   "cat": "Mercado",
-   "empresa": "Itaú",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "zozf6t",
-   "titulo": "Rockstar explica como Red Dead Redemption II influenciou encontros com NPCs em GTA VI",
-   "fonte": "O Vício",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU0ZsTS10Y1lsUk5YNXRPTXd1d0VHc0ZYTXdHalJpM1RzLXVRdTIzN2ZYS2ZFaWxBUkxMU0dObDVDX01YclY3cE54RmxpcUtmS1hoenNPMUtxUGxJYWZtSlRKeldWdEdKaEdyWmFlcjNXLTZvR1ByMXVSLWVOYXhlTnNFS04zTDMyWS03Rk15Vk1YNFZpNUdzVkJMXzNWajZXNFlQdzlUYkMybVdD0gGyAUFVX3lxTE5UaUpJV3FiNG1BXzBpMElzMzZQS2tOMjU3ZnJJS0J1MGJiOVYzUXBXS0Z3c1haSEljYWVPc25BNFh3SUJVekZPaUpCWk5JamJTQWpWVkpPOTJQeGVDbk9GRnZUZmRGVzkycXpiVFpROE14cmxiZkdXV01GV3VYSzdSc1hKa3FIUG10QWJlQzllc0RDN1hQT2J2eXpINV91V2FOVnB3QlRmQWl2RWlpUjBLZWc?oc=5",
-   "data": "2026-12-13T12:34:51.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "stkvzz",
-   "titulo": "Nano Banana 3: Google lança edição em camadas",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTjVhOTE1Q1Z4S1JDUVFUQnFyUUxwVHZkUUVZdWpfSmY0c3Utb1l0Q3RWNU5GNGFaT1A2UC10NVpKYjE3SWNQS01UQllSczVyeXcxNHUxa25PRXBmVklsOHJoYm1uMTRNb3RHTkZrbmZCbTZEWFNXOW02NERETXktS1IwR2RNbzlxaEFuZ1NQZ0JSdlJXNHc?oc=5",
-   "data": "2026-12-13T12:18:09.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
