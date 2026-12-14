@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T10:00:37.560Z",
+ "atualizado": "2026-12-14T10:30:30.269Z",
  "agendaCal": "2026-12-14T09:30:28.096Z",
  "eventosAvisados": {
   "dig|2026-11-25": 1795600834137,
@@ -42,6 +42,55 @@
   }
  ],
  "itens": [
+  {
+   "id": "1b3lbbl",
+   "titulo": "GTA VI: entenda a tecnologia e a psicologia por trás do fenômeno mundial dos games Grand Theft Auto VI",
+   "fonte": "A Tribuna",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVllrdUpoZXFVZWJ5ZXdtYmFzZnI4WjR0XzV0VElzeXdTX1JFZFhRRXF6aEM2NExLY29WM1BoblM1a0lFRENuVG5RV095eWd0MFdNRzdOTDVCa3Y2QTBQV004YVFLOVZJUjJic1BDVFNwTWtpQS1FdzZlZ3piQ3ROYXltWVBfVkxPcU85X09xSUJJbmI3R3ZVT1Q2TEo1cF92T0xkd01fTWt1NDQwQXZ5R0dKZzBCX2tkR1RuUTNZeGZsT201SzN6OXoxanhZa2M1TG1EcVR0ODFIb21BTWJfZm1FMHpHQncyQzdybl9Mc0VUdw?oc=5",
+   "data": "2026-12-14T10:11:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ejnv5i",
+   "titulo": "Após acordo de R$ 2,8 bilhões na Neomille, Petrobras avalia nova aquisição em etanol de milho",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZGU1UmxMTXpxUTFrb0hOYnhrQUUzS2dYYWxVUzZhajBUQ0FvRDk3M2pSamd6bS1nQjZOQ3FWMXZjcXJ3azRLMjZ6ejV2ZjRNM1Zmd21YbTI2M3F6aHROSGUtRVJEMmt2UTBrQ2h1UDZyNXZud21ZeWFlS2lCYXVHT3BSTzdENF9NTGthd3ZIOEx3WFk5Vm1ZUC12LWprNzFORllMQzZhNWQwdHpNeHNHOXh4WEd5QUpqTjA4?oc=5",
+   "data": "2026-12-14T10:02:57.000Z",
+   "cat": "Corporativo",
+   "empresa": "Petrobras",
+   "score": 9,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1797244230269
+  },
+  {
+   "id": "11y8oax",
+   "titulo": "Wall Street otimista com Anthropic, com analistas iniciando cobertura após IPO",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nSFplM0xRNDllQXZzM0ZQNS15b1ZRMkpmQmRjZGpmcEhaX1hWejZGZGJMb25UbzB4cTF6dFdyME00cnlCSHRSWHdoenkyMzFSWmlDUHo2R2pEeUg3NVBYTEo4bmdsSVNDQy1sRE85ZFBRZFlzSUlz?oc=5",
+   "data": "2026-12-14T09:50:38.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "badogw",
+   "titulo": "Chefe de equipe da Ferrari deixa cargo após quatro anos",
+   "fonte": "ge",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXlQWURveUg0OU11Y1UxZVluM2U0SHNoX0xoZEY5alF2c3RyOWlIa1JqbkdHSlJPSGlrUUVaYmRUcUdfcFpfYUhka21CNFFLZ19rWEpvUnRPVEN4SjdLa2dSTHJ4WWpaUWVXOGo2cUQ1MkZXTzRpdE9wTDZwRURVQkdFbk04ckt1a0lXQnV3WDJzSkt6NnJQcERXOWhQeHk1a3hIeU9fZnh4eUE1d1FKTk1DVFMtSkdK0gHHAUFVX3lxTE5xaFMwemRKbXI3MlBDazBfWWtZSURHWmNGdE1sT1NYazN1cm5zS0p6Uzg0TkZJU1FzQ3R5RkY1aEFjWERHQ2tOdjYzeVdGNEhPRVJLX1lzLWlxUUlva3BPZmFMSFlablZnRUtOUDBMUE45eHVLbmZSbHNOWUpLUzM3aWIwWS1BQkZmZEhNQWNoQlVHYzZzMzVKb0xEWnY5NFFPN0YxSVJXX25pQ1RtRFFjeV9aNnBqcm5HZzBIQXZBdnlZTnY5SGM?oc=5",
+   "data": "2026-12-14T09:48:43.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "mhvtxx",
    "titulo": "Tempo real: Ibovespa acompanha primeiro Focus após Copom manter Selic a 13,75%",
@@ -88,6 +137,18 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1l0sle2",
+   "titulo": "Ciberataque perturba serviços da Microsoft da autoridade atómica britânica",
+   "fonte": "IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSkRZdnM0MDJ5dXJycWpqRmtkUXFhRHdwVGgzSUdJbVNNa0x4Z19TN2RlR3JNVU5DRjd0YTRKQXZ6eXhGUkhzNWM0bzJiTlJ6ZVFnRzI0LXJaMWEwMktBQXpiTkNRY1p2UzlpUUdubm9RX2pQcVpSenNTSFdBWjV5TzVnZ3ZnTDk3U1dpb19uX29rcFozQVNHd0pXYUxuU1hKWG9fNmNueW1kYnlYOVcxQ2FoMmt5ajdSQmwtODZma3BreTgzUVVwUWRRZGt5Zw?oc=5",
+   "data": "2026-12-14T06:40:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Microsoft",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -1788,66 +1849,6 @@
    "data": "2026-12-11T20:35:13.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1dgez7s",
-   "titulo": "Dólar fecha a R$ 5,75 e Ibovespa recua com queda do petróleo e inflação acima da meta",
-   "fonte": "NCNews",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKcDZyVDlqSy1OcmdLdXVkZWc4elhQX2tSU3B6a0gtOUZLS1BxdU5jWG9yT09IaWpjcndRRGxSVHdFeklEUHRMX01YSG9qdVJOR1hzSmEwZEQwNjRwdTVhOE04SENnbnV2eHo1YmVDLVA5alFaQ1E?oc=5",
-   "data": "2026-12-11T20:35:13.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1lptlhu",
-   "titulo": "Inflação volta a acelerar e se distancia da meta",
-   "fonte": "A Hora do Sul",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMXZxbTdiM0ZDM0Z2X3lLTXZBay1ZRC1MLWNvNzhzN3VHYlAwV2poTWRaTnRnQkxiYVZoZFBTTFh6UDlmbm1UekdSTnJhZFJvRnpYMFdqNzlIWmRiNHhySHFRbWM5YWUtNkozVVRxTnpSaE12dGVibzBPZXlVcE5lYmtsVFVrLU85bHY0QzVNWGRpOHMzUzJ3OFEzdC0?oc=5",
-   "data": "2026-12-11T20:35:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ffb7f1",
-   "titulo": "GTA VI vence o prêmio de jogo do ano no Game Awards; veja lista dos ganhadores",
-   "fonte": "GZH",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaEJ2RE93SzBrMmxxS25ZQkh0UFJIZzFUWFBBYmozeHJDOEQwVklUMTRqNGhpWkR0QjctOGVoQmZGY1NNQXJPbV9NSlNkNUVYRkJ5RFlEWHNGRFRJVU53U2loTWxsa3VuMy1fOTZFZVZ6dnpmeXJWc3JMNEFLdG94b05VM2NsMnJtSGZuOFc4YWw4UnRHekpRclpjMHBBX2RLcS1hVWRjVjgyNXZ2b2hNVlItbVNZdkxHUWFjendYRzlkTE5zdWJ0amZyU2RxZm1Eenc?oc=5",
-   "data": "2026-12-11T20:32:48.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13hrp49",
-   "titulo": "GTA VI é eleito Jogo do Ano no The Game Awards 2026; veja os vencedores",
-   "fonte": "GPS Brasília",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSY1lmdUVjc0IwV0l4MGV4OTZzNVJzSVh1cFM1OTVRejQ0Q1UyeDZHeEtCUE1DZ3V4THFwbnJaVnlMUkFJVFhPTU0zcmJ2STI0WGk0clB1SmRUQm1mTWIya1o3d3pLaC1uN0NMX3BvbWM5eW82emc?oc=5",
-   "data": "2026-12-11T20:30:36.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1eas2tu",
-   "titulo": "NVIDIA lança Reflex 2, que reduz o atraso nos jogos em até 74%",
-   "fonte": "Mix FM",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05VHdScVlsSnBUR1ZQbEN6Y014ZXJnZ2d5WGdfZ3J0WHZWRUwweXhwdXBqdkxBWlgtNVdJZ2ZkT1pIQTlBUVozNUtMVkZScDk3enY2R3hpdExRZ3NGelVnaTBCTQ?oc=5",
-   "data": "2026-12-11T20:20:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Nvidia",
    "score": 6,
    "marco": false,
    "avisado": false
