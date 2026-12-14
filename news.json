@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-14T02:30:25.140Z",
- "agendaCal": "2026-12-13T20:30:26.731Z",
+ "atualizado": "2026-12-14T03:00:30.943Z",
+ "agendaCal": "2026-12-14T03:00:30.943Z",
  "eventosAvisados": {
   "dig|2026-11-24": 1795514432234,
   "dig|2026-11-25": 1795600834137,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "849q3a",
+   "titulo": "O funcionário sueco que usou pedidos de visto para salvar judeus na Segunda Guerra virou filme na Netflix",
+   "fonte": "Revista Bula",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xRm5CZ25LRDhjOWIxODV2X1BodUR2SlpXTXg5V2szYzNXa3ZXRFJHaHdKbE1oNVpoUDZFQzBHalFMaUc5dzROOVJDaElnQURPbF9tbkZ0cldNeXdwQmNxZmZDcVpPMFhxU1kyRTBFZk9ZaUE5?oc=5",
+   "data": "2026-12-14T02:42:59.000Z",
+   "cat": "Mercado",
+   "empresa": "Netflix",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1l6vxfo",
    "titulo": "PCDF investiga falta de suporte médico em torneio onde atleta morreu",
@@ -1835,18 +1847,6 @@
    "data": "2026-12-11T19:33:00.000Z",
    "cat": "Resultado",
    "empresa": "Netflix",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "l8y7tu",
-   "titulo": "Trilha de GTA VI feita pelo Justice já saiu: veja onde ouvir",
-   "fonte": "GameHall",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kb2VzRGpFM3NiYmctdmxoaFFSWlFqVUJic3pMNktlaXNvbWhpSVBxbEtVOFJvMHpyTVlERnNnb2RGQlJmdU91SThsSGlxbXM0ZE5ocUtxRWtxNDlOMG9pY082bEpkcXNO0gFwQVVfeXFMT01HdVktb1pfWFVzdXZHSEZRSlBIcFc0T3JVZDh6dFg1bGlFU3pMYWN2b3VCQkZKdlN6R1BoaFlydDA4Rm5QQ3ZsQ0xBME45aVBDLURFNVQwVHdGUzAwbDJsUXVLcE1qd2VlSlRiVkE4Yw?oc=5",
-   "data": "2026-12-11T19:24:48.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 7,
    "marco": false,
    "avisado": false
