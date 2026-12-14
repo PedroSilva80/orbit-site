@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T17:00:33.225Z",
+ "atualizado": "2026-12-14T17:30:29.045Z",
  "agendaCal": "2026-12-14T16:00:34.745Z",
  "eventosAvisados": {
   "dig|2026-11-25": 1795600834137,
@@ -74,6 +74,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "1y0cmhk",
+   "titulo": "Vinícola da Serra lança degustação de sucos de uva para toda a família no Vale dos Vinhedos",
+   "fonte": "GZH",
+   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOWUlxbGk1bVZreDNKb2tfZ2Y1Tl9MTlhDQTZLTElFX0hBMENKSDRiUHE1ajZuZFlNcWd1N0JtdXU3bnFuZkw4OFBCaHlicUJPUHA3dEVNallYdk00SERCemlYUmQ2YVprZURHTnVMeWp1ZGJoUlZqd3VJNmZqNXhpZThMSzB0ekgxZVZPdzI2ajVOMjVzMGNOd3hQc3pDVHRKaTY2RktwQmJsME9jeFhsYjZqTTE0Z09QSnJma0RFTUs2WFZSRjBqVy1rclRkam9IeENmdW1CUlgxWXpjR0NrS2JoY0E0SEF6UDRqZUpvOC1FbjdoRC11M1YwMDJXbFVYQjdTTzRIMFVoOWpfNmRQTWpDV2FYRjNrbXR6MHV4U3BoMm1aZ3hjN2lteTVITVZ0Mmc?oc=5",
+   "data": "2026-12-14T17:17:25.000Z",
+   "cat": "Lançamento",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ukzgm0",
+   "titulo": "Meta é investigada pelo Cade por limitar concorrentes de IA no WhatsApp",
+   "fonte": "Portal Juristas",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMHYwM1lLZVRyRWlqekRQMkpMRFFVU3hJYWZuM0FZNGJyNDcyR3FNSXNtOWI0UG5IWFZLTUtUVUZDNXNrQVRPR0dKQzlkNkwyMC1nSFU0U3g3b3R4aVc4R1IxLUE1alF3MERYelVxQ2NkUEYyMzMtY29ZNFRZQ0p6MnE4Wmw1VkZxNWZKZVRQN0liM3FHZWs1TlhXYzdlTGpjdUJDN2YzZUY?oc=5",
+   "data": "2026-12-14T17:14:11.000Z",
+   "cat": "Regulação",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "y87teq",
+   "titulo": "Marriott Bonvoy® lança experiências exclusivas de Carnaval para clientes Bradesco",
+   "fonte": "Passageiro de Primeira",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWFpCN1BWX3FscmxuYVY0UEkzd0JuaFlKdzd5S3RaUWJyQkVxSThGNndybEVTTl9nQTJkcThRaUNQcE1CVTdjUkVJQW1heW1YVFJCdVFZMndFTDJzWmNxbWNWUjBQY1E3V2dQd0pUemlMdnFELVBoMl9vclpYX0ExdlctMFR1SkpUaFd3UW1FbDdXdkNRSEFMbzZDOVdkb09oQnBXb3pEMGNXOGFQVEY4Sm1pbUU?oc=5",
+   "data": "2026-12-14T17:08:03.000Z",
+   "cat": "Lançamento",
+   "empresa": "Bradesco",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "aq98zr",
+   "titulo": "Google lança agente de IA Gemini para automatizar tarefas do dia a dia",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWHdLQS1CWHlkTF9IV2xXZ2t0UzZkQmhRQnNIeXNBU1RicGFHZ2lDNHRJYWlmZUtJWG5Rekg1WmJBaUlPclhyVkZXcWVqS1BhTzVrLTdNdjQ0MFZQQ3loVEhIM182cUNhYnZRNkFPTFdrcmxaUmlmMFVkWVRGYVp0cWJjWlYzUUt3aGtmZTVTOGdDMGlmcDVUVV8zemsxRlJWZVZkVjR2eDYyMGh4ZVRkYnVFY3MydGsxdEUwT01OekRxR3Bo?oc=5",
+   "data": "2026-12-14T17:08:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "19uyut5",
    "titulo": "Fred Vasseur deixa o comando da Ferrari após temporada de brigas entre Hamilton e Leclerc",
@@ -672,6 +720,18 @@
    "cat": "Regulação",
    "empresa": "Meta",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "6rpa1w",
+   "titulo": "Por que o Cade investiga a Meta por causa de IAs no WhatsApp?",
+   "fonte": "UOL",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS1E4STliOXJEZkRwWDEtNExNNmhwR00tbUczTGZxRzRPbS1lVEhodHdqdWpmWkJjcDMwNDIzbWl2UUZxcUpCVlltYkNFR2lfRlhJWGRmSWtaVWVlUTRCSl8zbXhRWW54TnhKZnZndXd3YUdoazVUVDhYOXdXdWtTZ2M3Mk9ZREJvOGlJc1NxYnAyb1BRMU5TMm02VzlERnJKWnQ4cTBCR254VlBrY3VmeFZUdmMxX1c2R0RNUHhlcko2Zw?oc=5",
+   "data": "2026-12-14T11:36:42.000Z",
+   "cat": "Risco grave",
+   "empresa": "Meta",
+   "score": 9,
    "marco": false,
    "avisado": false
   },
@@ -1819,67 +1879,6 @@
    "cat": "Mercado",
    "empresa": "Itaú",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "89q0ay",
-   "titulo": "O presidente da OpenAI descreve a qualidade dos assistentes de IA pagos em comparação com os concorrentes gratuitos, deixando em aberto a possibilidade de um IPO em 2027.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON3A3RHhGN2EzY0FHZGFKTUNsREtwcHNCRnJ4cnRuQm5HUHFYZzYzUHJ1NDV5OF83dkhNbnUwNzVvTWlMU0hZTVhfOTM2RTJKckRuclJYN05DNW1IZzc4SU0zUlhTZ0w5ZlZTZHRpazA1ZFNHQ2o3SEJ5dG44M0Iwc0hXUkZCemR5X29peURHb3NMQ2haZjF0aTdJb0s0dUVfTWZFUFJra2VHWUpHdllnRVVNVG1EcnFsMXlTdWk4MDdKNHBmTFZXbVZn?oc=5",
-   "data": "2026-12-12T22:23:29.000Z",
-   "cat": "IPO",
-   "empresa": "OpenAI",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797125427333
-  },
-  {
-   "id": "1dgldtw",
-   "titulo": "Marco temporal, emendas e balanço de gestão são temas do Agenda da Semana deste domingo, 13",
-   "fonte": "Folha BV",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTzNYOVphYTNtN0tyNzQtWDhoczBQYnA3RVVFdFFhVVNyaDM0RHNXTHJienJWd1hOUTN2ZW1ONzYxdWRGVnE5RjFrVUZfS1dadlZpOXAtV3Y1NVF1eHZqUHViM1hpSERPYUR0ekdKVkhpS0pzNW81V0pJR2ZNMWQyRDRxU0pKbkRHM2lDYnRLNXA4T2dQeGpjSDFab2VrUEVwdVlsXzRGZU41UkFwalVhcncxcnc5Rlk1d1VWLXE0TzkxTGtkNlE?oc=5",
-   "data": "2026-12-12T22:05:46.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1qnrwrq",
-   "titulo": "Spider-Man 2, GTA VI e mais: seleção de jogos PS5 em promoção na Amazon",
-   "fonte": "Olhar Digital",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeW02NE82bUlVaXdHNE9vdW1KY1JhUFRxX3I4ZmRpbTJKNWl1azUyOFRsUDhuUzlEUDgzbDFWRE1MQklGX3lZUUVoYU1ZSm4weE56SHpWWlBwRVpiZnhIeHVtTHFpblB3eFZxUDdmWXNIX3pfTE5ORWZqeE5QWXhKejgtaU9uOEI1dW4zUXZycVlXZ2dsNUNITHVVY2NmZ0dOYmFNbnBwT012eVJSNVFQclhCREZGREFKNnJr?oc=5",
-   "data": "2026-12-12T21:03:28.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "a2kh8e",
-   "titulo": "Buscas pelo Palmeiras disparam no Google com eliminação no Mundial",
-   "fonte": "Brasil 247",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcTN6X19NUWV5eDlHOVBsWFA2cWhvMlNIN2FQV3FkY1NiOVlmeHg0enJ4cW5pOWExcVJ0cmc1d0YzTTN4Mmh2clhUaTd2ZE02UTlCNW4wWkZNT2xFcDY2Y3pNQkx1YlZhcnJma1JfamszS0loVU1Pd2ZpNmpwZlFuanF0SlhsU2x4Q2JEdW15b09SSXRGdzBRTGpqblR6NWpnZEdz?oc=5",
-   "data": "2026-12-12T20:39:16.000Z",
-   "cat": "Movimento",
-   "empresa": "Google",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1et08zu",
-   "titulo": "Microsoft alerta para grande ciberataque com AI em 60 dias",
-   "fonte": "Showmetech",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55engxcU0xSU1HWUIwczdpS2VXa3lqdFgtUk1uOXNlQTNEaXZXOTVQZ29rQWl5X21PeVUyVnlaTG1xclJwWGV3WjRvUmZ1cXJJdWlVOF9SNzFaRlgzNXJlcHU4cTJXeUYyVklmVDl2ZDUtaE5H?oc=5",
-   "data": "2026-12-12T20:10:47.000Z",
-   "cat": "Risco grave",
-   "empresa": "Microsoft",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
