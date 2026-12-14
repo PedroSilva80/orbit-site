@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T06:30:27.422Z",
+ "atualizado": "2026-12-14T08:00:31.454Z",
  "agendaCal": "2026-12-14T03:00:30.943Z",
  "eventosAvisados": {
   "dig|2026-11-24": 1795514432234,
@@ -51,6 +51,18 @@
    "cat": "IPO",
    "empresa": "OpenAI",
    "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ixn3wr",
+   "titulo": "A Apple está se preparando para o maior lançamento de produto da história.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQVc4N0VtWGhoTUJwQ0ppa3ZJcWpjZmJmNjlQVE5PSE1TazBMQVJQOWRReGlSVHNreHdSSEdCeDNsejBfN09mYmtlbVhDQVlhOGQ2d0kyaFdfOThNazM4Z2xHNTlWYURyQWdnaFNuWG05bDI3alg5dmtXODhmNUFtSVV3QQ?oc=5",
+   "data": "2026-12-14T05:25:26.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1835,18 +1847,6 @@
    "data": "2026-12-11T19:47:44.000Z",
    "cat": "Mercado",
    "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ers1vv",
-   "titulo": "MP-SP investiga lavagem de dinheiro ligada ao PCC e transações de mais de R$ 100 milhões no Alto Tietê",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNV29FMXJXQ084a1d6LXRab1pQeE1jTUhUQ01tMzdnWVpFWmN4OXpRU2s0Z0dYcTJSWnpaOXE2cXFkT0VCLS15X2gyYmdUdUhJMHlybXZpMDNsS1VPUWVtYks1SmJjeUxOT181ZThPZWdwMi1tUDlhTm5MWTQzMlBWVEVzUVhsQTVUUUtoSXJRSHNfNWlSYWxmRWN5bXAtdnFMS1Y4VkRnRmlEQld6SGxQeDhOcFQ3NXBoTExJd3pYTUNYOElqUjEzNVozb2hqd1VYY1hVRXZKNTVLNWwzaWUwMlhFc00zT3Z1Wk5iUkZTZmVJU2lmRFNBUHU4S2phcXNiVFJr0gGSAkFVX3lxTE5KSkIxMFc3TnhMSEg3WHM3RFphOHAwRDRzUWIycVVjVnJFcHVnN245bzFyTXB4ZHFhd1V4cVEzNUJmaGJRNlg2cEhpRjZyYndEZjlrcEhuQkRKZXFCajdHTWZVVkhjOVQyVnc0NEo2V3g4WG9rdXNzZVlMajVfMHF6Mlh5QVV2aVFOelhnTklhc0JOSWRhdmpJdzU4TjlNMUlmMUpDZlZMenVmVG9CV0c1aXRacnljRHl0Y3BRaGRFWjVMZEJNUEhsOEtRdEZXNTlXUWNJb2xvT190OVplS1RRUnFCWldWcTRjNGZvTWpIaGNGVmlTWXNZSFZhT2ZoRkZrV1BoQTE5bjF6Q0FaMWtOQmc?oc=5",
-   "data": "2026-12-11T19:44:52.000Z",
-   "cat": "Risco grave",
-   "empresa": "",
    "score": 6,
    "marco": false,
    "avisado": false
