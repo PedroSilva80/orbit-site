@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T03:00:30.943Z",
+ "atualizado": "2026-12-14T04:00:33.902Z",
  "agendaCal": "2026-12-14T03:00:30.943Z",
  "eventosAvisados": {
   "dig|2026-11-24": 1795514432234,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ijelrb",
+   "titulo": "Ações da Anthropic caem com vencimento de lockup pós-IPO",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSWh5aFo0RkItQ2ZiTHJfa1BaTE5sV2tKcUl5LWRrcDVMRURtNkdacTZLOGhjT0NoLXFBNExrSjZsMEIxM2xmWHc4NkMzaFlPVXBlMnFubHJnbXRld1RJckRrczBRZXNQdkFsMkh1VmZlUkZSTlhNajF4M05kV180dmcweDJRQVFjQVhmdnV0ZEVsaWVENzFONm1LR0hHSWlzdmpOeERIVUNFSHJXUVJoVQ?oc=5",
+   "data": "2026-12-14T03:38:00.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "849q3a",
    "titulo": "O funcionário sueco que usou pedidos de visto para salvar judeus na Segunda Guerra virou filme na Netflix",
@@ -1835,18 +1847,6 @@
    "data": "2026-12-11T19:36:07.000Z",
    "cat": "Resultado",
    "empresa": "Vale",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "x2qeot",
-   "titulo": "O balanço de séries e filmes espanhóis na Netflix em 2026",
-   "fonte": "iG Gente",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZHV1VUZHY2VzUDNKMlhlazVXMk1abmVKU1ZkTENBWlgtelJNWWJKWXdyXzZ1TlhUdXczMGZqWXZoSk5qY1MyQmpnUk9hOVFqXzV6S3BQaG5CWUVfOG92N3BxRWYyOEpVT3ZXdHNOcTNsWlhGM0QySVFJc1pXVUZ3U3RBTWZsRG5RQVg4OUVjVm9SQURHTktlelI3LThVcUVvdXpaadIBqgFBVV95cUxOYlVaNWpWN2JqSmhtOFJySG1DN2ExMnJwU1lXeGlCVjhzMWpCbl9lc29YeTNQelVESU1DMmtGelEtMFFCMFRmRmlYcDhxcFlXX0c4OFltdzJLbjRqMUQ4N1hUczdWVGNMYzdoc1c1WnRHLTB4Mjh5VmNrRnJUM1JIS1hmN3RUVWJXWDFlNURtRGZoby1pYVNmMlBQdV9vVFg3SlR4MkZJRjJPdw?oc=5",
-   "data": "2026-12-11T19:33:00.000Z",
-   "cat": "Resultado",
-   "empresa": "Netflix",
    "score": 7,
    "marco": false,
    "avisado": false
