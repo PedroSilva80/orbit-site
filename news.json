@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T15:30:26.859Z",
+ "atualizado": "2026-12-15T16:00:36.509Z",
  "agendaCal": "2026-12-15T10:30:34.484Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
@@ -91,6 +91,30 @@
  ],
  "itens": [
   {
+   "id": "7q2zkn",
+   "titulo": "Fleury (FLRY3) perde recomendação de compra do Itaú BBA, mas ainda promete bons dividendos. Vale a pena ficar com a ação?",
+   "fonte": "Seu Dinheiro",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNb2lhZ0hyelkyQmJ5S0l4aDg4N3JlVV9KeTNBTU9XS0s4d2RjODA2ekczOUlfQ3U3dXk5bjkySDJ6LWs0bXl4Wkx3SkdiUW40Y3NxNXZtQlBJNHBabkdMWlZ3bUJhVlFlMVBsV0thVXduX2Fjd3UzWFFrQ3dGcHBRSFBXUHJQX0llcnpSNkFjRjBVUHNGdW5mOFdoSjA1M3liTmNDYUkxN1FtQ1NfWVZSUW5iMEhaaUNfUGR5emhzUHh6TFVtN1lZc1hVSTJMbjZ0NFhVSm51dG1zcVhac2ZtbEVnaHpGZEd6Nk53dU1ZUm1ORVdhajJJ?oc=5",
+   "data": "2026-12-15T15:45:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Itaú",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1g94wiw",
+   "titulo": "Copom vê expectativas desancoradas e mantém tom restritivo",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd3hpbkkxMDYwaW9BanFkM184V2tXQ25ZMnZmS2dBYmpFMXdRZ0pEMWpITDFnR045d08yQ3Ffb3J1ek1KZHR5QXl1eXo3Xy1rNEFvM0dLT1JlWlYxUVhkaGNqc2xlMWZrTTNKZmxQd3RQTm56NXJySHBlWFZnaW42MS1Qak9IV202SkFFLWZxS2EtOVJ2akwyRWktZ0RCWEpsWFdEZ19mcklJVUU?oc=5",
+   "data": "2026-12-15T15:33:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "bufhox",
    "titulo": "Gestores elevam caixa a nível recorde e apetite por risco atinge mínima histórica, diz Itaú BBA",
    "fonte": "Valor Econômico",
@@ -111,6 +135,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1lfy8id",
+   "titulo": "Nvidia cai 3,1% e apaga ganhos acumulados após retorno de Jensen Huang",
+   "fonte": "Revista Empreende",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaXlNbnlrRkN0QjVvUVJOTGlPVGJHSGhWZnY5QXgtWFRTT3Q4dkNCSEtnTXJQZlFYQXVYYlVZSy1hWlZOeHpDTjNHcnkyYmIydVNyLXRhWTZlbFpPTW9pMnYzTzhnaURRRENhb3cwb3FvM1RDamp0V1ZWZWpmcktjVVp1TFVKSDNhR3ZEcWpvRDRZNmxWTUt2eldEalpTS2dldzFzSmRlWFlaTllseV9HWlVUU21MRUpOeHMtby1EZHJyNC1ZZTRMUnNlRnNGX09PRE9SVTFpRmFlUVNw?oc=5",
+   "data": "2026-12-15T15:12:33.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -871,6 +907,18 @@
    "empresa": "Nvidia",
    "score": 8,
    "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "207o9f",
+   "titulo": "Cade contra a Meta: processo investiga IA no WhatsApp",
+   "fonte": "SempreUpdate",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTEV4TklNZXM0bzR1YUdJalB2WENFOWI5eVRfT2VPV2JubVhPaXdtalZOOUR4bWVnblpNMHZtZkx6NXVhTWVFNzRpYllGdmxoaDNJdEV1dUxDRlY1bUZNM1R4S0M5QW5wOGl2VkRFTnR5T0Z0RzVVMGJOdzllcFVEZFBxQWQ?oc=5",
+   "data": "2026-12-15T10:15:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Meta",
+   "score": 9,
+   "marco": false,
    "avisado": false
   },
   {
@@ -1844,54 +1892,6 @@
    "data": "2026-12-14T17:08:00.000Z",
    "cat": "Lançamento",
    "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "eqypiv",
-   "titulo": "Dario Durigan descarta compra do BRB pela Caixa",
-   "fonte": "Agência Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb2JFQWZzQ3R1bEFqSGJBSUFGVXlqX3M5MVI2YktuN1lBcEJEMnFVTGt0MkFHSWhHckM5em9tR0VqWXBRWlR0Q0xsb0ZTQUxVSW5pSUd3UzZwYTctSkZPZGNZdjVMVUt5Vm5fMllPbjhBc1Vpb1pYWm9SaERVcHZFd00wWkFmQjlpOXZ0RkcxQ0tUejkyclZyNDV6THVNZ2x5a3hoZnNaM1k?oc=5",
-   "data": "2026-12-14T16:59:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "19uyut5",
-   "titulo": "Fred Vasseur deixa o comando da Ferrari após temporada de brigas entre Hamilton e Leclerc",
-   "fonte": "A Crítica de Campo Grande",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT1RMbGhFd01veUFLVmxjeVBDV3RPWDlxZFVCaXlVdWsxRy1CdUIteFFXa25qV2pPSU9MeERWS0xlWV8zV2RuSmdPWHRBZlNtTHJwNUVTekZnY2Z1dHEtZFIya3B5bndqN0F0a1hCY3J5N3EzUW1TNFhtZHJQeDhxcWdhdmVOeG0yR1V3amx5UkRhZw?oc=5",
-   "data": "2026-12-14T16:46:37.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1b7skin",
-   "titulo": "Conquista de GTA VI causa suspensões de jogadores do XBOX; Entenda",
-   "fonte": "O Vício",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONENGWlczRkRfR0xoaE9kVGJYR1RfSTdFUHg1VjFXS0tIN181Z1RmcFFMSlluSTczLTUyUUx0UTlXYlpTWGZOSE5iLS1zS1FMV0pRZXlyZnhiQUNwcVNhYTRESjhFLVhsdTFYUXRtbFJjeV9WZ21STlBLVmcyWHZnOVJ5dGNJRkdLMzVZX0RhNkF5Z9IBlwFBVV95cUxON2IyOHg4TE92bGx4Q0RFZ1IxVGxOS3JSWWxiTVlQUUFWVE5tTDJ0dlVTUjVCYUlsUGZDNk5WY3VqN1dpd3hXSkwxbTJEMWNkcmh6WmpPbnFTM01WWmF5Q2FXX1k0VU9RRjBKWEpYeE9hSU5ERlNnRmFrZFFWWHpqaG5oUGdQbkVSbW9nMnJ6Xy02QThsSmZV?oc=5",
-   "data": "2026-12-14T16:43:44.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1td77wq",
-   "titulo": "Cade aprova compra dos 70% restantes da Logum pela Petrobras",
-   "fonte": "Portal BE News",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaDFrbmticWVpN3o3NlZabGpQVEthWVltaDhfNWFOeDRHLVh2aVlEeEJjenloc25aUGZmeU9pV1NBSDdpbW41MmFfWWJsRkNnRnhoeGdGRm1hVE1aUkxPVFpqRUVKLVNOaXFXZXZENHdsbVBSMDhiZnFra2dWTUZpSFEyRkpYTWlfeFdqVDdzM3NQZw?oc=5",
-   "data": "2026-12-14T16:33:00.000Z",
-   "cat": "Regulação",
-   "empresa": "Petrobras",
    "score": 6,
    "marco": false,
    "avisado": false
