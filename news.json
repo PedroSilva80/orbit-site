@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T21:30:28.277Z",
+ "atualizado": "2026-12-15T22:00:32.054Z",
  "agendaCal": "2026-12-15T17:00:34.382Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
@@ -91,6 +91,66 @@
  ],
  "itens": [
   {
+   "id": "1k03s80",
+   "titulo": "Dólar Tem Oscilações Limitadas ante o Real com Ata do Copom e Exterior no Radar",
+   "fonte": "Forbes Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR0wwbmttTDdjOEM1NFphS1VmRkJDVkxGNHF0UXY1Z0ZrZUZ5X2RYVDI0ekhzVlZsNTRVR20tSXcxUjhsNE1yVVBsTHh4Zkg1dW1Wcy0xNWEzTTlDMVdZZjk4ZE5pSkFsUkhqNkRIMEZoclV5UFFTRUVldzZTeklQWm5lRVlfU21Ob3QzUnZrTnlYMnlkRlFQVlBCZWZ3WmJaMHM2TkQ0aFZGS0hYVEtwVWxYb0luX2R6LThZbWZEc2I?oc=5",
+   "data": "2026-12-15T21:55:57.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1qe0q71",
+   "titulo": "Ibovespa cai 0,66% com ata do Copom e pressão de NY; dólar sobe",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zdV82eENNVkxjUDBmTURUYkxYVE9JZTMtRzBrNkRkcHVteVBQVFZtT0RBRngxZWhtZzRnU1RLanhzWWR1Yl9sLTRJQzlSekd3MWs3SWF2UURvYzZJTzFhWXRIWQ?oc=5",
+   "data": "2026-12-15T21:53:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "b28he8",
+   "titulo": "Dólar avança com ata do Copom e dados dos EUA, enquanto Bolsa oscila",
+   "fonte": "Diário do Comércio",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPallTdmk3WjVIMFRheWw1N2wwbEJ2OTBZZXhjcm90aElFb2l1eVVsVXIzWkM4Z0piVGdxYWNQSkFuVUd3WUQ0SkROMkhnYkNPNklMX1ByX0dwMXpFc2kyQ3UyMG53Tk1WQmdpdDZVb2RIcEpYdlR0cmlmM0xUS1VjMzZzNA?oc=5",
+   "data": "2026-12-15T21:44:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "8cbitu",
+   "titulo": "Ibovespa cai pela quarta sessão consecutiva. Ata do Copom mantém pressão sobre ações",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLXlOdnRoZk9YRjQwaEtNd2F4M0dmUk4wR3lIdmlETzhlS2I0VUFSVDlzck5xX0FOdkxTM05MdDNrMHlmYV9PMWtBTUtYWWw2R29vdG1zMjZEVmRqcUl5MzlzbkRtODJ5VWpLQkk0S0NIS0pVd21hXzg0eE1sa01jNGRvZEFzMnVNWUVHeFBpR2VwNEw1Y2pWYzdwd3M5eXk5Z2lUdm92bDB3eVdkeDNXRVpLUFR3Nkg1SDNn?oc=5",
+   "data": "2026-12-15T21:42:53.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "6qwgio",
+   "titulo": "Bolsas de NY fecham em queda com Fed no radar; Nvidia (NVDA) renova mínima do ano",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUFVJN3RHWHNQQ3lSNGZRck5oQmJ4RXVoaEFocWZrUmNfMFdaZGdrRG1VMXhmRTYwalpMSXpRMGhxbm14Qlk2WVNqN3dsNnZWOHpaeGxNWWRCUE43VzdyTlNxUUNoeW9xWWxwQzNzdTZ5bTl5Y2h6TERGc3BIT2V4U2lfTEpramFsOXhjbzFxMDJ3VFJLeTY0Y2ZWWmZlSERxMHg5YVpnVVdiRGJ1bUE?oc=5",
+   "data": "2026-12-15T21:29:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Nvidia",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "140qlhh",
    "titulo": "Dólar cai e fecha a R$5,77 com foco em ata do Copom, G20 e EUA; Ibovespa recua",
    "fonte": "MundoBA",
@@ -98,6 +158,18 @@
    "data": "2026-12-15T21:25:00.000Z",
    "cat": "Mercado",
    "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ncox1t",
+   "titulo": "Ronaldo Cordão lança Instituto Arte Brasil após carreira no Bradesco e sucesso da Center Panos",
+   "fonte": "www.correiodamanha.com.br",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNNmo2MnQxUlkyQ0ZMN2RyMXVJTG9ZSnBXUEcwc3NWOUpIcGJpT2hyZVFrUkdSSzlNSG1ReTdNWWpyWVFWSEpHeHVia09tOUdhNnhCcWllQXA0M2xveEVtWjVFQmNNRU1OaFFCOThpYkZWeUtvRTdrZHE0MXFFaUxRakUtc3poaF9veTFoLWFTSmhyZFBPTWhoMC1GLUhfQks3akoxRnRNZkNmZlY2UkJhNl9jYW1LR0hvMjJxcWFiamVLNkFxYVdHeEo4aG5hcTBpQ1F3ZU13b3lOUHl3MnVuR1d4SjJCY3ZLbjE3UHVabXBSdVk1ZGFndTUwZnEyNTF1WEZEdWdTUXZoc29TaGdoUHFKV29EZWozaE1B?oc=5",
+   "data": "2026-12-15T21:19:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Bradesco",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -148,7 +220,8 @@
    "empresa": "Anthropic",
    "score": 9,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797372032054
   },
   {
    "id": "ltrdle",
@@ -1819,79 +1892,6 @@
    "data": "2026-12-15T04:11:55.000Z",
    "cat": "Movimento",
    "empresa": "Nvidia",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ut6jmp",
-   "titulo": "XBOX suspendeu certas contas... por causa da conquista do Capítulo 2 de GTA VI",
-   "fonte": "Instant Gaming News",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZjNOWTM1cENET2ZPa1RpMUg5dng1ZUQ5TGE0WG0tY2RITEtPNkVoNHFrMkVPX3VJeFBBQXB6WUhDZ1dCMnJxMXJpNVNkdVUySGZ3OFU5Yl9JMXo3QVBKNm5sLXNqNUsteWxfZUQzYV9kRll2YktOc0p5RFVUNmJ3UTNlQnZ5TFBRZTJPazlrekM5UXl3M2tIcWdOX0lvZEVSbHoyN0hlTUQ0X2N2TnM0VVlqVkM0amRhOUxjUE1pakczUQ?oc=5",
-   "data": "2026-12-15T01:55:20.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1o2y5rh",
-   "titulo": "Apple lança iOS 27.3 com desbloqueio facial no iPhone Duo",
-   "fonte": "iHelp BR",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUTM1RWtmUk1SbjlMbE9BeDl0TUtqam5ndHNrY0ExdmNJUkFiVGNSQmQtWGhELVNmOWM4ejZSNUZnbVplbFBWZmZ2S0NhaUpTTkhFdUROcHQtaS1XQldrTWRSN3JEOThaR1haZUdMc1BSVG1sNzdCblp4aXgySklSYXVDRELSAYoBQVVfeXFMUHVVNWtCOEVfX3BsZThiSjFCQVc3SnVsUXFkNUp6OFJ0VWkwNnFSVUZseVAtVUdDb3lTOE5MY1c4YUNkNlV4YUpDZGpiVE53azlQamJZU0tmNW1tQjhpNkFBdmpvTkdCakl4c05lTEhjb0E1My11Z3hocEZFdTQ4Z0tzTlplemNYdUlR?oc=5",
-   "data": "2026-12-15T01:47:16.000Z",
-   "cat": "Lançamento",
-   "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1kq0669",
-   "titulo": "AMD lança driver Adrenalin 26.10.60 com suporte completo às novas APUs Ryzen 8000G",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYk9FcTgzeS1HRjJmTV9OOWcwb2dTRnBUbTZHMlBBVEE5ajJuSmlUQWFBU1NBYnFhTVBrU1UwTVloczJlbzFFbEFXSE00bjIyeVdpMFhYY3NhVF9FVTRiS2xfdURTNTJ2WUJzRTdwa2E0NnZ2bUMwY3I5YzZVRTVOb0NlRzV2ODJHWjJLVGJmdlhGWV84b2VHeW5BMy1rTWUwOF9UMHc1dUxIeFphVURzR2w0TDk?oc=5",
-   "data": "2026-12-15T01:26:42.000Z",
-   "cat": "Lançamento",
-   "empresa": "AMD",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xxafwl",
-   "titulo": "Depois do Dot e Muse, Google lança agente de IA gratuito; ferramenta não está disponível no Brasil",
-   "fonte": "Folha de Pernambuco",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSmxDaGRoeVhnVnJWbElDc1YtZGtVX3ZMOXE2Z25FX1hBVHdaNExTeHdJVEd5Y2hvZjNnVFBGT2pGeWFKX0YzVFRXdHNMWmxZWDJ5Q1JQM21IQXRuRU9YNHMzSkFHMWNTaGQyZmZRb2JOYldtSFdpN2Z0QmR4YXBkbXNHVFRKWURsVzJDdkdudWVXZGVLZF8weFM2U3JQanQ5TlJrbWJmeWFycnN4V1FBVzRmcWFrUzIxRVBqazNnMEZmNWx2SFRqSUlyRGFxMWJ1NEU3VkZKV2wyWmVJR1RndlEtSnZ4Qkp0UXp5dHI3bjBiUQ?oc=5",
-   "data": "2026-12-15T00:13:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1eaorn0",
-   "titulo": "Ação \"barata\" e lucro em alta: o que faz o Itaú apostar na disparada da WEG, a \"fábrica de bilionários\", até 2027",
-   "fonte": "NSC Total",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNalRlTGFQbDFaMWtvY0YtdWhDaDdnRTlSMy10TU15bFg5WEZOSGstRTZQdTlQNlNrWEFHNGZfN2F1RllJdERFZWFZNng5eDhpREdzMjM0NlhoS1diRzBnbEdmLUs5ZjMtR2VDR1ZWdnJ5QnRxekc2Q21wWDdybWxnTDNoNUlfVUlkLVhrQ1cxT2VMTmFsaGNJblpCWDh4RjlPa1FzcTBmbTNodG5EQzJTTU0yclF3anliRWtydGw2WjNfaGJZX1JHcU4yWlRSM09YdmdmVnktSVJWUkk?oc=5",
-   "data": "2026-12-14T22:44:58.000Z",
-   "cat": "Resultado",
-   "empresa": "Itaú",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797330634484
-  },
-  {
-   "id": "16m231g",
-   "titulo": "Marca de Franciny Ehlke bate meta em poucos dias e registra recorde na Sephora",
-   "fonte": "ISTOÉ Independente",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMS1IWXdsWU5ZWXExQmo1ZGVVS1lsOXNrejhLUzNjQjhxUFRUdnlxVkY3eVVTMXEyRkVPTHFlUm9NZXJSSU9WZ1g1THk3Q2ZmNDhiM1ZVaDZCYlo3V1VKaEdoTGVEZnhOWkFGZ2xubWkxbmFWQlYyUXV4LVVJenA1RlRvdk95ejZmZG5QdXFGZXdiekVzX0dhTFBBTDNuaWJ2?oc=5",
-   "data": "2026-12-14T22:44:49.000Z",
-   "cat": "Movimento",
-   "empresa": "Meta",
    "score": 5,
    "marco": false,
    "avisado": false
