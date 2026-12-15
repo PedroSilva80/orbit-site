@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T17:00:34.382Z",
+ "atualizado": "2026-12-15T17:30:27.186Z",
  "agendaCal": "2026-12-15T17:00:34.382Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
@@ -91,6 +91,18 @@
  ],
  "itens": [
   {
+   "id": "1ayf0pg",
+   "titulo": "Projeto de data center de R$ 3 bilhões em Atibaia vira alvo de investigação do Ministério Público de SP",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPWFAxMkhBSExvbl9PRVpOSXBwT3R2cGIyVWx0NktDMXZwMDFId1lUV1VkSGMwdUh6azBjLVFDVXhsZnNrVW1PVHJINTVCWDNZSEFkNndEWGw5Zmo0aFlFWjdLS2FzaDVKQXZqb2ZtQXZQX1QwZDNIcVBYeUlWYkdzYWVTX3pHRC0xVHdyUm42WkNuMzU1ZkQwaFBiTERpdF9Oa01fNTRFa1ZyNGRLTXdzanRZQ2VUVU1pVkRBOHp5N1ZVXzdlMXJDNy1jX2dYYy04QUc4b0pWbG43WnJZbUhHMEVBeHV3WktwdFMycEdRRU5mN2xzeWpxY21HcUp4ZXQ2RTZJ0gGSAkFVX3lxTE9Ba1dZV2VmNTl1b0IwblQ4aEFGQ2VZa3Q2bUF6QzBVUkItcmZZd2ZwVC1FcDRiX21FUG1pcGNDbllQUV9GNDhfN0FOemVKbHNXTGs4LTIxVlhvdi1icjlzakRJSWRmU0dxeENIS0RHOGRTQkI1c3VzQ25XekVZNzRKUldnVDJzcWtnUzRRWl9JUXdnVzAzWWtfWU0tczhWTk1oWklTQlZ4UmdNZlVkaHNkU0dBQmNQT05uMWhUZ0hXWmJibHBQYjJBRnRRZ1J1VVRQZXl5LVRBWjBMX0x3d3IyZUZsMkh3dHMtSy1uUHBxZjhMVmFqdDBWS1NLc3FnNGY3NHVXaXE4cVVIN2g2cjlhaVE?oc=5",
+   "data": "2026-12-15T17:02:38.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 7,
+   "marco": true,
+   "avisado": false
+  },
+  {
    "id": "4h87nl",
    "titulo": "Ações da Sweetgreen disparam com integração de IA da Meta",
    "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
@@ -122,6 +134,18 @@
    "data": "2026-12-15T16:21:25.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1uo1go9",
+   "titulo": "Google lança agente de IA para competir com Muse, da Meta",
+   "fonte": "TeleSíntese",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV3hpOUt3OU5hWXNRZUlJNnRORTAtMUJKRGlRMERzR1JtUy1WckdWUnFXQnpySmJKZDFBaDZVMnJhblBQc0t4NjEwZEZJNUFONjZybS01YTN5YW43RG15aDVKUmwxdkZpb01uMWpjeWJZc3JZODh5ZGFzOUlSUHJYUVp6T2FDeDNyQVJNUg?oc=5",
+   "data": "2026-12-15T16:07:56.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1861,38 +1885,14 @@
    "avisado": false
   },
   {
-   "id": "1s8j9bf",
-   "titulo": "Fred Vasseur deixa comando da Ferrari após quatro anos e temporada marcada por atritos entre Hamilton e Leclerc",
-   "fonte": "Perrengue Mato Grosso",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSHlVOGYzaVgyeFlnOGEzeFVMU0lFNV91eHNXYi15X2pXVG44aDlkV0ZLQ1F1Q0FpVzZReXZ0Z0dudThPNEowMHdCTHNQQXZkS0laTWFJUy0tV1VIU2NkTXlKWjhVZWJjZEI2S1pGcU9BcE1GbFNhSVAzTTgzMGVHc2MwbFJTVVBibW9JMVJpNFhWQ05INHFvSWhxZ0pDODBxS2JOUm1PODZPdzlEc1o3aG9WVWd5MzZ5TkpENWhYN0x1VjAyM1oxT0FPRXMwVWo2R1oyRGZvTjBxSnN3Njh4ak9SclNtejhZd1I4SWZ3?oc=5",
-   "data": "2026-12-14T18:03:00.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "5okx4h",
-   "titulo": "Nubank: processo que pede condenação de Banco do Brasil, Bradesco, Santander e Caixa avança no Cade",
-   "fonte": "BitNotícias",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmNnc1N2bWJ5QWs2VHJiMm1kNVRzU1EzMGN4TGVlS0JsWFNaVXgxa1pDQ25qMDd5ZC1HZ21JbVhtWmdwVmdueENtZ0VmS2FjNkpJUnByeTYtMzE4dHhRSmpuT1Z6TDhDa2xIQ0ZjbzJrekNsQk8ybEp2R1I4OEVTSTFidU9vUnM?oc=5",
-   "data": "2026-12-14T18:00:51.000Z",
-   "cat": "Regulação",
-   "empresa": "Banco do Brasil",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1rzex69",
-   "titulo": "Cade processa a Meta por proibir chatbots de terceiros no WhatsApp",
-   "fonte": "MacMagazine",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLTVmUGd2RjF3Y0EzYWxmQ1NKSUszQUJSZjZBWGZwcm9GQkU4NWpzSnBKNXE5VG55TmF3ZV84YmZiQXhaQ3k0RUFTR19fa0czMWFtNmU3MjM3VEhja2tRMDJvX3Nfemkwc05qSE5wZEtOc0FITWJ4eGMtV204MmJYMU9HVUEzazZXaDNaTkp4V0h4QVdOX1hWRWVvaGw2NjN2U01DU1RBMDV0ZVZ5Q0Vj?oc=5",
-   "data": "2026-12-14T17:59:19.000Z",
-   "cat": "Regulação",
-   "empresa": "Meta",
-   "score": 6,
+   "id": "nrs6l5",
+   "titulo": "Bancos do IPO recomendam compra de Anthropic às vésperas da liberação de 303 milhões de ações",
+   "fonte": "redeutv.com.br",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORjVxMkJIZXpKVDEyZll2SzNfVFpWSWRGMkZZbzBBR2ZFRHNIM1ItaVU2OW9OQmJtNHIzOWl5VHZXSnhnYi1HdVpScXZ0RkhoUGFLMk8wUldNdzJUWmJieFFSOG42Z2t6RERSX1Z0bnotN2lMNjNBaG1KZlR3MEVtcTdXUVFzZmtqeUNldWg3WEFTTkhELUVNWlJodUZ4dS1rMWctWmwtbEtGVmp4b1dpZUxySHVLb0k?oc=5",
+   "data": "2026-12-14T18:10:00.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 9,
    "marco": false,
    "avisado": false
   }
