@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T18:30:31.273Z",
+ "atualizado": "2026-12-15T19:00:36.445Z",
  "agendaCal": "2026-12-15T17:00:34.382Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
@@ -91,6 +91,54 @@
  ],
  "itens": [
   {
+   "id": "17nnt67",
+   "titulo": "Miami Heat fatura US$ 5 milhões com ação de GTA VI na NBA",
+   "fonte": "Creativosbr •",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1FQb0VJdDJudGNYS1pwb29BbHVKazZfUnF4eDFqZm1weGt1YkRESEdFQUltbTNBVWFQWXRzNjN6QTBGcWc4ODR1UndPSDYzSzY3b1h0Y3o4eU1MdE5GMFJFUzIxWWxOU2xQdnlEMXhpa0JwX2NQa2dDNXdVdUUybG5PQ2dtb3p6RzdtTQ?oc=5",
+   "data": "2026-12-15T18:58:05.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "5xc2tg",
+   "titulo": "Einar Rivero: Bolsa registra recorde de volume financeiro em meio à quarta maior queda trimestral do Ibovespa desde 2020",
+   "fonte": "Bora Investir",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZWFhVVEtckV2YjhxTnZIcVJGRmVSVVBzeXVtYy1URWpsLTFVelpvNVdwSzJRMGJpbXEydGZmTnNuenVxTngwMkQ4eUw5aWtMdmE5bXk5Q2hzY0VINFAtbHV1cFJOUVFXMTRPUDJSd0NJQVpCRlM4b0g4azRfSGZPVklOa2hoZnBNZE44Yk90YV9RT29nSm1PU0FiU0s5SXZIWWN4QnowMEltZFhyQzZFZHg3MmoxZXpGSnoteDM3Vi1YQTBoYW41d2p6MmtYZjdGVWI2azJkUjNrTmV5d3RwenhfQVBZNEdyQVVCZ1NFbWxBdVdG?oc=5",
+   "data": "2026-12-15T18:52:50.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1wb7924",
+   "titulo": "M. Dias Branco conclui aquisição de 80% da Grespan",
+   "fonte": "SuperVarejo",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU0tmT0NKN29EaFB4eUtNYUJMQmQ0OU5BTDgxWDFablpGeFR4WkM0ZTgtYkRNcXZXWmFabllhVmM4elc2ajlrQXZkY0htWVdfWmhvaWk0NTdadEhkb2FQTTRycVlCbWVEYm1rbG11SC1rS3pEcFNKNkRQQ1BwVzJkdFJYZmdBTG9wVXV1TWNnejNZUFE?oc=5",
+   "data": "2026-12-15T18:41:49.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "digsl6",
+   "titulo": "Petrobras bate novo recorde de produção em Búzios, com 1,3 mi de barris por dia",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GOTBxT21QTm40MUVxWGZna1ZpN0h0QTBiaEF3MEo4TXpFTDY1OWlrQTZSQVdBRVpMblRnZzM1d09Na1ZRTWZkek94a0l3Ylk4X0hTZmlwVUhkOVI1Y1BscVczbzlDUXdBMmE1WmUzclI5dkZLdG9j?oc=5",
+   "data": "2026-12-15T18:40:01.000Z",
+   "cat": "Movimento",
+   "empresa": "Petrobras",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "184bkja",
    "titulo": "Google Keep lança nova função com integração ao Gemini, mas nem todos podem testar",
    "fonte": "TudoCelular.com",
@@ -99,6 +147,18 @@
    "cat": "Lançamento",
    "empresa": "Google",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1pas8z2",
+   "titulo": "Empresa russa usou IA para recrutar estrangeiros para guerra na Ucrânia, dizem OpenAI, Meta e Anthropic",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN2N3Nkc1U3FCR0pYQU5iTkQxU2dYV1NjRzQ3czhpYzQ4QmVtNWs0akE4ZUVhaTNocllHWHY4Y2ZSWmF4a0ZxWmdVUDMxMXltMllFQTVmZ3hSamZhTWxSYklqN2taNDl2bEhFMnZJSHEwU1ZxMHhEU3pDR1RSS3pKUnFiTkhKMWNOTnZwSkFBa05GUEZ2QmxXNkVGdUFuajNhWXIxYlR3dVh2ZmhHbXljU1ZDZjZYZkthZFp3R1lDSXNKYXlCbGU3ZzlzaDBPbVpONEFDMWZCYmJtUFlWTkxuQmU5Wl80X2k20gH3AUFVX3lxTE1QSnRZV05UZ3lmbmhOejVEWklwTVA2cU40UzFlaTFrSXBtdWtXUXZIcldIdk1ackNjcE12Mm9iTl9QX1dtWEQzLXVDZkZMMjBVSVpFdExNN3VRT3ZoLVJpcWY1S1RVRFJjNV96dGJ3WVF6Q0RlZ3ZHR3Fhb1ozVkRwMklPUF84d0VGZW1sZjlBYURmZzRvNksyc2V4UHVFaTNCZXdseUcyaVpfSHYyc1hMWkI4cUdETTdXREtTaEoySWpzV2hhRHo3emJYR2JKaklWcnhQcEVkSEkxRFVLRnRYdjhGV05lcDFtdkJXYU14cnBfMkg5dUU?oc=5",
+   "data": "2026-12-15T18:20:02.000Z",
+   "cat": "Mercado",
+   "empresa": "OpenAI",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -151,6 +211,18 @@
    "avisado": false
   },
   {
+   "id": "1c8crrm",
+   "titulo": "Taxação dos bancos? Não tem parte boa: A manobra política do ajuste fiscal que fez o Bradesco sair no lucro",
+   "fonte": "Esquerda Diário",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOFMxQXBxVDNULWVmNkVDSEVwQkRoZDVIQWd3M1ZxWklQQkc0dWc2NnlkeW1fVms1Sl9WVVlkZDlhaDBBNlc5YWlFNGlpT0pmQzlQRTUzZEVaaDNoZV8tb25NemlMbVEzY1ZMN1h3X0EzZ2NSRVdid3dvdE1xM0IxMkx3ZHFrYlE0eloyS2VrNXdrMFdVTlN3RHZKa2NuU0hGcUw3aV83dVlEeXc2WGZBN1NDa0ozaFlyM3M5LQ?oc=5",
+   "data": "2026-12-15T17:32:30.000Z",
+   "cat": "Resultado",
+   "empresa": "Bradesco",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "ay7v97",
    "titulo": "Idosas jogam GTA 6 em casa de repouso: jogo ajuda a ‘esquecer momentos de tristeza’",
    "fonte": "Estadão",
@@ -194,6 +266,18 @@
    "data": "2026-12-15T16:48:42.000Z",
    "cat": "Lançamento",
    "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "49eih3",
+   "titulo": "Ex-desenvolvedor da Rockstar diz que ports não oficiais podem acelerar GTA 6 no PC",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZnF5bmxoZTc4MnNEM251N3RMdGxMVmUyYkUyTnFnSlVvdVl1d19NR3BqM1NzcjhrOHZDZllSNHMyZDFiX0duazY0MnFSUUxvSWdWYzh2bnhiTkVrcXdhTU55eU0wX0N5QVJjazJwTVlGMmFQNVZrNXFtc0s0eEFUdk81Ujk1amlLLThoMDExWlFSOXdqMk5RSFRtbjZibnFmb1l4VFhqdmQ5MFVpU0ZZa2VUYWRhX3g1?oc=5",
+   "data": "2026-12-15T16:43:31.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -327,6 +411,18 @@
    "cat": "Liderança",
    "empresa": "Nvidia",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "hgdbk0",
+   "titulo": "Rosalía lança filme-concerto da 'LUX Tour' no Amazon Music neste Natal",
+   "fonte": "O Bom da Notícia",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUmh4ODhhbzhObHRfMzZ0NUVEMHRUdDFyRDFoSHRqdzFGbFFxcGxTM2I4eS1YZlYzZExqY0puZERISHBHRTNObkVXYjdHX01NVnNTR2Y1dlhiNWR0QkpVRWtkVzJuSTY5S1dvS183ZWVMZHNheDIyNzVNSG5qZUYyM3pxVkF0bU93VVpseXBJblpMajZ6ZDRPZEpJNkJiRTV1ZDVtTlY0Rk1lc3FTcy1Fa1pQQWlSNmRNX2ww?oc=5",
+   "data": "2026-12-15T15:10:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1797,102 +1893,6 @@
    "cat": "Lançamento",
    "empresa": "Netflix",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1yb779y",
-   "titulo": "Já sem bloqueios, bancos do IPO recomendam compra de ações da Anthropic",
-   "fonte": "Jornal de Negócios",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWm1zbVpQUWJVbnI2LUYwZW9DcmxvOEdEUnVXdTg3Y0dNRDUwSzVRN1A0aHZTTWxUby1JdGVlcUw5U3N0bVlldFl2aGYwRndUbG5UV1dnOFFjcjRPRy01VDljLXl0OVlwaVJfek5obTc3ME9ranRsY0VFd2lJOFhocUFXeGZ1QjJmLVZZelNRcjk2ZkNJMUFsNnZ6NExwUTREMlF5U3FKM2xWdHdJRTJydjgySDlfM0RSS0ZtOW1Sb3F1NHM?oc=5",
-   "data": "2026-12-14T19:52:00.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1bdwyaf",
-   "titulo": "Setor de tecnologia diz que marco da IA seria regulação mais cara do mundo e pede adiamento de votação",
-   "fonte": "DComercio",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSVlYUTdPSTVtczJXM1NWTldlWFFOMlFSMlRCZl9BMktSTXl6NFptcnFOZ1BPd0VUdXRlaThQWkxjb3BSM2xjTEtnNFdwSV9hSC1XNFVOZEN3N00zTkNwazNOUjFWOGgzX3loVm9CNDdxYmVZall0S2V0czZrX1VIdV9CdXd4b19kYTlTZ1lPWVJPRzhscmNwOHFlLWJvcTBoRnNyOWtiY0tDdXNZU0paWTJSZWF4bVdSOWIzNE40MHBCTmpHZDY4Q0RDWkhKeWdiejZsSEFoMXZjODZn?oc=5",
-   "data": "2026-12-14T19:47:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "buff4t",
-   "titulo": "Kodak volta a fabricar microfilme e vê ações dispararem com a busca por proteção contra ciberataques",
-   "fonte": "Startups",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNUdkVFlIRFZ6dmVrbTNTVEFybnhCNUZQUmpWVDBOaGNQWHZIeVVieDVHMUxVV29TblJ5TDJsRTY5MlpNb2ljSDMtV3ZMZjJucjdIRWE1NG40a2c5cjk5Z1F5R2d2dVlZQ1FFc2V3eU8zZzU4WHFWamszODU0dEMyWDlabm5OR0NtbVp2SV9KTXZZVjFnZGw3V2E2SHN3QWlOZ0R0clBySjBZc28?oc=5",
-   "data": "2026-12-14T19:35:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ttkojn",
-   "titulo": "Google lança agente pessoal de IA e nova geração do Gemini Live",
-   "fonte": "MacMagazine",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTEFJSERCd3l2TG9yRWs5NUxOcXZxQlJ0RUowMUVCTWgyMk5YRGZnYWUwR0psUDd4UkpHZVE2VjlkZW03dk1zd1FCZnp3ZHlkbXFURDdqeGswaFFzSXp5aVdGNF9Kcl9zZzA5WjZ3QS0wYXVJRXVZelV1MlVXdGVSdUdtVGdsT2dOLUVId21fMThLb3J5WlU4VjlLcWdHSUNLY3BGSkVZTnVlTDQ?oc=5",
-   "data": "2026-12-14T19:34:58.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "x2gka3",
-   "titulo": "Cade apura conduta da Meta que limita concorrência em IA",
-   "fonte": "Mobile Time",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JaDA1T2xXbUF5LXBBU0d1ZUZMQnpRQUlTUDRNejhLcjdGYVdpVU5yUnVOTmU5N0luekF4eUlfSFNKVV9NVGw0Ny0wb2g3cmVxM0VOcThuOUlDRFktRUhHZnkyaWRldDBoTXVjSExXYXVGTVlBVWM2MWZ0d01sNEE?oc=5",
-   "data": "2026-12-14T19:13:25.000Z",
-   "cat": "Regulação",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13d9dr6",
-   "titulo": "Google lança novo agente do Gemini para enfrentar Muse, Instinct e dots",
-   "fonte": "Startups",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeVEwVjZPNmlnaTlZV3RhQVk1Qm9walB2VXdUV2pvMHRpTEdpdXNzdTBHVHVobkg1cHJaa2NoOXVBZXBwRnVQUTlsc0lFN29lcFpPVGJ4V1VvTlNneEE4eW53V1FfcjJVMzBZVW9LeEdyMFVqLXRaTjdQVUo1Q3dmVG9pTlUyX3N5TjZTdl9SYmVRdWR4M2REZzl6WkF0NjNscjFER0p1aw?oc=5",
-   "data": "2026-12-14T19:04:42.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1i4gbcx",
-   "titulo": "GTA VI no Xbox e muito mais: confira uma seleção de jogos em promoção na Amazon",
-   "fonte": "Olhar Digital",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLVkxaFNoUlU4QkFPdDNGbEdsbF9OU2dVOEdJV191bzVzYlJSS1JDVXRjcElOOE15TXFTLWs2R0k3M3ZhdHZyNEN6enEtX1RZbEZydzU3ejhRdXJDVXRnUFREcEFtSFNrVHZsOE5wbDlrYjJfMFVoVXFaNGlIMlZhTGxPay1SVk9lZDRod0dBNHktOGQwb1FwUlRkaldJa0poZ2thTlRPYUk4c0M1Zk9WTFAxazVWWGdRdDY1VVBOMzRFcmIz?oc=5",
-   "data": "2026-12-14T19:03:21.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "nq2tvm",
-   "titulo": "Uma pequena atualização sobre a China faz ação da Tesla subir 5% após colapso da fusão com a SpaceX",
-   "fonte": "BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FOHAyRExzeENfVmZfNEE5R29MVkxkVFRKR1F2OFdJaE9LemtuRVBHbmZTcy1XelIwSG9OM2VOXzZfV0FGWEdqb0Fkd2t1RUZOTlFqS0tOdmR0eFlMcFNiYXZrTHp3ZXN2S1ktNU9NV20?oc=5",
-   "data": "2026-12-14T18:59:01.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
