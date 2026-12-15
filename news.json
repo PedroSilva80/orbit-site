@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-15T10:00:33.790Z",
- "agendaCal": "2026-12-15T04:30:25.271Z",
+ "atualizado": "2026-12-15T10:30:34.484Z",
+ "agendaCal": "2026-12-15T10:30:34.484Z",
  "eventosAvisados": {
-  "dig|2026-11-25": 1795600834137,
   "dig|2026-11-26": 1795687232371,
   "dig|2026-11-27": 1795773634083,
   "dig|2026-11-28": 1795860032584,
@@ -50,6 +49,14 @@
    "manchete": "One Piece: Netflix lança nova leva dublada nesta terça-feira (15)"
   },
   {
+   "data": "2026-12-15",
+   "tipo": "Indicador",
+   "empresa": "Copom",
+   "origem": "Gazeta Mercantil",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSkE0cFBYRmRPcFJ4SjlaMHZQSndXb3JaRTBOOEdvdkpOaGZiUWVTTEtKTTlmLUJMZTNVaWw3aEpPX1pmelMtbktwbTNEcUo3M0VqaTVWX1Z1TTlDV3lLOWNWdERnWFRkeklDeWxUZ2hCNmVwYVltWnBaQ2dqQW9RcDRpY2g5RDlNTmRXa2tSMTBOWXc?oc=5",
+   "manchete": "Agenda econômica hoje: ata do Copom e inflação nos EUA orientam os mercados nesta terça-feira"
+  },
+  {
    "data": "2026-12-16",
    "tipo": "Decisão de juros",
    "empresa": "Fed",
@@ -83,6 +90,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1s479on",
+   "titulo": "Agenda econômica hoje: ata do Copom e inflação nos EUA orientam os mercados nesta terça-feira",
+   "fonte": "Gazeta Mercantil",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSkE0cFBYRmRPcFJ4SjlaMHZQSndXb3JaRTBOOEdvdkpOaGZiUWVTTEtKTTlmLUJMZTNVaWw3aEpPX1pmelMtbktwbTNEcUo3M0VqaTVWX1Z1TTlDV3lLOWNWdERnWFRkeklDeWxUZ2hCNmVwYVltWnBaQ2dqQW9RcDRpY2g5RDlNTmRXa2tSMTBOWXc?oc=5",
+   "data": "2026-12-15T10:03:18.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "qph128",
+   "titulo": "Day Trade hoje (15): Ibovespa perde suporte e mercado monitora ata do Copom",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTmRxR01EbTVMU25Cdk1mREtJN2xWV1NqdGhja3p0XzYtMFJTbFZ3YVpuY3JLNFNkX0MzR1c3Mi01T0lVcmp0ZTh6Q0ZUSmZVc2k5d01kVEoyQ2h1ZGFXUkh2Z0dzdkY4ZWI4SnlsTGc5NHJraTlGVGdBUGtKNVM5LWJ6T0xEUXly0gGOAUFVX3lxTE9VREVfQVVsTEQ0eUM0ejRadnJtRHc0TFRUWDhPWldlczcxNnkzdlJMX1dXQU0tSV9oODFISHZVVWtnUlJhQVFEUVlHclR4Rll5X0tXZWpKVVRNVWlQdk9pVlV5d09CY3VzLUE2R0Y4Ny01UC1hb2RleWgyTWpJM0kwMVIyRmFtLVR6cWlKZnc?oc=5",
+   "data": "2026-12-15T09:59:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "8q7wy8",
    "titulo": "Ata do Copom e PPI dos EUA movimentam a agenda desta terça",
@@ -262,7 +293,8 @@
    "empresa": "Itaú",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797330634484
   },
   {
    "id": "16m231g",
@@ -1862,30 +1894,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "12uqct4",
-   "titulo": "CMA bloqueia aquisição de £ 2 bi da Nexfibre sobre a Netomnia",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVDZiOTJZNmRmeDZQcVdidzViN2taNDlrb1lvSnhMWUo0YTg1UmxWRW9QejdRVGVvbVBqMndodDBGXzFNQzNnbVNnUTZrY0FuWlJMc2l5cElyUC1UOHNjLTFjLW5fWndwQmw3VXptRVVFQjJBc1Ffa3pwSl9naVdaNk4tSVJBRHh4TEFRcEh5QkNHNXZvVHV1Qy04bFotNGV5MGpVRzZFWVZXdWJ4Y09ySkNxbV9mZS1Wa2pyU3lB?oc=5",
-   "data": "2026-12-14T07:15:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "eqzfyq",
-   "titulo": "Chefe da Rockstar North diz que história de amor de GTA 6 é um ato rebelde",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT1lLdXY5S1pxMjdWNUstYkZCaWxQYTNfa19yNGpUUFl0ejVuQXQyUGo4UTF2d0M3alpSTzBxMTktTldFX2o2dXJjdkRTQnZtc3ZqV0E1TTh3OHJvcjhHdWx6SHBYUmQtaGx1M2VydERhRUJZUTRWQ0xDY0tTMXdJVDhsTEVBMWJLWVB0X2ZobVUzdm1yZkpGTkgxTm5fRWxaV1Fmcm9mRERBejlOLWc?oc=5",
-   "data": "2026-12-14T07:08:18.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
