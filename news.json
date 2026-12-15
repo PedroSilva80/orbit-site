@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T10:30:34.484Z",
+ "atualizado": "2026-12-15T11:00:34.658Z",
  "agendaCal": "2026-12-15T10:30:34.484Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
@@ -91,6 +91,43 @@
  ],
  "itens": [
   {
+   "id": "qbmesp",
+   "titulo": "Autoridade francesa da concorrência afirma que investigação sobre a Nvidia está avançando bem",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBadHpwbTFXV2RTTGxMWnlpSGs5ajUxMWhiY2NPNmQ4QTlTeFFVMnFWT2tsR1Y0b3pxdXppUGh0NlhkY0dkRzFUclVKSXBWY21CZ2FRdFBmLTNLallNNlFSN0RtRlNUNVhQX0JiMm00ZURpUkdsblZN?oc=5",
+   "data": "2026-12-15T10:50:24.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1797332434658
+  },
+  {
+   "id": "ysocg4",
+   "titulo": "Bolsa busca recuperação com investidores de olho na ata do Copom; Ibovespa em dólar sobe nesta terça-feira (15)",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbDN4a25lM0pkVzh1VzJuOExEUWRZMHZCc2puRUJsWTRfMS0tWFN3T3RlM24yN0tOVEplOC1DclM3czRYTWwyMWpKdEs5QXhldVBrek5yeW05NmtYc0NUSnNKZDVwaGNwemZiMXdCUnVUNzBDMGpiT1ZSai01Zk1hd2FaSE1sM01mX2xqUUd5WXVSUUEtdGU1TlRtVWJJNGtrb29YMnEtYVFQZ0RfTXowRWI2czJ3cXFnU1NTZ2kzbm1rRV9yeUtpR0tlZ2VOZVpNUVhyTFloMHN1Ry1D?oc=5",
+   "data": "2026-12-15T10:43:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "7o1ofg",
+   "titulo": "Café com BPM: ata do Copom e inflação dos EUA devem movimentar o mercado",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM1lidTZxYkFhRG1LX3dJRDlTMTBsdUNfa1JuWDBBbFF1TTVsMzNQS3h2T1lfY2ZvZ3lqZEVEX2lqaHBTdFUzbzdvb2l0cGYzYUJGOVpiZTNYdWhoUG5ZOUxBS1o4WEgxLUdURmdhc1ZUeFdVSkEyUUZHeTZYaGx2Vm10UkpzSG1iRENjUElHdlZhZHdReTFxUVJ6M0ZjeVhzSlY2VVhR?oc=5",
+   "data": "2026-12-15T10:30:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1s479on",
    "titulo": "Agenda econômica hoje: ata do Copom e inflação nos EUA orientam os mercados nesta terça-feira",
    "fonte": "Gazeta Mercantil",
@@ -100,6 +137,18 @@
    "empresa": "Copom",
    "score": 6,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "kksbji",
+   "titulo": "Acabou o monopólio da B3: CVM aprova nova bolsa de valores no Brasil que estréia em 2027 com futuros de Bitcoin",
+   "fonte": "BitNotícias",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96ZjA5Sl9ES2NZcXk0ajdHXzBjaHlpZTlxaHN2UDhwV1UwQ0JrNW42OU0zOW9ocTZCNUptSHFFc3lCdm1tQnBod2UzN1lNVzUwYmFWVmRrR0NMOXJTc2Q0WlhOX0thYnlRZzdLNDJzVEhxdGxtV2cwZDFXWjdBUQ?oc=5",
+   "data": "2026-12-15T10:00:24.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
+   "score": 6,
+   "marco": true,
    "avisado": false
   },
   {
@@ -115,6 +164,18 @@
    "avisado": false
   },
   {
+   "id": "v1l288",
+   "titulo": "Google lança assistente de IA que organiza e-mails e realiza tarefas automaticamente",
+   "fonte": "Farol da Bahia",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVBiOFNsWlZHLW9wdkJDYkVNZmF3TmVzWlhvLUxvOGVqbEtSMFlCemVTdTlOS2hPZ2NFenFIdHUxRzlnXzc3dXNnc3VKd0ZCSUZLVGwtUDU0WlJSUk0tajFPWWpRZHpwcEl3ZW1mUURocjFhSTgtZjdhZFFJcS1KTE9hd2RFaDAyaWp4UERFQXF3aTdBMGtVRUtMSWlHZ3lTNWM4UVQwZ1FQMUlGRnplMElSNjFnNERCVmpTSDhVVTNXUQ?oc=5",
+   "data": "2026-12-15T09:35:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "8q7wy8",
    "titulo": "Ata do Copom e PPI dos EUA movimentam a agenda desta terça",
    "fonte": "SpaceMoney",
@@ -122,6 +183,18 @@
    "data": "2026-12-15T09:20:00.000Z",
    "cat": "Mercado",
    "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1h4s6ni",
+   "titulo": "Hygon lança chip DCU-4G e aposta em interconexão para disputar o mercado de IA com a Nvidia",
+   "fonte": "iMasters",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUWZQcVRMUkRhaW4yY2QzNjM2ZEpmSjdYSEdzT0tKNDBhRFZVcXBFQTlmMFNQcE1xZThlN0VmVVEyaVpvMkstcVBqcXB2X01rNmFBOEFEUzVidnR1c3VTa3pOZi02UUJaY0U3Y1YyczREZWt2M0N6RmZsZFl6N1FIN3BIY0NHTV9IeUZxcDBpUHRBUmZHLUY3Q3lsMG5aTFRoZmZCRHpQQVQ4cVJMdWpJeUpn?oc=5",
+   "data": "2026-12-15T09:04:13.000Z",
+   "cat": "Lançamento",
+   "empresa": "Nvidia",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1679,6 +1752,18 @@
    "avisado": false
   },
   {
+   "id": "13rr8vk",
+   "titulo": "ETFs da ProShares para OpenAI e Neuralink: como funciona o investimento pré-IPO e quando podem ser lançados",
+   "fonte": "EBC Financial Group",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tbzlaSTdseEptbEkyV0kyYlNrbUxGSENyanRUZEI1emhlZV9pV2x3U3Y4UW1JMGR6R25UN1FYSkZmUVFlWk53N0p2OVhRWnVpTUE?oc=5",
+   "data": "2026-12-14T11:29:00.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "p775rg",
    "titulo": "Google Workspace lança os minis, agentes Gemini que trabalham por você",
    "fonte": "Korben",
@@ -1808,92 +1893,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ejnv5i",
-   "titulo": "Após acordo de R$ 2,8 bilhões na Neomille, Petrobras avalia nova aquisição em etanol de milho",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZGU1UmxMTXpxUTFrb0hOYnhrQUUzS2dYYWxVUzZhajBUQ0FvRDk3M2pSamd6bS1nQjZOQ3FWMXZjcXJ3azRLMjZ6ejV2ZjRNM1Zmd21YbTI2M3F6aHROSGUtRVJEMmt2UTBrQ2h1UDZyNXZud21ZeWFlS2lCYXVHT3BSTzdENF9NTGthd3ZIOEx3WFk5Vm1ZUC12LWprNzFORllMQzZhNWQwdHpNeHNHOXh4WEd5QUpqTjA4?oc=5",
-   "data": "2026-12-14T10:02:57.000Z",
-   "cat": "Corporativo",
-   "empresa": "Petrobras",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797244230269
-  },
-  {
-   "id": "11y8oax",
-   "titulo": "Wall Street otimista com Anthropic, com analistas iniciando cobertura após IPO",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nSFplM0xRNDllQXZzM0ZQNS15b1ZRMkpmQmRjZGpmcEhaX1hWejZGZGJMb25UbzB4cTF6dFdyME00cnlCSHRSWHdoenkyMzFSWmlDUHo2R2pEeUg3NVBYTEo4bmdsSVNDQy1sRE85ZFBRZFlzSUlz?oc=5",
-   "data": "2026-12-14T09:50:38.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "badogw",
-   "titulo": "Chefe de equipe da Ferrari deixa cargo após quatro anos",
-   "fonte": "ge",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXlQWURveUg0OU11Y1UxZVluM2U0SHNoX0xoZEY5alF2c3RyOWlIa1JqbkdHSlJPSGlrUUVaYmRUcUdfcFpfYUhka21CNFFLZ19rWEpvUnRPVEN4SjdLa2dSTHJ4WWpaUWVXOGo2cUQ1MkZXTzRpdE9wTDZwRURVQkdFbk04ckt1a0lXQnV3WDJzSkt6NnJQcERXOWhQeHk1a3hIeU9fZnh4eUE1d1FKTk1DVFMtSkdK0gHHAUFVX3lxTE5xaFMwemRKbXI3MlBDazBfWWtZSURHWmNGdE1sT1NYazN1cm5zS0p6Uzg0TkZJU1FzQ3R5RkY1aEFjWERHQ2tOdjYzeVdGNEhPRVJLX1lzLWlxUUlva3BPZmFMSFlablZnRUtOUDBMUE45eHVLbmZSbHNOWUpLUzM3aWIwWS1BQkZmZEhNQWNoQlVHYzZzMzVKb0xEWnY5NFFPN0YxSVJXX25pQ1RtRFFjeV9aNnBqcm5HZzBIQXZBdnlZTnY5SGM?oc=5",
-   "data": "2026-12-14T09:48:43.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "16dwwz1",
-   "titulo": "Balanço 2023-2026: DER-MG soma cerca de R$ 755 milhões em obras de estradas no Vale do Rio Doce",
-   "fonte": "Grupo Portal de Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRnAwRnYyLXY5UGE3a3NSeDdTZmJIOFV3TUR2S1lUcnk3cDNORElobmJFSHFmZW1jLWNTenNuOF9MNHdCQi1QWTRkM256TkFnRUF2NVQteTdQendVbDQ5SE1JSF83MTU5bWM5VTBvbWhjb3dqaTIwNTVGQ2VyZWJzS3NTaWlJSllXaWJiVDliV01QOUc1eTZLcEtwX05uN0NaSTNMOUhqd1o5TGxSdklpRVBDYU5vUTFTeWlvamJBUVVyT0ktaHc3QzJoVQ?oc=5",
-   "data": "2026-12-14T09:10:56.000Z",
-   "cat": "Resultado",
-   "empresa": "Vale",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "mhvtxx",
-   "titulo": "Tempo real: Ibovespa acompanha primeiro Focus após Copom manter Selic a 13,75%",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGYnp4cl9jNHZWUW13a0ZSRlNad3lVWDZ2MGZybXJiZEthekZ3Ym1mTkMtVElpbUVDeDYtX3VydlVjMkJsWWdsNEphbW1ZV0dwcUtjYzQwOVN0N3V3aVZLRGVhTFBhWHVtVVdNdg?oc=5",
-   "data": "2026-12-14T09:00:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "19d7gq3",
-   "titulo": "Golpe ou ficção? Teste da Netflix mede sua exposição a fraudes digitais",
-   "fonte": "UOL",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KbjlMbl8wc20yRElKSFo3RlhWdmJ3Y2xPUGdIaVRlVXU0b3BLMHlmdEJIR3hES1JFOGd5Ykh4YjA3VzZtSC12NE9BT0xMY3pIRkduMDRNbWJtZU10Rm9QYlNtRnA3dHc?oc=5",
-   "data": "2026-12-14T08:31:42.000Z",
-   "cat": "Risco grave",
-   "empresa": "Netflix",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797242437560
-  },
-  {
-   "id": "1gav91k",
-   "titulo": "Ibovespa acompanha hoje encontro do G20, Focus e relatório da Opep",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DVGxqOUJJNkRabFpuRDdYTFJURHczWXFaV0NhcmtzaXNmd05kelNQakxJYmNmbWdxNklZYldWenpzbWxmckVqOHhOLXNWLU5LRjhEb3NYelZ2ZXl0LTVCR2Z1a042aXJtcDJv?oc=5",
-   "data": "2026-12-14T08:01:49.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
