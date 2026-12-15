@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T00:30:25.678Z",
+ "atualizado": "2026-12-15T01:00:32.909Z",
  "agendaCal": "2026-12-14T22:00:45.798Z",
  "eventosAvisados": {
   "dig|2026-11-25": 1795600834137,
@@ -134,6 +134,18 @@
    "data": "2026-12-14T22:20:00.000Z",
    "cat": "Lançamento",
    "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ofk5j5",
+   "titulo": "GTA 6: Rockstar revela mais detalhes dos personagens",
+   "fonte": "Flow Games",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX2JlTUlmT2Fhdks5SmdmSjlUbGhJeG9aNjN2UndQVmZtU0dyQW96R0RfV1pLWnhIMExVN0hldDN3YjdFWUpTMUZlOWhHMFVxVGFYTWhuWGR0b1RfcjNIQ0JmaS1VdktkRDdzd2NTOW11bXNQcFJ1NUJ3b2N6UEw0VGNKN3I?oc=5",
+   "data": "2026-12-14T22:17:55.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1882,18 +1894,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ca101g",
-   "titulo": "Ações da SpaceX enfrentam principal risco de IPO enquanto primeiro propulsor Starship de Elon Musk chega à Flórida",
-   "fonte": "BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyVEN0d2xQME51R3dSazRNZXZub1lOQXRNTjY2SHM3d1RqTjVMN3lrUXJlRTZPQjI1WHR5aUJlTWZrQU9UYTV4SUlLVGl4dXB6SlNkeTlqQ0NPclhfU3J5RktJUE9oRkt2RU9Bb1A4RlpIS0VVQTZNdjBSZ3JKU0E?oc=5",
-   "data": "2026-12-13T20:43:41.000Z",
-   "cat": "IPO",
-   "empresa": "SpaceX",
-   "score": 9,
    "marco": false,
    "avisado": false
   }
