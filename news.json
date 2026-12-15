@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T08:00:32.214Z",
+ "atualizado": "2026-12-15T08:30:26.378Z",
  "agendaCal": "2026-12-15T04:30:25.271Z",
  "eventosAvisados": {
   "dig|2026-11-25": 1795600834137,
@@ -82,6 +82,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "10l43e4",
+   "titulo": "Ibovespa hoje acompanha ata do Copom, inflação nos EUA e dados da China nesta terça, 15",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPUUgwNjBFNDh6SUg2cHo5cEV4ZDg1SENFLWVBU3VFLURWa1ZhZ1BTVUpqbEFUZHlDZWJaZWtXRHI5c1JBMHFZOEQzTV9CM3g5UnVnT1NzT0RIQUZ1emk1d3Z1ZEFxWWttVElB?oc=5",
+   "data": "2026-12-15T08:08:05.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1vo7odq",
    "titulo": "SEC dos EUA propõe fortalecer a proteção contra falências de Bitcoin, vendas da OpenAI caem drasticamente",
@@ -1873,18 +1885,6 @@
    "cat": "IPO",
    "empresa": "OpenAI",
    "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ixn3wr",
-   "titulo": "A Apple está se preparando para o maior lançamento de produto da história.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQVc4N0VtWGhoTUJwQ0ppa3ZJcWpjZmJmNjlQVE5PSE1TazBMQVJQOWRReGlSVHNreHdSSEdCeDNsejBfN09mYmtlbVhDQVlhOGQ2d0kyaFdfOThNazM4Z2xHNTlWYURyQWdnaFNuWG05bDI3alg5dmtXODhmNUFtSVV3QQ?oc=5",
-   "data": "2026-12-14T05:25:26.000Z",
-   "cat": "Lançamento",
-   "empresa": "Apple",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
