@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T19:30:27.882Z",
+ "atualizado": "2026-12-15T20:00:31.526Z",
  "agendaCal": "2026-12-15T17:00:34.382Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
@@ -91,6 +91,18 @@
  ],
  "itens": [
   {
+   "id": "5dhp1y",
+   "titulo": "De melodias cantaroladas a músicas completas: Google lança Lyria 4 para produção musical",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbjJRdGFneFBDNVVILWVkWVlDa1ZPamlLR0lrQVRXZWJlN2pDcmJuYlJwbHpGM2g5eDFEMGdJeUxOUXhaRWF0V1NWYzh6TVU3alpYaUFYU2RNUHZ5eVdxQUd1NUhpZmJ1azJxMktJRlBqYlAyUTkxQlhWa3dqNnhOeDhUbmROa3UwUVNJOERZZW5ZX0p3Q20yUnRINEFWdw?oc=5",
+   "data": "2026-12-15T19:51:30.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "obhw30",
    "titulo": "Apple remove contas de desenvolvedores ligados à Rússia após sanções da UE",
    "fonte": "MacMagazine",
@@ -115,6 +127,18 @@
    "avisado": false
   },
   {
+   "id": "igtal",
+   "titulo": "Dirigente diz esperar que Fed atinja meta da inflação em 2029, mas com alta de juros no caminho",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTXNSNHEydW1ReTJPZzYzNzI4Um5NYS0yNjUzVnVZUk42eDhYUlZCaFNFa2dfMnpxeUt1b24zaGIxSUYybS1GdXJJNGJIQkd5MmRqX2JNWVBWenFzSVdEMXFJV1ZwamFrZnRMcjBuVTRsY0xyU0djSXdYSDhPczF6WDFmNUo5c2M0R2xjWDBGcDlabkF1WG80amotLUdVOFdLb1czb2dhaGx4SmZlWDRpMXc0dThQLTdBWGZMT2x1YS1DTGdSdlJFTzlIUThVUHBNV1BYcnhyX0c0d0VYV1BlV3g0SjlZWkI5ejUyU1RRSWFyNW9Uc2c?oc=5",
+   "data": "2026-12-15T19:23:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "pwe3m0",
    "titulo": "Meta lança Muse AI para Windows com suporte a execução e automação de tarefas no PC",
    "fonte": "TudoCelular.com",
@@ -135,6 +159,18 @@
    "cat": "Movimento",
    "empresa": "Petrobras",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1u7fxmz",
+   "titulo": "Meta lança agente de IA Muse para Windows com controles de aprovação",
+   "fonte": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY0xTVVB4VU8wWmVNU0FUeXVyMEhJSjZuR0otQXgzUmdIX3RmdWtqRFI4SUkyLU5SQlVnRE44MTZjeEZ6ZncycFhEOGtGaENGTVhKZFZsaEwzd1BsSTNmUGoyX1B3MzFTdENQT1M3aFZyT1p3TXFQdEd2ZFFTeWJzNkQzbnpXaDZKZTlTaTVaRGY0QQ?oc=5",
+   "data": "2026-12-15T19:01:05.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -211,6 +247,18 @@
    "avisado": false
   },
   {
+   "id": "1lt6mxv",
+   "titulo": "Sam Altman compara novo app da OpenAI ao lançamento do iPhone",
+   "fonte": "Olhar Digital",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRU9OaEdFUmhnQm5kejBBWGttNFBjSm42S1FZanFGNnRhaE1zTnZEZGpNVkNRT1YtLWY4M2xDNmhuanRscGtlMElyWWhmWTE3OHhsS3RqTDh5TWlQRFBWY0ExTHJVczczcDJpazNVVHRlZ0lvQXhRUDhOZk91bTF5UWNpUGNnNlJJTXdIcXRhX0ZseUhXOFZDTHJuV29wd1l1bVRsNlhHLUpmcTJqaHdZODU2SzVFZU1qSkxzWm9mbk0tZm8?oc=5",
+   "data": "2026-12-15T18:21:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "OpenAI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1pas8z2",
    "titulo": "Empresa russa usou IA para recrutar estrangeiros para guerra na Ucrânia, dizem OpenAI, Meta e Anthropic",
    "fonte": "G1",
@@ -256,6 +304,18 @@
    "empresa": "Nvidia",
    "score": 9,
    "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "m491wh",
+   "titulo": "Rombo do BRB pode chegar a R$ 30 bilhões e inviabiliza compra do banco pela Caixa - aRede",
+   "fonte": "aRede",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeUV4UEFvSklrV3E0UUlJUjEtT01zUFpDNmlNWlRXUFItenFvTDZZcGZRV3hPOExVV2RLM3VwdEZjeGt4RnVDSXRoczFueWh4MnR3dkJIZEFCS0NOVDVRbzlFRG81ZXVhaFNhM051SjV2RlgybmNDR0dDZHFjQkdZM0RQX1MxZmZ3TGdHUWJxRUVYTjVmdFVqZ1V6Smk4M0pfcVlHVjQ1UUpwbU9lWDdZRmJWaFh3S3PSAb8BQVVfeXFMTTdrZnV6R0dBSXJ2OS1tdU9QZm11VkVoLUEzNkY5d1ppblRBVTdSUnpuWDRXSGpvSVBlbjdJMC1IRHFqeXFZc2xOa2RTajVQNVBPWTVQWkNWa3NYbEpidHZjQmxrTmxCazlIaVNtVGRaUUFJSHFZa1QtQUpPU0JnY21QMjRKQTQ1clJkbmNINF8wa29Dd3ZxMzRoRzRIUzU2a0tWMWVERWpxRVFUTk5fcm5oQzN6SmRuSm44N3Y5S2M?oc=5",
+   "data": "2026-12-15T17:54:12.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 7,
+   "marco": false,
    "avisado": false
   },
   {
@@ -651,6 +711,18 @@
    "data": "2026-12-15T14:19:40.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "s3f7ym",
+   "titulo": "Dólar sobe a R$ 5,80 após ata do Copom e cenário externo",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNWw4Q2w1aVlyTzl6aXBiN01oQzhXMmV0MTFfYzBhNU5nU0w3UjY5cDRYX0ttbjl3SWZSMUN0dlhJemJzdUMtbEtvQWMyN21YVTdMOHZZQm43aGRaRGNlbjhKZmRuV2hYcWJrZ0twV2JDLVplTnNMMnN5dG9QZjJlNHYwYWViVUNQLTVsY3JSQ2dtSjMzREY0?oc=5",
+   "data": "2026-12-15T14:19:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1821,78 +1893,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "j8dl0l",
-   "titulo": "Dólar bate R$ 5,77 e Ibovespa cai com G20, pacote fiscal e inflação acima da meta",
-   "fonte": "tmc.com.br",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UU210bTZlVjgzRHN6bjF6bmx1SGFvc1I4eDdHZmlOMDBUc3FwdUwyTnhvcWpFeGpkd3l4eXBTSGp1aHdPVFNHa25ZZHBSVE4wekVqM0Etd3BTZGgxU2JSM3FzQ0xtU1N5WW94NWpRQzFVWU1YbVFjc2NUc0Nzdw?oc=5",
-   "data": "2026-12-14T21:27:38.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "z5bmj2",
-   "titulo": "Ibovespa recua com inflação em foco e expectativa pela ata do Copom",
-   "fonte": "TradeMap",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uM2VnQ2pGWU9UbllLS3l4YkM2Z2F1TzV5RHhUMkhCMFhHbklwMEo4d2oyaVhmT1EtazFpeG5vS1hNQXNMaWE5YmN0NFhrN1I0RW9YeWZwbVY?oc=5",
-   "data": "2026-12-14T21:22:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ppjk2e",
-   "titulo": "Google lança agente de IA que responde e-mails, organiza agenda e faz compras",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNmNJV24xTVBPMklfbjRlZkxsUndycW5JUFh1cmY5OXFXZ1RHc1pqQ01KUGp6N0VsVzRnelo1NHFIaGVCMnI5YWRSdW05cmNEYlh4WlpEY1BINFhHSllRN0J5RzU0T2FhUjhXZms0SkNfYm5LY00xWUlJdDRwVlVRaVdMdl9vX3hjWFZMUDVXcnZYcEhaMDQ4Ri1DNGdSdTZNNlNfQW9WM1lrVzBuZWRObzBGZHEyUdIBuwFBVV95cUxPbUdJbXB5WlJqa1hua3hXcFI1eGxVaEwwUmZNX3JPcmZBQ1pZazRMRVFfX1NRbHlKZi0tcEgxMTl5Wk00QnJydTU3aS1wYjZpampuTlIzLThrdkRINWNnY1F5N25BUWhOWnczOGpTYjFydzIxdk96MGZ0SDNJSlU5aWNFOFgxZ1VVWjgtX3pYS1ViSFFINVpLRXhHUjlEcXN3aVpwWHAtNmppNVRwUjQ1S0d2OTd0LVVZRExZ?oc=5",
-   "data": "2026-12-14T21:21:15.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "tlfcf2",
-   "titulo": "UBS BB vê janela para fusões e IPOs no Brasil em 2027",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOHgzRzlJQjZLcU5JYm4xc1FOcEc4VmhvLXBuWGhxM2xJZ2dlak4ySGVEY3dPako4bWs0MmhzQTZXQnQ3UnFISFdKQVpDaW4td0FPeFBKOHpqMFJPWHpFcFI2ektQZkh1d3NBS1FxMXlUWm5MRUN2WTUzb0pBTWREYmtOVnFYVmw1?oc=5",
-   "data": "2026-12-14T21:16:47.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "tg7cjz",
-   "titulo": "Água já vale mais que petróleo: quem a controla, controla o mundo",
-   "fonte": "O Brasilianista",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTUFZbTVjQ3l2bkd0T1VaWVhSSDQwb0xFclEtWlRvM1FLV2dQbjkxUjJhTC11Q3FZR2Z3cWUzTzBPVS1BTXlrTzJuMlRKZ1B4bWROQ0FpOU9EekVFbU1vZEU5RHdXWDJCYjBwcFgzTG9tb0hQc2hEQ0JUZWZkWFJGQld2WUVSbDlZR0xVOWpPWlBVdXVlWXpHazc3dk1zdzI4ZlZZRmMxWUlGNHhLNUE?oc=5",
-   "data": "2026-12-14T21:00:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Vale",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "mga4vp",
-   "titulo": "Apple lança iOS 27.3 com novidades no app Saúde, Siri AI, Safari e mais; confira",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT1QyWGFySnNua0E5aVl1bU1JUWR2dk9oWi16X20tZ3F3Qjg3Yk5aVGdaNE5pcHpwSVpXeXF5VDJBd1FBZ2l0ZHNHUVJlYWdSNlVobHJ0NEhZNlFaYmMxMVVVNnJlcWV3aEhXNjN1Si1JTGJfRUVDeEdWaGZ5Q2dBSjlxX011T3FaN0FXQTM5Uzl1Z1FCQXFVT0JiN0ZXbWM2QWxXNHN1YWNISk5LZW1OaDhVd0xId0RYaUFiUVAxY3lnZlZsYV9Qd3lSQlVHQVFBcXgzMQ?oc=5",
-   "data": "2026-12-14T20:49:30.000Z",
-   "cat": "Lançamento",
-   "empresa": "Apple",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
