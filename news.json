@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T18:00:30.881Z",
+ "atualizado": "2026-12-15T18:30:31.273Z",
  "agendaCal": "2026-12-15T17:00:34.382Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
@@ -91,6 +91,54 @@
  ],
  "itens": [
   {
+   "id": "184bkja",
+   "titulo": "Google Keep lança nova função com integração ao Gemini, mas nem todos podem testar",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcDZDdVVaUXdPMUoxeUhwY2VuUzYyamRUVGlOeDQybmFlMTNIZlZsS1lNWFY5d1hVTk1STmQzWE9HdkVyNnphSHFtMXExQnBEeENpTVZpN0ZVeGhueU04emVHNnBET2QzWEVMZG5XUEowRUM2Vm5FNGM4R3I4Q3BycEgtVzhoUkFPUnhRQ3RmeDJ6NGtBNnFUZg?oc=5",
+   "data": "2026-12-15T18:28:58.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "sawdd3",
+   "titulo": "Polícia Civil investiga organização ligada ao tráfico de drogas e comércio ilegal de armas no Vale dos Sinos",
+   "fonte": "SSP/RS",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcy0yaHo3TzhORDRoeU5mSUhKOTF3SExnNmdjcll5eTdvNVRRUEVNNmRlaHFXNlJHVFpKYmlQcWhOZ3hDNm1uZEQ1RmZJTGVHZTFxeTQteExJbExzeXo4RS1EdUUtTVF5eGNIVUVnQVFKLUJodGc1VHViUE82ZERaQlVmNURrbWllLTFfcXpac1MyanVqVDhOWkVoQlpPQUdpenZoT1VDNzNNQ1JhUHhTYU12VXkyWThHRWJrcE5UVUtEcEswQ1AxZkxjdTRBZzA?oc=5",
+   "data": "2026-12-15T18:08:59.000Z",
+   "cat": "Risco grave",
+   "empresa": "Vale",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1dhiioo",
+   "titulo": "Gestores de US$ 37 bilhões pioram visão sobre o Brasil e já veem risco de recessão em 2027",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQai1YUldLM1J2a1ZwZTE1TVBidW05OFc5SVJRcDBub0doOVVadTVpZWZFb1JPYmxUMkFDWVA3OXdxNjhvNllwbE5KWTlJdlNZbzBBQ0Z4WnZHeGhHVVRwZXpsVWR0bWxXdjZSQzdsWEdVYnBTV294dzNiaExRai00eE5nb1Q4WUZSRGROSVNXbkFNWTViUFZ2aS1vS3hRNVMzSENVaTkzTnFmLVJkNGR3UzVEb09YdDQtVW9nNmpqakFEX1FJaGMwS1BxeW45c0szRkxwb214S2JlMEJmNlZCaDFB0gHnAUFVX3lxTE03SlU1a0ZqQmNLMTFRbHlBWE1pWXlQTVZEV2l4SnVVM29PYWpHdzBRTTZVaGx5X0xFS2tBc1EyZXhZVTF0MnllcnQ0SUtIa3BxS0NLNXNsOGxIcjg3RUlxbG01SHJfOHRaVmdjSlJkN2VJM3hFYUZlajFkQmtMbVRERW1sSXdJbmJsMjdBWVIydW1kY3l0MUZBZGQ1ckZpY3phbHZYNlg5OXpaTmRpNktjOW9VQVNidW8zWWJXbzdtMDNGYmVicVhRejJ6d1FMWC05MktWUFpLMDNlb0U4c2NheEtBSkRtVQ?oc=5",
+   "data": "2026-12-15T18:04:00.000Z",
+   "cat": "Mercado",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "kbkj4h",
+   "titulo": "Executivo chinês acusado pelos EUA de desviar chips da Nvidia renuncia à presidência da Jiangsu Lettall",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNTBSTTBsUkNoZWdXdFlxNF93ZGU0VVdlQWdCb1JFd2lnT3N4UGl0dWROcmo2ZXN4RHN4aUN4ejlnOFZjZ0xtN2dKdVBmTkJ1TXBJMVhDVlZBdDg2UnBjQ1daQzFtTVMzUFZDZW14RFlGZ3FtNzlLN0xGMDVlMGZMM0I0TXFySGlkNVpLc0pkazZvWlNoWEdHRG1IYkNyTUY3Y3VfWC1wTEE2NGxlVUo4NndGYkw0Y2pKLTc3Mm82T05sUl85RF81T0NCSDEwakkzclU5ZHZnWmRtUk81Tl9TVTZkVnRZOWJ4YjVaMnln0gH8AUFVX3lxTE5FSzNWVmcwcWV6Y2R4QlVuckFJUlNNNnRHeE94WmxmWC1fVllDcDNOQk9ZdVFZSHNXdDZCVzlnMXBXVFhMYmZvN0VCTTZ4ZENDNmdmQndYalgtY001OThCdmx1dHY3YVVBUk9CT1IxaHZJOExDQm02MnRrX3U3T2swNVFPblNoTmtXV0M0eEkwNGR2TGd2MGNOa3paSjdkX0hEZk1CRGEzUE55QlhzeDdHNjJMdUMxbGZxRDVXV0hmdUh0ZWtaNlVUd20wdDBzSmNFM1NJTV9PaldEcUZ3Q3FqTV9xSFBrQ2dHOUkwZEdTeVVaUHJwRldneVV2MA?oc=5",
+   "data": "2026-12-15T17:56:32.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 9,
+   "marco": true,
+   "avisado": false
+  },
+  {
    "id": "qdorif",
    "titulo": "Ibovespa renova máximas do dia após ata do Copom; dólar opera perto de R$ 5,77",
    "fonte": "Goiás 246",
@@ -135,6 +183,18 @@
    "cat": "Movimento",
    "empresa": "Meta",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1cxheae",
+   "titulo": "Apple Music lança modo karaokê restrito a poucos modelos de iPhone",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd0lDYzBSQXZpUkVuTFE2VjBib2JtRV9WVExhbDN3dEVSZ2U3VTd4RTI1S3ZwZUdNZWVrYVVpSjF3SGFTVEdBeFUyNlBhV1hMSDBsMmNBQzQtVDV6M3Q1dEtnbmc1MWM1RGxoQzdvNWxtUW51dWNkcFh4QTJTOXVoQkpvSFA0cHJzSDhRMjNFSEVkRllYcmlyc0VMdU1fYXNJOTNfU2hfZEF4b2x0QktvcVJ6RFFKR2NTVW03QnJfaXQ?oc=5",
+   "data": "2026-12-15T16:48:42.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -893,6 +953,18 @@
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ig68vr",
+   "titulo": "MP investiga contrato de coleta de lixo em Suzano após valor quase dobrar",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPenNGTEpJNThrdXA4S3VlOE9rR19EUFpDbnNZdVBsNW12d2Rjc2JDVmdBZm9LZGZ0TVZqanJmaUd3clhRemFSTGF1enpseFVpdXZkRHozZElQTWY3WFh5WGh0U09WYUVsU2J1Y0Q3ZzZQWkRENjJNYWxNdmczMWJhTGlHWll2QzZJRmJTSHBUOTQ2VVhCeGpWOW1uM0t3SGRwNGhNT3Z4UGJDcGlENU9weVhWTlJ0QTBmSVJtQUFOTXcxdmxNMVk1UWlaR2NHY250TmZiVERsWDEtQXdyUmt5alQybmZDVzJKWkJQTllCUmJsY0xMdHpzZUxXa9IBigJBVV95cUxNcnBsNi1CSFV5X1J4cndXWmFmSUJ1anEteFpWbEMtX2JLcENCeVdac1JJM29pbGlKLUNJN3ZaaV9ST1pESzdiVFZudkJlWGdjM1hGWHZCSFh3alA5a0t3dUZpSTRFaEluUGNCcURKMHpuZEREcW00UTByZE83ZllfMVh6LVdsUHluRFJJSnhiLVlaMDUyV2Ryb0xWelRyV2dhODhHYmNZMXFYUjdaY3M2Rmxnb0kwaHpQTmFENzE5amhUYk5fTGNvOVNMdTdiVVdWWWNfajJ5MHZtUnlPTkE2TW9waHI5c2FoZ2ZZMGlRel83djNJNVprY2t2T0lzYWgtVzZoMEFrWkY4dw?oc=5",
+   "data": "2026-12-15T11:56:44.000Z",
+   "cat": "Risco grave",
+   "empresa": "Suzano",
+   "score": 9,
    "marco": false,
    "avisado": false
   },
@@ -1729,6 +1801,18 @@
    "avisado": false
   },
   {
+   "id": "1yb779y",
+   "titulo": "Já sem bloqueios, bancos do IPO recomendam compra de ações da Anthropic",
+   "fonte": "Jornal de Negócios",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWm1zbVpQUWJVbnI2LUYwZW9DcmxvOEdEUnVXdTg3Y0dNRDUwSzVRN1A0aHZTTWxUby1JdGVlcUw5U3N0bVlldFl2aGYwRndUbG5UV1dnOFFjcjRPRy01VDljLXl0OVlwaVJfek5obTc3ME9ranRsY0VFd2lJOFhocUFXeGZ1QjJmLVZZelNRcjk2ZkNJMUFsNnZ6NExwUTREMlF5U3FKM2xWdHdJRTJydjgySDlfM0RSS0ZtOW1Sb3F1NHM?oc=5",
+   "data": "2026-12-14T19:52:00.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1bdwyaf",
    "titulo": "Setor de tecnologia diz que marco da IA seria regulação mais cara do mundo e pede adiamento de votação",
    "fonte": "DComercio",
@@ -1809,90 +1893,6 @@
    "cat": "Corporativo",
    "empresa": "Tesla",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "8xg1w1",
-   "titulo": "Google lança assistente do Gemini que destaca e-mails urgentes e organiza a agenda",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RSUQtN3pJSUJBMGplRnFoMUpORXFzeWxWN3hJWk96bmJiYzJQNkZGaFlGN01xcXJydWVYRzdoX0drS0l1LW13bGtFc1NEbVZfV0RFVzROb1dOUDJyZ3dkeE9EWEZ2TmlFUFE5Wlg3WjRTZDFhQUNRckNwNTXSAYsBQVVfeXFMTUpFcllKMGhnSjJQeVlTSVM2S0J2Q0NpZTZqQXoxaGN0bW5PREZFU29XX3RNWGg2WXhNOFVqd2owSml4dHJqZlpQNHJxXzl2a0ZGc3p3ZjhfVVUzcVpXd0pPNjd2NlY1X2xUUkRiQXBGR0I3aDZtZWd6TER2ZzZ1RlNwekZvTUZ1d3E0RQ?oc=5",
-   "data": "2026-12-14T18:54:06.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1mmg4hz",
-   "titulo": "Acionistas da Trump Media aprovam fusão com empresa de energia, dizem fontes",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc193enlqT0FFS2R1N28ta2puX3M2SU1CYXRYYzVSM0VzUjJxYkUtVE5QaUNhd1R4OEdHZTdaN3NZQng2TU5VZEtUZ19HYlJCV0NHMEVZdWJCb2VWLXB1MlVfamNoaDNQYnVUSzNJVFZtcGRFbFpNcFA3dnhNRDZibk0yNTFyLW5scU01a08xOUdzR3ZyMVkxWFFhZ2FHQmF0QjZTMHZjSkFOZTdiRFd2dy14SlRtLURyUmxTTmVTNXJXX25oaHNZV2lOTzBmMGZX?oc=5",
-   "data": "2026-12-14T18:53:05.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1i4kakb",
-   "titulo": "LVBI11: extinção confirmada com fusão ao HGLG11",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXlUQzBpNnhiOG43QUFDczZqbzFWbm1nQ0h5bmxZM2hNT3NaSmN3RjZGYmtfS0hYX0VQZmh6ZHNoY2owbHhzZXp0aVJOUmZQcWI5Ni1LWFFaNGVJQjhPWW14MlladzlBNDV0VVFTaGFtWE9rRk5lMEF4a1I2Zlc4Ukl0c3VpTHFYYVR3QWJFREdoX3JRMERudA?oc=5",
-   "data": "2026-12-14T18:47:53.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "59eb45",
-   "titulo": "Durigan descarta compra do BRB pela Caixa e afasta federalização do banco",
-   "fonte": "Impactto News",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSHV3Um8zU3I2NXBuenZBYW01b2dBNkRqVFZreURHVEFsT3RjcFhPR0hqNG45QWNTQUpTbzlwbVhSU2dVSWtGTWYyS2VtQm55b2VDMUZGcV9vVkMwNjBSVEc3QzZIQWY0Q3JqbEV0b0xDT1p6Y0tjT3BiZHg1NjJsZWFOLTNLWURVb0JXZmI5a2EwazBrazFNWHM2RklWdy1CVDk4NXZBUThDY0c4SEwzTmN0TU9hRi1a?oc=5",
-   "data": "2026-12-14T18:46:10.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "icl0kf",
-   "titulo": "GTA VI, Spider-Man 2 e mais: jogos de PS5 em oferta que valem a pena",
-   "fonte": "Olhar Digital",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa2MtZGRBTlJwZ1VsMndGaGZETFhlRkZUMG5yZ0NITjM3UTdyaVdrWDc4VWJ4TnRzcUd5dFhvbGEzcWpQcld3dnVZT2ZLZkFubDhvQzNRWm80VkE4amdyaGxYcEEwN0czdk55d0F4R3N5NTNzc3RodGFENUZPdGhsbmlfNVhqNE5BTXB2emx3MG1vMks1b2lQVjItMkJNNjViai1SR1JQT01yUXBOZmkwMXdzRzM?oc=5",
-   "data": "2026-12-14T18:44:06.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hgdbk0",
-   "titulo": "Rosalía lança filme-concerto da 'LUX Tour' no Amazon Music neste Natal",
-   "fonte": "Terra",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQdlJyclM1TGhkcF91eTg5VGlranAtZk14Q2M3UWU3bm5hT081Y0ZQMnBEcGFWS3VaSlZ0bzZFOXl3cmR4LXZZREczY0FqcXFYYkFBN3BLTmw3TWpSUVZZdzdqR0hnRWo0UkUtVnEwY0laQVdSclJFY2QxWW1KdnktQ05na2xfQTJuMFRkNkNGM1FrTlp4a2xJaWFYdWJsUWxfZlZqQ3dVUWhnc25FY1FoZDJORXlPaVNPeTZKbmFyRmE0NWkwX0xnek4zYjdZNGRfOFBFc2x1Ti0tS2otc1NWVUNPUDhBdm9OOFNvcHl4WWpxUmhOeUFhME9Bd1FJamRJMEllcmxSdE9iY3A1OWlqcU9n?oc=5",
-   "data": "2026-12-14T18:33:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "4tifvq",
-   "titulo": "Strategy compra mais 500 bitcoins apesar de prejuízo de US$ 24,44 bi",
-   "fonte": "Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd3dtMDNXNWtGTmdoU2xRMnpSeE1aX24tRHpTTVFPVEhNd2E1bW11X0ZGX1JmcjZVbkFXeEpxdmk1eDZERi1JQXg1dmFuM2NKeHZxQTdVUHB1SDdMa3pxMER3b0JhUlkzZldSN3plXzBDVFFPRExwOHJETE1CQXN3dXZsQmgtSnNtZjRBMU1NWVZFYU1TcHRmSXVXMWlJMU1EOURIT0RjVEFCNWc?oc=5",
-   "data": "2026-12-14T18:31:35.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
