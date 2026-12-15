@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T02:30:58.848Z",
+ "atualizado": "2026-12-15T03:00:30.826Z",
  "agendaCal": "2026-12-14T22:00:45.798Z",
  "eventosAvisados": {
   "dig|2026-11-25": 1795600834137,
@@ -24,22 +24,6 @@
   "dig|2026-12-14": 1797242437560
  },
  "agenda": [
-  {
-   "data": "2026-12-14",
-   "tipo": "Indicador",
-   "empresa": "Ibovespa",
-   "origem": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nRmMxNEk3bTJhMVQ5SjhEUThRQ3pPaW5Sc2ZyM0NYZ3pUVlN6bzF4YTl6RV92LURUVmUxQkN1REhsZkdZdVAxUGJOU2N1UEtnNXVkQWI0VVdXWE9iV3d0WEhjVUxSU21HWFpsdkpLZw?oc=5",
-   "manchete": "Ibovespa cai com piora das expectativas para inflação; 5 coisas para saber antes de investir hoje (14)"
-  },
-  {
-   "data": "2026-12-14",
-   "tipo": "Lançamento",
-   "empresa": "Vale",
-   "origem": "Diário da Guanabara",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZW9UaENIMDJNTWJrSV9BMk5udi1TUVRQLTk0RG4xNHBqX3pMcTRSOXNLc003eGFBQWEtSV9qX3IwekFRdldiXzByaUNtbkhMdXNmbWY1b3lBSDRSdXJNMGhLMUFTUjMyMUhLcEM2TjM5VWZuMUxZcGl5YThYd0prTw?oc=5",
-   "manchete": "Expansão The Surge de Frostpunk 2 chega hoje com campanha no Vale de Tesla"
-  },
   {
    "data": "2026-12-15",
    "tipo": "Balanço",
