@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-15T23:00:31.584Z",
- "agendaCal": "2026-12-15T17:00:34.382Z",
+ "atualizado": "2026-12-15T23:30:29.498Z",
+ "agendaCal": "2026-12-15T23:30:29.498Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
   "dig|2026-11-27": 1795773634083,
@@ -187,6 +187,18 @@
    "avisado": false
   },
   {
+   "id": "3haqjv",
+   "titulo": "Dow cai quase 800 pontos, Nvidia atinge nova mínima do ano enquanto Oracle contraria tendência e dispara mais de 10%",
+   "fonte": "TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQW1yNnJkNHVpUmZfeU9ZcHI3dV90SkVyM1RYYzFpTG5kMFg4bVVUd001NGNvUkZqXzI2ejFNNXRlVk52Y3BabUkyR2VsSnE4NFNEUVNsLTAwRGQ2cWtsMkhRVFBqM0xSUV8wSGY3al9nVkRzZ2ZWRUZkQjFGaEpyX09aQ3FTbURVQnFVU29JOXZacFVXTkgxaGlsZkEycm0wUEd6RVhmVDktc2VGbnpZajFwdXE5QWZNZ1JRSS1IcENERjBwV0xuX2dJZWNUQ0l6WGtSeTVqa1VsZw?oc=5",
+   "data": "2026-12-15T21:29:16.000Z",
+   "cat": "Movimento",
+   "empresa": "Nvidia",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "6qwgio",
    "titulo": "Bolsas de NY fecham em queda com Fed no radar; Nvidia (NVDA) renova mínima do ano",
    "fonte": "Money Times",
@@ -207,6 +219,18 @@
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1wz9uts",
+   "titulo": "Ibovespa cai pela quarta vez seguida, com ata do Copom e exterior; dólar anda de lado",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUV5TENYeF9hX2VGUEpMUW5KaHdLcGUyaGJXMXFDalNDZTlhRWFBdk9wRTlwNXlhZVlNRUNPQjc5U0xtWFVRTXVkbTBoVlhoa292NjRDYzEyQzJESms2UGZNTEpNOU1uNEFiN0lXQkNWMjVXbmJzRDhfcVRyMUkyQkNObFRjX3hmWEpjX2Z0VQ?oc=5",
+   "data": "2026-12-15T21:23:32.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -629,7 +653,8 @@
    "empresa": "Nvidia",
    "score": 9,
    "marco": true,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797377429498
   },
   {
    "id": "m491wh",
@@ -808,6 +833,18 @@
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1d9jbw2",
+   "titulo": "O boom de IPOs de IA está perdendo força? OpenAI e DeepSeek vão testar em 2027",
+   "fonte": "BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHWDRha0VpMnZuRUp6c25vbVI0aXhpWm80UW5ZeEJucmdNcXVGNXlVSDVCZWdNNFAzU1lEWlJYSEprbzM3Vk9MQVJ2RlhESmhXTEtJRmw2N0tiVGlxRUtXNEVyaUlVYzlnMm9fa0NyVTFuZw?oc=5",
+   "data": "2026-12-15T15:49:17.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 9,
    "marco": false,
    "avisado": false
   },
@@ -1854,43 +1891,6 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUklvNGVKMmxCX00zc0R4N3o2YW9VbUdUdTBYelRkVm9wX1BsODdpV2pJa1FOdTByc05nMDZ0djlLR3pWaVFtQ2c5bThJNXNiZFNjbkxBLWN4X2VVcmliOHNIOF8zdC1uVlFVOGtOVWZ4RmZIOWtfalFvM1ZaQkJNaVZZMDNjQ0M2ZE9ZZ0lGejlOSTdNLXJRb2FEaXZRZ1hH0gGvAUFVX3lxTFBSVzRfdWZSZmJsQ3JNRkl2QWVZSEJIOUJUS2dlVEptV012aHp6S1RSMkVxMmRSVXZxY2lBRmlOalhKQ0F4NmJWbng5R0J6Y21LUll2VE8wWFVUVUtpWnZ1MFViNG5uMkhTdUNDd3pDUkV1czFvalVNQy1QaHl5aGVQUURQM2FKUHJRaW43cU94QmprbG5OdGt4dHk1VmZOenZqcnZMejZIZlZYNUVSOGc?oc=5",
    "data": "2026-12-15T08:00:00.000Z",
    "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1vo7odq",
-   "titulo": "SEC dos EUA propõe fortalecer a proteção contra falências de Bitcoin, vendas da OpenAI caem drasticamente",
-   "fonte": "WEEX",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQX203RnpYay1aWTdDaVk5blc2QXh1OUFXWGJLejctTUpkbm1oY1ZEeWxhU0dxdHM3eDZxRXRpT0dGZ1BGWElJLVpzTF8zWUx5aFBhQ0NEQ25XbVkzTlI2U2NnZGtCTEt2bHVrdXJBQmtQWXc2OTdKaC01QlZ6NkJxNnBzbUJGM0ZFTXJLOVBOeFNMT0M0c1dFU2hOQXlSUXZkN2p0VHRpVXlQTXl3T3pwdkEtQXhlWEtMaHpjMkJZQUJIOWlubHRzZnlMZVh3bXVHenM3YlY4TjRuMHdBbG51M2ZfNWhiUkdnRUFjMQ?oc=5",
-   "data": "2026-12-15T07:57:34.000Z",
-   "cat": "Risco grave",
-   "empresa": "OpenAI",
-   "score": 8,
-   "marco": true,
-   "avisado": true,
-   "avisadoEm": 1797328833790
-  },
-  {
-   "id": "1tkmvhl",
-   "titulo": "Ibovespa hoje: ata do Copom e inflação nos EUA podem mudar as apostas para os juros",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUnV2cURIZGVWTTZISURad2NiY1VfQ0xFTTRDaDRpb0NPdVRaR3pnWEdXWmMyeFBoWmNmblA3S2tkWUNRNm1VLWtQTXRvUXpPbUx3T21aWlZKSHhLUVdJWHh0Qmo5MVpLNHVzalFKc2JqX2V6RnJxOEViNC1aV2ZBbG9pMUxDcUh0c3AyblFLMnZ4VEhjcXZuVkpnaE5KdXRJb2s5ZnhBa3RFRW4wRmQxYjFzQkhPdVBEU2tPVFdnN1hpTDJSMFVLMzJHYUxpMWVqb3laTWRRN3N5TjZTVVdZNTdwdw?oc=5",
-   "data": "2026-12-15T07:35:53.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1qkys5s",
-   "titulo": "BitMine compra mais 7.578 ETH apesar de prejuízo não realizado estimado em US$ 11 bilhões",
-   "fonte": "Cointribune",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcmRoTnQ3NzVQc1VJOFh3ZXA5ek0yaURYQnhWMGMzZVNCenoyOGJPNHVFYTNnOGZ2SXhudWpQblZBRy1PV3o0bmFPOWlQMmFWbi1BSWt6SjFjcGJhUDNpVVVHYU1WMmJONTdOMXF0cEV3eVNGdmlCekxNNk5qLTVtd2dPX3NiSHlWZExVODBRX01tOFUwSWpSQlluc1RpdXJkbUs1SFlsWEhLeXRfNkI5OE9PNjVPbVJPWkctWWlmcy0?oc=5",
-   "data": "2026-12-15T07:10:00.000Z",
-   "cat": "Resultado",
    "empresa": "",
    "score": 5,
    "marco": false,
