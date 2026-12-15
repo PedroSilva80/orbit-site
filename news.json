@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-15T16:30:29.630Z",
- "agendaCal": "2026-12-15T10:30:34.484Z",
+ "atualizado": "2026-12-15T17:00:34.382Z",
+ "agendaCal": "2026-12-15T17:00:34.382Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
   "dig|2026-11-27": 1795773634083,
@@ -90,6 +90,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "4h87nl",
+   "titulo": "Ações da Sweetgreen disparam com integração de IA da Meta",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdWdGaWNPdzZFMEJBM2Q3MUtRblVMdHZYckVHc0dMRVktcGFKS0JlR0dyNGJSRWYzWFNHR2FCc0RYMDd3LTg3NUNuNmZNV04xWVZNcTBIdWlzZ1E0NGozMGQ0ZGJZUjhBV3FzWXFzUGdHVU1lNmdfMUZ4VUw2bldkT3ZjOEdFX1RDMnYwb245bkJNQ2dsV0M1YW1PQTY5N0d3Q01uR0g3Z01WLWhwT2E4d2laTVI0VE1JS1E?oc=5",
+   "data": "2026-12-15T16:55:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Meta",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "lsiov",
+   "titulo": "Menor preço da web! Fone JBL Tune despenca de preço em oferta relâmpago na Amazon",
+   "fonte": "IGN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMnFUTEhjTk44QVFoQkpCaUVYNENiRHNmWXhteWw4enRjVFV4S0wtSVk4VV95S3c5cFU4NVNZcExvc1lrQ3J3M19hQm9jSW5FLTBFOFVUalRwRzVsaFo4MzF0elFFTXVnbU00N2J3SjhuOFFMT19Kb3Rvd3BpSlV6cjVvQWZYZnZOMU55UVNGWkFid1ZhMktZRDNRTC1GQTlaOGExMUpueDUwbklPZWpyRFpTZEFvemM?oc=5",
+   "data": "2026-12-15T16:38:06.000Z",
+   "cat": "Movimento",
+   "empresa": "Amazon",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1kxbwo0",
    "titulo": "Ibovespa e dólar têm oscilações modestas com exterior e ata do Copom no foco",
@@ -303,6 +327,18 @@
    "data": "2026-12-15T14:20:00.000Z",
    "cat": "Regulação",
    "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "gzmxfo",
+   "titulo": "Dólar sobe e Ibovespa oscila com foco em ata do Copom e emprego nos EUA",
+   "fonte": "cadernomercado.com.br",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTVZDbndlTHNlSW00MUoyMmZBa1ZDbm5aZnZqWldaTk9kMTJXSUE3alJxZHRzYzF1QTlMX0pHQ0RZWXcxV0dkU1dzTWdSc04waDdad3JWa2t4WGdMak9JbnpOQi1LQ1N3SnI0bDZfbG1leG9GalBkZ2NVdFhVNjlueGNPa1J3MDJHMjFqYkpIVl9JZkxMdWUtb3Ryb285NE9INnNQTG9jWXFjVXJOUlY5NVNmVjNGWUNxNEFveEhWdjZvUjVHSGgyOUFRNmZPUQ?oc=5",
+   "data": "2026-12-15T14:19:40.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -598,6 +634,18 @@
   {
    "id": "1myhv0j",
    "titulo": "Dólar avança e Bolsa cai com ata do Copom sinalizando manutenção dos juros",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLTVISl9wOTVfUXFjS2dvb2tiWXBSQk9kVWtiS2lVa3lvV1VHQWhIbm5FWWxyU1pJd2NVSk56SlFIcjk4SkR4dU1tTF80YzhBVE5hQWtKb1JCREU0X3NlMlNYSkxuWElHTG51Vzc3dzUtSldCcXgxS0RwX2FLdVpDVzBBZEhILWVzY0tFOFpuenc1OEk0akR5dDFreU9sMGU0QW5OTkJsNnJjRTlWT0VhRnJYYUhHQQ?oc=5",
+   "data": "2026-12-15T12:26:32.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "z5iv4k",
+   "titulo": "Dólar e Bolsa oscilam sem viés firme após ata do Copom defender juros altos",
    "fonte": "UOL Economia",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLTVISl9wOTVfUXFjS2dvb2tiWXBSQk9kVWtiS2lVa3lvV1VHQWhIbm5FWWxyU1pJd2NVSk56SlFIcjk4SkR4dU1tTF80YzhBVE5hQWtKb1JCREU0X3NlMlNYSkxuWElHTG51Vzc3dzUtSldCcXgxS0RwX2FLdVpDVzBBZEhILWVzY0tFOFpuenc1OEk0akR5dDFreU9sMGU0QW5OTkJsNnJjRTlWT0VhRnJYYUhHQQ?oc=5",
    "data": "2026-12-15T12:26:32.000Z",
@@ -1134,6 +1182,18 @@
    "data": "2026-12-15T04:50:14.000Z",
    "cat": "Regulação",
    "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "t4popk",
+   "titulo": "Governo descarta compra do BRB pela Caixa, com rombo de R$ 6,6 bi",
+   "fonte": "TV Sim Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSDBqR3J1QzZ0VVpzOU5VeE1NbEw4NW5OLVU0bm1MRG95T2JyZzhLdzlYeWxNdFF3UHRnNUlfVTljMm1GZG44ZFRrT1NzZ3Y2cmF5eWtlN2FXLXFtRU9iUjlpZW45bDdneDlVdnhrYzRZUDJmSWdSYktZNWd0QmFjT2k1NVZ1d19kSmM4V2lNVlNfYTRZbTRGMVFidXJ1MDJqUVdfN2YzZVBydw?oc=5",
+   "data": "2026-12-15T04:16:38.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1704,6 +1764,18 @@
    "avisado": false
   },
   {
+   "id": "59eb45",
+   "titulo": "Durigan descarta compra do BRB pela Caixa e afasta federalização do banco",
+   "fonte": "Impactto News",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSHV3Um8zU3I2NXBuenZBYW01b2dBNkRqVFZreURHVEFsT3RjcFhPR0hqNG45QWNTQUpTbzlwbVhSU2dVSWtGTWYyS2VtQm55b2VDMUZGcV9vVkMwNjBSVEc3QzZIQWY0Q3JqbEV0b0xDT1p6Y0tjT3BiZHg1NjJsZWFOLTNLWURVb0JXZmI5a2EwazBrazFNWHM2RklWdy1CVDk4NXZBUThDY0c4SEwzTmN0TU9hRi1a?oc=5",
+   "data": "2026-12-14T18:46:10.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "icl0kf",
    "titulo": "GTA VI, Spider-Man 2 e mais: jogos de PS5 em oferta que valem a pena",
    "fonte": "Olhar Digital",
@@ -1789,6 +1861,18 @@
    "avisado": false
   },
   {
+   "id": "1s8j9bf",
+   "titulo": "Fred Vasseur deixa comando da Ferrari após quatro anos e temporada marcada por atritos entre Hamilton e Leclerc",
+   "fonte": "Perrengue Mato Grosso",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSHlVOGYzaVgyeFlnOGEzeFVMU0lFNV91eHNXYi15X2pXVG44aDlkV0ZLQ1F1Q0FpVzZReXZ0Z0dudThPNEowMHdCTHNQQXZkS0laTWFJUy0tV1VIU2NkTXlKWjhVZWJjZEI2S1pGcU9BcE1GbFNhSVAzTTgzMGVHc2MwbFJTVVBibW9JMVJpNFhWQ05INHFvSWhxZ0pDODBxS2JOUm1PODZPdzlEc1o3aG9WVWd5MzZ5TkpENWhYN0x1VjAyM1oxT0FPRXMwVWo2R1oyRGZvTjBxSnN3Njh4ak9SclNtejhZd1I4SWZ3?oc=5",
+   "data": "2026-12-14T18:03:00.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "5okx4h",
    "titulo": "Nubank: processo que pede condenação de Banco do Brasil, Bradesco, Santander e Caixa avança no Cade",
    "fonte": "BitNotícias",
@@ -1808,90 +1892,6 @@
    "data": "2026-12-14T17:59:19.000Z",
    "cat": "Regulação",
    "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "n3s26u",
-   "titulo": "Google lança agente do Gemini para disputar com o Muse, da Meta",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13UDVlQXFQTUJiUGkxcHVnQzE3UHVjWlBBNXNmTU9GWjR2eTJGU0lNbkJhNzFxVnFMZ3VlUXAxNjE0TUd6bUZVLUU0aVBrQkpERUxqOXRuUllVTzFpRzZwdzIyMnpzWGxBWmVkdlh3OUZJVGp6SkRr?oc=5",
-   "data": "2026-12-14T17:55:26.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "170jmz3",
-   "titulo": "Gemini lança rival do Muse: veja o que o agente faz",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13UDVlQXFQTUJiUGkxcHVnQzE3UHVjWlBBNXNmTU9GWjR2eTJGU0lNbkJhNzFxVnFMZ3VlUXAxNjE0TUd6bUZVLUU0aVBrQkpERUxqOXRuUllVTzFpRzZwdzIyMnpzWGxBWmVkdlh3OUZJVGp6SkRr?oc=5",
-   "data": "2026-12-14T17:55:26.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "7ulobk",
-   "titulo": "Microsoft lança prévia do WSL 3.1.0 com kernel Linux 6.18 e melhorias em segurança",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc0Jhek5GQzVMVlVJc2NQZTlSNldXTnNUMEU3RkFucUU5d2M0UW50X3ctYmJQZ3V5TmpmWUlMTGkyUVJ5REtENHNsRjlyUGlLMUxYNWktNzJjdnZhNEJzUnBXUmVYM0JKQnR5UDZXTU85OEY3NmN3VFhRWjBfV3JzbmNNWDh6QWFudC0xY0dHRmFhNjg1VmlVZ29fMFdOQ0dVMTB4QzNLa2hTSERHQmc?oc=5",
-   "data": "2026-12-14T17:42:48.000Z",
-   "cat": "Lançamento",
-   "empresa": "Microsoft",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "r5crxv",
-   "titulo": "Justice lança trilha completa de “GTA VI”, com 51 faixas e mais de 3 horas",
-   "fonte": "Mix FM",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rMU1fV1FhWWktYkQ3RUJDWTFqSVByUTlIcUlVNkhFemFvZlRGbjQyWWhEZ09ZSnlkemFROEliZFZ0b2lZdnZERG13Nl8xWXgweS1rbC1HcXBqM01OS1J4V3VBRHAyNUNOWVE?oc=5",
-   "data": "2026-12-14T17:38:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13xdnen",
-   "titulo": "GTA 6 alcança 60 milhões de cópias e está quase no top 10 jogos mais vendidos, segundo agência",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaUh3Wlpici1TcmRaeklMd1dUZGprWTViTlhvcWNEQmtuSGl3emRaX1pmTWl4N3NsVUs3QUdWcUZpelViS3pzbkdhY040ZjduQmFjX21HOWI2YjB6X3NDaG4yeTc2S1hyUUl3b2VZN2EtNXRsMFg0bTczNk1SLS1nQkhQSVFaQkYyWXdKSHBDTzk2emRXVjM1WTJYczVVZmRLVndOVW9yX3hGZnhOcktPdjlJWDcxWEplTzVpc0NYRzBhb1BKeUVhOWEtdFdldDhxTnfSAdcBQVVfeXFMT1B5eVRHdjl3SHAtd1ktc3FlY1VfWllUYVQ0cmNpM3dUNThqSWZVMzRiTTBuZXdfRlNOdmJNSkl6VmlmcDdQRUNlVDJSc2FheDNkeDZhWmZIYWk0RHZScHdYaGEwOGpaZUxmYjhnaE5HMldscWlzWHNzQmk2bHQ2MWk1ZWZjU0VRZUdyQVpDZ2lLRTBxUmpnaGF6cUYwandHci1oUllRNnotekY1MndZVW9BdWFwVE1kN0xJWG1fWk1GNDdIN05pMzVVWGNrN2llelpCSnBIZjg?oc=5",
-   "data": "2026-12-14T17:30:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "nrs6l5",
-   "titulo": "Bancos do IPO recomendam compra de Anthropic às vésperas da liberação de 303 milhões de ações",
-   "fonte": "Gazeta do Povo",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZUJaeUV6VXN5cUNkVVp1dUZLTzYyZl84RlR2Zk5sdWJaUzViUWxxVTd1QmlCZjRXMll0djlRV3JGQ3dWLWxZYWJkaFd2U0VPbm9oNUwyUWtGNl9xQ1hWeTVHMk5mbi1WQnFwZWc5LWZtVk5jN2J4ZzA5dUZyNnMtNDM3SWJ0Q3ljU25Na1V6MllMS2hNZVc2TFZGZ0lMLW45clhtNFE0eHdSYjFvSXJyRWVaLXlpdTEwcFpvVldsUzJscmRneE9iX3NqckFZZDVE?oc=5",
-   "data": "2026-12-14T17:25:00.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "o07wsy",
-   "titulo": "Travis Scott, Rockstar e Nike: o que se sabe do pack Air Force 1 Low GTA 6",
-   "fonte": "D24AM",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVHRTa0E5ZWtJUVVGR1NKV2E3SkZlalNQU0N4ZHdfTFhlYWtveXFZNVN6ak14TVpURkNpOEthLTVrTkYxekxXOVFqV1dLNzhYMDVpTWFxMkFCVTgwVm1rMnRPMjVZOS12dkM2LVBsZUlhbkRYTWNiN05vNTk2eGEyalpXd0dmTnI5ekxyOTV4N3N5V3oyYmxVWUlueTVCY0ZONEE?oc=5",
-   "data": "2026-12-14T17:21:55.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
    "score": 6,
    "marco": false,
    "avisado": false
