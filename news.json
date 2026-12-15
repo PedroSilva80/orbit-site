@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T13:00:31.697Z",
+ "atualizado": "2026-12-15T13:30:31.436Z",
  "agendaCal": "2026-12-15T10:30:34.484Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
@@ -90,6 +90,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "16dke5",
+   "titulo": "Copom vê risco de juro neutro maior com pressão fiscal",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRmNlYV92ZllTcDlHTkE3WFEwSU8zLWt0WlRsb3dWaGJGN0JrSXJkdXp6R0ViLUNBN3V1MDJoeXBGZXRzYk5tZkRhTWpITHNoU1dvWlJyVkR4b1RsLVFSN0pvQ3UwbnFTQmxZYmhGaW1oVTMwSUtiSmpXQ0FRU0t6aGdscnlTZlJEWG9iRmxwbExHblhS?oc=5",
+   "data": "2026-12-15T13:27:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ss25da",
+   "titulo": "Ibovespa vira para queda com BC e inflação no radar; dólar sobe a R$ 5,77",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcUpRUG9XbmZQUFBvNnNSWG1PeHZ3Zlc2b1hFdWMzU09IRlY1SWc2cHEza0oyak4wUmsxTkNtdjlwdkdhbk1xTXdnZXZHMGExWXVVdUJ2YzRFYm1zYVM3dmhYY2pKdzFMMkVzSHE2TGlRdW9CWXNEaVg3YlJ2STdzOEEwNlVDOUtYNkNYaDBuQXJ1dVdQUzhucWE5dVRmWUlTRWJlQTNR?oc=5",
+   "data": "2026-12-15T13:20:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1sv9zqt",
+   "titulo": "Ibovespa abre em queda em meio à ata do Copom e à reunião de líderes do G20",
+   "fonte": "trademap.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wVzZwMFNicXhSZDhWZ09ZcHBfaGE5Nlc4YXd1N0RsSlREOEYtbEZORFZrR3g4OXE5bjQ4YWg2U3FIemJtTU15MEtIczk3c05DbFNDMFdpbDY?oc=5",
+   "data": "2026-12-15T13:10:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "xjxafh",
+   "titulo": "Denzel Washington investiga o desaparecimento de uma mulher em um dos suspenses policiais mais injustiçados dos anos 90, na Netflix",
+   "fonte": "Revista Bula",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVzBqOVl5U1BTQnVsR1drcG9UZlJqWHJxNU5QZXpUX0kzcDRxeHkwZmJBbjJiTExtWUQ3eldIaS1YeHJfeDVmd1VaYXhISEhsMXZwRnVEQzJRWEhrTm5BN2ktQlMtX2NHVlZ1T1RibTBtSnRaRGNmNGtETmdEM3JrODlWenE2SWRIWnRPRmo4SHIzQU85LVFoaFZOdElheG5zX1NHemtGNDhuYzg4ZFhTOXdIN3J2aGFWeFJ3WURLVWRFSF94XzhiM0E5c0dxalptbWpkSjNKdzh1Qld3VHFwNGp4YzhYRE5EYUhrQm5OTi16LURTY0Y2YmN3?oc=5",
+   "data": "2026-12-15T12:57:41.000Z",
+   "cat": "Risco grave",
+   "empresa": "Netflix",
+   "score": 8,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "um9lv1",
    "titulo": "Juros altos e inflação fora da meta: os recados da ata Copom, do BC, para o seu bolso e onde deixar o dinheiro em 2027",
@@ -388,6 +436,18 @@
    "cat": "Regulação",
    "empresa": "Meta",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "13xhdxu",
+   "titulo": "OPA do Santander: banco prevê concluir operação em 2027",
+   "fonte": "Nord Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRjhmM2R3RnVDcmU0NjVKTzZHX3E5b09YSGtTNG41aC1rLXljM2JUMEFQa3gwQUtHNjFPYmQxc3daVkpISlBVaG9XdGF2V3oxSkhsbzJhVmo2elR0ZWJnSGl5amNsREtJR2R5alRUaGhDTWdkaHZDUF9VNGlYeEV2N9IBhgFBVV95cUxQeG9YMGFnTi1LY3lTR2VPMTV4N3JRYS11WDJaOERXY1QtZTNGV3JVazVNS1BJbmtlX1B4a2FSQjY0RnhPM2VRWDFlRE9oTWx2djF4ZkRhT0FSMHFzbmlQUnZfd29WZlNybTVkT0dXNjNJelVzRHFwWXRzdW5YWWRXVDB2NzJxQQ?oc=5",
+   "data": "2026-12-15T10:57:22.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1833,66 +1893,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1d84s47",
-   "titulo": "Ibovespa cai com piora das expectativas para inflação; 5 coisas para saber antes de investir hoje (14)",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nRmMxNEk3bTJhMVQ5SjhEUThRQ3pPaW5Sc2ZyM0NYZ3pUVlN6bzF4YTl6RV92LURUVmUxQkN1REhsZkdZdVAxUGJOU2N1UEtnNXVkQWI0VVdXWE9iV3d0WEhjVUxSU21HWFpsdkpLZw?oc=5",
-   "data": "2026-12-14T13:13:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "c8to2r",
-   "titulo": "Ibovespa Hoje Ao Vivo: Bolsa cai com pressão de VALE3 e preocupações com inflação",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQazdPWVJEMEdaMWRrVkJQSTJheHVVYjJvbldPRnBfN0dqVE0wcVlBQ1NQbERWU3E0NXhvT1hnam1fc0hSZG9iOTd2QlMwN0VMMjRxQTdRaldkQnA2bExtNjRxemNjeEI2blRhZldvdmY0R1A0RzVRUVJTem1jSmRqZVhobV9aS3MySmY1SU8waw?oc=5",
-   "data": "2026-12-14T13:07:14.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1g5jfex",
-   "titulo": "Fred Vasseur deixa comando da Ferrari após quatro temporadas na Fórmula 1",
-   "fonte": "LANCE!",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2l2aXhfNXZfTGJTTzN2ZEhuc2RoUmkwcFBRTC10ajViT2lLT2FaRFd3R1pjS2NXNTVuUWdicUxlNTB2UWhUZzJjelBSVTdadmR3UHdrM1F6QzRua2xDRU1OUTZpVU1CZnR6ek5kZktGX29Dek5veXRFbmI2ZXI3WHA1NW1zcFUwSnNzY3ZFcWh3VUwyd05rWVNtQnpDcEx1V1h2aDlxVFZPOE1PdGFVbjEzQQ?oc=5",
-   "data": "2026-12-14T13:03:04.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ylqzx7",
-   "titulo": "BBAS3: Fazenda diz não ter informações sobre novo presidente do BB",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb3VTMW9zUDBrYlNvZk9qV190MFVDS3BCUzlONkd2a3FRV3RaekdJN2N1LUFVSVRfeDc1QVhySE9LMlk5dURXcy10YTk1VFhfOHllQjI0eUpYcmtJYkcwNXdUTW9hV0JmSzhVUzBiVVNGZXJJRjdmUDFVeTM5a09EN3ZITFHSAYoBQVVfeXFMTUZMVGxWaWNsdzBPdk1zVlIwejBPWWNkYTdGTzFKalBBRnlYcVBZTElPTHRpQXQtOXY1UmtucXVJRWFNRnEyUkhSMDQ4QVpzdG1sUl8tazdMcU9sRXBvZXotcWFvYUVWWlhOSjdxZmQyQUJLYXo4Rl9xVFltM19CWTVHM2VQMnNtaWl3?oc=5",
-   "data": "2026-12-14T13:00:12.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "h93mac",
-   "titulo": "Cade investiga Meta por prática ligada à oferta de IA no Brasil",
-   "fonte": "Business Moment",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOUdTNzR4d3FqeDZOVkM2ODl4U0hoLTJDTThnQ1VveUt4eEwyUC1nc3d6LW5OUDB4VzdxYmJqR29tT3pwV1QtQ1RhVENDMGRSbkhUTjRNdlBVTEI4dU15Vzk2eUNnMFVfQXdVb1lZM0ZYdjBWTmVidW1zeWpxRkY3ckpKRHptOFliMHdNUG9iSHRsY0lqNFlwOEl30gGiAUFVX3lxTFBrd21mSjBWUGUyWW9PY3d2Y2wwRkotSnJBcnlOTnZyRUQzdWxra2k5Ym1FdVBJYU9XVHNydHJLMXlsQ3lwTk9xeG9nN2VHUzVMWk83Y0M4dGFLSXZvX3BJbHFQTDNuWHBPaWlaYUNoTnVQazBVc2c2STNDRWpEV0Nka0hfN3BnV3lZWHdQeVlxUE53X0tLcjhMbDM2YVM3cUx3dw?oc=5",
-   "data": "2026-12-14T12:53:49.000Z",
-   "cat": "Risco grave",
-   "empresa": "Meta",
-   "score": 9,
    "marco": false,
    "avisado": false
   }
