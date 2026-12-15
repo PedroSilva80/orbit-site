@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T15:00:32.547Z",
+ "atualizado": "2026-12-15T15:30:26.859Z",
  "agendaCal": "2026-12-15T10:30:34.484Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
@@ -90,6 +90,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "bufhox",
+   "titulo": "Gestores elevam caixa a nível recorde e apetite por risco atinge mínima histórica, diz Itaú BBA",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOblpwQ0t2X2JTekc3eWJDdVZ6THdKY1N3OU9UM0pWZTNUSDlaX2ppbjJrZmpJN3JQSWlSR0lPOGh2SU5JZDJkWHIzdldKRzhhS2V4dUI0RWtyR3FsbmtUNGdaSjhSZFBnX1RoakppWU1wancyOFcybUhreUNwR1RVVG53WXhnZG5naFhyWklGeEVfOUJNV0kzcFVMRV92enNTOVloVjNPa3NlZkFtd0VhVDh1MENseldwUDV6bjdqUWhRR0lPRnpXdTVzTU1sZENaS3BzWkNweWNBdUVVUzBMaWlfQUJxLWvSAfYBQVVfeXFMUDhLcEVYX3ZNVHlaQ1RmdFN1V2t0dmk3dEJlRU9XTlU3aC05Y1UzUnBQNGFyZ0ZTRnZ2OWdFZ3djRzEwUGxPV0tyTk9nWnVMMVNzQ2FwT1BjcHJ3WW1MZWFFYmhkVnJNdDluTHZQcTZ2TGIzZFRLT2I0X2hTc1RNaUFsUVJTaXZiV0tMZnRiZG1yTmk1LXZTM1hPeU1YVTdmSjN2NU0yX2wxaGNYNXRjQVVFMkxLTUo5cFlTTTJZTnF1ZXdIenR1aWpqdGV0YW44TEFEUFV2a0F6ME43SnEtVi05WmVKM0U2VFh5TlZ1T2wyaEVpTUh3?oc=5",
+   "data": "2026-12-15T15:20:13.000Z",
+   "cat": "Movimento",
+   "empresa": "Itaú",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "fknwcm",
+   "titulo": "Meio-Dia Mercado: Ibovespa operava no campo positivo após inflação dos EUA dentro do esperado, enquanto Ata do Copom mantém tom duro sobre juros",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSE5scnJ6eTJzUXBvOS1jZ2xFUXdKbk5rZGVXRFgzMTNoNlFvek5BNkxYZEkxTFdGcTRKS1JxWnphU19NaHNEZUJrdlltenJyTS1xeU1Hdy1FbnlKVW1BWmt5eVhRbk4xWl9zS0RGQW5CTU1kYTU4OWNVaFlKb09KY0phNWN4OVlTc281ek9tcFA3a1RnWV9fWEtUTW44dG8tR2ZJNFRSYnRwUjdVVlgyVzEtOHdXaUlnNUQ4NTRxWjNhSHFnMUUzUi10NkJxajJHS3FrbGh1QWhiTlBOaWNiejg5aTVTOEM4Y0tBZzZmMVY3SHhKbWs2T25nbUxqQjZ6Y0M1dWRFZGFfQQ?oc=5",
+   "data": "2026-12-15T15:15:43.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "de6u6c",
+   "titulo": "BC mantém juros elevados com inflação acima da meta em 2026",
+   "fonte": "Tribuna do Paraná",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV2Q5bGZNRGl3WDJ3Z2tTQUVGWU8zWnN4cHp5d2tOaW42eE9LcTlyYjU5Z2k5OGdvSFEwSzZ3c3dzbTBrT0FiVEpxT2xJNVlRQWs2NDhMUHFsdXhteDA1cFRIQVUzcmVfVWRSRkpMTGdHZE1ZUW5BaGJYdE1iSlRBQ1k2ZzdGaDVfZkZSX1AyNDNSejl4cmFnVmExeHNRWWVEZUtBRDJ5bVl0d3ZTdVNzOEl4WW05UlNQejlSNNIBwgFBVV95cUxQLVc5LTFrZlEtN05qZk5yeWRMa3dQb3laakR2NXpMYXlUdmd6RkNfbDJCNjVnTTlUZG1qMUxHdm9IRks1RmlVbkJwUnF3WDlDVkdqdzVyYXE1Y3hNbFVOaDc2ZzdmQUhOWTB4V0g0U1RHd19ueDlQcTZGME9hNWJZalIwbTdSVDFuRzdiTmo5NGhZTDZ2WjNXbE0xRlFxZGE3NEVzLWpDMUpSVWhtaHBpVDBQeW1TOXNUcTNBZ05VUExadw?oc=5",
+   "data": "2026-12-15T15:07:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "9w4vfz",
+   "titulo": "Cade avança em processo contra Meta por possível abuso de posição dominante",
+   "fonte": "SITEPD",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ0FrT3A1NW0weFdIX2NGTmRTSlhlQWRLZGt0QnZHVkFvU2lQNHlzVDJscC1pTjlWYWlhbHhJT3F0b2pFeV9RbXpCT1NwTUFyem9NZ0xLWm5aQ3FSQmpOOXNza0VkZHpWcTctVUZidHV4aVhfQUtYdkZseHZVWnZJSjdTdWlMSWZzVkdwcWZfZXdTQk01WHYyQ1NJU2xSRGRldHJ1REg1WjBHdkRHUkE?oc=5",
+   "data": "2026-12-15T15:03:35.000Z",
+   "cat": "Regulação",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "qflbwt",
    "titulo": "Junta Comercial do Acre não localiza 54 bens patrimoniais, registra BO e abre investigação",
@@ -971,6 +1019,18 @@
    "avisado": false
   },
   {
+   "id": "1lmalow",
+   "titulo": "GTA VI: Rockstar explica escolha por uma história de amor",
+   "fonte": "Combo Infinito",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY0prRmFMYTE4Vi1jbjBZelZoaFY4a29VcFNJNWd6YkpNMGNJd1o5dkFLRjFqM1BPbjJTZ3ZwbGU5Z1ZSTU1BWXY2bGpxNWd1dEMyTklNcnc5NW9IMWhsUkdkTzd1dG9icnl3VG9CRXFXWWZibXF3TjFFb18yblE0TW9SYWZpc3Ric2RITDVXclBpT1hRRjZzUVhR?oc=5",
+   "data": "2026-12-15T04:50:35.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1abhv99",
    "titulo": "Cade abre apuração contra a Meta por favorecer sua própria IA no WhatsApp",
    "fonte": "Acia Araçatuba",
@@ -1645,6 +1705,18 @@
    "avisado": false
   },
   {
+   "id": "1rzex69",
+   "titulo": "Cade processa a Meta por proibir chatbots de terceiros no WhatsApp",
+   "fonte": "MacMagazine",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLTVmUGd2RjF3Y0EzYWxmQ1NKSUszQUJSZjZBWGZwcm9GQkU4NWpzSnBKNXE5VG55TmF3ZV84YmZiQXhaQ3k0RUFTR19fa0czMWFtNmU3MjM3VEhja2tRMDJvX3Nfemkwc05qSE5wZEtOc0FITWJ4eGMtV204MmJYMU9HVUEzazZXaDNaTkp4V0h4QVdOX1hWRWVvaGw2NjN2U01DU1RBMDV0ZVZ5Q0Vj?oc=5",
+   "data": "2026-12-14T17:59:19.000Z",
+   "cat": "Regulação",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "n3s26u",
    "titulo": "Google lança agente do Gemini para disputar com o Muse, da Meta",
    "fonte": "Exame",
@@ -1777,6 +1849,18 @@
    "avisado": false
   },
   {
+   "id": "eqypiv",
+   "titulo": "Dario Durigan descarta compra do BRB pela Caixa",
+   "fonte": "Agência Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb2JFQWZzQ3R1bEFqSGJBSUFGVXlqX3M5MVI2YktuN1lBcEJEMnFVTGt0MkFHSWhHckM5em9tR0VqWXBRWlR0Q0xsb0ZTQUxVSW5pSUd3UzZwYTctSkZPZGNZdjVMVUt5Vm5fMllPbjhBc1Vpb1pYWm9SaERVcHZFd00wWkFmQjlpOXZ0RkcxQ0tUejkyclZyNDV6THVNZ2x5a3hoZnNaM1k?oc=5",
+   "data": "2026-12-14T16:59:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "19uyut5",
    "titulo": "Fred Vasseur deixa o comando da Ferrari após temporada de brigas entre Hamilton e Leclerc",
    "fonte": "A Crítica de Campo Grande",
@@ -1809,90 +1893,6 @@
    "cat": "Regulação",
    "empresa": "Petrobras",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "b3m3e0",
-   "titulo": "Startup de banco de dados ClickHouse mira IPO em 2028 após rodada de US$ 500 mi",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPamJ4WldUcjlobmcwUk9aT2Zub0NmVlhjVkZ5R0RnOW5IVnJFSk5ReEw2NUdhWjFWTjhIUDJIdmVZTTRpTnNLNTF1SGlLWUdCUE9wZ0FPTDgyYnFmMDQzY0x4UWVoV2hvWTJWRUc5dG8tdE9lV25WNWhXTld4WF9fRFRQdUxtR2EwZTdHRU1BanBpUmQ0cU43S0VtXzh5cF9CNnl2MjJ5TmMxY1lrN2x2RGFmRXlaSjJjWDYxWWZzT0NWWVR5VjRpMF96aVZwbms?oc=5",
-   "data": "2026-12-14T16:30:00.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "dg9380",
-   "titulo": "Inflação deve fechar 2026 em 5,2%, acima da meta do Banco Central",
-   "fonte": "O Dia",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT2lZTWxWOVZrT2lXWXhnc09ZcjJTR0ZJZDJ6WFRleUNZVGNZUTlpbXVIR01uZ3NpcEhIQ3g3OTRTV2V3Wk5LSkFHOTlCajFkMzdVbTN4SEx2bnRJTkNsSDNIQVotYU9nRnNCRXFYRUhQdl9PQVBmWlJwZDRGR0VFRkdwNGdBSElQYkN6THh2MVFHdnUzQ1hLM0VySWdkMGNkbUppZzY0Tno2MkV2T3R2Z2NseWR0QdIBuwFBVV95cUxNQTdtU0J6NUZ3RERLdHYwVHZ4U0l0cFUxa1I1bC1XM3hPcHB5VXRkeHlEakY1Z1JPQjk5QWZJSU0wT1FjUlNLZElrR2F3bXByZnVaMlBCQUd4VnNvLWszNHYtUXpITDlwcjUzWU01RVpyaC1Kc0NZRlRXUFFsZU40T251ZXdnMTQ4UXlaWHlUakRGc1I0LUpHcmZ5dlVSbzFJcmliVnVhZmJud185dzBjVnMxRXVENjRmSnQ4?oc=5",
-   "data": "2026-12-14T16:16:01.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "12ml4l5",
-   "titulo": "Inflação prevista para 2026 sobe para 5,2% e rompe meta do BC",
-   "fonte": "Tribuna do Paraná",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVUwS0o3dEh0dURFakYyOUZlUzdyUF9NbThKWk1aeWZfeVhlTzluR0pOR1ZxWkhfVHdGcWQxeTRpUEI2LVhvOUs2eTFRcU83aElUN0U1QmRGSWdEc2ZjTnBfcF9JUWZIdXBEYVBsNENVeDZnOS1zdjM3dFgxTVNFTS1pNnQ3aTY4TGtwMzhDZXdvUjRRSnptRTNGeGE4V1o1RFpkMHRIeXJIWVpU0gGyAUFVX3lxTE5SSzRfaDAxamF2ZFRuVk5tdFd4WDdHTlZ6TmdEc1I1MWk4VUFKS1Jrb0x1M3FLUU8zVWpsd0ZCYng3bFRFLXN2cmZfR3pNdlVzalhRUU92YjltTUFoNEtZSVZYYVJIZTZZRi1WSlNmeExxNTdMdDU2M0REd0FZSjZMQjhpYkRWQ19ab2lITjQ2djBLRHV5QldfNVFLa2VxcjR1c19HMHYwM1dGNUg4em9ZQlE?oc=5",
-   "data": "2026-12-14T16:07:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1nxa2tm",
-   "titulo": "Kerry King vetou bandas na rádio Chamber 106.6 de GTA VI e M. Shadows suspeita que o Avenged Sevenfold ficou de fora por isso",
-   "fonte": "Os Garotos de Liverpool",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdzFlTW8xSnFEdGNxQXdYZWtuYjRvU08ybDBWd1UwTlRHd0lQd2VzMDBlU3c1bXFwX0NXb0VIZHdEN09qLXdTQjZXNUFzWVZSS1RNZG9sTWhIQ000ZlRQSmR4d245ekhfVzY4Y0hxWWVpa3JndkZ6bnhUNDg5a3VfdXYxd001eWZiZGJ0TWRB?oc=5",
-   "data": "2026-12-14T16:05:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1nnyg9t",
-   "titulo": "Strategy compra mais 500 Bitcoin mesmo com prejuízo de US$ 24 bilhões",
-   "fonte": "BitNotícias",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNFNUWHdOU3otaFA3ZjhMcF9NT056Z2o2YlRicWlhQno2c05WZWpCcl80U0tIV2hMR1piMUNVMjlSa2Z1XzRtM0U4eWJ6NkNyeHN2RWtZN3NUUGVmNjhqdnlYMTdTWGNXUzlpZ2hRZVdXaFpXUEFmeTR3aGlsWGZWWGxXYVVjbVY4dHRKUQ?oc=5",
-   "data": "2026-12-14T15:57:21.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "w31y52",
-   "titulo": "Vasseur deixa o comando da Ferrari após quatro anos e Vigna assume",
-   "fonte": "Jornal da Cidade Online",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVV8tZzNBY2RHZG1McHQzOTRERUwtT0JPMGZBUlZCbTlrYU53NEItQWNrYTBCcmhHUkh2OWVabGwycGdfWXpCdnQ0LVFDNDR4ZWFnSnM0VlpGYVh6Y1BoZWJuLVN2N28ydTZVdExiRVE3Q0MxazBkUmIwQ1c1RC03U3ZiUDB2ZmR4QzVfZkRsdlpSajJQTmZ3TU15ZkF6RV9ESTRJMkQ4Ynp4ajN1YVFmT2VsVmRfQnptNUZGVHdR0gHDAUFVX3lxTFAxR3ZLcHNYV2FFS2JyRUt4cVpPd2w1VnBibFg5Qlc1b05mSWpIckRHcmFjS05lamIxWjZJNUNDR2pubjhPc1B6WUJTOEZ3bHI4RWdVdEZDNi1GbDBGWkdhMzkwX21UR0Uwbl80N0tPUVBvcFBqb21BT3pDZEx4QUQzZWNpZGRXQW9OeUlPOXNYbFhfQTU4QVJ3bHFOb1RJQUlNeWlmT2o0b0ZCb2N0dEtzdFdIR2xMWTNaNGE5emY2dVhhTQ?oc=5",
-   "data": "2026-12-14T15:45:00.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1btc0pu",
-   "titulo": "GTA 6 impulsiona números de jogadores simultâneos de Red Dead Redemption 2 e GTA 4 na Steam",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSzVmZTJYLUdEOVNKZVRGVnpwTnRFYTNVNlBkR011bGo1YXJ2MWZaVUZvWG02T00wdXRaYW1zRXRJWWFJZFZYZzZ0ZXgtWXZVX0NFaC1sX1doNXRFLVVmblNCN25SclVBb1hXTkx6OG9TYVpEa0pYYWF0Z0RudjVTMzl1VE03YzdFc3Nxb2xFblp1SGFvd2VHREM4OG9ITFowakc0Uzh5Q0V5UktpdkFzTEZWWEdyalJoYmQxUFVGN0ZNZE1tX1NtOVV5QWlfRkHSAdQBQVVfeXFMTUxJZ1hocDRSend6bHB0UVBOejItNFVqcWF1WmJsbFhTSUViSkZiT1dORzNjU1c2ZHdmTlUtS0dMRzZnTDVSdC1FR3dDVmNGenRmYlNzc1pBSTJZcXN3dnhmZTBIel96YjBxWHA0bkZnZkJTSmhTaXROLXNqTDBOZnNfMENfUXFsZ1QzSTBJVXBNbXc3MEdOYW1paHdTRmhORW5pNGp3X2lzQlhfTXR6QU5xQ2VSaUlqdmR6LXJXOHB1VDdwMUc4blV2Yk4wMzZ1ckVWWFY?oc=5",
-   "data": "2026-12-14T15:30:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
