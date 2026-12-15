@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T03:00:30.826Z",
+ "atualizado": "2026-12-15T04:00:30.024Z",
  "agendaCal": "2026-12-14T22:00:45.798Z",
  "eventosAvisados": {
   "dig|2026-11-25": 1795600834137,
@@ -366,6 +366,18 @@
    "data": "2026-12-14T21:16:47.000Z",
    "cat": "IPO",
    "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "tg7cjz",
+   "titulo": "Água já vale mais que petróleo: quem a controla, controla o mundo",
+   "fonte": "O Brasilianista",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTUFZbTVjQ3l2bkd0T1VaWVhSSDQwb0xFclEtWlRvM1FLV2dQbjkxUjJhTC11Q3FZR2Z3cWUzTzBPVS1BTXlrTzJuMlRKZ1B4bWROQ0FpOU9EekVFbU1vZEU5RHdXWDJCYjBwcFgzTG9tb0hQc2hEQ0JUZWZkWFJGQld2WUVSbDlZR0xVOWpPWlBVdXVlWXpHazc3dk1zdzI4ZlZZRmMxWUlGNHhLNUE?oc=5",
+   "data": "2026-12-14T21:00:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Vale",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1873,18 +1885,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "mefbe",
-   "titulo": "Após prejuízo estimado de US$ 90 milhões a Disney, novo filme de Ridley Scott vira o título mais visto no streaming e supera 'Vingadores'",
-   "fonte": "Diário do Litoral",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNRjhZV3FjenFzWHlGQ1BWZnhSSDJLcVk4S09IelZEd0M5N1VSQlp3Y1ZuRGkxUC1iUzFaX04tQm00UkE1ajJlYkt5M3FHYzhmWWlSQ2MySmcyVEQxNVlXLUlsVC0xX05rMlN5MjBlZmstWEpxSmx0QXZKUEZqQWFrSTBRZTh4YkJwR1M1dXJvR1hCZGREME1Sb1EwWndMWVBIVGwtZzJtbUVRcHZMU3BhNmh3ak9PS0ktT1pLV3ROMFl5QjNWMzk1cGROZkJJZ2dGM0hVVVI5ZmhBeUxyV2ZSdkRQbVVYZndWSk5QVWdTbG1UNXFodndBa1JfbXJoSWR3dzMzdzZBTEwwYU44R2xzTDR3?oc=5",
-   "data": "2026-12-13T21:46:00.000Z",
-   "cat": "Resultado",
-   "empresa": "Disney",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
