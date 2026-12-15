@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T20:30:27.126Z",
+ "atualizado": "2026-12-15T21:00:30.872Z",
  "agendaCal": "2026-12-15T17:00:34.382Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
@@ -91,6 +91,54 @@
  ],
  "itens": [
   {
+   "id": "ltrdle",
+   "titulo": "Mais da metade dos gestores veem o Ibovespa acima dos 180 mil pontos e apostam em queda da Selic em 2027, diz BofA",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWmpXaWlOXzh5dkpNZVROdkR1aFc3UXp4MWFnMFpTQ1FUcTZIMzg4RnZ2SWVZbW9ER29oMDhKZ2ktTjFkVFBIZDZPNlNFYzBfNE1NSFFMUzZHeW1YUGlQRDZUdFZCLWF3ZWpZc0JjWVpncDhubVllU0VWb2FMNHljVlN5bEVYSE1fcGFTQmMtRWg2aHpxYzNrV2stOUcwRno3MEhNZ1V4U0tQUG94ckkyaGlwb2sxcWV5by00ZUw0YXo4cUxrb0l1NlRfek9oeV95MEllX3plVkRoLWVOUjBWTQ?oc=5",
+   "data": "2026-12-15T20:56:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "plg4rn",
+   "titulo": "Dicas gratuitas: Apple lança série de vídeos tutoriais para Final Cut Pro e Logic Pro",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUUYwb2NlOElKVUQybU84a2FxNEZDb0N6T0FJWUc1bml0Nk13VnJLcWYyNk80Zm11R0xsV0FCZ0RzYVhEelZ3QUtCSk1FRHJ4aThwQWZkQ3JuODdyQzFWNjdXb3k1clV0SG42enF1VUdvelpaUUdzN1N0ODkwLTFoTjc5X0xuS2RUNXRueXlodUVUSGhuU21yaXY4XzlfZnU4OV9tZklrSGRaZi1KQXc?oc=5",
+   "data": "2026-12-15T20:51:43.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "c9hdef",
+   "titulo": "NO G20, LULA COBRA FIM DOS COMBUSTÍVEIS FÓSSEIS ENQUANTO PETROBRAS DESPEJA US$ 87 BILHÕES NA PRODUÇÃO DE MAIS PETRÓLEO",
+   "fonte": "Diário 360",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdzRKZWZXa0pla0VMT2JYdFFvMkpsZnRoRlYwMzBsOGVwbFlrLUs2RTEzd0Zhd19NWmdJX0EyWlZJZnAwNUo5SDE4ZUxUTmRKMzNnaGQ1Q0Ffck1KNXo0NTkwcUlDNmo3bmZwUDFaaURfV05NbDBsVUpKM3NOZG5nRHAxLVRzY0NZMi1ZakdUa1NpS0Qyd1JTM0pBTFB0ZlBZeGpDclBCVkF4amcxQUg0YTlsZmFXUlk2Nmh6RmRXeEFucUVINzhYdUVpMWRjTVp6MUZYYWx4MVNXV3hQSHhxZ0RMWE44cEdL?oc=5",
+   "data": "2026-12-15T20:51:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Petrobras",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "5jpr00",
+   "titulo": "Dólar fecha a R$ 5,771, perto da estabilidade, após ata do Copom",
+   "fonte": "Poder360",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNelNWT2JvSm9PZHlyY05kUFJvVXNTZWlIOE83RE1rbEdweTR4UjhWaVpKRVBYTDBOcWVndkVzU0pXbkF1MXlnVkFPWUx2bVMxeGVTaHhqMTdUX2pBTmQyY0VySzU3Z3JpODFidHo0MHYwX2hnQy1OemJyLVZxV1FvUTF4SWs3V1luX000Qk9FMXNTbE1jNzY4aDBRVEtXQ0NOSTZNY3otNA?oc=5",
+   "data": "2026-12-15T20:34:06.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "yaxe1h",
    "titulo": "DIs longos recuam com ata do Copom e alívio nos Treasuries",
    "fonte": "SpaceMoney",
@@ -146,6 +194,18 @@
    "data": "2026-12-15T19:51:30.000Z",
    "cat": "Lançamento",
    "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1qjpz71",
+   "titulo": "IPCA deve fechar 2026 em 5,1% e seguir fora da meta em 2027, projeta CNI",
+   "fonte": "Brasil 247",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQekhqOEsyekl1T282eU5MRENIc1FKRnFiSGc0YkQ5RkdYWDMwNjZGLTdoNHBhU0IwYW9NQjdSMkZHb2xuREpPMl81OXhCZU5fUEQweGtrd1lQekUtVmVsN2IwejBSc056d041MGF6Y190b2tqOW52dk1GejJlbDlsUmVlNmNXRkhESkhQbTZ1RV9RcTBaS1F4UWVSYTJ3UG5udWhwSW5raUU?oc=5",
+   "data": "2026-12-15T19:49:56.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1833,66 +1893,6 @@
    "cat": "Mercado",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1f9bwsx",
-   "titulo": "GTA 6: Rockstar revela bastidores de criação do jogo",
-   "fonte": "Flow Games",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWFLRl8xb0E1bUFQeDZocjNJdG80SFFRUDJIUTVCMTNrX19XU19Ndkh4R1M1T0ZGU0hyTGJUMkdnOENWSk1rdmdLQlNHcDk0X2owN1REZUxoNWIxUmc5alY4eV9hUmJqQzNGYUpNQjdqYXQxQnhwb29HOERUZ3VCVm5rNk4?oc=5",
-   "data": "2026-12-14T22:07:56.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ms1bh2",
-   "titulo": "Inflação projetada pelo mercado supera teto da meta em 2026",
-   "fonte": "TODODIA",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUEM2cjY0RVROU24zNUZTVm42S0JLYlFBNEM2UEhjV1NUancwS0tOeUhvdmctNHhPbFpmVnRkRzEwcDVndXVGV0FscmpRbGpUV2ljUmsxVmdNY3BNd0s0aGNuYkh5MlFtV3N4ZFlrWUJFZWprRXhNQThuNlhQdXJPc3pscExvT29ZWEEwbTdrT3VzRGxsTUQzNDdYd1U?oc=5",
-   "data": "2026-12-14T22:00:49.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3o5if",
-   "titulo": "Ataque hacker ao Etherscan explora falhas da Microsoft",
-   "fonte": "BitNotícias",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTkNORGxQeE1WUHJJQXJsMTh6Y2NTLTZpOHVIb1BBTTZRMTFDNndWVGhEamZTMTI3ZHJxSGJNTGRQZmJ5STluZFpQMkJBMFd2dU9YNUpWZWtyeHEtWl92YU9leE9SbU5UVWpjYXh5aVVfMVduS0RCdWhTdjF0bFB4MXVucGFkdFgzQkxr?oc=5",
-   "data": "2026-12-14T22:00:40.000Z",
-   "cat": "Risco grave",
-   "empresa": "Microsoft",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "2ne8vi",
-   "titulo": "‘The Witcher’ tem teaser e data de lançamentos revelados pela Netflix",
-   "fonte": "OFuxico",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcG45TGo3VVdOMVRhLU9iZEhySkY2dUNTOFUxQmpvLUVRREhoUnliWGdBMnhER09yb2IzeTNiOFN0TTFOZGtPanRMb1JvN2M4ZnpBRzZPZFdOMGhFaFZCellFaDZ6bWI3VWhrV3lfd2dveU5TYWgtQVE5MThiblJyLUVCbnF0N3JoWHpQNVlVZWFOdWRYallrZXEwcXl6Y3R5T05TaDhsbkpOT1l3VV9CX3VUMll0dUN4dTZTbzJn?oc=5",
-   "data": "2026-12-14T21:50:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Netflix",
-   "score": 6,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "e2h4fu",
-   "titulo": "Kerry King teria vetado Avenged Sevenfold de rádio metal do GTA VI, segundo M. Shadows",
-   "fonte": "Igor Miranda",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRUhadzVTY1FwRmhHejBOQ251X1dSOVloR1B6OWJjZ1RLT3h6U2NlcS1xNzg2OVVNTkVtMVVuTEt0cEtyVFl6c015WUpFbFdMWEJFNU5oQURPUzZhNWxjcTJSdVBtV1NoZHpxNnNYcXJubWphUnZVUFp4a2lRZ1hmN3pYLXZ2LTloUkxwZklYZmhoN0dmWVdYZFZXcVFBNmhSa19jejhnVU5fdi1HQmEwVjRoUnltZEJhREhaUg?oc=5",
-   "data": "2026-12-14T21:49:58.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
