@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T22:00:32.054Z",
+ "atualizado": "2026-12-15T22:30:29.693Z",
  "agendaCal": "2026-12-15T17:00:34.382Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
@@ -91,6 +91,18 @@
  ],
  "itens": [
   {
+   "id": "m3y938",
+   "titulo": "Mercado de juros fecha em baixa discreta com Copom no radar",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVmFWV0Zsb3djVmNLTERrS1RlWFFENTliYmJCWTNzcjRlTi1URWVhQS1Jako1Z1I0TUJvM0RLZVpjb2doTjN1bk9VTW1BQ2ZfdU4telNTSjZWNi1uVWJGZjBEVVhpRzlrS2E1MXptZC1NMXJTc05hd2w2eWpmeXItVG41Sk93OHFPajhDMA?oc=5",
+   "data": "2026-12-15T22:27:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1k03s80",
    "titulo": "Dólar Tem Oscilações Limitadas ante o Real com Ata do Copom e Exterior no Radar",
    "fonte": "Forbes Brasil",
@@ -132,6 +144,18 @@
    "fonte": "ADVFN",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLXlOdnRoZk9YRjQwaEtNd2F4M0dmUk4wR3lIdmlETzhlS2I0VUFSVDlzck5xX0FOdkxTM05MdDNrMHlmYV9PMWtBTUtYWWw2R29vdG1zMjZEVmRqcUl5MzlzbkRtODJ5VWpLQkk0S0NIS0pVd21hXzg0eE1sa01jNGRvZEFzMnVNWUVHeFBpR2VwNEw1Y2pWYzdwd3M5eXk5Z2lUdm92bDB3eVdkeDNXRVpLUFR3Nkg1SDNn?oc=5",
    "data": "2026-12-15T21:42:53.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1xo4bhp",
+   "titulo": "Ibovespa fecha em queda pressionado pelo petróleo e pela ata do Copom",
+   "fonte": "TradeMap",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBN21mRTFQb3RBY0NfRnZuSlhpVU5MNVA5QklhTjVmdl85UnNRQTktNE51d0dXM0Y3b2wxR1k5aHJ6UmhQMDhMdGI5U3ZBSzFXS1FWbFd0Ym0?oc=5",
+   "data": "2026-12-15T21:36:00.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 6,
@@ -280,6 +304,18 @@
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "i6cxr7",
+   "titulo": "Petrobras (PETR4) bate recorde no pré-sal e supera 1,3 milhão de barris por dia",
+   "fonte": "Investidor10",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY1dKalVrbDRXdTJNelJCa1pSbnE0RHVOcjN0SGVKYmJ0QjZUZzBfRGFiWWtLX1U5b1dfTmtiU25ORU51UHoyeDFMYUR5bk1BbWlMU3YycjFZaVROd3E0c0NpWDB0RUtOY1laRGdWajRnUjJ2bzFuWkhHUkp1dFFNbFBQLXhNbEx5QzRNbktCSTl4bDVNekZDMzRfRGxUWENZdE0yZDBUSmtkWUZ6SkkzR3NjOE1JZ1Vqamx2RjhHVdIBxAFBVV95cUxPZGFFaEhmVkhHT0RsOEIwOVUwa0JNRkJGQW5fdGFBMkJiZDlDenVmRFc3RHVsSWg1UHlELWNGclM0NWFjTUV3TjdDODM4RHVzbl83dXpoc3NOQjJIRE9odEZqYVUzWFViUVJDU2xZTU43emxhRmpSNVh2VTd0YXd1R2U1dmVMMW9fNDJFeC1JXzZUMVNJYTF5Snh5c2x1STVRVlRKSHFCZElhWnJYdGwtcVJVaFhBMklvMEFieDJnUkpxaVVY?oc=5",
+   "data": "2026-12-15T20:17:44.000Z",
+   "cat": "Movimento",
+   "empresa": "Petrobras",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1857,42 +1893,6 @@
    "cat": "Regulação",
    "empresa": "Meta",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "t4popk",
-   "titulo": "Governo descarta compra do BRB pela Caixa, com rombo de R$ 6,6 bi",
-   "fonte": "TV Sim Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSDBqR3J1QzZ0VVpzOU5VeE1NbEw4NW5OLVU0bm1MRG95T2JyZzhLdzlYeWxNdFF3UHRnNUlfVTljMm1GZG44ZFRrT1NzZ3Y2cmF5eWtlN2FXLXFtRU9iUjlpZW45bDdneDlVdnhrYzRZUDJmSWdSYktZNWd0QmFjT2k1NVZ1d19kSmM4V2lNVlNfYTRZbTRGMVFidXJ1MDJqUVdfN2YzZVBydw?oc=5",
-   "data": "2026-12-15T04:16:38.000Z",
-   "cat": "Risco grave",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1eeao4s",
-   "titulo": "As 15 Melhorias de GTA VI Após o Lançamento",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVl9uUC1QYlNHTzJSV2tvbTNTeUFpSGNaeWFxWllQYWFSb3NBQS1NU3JmQVRZZjBhb3NPTFpHcXJxLTJkQUJKalREUU5TZHVDeENtOFIwRUlKQVcwRXVqeE9KYnNjMGl0M3dCNWZNRTRGQ1pQRTdnWFczYlZmLVBqSHh0SkE?oc=5",
-   "data": "2026-12-15T04:15:36.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "6ga7n4",
-   "titulo": "Perplexity dispara em valor e recebe apoio milionário da Nvidia",
-   "fonte": "Portal Revista Kdea 360",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbTh0elotcWdac3NPMURUc0RUeUpxRWpBWklFZTlDSTNEZC15cVZNdGlEVUR6ZFlVeGZEQVh4RmZ5WVhJMHVielpjRlBsSnhla1JqZkdDZDM2SHdsSjBQd1Z4NEpmRWJqMGxUamc1UXJBUjVWMTFLUHVwQjYxemY4M2Q4LTdqOXlzRjIwSlVUS1p0OEtmVzlSMTRZQkdNdUx0VnR2VUJuT0VVdmZh?oc=5",
-   "data": "2026-12-15T04:11:55.000Z",
-   "cat": "Movimento",
-   "empresa": "Nvidia",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
