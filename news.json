@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T13:30:31.436Z",
+ "atualizado": "2026-12-15T14:00:34.311Z",
  "agendaCal": "2026-12-15T10:30:34.484Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
@@ -90,6 +90,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "1lz51ux",
+   "titulo": "OpenAI lança Skydive para controlar o Mac por voz e texto",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQWZYV1FWdm9iOXJwbmo5ZlVfYUh3TXNDZm12cC1MVU1iTlVDTkJ6dEpHVXJkTndzN2tZVzBVSFFWZk9MMG5DTlJjMGNXYXhkQ1BOTE9xck11RDhBTG4wVGMwUUFSR1UtV19WV2YzU1RnV1c4cDVKSF9CM0RvUmZQMzZkUFhFVDI5LXNWNGRB?oc=5",
+   "data": "2026-12-15T13:45:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "OpenAI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "fik2ez",
+   "titulo": "Ibovespa em seu menor patamar desde janeiro e tom 'dovish' da ata do Copom; veja destaques desta terça (15)",
+   "fonte": "Empiricus",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQenN4TVM5VDlMSEJmcV9TWlRaQjdNbVdtUFJ0dWlTTFVqQTUzSmJZUVJPZUQ0RnVaNEp6bnZSZDMyV2llWndKZU1yekQtV3ZPODNvd3ZzUzAtNGVJWWNSa2x4WThwSXNWUTJ6REFKZExOYS1WUldCSTJyQXdHX0JXZGJoVVJiMGNmLWEzbFJsME9VMWtXdkZDdno3OVYzdklsaGVaSkZfX2RUOXc2R2dzQUFoTW1pY3RaOUtRUks4dFE0dGNYMC04ZmZIOTgxS3N5VDdDWGdvbWlfQi1nQUxLTGY2ZEZIa1ZVbWZGNTU2ZHU?oc=5",
+   "data": "2026-12-15T13:35:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "3xxgy5",
+   "titulo": "CVM aprova cancelamento de registro da Vipal, e ações deixam de ser negociadas na B3",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOVU3di1INkt0MGE3YnBnRkZuTHBrazl2MzdNLWtOdUNLLUxHRHlXNm5GZ0RfNTVEYzlRWWVReE12cGtDbkRGN09ua0VQbnJ5TUVPZUNiOWlwWEV6VjVfVk5QTTJ4emJlTHNNaTN5RlJwNlFlbnJLVkx3bEdSck5rRS1NaXdYYVkwdDRBOEhqLUhJSG9WVFd3aHBjN28zU3F2ZlNTRTl5cWExcXNpR2JENkYzSjB3WW5pM0RfY0s0UC1xSTB4cC1ibk0zZk5BeUVRQTBTQ3p5RWNUY1hn?oc=5",
+   "data": "2026-12-15T13:32:50.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "1n18wik",
+   "titulo": "AstraZeneca amplia aposta em obesidade com aquisição de até US$ 11,2 bilhões",
+   "fonte": "Revista LIDE",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNnpDVUdWRFJhRFp2Vld4TDdUZDViaGRmSHhtbVZZTGRLazFrRVBNaDR1YnBJTWN1bk4tbTVvdGVCdDVZem5sVzM4OHpqbU1xeENOeWVWekhSZk4zbHNzYmlETmxiYUNpNDBSaDJ6eDdINUZoN25wOWlWYTA3OWtVeXJmbmc2c0UyeFc2RnNWdmMwWGZ0NVRvR0FzMldMQUJrQm8yaW9XVkRrVWxDQTliWVhQQXYzWHh1VEFJdzYtZXFEaTZZV0U5T0REMGRHREJ5ZTRn?oc=5",
+   "data": "2026-12-15T13:30:37.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "16dke5",
    "titulo": "Copom vê risco de juro neutro maior com pressão fiscal",
@@ -195,6 +243,18 @@
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1460nce",
+   "titulo": "Mudança na Ferrari: Fred Vasseur deixa comando da equipe após quatro temporadas na Fórmula 1",
+   "fonte": "Open Sans, sans-serif;",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOX0k2U19xYVVZbTRKTi11MVZVR2JIX0w2YldMWFdoMlJwUnMwX2RZRjdtSzROMlJaY0JHNnJMT3R1NEtndnlrZWtTb0U5Zm0xTks2VlMxUmF5aWtpSVVBenZhYU8yaEtWYThuVnR6VWFjV0NfeVJTSjcxZnN5Q2QyWjAyNDNBT0FvT3hzNXZWVWxGNS1DQUw4LWMxMW15Y3hQZ3JIc1hiSXdYSXlzdG5MSGI2SENYRXcwMkZpdHhER0c3T19OcVVUTHlta3VVdms?oc=5",
+   "data": "2026-12-15T12:28:00.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1833,66 +1893,6 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "nfszk4",
-   "titulo": "Ibovespa cai com Vale e alta das projeções de inflação; dólar sobe a R$ 5,77",
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNkNtT2lJNm5JTzZmd2NSVzB6bmJBQVBEN054aUxPOEVwbVRiX3NLVWQzV2xCcXQ0ZzdudjJFczJ6V0VIcTlUQTRBQnlhdml3SWlTTXkzOHBscFd3MnVnM1pnMk9mZGZobTM0X0gzWFdlRjNLOXNqRGJPcmo3TlkySEFPeU14X0o0UUpac0xVM1BnbjFaaFRaRE10OGd6ZnRFQWtiMVVpOVRxUQ?oc=5",
-   "data": "2026-12-14T13:26:03.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "9arqoa",
-   "titulo": "Strategy compra mais Bitcoin abaixo de US$ 48 mil apesar de prejuízo contábil de US$ 24 bilhões",
-   "fonte": "BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqd1pQQ2t6amhWbEFiM2JJMUxZRHdpbU9LMjk0X0dmNmRxdzJEVUdZZi1fMDdhUF9SQ2plMldVRXN1RmMtc2NERnVobkkwdEQ4OUcxdUM0TVJxcUUta05JR3d6VEV0MlhFXzcwOVBRWFV4cmFZYlpmX3FTcjJWdw?oc=5",
-   "data": "2026-12-14T13:24:53.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "10g2u6c",
-   "titulo": "ANTT homologa reajuste de 4,63% nas tabelas tarifárias dos trens de passageiros da Vale nas ferrovias Vitória a Minas e Carajás; veja simulações",
-   "fonte": "Diário do Transporte",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPMV9ucGdfLWZDNUcxMEU4N2l1NWp4bjlvM2toeHhmSDFLSmFTYzkyRTRvUEdfTVBETk9WSXA1dGM3VkVvSklENGNhVkE1WlA1dkpyVFFrTWlJMm1wV0VLNlFnaDBtRkFla21jWTRxMUdJc0Q1cHZ0WHBQbnRfZU5VaDNrc2VWdTBlYUNxeEpSWEp3bnJpclF2b1d0NEwyUUpzUXVGOVNuWTZXVEwtWVJwSzAxZTBYMkVjNjMwNHdDS2tnY2RJUGI2OXE5a0pidGlnRktyeUh0cnV4N1FFQ2lOdlNKNml5c0dWcjFVY2VIdTNpV3ZzdEkwTi1iMkVub2NiVXFiY283R0RYUHZLRThjQTltOGNwUdIBmwJBVV95cUxQRWNLUjRmcWkwUDRxV25yNU9vZjRkeEQyY2xwTGZSWXd4Q2REX0lRdVlpMXA4NnBCc0V2RHRNcVEycTAxSWl4dThOZEpHX3I5a0xXbTdib0IyVUV3Q3NBNDlBdFF6ekt2b05XRU1zVk5hemdoNDBNajVXdGxpWnN1ZVJBSWNzMENkeGdpSEh0cnFXQlBpRXhpUEs2cnQ5TXFsalJtOWlDdElubHFtX1NkVlhzSkgtanJ0SHJQZHU5WjJaeERzZmRxbzg2WjcwTnlmUXRMOE9ITUxqYTdQTF8xdDd0a2tkU3JWX1VERWs4V29lWVYyMHVBVjk5SFZxaU56a01yY19Ld1p2cGRBTjFWbWlGRDFxcEowbG1v?oc=5",
-   "data": "2026-12-14T13:18:45.000Z",
-   "cat": "Regulação",
-   "empresa": "Vale",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "4ljy1u",
-   "titulo": "Analistas iniciam cobertura da Anthropic com recomendações de compra após o IPO",
-   "fonte": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3pHY29sVGZiTGQ5VW5kM0VpV3l4MDhOZ3VGN3Q1ci1sOWlNVEdQRDlKSmJRUlNQV1R4eWgycWxZTUtmTzZlZURJeWR2QzIza1o5U0JTeWNoZ1REN200aFVJalI0UU5nU1F3R0F0Zm9KRGlwM1JyWU05Q0JnN1ktQzZtMjliR2lFWlQ3MFVWUnFnVWpOdTYyNVd5NHVydTA2QWU2OXhRMFQ?oc=5",
-   "data": "2026-12-14T13:17:32.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ptz9w4",
-   "titulo": "Ibovespa abre em queda em meio ao Boletim Focus e à expectativa pela ata do Copom",
-   "fonte": "trademap.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wQzYzdEdXU1NMRTJteHZ3cDJwR0FEOHFFaW5vcVNZQjFfZTBRWUFwaEx2QjZwVUlfSXg4ejBnUzhBejA5YjNNeFN3bTQwbi16WlMzbmNLTjQ?oc=5",
-   "data": "2026-12-14T13:16:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
