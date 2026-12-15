@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T08:30:26.378Z",
+ "atualizado": "2026-12-15T09:30:26.741Z",
  "agendaCal": "2026-12-15T04:30:25.271Z",
  "eventosAvisados": {
   "dig|2026-11-25": 1795600834137,
@@ -83,6 +83,30 @@
  ],
  "itens": [
   {
+   "id": "8q7wy8",
+   "titulo": "Ata do Copom e PPI dos EUA movimentam a agenda desta terça",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORXdLTU9rQzVHd0U5RnZYWk1BbkgxZXR4cEZyVXlfMjFCRVFidVJoN0ZSbk9CM3pKb2NmeExzamFTczBhY19KUlR4WEVMMlZoR3Y5VWVyRUJ5QnZHQlpWLS00WjBkTmZ3bUZraHJoLXRNZkUweTNLSlFKT1lLUEl6b1JlcUx1M296ZktMaFBuRFhNVW53LWFmUQ?oc=5",
+   "data": "2026-12-15T09:20:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "wht6bu",
+   "titulo": "Tempo real: Ibovespa reage à ata do Copom",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDTWJIVEhIQmN4MFRhTURWQUJvRzkwd0J1VWUxNEFaMW9sV0JwNU5aZTRlYnlkYzBULTdOMzhRSHdqLXdQUVRvalcxSW1Pb0VMNUhUT2JKRWN3cm1iUjA1NFdPei1PeWo2ekp4TA?oc=5",
+   "data": "2026-12-15T09:00:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "10l43e4",
    "titulo": "Ibovespa hoje acompanha ata do Copom, inflação nos EUA e dados da China nesta terça, 15",
    "fonte": "Exame",
@@ -115,6 +139,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1d9jbw2",
+   "titulo": "O boom de IPOs de IA está perdendo força? OpenAI e DeepSeek vão testar em 2027",
+   "fonte": "BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHWDRha0VpMnZuRUp6c25vbVI0aXhpWm80UW5ZeEJucmdNcXVGNXlVSDVCZWdNNFAzU1lEWlJYSEprbzM3Vk9MQVJ2RlhESmhXTEtJRmw2N0tiVGlxRUtXNEVyaUlVYzlnMm9fa0NyVTFuZw?oc=5",
+   "data": "2026-12-15T06:42:44.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 9,
    "marco": false,
    "avisado": false
   },
@@ -1848,43 +1884,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1l0sle2",
-   "titulo": "Ciberataque perturba serviços da Microsoft da autoridade atómica britânica",
-   "fonte": "IDNFinancials",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSkRZdnM0MDJ5dXJycWpqRmtkUXFhRHdwVGgzSUdJbVNNa0x4Z19TN2RlR3JNVU5DRjd0YTRKQXZ6eXhGUkhzNWM0bzJiTlJ6ZVFnRzI0LXJaMWEwMktBQXpiTkNRY1p2UzlpUUdubm9RX2pQcVpSenNTSFdBWjV5TzVnZ3ZnTDk3U1dpb19uX29rcFozQVNHd0pXYUxuU1hKWG9fNmNueW1kYnlYOVcxQ2FoMmt5ajdSQmwtODZma3BreTgzUVVwUWRRZGt5Zw?oc=5",
-   "data": "2026-12-14T06:40:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Microsoft",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797271237654
-  },
-  {
-   "id": "1weoo3c",
-   "titulo": "Dólar cai a R$ 5,75, com inflação e ajuste fiscal; Ibovespa passa a cair",
-   "fonte": "brasilagro.com.br",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONDBxcDFYX2F3WkJYQmhCTE1SVHB0SWVEYXFrU0wzSVZ2elc1VFNhUzFobjRFVUlSSTQtbTNJenFKbjFHdkxrTkdkNFExdEM2MFl0ZjhWTlJSaEVCOWY1dGtxcmcyZk8tbmFfbEQta1p1VlZfU1FtckRaRGcyXzV6b2hFVVpWM0gwMXQxczVRODJzM1NYSk00ajN3c1NWZElITXA5ZEtUcUxnanpGWWJ0b1Jn?oc=5",
-   "data": "2026-12-14T06:27:42.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "45fdry",
-   "titulo": "IPO da OpenAI: relato aponta uma intenção para 2027",
-   "fonte": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeHB0SjFaT0lCM0dhb2hHSkp3cHV2MUo1R1VkTC1ZVllPQ1ZadUtuTVRDcDBoZmczN1NkczRBcjNxdHRFQmxfZlprcEVFUHJFMVMzb0Faa2w3azZKeHBNaWpJYWh2UXQ5QWlQMW1PLWgyNnhIZVJnSV9EMmhKN2swLUVYMG43Mml0U2htQ1JtMnF5MTQ?oc=5",
-   "data": "2026-12-14T05:31:33.000Z",
-   "cat": "IPO",
-   "empresa": "OpenAI",
-   "score": 9,
    "marco": false,
    "avisado": false
   }
