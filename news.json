@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T11:30:28.239Z",
+ "atualizado": "2026-12-15T12:00:38.216Z",
  "agendaCal": "2026-12-15T10:30:34.484Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
@@ -90,6 +90,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "k21a9j",
+   "titulo": "As ações da Nvidia apagaram todos os ganhos desde o retorno de Jensen Huang como CEO",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNjZnSzJSUU1wbDNES2ZicmFDcjZRRUZiUGM2WVpTNUNXODU3d3hUT0daTmRQby1YRDBSbVdZX1kzZTF6aVoxWTNXaVp2Z1EwQlIzMWZoUEJzdmdqUDZ0WWFGeG9tMzRuT3Eyanh1NXpKR2pCbmQtSmZqTVBCV0xQUWdyMWR5b3pWdFlIOUlCQTE2dlFJLVM2NU9uanBNUFJ5dVdCSkZNRWNNNGdSTzdZMy1XeWI5ZFJqdVE?oc=5",
+   "data": "2026-12-15T11:44:00.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1mwawtg",
+   "titulo": "Ata do Copom diz que inflação acelerou e segue acima do teto da meta",
+   "fonte": "Poder360",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWEFIVEVUNURZVkR2bmVPMjlvdURRdk81YXlfRGJ6bERQR1l0QlZhTl9DZFd4YWd1dHhJbFZzVWVzVEk5V2hSb3VMR21YV0lpNXExcWkzdzNsbzJzVF84VFdGa1dWTVo5WktaRExSVlJPeHkxbmlyRnJiV3h6ZGV6TUJfYzdQUzRna19TZ0NEY2tGT3F6cWVJa0lESzNHYWVpVzN1SzdaaUZ4SXdqOWhNb3Z3?oc=5",
+   "data": "2026-12-15T11:35:39.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "m4kiem",
+   "titulo": "OFICIAL: Van Bronckhorst deixa comando técnico do Feyenoord",
+   "fonte": "CNN Portugal",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNzZEeDY3eU91LXdkQ0ZlQVVkN0poOHJuaWwxV2hNVG9XWVpqT1F1VmdPTU0wbVVrSUxlTDdhWVQxMnhDZXotU2g1NC1odS1yam5JUmstVWZCaVgtVHJ1X1VlSEVwSTcyV0l1V2t5RFpSUjNNMEt4c2NlekkzVW9QV0pqZFBPSlBES0RSZk92Q3AzcXNXRGFERGtlYWNDX0VBTmlVSnpwNWYwUXFYbUNYMlpXdWhwSTdDcUpDTVg3MFBlQQ?oc=5",
+   "data": "2026-12-15T11:31:48.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "kls89c",
    "titulo": "Ata do Copom defende firmeza para reancorar expectativas",
@@ -185,6 +221,18 @@
    "empresa": "Copom",
    "score": 6,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1s1efne",
+   "titulo": "Executivo chinês Shao renuncia ao cargo na Lettall dias após acusação nos EUA sobre chips da Nvidia",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03T1FfZ3JKaEN2SXRub2VvUXhTNEFOZl9JNEttODZZZ0tvMjNfaVA1Y21kRGNUUGJ4enFlRE5VVzItMmdkQlRmcDBMWDNfdnpyOG5fX2x2YXdJSWhzcHQ0Z2V3cndWTF85Q1BJNk84NmVtWkNja0NN?oc=5",
+   "data": "2026-12-15T10:20:19.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": true,
    "avisado": false
   },
   {
@@ -1843,54 +1891,6 @@
    "data": "2026-12-14T11:21:07.000Z",
    "cat": "Lançamento",
    "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1cmxqui",
-   "titulo": "Fred Vasseur deixa comando da Ferrari em meio a tensões na equipe",
-   "fonte": "Tribuna do Agreste",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQnV0b3EyUG1TaEE5N21FNXFqdnBYaW1NY3ctVHMtOGNCRkt1dzhZYnNnTTJmVlB1Z0J2anRETDQtUFJvNnFDZk53TzhGQTR5RnlqTzZqRWpUaE1ibUdOMVcxcFBHR1BjS3JuYnpLbkNpVFRLaXFhc1VxZ3VLMGpQRENpcVFFQi1IZlRMcDJLQy1mQlVFN0tkckNVclBHaURzQ3NIV29UMzZYUkU2WTJEUWVuWEVCNlFyUjVKVHU0WDIzLWNVWVFDaQ?oc=5",
-   "data": "2026-12-14T11:18:00.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "153fqub",
-   "titulo": "Fernando Bezerra vai renunciar prefeitura de Acari em março",
-   "fonte": "Saulo Vale",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOFg5ajdYYU83bmI5blZ2aDZGQ3lQb1N4RVFZTEVqRlAzZHpmV0RWMVN2QnB6M2xHdHlhenMtaHp0d2pXNENtRkR2ZXFCLW1NN281RjVWNXZ5SnQ5bkkwMkJNcDNLWlpwOElCTHRHRUF1ZUlXeDJjcjdPeG5jSEhqRFZXNVA5ZmxyUThyV1pn?oc=5",
-   "data": "2026-12-14T11:15:00.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "c112ft",
-   "titulo": "Wall Street aposta forte na Anthropic com o fim do período de silêncio pós-IPO",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWFRuZkhnYXAyTjVmX3BBVHFBeFR0Q1pXX3hfMldlc3hPUTBSbmkxSEsybmFMWXROLVM5Yk0xNDJKSmQ4aUIxdnhKVVhfLWVleVNqTy1KQVkxVWFyLTh5TkJST2xtWlp5WnRBSVlOWWR4OW1CeVc0MXlLZEhxY0JDUWNsSzM4UU51M3RrZ1FVQ1RyWHZZSExicFd3ZHp4UWJ3ZG1BLVMtRE9OU2lwWnVNSG9yME5EYnNGQUE5U1MwdEhOOEFuVGk4RUNsSUZPUQ?oc=5",
-   "data": "2026-12-14T11:13:00.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1yziala",
-   "titulo": "Cade abre processo contra Meta por restrições a concorrentes de IA",
-   "fonte": "Poder360",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcE40V0Q3UzRZRWNDWGJmdkRIQ2pRMXFSampDZWR3MjdFUEtKVjFSWHBkOHVtQmJNMUFiRW9zOUFDLVpEOHJZckZ6a0E3a0F2QXJaSkl0Rld4NFlBS1RYdUtVS2xGRGNVanVlRzJwT2E5enJpLUplLXhyU1ZKSEt1Sl91VkkweGJVWTFNRHJpWmE3M216aDVVN0lISXlYRnJHR2d0REpWdWxUZw?oc=5",
-   "data": "2026-12-14T11:03:17.000Z",
-   "cat": "Regulação",
-   "empresa": "Meta",
    "score": 6,
    "marco": false,
    "avisado": false
