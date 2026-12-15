@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T20:00:31.526Z",
+ "atualizado": "2026-12-15T20:30:27.126Z",
  "agendaCal": "2026-12-15T17:00:34.382Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
@@ -91,6 +91,54 @@
  ],
  "itens": [
   {
+   "id": "yaxe1h",
+   "titulo": "DIs longos recuam com ata do Copom e alívio nos Treasuries",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ2RIT0hWc3VSWVVtSkxXdS1BNjh2dC1LbldjMWJuNHNwT3NVZXp3dGxNeDBaaWVKSGNGVjZob29fR0oxOGs5NG0yV1puM3psQnl2NW1IQ1NPMjVaSWxaQkgtZFR5dFpadXp4a3prZTB3b1Q3TFYzX2VGVHhqY0pEem0wZW5SdU9VNmFaUG96c2FHbWN2OW4w?oc=5",
+   "data": "2026-12-15T20:19:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "bhebi7",
+   "titulo": "Ações da Anthropic disparam com data center de US$ 1,9 bi",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMktlLTFRcmlDVV90MlFhdHV0RHYtX1hWd2czREJRbF9aSGh4b0x2WVJOdW1rVmtGV0pGcUtnR2o1c2ZzdXBpZ2Zfc2hCM1FGSERlYlRNUGpyckl0MElJMUJoRk9OYjdPbUw5VnhCTlBndVZaNS1QRDROQVkxLWx1SU5MbVpJemxFWjJkNlFWYThYUQ?oc=5",
+   "data": "2026-12-15T20:17:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Anthropic",
+   "score": 5,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "13lza97",
+   "titulo": "Linux investiga queda de desempenho do Redis em servidores AMD EPYC com dois soquetes",
+   "fonte": "SempreUpdate",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZeVo3cEVaRWg2VE9wOWZUZW1SUE8tUHN1dThmck9HaGx1YkV3TllHLTBlZ183YzRIN1dMbk9hdExJREhnWTdwNXNfQllkWUtHWU52UVo4QkdDN01LY20zcVdtRVVJQ1ZQdEVkTm9lRVhXSG1xTllMWkJB?oc=5",
+   "data": "2026-12-15T20:05:47.000Z",
+   "cat": "Risco grave",
+   "empresa": "AMD",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "4jgfmk",
+   "titulo": "Pedron lança Vale-Kit Escolar 2027 com benefício de R$ 150 por estudante",
+   "fonte": "Jornal de Beltrão",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBocGVUcHJWSTcyMlJpOFgzMllySG1MeEswVmpER2QwN2ZWdEUzTUs1R1VVNGJRM1FpTW9tbm5YckRMQUhkZVdEVXF6cWVFLXo2dXJsZTBOMmlrNml3Z0duUTVQQ0taVThoZVJMSFRtd01WVElYVkE?oc=5",
+   "data": "2026-12-15T20:04:50.000Z",
+   "cat": "Lançamento",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "5dhp1y",
    "titulo": "De melodias cantaroladas a músicas completas: Google lança Lyria 4 para produção musical",
    "fonte": "TudoCelular.com",
@@ -159,6 +207,18 @@
    "cat": "Movimento",
    "empresa": "Petrobras",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1l5zmb0",
+   "titulo": "Ibovespa a 7,7 vezes o lucro: juros limitam a alta",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUEx5SE1LTU9FWHNFbUFpRTJBLXVDV2FsemV5U3lVQnMzWmQtV01KcUJUUzAxNHJlQ1cySnhvSzJfMHF5c25ULVZBUjBST2hkSzVlclo2NThRbEZFZGFhTGdLNkd1cFdHRURMRXRScXJ4VVp4UGgtWVdKdlZoZGI3MXIzRVQtSS1EdWY1WDQ3RjlDeGFSTnRMUU12UQ?oc=5",
+   "data": "2026-12-15T19:08:51.000Z",
+   "cat": "Resultado",
+   "empresa": "Ibovespa",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -963,6 +1023,18 @@
    "data": "2026-12-15T12:47:31.000Z",
    "cat": "Mercado",
    "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "lzbw8r",
+   "titulo": "Google lança agente de IA do Gemini que responde e-mails, organiza agenda e faz compras nos EUA com aprovação do usuário",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONWxBakE5QXpOaDQ1cVZJWEVnSFcydkVFSmNQZ0wyR250LWN0VW10cVVqOWhwU1VyYjJhRE4zd2gxd1JCY3NfZF9XaXc2eHRONVBoTy05c1AzdzhzY1BUUFU4SmNqamFzenI5bmJpbGRiSFcxQm0wRFBkUWRtbWdVZDJXYWFGVFEtTVphblFpb01oYURyYS0yU2JydVdQWVhMTzRSUUwxRXpsZHRKN2tBR0swRDNveEFfVmx3bVZ1T2s0aGh5?oc=5",
+   "data": "2026-12-15T12:47:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1818,78 +1890,6 @@
    "fonte": "Igor Miranda",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRUhadzVTY1FwRmhHejBOQ251X1dSOVloR1B6OWJjZ1RLT3h6U2NlcS1xNzg2OVVNTkVtMVVuTEt0cEtyVFl6c015WUpFbFdMWEJFNU5oQURPUzZhNWxjcTJSdVBtV1NoZHpxNnNYcXJubWphUnZVUFp4a2lRZ1hmN3pYLXZ2LTloUkxwZklYZmhoN0dmWVdYZFZXcVFBNmhSa19jejhnVU5fdi1HQmEwVjRoUnltZEJhREhaUg?oc=5",
    "data": "2026-12-14T21:49:58.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1y30yxk",
-   "titulo": "Próxima parada: Wano! Netflix lança novos episódios dublados de One Piece nesta terça (15)",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa0J3WUZmQjhtcGlkUTRZVXNHSFZPWDN3OG9YN1pEaDU3dFhHbTQ1QzVNZDJuT1FvbUVkS1JFZ3VSWmhCZFp3VUJaaVphTHVNZGJvTVltZTlBMWFyWHdLZ1FlOUdjTmF5NzFXSGlQYmlfT1lsZDBCUTRuZmNPUXFZZnhHSnlwWVlTRWphSHY4UUtCbFJ2c2toZXdmdUJ3SnpVT2lhVEl2dUZJeVA2?oc=5",
-   "data": "2026-12-14T21:45:46.000Z",
-   "cat": "Lançamento",
-   "empresa": "Netflix",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1fs5dqv",
-   "titulo": "Crítica | ‘Em Nome de Outro’ – Suspense da NETFLIX investiga o moralmente performático",
-   "fonte": "CinePOP Cinema",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUXZETmZyRnl0SXFTYlpUU1UtY3NURDlJNzVEMERYWWdyUnFuMXhmcWY0ZGZQR1h5Qm5jcHJ4amRsU05PelJRTFRaNjkya09COVktV0RPSVBPSS1kRkZCd0RXdE9OQkZJWkF2cHdQcWZ6THpScEJaY2cyTkFGVmxyMXZXVmVUdmFicnZCZkROQnhydXhOTm1KbThXa2ZkaGJoMy1kT05OdzJHb1BLM1BDQw?oc=5",
-   "data": "2026-12-14T21:42:16.000Z",
-   "cat": "Risco grave",
-   "empresa": "Netflix",
-   "score": 8,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1cqq1qc",
-   "titulo": "OpenAI lança Skydive, IA que controla computadores por comandos de voz",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTkNxeUNoUy02MTE1eFpudmVoampPbUlUYzBiUmRSZnQ2SzlzOUFCMHAtSV9zZlNSN0d1ZEFWZlVpaGgyRW9mTHdKR19ibVRlSWpYNlc0cG5hN3FQVjN0TEtsWWx6Q1Q0dTlsVTFvaEtfU2x6TzV5MElURUFaV0xQUVgySjJCejJMQU1nWWdaY2ktVVlNX0g2Q196WnZFbXdfdS1BU1NjY0FlNm9lRkJaZFlpZTZpUGla?oc=5",
-   "data": "2026-12-14T21:36:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "OpenAI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "o3r6dx",
-   "titulo": "GTA 6 perde posto de jogo mais bem avaliado de todos os tempos após ganhar prêmio de 'Jogo do Ano'",
-   "fonte": "Folha PE",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNDR4MnVDU2lia18tOFhCb3BacWJWTjdROVYwZ3E3SGRjeTZOakFaT3g1ZHNzNTg1WndsNzk4YnRqN1BqRU1EeEdjaWZlX2kyNEVpWmE3N3VFYnpQamtKbnRtWEhnWkxwLUttU3VPX0lMZGppQ1Nwa2hQZktnZy1odkJ4VlRUdUpSakVzQlVHVWltVlRnSlN3S0toNmtRTm9ieDY3ajhiVVNmZUp5b3R4LVZqNDZRYVhFVk9VcElUeDFKZGlIQzFZSDBoWVJ6bkdxVENnOUcyOTd3Q3Fwd0hQd25MUXkxcVpsUk4wcnUzUU1xUQ?oc=5",
-   "data": "2026-12-14T21:36:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1bb1b27",
-   "titulo": "OpenAI lança Skydive, ferramenta que controla o computador por voz e promete ser 26x mais rápida",
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM21GS2wxcVExMEw3LVdEaU9iaktWZFlrcXZyTGpGV2ZsbzNFejlxUEZyTFBpQl80MDY1RWVubXRabTdrb3AwVXFOWW1xekpvSmtNM1NHMnRZZEJmeHctcklmY2daWG5FWS15NDVCNTFvb3BBbFVNZDhUaXA1Y3J6YzhlMmlYVkZkN09zeEgyV0dybWRsaFpTZi1CV3ZZRHpwVGl6OHlBNXhFSzlt?oc=5",
-   "data": "2026-12-14T21:34:32.000Z",
-   "cat": "Lançamento",
-   "empresa": "OpenAI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "85hb3z",
-   "titulo": "M. Shadows sugere que Kerry King vetou o Avenged Sevenfold em GTA VI",
-   "fonte": "Moodgate",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWEdHYTMwaUN0MVpfWGRjNUpNaWo5akduajk5Q2ZlNi1VOTJGdzF3TTAtV1NWN1lpdXJRY0VFYkNkUU5ucUVZdG5xU3RQSXNhTGtvb2dUNjlzZFJHbXowanNXdHVDb0lfUHE1NWNEQzBGd2p5ZmpfYjk0U3BZRzFHQU9pYUVSbTVj?oc=5",
-   "data": "2026-12-14T21:30:25.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
