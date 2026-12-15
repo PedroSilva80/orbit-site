@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T21:00:30.872Z",
+ "atualizado": "2026-12-15T21:30:28.277Z",
  "agendaCal": "2026-12-15T17:00:34.382Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
@@ -90,6 +90,66 @@
   }
  ],
  "itens": [
+  {
+   "id": "140qlhh",
+   "titulo": "Dólar cai e fecha a R$5,77 com foco em ata do Copom, G20 e EUA; Ibovespa recua",
+   "fonte": "MundoBA",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ3UzM1FfR2RCdUE5ZjZXNXQ0OGJybERxWmVrbDFhWHJWTVQzSXhybXE0bUpuUHVwWjJ2LXptTjhsTXJDSUFCb3RqLTJ0VUNWTGdnd0dJOG1wUGVLSnkzbW5nZk1rOVJQTkFvZy1PaUZGNG9BaEFWVS16RXIycWluYmhraHJVcU9sY29zaXhNZlg4ZllncklBaUFIWFRUUmxKcVhjZVYyVWVHMHc?oc=5",
+   "data": "2026-12-15T21:25:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1efca4u",
+   "titulo": "Santander Espanha obtém registro na CVM para OPA de permuta",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUzBsWlZPdGFIT3c0bHV3clVMVS1WREtaeURqSHU0aGRlNTV5MDZNR1BESDJ1MWl6UXJSV0xkd2R4Tlp6M29nVmtWMVhUUXlrZko4QUlXTGlJVnI1WTMxSkpqSnJtTWVjNFRfcENPeFdGWFh2SEg3dEJZUGgxYlRrSnVGLXF4REExaWhQWkRLOEVvWXBO?oc=5",
+   "data": "2026-12-15T21:06:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "r3ntod",
+   "titulo": "Bunkyo Suzano encerra 2026 com balanço positivo e projeta um novo ciclo de realizações",
+   "fonte": "Diário de Suzano",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaUoxNDRyUGhkMEdSQlVFejdXdEtvbl9aTzlqdnYwaEtqNkRzTzNQOXczNXJ3WmlvWkNfeVRnazZkMmFoNEtraUFJS0J5NmJaRDhISXdSQkNxN2VKYjdMRGpobzk5Q1l0R2FqNS1mYkNqeTlBSHRhaGk3cUN0UU9nNEpfOWlHZkpwQWF0WXBGNnYzUF9yMFpKblk5czVOc3lZdXZfSk01X0hzdFV4NXZuYjNnTVlma1N3ODVLVHgyYlpMbGc3bjhmclE3aF9STkdkSDNHaGp5NEdUTTlz?oc=5",
+   "data": "2026-12-15T21:04:00.000Z",
+   "cat": "Resultado",
+   "empresa": "Suzano",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "kgca72",
+   "titulo": "Jason e Lucia são rasos? Rockstar Games explica a construção do casal de GTA 6",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdHk2UXBSRkQzLXp1bFFNdTRoWkg1dmR5V3VaWXZQWFBxZnZSNzVGMUtMeXEtdXRFUVBzMVhaYng0b1hWalN3VjZyLUtkRkZIcmpsODJFRmdoQXNkQkdpVlpDSmZmSnR3YmZMV2k1SmpRT2pMOHgxNnZ6bktVSWZGTGJvd21abUFnWUQ5XzdsUE00VVMxakZVeDZLMDFSNnU5aWh6RG5kM1czNDl1OEgtSlg1cnRkYWtKUGlNTNIBwgFBVV95cUxQRGxkQlEtOXgyLWJXYTI4a21lYThLMHhSaE1ZYmRvdHpXeGFQS2xSSHpnQW1ETkdlNzdBUWdvdS1sMm9xVGNiSlpCVFBnUER2ZHNyQUhsS3Q5UXlNQzNZN2loazRaNzdDRi15QlY2VktxX0hQVFhwdUhXalJEdk1RYmdsVXVqYUlyLTcweUprVzAyUnpnTjRQc1lqeUxkN3hHMk4yMmVGWWZFaDBBT2liblJfbkl5NDZKNVNRUldLSjlYdw?oc=5",
+   "data": "2026-12-15T21:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "16nxnwg",
+   "titulo": "O MAIOR IPO DA HISTÓRIA: por que eu NÃO coloco 1 real na Anthropic",
+   "fonte": "Investidor Sardinha",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcExid2YwUFpLZFh2QkhZek15RmE5Skd0YU1SYldrY29DSGxJYndZdVpqaUpZSXVUUlVXcTZEQzFuUW5PbHgwRkhsQldmUUlsR0d4dWYtOGRkMzZ2ZXVtdFp6MWQ5VlB4eWMwdzZySzBOcVFnY1VFN2lJTGdRdi0zand4alJ5ek5BekJKVnk0dWhFVHFtdUcyY2JIWGtYSFVkN1d0blpDTzVmejVw?oc=5",
+   "data": "2026-12-15T20:59:14.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "ltrdle",
    "titulo": "Mais da metade dos gestores veem o Ibovespa acima dos 180 mil pontos e apostam em queda da Selic em 2027, diz BofA",
@@ -714,6 +774,18 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1797346832547
+  },
+  {
+   "id": "1ukzgm0",
+   "titulo": "Meta é investigada pelo Cade por limitar concorrentes de IA no WhatsApp",
+   "fonte": "SINDPD",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Cand4QnlEa2xxc1R1S1M0MXdDTzVSWjNMSXBaTThjeFhrLVN3OENqVWg2dkdLZmdwRFRDc2pCWUJrUHpVSk9jTTJaZmJwUDVuTWVRcm1mc3lyM0ZtcUZfR0tzUjZBdlQwcGJqRDJ4dFF1cTN2?oc=5",
+   "data": "2026-12-15T14:51:58.000Z",
+   "cat": "Regulação",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
   },
   {
    "id": "ubv4ep",
@@ -1821,78 +1893,6 @@
    "cat": "Movimento",
    "empresa": "Meta",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ccfxeq",
-   "titulo": "IA pode criar uma versão de GTA VI e rapidamente, diz chefe da Epic Games",
-   "fonte": "O Vício",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZS1IN1VPMHh5T2ZlUUFrbFR6Z2NmYUF1ZVc5TUVjVFhLSkdRTU9NQUpFcElmNVNTcG8zR0xDVk4zcTZWNEVEb2FselVSaFp0YTdOZmU4YlVPaE1XUG42Y0gwVm16dHNtRzRESEFvMlBnOGFSOExOTnF2bjJqd0JMTk9FV1NUMWR2M1c1YThfTnVGWmE5X3cxVjk4MNIBoAFBVV95cUxPekR6enc0V0c5RXZNX3lGdGhxakZrUnFER3JkaERUNXRtMG9ia2lZeWlrVU5NeXJIc1gtVmNYM3Z1NGFaakRyWDhHV2taaUxPY0k0ZndVc0RuS0dCeXVyYzVWY0lrX0VjNjRac3lXTm9oUENxeWgwY0JGQjBxQjFxOUVYN3VzTWdIMUh2Y09qb3JhaVpvdDlSdnZldUp1X0M0?oc=5",
-   "data": "2026-12-14T22:27:02.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ol8rcn",
-   "titulo": "Apple Lança Curso Gratuito para Jovens no Brasil com Benefícios Incríveis",
-   "fonte": "Jornal Brasília Capital",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdWJqYlBidzRuWnhnV0QycnRzOHFvOE5qd3pKYmtjT0d0LVpKdGF1ODZpcXNpdmZzLXo2cHZ0bURWZXhicktGc09zRXUtdm1kSl82d2toMVY5aXlibEpTd3RyT29RcGJwaXBNejRHdDRteU5lelZTbG56RF9LY2lNRm1faFZMVUFXbmxobDhyajBMRTlRWjk4TTBjbGhJd0NBWFE?oc=5",
-   "data": "2026-12-14T22:20:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ofk5j5",
-   "titulo": "GTA 6: Rockstar revela mais detalhes dos personagens",
-   "fonte": "Flow Games",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX2JlTUlmT2Fhdks5SmdmSjlUbGhJeG9aNjN2UndQVmZtU0dyQW96R0RfV1pLWnhIMExVN0hldDN3YjdFWUpTMUZlOWhHMFVxVGFYTWhuWGR0b1RfcjNIQ0JmaS1VdktkRDdzd2NTOW11bXNQcFJ1NUJ3b2N6UEw0VGNKN3I?oc=5",
-   "data": "2026-12-14T22:17:55.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17imquu",
-   "titulo": "Strategy gasta US$ 2 bi em recompra de ações, 5x compras de bitcoin",
-   "fonte": "Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUlA0b2VtcEdhanYtVFQxUUQ0RlV3bzZLbFFQNmhVdXh1aW9HYnJKYWRUNlZLanBxbVBobXRGcGNPXzQzMXFSTk1mVjFEd2J3aE5aUjZ3Uk5DSmx2RmhEU3lLV1VGWlQ1enhRNHp4VVFhcTZ3M2FFNkRsd1VPZk42WEtLXzltMndEeEhLbTJ6SzVTVGIxMDExUFZEUXowQjFqRUJDYQ?oc=5",
-   "data": "2026-12-14T22:17:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "x5fh0o",
-   "titulo": "Ibovespa perde quase 15 mil pontos em dezembro e Vale (VALE3) despenca 4,33%",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pVFVwWUVQVElCUGNYYzY0bFFWOUJzVVRwQ2FRYy1UZHctVDhoZ1JleDhpZGtOM2htS3JOcDZFc1dBYjQ4NF9CMnp4RlQwWWQ2WEwyb3kyMkRvaTEzRWZHNTVTTE5pb3IzZDRKYWtGNnpyY1VHZUxHc19B0gF_QVVfeXFMUGU4NVJKNGdLRnNaUkIwVGRmOXFFQTNPNDBNWVVKU0s0UFRWMll2eDdQaUxWS1ptV1lCM2ZENU96bkJldl9mcFBPWVZrOEF3cE53R25vZmJNbmN2ZjVTcXNVTDRfMkx0U2pKcFpzUldqb3hXUTR0R2FuYVY0WnJsTQ?oc=5",
-   "data": "2026-12-14T22:12:55.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1qkji4f",
-   "titulo": "Santander: '2027 será com sabor estagflação', diz economista-chefe; o que esperar da Selic e dólar?",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeGdpZmR4cWUwaFpic2lNVkRoV3dlUmxEa3diWVlvNTNXQ0tUbnN6aFZ2MGdwMlQtdkpWQXppOG9YZnk4SU1QSk5fYjYzenM0eGJlNm1ySlM1Q0ZyaWJ2YWdnbUJhZVJYZ21NcFJvRDV0S1poZEVqZUp5NURPVnZGWVd3MmFVVHlvQ2JZNWotSmEwV29rWWd1UG9OQWNPZWpEczJhNFBTYXQyMlRfOGRJXzgxeWZZYTZlaE93azdoZTZaNnlWWVE?oc=5",
-   "data": "2026-12-14T22:10:00.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
