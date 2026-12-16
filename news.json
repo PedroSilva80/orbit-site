@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T14:00:42.698Z",
+ "atualizado": "2026-12-16T14:30:39.264Z",
  "agendaCal": "2026-12-16T12:00:36.200Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -58,6 +58,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "yy8pxr",
+   "titulo": "Ações da Micron disparam após Apple fechar acordo para memória 5G fabricada nos EUA",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZjB5dS10dnBzT0VZclZuWEpIcjNWMThGcXNZeXZINVdyWVcxckNTcGFRWURNamw2T0RWd1NOWHZKbW5BaGtQcmhIdjZFWFd6VXhxbk1lQWY4aFh0M2N4UmtLcERNRkk3Zi1PbmFCSm1sZTlVVWUyQXZOUDVWZ0tWc1Z1eVdxdm5fWXQyYUI3YjF5TDRWRUlPUXI3YUNOZnZKQlRFUXJ3aUMtUXVSaWMzU0dISHBtWXZoMFNVOWtpTmhWMkR1ci1zV3FxRGs5cDAtdDBkNUhn?oc=5",
+   "data": "2026-12-16T14:26:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Apple",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "95sx45",
+   "titulo": "Cade aprova compra da farmacêutica Medley pela EMS",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYkJxdmVVbzMtLXNQQTZ0RG5WMzZKLV9Ua2ZWSG5OQXdQRC1WT0YteDliQjZQel9peGphMWYxUEJzdC1iZDZMUHhLODF0Mk1lTWtwbElWbVg0QXhyM25USlh6UlZqODZyWGZhSnp5cnZDVWZwN2R2ZlpXeW5GTm16QnlhN2J4Zw?oc=5",
+   "data": "2026-12-16T14:16:17.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1j815f4",
+   "titulo": "Procuradoria-Geral de Nova York investiga se conselho da Nvidia sabia dos casos de Huang, diz fonte",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2Tm1TTWtfN0ZrZGVMbUU1SkVGUXpublQxSElLWjZseGU1MW5MaGd0ME03Ti1CY1ROUFFTbGRNNjVOajFVZ1VRTFNVYWhjMVQ3SkdqT0ZiaGNPQlNJUUJVZHg0ekN3cEdhMVdMM0VOOS1QenFCX2p3?oc=5",
+   "data": "2026-12-16T14:03:36.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "r89blx",
    "titulo": "Meta lança controles de segurança para adolescentes no Instagram e no Facebook nos EUA",
@@ -1826,42 +1862,6 @@
    "empresa": "Ibovespa",
    "score": 7,
    "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1lz51ux",
-   "titulo": "OpenAI lança Skydive para controlar o Mac por voz e texto",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQWZYV1FWdm9iOXJwbmo5ZlVfYUh3TXNDZm12cC1MVU1iTlVDTkJ6dEpHVXJkTndzN2tZVzBVSFFWZk9MMG5DTlJjMGNXYXhkQ1BOTE9xck11RDhBTG4wVGMwUUFSR1UtV19WV2YzU1RnV1c4cDVKSF9CM0RvUmZQMzZkUFhFVDI5LXNWNGRB?oc=5",
-   "data": "2026-12-15T13:45:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "OpenAI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "fik2ez",
-   "titulo": "Ibovespa em seu menor patamar desde janeiro e tom 'dovish' da ata do Copom; veja destaques desta terça (15)",
-   "fonte": "Empiricus",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQenN4TVM5VDlMSEJmcV9TWlRaQjdNbVdtUFJ0dWlTTFVqQTUzSmJZUVJPZUQ0RnVaNEp6bnZSZDMyV2llWndKZU1yekQtV3ZPODNvd3ZzUzAtNGVJWWNSa2x4WThwSXNWUTJ6REFKZExOYS1WUldCSTJyQXdHX0JXZGJoVVJiMGNmLWEzbFJsME9VMWtXdkZDdno3OVYzdklsaGVaSkZfX2RUOXc2R2dzQUFoTW1pY3RaOUtRUks4dFE0dGNYMC04ZmZIOTgxS3N5VDdDWGdvbWlfQi1nQUxLTGY2ZEZIa1ZVbWZGNTU2ZHU?oc=5",
-   "data": "2026-12-15T13:35:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3xxgy5",
-   "titulo": "CVM aprova cancelamento de registro da Vipal, e ações deixam de ser negociadas na B3",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOVU3di1INkt0MGE3YnBnRkZuTHBrazl2MzdNLWtOdUNLLUxHRHlXNm5GZ0RfNTVEYzlRWWVReE12cGtDbkRGN09ua0VQbnJ5TUVPZUNiOWlwWEV6VjVfVk5QTTJ4emJlTHNNaTN5RlJwNlFlbnJLVkx3bEdSck5rRS1NaXdYYVkwdDRBOEhqLUhJSG9WVFd3aHBjN28zU3F2ZlNTRTl5cWExcXNpR2JENkYzSjB3WW5pM0RfY0s0UC1xSTB4cC1ibk0zZk5BeUVRQTBTQ3p5RWNUY1hn?oc=5",
-   "data": "2026-12-15T13:32:50.000Z",
-   "cat": "Regulação",
-   "empresa": "B3",
-   "score": 6,
-   "marco": true,
    "avisado": false
   }
  ]
