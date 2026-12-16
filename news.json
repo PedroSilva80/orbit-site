@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T17:00:45.282Z",
+ "atualizado": "2026-12-16T17:30:35.795Z",
  "agendaCal": "2026-12-16T12:00:36.200Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -58,6 +58,43 @@
   }
  ],
  "itens": [
+  {
+   "id": "b6jepm",
+   "titulo": "OpenAI considera IPO na primavera após estreia bem-sucedida da Anthropic",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQakViZmsyNEstTEt4VmVRbGtGYnZvZ0Fzc3lLdF84bGNfTFVEX3lTZ1ZyODVyYnB2ZGtQcWJDczFNZGw2MG9sRzlNdTVCWlJITTVLRWhsNjBINXFzNFhlZmk5UDZCWXlaSTFmaktJQWtBTjRJY3U0cU11QUVHYlZIb1NlRmo5U2hJaW5KU2MzQllsYVVidkdJN0sxSHJkd3pDaXQ1OGtaaDlfZExtWGhlTDRKMjl5WkJRR2JWYWRFTHFCQ2FMeVE?oc=5",
+   "data": "2026-12-16T17:05:00.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 9,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "wwhywb",
+   "titulo": "Cade aprova compra da Medley, gigante dos genéricos, pela dona da EMS, mas exige venda de dois medicamentos",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTjExdjgxYmdpMmliM2VpRDAwVTFQS3I1ZW9rZUN0ZUxlVWJwU1pVOGFxTFpIX3M5RURsRlVDV01aYkkxWFJTUVJWQnIyWVVTRDlnUWZCXzZCeWVuUUlJc21jSElKUnpzdmU4c0FwU1h1cmR3dTRLTmI0ZnJwdGF2U0RUZHFFSi1GTlo5Z3VpeHVkRmEtNnVIVXZEb091c19TdEQ3UENZME1DVUV0d3VPZlZoOHN1UlYwLUFGeGVnSmpRYW9pN0ZIc19FbGtMN3RPUGUtNGMwREpuV2lUNkdZRExkUHBhVzA1YXVsRXMtX2dfd3BiZzJUMDhGMzfSAYsCQVVfeXFMT1drNUl5V0s1VllCZnFfYUl1MGZobDdmT3RKdm5vUkF1RUR3Mkg2Q0tzRnBpdmFhWncxWmFQSVgzbkc1V1EwSlIxTjRTUGlfYWx5UXYwWXhhT0tsREY3MGdPbnhxYWtpeFdWUTI1eFF3czZPWFk1X0o3MHY2aDdwUFRLNXczUC1sbWQ2QV85bTNkSmlJYUFEbVRhVEdRZUlreWJXNHI3cjc5dkg5Z2d0NVJlSlBVdDc0RXhLQ0FBUjVKdHNtZUpFdURZcklXb0Fqa2p3SEZZSHJOZkdzeUdEbDVPWmRLXzMyTURhUEhhV0k5MlBDV0pibDdWdldhUGt1cGg1TXJiODlZREo4?oc=5",
+   "data": "2026-12-16T17:03:43.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1mwigwn",
+   "titulo": "Cade aprova acordo com B3 e suspende investigação",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeG9xc01rM0drOUpsSEFDb01qTkxNRy15SlFHVFdYd0pEZGMxczdaaTRWaFlkNkhLLVZUWVQ3OWo5cG5FNzZDUW9LVUp6SlV0dW5zSnhtVVRpS21KVUhGVHAwOGxtdXJITmJUZlRlU3pEbWlMWHhwQ3JuV0xERUxLWDNhS29aM3FvLVJwMW94NTJSdWZWUHRxalVaTkhqMllhV09MZ1BfSG3SAbcBQVVfeXFMT0J0b1hNb3hrYThoM2dSaVlJS1dDcC11em9tLXA2TmNxVFpxOG0yYWh0eVUxZ3ljajZOaVNvUl9FY2lybUVFeEJqU0RMSUhLRWpfdjlOYzd4Q1Q0dmRkTU5qZm1rbkplQ3pHaGVPY3pyUG1feEVmMUhTSG1mcGhCVUZSRU1wcU9UTTJySUY4TGZEOV84TGNaaGtiTTR0V2JhWkNRMVotSFdPV0ZrMmxzSmxBUWI2ZEE4?oc=5",
+   "data": "2026-12-16T17:00:40.000Z",
+   "cat": "Risco grave",
+   "empresa": "B3",
+   "score": 10,
+   "marco": true,
+   "avisado": true,
+   "avisadoEm": 1797442235795
+  },
   {
    "id": "dxbq1",
    "titulo": "Cade celebra acordo com a B3 para abertura do mercado registro e depósito no Brasil",
@@ -1822,43 +1859,6 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV2Q5bGZNRGl3WDJ3Z2tTQUVGWU8zWnN4cHp5d2tOaW42eE9LcTlyYjU5Z2k5OGdvSFEwSzZ3c3dzbTBrT0FiVEpxT2xJNVlRQWs2NDhMUHFsdXhteDA1cFRIQVUzcmVfVWRSRkpMTGdHZE1ZUW5BaGJYdE1iSlRBQ1k2ZzdGaDVfZkZSX1AyNDNSejl4cmFnVmExeHNRWWVEZUtBRDJ5bVl0d3ZTdVNzOEl4WW05UlNQejlSNNIBwgFBVV95cUxQLVc5LTFrZlEtN05qZk5yeWRMa3dQb3laakR2NXpMYXlUdmd6RkNfbDJCNjVnTTlUZG1qMUxHdm9IRks1RmlVbkJwUnF3WDlDVkdqdzVyYXE1Y3hNbFVOaDc2ZzdmQUhOWTB4V0g0U1RHd19ueDlQcTZGME9hNWJZalIwbTdSVDFuRzdiTmo5NGhZTDZ2WjNXbE0xRlFxZGE3NEVzLWpDMUpSVWhtaHBpVDBQeW1TOXNUcTNBZ05VUExadw?oc=5",
    "data": "2026-12-15T15:07:00.000Z",
    "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "9w4vfz",
-   "titulo": "Cade avança em processo contra Meta por possível abuso de posição dominante",
-   "fonte": "SITEPD",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ0FrT3A1NW0weFdIX2NGTmRTSlhlQWRLZGt0QnZHVkFvU2lQNHlzVDJscC1pTjlWYWlhbHhJT3F0b2pFeV9RbXpCT1NwTUFyem9NZ0xLWm5aQ3FSQmpOOXNza0VkZHpWcTctVUZidHV4aVhfQUtYdkZseHZVWnZJSjdTdWlMSWZzVkdwcWZfZXdTQk01WHYyQ1NJU2xSRGRldHJ1REg1WjBHdkRHUkE?oc=5",
-   "data": "2026-12-15T15:03:35.000Z",
-   "cat": "Regulação",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "qflbwt",
-   "titulo": "Junta Comercial do Acre não localiza 54 bens patrimoniais, registra BO e abre investigação",
-   "fonte": "Portal Acre",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVEtoeVRxNk55aTZQaEtTWXowbkFjR1p6ZnhNS1g5U1JiZG5SS3dXVnlVVVA0ZlhQd0x2SksyRmd1VUt6c3RPemV2ckhHb3NkckpZUTJ3SzE4SlFxX0lKZnFqUGZhMXVZcEptTTZXeWdvRFJOQ3BtcS1sRldmT2tnTk1zenI1QmhiTHpNSVgxTFRyVU14Mk5wRE1aOUNYNS1kQmNJc0E5aEExWmltb3NNa01sUklITnlYWW9ldlZGVEsyZw?oc=5",
-   "data": "2026-12-15T14:54:45.000Z",
-   "cat": "Risco grave",
-   "empresa": "Localiza",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797346832547
-  },
-  {
-   "id": "1ukzgm0",
-   "titulo": "Meta é investigada pelo Cade por limitar concorrentes de IA no WhatsApp",
-   "fonte": "SINDPD",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Cand4QnlEa2xxc1R1S1M0MXdDTzVSWjNMSXBaTThjeFhrLVN3OENqVWg2dkdLZmdwRFRDc2pCWUJrUHpVSk9jTTJaZmJwUDVuTWVRcm1mc3lyM0ZtcUZfR0tzUjZBdlQwcGJqRDJ4dFF1cTN2?oc=5",
-   "data": "2026-12-15T14:51:58.000Z",
-   "cat": "Regulação",
    "empresa": "Meta",
    "score": 6,
    "marco": false,
