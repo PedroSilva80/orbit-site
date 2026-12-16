@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T23:30:29.498Z",
+ "atualizado": "2026-12-16T00:00:30.358Z",
  "agendaCal": "2026-12-15T23:30:29.498Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
@@ -91,6 +91,18 @@
  ],
  "itens": [
   {
+   "id": "634mo6",
+   "titulo": "Temporal atinge o Vale e portal da entrada de Redenção da Serra desaba",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUU1sbFFCdXZjZjdHTC1DVDFjYjIzT29qOW1CUDNOeXJBVDN1WmRrY2lMb3ZJRExWUTFKcHhmbkJFblpkTmJ2bGFsQUFfV185ZTZiSFd0ZmI0dDQ5SFRWVEd2NHJNWUpNUVQ5bEJPSncybjV0UEhmWDZaS2hJWXFsY2ZUeFlpNGUtM29DWEJYV2M2LTBENkVlSjNkbnN6b0d3d3F5VW1mcU1OM0U0TEZnd2NrbTU5NU1VVXBVWWw3RjJHdmE5WmlFa09xMHZ4YzBobFA1TkVuM190NDR5ajJrWHJ2ZWliMkZsYlVNYkEwajUxdDFD0gGDAkFVX3lxTE9wOFhxbDhMUkhfYklJWUswSER2TXpDaWxrVHlSLWZNUUkyMS10MDJlbTZLU3l3bTkyZ2hleHVpNU45RmM3MklMaERfZmx1UVppQlhlVnhTZ0VZN1g1SExRZXJVYjI2UklIZVNWT0hfWmFibWRyYllJMFNWbnA3Vi1TTGpsNmdJb3p3MGNQNF9xN2x2SGFwSzZmRF9NZV90TzNxeDhUTkZtVC04TTRxSkxkYUJzUFk5WkFBLWMybzQtRzVtcUNvb3ZHLW4xMW1SQzlaSWl1RmhGMHE0Y2EwQmRPZjU3SERFTVFzVkN5SlBlbmxwQkpJU0RPUVN3RHZ2SEZwVTg?oc=5",
+   "data": "2026-12-15T23:18:02.000Z",
+   "cat": "Movimento",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1g07vx",
    "titulo": "Reino Unido manda Meta manter IAs rivais no WhatsApp durante investigação",
    "fonte": "Painel Político",
@@ -111,6 +123,18 @@
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "j36i7l",
+   "titulo": "Ibovespa perde quase 16 mil pontos em dezembro, mas Magalu (MGLU3) dispara",
+   "fonte": "Suno - Investimentos Inteligentes",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wU0NsRkw2ZnhsT084dXBmazBlcjdoLW1XR3hZYTNveUdvY3EzRjZxekt1QWpVRU9rRlpROVpldi02Nnlwc3FDeHhrVU0wOGUwc2lSd3kyWEVZcFNmaDNpV1JXWnNuQ3ByQjhIMEpSYXAzTDlUdnBrbkVn0gF_QVVfeXFMTUJXaVp2QTRnSUJUR3Q3ZExhQmR5eUFqTGtlWDhFaWdiaS1jLUNGTVNhWGUtanRKbzZfOWx2U0VLemVzSTIzN0xSX3RkODdTNkVlSE1sbXVfV05RRGVucWJPVXA4cmNCZUVkcGoxdjRlNTVkT05SM1l5aDR1Qm8xYw?oc=5",
+   "data": "2026-12-15T21:56:30.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -170,6 +194,18 @@
    "data": "2026-12-15T21:42:53.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1p07x3x",
+   "titulo": "GTA VI no Xbox e mais: confira uma seleção de jogos em promoção na Amazon",
+   "fonte": "Olhar Digital",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcE45TXhKX1RKb09YT0hLQjh1VFlmRkJjbTE0MEM5ak9TVS1JOTN4U3NqLU56NXF4ZThIUGFwQ3Q1WThVdHJPTjQzbDN1SFdZSkxJZ3FFclB1aEROdGF6NDdueTRoRE1rNjVTMVd1T3RXam13NjRKZlVTZkloQl9Sdl9SQ0dTNjZtUkQ4WVhvdzJvVV9WMjczQVVHeC1Qa3lQUmVUNW1zblRzLW1vT0xGYVNNalBKLXZ0cldjaQ?oc=5",
+   "data": "2026-12-15T21:37:02.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1857,42 +1893,6 @@
    "cat": "Lançamento",
    "empresa": "Nvidia",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "wht6bu",
-   "titulo": "Tempo real: Ibovespa reage à ata do Copom",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDTWJIVEhIQmN4MFRhTURWQUJvRzkwd0J1VWUxNEFaMW9sV0JwNU5aZTRlYnlkYzBULTdOMzhRSHdqLXdQUVRvalcxSW1Pb0VMNUhUT2JKRWN3cm1iUjA1NFdPei1PeWo2ekp4TA?oc=5",
-   "data": "2026-12-15T09:00:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "10l43e4",
-   "titulo": "Ibovespa hoje acompanha ata do Copom, inflação nos EUA e dados da China nesta terça, 15",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPUUgwNjBFNDh6SUg2cHo5cEV4ZDg1SENFLWVBU3VFLURWa1ZhZ1BTVUpqbEFUZHlDZWJaZWtXRHI5c1JBMHFZOEQzTV9CM3g5UnVnT1NzT0RIQUZ1emk1d3Z1ZEFxWWttVElB?oc=5",
-   "data": "2026-12-15T08:08:05.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1sj1dlo",
-   "titulo": "Durigan descarta compra do BRB pela Caixa",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUklvNGVKMmxCX00zc0R4N3o2YW9VbUdUdTBYelRkVm9wX1BsODdpV2pJa1FOdTByc05nMDZ0djlLR3pWaVFtQ2c5bThJNXNiZFNjbkxBLWN4X2VVcmliOHNIOF8zdC1uVlFVOGtOVWZ4RmZIOWtfalFvM1ZaQkJNaVZZMDNjQ0M2ZE9ZZ0lGejlOSTdNLXJRb2FEaXZRZ1hH0gGvAUFVX3lxTFBSVzRfdWZSZmJsQ3JNRkl2QWVZSEJIOUJUS2dlVEptV012aHp6S1RSMkVxMmRSVXZxY2lBRmlOalhKQ0F4NmJWbng5R0J6Y21LUll2VE8wWFVUVUtpWnZ1MFViNG5uMkhTdUNDd3pDUkV1czFvalVNQy1QaHl5aGVQUURQM2FKUHJRaW43cU94QmprbG5OdGt4dHk1VmZOenZqcnZMejZIZlZYNUVSOGc?oc=5",
-   "data": "2026-12-15T08:00:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
