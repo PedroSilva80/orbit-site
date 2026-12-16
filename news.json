@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T16:30:33.184Z",
+ "atualizado": "2026-12-16T17:00:45.282Z",
  "agendaCal": "2026-12-16T12:00:36.200Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "dxbq1",
+   "titulo": "Cade celebra acordo com a B3 para abertura do mercado registro e depósito no Brasil",
+   "fonte": "Governo Federal",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNalJEd0FLaGxYU2RsZWlGRzdXckJ1YXdFN2VhQVdKYmhuZ2xHTUFxc1NKdUdZT045XzJkZHR5bm91TG4yVFBJTUZXVXZ5Q3hjVEhpbzVBMmdLUmNBMm9CdHRmc2VMS05rcm1GS0dod3NFaDhsQ2FHbWpHdFNzd3J6OENtdkRWVlBwYm5peV9nY1VveTRIRnc0YXZqTjV5UXdzLWZJZ2V2T3FfU0FDMmlvNzJCZ016QkM5NlAzdDlBYUJrZmhVNFJzYkpodw?oc=5",
+   "data": "2026-12-16T16:56:45.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "13o12lr",
    "titulo": "FCC aprova compra da Iridium pela Rocket Lab por US$ 8 bilhões",
@@ -1849,18 +1861,6 @@
    "cat": "Regulação",
    "empresa": "Meta",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ubv4ep",
-   "titulo": "Dólar toca R$ 5,80, mas reduz alta com ata do Copom e exterior no radar",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdDNIbVk3UUV1LURsdEczNmlIZ3RYaUtJN0phTGZuNXBqeWkxakYtb2V1S3pIOW81MXJEVnRxaC0tTnc4dmV0XzdzNEpoSVJKdnhtVExnN3ljS0RVSVdrSDZnWVJLS2xTaDVFUERnRnRqZWx5anpZMnFXRE1waDRsemx2Wkh5ellXWDduaTVRQm9neTNFSmkxM1VHYS3SAaIBQVVfeXFMUDBzam5heVQ0U1RMcURNM2dFSkt6OTVIT2NxeENCYkNaUzVIaFo3ejhLNVFySGQxSTVrYVdOcjN6ZnNnR1ZEaDFWU2wyWi15Y19fYURieEJ3bmtWLVN3aFFkRnFIUzZqc3BCSjdyeU5uUUhfZlVGSkpXdHJfYS1jY042bGFndzlHWkJDczgwQlJaTEszbmRXTlQ3Rnl1ZTU4TVVR?oc=5",
-   "data": "2026-12-15T14:48:31.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
