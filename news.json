@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T10:00:38.617Z",
+ "atualizado": "2026-12-16T10:30:26.872Z",
  "agendaCal": "2026-12-16T06:00:29.663Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "2wysdt",
+   "titulo": "Da brita ao cimento, como a chinesa Huaxin avança na compra da CSN Cimentos",
+   "fonte": "Revista Empreende",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOekJ1MDRLMDV0TmlUdUdlLURIOVgzOG44dkt4bk11eTNqTHF6ckJXNHFFdnV3TDRTY1dWRU43VU5SVWlBUjB0ZGR6dHJkVXFTS2dRbE5JdVVZZndyZ3UtTVJSc0phNTFiSUhlR0p3VVJxR1pNZUJrSkE2cTc1VTAxeTBR?oc=5",
+   "data": "2026-12-16T10:00:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "18bdak5",
    "titulo": "Mesmo com Selic parada, Bolsa pode subir em 2027 se juros longos caírem, diz Itaú BBA",
@@ -332,7 +344,8 @@
    "empresa": "Meta",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797417026872
   },
   {
    "id": "m3y938",
@@ -1850,18 +1863,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1797339631697
-  },
-  {
-   "id": "aaftgv",
-   "titulo": "Ibovespa futuro recua após ata do Copom e dúvidas sobre IA no exterior",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY1Y4dTE5Q2xiODlELWp3aUpQTl82SG5SZFR3c0xuY3VCNmwtUEpLVmZzd21tRWl4ektvV0FyVVdCa0FfalUtMndkSGJPRFgtZ0p5eGRBWFdOWFJudEJUam1LRndqTzYtYmVwdWV1RExxbVBoVFk0WTFQZkRqYWc4OERpakNaOVNCQWUwZUIxdml0M2toQXRBWjFjSjNmQ0F1QkU0Z3piX1BDVnJIMEHSAbMBQVVfeXFMTTlFNFNVbzFqRy1Fb1d6WUUtanp5MUw1OXhQOHgtclFjYXN0WHNaMU9vZEljVlJ0SDYzWDkybUE4bHprSHpfOHFFRkQ2ZU1GNFhTU2swcU51UThHck0zNGR0ZVZhVXgxellmMjdFYVU4emFOQWZ2V0c1S0h2Uk5HTXdFbG9Qc3BzYUtheXQydGkyQlBxMEdhX3R0ZzkxZ3dKV1ZRZUlGNnlIMElZS3RSVFUtZzA?oc=5",
-   "data": "2026-12-15T12:14:54.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
