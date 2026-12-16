@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-16T09:30:28.936Z",
+ "atualizado": "2026-12-16T10:00:38.617Z",
  "agendaCal": "2026-12-16T06:00:29.663Z",
  "eventosAvisados": {
-  "dig|2026-11-26": 1795687232371,
   "dig|2026-11-27": 1795773634083,
   "dig|2026-11-28": 1795860032584,
   "dig|2026-11-29": 1795946430659,
@@ -21,7 +20,8 @@
   "dig|2026-12-12": 1797069628017,
   "dig|2026-12-13": 1797156030630,
   "dig|2026-12-14": 1797242437560,
-  "dig|2026-12-15": 1797328833790
+  "dig|2026-12-15": 1797328833790,
+  "dig|2026-12-16": 1797415238617
  },
  "agenda": [
   {
@@ -115,6 +115,18 @@
    "cat": "Mercado",
    "empresa": "",
    "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "tgniee",
+   "titulo": "Ações da Anthropic a US$129: Fechamento Recorde Após Desbloqueio de Ações",
+   "fonte": "FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPblYxRnNROEhja3d5d0tLWmcxQ09mZDJ5TGVhb2h2eFZTQkJFc2o4V0hpNGNRcXZ2R1UyWFJUMTBncDRSQXFoQi1sV1k5OHk5aE5nYWZKcWZ6MFFVUWVFblhpR1dsalJBSS1nZTVkLWVUUjhob2dkci1wVERTb0JheGh2dnc?oc=5",
+   "data": "2026-12-16T08:01:48.000Z",
+   "cat": "Movimento",
+   "empresa": "Anthropic",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -344,7 +356,8 @@
    "empresa": "OpenAI",
    "score": 10,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797415238617
   },
   {
    "id": "1ua0foh",
@@ -1847,18 +1860,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "qb6hp5",
-   "titulo": "Ata do Copom: BC firme com Selic em 13,75% ao ano",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWXp1d1dzc0VBS2NNUmE3bXJFSU12aERkWC05R2pOYTZfZVQ0VWRicGVpWmZfWkdPS1BDS25kVnJRSElTSHV2cTRia0xHa1YwSkxGWG1zLW5ISDVmbVp2S1N1NllTSGFwTXZ0dkJPQmZpWnlYMEdQSy1TWlNPN0lQeFJkOEN5eEFJTmNWR1RsUEFsZDJyYkRRUg?oc=5",
-   "data": "2026-12-15T12:10:42.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
