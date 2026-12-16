@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T23:00:32.167Z",
+ "atualizado": "2026-12-16T23:30:32.251Z",
  "agendaCal": "2026-12-16T18:00:38.204Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -74,6 +74,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1xqyysh",
+   "titulo": "Ibovespa quebra sequência de baixas e sobe com impulso de bancos e petróleo; dólar vai a R$ 5,77",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yb01ndTBNMm9VSjN1bFVPR05OWlRlMXJvWUVDQWRoQmdKX3ZmcWJYR1ZURGhKMDEzZjFYWV9yQ3JnbzJVc3Zsc3o2Q244aDViY0RFZHhzQm9lTkhuX2ZuZmdTR3BHZ1BHNjZN?oc=5",
+   "data": "2026-12-16T23:00:55.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1dmr3lb",
    "titulo": "Meta lança Muse Video 2 e Image 2, com clipe de 30 segundos e som",
@@ -1865,18 +1877,6 @@
    "data": "2026-12-15T19:01:00.000Z",
    "cat": "Mercado",
    "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17nnt67",
-   "titulo": "Miami Heat fatura US$ 5 milhões com ação de GTA VI na NBA",
-   "fonte": "Creativosbr •",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1FQb0VJdDJudGNYS1pwb29BbHVKazZfUnF4eDFqZm1weGt1YkRESEdFQUltbTNBVWFQWXRzNjN6QTBGcWc4ODR1UndPSDYzSzY3b1h0Y3o4eU1MdE5GMFJFUzIxWWxOU2xQdnlEMXhpa0JwX2NQa2dDNXdVdUUybG5PQ2dtb3p6RzdtTQ?oc=5",
-   "data": "2026-12-15T18:58:05.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
