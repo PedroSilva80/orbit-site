@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T06:00:29.663Z",
+ "atualizado": "2026-12-16T07:00:33.004Z",
  "agendaCal": "2026-12-16T06:00:29.663Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
@@ -331,6 +331,18 @@
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "4p345",
+   "titulo": "EUA e Índia fecham acordo com tarifa de 17% e meta de US$ 500 bilhões",
+   "fonte": "O Cafezinho",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcnAzcFhNamlDVE1wNzFwOVJ5c3FaX1lwMjd5Tm16TlF2d2FNY19Eb2g3ZXQtSDhYOEV2WTVIeXFtQU1zclFwcThWeWJpczhldmtoSE9iSWdFYjJnX1VnRjJWY1FCSjNmRHdIYmtoRzhBWjFKc193LUpSbm9wVEhUMUwtSkd5SWl4TnhrTDF4UzBSNGI1ZVNGS2doS3NaZWVSMmZoVFVJc1UxZ9IBrwFBVV95cUxQZmU2dkJaYzJtaWxIdE0ybXZsTEdGeTNTMDYxZE52UWFxT0t0VmRuY1AwWG9pTGRnWWoxWFFxbzFRRHc3SWhPLWhvNHc3VkVZV3RFS20yWUluZ1FmVnRud1dMdEVsd3l0YXlKWVg5UE9kZXZKWlRPeXdzQXItWUVkUjlXY1A1UXJDME9XUVpGYnJYOGljNk1RRlk1R0NYVy1sZ3JWVWg2alRPclRhMWc4?oc=5",
+   "data": "2026-12-15T21:44:00.000Z",
+   "cat": "Regulação",
+   "empresa": "Meta",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1847,18 +1859,6 @@
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "m4kiem",
-   "titulo": "OFICIAL: Van Bronckhorst deixa comando técnico do Feyenoord",
-   "fonte": "CNN Portugal",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNzZEeDY3eU91LXdkQ0ZlQVVkN0poOHJuaWwxV2hNVG9XWVpqT1F1VmdPTU0wbVVrSUxlTDdhWVQxMnhDZXotU2g1NC1odS1yam5JUmstVWZCaVgtVHJ1X1VlSEVwSTcyV0l1V2t5RFpSUjNNMEt4c2NlekkzVW9QV0pqZFBPSlBES0RSZk92Q3AzcXNXRGFERGtlYWNDX0VBTmlVSnpwNWYwUXFYbUNYMlpXdWhwSTdDcUpDTVg3MFBlQQ?oc=5",
-   "data": "2026-12-15T11:31:48.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
