@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T16:18:05.898Z",
+ "atualizado": "2026-12-16T16:30:33.184Z",
  "agendaCal": "2026-12-16T12:00:36.200Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -59,6 +59,30 @@
  ],
  "itens": [
   {
+   "id": "13o12lr",
+   "titulo": "FCC aprova compra da Iridium pela Rocket Lab por US$ 8 bilhões",
+   "fonte": "TeleSíntese",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM3BWaUx2cVVvajlxdUFYdHpwaVlhSV9YeGh0NE9uc2VNNVJReWF4cjhMc3pMSWpUT0NzbHJqdXRCZEo0bTUxaDM4S3ZNdmlHaXlvMENxY012T0E2a3BFVGRmNTNZSkRWVGp1TE4wWkNXbHlVYnRXNVE1SmxrUjFhZEhieWpVN1JQbmhlVmFIZUVIWTQ?oc=5",
+   "data": "2026-12-16T16:24:13.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "l5pkac",
+   "titulo": "Grupo Fictor, que tentou comprar o Banco Master, apresenta laudos à Justiça e contesta pedido de falência",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTTE3TEQxd0ZrOXR4TXV1X0tjV1FSRlVSNm9qOS1Td0h1TlJRZzAyQU9feDkyX01ZRHdWaVVmZkxTN2JRYjh6TGZOYk5xdGVPYXVFWENWaFgyRVpfZ1NRYmhlUFFXZ0VUV08xM3ZQaVRjZXBCN3dJYmlzektWZUdlRllLVExoT2xsX2RFRUNmV3R5ZWZDeEZKa0ZHMEcyMm5pNHRlUXVyeUNxcGdMM1BzZmxNNl8zazdGY3JQdzNmTW5Gc082TVFGeVZ0akxOMEZpb2J1QU5hMmdxMmY4VHRrZ1hoNUlrUQ?oc=5",
+   "data": "2026-12-16T16:20:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 5,
+   "marco": true,
+   "avisado": false
+  },
+  {
    "id": "kws5ua",
    "titulo": "A emenda que pode poupar a Apple da nova regulação até 2037",
    "fonte": "VEJA",
@@ -114,6 +138,18 @@
    "data": "2026-12-16T15:41:49.000Z",
    "cat": "Lançamento",
    "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "kavsmr",
+   "titulo": "EMS recebe aprovação do Cade para compra da Medley, em negócio avaliado em R$ 3,6 bi",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSGszaWp3MWMwSzYyWVQ1dk5HMERGcXpFbkZ5ck8wcGxUMXZwSTdJSmhGSnRzRlMzQ2lndTR6NHBGOWdPWFhFaG9ndExHUTJ0UUk3d3JIalE1Vm1TV1JhcW9tbUVjc1JmSHB5YXhVTUhzWmdrUVlDRFhuNEk2U19mTnlwR1FiUUZncTQ4enFBbVlQUXpmWEE4dFlyZXpHNHN5emhxVXFzb2JOS0lMa0JHYmlqVzZHOWI0N28wVlNjUHRXWEtRMXcxUGRuZG81VHM2MnVPQjhB0gHkAUFVX3lxTE52MENsVDc3MTRBOHN2eDNHSVNwNUktamJnX1NsS3YyZTM1ekk5Tk1OVmgzeUlNcTM1TmRTYzhXak5IYnNBaS03QWY0VHZWd0pTS3ZOa0JlbTRnY2VJbDhWM01LTWlaYk03d0ZaSXN1bEpEMWhGc2V2X0FmUTg2SkswU0NEZTV0WExDTTRjVkU1Z1ltMWI5VU5pbHREWVhMelhCcGpMOE9CcUxYc1FKcWw0MUdNTDk2a3NSbmd4ZG5ldDVwYy1mdzQxdnBER1hPSFlCYTRqT01SakJVQWJtM2FmY2FOVQ?oc=5",
+   "data": "2026-12-16T15:40:35.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1825,42 +1861,6 @@
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15pu154",
-   "titulo": "Ahsoka: Disney+ confirma lançamento duplo em estreia da 2ª temporada",
-   "fonte": "O Vício",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWE1xNTRlelg2VzVxeUxDbHg3S0lYMVBnZ1hXUGtuZnBiSE9jN2NTQ1l6MVdhV2p0d2RvRlBqOWVUOG0wQXhhcl9sQnB6ZC1LUjdFaWowQW04Rm5DYnQ0U1JxUWhFTnoyRDJLSUthMktLallFdS1iMUV2dUNTYTdHRTB4VzlXd0VrRmpTSkNSajZRaUHSAZgBQVVfeXFMTm9pSU9veFBFbnpveFBoNmljV0lFOFdVd3lZWE1uUGh1Y1dIamhpaV9iRmZHdHdHUHBtYV9HUHgwVDlBZzRvVU82YlYyYUwwajZFb184U3JIOXVSSWVicG1kdEpuWFNTVUdJYTVUa0xVNnpRV1NmRWhycmtacUlkRVFGUnFTUV9IcVNJcWFkZm16VFlDaUhUNEc?oc=5",
-   "data": "2026-12-15T14:44:01.000Z",
-   "cat": "Lançamento",
-   "empresa": "Disney",
-   "score": 6,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1u9vp2r",
-   "titulo": "Ata do Copom indica juros altos e inflação acima da meta em 2027",
-   "fonte": "Safra",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTEt1UGQyVXBjRWpvQWRnVjFpMWpzbjlpaHZlQUJPSTY0cTRtajB1SDB6SUptR1V2ajl6c0xUSVdsNm1oUFlWanhsWl82bUJrOXZEU2d1cHlvV0Nyd1ZhTnhuaWtqdi1heG5CeVVIOEprMDA4SWJrSlR5YTJuemR1eEdPeERMQQ?oc=5",
-   "data": "2026-12-15T14:43:06.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17msikc",
-   "titulo": "Copom mantém taxa Selic em 13,75% diante de projeções de inflação acima da meta",
-   "fonte": "Portal VV8",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYmliZXdRY0xpVkJDNmNwVjJVbGduNmVEUXdVNjU2d2IzNTVtckdiRWxvNURMS2hKbXhVWmVOM3JfTW5Kb1RvekRRLWlKRDVWbktBN2dsUTBfQy1ienBTQVNjZFF4NDlpQnBsc3NETW1qZXZ1aGdVZFhfT0JQdTJ0NEcxNlBSSnNxeVdfbVM3X3hZYzVpYlZDb1dqX2gzZVd0Y1FMbGMwNmE2X05CN2J3aHNqUWc0b21t?oc=5",
-   "data": "2026-12-15T14:36:37.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
