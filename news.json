@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T00:00:30.358Z",
+ "atualizado": "2026-12-16T00:30:30.562Z",
  "agendaCal": "2026-12-15T23:30:29.498Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
@@ -91,6 +91,42 @@
  ],
  "itens": [
   {
+   "id": "kg7yox",
+   "titulo": "Apple lança novidades no iOS 27.3; confira",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdzV6VkdJZ05iZXZaa0xVbUZkRkpydTVmNnRySGxYN001S0ViUWdQNzN5X0FobXkwR3BDeEQ5WmN3bUdJRmRpSVVBcG10dl9qTzdyV1FEM1pIa2ZHQlhnamNxM1ZkR2RVQk42Yzl3MlRzeEhkTk9US2NEeG4wZDJ5XzFlVThOOGwxVHFFYnZyeFRiRE1MSHB3cUo0dmVDVGhidVVEYUlxYw?oc=5",
+   "data": "2026-12-16T00:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1hv1ybo",
+   "titulo": "Diretor de GTA 6 afirma que ‘é difícil saber onde parar’, à medida que a nova geração se aproxima",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT2pXN0ZZcnFlSEttbG8wMUZVUjZtVVN1RU1NV2V0RThucU9VcUNOTDRDeklLdVFKUVdvbWRLNzQ4b0RsSWpXdTczVVBqbGdTRXk2dGxvU1RZS1pVZlQ5YkdBdThtVlNLOXdVVDB0SHRNNWtUUWRpTE9sSGc2aG44OVZZYlN5aEplYWd6TW12NFVlQnh3OURNTUtHWGZyUFp1QWhhY29HdHhtYVMtQlZMUXlpU3NhWnJQRjR6Zi1RQ2JGbGNVdHFvVUUzQlBjWmdBbW040gHYAUFVX3lxTE5oX25IQlpBMHNPT0NkRHNRbnpHU2dFVWxQX3VTTk1mYnF1bDRGckRUQk9ncHlWUFdfWFJLVEtCUXpzN2ZYd0lEMV9IVV9LWEw5UDY3Z3cyUm9sY1JSX0pBeE83T2dkU0tGZUVBTVNtMWMwNF9DMGRlNUVqWGNjbkUzcVVZTWk2MHlMUDRvd1V4MFdFV3l5d3hzd2k4WlpiQlBUM24zS0tISGhkOWhZS09UbnR4NkM1ZDFnQkRPUEtCU2xIdUQ2aF9fRDNqUHBBQUcwYjJTdU5RMg?oc=5",
+   "data": "2026-12-16T00:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "198ovm7",
+   "titulo": "Copom agenda oito decisões sobre a Selic no próximo ano",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcUwwdWdWOGM1S2s4N0VHZXVDckxwUEl3SFM1b0ZCbE1WclBkZWs2UEhEbjZNMEVrVnZOQ2drM0lTaHdldWFFWjZ5X1RUTEZ3WEM5SV9SRE1Vdl9fVjhjRjd2aHVLWVJaVmw3dHk2a3NFVjVXWC01cjdjUWZUQ2kyX3Q0Zw?oc=5",
+   "data": "2026-12-15T23:59:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "634mo6",
    "titulo": "Temporal atinge o Vale e portal da entrada de Redenção da Serra desaba",
    "fonte": "G1",
@@ -98,6 +134,18 @@
    "data": "2026-12-15T23:18:02.000Z",
    "cat": "Movimento",
    "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "rfe7up",
+   "titulo": "Google lança Lyria 4, atualização do gerador de IA com múltiplas funções para artistas e produtores musicais",
+   "fonte": "Mundo da Música",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaFRlT3EyMDZtb1ZPeGwyVU5CLXE0V3VQekdvdmQ5dGxHQzRLMHhNemVhM2VQUkdFcjJGOWlVTGZJS1gzeW84WHNYZ3BaN3JnNGQ2ZFNMMFZnUUNNaXVSQlJydk4xVmR3SWNLZ25LVmpPRmhqRWhlMzd6VHZ4NlNBajZleWFtb0FNZGc?oc=5",
+   "data": "2026-12-15T22:50:17.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1846,54 +1894,6 @@
    "empresa": "B3",
    "score": 6,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "qph128",
-   "titulo": "Day Trade hoje (15): Ibovespa perde suporte e mercado monitora ata do Copom",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTmRxR01EbTVMU25Cdk1mREtJN2xWV1NqdGhja3p0XzYtMFJTbFZ3YVpuY3JLNFNkX0MzR1c3Mi01T0lVcmp0ZTh6Q0ZUSmZVc2k5d01kVEoyQ2h1ZGFXUkh2Z0dzdkY4ZWI4SnlsTGc5NHJraTlGVGdBUGtKNVM5LWJ6T0xEUXly0gGOAUFVX3lxTE9VREVfQVVsTEQ0eUM0ejRadnJtRHc0TFRUWDhPWldlczcxNnkzdlJMX1dXQU0tSV9oODFISHZVVWtnUlJhQVFEUVlHclR4Rll5X0tXZWpKVVRNVWlQdk9pVlV5d09CY3VzLUE2R0Y4Ny01UC1hb2RleWgyTWpJM0kwMVIyRmFtLVR6cWlKZnc?oc=5",
-   "data": "2026-12-15T09:59:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "v1l288",
-   "titulo": "Google lança assistente de IA que organiza e-mails e realiza tarefas automaticamente",
-   "fonte": "Farol da Bahia",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVBiOFNsWlZHLW9wdkJDYkVNZmF3TmVzWlhvLUxvOGVqbEtSMFlCemVTdTlOS2hPZ2NFenFIdHUxRzlnXzc3dXNnc3VKd0ZCSUZLVGwtUDU0WlJSUk0tajFPWWpRZHpwcEl3ZW1mUURocjFhSTgtZjdhZFFJcS1KTE9hd2RFaDAyaWp4UERFQXF3aTdBMGtVRUtMSWlHZ3lTNWM4UVQwZ1FQMUlGRnplMElSNjFnNERCVmpTSDhVVTNXUQ?oc=5",
-   "data": "2026-12-15T09:35:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "8q7wy8",
-   "titulo": "Ata do Copom e PPI dos EUA movimentam a agenda desta terça",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORXdLTU9rQzVHd0U5RnZYWk1BbkgxZXR4cEZyVXlfMjFCRVFidVJoN0ZSbk9CM3pKb2NmeExzamFTczBhY19KUlR4WEVMMlZoR3Y5VWVyRUJ5QnZHQlpWLS00WjBkTmZ3bUZraHJoLXRNZkUweTNLSlFKT1lLUEl6b1JlcUx1M296ZktMaFBuRFhNVW53LWFmUQ?oc=5",
-   "data": "2026-12-15T09:20:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1h4s6ni",
-   "titulo": "Hygon lança chip DCU-4G e aposta em interconexão para disputar o mercado de IA com a Nvidia",
-   "fonte": "iMasters",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUWZQcVRMUkRhaW4yY2QzNjM2ZEpmSjdYSEdzT0tKNDBhRFZVcXBFQTlmMFNQcE1xZThlN0VmVVEyaVpvMkstcVBqcXB2X01rNmFBOEFEUzVidnR1c3VTa3pOZi02UUJaY0U3Y1YyczREZWt2M0N6RmZsZFl6N1FIN3BIY0NHTV9IeUZxcDBpUHRBUmZHLUY3Q3lsMG5aTFRoZmZCRHpQQVQ4cVJMdWpJeUpn?oc=5",
-   "data": "2026-12-15T09:04:13.000Z",
-   "cat": "Lançamento",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
    "avisado": false
   }
  ]
