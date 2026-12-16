@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T00:30:30.562Z",
+ "atualizado": "2026-12-16T01:30:25.323Z",
  "agendaCal": "2026-12-15T23:30:29.498Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
@@ -127,6 +127,18 @@
    "avisado": false
   },
   {
+   "id": "j9v66q",
+   "titulo": "A Beta Securities estendeu sua oferta de 40 milhões de ações até o final de 2026 e investiu 70 bilhões de VND na compra de títulos com taxa de juros de 12%.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTkozUXpPdjB3MnV0dWRIdGdiRnk1VDdlblVJR2JlbWc1bnVwWTdfajhtbU81WnBvVXpTVEEzNDJwak9VWlY2Q0s3ZHlYdmlaek5FS242cGJyZVFCQ1Zsdng2V0U1ZzFVeXBlV3ZRZU10QmI4T0VjZ0hobmRFbGc0ZVh1V3NaQ01vd0FsdmcyWmFsb05iSUEyUVkyYmJCazV5Y3BCV1hZLXMtUEpwcFNUcmRuS0djekhRdkZMY2l5MkJsWF9SSFM3aElHYmp1UlpGZ0E?oc=5",
+   "data": "2026-12-15T23:25:01.000Z",
+   "cat": "Mercado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "634mo6",
    "titulo": "Temporal atinge o Vale e portal da entrada de Redenção da Serra desaba",
    "fonte": "G1",
@@ -171,6 +183,18 @@
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ua0foh",
+   "titulo": "Ibovespa (IBOV) perde os 163 mil pontos após Ata do Copom; MGLU3 dispara 5,5%",
+   "fonte": "Investidor10",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaTBpUVh0RHpOUjliZkdHVEpCSGFjTkNYUDZfSmtwRVFKQUVDejctQWlqMXM2bDUwWnc1a19uNjFhVTUyNGM0bzJMOWFreU0yZG5yYUpqZnlDajlpVzY1SmdidjljRnI5WllRckVoZkJta0hxbjh5T1M5LWItQWU2bU10X2FNN2Z0VUJmM0ZsT2Y4QkhKSUFsS2xlMHhIZy1Zc21yQmd4by1wa2Q2bUJScGJYWi1mekFGS0HSAb8BQVVfeXFMT095bmdvOEo3cW9kMFpEMEdiRC1Sa3RjM2VYTEFsOTNOd3RlTzZtcjdyXy1UdGtPRFlqVmlIQzNMRDZrY1RtQWJFNU5aVF95VkMtUjd6S0hVU3N1TDFhZHQ3UUNDT1hLOUFXRFZxREI3X0FwLTQ3ckoxbDAwSzE0Qm14dzAxMk9YZG9aQ2JyM3hnRnZGeWRwOUZpNWNIUTNnM25RMGZqRFdTX2ZMcmlVbFJ0aGp2bkFIRzBCeEwxZkU?oc=5",
+   "data": "2026-12-15T22:18:22.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1871,30 +1895,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1797357630881
-  },
-  {
-   "id": "1s479on",
-   "titulo": "Agenda econômica hoje: ata do Copom e inflação nos EUA orientam os mercados nesta terça-feira",
-   "fonte": "Gazeta Mercantil",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSkE0cFBYRmRPcFJ4SjlaMHZQSndXb3JaRTBOOEdvdkpOaGZiUWVTTEtKTTlmLUJMZTNVaWw3aEpPX1pmelMtbktwbTNEcUo3M0VqaTVWX1Z1TTlDV3lLOWNWdERnWFRkeklDeWxUZ2hCNmVwYVltWnBaQ2dqQW9RcDRpY2g5RDlNTmRXa2tSMTBOWXc?oc=5",
-   "data": "2026-12-15T10:03:18.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "kksbji",
-   "titulo": "Acabou o monopólio da B3: CVM aprova nova bolsa de valores no Brasil que estréia em 2027 com futuros de Bitcoin",
-   "fonte": "BitNotícias",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96ZjA5Sl9ES2NZcXk0ajdHXzBjaHlpZTlxaHN2UDhwV1UwQ0JrNW42OU0zOW9ocTZCNUptSHFFc3lCdm1tQnBod2UzN1lNVzUwYmFWVmRrR0NMOXJTc2Q0WlhOX0thYnlRZzdLNDJzVEhxdGxtV2cwZDFXWjdBUQ?oc=5",
-   "data": "2026-12-15T10:00:24.000Z",
-   "cat": "Regulação",
-   "empresa": "B3",
-   "score": 6,
-   "marco": true,
-   "avisado": false
   }
  ]
 }
