@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T15:30:32.881Z",
+ "atualizado": "2026-12-16T16:00:34.416Z",
  "agendaCal": "2026-12-16T12:00:36.200Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -58,6 +58,78 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ah4mg",
+   "titulo": "Apple adia lançamento de funções de IA que captam conversas pelo Apple Watch",
+   "fonte": "VEJA",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjJDY29Ybi13aDkyR0JzTDJ4clQ5WkVaQ0YwN09UV2ZJa1ZzTnhUeDFHYWZ6cU1oSjl6SDZIUk83SzV4TTFpRlVod1VzMGl2MmFnZ2F2c1NIMDN6OTgtSU9LVFhhVi12YjQyclhMQ3BzSVZEVnZiSWhDNTFMaV9lVURpemlzaklUNm9IU2FqbzVwME5fNHlUdFJCSGs3bU92dlp2RkdQVnBXWGh5Z21Fa0tB?oc=5",
+   "data": "2026-12-16T15:57:32.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "jgjbat",
+   "titulo": "OpenAI enfrenta resistência de bancos para ampliar linha de crédito antes de IPO, dizem fontes",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTEM4T1ZkejlMamQwRnAxaHhSejJkZk9DcGVxb1RieWcxWlFncFZ5VVgxaHpnd1lldWlUS3h4LWJEcF9xU1lORXU0cThsVzdpNEwyR1R0VGMzS0xHOHI3SV9vOERRZmlRY3c3N012bG9SbHAwdWZLRmNlUGVxcEl6cTEyWkt1cUpLRGxhNFZXQUI4WlQ1bnNmSWczQ0UyaUhMUm1FMzRISWRKY1d2amkzbFY3bURrb05QX2I0cGlXbTRRcmp6RVhRaW1DZlZDQ290cmV4cWxDa0cwSlpzVXYyVHcwRHgwZ9IB9AFBVV95cUxQVkM2QXllaXNNdktPZEJ0aUo3bGo1dW9xZDVlcUgxMVdMZU9BT2Q5eG1VeTVNSmFDaEREdXBmb3ptcExISFFlVEplTU5XNElNRVIxRllvanh1X05Oa1VaTjJLQnpNTEMwYmFkUkcycXgyZFE1ZF9NVEdWaUI4eGFmcnowRk5ZUkd6QnZGTGQ3RDZ6OG52S1ZSNmxkT0tydTBacnpFNDNkWmJ1dTNfRGVDaWJ3cGxPUkxPT1VtOFpaSF9OWWMza21La193OTltRktzSTZoV0pYX1R1elhjS1B5elVfdGVRc3FHWE5RWGtpYjV6YTZE?oc=5",
+   "data": "2026-12-16T15:52:56.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 10,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "8v3q04",
+   "titulo": "Apple lança tvOS 27.3 com podcasts em vídeo, Siri em português e novidades no Fitness Plus",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZXRrUENhQlJ6OU1HVmY2NGZwdUpPdl9heHpNYURhUXpTeXZ2QzhBMUVBVEQ5SlVFX1M4SEE3R0tQRktFYTVDSV9IblZycjRuVV90eTd2WlY4bHB6OEJaV1RmZlB2blEzMXlJeV81cTU2cmdvTDFwMU1WRXdVWmdUdlc2MWZmcTdFZVBvQkMwT3V1UnRzbk45NDZWQUlGM1dQd0xlb2VMZ09Pdw?oc=5",
+   "data": "2026-12-16T15:50:27.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1hcfutq",
+   "titulo": "Depois do Muse da Meta, Google lança os minis, inteligência artificial que pode virar sua colega de trabalho",
+   "fonte": "GZH",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPV0xBMHczbHZwR2M3Q1lXLXhtNFpCVmRJQ2RtTVo2aUhWd1JpOE9oWEd1dy00OHdwcWFCX2JGYmdFejUwT3BzN053ZFlpM0pZTjlyQnBON3lVQTRpNnE3WnRrRUQwTHY5V2R1eWg0bWt5V0lscm5Ma19KV3I3T0ZjNUNTM3p6QTN3WjVjZS1Dc2FQQmdVejJpMzBHMVhlMnJtRXk2VGltanl6clo1OXJZRThSOXgtOWl4aU83WlFuNEtQSU9ua3pWZ2tnWjlzZElDLXZaZzVfLVYyYk0zcG43c3pTT3B4T1k3RzJwUjlObTJYeEw1NUdKZWJxdlg0b09VYWx3YkZEdVdhajJrbEVodjBnOHhMdTF6ZEMxTUl4UjZEUml6bFpwaE4tSVN3eVJKdFBhUFFn?oc=5",
+   "data": "2026-12-16T15:41:49.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "63auhk",
+   "titulo": "Mercado de games no Brasil cresce com estreia de GTA VI e desempenho da Black Friday",
+   "fonte": "VEJA",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTUJ0LVdrZVFNOTNjdFFPaDlXN1ZIV2VJRENJZVM1TkNqXzQyamZnUTNJWTFpdUpnMUY3OElZRklTdVJlQUthaFgzNThwXzdnVTQ2dFNhSHIyQlN4ckVJb29fclJMUDBkaGs3QWk3VUJBNmxsUWdoQU9KLUpfMlVPNGgxTmpVcEV3MkgwRXpsQzVGcWpKYWJ1YkdJLXdWMHVQWHhUYUVrMlppRGg3Nzl4V004ejRjNGxYSVlsbw?oc=5",
+   "data": "2026-12-16T15:30:04.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "k0a1n8",
+   "titulo": "Moradora da Baixada Santista compra iPhone 17 na Amazon e recebe relógio; reclamações disparam 371%, segundo Procon",
+   "fonte": "A Tribuna",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSTFhR2NSV1hwQjNGbDJzSUI2WEhYRGc4Y1M5OE9ueEl1UVBuZGk5ZFRFQllxMnRNQUtQT1hkdVdwanBtTGItTVh2dXZNVUtjR19yc3RjSUJ5QWNzYmVETDBCenhPSjR4eHJwdEVuMUc3MS1WazBDOThKRjFPeG5xc1J2b3QxY3otdUV3M2w2YVB1QVRQMTVVMHZPMGdoMEYxeWcxSzhPS28yak1XbkpQbHFNNEpyQ1JlMXlUSWpjenlfMGRnMFh1NFpmck9CUDNnZTgwSUJhLVhFdEZpQzZOYThsNmZGR1lTQVZlZ2Vn?oc=5",
+   "data": "2026-12-16T15:23:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Amazon",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "oru2jt",
    "titulo": "IA faria um GTA VI em poucos meses? A dona do Fortnite acha que sim",
@@ -1468,6 +1540,18 @@
    "avisado": false
   },
   {
+   "id": "1jlipxu",
+   "titulo": "Ibovespa oscila após ata do Copom, e Ásia e Europa caem",
+   "fonte": "MINUTO MT",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSzFpeGNrbjU1NzFlYlhOOU1HRW43U2ppS0ktRFZhZ2g5RlRwZEtNM2tneTNSUV9vbkxkaGRnOW53N1hoQWllN0JCQk9NNHEtUm1PYXB6OWttZzhpckVjUUxDdnhkVXEtX09Lb2h1bXpzeVJOMjUzaVhMN1kyQVJMbVgxc0gwU0I0SDNNYg?oc=5",
+   "data": "2026-12-15T16:36:02.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1uee7hp",
    "titulo": "Bezerro bate recorde de preço e piora relação de troca para o pecuarista; B3 sinaliza possível alívio em 2027",
    "fonte": "Notícias Agrícolas",
@@ -1776,90 +1860,6 @@
    "data": "2026-12-15T14:24:00.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1w03kr1",
-   "titulo": "Cade abre processo contra a Meta por barrar IAs rivais no WhatsApp Business",
-   "fonte": "Paraíba Business",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSjFjNThlc3Q3RzlzYUtRd1Fld1BVZVhIQVhkd3g1WjFoblJKWWsxX3ZYdndLaHZSZXRWX01Ld3BLWVhGWkJMSmVzSTdEalVCM1FXODJwaGZYd2l1Q2pkOWZyUWhHM21UTVUzTlk2NDQzdXQwNWFYMkptM24wd2hWOGFOM2pwcFNidzVMZ2lFZlNBaHh6Q0VzZVNlT1pYQjY1bWlZTVI5Y1FOUzA?oc=5",
-   "data": "2026-12-15T14:20:00.000Z",
-   "cat": "Regulação",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "gzmxfo",
-   "titulo": "Dólar sobe e Ibovespa oscila com foco em ata do Copom e emprego nos EUA",
-   "fonte": "cadernomercado.com.br",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTVZDbndlTHNlSW00MUoyMmZBa1ZDbm5aZnZqWldaTk9kMTJXSUE3alJxZHRzYzF1QTlMX0pHQ0RZWXcxV0dkU1dzTWdSc04waDdad3JWa2t4WGdMak9JbnpOQi1LQ1N3SnI0bDZfbG1leG9GalBkZ2NVdFhVNjlueGNPa1J3MDJHMjFqYkpIVl9JZkxMdWUtb3Ryb285NE9INnNQTG9jWXFjVXJOUlY5NVNmVjNGWUNxNEFveEhWdjZvUjVHSGgyOUFRNmZPUQ?oc=5",
-   "data": "2026-12-15T14:19:40.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "s3f7ym",
-   "titulo": "Dólar sobe a R$ 5,80 após ata do Copom e cenário externo",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNWw4Q2w1aVlyTzl6aXBiN01oQzhXMmV0MTFfYzBhNU5nU0w3UjY5cDRYX0ttbjl3SWZSMUN0dlhJemJzdUMtbEtvQWMyN21YVTdMOHZZQm43aGRaRGNlbjhKZmRuV2hYcWJrZ0twV2JDLVplTnNMMnN5dG9QZjJlNHYwYWViVUNQLTVsY3JSQ2dtSjMzREY0?oc=5",
-   "data": "2026-12-15T14:19:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1cpttkr",
-   "titulo": "De olho no mercado de emagrecimento, AstraZeneca compra a Rhythm Pharmaceuticals por até US$ 11,2 bilhões",
-   "fonte": "A Província do Pará",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZzdEVERPRFEyT1NUeXdUcHFoVjhhMHJ2RmlRZVlra3NJYUNtcDRkSkUxb1ZjdlpCdlpDN2FvUGZRV1JVejU5ZUxFVWtjQTRfMHM0cjBKOTlQdDZOT3BNSHBQcDJOS1k4QlY3SUZCa1lHYjZ5NTVzVWNGblgyY21tUkdIZjVhaThucVZyMU56aWFaSDlKSGJSejhObVFNNklvTTgzcF9veDJNVV9ib1pTbTJJNjE0NjRpM2UtVnBkTlFWM2lrcHpVMG5jUldoOXYz?oc=5",
-   "data": "2026-12-15T14:17:59.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "j235hj",
-   "titulo": "Dólar oscila após ata do Copom; Bolsa brasileira segue pressionada",
-   "fonte": "Jornal da Orla",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNlV5aHJuVHE2UEZxdXZMREIxdmJsLW1fWjlJNGVEbkNxX0xrRmREY0ZtVnh6eHhwc0pwemZDM3U5eHlnMm00OHR5MXJjdlFWZUx1WUhPY0M5dW1xT1BRV1ZERFBOU0xwNHJzeF9USnRhODRzVFFUTlgzaTd3RzdCdm1wVTFtQWF1YUhn?oc=5",
-   "data": "2026-12-15T14:15:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ekgsd7",
-   "titulo": "Dólar sobe a R$ 5,79 após ata do Copom, e Ibovespa oscila perto dos 163 mil pontos",
-   "fonte": "Portal do Agronegócio",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR2llWXozN1BXMzJrdEdER1htd01HQ1VVZUJHQkJfVVE4RjVQX3o1N3lWR1RrdUZYd2RLM3lTQjdwQXhHU1ZuNldMMkE3emhPbzdEWDhwWGZfM2dWTXFWY1FkaXgybXBIY0RvOVZ0bjdxYVpEQmJPUUNBcUdGNktmaGY4SGhWM2pBSVctSWM4d25GN0szZUZKVEVMNEt3OWY2MjN2MzZnSFppVU55THNHX1dsZnJWcUFINGEtZ1FKancxVkJRSWREYlpJcXpGcjBkbEEzMV9wb1R6NlJDMGh3SndzanlRU1Z0UjZzbA?oc=5",
-   "data": "2026-12-15T14:10:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ndtqfs",
-   "titulo": "Stifel mantém recomendação de manutenção para Alphabet após lançamento do agente Gemini",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPV0JxenV5cFVqXzF0NkNyMEtLZ1VkR0JNaFVEWmpINU01VTdfTUFGbXpXeTVuN0ZGNC0wbmd5NU16N2JJSzF6U3hSQWw2c2pyZHdXdzQ2aG9TbzVtTzBkeEtGRWppRkhOQ1ZRdlpWVU42RDNkQ05XVlRrSHBIbzFMMTNTMDVBSHd0X2ExV2RPWVRXbXJhSnVCbi01cnZWaWtHNTJMbDdobUhsbmZDY21EZi12cl9KYkR5MUZ0VEVHd0VSNjkzeWhBSWhYTXRtWFplNnY3Y2ZneVdrMW5PTEY0?oc=5",
-   "data": "2026-12-15T14:09:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Alphabet",
    "score": 6,
    "marco": false,
    "avisado": false
