@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T10:30:26.872Z",
+ "atualizado": "2026-12-16T11:30:26.559Z",
  "agendaCal": "2026-12-16T06:00:29.663Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -58,6 +58,55 @@
   }
  ],
  "itens": [
+  {
+   "id": "mrkp4u",
+   "titulo": "Itaú BBA: caixa de fundos long only bate recorde de 9,7%",
+   "fonte": "Let's Money",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa211bWtwbERoMV9SQmVidW5GT051S3BzengwWmNnV1hIR1prOXJBNG9LZDNsZ3NvUFRfRFBXSURUend5RGhqZHUwSXlLLWpsaVNJSUpYOG81VmRidXhpQjNPOV9YLVdDSWpzX0hvcFFQUlVST3dVT2lmSTVWbVJaUzBxQ3FkYWk4Vnc?oc=5",
+   "data": "2026-12-16T11:06:02.000Z",
+   "cat": "Movimento",
+   "empresa": "Itaú",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ravd7s",
+   "titulo": "Nubank, Itaú e PicPay recebem selo da Fin contra fraudes",
+   "fonte": "Let's Money",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQkNmRi1UYlNyakRzWHdzTmZ5eGxwZlFCc25XYmk5ZHVIVDdNTzF1REt3dHBueUhBQTRpRmpNcURIYktnU2lxRThrbEl3REhEcm0xUXFFWE1EU0J3d0w4ZXFwQnh2b3A4ckVyUTl1Q3pDZE5CSEFabmpYTFBpQW8wTmUxRWNRdTY3?oc=5",
+   "data": "2026-12-16T11:05:03.000Z",
+   "cat": "Risco grave",
+   "empresa": "Itaú",
+   "score": 8,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1797420626559
+  },
+  {
+   "id": "136nro9",
+   "titulo": "NTN-B supera volatilidade do Ibovespa, perde espaço nos fundos de pensão e deixa Tesouro \"refém\" da Selic",
+   "fonte": "NeoFeed",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdWd3ZXdtdGhTeGx4UkhvU2prdmxRUjZxanY5MGpJSy0yUm9sWFZ3UjlVVU9pVDZBcTJtYlNHd28zck5FYTZidXVveEM0N3pGTjBGN1FJMEZRQS1zN1o0WlZsWXVfQjQ4a0RkRERWWmxjNFJzaHJucEdxYTczQ0NjOUZ3ZnQ1LUdVUzdwTGJyeHp4QkZlYjAwZVlDdUlpaFJoamNpZ1BSdDZBSF92RGY1bmVPc0pKUkRMTUtkbkxNdnFOZjloTGRVQTZnNDBMRE54RXBXcDhlRll5X3c3?oc=5",
+   "data": "2026-12-16T10:57:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "mmj2sw",
+   "titulo": "Meta lança Muse na Índia após barrar agentes rivais",
+   "fonte": "www.ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObzB1OWJDMzl0ejdVU0o2SUx6bk0zWGZ6cmNmajluQXNuVk9wdG9NZllVUEhSQjJhZ2ZteWExNFllZWFET0dBbVlwZ1h1dUN2bTRROHJDY1pOVGdLN0U5OXNCVndzMkVPME0zVjBRSWRDaThNUkk3Y3JPbVFyUHJ6T1JURGlRZ1R5SmlMcVhXU3VFaGV1a0d1S0RrNk51bHM?oc=5",
+   "data": "2026-12-16T10:20:49.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "2wysdt",
    "titulo": "Da brita ao cimento, como a chinesa Huaxin avança na compra da CSN Cimentos",
@@ -1814,55 +1863,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "1nantes",
-   "titulo": "Ibovespa e dólar hoje: ata do Copom, escala 5x2 e inflação nos EUA",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDJIRHpWYkJ3dGxXR3BINi1hdzBRS2FZNm94N0JwY1J0N3dNVmZteXd3QTZaOUROLTZOaWRwYnpLRVZFVUNLc1ZPZGRzdzlHQTVYNkxGVG81dTdOM2hfZEVGOU05YTlycTJWdXJqNENodjBXaUhQaWpibThOWXBfanpRbXR0ODduNldsTW5OQ0F3c01NS3JFZGt5V2Rsd2VfRm5Dd3ZDNzhMVG1xbnJ6QzY3bWozakxpYWxpUA?oc=5",
-   "data": "2026-12-15T12:26:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "170csxo",
-   "titulo": "Dólar oscila perto da estabilidade enquanto mercado digere ata do Copom",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdDNIbVk3UUV1LURsdEczNmlIZ3RYaUtJN0phTGZuNXBqeWkxakYtb2V1S3pIOW81MXJEVnRxaC0tTnc4dmV0XzdzNEpoSVJKdnhtVExnN3ljS0RVSVdrSDZnWVJLS2xTaDVFUERnRnRqZWx5anpZMnFXRE1waDRsemx2Wkh5ellXWDduaTVRQm9neTNFSmkxM1VHYS3SAaIBQVVfeXFMUDBzam5heVQ0U1RMcURNM2dFSkt6OTVIT2NxeENCYkNaUzVIaFo3ejhLNVFySGQxSTVrYVdOcjN6ZnNnR1ZEaDFWU2wyWi15Y19fYURieEJ3bmtWLVN3aFFkRnFIUzZqc3BCSjdyeU5uUUhfZlVGSkpXdHJfYS1jY042bGFndzlHWkJDczgwQlJaTEszbmRXTlQ3Rnl1ZTU4TVVR?oc=5",
-   "data": "2026-12-15T12:25:17.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "630wrf",
-   "titulo": "Mercados hoje: ata do Copom e indicadores econômicos dos EUA são destaques",
-   "fonte": "Bora Investir",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUFF4Q2VmQTBMbWhad0hKb3I1MzRITk9ScG9ScWp3NjRrWmxwRzRORGV6RXAtRWdIWEZ4a1Y5N0ZiT040cXlkZVdQNGFOQnFoU1NlQ3hPWEVTLTZSdVFqNnJ2TVBFR2dwMl9oalpSeDcyakp3R3hwRWZBVk9UZ2pwTjR6cVBMX1MtbHF3Z3VPWlhyaXF5MnlqQ2QyQmJMQXVzRzhoT0kyNkw4Wkc0X2ZnaXA4TjlQTW4waTF3X3lCYw?oc=5",
-   "data": "2026-12-15T12:25:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13df14c",
-   "titulo": "Netflix cria ferramenta gratuita para checar vazamento de dados pessoais na rede",
-   "fonte": "IT Forum",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FN1E1TW1vS2duMTREQ3NlVzNSODFBYzJ0M2pKS1hUM2RLcXRUZHJpZTFycWdqRVBqOWI5bVVjdkt6QmF1aGpjMHFEbGNoeWs2MWxwRFdveUVfRHFmQ2UzdkRvajhQTi04SEJweXVMbWlMLVdi0gF6QVVfeXFMUHNhc29pTzI2dTNVVjdIZS1Kcm1fQl9Ub1NDUTU2U1FqdWNyVXl2aVdmVmJ4bWstcnF0ZWtLd2xfUm9DRXBHaDhiSUtIdW4yekZhUWdHYkJsVzRFNU9yV1JIUE0xZW9iRXpfMEJ2N0tOdEt4SWY2b0xZbFE?oc=5",
-   "data": "2026-12-15T12:19:42.000Z",
-   "cat": "Risco grave",
-   "empresa": "Netflix",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797339631697
   }
  ]
 }
