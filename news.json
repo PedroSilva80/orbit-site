@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T19:00:36.160Z",
+ "atualizado": "2026-12-16T19:30:27.691Z",
  "agendaCal": "2026-12-16T18:00:38.204Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -49,6 +49,14 @@
    "manchete": "Ray Gunn, animação noir de Brad Bird com vozes de Sam Rockwell e Scarlett Johansson, estreia na Netflix em 18 de dezembro."
   },
   {
+   "data": "2026-12-18",
+   "tipo": "Lançamento",
+   "empresa": "B3",
+   "origem": "Cenário Energia",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUJ6LXVxNTVVSE9STFY0aDVhYnI3eVh6VmlYSEdKNmZ5QnNpM1dGMEdMV0FfSkFKVkVTR0psU3hJX2lNLXc5LW4zLXRnWXBCNU1jR19OUjV4ZGtZUXZGTXZtaU5yOUE1OVZmT0d4SVlQaWlaVHVvNXQ0Q093bDRaanN1VzJFb01wUUwtcmpIM1NxNDBON2R4SXlUUTFqb3hPWEpKWEhGaG80cURoOGMw?oc=5",
+   "manchete": "Raízen Adia Para 18 De Dezembro Estreia De Novas Ações E Units Na B3"
+  },
+  {
    "data": "2026-12-20",
    "tipo": "Lançamento",
    "empresa": "Netflix",
@@ -66,6 +74,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1i8utch",
+   "titulo": "GTA 6: Rockstar revela desafios de desenvolver jogos em hardwares mais poderosos",
+   "fonte": "Combo Infinito",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTU9mTnF6WEM1N1pjOUF4MGU5NjM2WTZRN2dIXzdmajVsb2ItUk1EYndPR3JnUWlvNFN5S0ZsSHFoanhYVzNwSXhleTd5c2xpQXRGeUFJSDB3djNhZ25XWmdFNFM1XzktdWxrUm1Zbkk4TFJsaUdLQWJkSWhZUEgxZ3VKUnhxa3JwZFppV2p5S0FVbS1PWE11dl94eFRkY2M?oc=5",
+   "data": "2026-12-16T19:22:18.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1j7wnli",
+   "titulo": "Google lança o Gemini Titanium, seu modelo de IA mais avançado para segurança cibernética",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeGp4N2c4WTZvekRndjBSYUFGd0tNTGhFaEpaa25mRWZ3OWI0N18xZVl3aUswY2VrVVFZaEM4UmNOY1EzRGNibFZFSDE5UkdoTE9HWm5TR2tjVUw0bGtXeC1QOG5iRnY2UGVfY041ZnM4Mmd2ZHdGVVExbFhRaVRUNEJodXVzU2laRW1HX1BmaHBTQWFRS29sRDNCLUJiWnJCVlZNTWt3R2NiV1dodHlQLWlkWXNPUGFxcWtFdDdTVQ?oc=5",
+   "data": "2026-12-16T19:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "k8x1vn",
    "titulo": "Google lança segunda atualização para corrigir uso excessivo de disco pelo Antigravity",
@@ -1845,30 +1877,6 @@
    "cat": "Movimento",
    "empresa": "Vale",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1kxbwo0",
-   "titulo": "Ibovespa e dólar têm oscilações modestas com exterior e ata do Copom no foco",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZOU50blkyTmdIb1RtTXpnRkVfVWV2WGcwVlJzTGttdTBNRmdVNEdnZllyVXJ2ZllvanBpYUwwLUFZcjNVaDJwcjZYa0wwM05vTGJGSVktMkZ5WlZybmpvNkYzdS1nSlJGQjZYQk05d21QbkhKekdF?oc=5",
-   "data": "2026-12-15T16:21:25.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1uo1go9",
-   "titulo": "Google lança agente de IA para competir com Muse, da Meta",
-   "fonte": "TeleSíntese",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV3hpOUt3OU5hWXNRZUlJNnRORTAtMUJKRGlRMERzR1JtUy1WckdWUnFXQnpySmJKZDFBaDZVMnJhblBQc0t4NjEwZEZJNUFONjZybS01YTN5YW43RG15aDVKUmwxdkZpb01uMWpjeWJZc3JZODh5ZGFzOUlSUHJYUVp6T2FDeDNyQVJNUg?oc=5",
-   "data": "2026-12-15T16:07:56.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
