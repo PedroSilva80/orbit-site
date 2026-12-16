@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-16T05:13:03.469Z",
- "agendaCal": "2026-12-15T23:30:29.498Z",
+ "atualizado": "2026-12-16T06:00:29.663Z",
+ "agendaCal": "2026-12-16T06:00:29.663Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
   "dig|2026-11-27": 1795773634083,
@@ -59,6 +59,18 @@
  ],
  "itens": [
   {
+   "id": "xtewe2",
+   "titulo": "Meta lança agente de IA Muse na Índia com acesso pelo WhatsApp",
+   "fonte": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWmY5SlJyZG5temJqd1I4ckloQWlrMlNOWFE4WXhSZElCazE0b0Q1ejJrWlhVak81cmZiYmxYLTc0ZGtEWldvTWl1dXp3MEt6MnJDSklDMF9UWE5OZFFVSU4tcjEwVHJOT3IwNHRtbThGQ044eDZWZ1FSTnFsWThsRGM3c1pGbnh4TlE?oc=5",
+   "data": "2026-12-16T05:38:09.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "xviwit",
    "titulo": "Procuradora-geral de Nova York investiga se a diretoria da Nvidia tinha conhecimento dos casos extraconjugais de Huang e das relações com cliente, diz WSJ",
    "fonte": "TradingView",
@@ -67,6 +79,18 @@
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "jn9a22",
+   "titulo": "Analista acredita que a Microsoft pode transformar a Xbox em uma empresa independente apesar do lançamento do console Project Helix",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPNllQWTNyUW9EOC1fZGVvUlhGNnpOWjJOaU9UdVJ4b3Z0c3JzREJfdWJ0ZTlmdnRlLXEwZElEYllJN2tKTjY0QUlkREFJOG5Nb0taS0ZLcWlmNVZvbWJ4ekFsRy1fc253RWRzTmN5Qi1SbFNxRG9GMlZVOGx1RnNLNTh4aUZkYWRzVURfQnQ4RVhSNGdhWFpNMEgwQXVVaWFZaTRSNjJTOVZGVVlsdmZTWHljdEp3YS1tRlVfWlc4bm1qMWFZdEhEOEl0WFNrSjA2YzJmel91YS1veFJiYWsxWEd1TDFtY0Zvd3ZOSWNlczdmaTBya0ZQbFJBbTByWm1EQ0w3M1FuZkY?oc=5",
+   "data": "2026-12-16T03:52:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Microsoft",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1835,30 +1859,6 @@
    "cat": "Liderança",
    "empresa": "",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "p3cnd",
-   "titulo": "GTA VI motivou milhões a trocarem o PS4 pelo PS5",
-   "fonte": "MeuPlayStation",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXBDMkFPbWhaanlDc2xwZUxQSmhJb0dXSmg2cFA3LXRLMFIxNVJxRjFuMHJTX1lKRXZqemx2dGphWWVaSjh6a3JZd2JQVVRuUUhuU0hjbUk4N3kwTVFBQkVRODJUNDJTZkdIemRETGp0SDd3b3RHWW13SEdUQ0dpNGI0ZE5lQQ?oc=5",
-   "data": "2026-12-15T11:28:55.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1utvq5p",
-   "titulo": "A Ásia recua em relação às IPOs de IA, e o mercado da Coreia sofre as consequências",
-   "fonte": "Cryptopolitan",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HdDFIc2NTSXUxV3lJMmk4Qnc4TjhqaG4zb05fUWgxX1JpblVjMFNMZmFzUXEzZ2VqLW43dXFRS3JhNTFXcDdjNUhZS3BhRTh2V3dkbHQ3Q1VnbzZNS3M4U0NlSVctdDN6OHhZY2ZGUzluMG5QclJjb1ZPQlY?oc=5",
-   "data": "2026-12-15T11:25:25.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
