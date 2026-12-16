@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T09:00:33.493Z",
+ "atualizado": "2026-12-16T09:30:28.936Z",
  "agendaCal": "2026-12-16T06:00:29.663Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "18bdak5",
+   "titulo": "Mesmo com Selic parada, Bolsa pode subir em 2027 se juros longos caírem, diz Itaú BBA",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdGJibHAtbW51SzlNZTVqOF81eEtGeUlYOWR5a2h5WXFaMndJak5XbVBrRTVFRVUtSl9JMUNWVzhZQzdVelEzMEg2QTIwOTgwLTYwS2ZoN2o5TTR6TnFpUVFuTnRWN1Y5X3QxZnkzM2t3Z3BRUUZsQWlQVWQxbG50YzMtaWM5VUc4bzF5MmJiS3NQZmVtOE14UTFJQ0NiTXZOdktkYlUtc1k5SEk1cmgyTTczcGdUbmk0YUU4UzNBRWzSAcYBQVVfeXFMTlJZR3RxRmJkOXBVZHRJeWJkZHhqNkg0OUs0QnFVUWxIZE1LOTN4NExWSV9pMnlDWTB6Q1BWWWVIVmM5M2R4VkJ2OUd1Z2N5X2tmVXZIUU44RWF4TmdRYmhwYVBWcWVJSjFoNWRZZHc0ZWNxdWZ5SEVrcTMxWEN4SEplMHhucXRURHVVN3pQMlBhTG5jWVE5SEhmOFRncFNXcWZ4TUh1SDZTSzZ6ZVp4MHo1TjFISHhJOWJyekRmTTlkZENOaXlB?oc=5",
+   "data": "2026-12-16T09:00:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Itaú",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "y1j12i",
    "titulo": "OpenAI lança ferramenta que permite controlar o computador apenas por voz",
@@ -1846,18 +1858,6 @@
    "data": "2026-12-15T12:10:42.000Z",
    "cat": "Mercado",
    "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1e5zhm7",
-   "titulo": "Anthony Mackie diz que jogou GTA VI meses antes do lançamento",
-   "fonte": "O Vício",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUEI5YlB1QjJObnZFOGpXS0FXMk82Yzd5UXhtSTFVSXVkalhJRklnZG9xSGtqTHZDVHNnUDZOOVJWS0JDaTY1U1dnM296aXVmdmthazZzdTZDRnVXNVpBNlB6WlQyaVhJMHViOGlYU0RLVEg5Ylc0VVA0TXFndkxwYnZNSUYtTnUzcVloYtIBkgFBVV95cUxOT242TmVVandQZ1U5aEdzYm0ydmtDdFUzMUpTNTZZN0JJOW9mNDh6UjJCczNad1FvYXpuZUVwVmtwRlg2Y2JYRXVBcUdOQWgtRjVyS3BDSk9kVC1WNmdveXh5MkFsOHNmN25sSTQtbEFZbXl0Zkk0SmUyb05MdTdydFBCcnI2SmRLOXh4ckZGY0wwQQ?oc=5",
-   "data": "2026-12-15T12:09:37.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
