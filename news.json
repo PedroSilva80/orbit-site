@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T20:30:26.789Z",
+ "atualizado": "2026-12-16T22:00:44.824Z",
  "agendaCal": "2026-12-16T18:00:38.204Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -75,6 +75,54 @@
  ],
  "itens": [
   {
+   "id": "1kfkjye",
+   "titulo": "AMD lança driver Adrenalin 26.12.1 com correções para Cyberpunk 2077, Overwatch 2 e mais",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzhrX1hYT1JYU3ZYV003RmpuOE4xUkxhSDFkTVVxM2JUQ05jRXFhUTZ6SVlOb19lVEk3Zkh6Ml94dUZhTG1VZkNsYlA0dFlVa2JFZklUVGRIbEJpeWhyTjZ1Y0NZMGhBbHlBZ3ZVMUlxdzY2WmRYM3R2OEpoWDUwaG04QUJzRVdDUW50YlhaNkljWnh5OU5hVEJXNWwyUHMtNFE?oc=5",
+   "data": "2026-12-16T21:50:28.000Z",
+   "cat": "Lançamento",
+   "empresa": "AMD",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "zvccnt",
+   "titulo": "Rand Miller deixa cargo de CEO da Cyan Worlds em 2027",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcmd3Z0tEMWlUbVRzRlRkV19qSVdLbVlldkNYcFkzX0xiVDcyZ0RaRUZqc2V3NnpVdm5zYTR1VWxYNVdMcnNyRkhwY09NWGtmQzZDQ1NFdVoxem9sRU1qaTlzUThyalFmaWdHb1dqMjQ3Y09VajN1YUlub2J2VjRzMnJvS3JPaHFmeWFVV05CTkNGQQ?oc=5",
+   "data": "2026-12-16T21:42:22.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ksjyey",
+   "titulo": "Ibovespa fecha em alta com valorização dos bancos e recuperação do petróleo",
+   "fonte": "trademap.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FXzVuUF9yeVZqUnNKamtkanhLTmJOOUxTVThwTmpMM1hzQXZXTFFXS2YwN1BNNXBPLVc5YjlHOTF2VlNPVE9mMlV5WUF3akNnR1dkekRHS0E?oc=5",
+   "data": "2026-12-16T21:37:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1v5mm2g",
+   "titulo": "Cade abre processo contra a Meta por barrar IAs rivais no WhatsApp; multa pode chegar a 20% do faturamento",
+   "fonte": "EpicGeek",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUDVETUo2ZzJXb0tUQWtGUW1raGNpWkFBZlNxekNFMDlaU3hEWENWNndHU0VVejd3d3ZSeVJ3ZXZCMm9ZanphN1NEeF9wcWNKb2dXcjFENkxaRkV0bFc2VkRoMGdlSkdweHVLTktDNHVLV0lPeE1ObFpGU3JtZGFBYXkwcDRubWUtbUE?oc=5",
+   "data": "2026-12-16T21:20:00.000Z",
+   "cat": "Regulação",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "kct0lz",
    "titulo": "B3SA3: Cade aprova Termo de Compromisso de Cessação com a B3",
    "fonte": "Suno - Investimentos Inteligentes",
@@ -120,6 +168,18 @@
    "empresa": "",
    "score": 5,
    "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "xxq6jn",
+   "titulo": "Fechamento (11/12) | Ibovespa perde 0,24%, aos 165.174 pontos, em meio ao tombo de 6% do petróleo",
+   "fonte": "InvesTalk",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ESVJSSGZTcjNXRTlDX2dMaVdSVy1hTk1TclBFR3N0d3FFTFVCUlVER1B0T3hjdUFJZ29iLTdmak1kMF9Cek51N0MyVTNuSkQxYXI3U3NNMkhqNHg1ZTBrYU12RFlIc3hjNkRwODJwX0RBZnBVVWc?oc=5",
+   "data": "2026-12-16T19:57:10.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
    "avisado": false
   },
   {
@@ -252,7 +312,8 @@
    "empresa": "SpaceX",
    "score": 10,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797458444824
   },
   {
    "id": "1bujpfc",
@@ -1817,66 +1878,6 @@
    "cat": "Risco grave",
    "empresa": "",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "qdorif",
-   "titulo": "Ibovespa renova máximas do dia após ata do Copom; dólar opera perto de R$ 5,77",
-   "fonte": "Goiás 246",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTm9pd3E5R0VJdjh5SjY5endINVlObm9PaHRtRWNZcTdpNFJhSUJmNkpWaXFHUm0wQ2tMUTRCaXo1cnJRZmlTYjV3OUZ4bkp3d0lXUFUzMWdxR2JGUkduOThmdGdpNnF3N2s3clBwNk9BMkNRNFZBZU1tNEhuUmpDUktEelpWNjJMVUlBTkJlVVBvLUVQSVJNSEdraG9nYXJkOFd4OGh5YWVSS2I2UHBxanNKTS1ZOGNJYzJndEJ6ajE4OF9HNlJqLWRaZHJnSHppWjB2VE1sM185cG8?oc=5",
-   "data": "2026-12-15T17:46:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1j4zmjd",
-   "titulo": "Ata do Copom diz que juros altos devem durar mais para conter a inflação",
-   "fonte": "Goiás 246",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ0pXZE51aklkXzJVY3JqUTdia1B4YktKdEZHTnc2b2M3SjFScWNlWnNUX29OZGMtcmRfSTZsdjhxaVRMNlRNd3JONExCQTVwVG05WEgxOVBibHI0aUR4RU5VUkVMLWJjN2tsa0E4TWlLUGw0SGZJTE90ZjNGQU8tdUtFNzlKS3dEX0hZVkVDWXNJRkFYNnVMQkMyQnRyd3VKeklyRmpNT05DQ1Q1aEZTZ3hIOFVoTnlGQmZpZGZWU3ZQRkdZWUhhVlBMYURuZ1VueEJLRmRB?oc=5",
-   "data": "2026-12-15T17:46:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1c8crrm",
-   "titulo": "Taxação dos bancos? Não tem parte boa: A manobra política do ajuste fiscal que fez o Bradesco sair no lucro",
-   "fonte": "Esquerda Diário",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOFMxQXBxVDNULWVmNkVDSEVwQkRoZDVIQWd3M1ZxWklQQkc0dWc2NnlkeW1fVms1Sl9WVVlkZDlhaDBBNlc5YWlFNGlpT0pmQzlQRTUzZEVaaDNoZV8tb25NemlMbVEzY1ZMN1h3X0EzZ2NSRVdid3dvdE1xM0IxMkx3ZHFrYlE0eloyS2VrNXdrMFdVTlN3RHZKa2NuU0hGcUw3aV83dVlEeXc2WGZBN1NDa0ozaFlyM3M5LQ?oc=5",
-   "data": "2026-12-15T17:32:30.000Z",
-   "cat": "Resultado",
-   "empresa": "Bradesco",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1jannmc",
-   "titulo": "AstraZeneca anuncia compra da Rhythm Pharmaceuticals por até US$ 11,2 bilhões",
-   "fonte": "tmc.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeFVCbVBMSDIxNFFrNkZXRWU5NUFFMERiQ2tvdG9ySmtTTmpHNUFkQzhfSzZOMjRYMGNScXRRZS1ZM2owWDNjZEU2ZmdUV3Bueng0MF9Fd3NIb09MTFctRGJKaHc2SGgzUzlGSFZfYVJiY21DX29DbERqek96c2QyYTRjLURCOTUw?oc=5",
-   "data": "2026-12-15T17:25:10.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ay7v97",
-   "titulo": "Idosas jogam GTA 6 em casa de repouso: jogo ajuda a ‘esquecer momentos de tristeza’",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYk5HaTdxZXI1RlNHSUdPd3RNN3JUMFZaMnJINmhWLXI5TllEcWFXV0VuZW9UVDhld0gwQzU3amt2dGtVMVRwR1pSUmlVMC03TTdfWHJveVMtUUoydmVxOERoWXZDOUZOR1hDRkhvZXItVGhHV1c4U2RCVC12M1RqYWV3bmJQVWNBM0E1NVVsLUdlanpSeWZubll4TXhKOVVxaVA2MGI3RjdzTGl1VENOeTR1dXd3ald4WmhoVmgzLXDSAcYBQVVfeXFMTnRndjlTdXZFcm9XT1ZUelFFYl9QX25oSmlLMlFNQkRlTl9Zb290ZllVWlRPNzdtVW5kYmtSQlYwOE1RNEo0OER6bVQ5NWx6VVBYQXNUX2YyNGNoc3A5Y2I1TlgwRnZNNkM2SWRxLXl1S2xzdmF5bGtxVDdibGVnUkxmWmVsMEJUalJXYmlaV2tiTnNDeDlCU1FhZWFfQXM4LVk1YnB6U0ZsUmFWeUJWb0poc2lpS00tbmI4NVFQUm9xUmRpUVVR?oc=5",
-   "data": "2026-12-15T17:15:02.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
