@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T03:00:39.874Z",
+ "atualizado": "2026-12-16T04:00:29.808Z",
  "agendaCal": "2026-12-15T23:30:29.498Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
@@ -58,6 +58,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "qvemyn",
+   "titulo": "Lenovo lança monitor gamer acessível com tela de 165 Hz e AMD FreeSync",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWxZMnNrdWF0QldIZUJNczRoZEdOd0ZxV0FBOVlSRGtXQnpLbWNWM190cXBWcmsxYkh4ZkRGMnphRXNYRFZMUlRUeUt0NDdIc0E1NTc5ZzJ5d2g0cVAxUDBLbmZoblc1UkVhNGViX0FKU2VLSEN0bnpRRFAyZTlWcGFib0QxbEtUMDFUYmVibUU1VElvWDZueE1YbGdiLXpoOVZ6N1FZcWtCNUM4RWk5cE5TdDh3NFk?oc=5",
+   "data": "2026-12-16T03:28:36.000Z",
+   "cat": "Lançamento",
+   "empresa": "AMD",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "9vdns9",
+   "titulo": "Mini PC de alto desempenho com até 192 GB de RAM e processador AMD Zen 5 de 16 núcleos ganha data de lançamento",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVUNueEdwRGFONXNpOXNnMFNSZEZrWDhMVUFOLXJaVWFoai1LLTRfeC1IemdjQTF4SWNPckFuUUU3YzlNaWplMXFUVXVsX2M1SkZ3YTBreGNEdUtTT1N6WFlqVloycGQ1Y1g3WlA4NERMTUhTVlZ5TTdNU2s0bDNoVFZiX0NZTGdfZVpVeU1Xb19GOHlrTjlhUFBLLS0yR2w5R2t2Q2hDVUp3bXI5eEUtcm1Lb09lc0x2MUY4NFFtclRxc19ud3ltQVRLV08xUXNSVUJtcWZlTVhFTHhVakdBbUgxVlRvTzg0NFRQYVZ3?oc=5",
+   "data": "2026-12-16T03:28:30.000Z",
+   "cat": "Lançamento",
+   "empresa": "AMD",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "1hmdw4u",
+   "titulo": "Lenovo lança internacionalmente um novo mini-PC potente com 128 GB de RAM, 10 GbE e AMD Gorgon Halo",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOb203UnJZeXZMcXlKdEV2NjVmbGxPdzBCcjJ0aWlrWEdaRFhmdll6M18zWkQzV29HZk1BSUlBcF9TRWhYXzFDY3U5MVpGaEhSQ0VDTnAya2VYWG5fQnVRWkZTb2huMVRoSG8tQlVMNm9ZaEx3WGFndVFyVFB0M2xpX3dfUzBsNU42MnFGNm5NLTJ5dnd6enhxaDU2RTRMNkl2RmZRdnhkUDdmb1FYY3laakFicWRBd0JEcUdrWXlPazJwR2VDUnBmclo4YUVzMjlZd1NKYk0wYlg0TmlF?oc=5",
+   "data": "2026-12-16T03:28:29.000Z",
+   "cat": "Lançamento",
+   "empresa": "AMD",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1lj2y1m",
    "titulo": "Apple Watch lança desafio de Ano-Novo com prêmio especial em janeiro",
@@ -489,6 +525,18 @@
    "empresa": "Anthropic",
    "score": 5,
    "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "1e89y6q",
+   "titulo": "Dólar tem ligeira queda e fecha a R$ 5,77 em dia de ata de Copom e inflação nos EUA",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JRkk2dkR0Q2lxSlpXT0luY2dETEQ5RkFHeDB4Uml5Y0RfNHFMaUk5bVZLUGNzVWxZRHU0TDFzZHA5cWxiQTdNUWtWejI5UFpHVXJmdF9Ua3pKenNGWkhV?oc=5",
+   "data": "2026-12-15T20:09:02.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 7,
+   "marco": false,
    "avisado": false
   },
   {
@@ -1811,55 +1859,6 @@
    "cat": "Regulação",
    "empresa": "Meta",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13xhdxu",
-   "titulo": "OPA do Santander: banco prevê concluir operação em 2027",
-   "fonte": "Nord Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRjhmM2R3RnVDcmU0NjVKTzZHX3E5b09YSGtTNG41aC1rLXljM2JUMEFQa3gwQUtHNjFPYmQxc3daVkpISlBVaG9XdGF2V3oxSkhsbzJhVmo2elR0ZWJnSGl5amNsREtJR2R5alRUaGhDTWdkaHZDUF9VNGlYeEV2N9IBhgFBVV95cUxQeG9YMGFnTi1LY3lTR2VPMTV4N3JRYS11WDJaOERXY1QtZTNGV3JVazVNS1BJbmtlX1B4a2FSQjY0RnhPM2VRWDFlRE9oTWx2djF4ZkRhT0FSMHFzbmlQUnZfd29WZlNybTVkT0dXNjNJelVzRHFwWXRzdW5YWWRXVDB2NzJxQQ?oc=5",
-   "data": "2026-12-15T10:57:22.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "qbmesp",
-   "titulo": "Autoridade francesa da concorrência afirma que investigação sobre a Nvidia está avançando bem",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBadHpwbTFXV2RTTGxMWnlpSGs5ajUxMWhiY2NPNmQ4QTlTeFFVMnFWT2tsR1Y0b3pxdXppUGh0NlhkY0dkRzFUclVKSXBWY21CZ2FRdFBmLTNLallNNlFSN0RtRlNUNVhQX0JiMm00ZURpUkdsblZN?oc=5",
-   "data": "2026-12-15T10:50:24.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797332434658
-  },
-  {
-   "id": "ysocg4",
-   "titulo": "Bolsa busca recuperação com investidores de olho na ata do Copom; Ibovespa em dólar sobe nesta terça-feira (15)",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbDN4a25lM0pkVzh1VzJuOExEUWRZMHZCc2puRUJsWTRfMS0tWFN3T3RlM24yN0tOVEplOC1DclM3czRYTWwyMWpKdEs5QXhldVBrek5yeW05NmtYc0NUSnNKZDVwaGNwemZiMXdCUnVUNzBDMGpiT1ZSai01Zk1hd2FaSE1sM01mX2xqUUd5WXVSUUEtdGU1TlRtVWJJNGtrb29YMnEtYVFQZ0RfTXowRWI2czJ3cXFnU1NTZ2kzbm1rRV9yeUtpR0tlZ2VOZVpNUVhyTFloMHN1Ry1D?oc=5",
-   "data": "2026-12-15T10:43:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "7o1ofg",
-   "titulo": "Café com BPM: ata do Copom e inflação dos EUA devem movimentar o mercado",
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM1lidTZxYkFhRG1LX3dJRDlTMTBsdUNfa1JuWDBBbFF1TTVsMzNQS3h2T1lfY2ZvZ3lqZEVEX2lqaHBTdFUzbzdvb2l0cGYzYUJGOVpiZTNYdWhoUG5ZOUxBS1o4WEgxLUdURmdhc1ZUeFdVSkEyUUZHeTZYaGx2Vm10UkpzSG1iRENjUElHdlZhZHdReTFxUVJ6M0ZjeVhzSlY2VVhR?oc=5",
-   "data": "2026-12-15T10:30:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
