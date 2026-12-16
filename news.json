@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T12:30:35.844Z",
+ "atualizado": "2026-12-16T13:00:37.525Z",
  "agendaCal": "2026-12-16T12:00:36.200Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -58,6 +58,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "ytzkzd",
+   "titulo": "Cacau Show lança Picolé Vingadores, primeiro licenciado Disney em gelateria",
+   "fonte": "Grandes Nomes da Propaganda",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQjVSYnlFcUtRYXhoeDhXZHQ1WXY2UVpvWmxEd05lNUZUanpicUlwWFM4T2hyM3Y2S29iekZjYVZOZmVtSzk5RTd4dmRNRThoc2xlUmpjLTFKdU5udVFNQndlN0lTbXQ5aHNIQnVRejh6QnRmTE5DemFzeHlDUWtaMkVJY015N3ZydGlBYlhSSzRHdFMxbWVyVG1zUE96YjJpc19ZRDlhbk95LVYtd2ZaSQ?oc=5",
+   "data": "2026-12-16T12:44:54.000Z",
+   "cat": "Lançamento",
+   "empresa": "Disney",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "kghd8r",
+   "titulo": "Lenovo lança notebooks leves com processadores AMD, memória RAM expansível e dois slots para SSD",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMXh1dGotczhwYy1ZRDg0THZBQWNfaXRFOUJxTDgwSzBhaHlnRG5rMDBWVk5Zc3M0eVBNRVRleU5VQ0lZREZoMVlobl9uRGtHVnJvU2xyVTZlREJSZkNRbmpqREtUSE5PSHNwbi0yWWtGWmlqT0dxb3RodnU5cm5laDNIcDYySmZlSGRadVZoLUZDbXJBcUI4OWx3RHJuX0lQTW85LW9yZ0VVejFObEZpMk1NZVpGYlpEZGlITVdSMnBzY3pyU0JBb2V2UktDWnB2RkpQcy1reVM?oc=5",
+   "data": "2026-12-16T12:31:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "AMD",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "151obv4",
    "titulo": "Tribunal da UE anula decisão que submeteu compra da Run:ai pela Nvidia à revisão antitruste",
@@ -175,6 +199,18 @@
    "data": "2026-12-16T10:20:49.000Z",
    "cat": "Lançamento",
    "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ecib7t",
+   "titulo": "Lyria 4: Google lança IA musical que edita trechos",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbHdPUmhOb0J0X1k4dVJINlpySERBLTJBa1NVVlp6aDk5WVBKM0tSN0JmM1c4bFZoZ1NRak10WkFDcl9JdDh2Zm1LTjdFTlpQNFJfMzJuOVpUNi14LURGTjJENzNkcWtfYlpJYThESGZtMFR1UFNzdm9rRW9jQi04dkx5aWVTNUdhVE9mR1dKQWtVVnBjemJmcTkwV0Y?oc=5",
+   "data": "2026-12-16T10:03:29.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -867,6 +903,18 @@
    "avisado": false
   },
   {
+   "id": "1vtzkm5",
+   "titulo": "Ibovespa Futuro recua a 164.095 pontos após ata do Copom",
+   "fonte": "Jornal Opinião",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSkNoajBzS1FzN2xDT0dTMEFISHdoR2Z4ZFpkQlo0dVJ6Z0lmcjNPUmdxaWJOSURyV1dOZFZ0Vm5jMDhCVDFPOTFTUk81eVFoWDBoVnpwUEdwODgyQ2N4a05qZjF2cW9PWjRVOWp0cWRQaDYwTHJtR1JNcE5jQzF6V093NHhmTjYtUUVB?oc=5",
+   "data": "2026-12-15T20:02:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "5dhp1y",
    "titulo": "De melodias cantaroladas a músicas completas: Google lança Lyria 4 para produção musical",
    "fonte": "TudoCelular.com",
@@ -1127,6 +1175,18 @@
    "data": "2026-12-15T17:46:00.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1j4zmjd",
+   "titulo": "Ata do Copom diz que juros altos devem durar mais para conter a inflação",
+   "fonte": "Goiás 246",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ0pXZE51aklkXzJVY3JqUTdia1B4YktKdEZHTnc2b2M3SjFScWNlWnNUX29OZGMtcmRfSTZsdjhxaVRMNlRNd3JONExCQTVwVG05WEgxOVBibHI0aUR4RU5VUkVMLWJjN2tsa0E4TWlLUGw0SGZJTE90ZjNGQU8tdUtFNzlKS3dEX0hZVkVDWXNJRkFYNnVMQkMyQnRyd3VKeklyRmpNT05DQ1Q1aEZTZ3hIOFVoTnlGQmZpZGZWU3ZQRkdZWUhhVlBMYURuZ1VueEJLRmRB?oc=5",
+   "data": "2026-12-15T17:46:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1802,66 +1862,6 @@
    "empresa": "Netflix",
    "score": 8,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "um9lv1",
-   "titulo": "Juros altos e inflação fora da meta: os recados da ata Copom, do BC, para o seu bolso e onde deixar o dinheiro em 2027",
-   "fonte": "Seu Dinheiro",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQd3hPOUtUNVU0WnhyY1dWdVBqX0ZLREphdXpsS1R1dEVwdXY3bnFpaHMxS3dVMDliMm14OEY1MVZkeGZFalFZdlJWX3FVblViVVNlcGpJdkRaMGduOEM4bE5FT185Y3gyUlpBUXFOSkdmMkRVOTV3S1RKQlA5OER3bWpzSWFza3BFSlhEeU50SDFUYVp4endHT1p6cUhBMEhzTlBnby1POW03TjJsYk4yd1o3a1BaenZMRG5iTWlpRHRoSmlVQzVKQS0tUlpsV0M4TkdTWUd1V3NpeTZDRkJseDBwOWtlZWk3VjNjdXd3bExGNzRtMmVpOEs0OXVrZ3hkTHc?oc=5",
-   "data": "2026-12-15T12:53:50.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "138h2i1",
-   "titulo": "Copom defende firmeza para conter inflação e necessidade de juros altos",
-   "fonte": "Rádio Itatiaia",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb0xwQU5MbkZxcll6cm5OTXZFM1BLVld3Y3AxdFZCV2ZvaVBfSjd5b09GTTdMZ1JmZmZIX0IzaTFNQjJRakwwTWlmY0FLeGhwMnNNZTZHU2hENVZLelRiNGJtR0pnZWllZFdNYXpkLTQ2UVFXd2NaQ2JzczhidTFPQnUwVU44aWhMZ19ZbUFzUHFvTTB3QVNScWlmNW04b2hTS2oxaHQzMFJkVmV0NEE?oc=5",
-   "data": "2026-12-15T12:47:31.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "lzbw8r",
-   "titulo": "Google lança agente de IA do Gemini que responde e-mails, organiza agenda e faz compras nos EUA com aprovação do usuário",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONWxBakE5QXpOaDQ1cVZJWEVnSFcydkVFSmNQZ0wyR250LWN0VW10cVVqOWhwU1VyYjJhRE4zd2gxd1JCY3NfZF9XaXc2eHRONVBoTy05c1AzdzhzY1BUUFU4SmNqamFzenI5bmJpbGRiSFcxQm0wRFBkUWRtbWdVZDJXYWFGVFEtTVphblFpb01oYURyYS0yU2JydVdQWVhMTzRSUUwxRXpsZHRKN2tBR0swRDNveEFfVmx3bVZ1T2s0aGh5?oc=5",
-   "data": "2026-12-15T12:47:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1kc4rek",
-   "titulo": "Dólar cede 0,06% à espera de sinais do Copom e dos EUA",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkE0UzJ6QXBTZGVleWc4R3JUaFJSNnJiM3JGQ2lmZWxlc005Qmc2bXpSUGhqb2J5YlJjTXlod0JUY3BaZ2szZW9YNmZ2QTNlUFd4WllsUnJ4MWVWQnJIZE1nTGhSY0JfaHFfMk4xMjJPV0NrazJTT0pVc2JacnVZRng0dUI3aTZaZmxhT1FJTkk?oc=5",
-   "data": "2026-12-15T12:38:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1o18bh1",
-   "titulo": "Ibovespa Futuro hoje cai 0,10% após ata do Copom",
-   "fonte": "ISTOÉ DINHEIRO",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SeTQwVkdqSWxYOW5pdUxYVzR2Ti04ejBlOXZqcXZBX1FScWRxdzBmSjJqZTBJb1F4cXZXM3BKRkRtTTBEaDZLZHZFVm9xRThkczBMd0R0dGMwekFLaDUycUROMHd0OGprcW5yNENlNTVIbGtxZUpjSWx3?oc=5",
-   "data": "2026-12-15T12:37:03.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
    "avisado": false
   }
  ]
