@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T19:30:27.691Z",
+ "atualizado": "2026-12-16T20:00:33.087Z",
  "agendaCal": "2026-12-16T18:00:38.204Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -74,6 +74,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "1mk4i4x",
+   "titulo": "CEO da Pernambucanas renuncia cinco meses após assumir o posto",
+   "fonte": "VEJA",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0NlV3ZrVnM5d0ZnYklWWWduNFdxSEY5YWcwdkhTYjZ5NGVXTGo2aDVwOXZ1NnZKNnNwTlBzWU9hSllSWnlMVVNNbDRHYXdRSHBJdDZYaUQxR3NucFNBRURpajBuV1M2UkJlWXA1OXA4ZjktcDFkN1RSNVUxTkhDdFF1WGZpWHItYzZCSWp2bWxjc2VDa2Izak9XdHg4TW8?oc=5",
+   "data": "2026-12-16T19:57:35.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "1001qw6",
+   "titulo": "Cognition compra a Zellic e Cyera capta US$ 1 bilhão para proteger sistemas na era dos agentes de IA",
+   "fonte": "Startups",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUWt3LTJOQkRad3RfWHV2MlVtd082bkk5ZXhVWlhsdXZLZHhiR0VrNnZoS1ZoX194d1Z0N291NUFQdDVPdE9JLUR6YVZ5dHE4dDBsQktnT2ljczhNaDk0dzlCWElGbm5leWZ1UFlrSEcxbzdRZG5fWTB1ckt0eUx1eExqdTNNY3RSU2loNmlVTU41bDgtRWV6ZmhzblhlUUdvNWlNZUk3b1FGSzVySnlHYVFNM0Z3T0txLWkyTkoyeFRMUlk?oc=5",
+   "data": "2026-12-16T19:51:08.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1bgd04g",
+   "titulo": "Cade libera compra da Medley pela Novamed, do Grupo NC, com restrições",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbERMMkxLYnlRY3IwcnRBWlpCa0JnLUN6Tm5JZm5HNTlJNVRmczhTWjZ4Y0JhcDg5aDdPMnFEUzlZNlh3SDZNRjkxRkQ5VnpHYnJXVlk1bzJkbTNEcTIyZHNoekNCN3lub19lUEZmbnpGNUgwYnVCcTBJMjNaZ1RRYXpYemtJTzZ2RWJyS3oybw?oc=5",
+   "data": "2026-12-16T19:45:57.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1i8utch",
    "titulo": "GTA 6: Rockstar revela desafios de desenvolver jogos em hardwares mais poderosos",
@@ -647,6 +683,18 @@
    "data": "2026-12-16T12:08:00.000Z",
    "cat": "Mercado",
    "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "17nr5zq",
+   "titulo": "Ações hoje: Ibovespa tenta reagir após quatro quedas, com futuros de Nova York em alta e petróleo se recuperando",
+   "fonte": "Portal Canaã",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWXdONWkwZldJSFZrVnlKcnZ0blpMblJOc2FyXzVqa0F2YkE1Z3p5VEsyYlExUDRfT3FsNVNKVnpDaTRQaU00V0JwWkRaaEt6UVljODItTnl0Q1A2Z1dQYm4tUlFmXzRVVXl4aVVkQ3hWQ2JOeTFHeE9ma3dPT0x5WDRoc3ItdW1FY1VrNWdLejJORG9BWFFWQWNad3JkZGljQkp1Wl9UZWZhRWhROEhYSXMyMjVWb3lDRlV4dHVId0pRSDVURjVOQzRqNUlYMXZuUlpaQlpveUltZFQwTkc0a0hYaXpZRDdyYVBR?oc=5",
+   "data": "2026-12-16T12:06:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1829,54 +1877,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "lsiov",
-   "titulo": "Menor preço da web! Fone JBL Tune despenca de preço em oferta relâmpago na Amazon",
-   "fonte": "IGN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMnFUTEhjTk44QVFoQkpCaUVYNENiRHNmWXhteWw4enRjVFV4S0wtSVk4VV95S3c5cFU4NVNZcExvc1lrQ3J3M19hQm9jSW5FLTBFOFVUalRwRzVsaFo4MzF0elFFTXVnbU00N2J3SjhuOFFMT19Kb3Rvd3BpSlV6cjVvQWZYZnZOMU55UVNGWkFid1ZhMktZRDNRTC1GQTlaOGExMUpueDUwbklPZWpyRFpTZEFvemM?oc=5",
-   "data": "2026-12-15T16:38:06.000Z",
-   "cat": "Movimento",
-   "empresa": "Amazon",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1jlipxu",
-   "titulo": "Ibovespa oscila após ata do Copom, e Ásia e Europa caem",
-   "fonte": "MINUTO MT",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSzFpeGNrbjU1NzFlYlhOOU1HRW43U2ppS0ktRFZhZ2g5RlRwZEtNM2tneTNSUV9vbkxkaGRnOW53N1hoQWllN0JCQk9NNHEtUm1PYXB6OWttZzhpckVjUUxDdnhkVXEtX09Lb2h1bXpzeVJOMjUzaVhMN1kyQVJMbVgxc0gwU0I0SDNNYg?oc=5",
-   "data": "2026-12-15T16:36:02.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1uee7hp",
-   "titulo": "Bezerro bate recorde de preço e piora relação de troca para o pecuarista; B3 sinaliza possível alívio em 2027",
-   "fonte": "Notícias Agrícolas",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOUm5iTERwNWF5LTNsaFVsdndXb1JPUTFlMlpmWk5wTUVkTEptM09uX1VraXhrNS03c3M1S2dqVk1fdzVMRDJON2VYVU9LQXRWd3cyOURNS3Q1dV9JQ3pHaEZhY2N4cHNzR3R3OS1oV3ZwWk9TSGQ0NXJKbklNSmNKZ1BKVWpyUTJ5NmRUcWxjV0MwTzNEMmtOT05tVW0tTlMzcW1aUWEtQXZpOW90b2pQZ0E0TkRJR3dvQk9iNGFaTkQtSk9NdHd4VVplV2dFQ2p4NVI1RVgzUTVaM0dDeWpWMDJJam1ZbEhRNkM3cjlYN2VlbXg5UE1MTmF4c3FudEVZdHZkZ1h30gGGAkFVX3lxTE5SbmJMRHA1YXktM2xoVWx2d1dvUk9RMWUyWmZaTnBNRWRMSm0zT25fVWtpeGs1LTdzczVLZ2pWTV93NUxEMk43ZVhVT0tBdFZ3dzI5RE1LdDV1X0lDekdoRmFjY3hwc3NHdHc5LWhXdnBaT1NIZDQ1ckpuSU1KY0pnUEpVanJRMnk2ZFRxbGNXQzBPM0Qya05PTm1VbS1OUzNxbVpRYS1Bdmk5b3RvalBnQTRORElHd29CT2I0YVpORC1KT010d3hVWmVXZ0VDang1UjVFWDNRNVozR0N5alYwMklqbVlsSFE2QzdyOVg3ZWVteDlQTUxOYXhzcW50RVl0dmRnWHc?oc=5",
-   "data": "2026-12-15T16:34:32.000Z",
-   "cat": "Movimento",
-   "empresa": "B3",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1wr0cqa",
-   "titulo": "Notícia - Udesc Alto Vale registra recorde de alunos e projeta novos avanços na região",
-   "fonte": "Universidade do Estado de Santa Catarina (Udesc)",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeWlHUHg5ZmpmdXpST1VHamo5UGN2eWd6TjJXVGdoX1Y4MTBQek1PUVV4QUd3SWVrUXBUc3dmZE9uQ3JmVG9qaEk1cXR4UXFjTTBfeG1uZTJ3bWRRT0VIQ3RHS2lhRzQ5a08tYnRndFVzcjI1TFJVZ01JMThFQkNMZ2d1cG9nUW1ZRmxwSTlKYlRZYjUzNWN2Y1c4UE1WcEpScDVZS0c4S1M?oc=5",
-   "data": "2026-12-15T16:33:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Vale",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
