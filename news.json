@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T16:00:34.416Z",
+ "atualizado": "2026-12-16T16:18:05.898Z",
  "agendaCal": "2026-12-16T12:00:36.200Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "kws5ua",
+   "titulo": "A emenda que pode poupar a Apple da nova regulação até 2037",
+   "fonte": "VEJA",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWHE4NmFKOGd4VE5yMzVPem84Z0dMZXVtQVM5cUdVWHRJd2pFajZKdmVJbVN5TVc5aXo2Vi1XQi0wXzlmOFpJWEt2RE15eEQ0Y0ZjOGRxb1M4dFRzeW9iSkc2MngxVFlONWZEOUk5UnBjQlNOamZZbFJ6U0E2ZmNMZkNjemlLTW5VN3oxWmVxdFR5eVFxc3pPcG9jaw?oc=5",
+   "data": "2026-12-16T16:00:54.000Z",
+   "cat": "Regulação",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1ah4mg",
    "titulo": "Apple adia lançamento de funções de IA que captam conversas pelo Apple Watch",
@@ -155,6 +167,18 @@
    "avisado": false
   },
   {
+   "id": "1ti02gf",
+   "titulo": "Tesouro Direto hoje: taxas voltam a subir enquanto mercado digere os sinais do Copom para 2027",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcW1jMEEtU0VKZTFLOUdmWVBaOUlNN2I4LThOQTVGQ3psVnhtbzAtZy1yc2RmTjY1emZsRVhocU9CdDk2LUNrSXFJVUdaMnRvOW9kUXo3czRUV3FYUzlFTFcyS1Y4R3p0TTE1aHpoOHpsUXhPeERnUFMxeFB0cGtPVmRCVDZhZW1IWmpjVktLbzAxc284SnowTlV0cG54dl9UelJuLXk4aUdmZ2dmbWR2VlhpdGtnNUhRbjNWY1UxOTdLaE1nX0pUUzN1eDExX2c4QnFaakt6Q2pqUkt2VERsTkI4TFhUR1HSAewBQVVfeXFMTUpINm5iZTE4NkIwSWpwd3ZCM3VGdllzM1dPLVlENkNFVnRpMWliRlVjN0piYXNIZVBSOXhZUUFJbzZneTk5U0I1VmJZNVFNeHlmaXl4ODloUWtVSFF5UzhXZUpIWUtGZ1BVeU5XeUtwWmVaUXdaN1l4aDduMkhjeGdzUEpRMjVTcG42WjFRREdWdm1DYXloSWNVOEE1ZUR4TWtLY2Qtb0l6UWpDc09lXzFKWEt0Sm15eEc3cGZJRTB3Y3hpcG10S19zN2RhbElZVnY0MkdFeDFrNkVrZi1talpqZnBmaEZFdVQtQVA?oc=5",
+   "data": "2026-12-16T15:03:15.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1b4dgku",
    "titulo": "Ações da Anthropic disparam com analistas otimistas e expectativa de novo modelo de IA",
    "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
@@ -187,6 +211,18 @@
    "cat": "Movimento",
    "empresa": "Nvidia",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1lwte0m",
+   "titulo": "Meta lança Muse na Índia para fazer tarefas cotidianas após veto de uso de IA no WhatsApp",
+   "fonte": "cadernomercado.com.br",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbkYzWjFNMk5SREdQT2t0SEYycUlWSVJOZ0lUMHp3WkJDZ3pCWno0bDhDcU9JYlNPRVdOSWl4YU94cXpVTTRyeG9XUHdaVHphX1owWVU4XzVqYWdCdTlEclJfUjhFQ2IxX3g5c1kyNU5VS0U0UWhfZHZUUUVIMGpqYTd6SnQ0THV0a3RwcGQtaUUtdVJDOVhmV1RnOXBJTTd5SFV3MHBjUUdKV1ltbVNqN243bEttcDdvRXQ0aDlmNW1EQkx0?oc=5",
+   "data": "2026-12-16T14:33:35.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1456,6 +1492,18 @@
    "avisado": false
   },
   {
+   "id": "1jannmc",
+   "titulo": "AstraZeneca anuncia compra da Rhythm Pharmaceuticals por até US$ 11,2 bilhões",
+   "fonte": "tmc.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeFVCbVBMSDIxNFFrNkZXRWU5NUFFMERiQ2tvdG9ySmtTTmpHNUFkQzhfSzZOMjRYMGNScXRRZS1ZM2owWDNjZEU2ZmdUV3Bueng0MF9Fd3NIb09MTFctRGJKaHc2SGgzUzlGSFZfYVJiY21DX29DbERqek96c2QyYTRjLURCOTUw?oc=5",
+   "data": "2026-12-15T17:25:10.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "ay7v97",
    "titulo": "Idosas jogam GTA 6 em casa de repouso: jogo ajuda a ‘esquecer momentos de tristeza’",
    "fonte": "Estadão",
@@ -1812,54 +1860,6 @@
    "data": "2026-12-15T14:36:37.000Z",
    "cat": "Mercado",
    "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ue6k1",
-   "titulo": "Ibovespa hesita após renovar mínimas; Petrobras pesa em dia com ata do Copom",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lTzU0SkQ1V09fcTdVcktYeWNNYktFZmdrcm1zM25DY3dzVVpJR2pScGpyckk3UVBJeTZNQ0kzdzh1blhkTWpyRGdHdWgtYzhadXlyYThTQnNIU2JOcjV0MnI4c2FNamtVTVlBQUk4RDZEVjBrSHlF?oc=5",
-   "data": "2026-12-15T14:32:18.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1p0t9n8",
-   "titulo": "Roteiro turístico Vale Trentino tem novo presidente",
-   "fonte": "GZH",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUVYtZVhXN2NTZkJqdXdzd0M4bm5sLTFRWFNNc0dNUHBvTlNGLXpjZk5Fd0dIZEJiU1N0dXRqU1dIN1FlbTZqN1hKc2Nrc2tucS13Q1BoVTI2NDNXTjZpTUpESjI4V2RKMzgxS2I1bHlidTFkd1JtVlAwSHFGTnkwSFFBTFVBNDhYMVhqY2N4QnZUdUJKRmxieHIzNkROU081ZHhHdzhKeHZxWlZKZVE1X09MSWNDTnh2bWZYMW1uVW5TWnN2bDAzVkdYQW90NkUtZVVCOW5aOEdFNGpNRmxTYmZmM3lkV1F2Uk0wVlJ3Z1FqYS1NQVVxTzVaY20?oc=5",
-   "data": "2026-12-15T14:30:29.000Z",
-   "cat": "Liderança",
-   "empresa": "Vale",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "11py1fj",
-   "titulo": "AstraZeneca amplia ofensiva contra obesidade com aquisição bilionária",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUkktU1FPSXR0Um5EcGFJRmdUaVFsQ08td2szYlhqaENROHc0Mk1SMEdadDNDSVAzWXZJTTcxeHhFbjU0czNPTDNfd1lpakxPZ2EtNXBxVXZBYU81WnJ2UkwyNWpaaU44dEtCWkE4M1FtaDloTC1va29jYnVna0Y0Uzd4QUZITFNvVjhJOEdPbTVDLURsUllfZTRpWE5jRjRRR0pOTllIMklGNGhl0gGyAUFVX3lxTE5SWldUaGtmZkZ3U2xxaXkwQWRMNmVZcjlucFNLRDk4YjdRVjlKZERGYjh5WmRLak5GWmloZUFCLXN3QzBHYy1ZVVA4MHg5UWs2a1o3TFlQM1BPdUZnQmI4d3VmRWxSaHlpQzhGU25Rc3d3bVhGczBwMGszZ3FTNFJVdkxGTTYtSWJfWDhteVpldGlqUm5DbENHZUdaWkFQakEzbkZWMm1TSTc2UWNIMzRHbFE?oc=5",
-   "data": "2026-12-15T14:26:11.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xi0br7",
-   "titulo": "Queda do petróleo impede Ibovespa de subir com NY e Vale, em dia de ata do Copom",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaU9FN2dEX09wWWMtWlFtWDBMdDZSU2VCZ24yTzhRNHRzTG1RWk95RTZrSWptTmhFOEkyNmxxcW9LS2hXV2tvYTYtVVJwMFFwaG1XblJrRTMzd2RHbTRaM2Y5LVlPSmZFZHRaWExibm9OYm95UGFfSlFTVnh1RkxKckVtUGdidkhjZTVRR0FLUi1LNGF0U2lnRXpncnA2SHlTdWZrMFV3WXk2b0FQRk1HVTN1ZmQzelo2V1M3Um1FNVdmMEMyMzVfUURkYlcwcTJGUlZGOHVSSWFZSEJDVi05ajVR?oc=5",
-   "data": "2026-12-15T14:24:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
    "avisado": false
