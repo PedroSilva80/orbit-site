@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T18:00:38.204Z",
+ "atualizado": "2026-12-16T18:30:29.094Z",
  "agendaCal": "2026-12-16T18:00:38.204Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -33,6 +33,14 @@
    "manchete": "Fed decide juros nesta quarta-feira sob pressão de Trump e expectativa de alta"
   },
   {
+   "data": "2026-12-16",
+   "tipo": "Lançamento",
+   "empresa": "Netflix",
+   "origem": "comunhao.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1eVRPZnFMNTcxdVFsWk1EOEl5Ulczb19XY2w5RzBZTWhxd25sazZFYUFDNmRYTTdKOEZlblNuYjYwamFhRE1pdTRZSTM5dEJxY01fUzNUNEJLUV9IT0tpcmVKOF80aWo4emc?oc=5",
+   "manchete": "Comédia cristã “Os Crentes” estreia hoje na Netflix"
+  },
+  {
    "data": "2026-12-18",
    "tipo": "Lançamento",
    "empresa": "Netflix",
@@ -58,6 +66,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "oqv0rz",
+   "titulo": "GTA 6: chefe da Rockstar explica como hardware mais potente torna difícil saber onde parar nos detalhes",
+   "fonte": "gamecentral.com.br",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMDMtckhkNzAyV051dkxTckhQbGc0c2dLSnRrb05ZNE9NeldKTFBjVjlOTVpSLVU1Q2ZxQmQ5MGpQNEdWeFNEZ3pSb1g1NXFsUFhNbDNDZEFBMmM0VDJvdUNSYlgyRHkxaHRtV3hGN05vZVBocEs2LXNaNUlNOG50MHRZZFNtalczUDdYTkdWNUhKRlE5YnVFLXlJeHFSZm5MNVRkVkg1Vnp0YzR5S1llQXY3Sk5TcWZqekdKNC1YWjB0UGFONlY3NEV2cjl0dEU?oc=5",
+   "data": "2026-12-16T18:20:59.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1s5n4lg",
+   "titulo": "Por que Lula deveria aumentar a meta de inflação, segundo Ricardo Berzoini: 'Pode inviabilizar esse mandato'",
+   "fonte": "Revista Fórum",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU25kSk9iSEJuUlEyX2E4aElhNHA1MVp5YmRqMzlzbElPOTFpWjRONm1kRUtMSnVKSXdhamxqbnZkaTY2RUllY3haaWJhUE9iSy1kaHVDUW55SzNOamJtdnNPM1U5ZWxhVVJrVXozR25YM2IyUmxoc1V3bWsxa1lsRXg3U3hZdXlRWlU4ZHlDbkRSVE8xMC1GMklxaE0tYkE?oc=5",
+   "data": "2026-12-16T18:18:17.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "mtxg5x",
    "titulo": "De SpaceX a Anthropic, todos os IPOs trilionários disparam no primeiro vencimento do lockup",
@@ -1837,30 +1869,6 @@
    "cat": "IPO",
    "empresa": "OpenAI",
    "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "7q2zkn",
-   "titulo": "Fleury (FLRY3) perde recomendação de compra do Itaú BBA, mas ainda promete bons dividendos. Vale a pena ficar com a ação?",
-   "fonte": "Seu Dinheiro",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNb2lhZ0hyelkyQmJ5S0l4aDg4N3JlVV9KeTNBTU9XS0s4d2RjODA2ekczOUlfQ3U3dXk5bjkySDJ6LWs0bXl4Wkx3SkdiUW40Y3NxNXZtQlBJNHBabkdMWlZ3bUJhVlFlMVBsV0thVXduX2Fjd3UzWFFrQ3dGcHBRSFBXUHJQX0llcnpSNkFjRjBVUHNGdW5mOFdoSjA1M3liTmNDYUkxN1FtQ1NfWVZSUW5iMEhaaUNfUGR5emhzUHh6TFVtN1lZc1hVSTJMbjZ0NFhVSm51dG1zcVhac2ZtbEVnaHpGZEd6Nk53dU1ZUm1ORVdhajJJ?oc=5",
-   "data": "2026-12-15T15:45:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Itaú",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1g94wiw",
-   "titulo": "Copom vê expectativas desancoradas e mantém tom restritivo",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd3hpbkkxMDYwaW9BanFkM184V2tXQ25ZMnZmS2dBYmpFMXdRZ0pEMWpITDFnR045d08yQ3Ffb3J1ek1KZHR5QXl1eXo3Xy1rNEFvM0dLT1JlWlYxUVhkaGNqc2xlMWZrTTNKZmxQd3RQTm56NXJySHBlWFZnaW42MS1Qak9IV202SkFFLWZxS2EtOVJ2akwyRWktZ0RCWEpsWFdEZ19mcklJVUU?oc=5",
-   "data": "2026-12-15T15:33:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
