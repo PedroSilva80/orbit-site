@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T22:00:44.824Z",
+ "atualizado": "2026-12-16T22:30:26.933Z",
  "agendaCal": "2026-12-16T18:00:38.204Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -75,6 +75,30 @@
  ],
  "itens": [
   {
+   "id": "gqaok0",
+   "titulo": "Ibovespa enfim reage, CSN (CSNA3) dispara 5% e Americanas (AMER3) salta 12%",
+   "fonte": "Suno - Investimentos Inteligentes",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JQWJrT1U3QU54SXp6NXNxOGpqUkNkQUMzckNHLVEtS1RiUktiQ1FGUUFDbmkzX1l0cUtkd1JqQmo4QXg1dnBNdldDRU51N1FQSUdZc0V5X2NnWFN3SHJrTWlTTGI1N0JZWU1OUjZhdS1pMFYyd05KRkFaONIBgAFBVV95cUxPTGw3T3g2UDhHYVZpa3lxTjJMc25GMkxORndtVTBBSDViMFVQSlpmcUQyVVljU2J0eThDNEJyMjRVNUZDdjRiV0xGNXo2eFlPVTVmQU01TmdkU1VBdDlZbXZ5TUd4MGdnbUlpcmZMRk90eDkyS3NDLWRrXzlmMzIzbA?oc=5",
+   "data": "2026-12-16T22:16:43.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "s1okui",
+   "titulo": "Rockstar pode encurtar o ciclo de desenvolvimento após GTA 6",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWE5yU2x3Q05NbW1QczVaUGV4NUhGVHpKWUluaS1qNlk5YmViSHVRRVV6Ti1QaUl6TXE4Yl9vOXpDdkhIX1N3WWVFOFBmdVQyU0R6TXpIMFdISENfdmx6SllkLXJ1c0lYdGVhRVZUeVN1eFRWelQtb194OGR0WVJISzVFSEZaZnNpU3hIWHE4OGRQajhSbmRMYlliSQ?oc=5",
+   "data": "2026-12-16T22:11:36.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1kfkjye",
    "titulo": "AMD lança driver Adrenalin 26.12.1 com correções para Cyberpunk 2077, Overwatch 2 e mais",
    "fonte": "TudoCelular.com",
@@ -142,6 +166,18 @@
    "data": "2026-12-16T20:10:00.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1m7q412",
+   "titulo": "Google Lança IA de Cibersegurança: Gemini Titanium Revela Vulnerabilidades",
+   "fonte": "Jornal Brasília Capital",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaDBxQlZ3a3Q3T252QlpJZlpGRnJJSmRCVW5SV0E1ZVhOb1Y2RWJieEl0cUhNVlpPQlVJSXgtYTV6ekh4WkxidTVMc3pxcWRNa09JelNlQ1dGU19ldndEUHNvaFJPN3l0WDZwQ3UzYUpKMnJhVmVKLWdBZ2FfcVM0Q3dZOFZ3V2dPR1ZmbjlQTDZlMzU2dWc0dzVDdDF6ZW82SHc?oc=5",
+   "data": "2026-12-16T20:10:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -228,6 +264,18 @@
    "empresa": "OpenAI",
    "score": 9,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "h5exe3",
+   "titulo": "Marcelo Pimentel renuncia ao cargo de CEO da Pernambucanas; Ernane Abrahão assume",
+   "fonte": "Mercado&Consumo",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSkc0Smk1cHY2Z1pZSnQtUV9NVDJYbnRtYndjN294X3FMaWw0MzhKMER6c1hoYVBXaEtVYXJ3SVZ6N0lxT2liSW9Wd0xxeElscUdTX2xhMUpYcm9qTkxsV2dxTDBBbkhwNTROUUZray1IUHpZSlVSUmpzeXA2bGJoSEZIblp5MDZ6aE9OWDRIdFU5SFVQajF1RG1OZ1lObWJYMkFqTTM3eG5KUXJZXzRJWno1RWoweVlGdGlJYzh1T2d5ZFlYMkJmMmZn0gHPAUFVX3lxTE1TckZPb2hpdWZ5OHViaFpsTFZiclRkN0JPb1h1ZFB1TVNST1R0MEhJRlp6ZVJaR1dfMzF5TFExZFljcVFFeThESHBqenBRQ2xJWTFnU0tULUZXY0plTjVRYmR6aDY2NXJuT1N3X0Z0clhTLWN5M3daTnZEcjlqWjFpZUV0UHFqdFJXbDJ0UXZTeFU3d01DS1k3MUloUUlOZE52NHZYMFhWMnk0Zlg0YzREdGNwR2dNdEV1S2pGcVFPemZSdnlqb2ltWUJMeHRjaw?oc=5",
+   "data": "2026-12-16T19:07:09.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
+   "marco": true,
    "avisado": false
   },
   {
@@ -385,7 +433,8 @@
    "empresa": "OpenAI",
    "score": 9,
    "marco": true,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797460226933
   },
   {
    "id": "wwhywb",
@@ -1828,55 +1877,6 @@
    "data": "2026-12-15T18:20:02.000Z",
    "cat": "Mercado",
    "empresa": "OpenAI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "sawdd3",
-   "titulo": "Polícia Civil investiga organização ligada ao tráfico de drogas e comércio ilegal de armas no Vale dos Sinos",
-   "fonte": "SSP/RS",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcy0yaHo3TzhORDRoeU5mSUhKOTF3SExnNmdjcll5eTdvNVRRUEVNNmRlaHFXNlJHVFpKYmlQcWhOZ3hDNm1uZEQ1RmZJTGVHZTFxeTQteExJbExzeXo4RS1EdUUtTVF5eGNIVUVnQVFKLUJodGc1VHViUE82ZERaQlVmNURrbWllLTFfcXpac1MyanVqVDhOWkVoQlpPQUdpenZoT1VDNzNNQ1JhUHhTYU12VXkyWThHRWJrcE5UVUtEcEswQ1AxZkxjdTRBZzA?oc=5",
-   "data": "2026-12-15T18:08:59.000Z",
-   "cat": "Risco grave",
-   "empresa": "Vale",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1dhiioo",
-   "titulo": "Gestores de US$ 37 bilhões pioram visão sobre o Brasil e já veem risco de recessão em 2027",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQai1YUldLM1J2a1ZwZTE1TVBidW05OFc5SVJRcDBub0doOVVadTVpZWZFb1JPYmxUMkFDWVA3OXdxNjhvNllwbE5KWTlJdlNZbzBBQ0Z4WnZHeGhHVVRwZXpsVWR0bWxXdjZSQzdsWEdVYnBTV294dzNiaExRai00eE5nb1Q4WUZSRGROSVNXbkFNWTViUFZ2aS1vS3hRNVMzSENVaTkzTnFmLVJkNGR3UzVEb09YdDQtVW9nNmpqakFEX1FJaGMwS1BxeW45c0szRkxwb214S2JlMEJmNlZCaDFB0gHnAUFVX3lxTE03SlU1a0ZqQmNLMTFRbHlBWE1pWXlQTVZEV2l4SnVVM29PYWpHdzBRTTZVaGx5X0xFS2tBc1EyZXhZVTF0MnllcnQ0SUtIa3BxS0NLNXNsOGxIcjg3RUlxbG01SHJfOHRaVmdjSlJkN2VJM3hFYUZlajFkQmtMbVRERW1sSXdJbmJsMjdBWVIydW1kY3l0MUZBZGQ1ckZpY3phbHZYNlg5OXpaTmRpNktjOW9VQVNidW8zWWJXbzdtMDNGYmVicVhRejJ6d1FMWC05MktWUFpLMDNlb0U4c2NheEtBSkRtVQ?oc=5",
-   "data": "2026-12-15T18:04:00.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "kbkj4h",
-   "titulo": "Executivo chinês acusado pelos EUA de desviar chips da Nvidia renuncia à presidência da Jiangsu Lettall",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNTBSTTBsUkNoZWdXdFlxNF93ZGU0VVdlQWdCb1JFd2lnT3N4UGl0dWROcmo2ZXN4RHN4aUN4ejlnOFZjZ0xtN2dKdVBmTkJ1TXBJMVhDVlZBdDg2UnBjQ1daQzFtTVMzUFZDZW14RFlGZ3FtNzlLN0xGMDVlMGZMM0I0TXFySGlkNVpLc0pkazZvWlNoWEdHRG1IYkNyTUY3Y3VfWC1wTEE2NGxlVUo4NndGYkw0Y2pKLTc3Mm82T05sUl85RF81T0NCSDEwakkzclU5ZHZnWmRtUk81Tl9TVTZkVnRZOWJ4YjVaMnln0gH8AUFVX3lxTE5FSzNWVmcwcWV6Y2R4QlVuckFJUlNNNnRHeE94WmxmWC1fVllDcDNOQk9ZdVFZSHNXdDZCVzlnMXBXVFhMYmZvN0VCTTZ4ZENDNmdmQndYalgtY001OThCdmx1dHY3YVVBUk9CT1IxaHZJOExDQm02MnRrX3U3T2swNVFPblNoTmtXV0M0eEkwNGR2TGd2MGNOa3paSjdkX0hEZk1CRGEzUE55QlhzeDdHNjJMdUMxbGZxRDVXV0hmdUh0ZWtaNlVUd20wdDBzSmNFM1NJTV9PaldEcUZ3Q3FqTV9xSFBrQ2dHOUkwZEdTeVVaUHJwRldneVV2MA?oc=5",
-   "data": "2026-12-15T17:56:32.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 9,
-   "marco": true,
-   "avisado": true,
-   "avisadoEm": 1797377429498
-  },
-  {
-   "id": "m491wh",
-   "titulo": "Rombo do BRB pode chegar a R$ 30 bilhões e inviabiliza compra do banco pela Caixa - aRede",
-   "fonte": "aRede",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeUV4UEFvSklrV3E0UUlJUjEtT01zUFpDNmlNWlRXUFItenFvTDZZcGZRV3hPOExVV2RLM3VwdEZjeGt4RnVDSXRoczFueWh4MnR3dkJIZEFCS0NOVDVRbzlFRG81ZXVhaFNhM051SjV2RlgybmNDR0dDZHFjQkdZM0RQX1MxZmZ3TGdHUWJxRUVYTjVmdFVqZ1V6Smk4M0pfcVlHVjQ1UUpwbU9lWDdZRmJWaFh3S3PSAb8BQVVfeXFMTTdrZnV6R0dBSXJ2OS1tdU9QZm11VkVoLUEzNkY5d1ppblRBVTdSUnpuWDRXSGpvSVBlbjdJMC1IRHFqeXFZc2xOa2RTajVQNVBPWTVQWkNWa3NYbEpidHZjQmxrTmxCazlIaVNtVGRaUUFJSHFZa1QtQUpPU0JnY21QMjRKQTQ1clJkbmNINF8wa29Dd3ZxMzRoRzRIUzU2a0tWMWVERWpxRVFUTk5fcm5oQzN6SmRuSm44N3Y5S2M?oc=5",
-   "data": "2026-12-15T17:54:12.000Z",
-   "cat": "Risco grave",
-   "empresa": "",
    "score": 7,
    "marco": false,
    "avisado": false
