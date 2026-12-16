@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T05:00:30.604Z",
+ "atualizado": "2026-12-16T05:13:03.469Z",
  "agendaCal": "2026-12-15T23:30:29.498Z",
  "eventosAvisados": {
   "dig|2026-11-26": 1795687232371,
@@ -1286,6 +1286,18 @@
    "avisado": false
   },
   {
+   "id": "1cpttkr",
+   "titulo": "De olho no mercado de emagrecimento, AstraZeneca compra a Rhythm Pharmaceuticals por até US$ 11,2 bilhões",
+   "fonte": "A Província do Pará",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZzdEVERPRFEyT1NUeXdUcHFoVjhhMHJ2RmlRZVlra3NJYUNtcDRkSkUxb1ZjdlpCdlpDN2FvUGZRV1JVejU5ZUxFVWtjQTRfMHM0cjBKOTlQdDZOT3BNSHBQcDJOS1k4QlY3SUZCa1lHYjZ5NTVzVWNGblgyY21tUkdIZjVhaThucVZyMU56aWFaSDlKSGJSejhObVFNNklvTTgzcF9veDJNVV9ib1pTbTJJNjE0NjRpM2UtVnBkTlFWM2lrcHpVMG5jUldoOXYz?oc=5",
+   "data": "2026-12-15T14:17:59.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "j235hj",
    "titulo": "Dólar oscila após ata do Copom; Bolsa brasileira segue pressionada",
    "fonte": "Jornal da Orla",
@@ -1846,18 +1858,6 @@
    "data": "2026-12-15T11:25:25.000Z",
    "cat": "IPO",
    "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "kls89c",
-   "titulo": "Ata do Copom defende firmeza para reancorar expectativas",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUkw5V1NRbER2MVh6Q18xY2EyVDItVFdGeTM2ejlSR05DeXU1aktabWNHRm9lRjJRejRDUkRZR0VXd0VqbnQ0TVZ3VTY5MlVKbEZtNmgyUk9UMGNlWEpvYWl3TmlxbllWM0dnN3l2ME9wbjFVS1RHMmI0U1cxc09BWmdJX19IZmdCbjBveWpYWjJ4cllJRk5fa29jRjQ0N25KYkxNd0tOYWU?oc=5",
-   "data": "2026-12-15T11:20:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
    "score": 6,
    "marco": false,
    "avisado": false
