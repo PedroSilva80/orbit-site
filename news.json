@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T22:30:26.933Z",
+ "atualizado": "2026-12-16T23:00:32.167Z",
  "agendaCal": "2026-12-16T18:00:38.204Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -75,6 +75,42 @@
  ],
  "itens": [
   {
+   "id": "1dmr3lb",
+   "titulo": "Meta lança Muse Video 2 e Image 2, com clipe de 30 segundos e som",
+   "fonte": "Painel Político",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQllzY0tGLTc2Sldxd1dxbVVrN1c4ZkNyQ0RobXRzUXRQMDFQRk1qNVJOVklROVhGb0pJOS1lcTFNcHBRUjlJNEZ3YVh4M0RCdzU3Q1NzY1ZRWEIwR0l4ampLWWV1TEhldDVFblJxY1BtbmMtUGNTQmVfd3pHOS1FM3kyNXZPdFFOdEdPbU1JWEE0ekVoM0E?oc=5",
+   "data": "2026-12-16T22:56:45.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "10g4alq",
+   "titulo": "Procuradora de Nova York abre investigação sobre relações de CEO da Nvidia",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa3BRQWxIT24zbU5Sek5CSjF2N1JPZEJSNWtDTHdkd3hjUzNrRG5RWXk3dnVUaEdDZmxHRHpxclRNQzB5eTNXMkxfaFd2Uy13V3FTVXZ4YmYxNnNWem1PUlU3a29Xajh4aEVvd2R4ckZKUGtPMFl6YlE4ZnU1OHdGOGUtOWR3VEhweXNoQmZOV202NW9fZUZfQ1dIcU04c19mR2lDSGZOUFBrMERZdVJZd0Q3dDIzVzJtVDZBOXlLbw?oc=5",
+   "data": "2026-12-16T22:54:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1jvuvs2",
+   "titulo": "Google lança Gemini Titanium, modelo de IA para ciberdefesa com acesso restrito a parceiros",
+   "fonte": "Gazeta do Povo",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb0VhMDlNa2M5T2ljYjFWUnB5Y05SODJUM3VkaUFUSUFZTTVaOXYwUjRBdW16Y2JuQkNMcEF4SElJV1NrQjczR29QNHA5TU5YYUVBd0dBaE1naGxGNjBsVk5BVDRPdHkzUnVaTGUtb1psZm5hbEU3ay1VSzdzck55T2JqZmRBWE12aFBlT3dhLUxsVGZhRjhKbm10eUwtdW4ycjJnREV6S2U1RWJfWm54NVFDdmhIN3pyQVUzc2ROdTJCa3B4VUlKNHNuSG4?oc=5",
+   "data": "2026-12-16T22:51:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "gqaok0",
    "titulo": "Ibovespa enfim reage, CSN (CSNA3) dispara 5% e Americanas (AMER3) salta 12%",
    "fonte": "Suno - Investimentos Inteligentes",
@@ -143,6 +179,30 @@
    "cat": "Regulação",
    "empresa": "Meta",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "mifc5f",
+   "titulo": "GTA VI chegou e ainda tem LEGO Harry Potter: confira as melhores ofertas de Jogos XBOX na Amazon",
+   "fonte": "Olhar Digital",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNWFwSzAzNEJ5eDhHbEVscEcwN3hLS01aWXZIeDhjUWlYNV90LUhhQkhrM25Fc1JoZXBrRTNEMVdXYXU3S2JieU94ZFVGVXg5djU0QkpFWEpKQnYwYzVIRFgxVmtGdXBBQnVhbUtkd1hlSFBKdTdWOG11MV92b1VnaUN1aGtmQ2xkc29RbmFpSDJtSTdTVjgzZ2NzMEs0Sjl5UlRuV3RuSjBhT1VnMzFiQUxCSW8yekI5eVFfeS02aG1IYjJFYWJxLThFdE5wTndITjB6UGh4dXBSYUU?oc=5",
+   "data": "2026-12-16T21:10:27.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1e94t9m",
+   "titulo": "BDRs disparam até 715% em 2026 e multiplicam capital na B3; veja lista",
+   "fonte": "Investidor10",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUU1nWFpyOVFiYzd5eGlWblRMTVVEVUNSZ2IyQlpXSGdkNl9OVlFuOTlKZVZTdGlxbDZDcGtEY2d4WTJSaWxieU9pV3Y3Q3AyVmFpeWJUZzM1dmpLcml0V3hxNl9tYTJ0S0N1MU90U01nNXhwWG1ndFNmU1Y1NDUwd3E3NVR6Y1YwRE5rOUVrdGJyQUJkZjVEa1pQdXN2TUZBS0JGc3lqNE1RYnN5YzlHRWM5QdIBuAFBVV95cUxNcVdHaGhTYzRnNXlQbUxNTGx0WnR5c2ttVDFBMl9YeHFYSXZjUlJNekxfQVhSNGEwS2NTd243eF93YjQ4RzhuWGcxcWc4NWVNTTBxRkF1MzM3OEFzdlpLMHM5cTlZaWJZamo5Y1lESWJ0ZEJ3dHd6TWdpVkJwblhVQ3BMckJ0ZFRQY3BzYk9oYlpWSmc4N2xsWUVKOEc1Q21PVTRyaTl5bG9HOGdSSktaSkxEcnAyRVQ4?oc=5",
+   "data": "2026-12-16T20:17:27.000Z",
+   "cat": "Movimento",
+   "empresa": "B3",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -471,6 +531,18 @@
    "empresa": "B3",
    "score": 6,
    "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "in3cm6",
+   "titulo": "Replit compra a Cline, empresa de agentes de programação open source, na maior aquisição de sua história",
+   "fonte": "Startups",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUVyLXBLeEJIOHU1enVMTmhuTXBFVVZ1bmprN0E0Z2VQWlJCc3F2QnRpaTdmUXQ2eEZTT0xXdUZZOE1ndDNBdWpwLUM2cURTZFUtaXo4OEFPR3cwZXNWdmxXaWdnVWtaNHlzTXlTYldWbnFydFk3cGJzejFNb2RHUm1EajJybW9aVDJESk1kZmZJalhYVUt0YTNueDJHcmotYkZwQkVsRWFUUFhsa0lNaQ?oc=5",
+   "data": "2026-12-16T16:43:02.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
    "avisado": false
   },
   {
@@ -1806,78 +1878,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "5xc2tg",
-   "titulo": "Einar Rivero: Bolsa registra recorde de volume financeiro em meio à quarta maior queda trimestral do Ibovespa desde 2020",
-   "fonte": "Bora Investir",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZWFhVVEtckV2YjhxTnZIcVJGRmVSVVBzeXVtYy1URWpsLTFVelpvNVdwSzJRMGJpbXEydGZmTnNuenVxTngwMkQ4eUw5aWtMdmE5bXk5Q2hzY0VINFAtbHV1cFJOUVFXMTRPUDJSd0NJQVpCRlM4b0g4azRfSGZPVklOa2hoZnBNZE44Yk90YV9RT29nSm1PU0FiU0s5SXZIWWN4QnowMEltZFhyQzZFZHg3MmoxZXpGSnoteDM3Vi1YQTBoYW41d2p6MmtYZjdGVWI2azJkUjNrTmV5d3RwenhfQVBZNEdyQVVCZ1NFbWxBdVdG?oc=5",
-   "data": "2026-12-15T18:52:50.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1wb7924",
-   "titulo": "M. Dias Branco conclui aquisição de 80% da Grespan",
-   "fonte": "SuperVarejo",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU0tmT0NKN29EaFB4eUtNYUJMQmQ0OU5BTDgxWDFablpGeFR4WkM0ZTgtYkRNcXZXWmFabllhVmM4elc2ajlrQXZkY0htWVdfWmhvaWk0NTdadEhkb2FQTTRycVlCbWVEYm1rbG11SC1rS3pEcFNKNkRQQ1BwVzJkdFJYZmdBTG9wVXV1TWNnejNZUFE?oc=5",
-   "data": "2026-12-15T18:41:49.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "digsl6",
-   "titulo": "Petrobras bate novo recorde de produção em Búzios, com 1,3 mi de barris por dia",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GOTBxT21QTm40MUVxWGZna1ZpN0h0QTBiaEF3MEo4TXpFTDY1OWlrQTZSQVdBRVpMblRnZzM1d09Na1ZRTWZkek94a0l3Ylk4X0hTZmlwVUhkOVI1Y1BscVczbzlDUXdBMmE1WmUzclI5dkZLdG9j?oc=5",
-   "data": "2026-12-15T18:40:01.000Z",
-   "cat": "Movimento",
-   "empresa": "Petrobras",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "184bkja",
-   "titulo": "Google Keep lança nova função com integração ao Gemini, mas nem todos podem testar",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcDZDdVVaUXdPMUoxeUhwY2VuUzYyamRUVGlOeDQybmFlMTNIZlZsS1lNWFY5d1hVTk1STmQzWE9HdkVyNnphSHFtMXExQnBEeENpTVZpN0ZVeGhueU04emVHNnBET2QzWEVMZG5XUEowRUM2Vm5FNGM4R3I4Q3BycEgtVzhoUkFPUnhRQ3RmeDJ6NGtBNnFUZg?oc=5",
-   "data": "2026-12-15T18:28:58.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1lt6mxv",
-   "titulo": "Sam Altman compara novo app da OpenAI ao lançamento do iPhone",
-   "fonte": "Olhar Digital",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRU9OaEdFUmhnQm5kejBBWGttNFBjSm42S1FZanFGNnRhaE1zTnZEZGpNVkNRT1YtLWY4M2xDNmhuanRscGtlMElyWWhmWTE3OHhsS3RqTDh5TWlQRFBWY0ExTHJVczczcDJpazNVVHRlZ0lvQXhRUDhOZk91bTF5UWNpUGNnNlJJTXdIcXRhX0ZseUhXOFZDTHJuV29wd1l1bVRsNlhHLUpmcTJqaHdZODU2SzVFZU1qSkxzWm9mbk0tZm8?oc=5",
-   "data": "2026-12-15T18:21:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "OpenAI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1pas8z2",
-   "titulo": "Empresa russa usou IA para recrutar estrangeiros para guerra na Ucrânia, dizem OpenAI, Meta e Anthropic",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN2N3Nkc1U3FCR0pYQU5iTkQxU2dYV1NjRzQ3czhpYzQ4QmVtNWs0akE4ZUVhaTNocllHWHY4Y2ZSWmF4a0ZxWmdVUDMxMXltMllFQTVmZ3hSamZhTWxSYklqN2taNDl2bEhFMnZJSHEwU1ZxMHhEU3pDR1RSS3pKUnFiTkhKMWNOTnZwSkFBa05GUEZ2QmxXNkVGdUFuajNhWXIxYlR3dVh2ZmhHbXljU1ZDZjZYZkthZFp3R1lDSXNKYXlCbGU3ZzlzaDBPbVpONEFDMWZCYmJtUFlWTkxuQmU5Wl80X2k20gH3AUFVX3lxTE1QSnRZV05UZ3lmbmhOejVEWklwTVA2cU40UzFlaTFrSXBtdWtXUXZIcldIdk1ackNjcE12Mm9iTl9QX1dtWEQzLXVDZkZMMjBVSVpFdExNN3VRT3ZoLVJpcWY1S1RVRFJjNV96dGJ3WVF6Q0RlZ3ZHR3Fhb1ozVkRwMklPUF84d0VGZW1sZjlBYURmZzRvNksyc2V4UHVFaTNCZXdseUcyaVpfSHYyc1hMWkI4cUdETTdXREtTaEoySWpzV2hhRHo3emJYR2JKaklWcnhQcEVkSEkxRFVLRnRYdjhGV05lcDFtdkJXYU14cnBfMkg5dUU?oc=5",
-   "data": "2026-12-15T18:20:02.000Z",
-   "cat": "Mercado",
-   "empresa": "OpenAI",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
