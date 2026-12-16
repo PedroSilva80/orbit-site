@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T12:00:36.200Z",
+ "atualizado": "2026-12-16T12:30:35.844Z",
  "agendaCal": "2026-12-16T12:00:36.200Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -58,6 +58,66 @@
   }
  ],
  "itens": [
+  {
+   "id": "151obv4",
+   "titulo": "Tribunal da UE anula decisão que submeteu compra da Run:ai pela Nvidia à revisão antitruste",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVWNjSHptS0pxS1F6TzlhOWtYRTVjNHJxbGxJamdlUmZfZmRDX0xiZnRZNnhianhuTDNJRzUwcXBsR05jWFN3OWhnd1MzTkJMOXlFUHA2bVRTUHBfdmlvcV9tOTR3TmhScUY2MEZaNm5lNGtTeDROVThnUGtRVS1mLXhJU2U3VWlaaUxOSEVNX2VadmpWU1U2Qk1USzdWRjJfbF9udXdqMzZ6TmFTZmlHWEltMXZ5VTMxcTAyOWhnUUNPaFpwekNsMWNvejhQWTNxWi1MampGOEJ5V1Bz0gHrAUFVX3lxTE1KV0M3dFN2NnFPMWNramxDZTNaZ3dsQVBxZjdPSDhPYlZJZXRtNkNSakxrUzdoMjRoeTdfWEpXaVdXb3lrWmVOY3JnME9SMjA5aDIyZlQ5WTFHXzk5T3VYcmE3N0lxWW9KQU40VnBNNnFseldCbVlSNFNoNFl3UlBTMzJnblQtdjNmUHJiZUwxcjU1WkZ3bERGeTNsTWpHaGFzUE1RZjZjZ0dNQXVCdWp2V3pRT3Eyd0NOSEh5MkFIUEtfR3A3dkgxYVpGRzB0ZURLWEl0akt0QWR6cjJSMXd2bWozZVlEV09lMkk?oc=5",
+   "data": "2026-12-16T12:20:46.000Z",
+   "cat": "Corporativo",
+   "empresa": "Nvidia",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "7c1qck",
+   "titulo": "Altria e Japan Tobacco estudam melhorar proposta de aquisição da Imperial Brands",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeW1BWE9qNVRxMDQyZnZsSlhnTFY2ZmRid3ByU2JseWFFYThoTW1HLXJ6RjU2ckhFQU16NExXbVRpWkZvS3p6WGtfMnlxNkJVNUpSVmZMaVR2ak1IMWMtWC1aci1vWVZrX1otZnUyWkhyd0hSdklWdWhJSkNUTFZfS1c0MS0yWjhsUl8wYlJvU0YySGVZWXZGdWs2cnJTUE1zbjBBWXFFcy1oSWpwT2w5TGdYcGUwNWNvNzVlSkJpaWQzUS1wM3NCZjVaTFJKakQ3S0VYQdIB4wFBVV95cUxNa2NBeHo1MWRubEtFQmlnZWJSaWZSQXlPcVdnUjI2ZjVrVlhhOW9CVlFWZTk0RkZEeWVHN2pxMUVLekxVTm80Z3YzZ2M1V3N2ZmQ1U0JYVThzcmZDdmlVVkVBWTY2NWVudU5PeEdPdFh0MHdEdkRiZFJhNUxPYkdWbXEtZnFIVXYzNnJoa3RWMWI3d1JJLVNTY1czZ1J3c19FSlVISERzQlczXzk2YUNSU2dLeTRncmxyYmFJdFMzN0NTOFRScm00ZG5UQnNiZFdpZ29iZzFwZHgydUtjZ0FWSVBwYw?oc=5",
+   "data": "2026-12-16T12:17:14.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "li9dhg",
+   "titulo": "Rockstar lança música das Real Dimez de GTA 6 e canoniza a escolha favorita dos fãs",
+   "fonte": "IGN Portugal",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTEtFMkNQLXZXME1kRkhpaG1vYVREcjF0My1kT2xLSlVJTGZkQlFUV0JvbVkxbEpLTEVIbk5iREJONW5KeE93VzVWX2xCTG5mT2t6ZGhPMDl4RlJySDhQUDF3UU9NRmR1aXBmU0NGTksyZ0ZfakM4cW9BRExKZ3lHSy1HX1MxUTJDczgzX3M1NFZ5azRBSTE2QTdtc2JpRHNOMjFuNnIwNHl2dkJKd0tralRiQW9IYWQ3X3FzRm5rXzlvME9ZRTkyQQ?oc=5",
+   "data": "2026-12-16T12:08:55.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "fd1fze",
+   "titulo": "Dólar abre em alta, a R$ 5,79, após ata do Copom e reunião do G20",
+   "fonte": "Metrópoles",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oc19oSVRfWjZVTS1fTHRwV0xhX2hTU1h3RjRJd2RyeXd0S1o1Nm9QR01mLTAyNUhHeXZoZU9EbXFqaUpBdHNrQVhuZ2ZlOUJVeHlDbXN0ZUtsR0Z2cWd6UkpaQ1Y1Slo5LWc?oc=5",
+   "data": "2026-12-16T12:08:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "oft7g",
+   "titulo": "Banco do Brasil (BBAS3) em queda livre: por que as ações despencaram e o que esperar de 2027",
+   "fonte": "Seu Dinheiro",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ2lNN1g2TUFtTWhNb2MtbkdvV2NDR2NnekttRkFPc2ZER2QyeC1hSkFKVENCbnBqcXdnclBtUm12REJMd04xV2pPc2YxSDZNYzhFVk45U1BnVlZGWFMwN25TZTdBbzNocXJ5SGNraVMwa2Nlem9tWUhGQjd2aE1PUU1GeS1reVpVc0tYTzB2b1lDVmtuenh1c0xLaXVHNGNaXzRFVlVOQVA1MGpvWjBnWXMxZE1obHVfV3pHS2p4TkNmaVJ1a1ZJaURHc0w?oc=5",
+   "data": "2026-12-16T12:01:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Banco do Brasil",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "smyepm",
    "titulo": "Ibovespa e dólar hoje: dados dos EUA testam apostas de alta do Fed",
@@ -1800,66 +1860,6 @@
    "data": "2026-12-15T12:37:03.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1bz35bg",
-   "titulo": "Dólar oscila com atenção à ata do Copom e incertezas sobre IA no exterior",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNnhNUEdBOEs3bkoySDA1eTE2TF9sNXRKYk9PbEFOMVRSUkR1NnVRQUF2VXZ3Q005dk1sbkFKR2VnVGpfbk9ZbnU3TXd2VHJoRWlYQUdHMUlyNTJWd1J6cW02WmpIeV8zOFZzUG1uUkRVeHVZaDhtcmNqWWNxbkpaY3JMZmdSeEZxMUtfbXA3NUhiN0tQQ2djSFRwVk1CMlRDQk14RC1n?oc=5",
-   "data": "2026-12-15T12:33:57.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1460nce",
-   "titulo": "Mudança na Ferrari: Fred Vasseur deixa comando da equipe após quatro temporadas na Fórmula 1",
-   "fonte": "Open Sans, sans-serif;",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOX0k2U19xYVVZbTRKTi11MVZVR2JIX0w2YldMWFdoMlJwUnMwX2RZRjdtSzROMlJaY0JHNnJMT3R1NEtndnlrZWtTb0U5Zm0xTks2VlMxUmF5aWtpSVVBenZhYU8yaEtWYThuVnR6VWFjV0NfeVJTSjcxZnN5Q2QyWjAyNDNBT0FvT3hzNXZWVWxGNS1DQUw4LWMxMW15Y3hQZ3JIc1hiSXdYSXlzdG5MSGI2SENYRXcwMkZpdHhER0c3T19OcVVUTHlta3VVdms?oc=5",
-   "data": "2026-12-15T12:28:00.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1myhv0j",
-   "titulo": "Dólar avança e Bolsa cai com ata do Copom sinalizando manutenção dos juros",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLTVISl9wOTVfUXFjS2dvb2tiWXBSQk9kVWtiS2lVa3lvV1VHQWhIbm5FWWxyU1pJd2NVSk56SlFIcjk4SkR4dU1tTF80YzhBVE5hQWtKb1JCREU0X3NlMlNYSkxuWElHTG51Vzc3dzUtSldCcXgxS0RwX2FLdVpDVzBBZEhILWVzY0tFOFpuenc1OEk0akR5dDFreU9sMGU0QW5OTkJsNnJjRTlWT0VhRnJYYUhHQQ?oc=5",
-   "data": "2026-12-15T12:26:32.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "z5iv4k",
-   "titulo": "Dólar e Bolsa oscilam sem viés firme após ata do Copom defender juros altos",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLTVISl9wOTVfUXFjS2dvb2tiWXBSQk9kVWtiS2lVa3lvV1VHQWhIbm5FWWxyU1pJd2NVSk56SlFIcjk4SkR4dU1tTF80YzhBVE5hQWtKb1JCREU0X3NlMlNYSkxuWElHTG51Vzc3dzUtSldCcXgxS0RwX2FLdVpDVzBBZEhILWVzY0tFOFpuenc1OEk0akR5dDFreU9sMGU0QW5OTkJsNnJjRTlWT0VhRnJYYUhHQQ?oc=5",
-   "data": "2026-12-15T12:26:32.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1yxu7q8",
-   "titulo": "Copom mantém Selic e prioriza leitura de choques de oferta",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcWlLRXROczA4ZzlxZ0RtNUxSTWRSZERwak90ckd1M3Q4QXI2QlE1UnpuamVPaFpveGNBQmVZU2NJWHMwWTdSNDJxa0YycVdjNGpYZ0xHeWJJcDRpdWM0bnVsbGJpOXFaaTVwaDAzd2x1bFJTYnRacjVtOERIMnlXeXJrTUxjaVJyQUQyY0Y2NjBWUQ?oc=5",
-   "data": "2026-12-15T12:26:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
    "score": 6,
    "marco": false,
    "avisado": false
