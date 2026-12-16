@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T20:00:33.087Z",
+ "atualizado": "2026-12-16T20:30:26.789Z",
  "agendaCal": "2026-12-16T18:00:38.204Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -75,6 +75,42 @@
  ],
  "itens": [
   {
+   "id": "kct0lz",
+   "titulo": "B3SA3: Cade aprova Termo de Compromisso de Cessação com a B3",
+   "fonte": "Suno - Investimentos Inteligentes",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcFdSNDFHdzJIR0JGRGp2cC1GWkFHZmpwbU1aaF9LTUFhYWVNd0dLbEgwalA3djhCUE1NTHZZcl9RUkZEVjNYZEN4Vm5JR1ZYeGdvZHFyODNFSXVmV2w5cXM5aU5TcHduRmpOT29PcVBGU3poNTZOUGRoZWVSQWtLc0Z2d1_SAYoBQVVfeXFMUGNQUTU5Ui1yaEc1NE4yR1k2dk9rQ2pNYTdRWlQtbVJ3NmRTVlc5dC12ZE9HZmZwWnBTVk0wTmRVb1liMEUxbks1d0hOWmxPSE1DaHhTeV9ORXplZTR3ZTZsOGFRSnhFNkFJdDdYYzJkZzFEZVVjNEhXWk9aeEtuY054MmVZZUVIRWF3?oc=5",
+   "data": "2026-12-16T20:13:21.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "j8z7is",
+   "titulo": "GTA VI ganha oito prêmios no The Game Awards 2026, é eleito Jogo do Ano e chega a dez troféus",
+   "fonte": "Agora RN",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfX29QUUFlNHk3aVdBdUxSS3g1WHJBdzVJWjlPYWdsMUpjQnVkblV6LUswNnNfZXl5MThtQk5SRmtKZVY0QXJTXzFQelFJX1haTkNuN25qN0J2VmxHelNGdXhndUkzS3lzZWRyeQ?oc=5",
+   "data": "2026-12-16T20:10:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "oa8fdn",
+   "titulo": "Rogério Mathians é eleito novo presidente da Câmara de Poá",
+   "fonte": "Diário de Suzano",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOWxuSHUtVUtWVVBIWktjb3NtSXFlVEhCeFYzOXdmZzZNNDRwWkwwanZaZXZPc295WDNpbnJoY1ZjVHJDUUdOVS1FWG1GVjlvdUN3QmtubmdTcDRjSndCb3I1Z21PMXlPTlNITGFiRTJ4UGI1R2FTaFcwRl9OOFRybTc5QXY0RWpUOUlDMkQxSFV3UVZ0MjFQakEtUEVjS2czWGJMdGFuU0hTclZGVmtXcnlta3lrZw?oc=5",
+   "data": "2026-12-16T20:01:00.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1mk4i4x",
    "titulo": "CEO da Pernambucanas renuncia cinco meses após assumir o posto",
    "fonte": "VEJA",
@@ -119,6 +155,18 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "9jhf0m",
+   "titulo": "As negociações da OpenAI com bancos por uma linha de crédito rotativo antes do IPO enfrentam cautela de alguns credores",
+   "fonte": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2RDTEItRlZOdUdqTnlQWTdpdFJ3eHJxTUgweUxCVGwxUEpJVlNVdTU0a2loTDdnWlZIOGNNNVNZUkdJTnBqbGNFeW5SZDl6R2stRFZjSlZ5ZTdoSHNPSFU1U2pTZlFuVGhoVFplSm4tNDhpRklfUG5EYmRyUzBYZGRtdjlmc1dnMUZrYkRnQ0VvNE16RXdv?oc=5",
+   "data": "2026-12-16T19:18:05.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 9,
    "marco": false,
    "avisado": false
   },
@@ -178,6 +226,18 @@
    "data": "2026-12-16T18:18:17.000Z",
    "cat": "Mercado",
    "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "zvmuuu",
+   "titulo": "Google lança IA de cibersegurança com acesso restrito",
+   "fonte": "Tecnoblog",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTUFGS2hValRCcElvM3ZvVWJlTkxDWnNLbjUyRnYwSmpPTWI4ZC1QdjltbDdoeGJ5ckJ5dU15M2ZTU2NGQVMxNlhBN01iejBsVTNVaDVQUW40dUh2SUs2Nk5aTzN1NHc3b0oteGhqNFR3ckxJYW9uZGludWYwSHQ0d2t3VjF1WThyOFktVkpn?oc=5",
+   "data": "2026-12-16T18:12:52.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1817,66 +1877,6 @@
    "cat": "Lançamento",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "m4kiem",
-   "titulo": "OFICIAL: Van Bronckhorst deixa comando técnico do Feyenoord",
-   "fonte": "CNN Portugal",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNzZEeDY3eU91LXdkQ0ZlQVVkN0poOHJuaWwxV2hNVG9XWVpqT1F1VmdPTU0wbVVrSUxlTDdhWVQxMnhDZXotU2g1NC1odS1yam5JUmstVWZCaVgtVHJ1X1VlSEVwSTcyV0l1V2t5RFpSUjNNMEt4c2NlekkzVW9QV0pqZFBPSlBES0RSZk92Q3AzcXNXRGFERGtlYWNDX0VBTmlVSnpwNWYwUXFYbUNYMlpXdWhwSTdDcUpDTVg3MFBlQQ?oc=5",
-   "data": "2026-12-15T17:04:40.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ayf0pg",
-   "titulo": "Projeto de data center de R$ 3 bilhões em Atibaia vira alvo de investigação do Ministério Público de SP",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPWFAxMkhBSExvbl9PRVpOSXBwT3R2cGIyVWx0NktDMXZwMDFId1lUV1VkSGMwdUh6azBjLVFDVXhsZnNrVW1PVHJINTVCWDNZSEFkNndEWGw5Zmo0aFlFWjdLS2FzaDVKQXZqb2ZtQXZQX1QwZDNIcVBYeUlWYkdzYWVTX3pHRC0xVHdyUm42WkNuMzU1ZkQwaFBiTERpdF9Oa01fNTRFa1ZyNGRLTXdzanRZQ2VUVU1pVkRBOHp5N1ZVXzdlMXJDNy1jX2dYYy04QUc4b0pWbG43WnJZbUhHMEVBeHV3WktwdFMycEdRRU5mN2xzeWpxY21HcUp4ZXQ2RTZJ0gGSAkFVX3lxTE9Ba1dZV2VmNTl1b0IwblQ4aEFGQ2VZa3Q2bUF6QzBVUkItcmZZd2ZwVC1FcDRiX21FUG1pcGNDbllQUV9GNDhfN0FOemVKbHNXTGs4LTIxVlhvdi1icjlzakRJSWRmU0dxeENIS0RHOGRTQkI1c3VzQ25XekVZNzRKUldnVDJzcWtnUzRRWl9JUXdnVzAzWWtfWU0tczhWTk1oWklTQlZ4UmdNZlVkaHNkU0dBQmNQT05uMWhUZ0hXWmJibHBQYjJBRnRRZ1J1VVRQZXl5LVRBWjBMX0x3d3IyZUZsMkh3dHMtSy1uUHBxZjhMVmFqdDBWS1NLc3FnNGY3NHVXaXE4cVVIN2g2cjlhaVE?oc=5",
-   "data": "2026-12-15T17:02:38.000Z",
-   "cat": "Risco grave",
-   "empresa": "",
-   "score": 7,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "4h87nl",
-   "titulo": "Ações da Sweetgreen disparam com integração de IA da Meta",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdWdGaWNPdzZFMEJBM2Q3MUtRblVMdHZYckVHc0dMRVktcGFKS0JlR0dyNGJSRWYzWFNHR2FCc0RYMDd3LTg3NUNuNmZNV04xWVZNcTBIdWlzZ1E0NGozMGQ0ZGJZUjhBV3FzWXFzUGdHVU1lNmdfMUZ4VUw2bldkT3ZjOEdFX1RDMnYwb245bkJNQ2dsV0M1YW1PQTY5N0d3Q01uR0g3Z01WLWhwT2E4d2laTVI0VE1JS1E?oc=5",
-   "data": "2026-12-15T16:55:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Meta",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1cxheae",
-   "titulo": "Apple Music lança modo karaokê restrito a poucos modelos de iPhone",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd0lDYzBSQXZpUkVuTFE2VjBib2JtRV9WVExhbDN3dEVSZ2U3VTd4RTI1S3ZwZUdNZWVrYVVpSjF3SGFTVEdBeFUyNlBhV1hMSDBsMmNBQzQtVDV6M3Q1dEtnbmc1MWM1RGxoQzdvNWxtUW51dWNkcFh4QTJTOXVoQkpvSFA0cHJzSDhRMjNFSEVkRllYcmlyc0VMdU1fYXNJOTNfU2hfZEF4b2x0QktvcVJ6RFFKR2NTVW03QnJfaXQ?oc=5",
-   "data": "2026-12-15T16:48:42.000Z",
-   "cat": "Lançamento",
-   "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "49eih3",
-   "titulo": "Ex-desenvolvedor da Rockstar diz que ports não oficiais podem acelerar GTA 6 no PC",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZnF5bmxoZTc4MnNEM251N3RMdGxMVmUyYkUyTnFnSlVvdVl1d19NR3BqM1NzcjhrOHZDZllSNHMyZDFiX0duazY0MnFSUUxvSWdWYzh2bnhiTkVrcXdhTU55eU0wX0N5QVJjazJwTVlGMmFQNVZrNXFtc0s0eEFUdk81Ujk1amlLLThoMDExWlFSOXdqMk5RSFRtbjZibnFmb1l4VFhqdmQ5MFVpU0ZZa2VUYWRhX3g1?oc=5",
-   "data": "2026-12-15T16:43:31.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
