@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T18:30:29.094Z",
+ "atualizado": "2026-12-16T19:00:36.160Z",
  "agendaCal": "2026-12-16T18:00:38.204Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -67,6 +67,30 @@
  ],
  "itens": [
   {
+   "id": "k8x1vn",
+   "titulo": "Google lança segunda atualização para corrigir uso excessivo de disco pelo Antigravity",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2syOHlXQVNrcDF0X3I0d2hiWGNGVUxHdTJncmFnN1JTTGU1NnJob1hzdUZvQ2hSQm9TUldkcjBIbHdod2FZZWJuek5pdFFVTnZhbjhKX1JjbXh4Q3FtRkpXQWkxWXI2NU9sOTc5SG5ZejAxRFhZQW5yUXNVejVwQ1JGelZkOC1YQUNVMVlkUnlaRGVWd1B1anplWkUtN1cwa1dXdUQ2dw?oc=5",
+   "data": "2026-12-16T18:40:28.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1wdotbu",
+   "titulo": "Fim da escala 6x1 pode custar mais que todo lucro de varejista da B3; veja as mais e menos afetadas",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQajFqZGpOVEZ0dm9lYmlqUjBIajAycjhMdEhFLThYQUkwZVFyX2dYUFJNWmZ3OERLVXZQNHBPYTFJbVk1QTRfZmRJT1hJQ1YzckVkQ3lFNUx2RjVlWDJjNmhnUENFdC1MTTdQSVVab3NRVkNnVXhQVnpVMzgxUWFIYnRQMU1heUNZM1RCRlJtY0h3ZUpnNWhHMFJHcXAxS0tVTXAwWUVqWGNfM2R2NmVVUFNhMTNYNGtxWGV4bVFJamNFeThheWk3bW1PYWRnX2Y5STdFTzI3R05tUWZIaHRCODNwel9rUlNtWjdFZjlB0gHzAUFVX3lxTE5DLWFyR193ZlhNUEpLbFFNVGwxRGRuTVQ0N0ZzazdlcGtJb0I3dE8tUWhwaVdxTnpORnVkNUNBOVVNcVRSaTdIYThScnIxd0cxb2RTa1FIM0liYVRxNlROaXBYS2s3NjRWZ1prTmVRcjZMS1lXWkZUU0toWTlOVm01UEtKOUxfREZFZ203X1dxeHlPTmxYdDhCRFhoTDNjaGM5TWlPd2ZTR0NYQjNEY0pwUnNYd29PdXJESlBEUlhEVWV3THhXZjkyM2VJWERRWlAtc09taVJMTmFtejNwTWllV0xCal9uSHh2ZnVXNTNseHhPUQ?oc=5",
+   "data": "2026-12-16T18:26:04.000Z",
+   "cat": "Resultado",
+   "empresa": "B3",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "oqv0rz",
    "titulo": "GTA 6: chefe da Rockstar explica como hardware mais potente torna difícil saber onde parar nos detalhes",
    "fonte": "gamecentral.com.br",
@@ -123,6 +147,18 @@
    "cat": "Regulação",
    "empresa": "B3",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "i6kvg4",
+   "titulo": "Tenda (TEND3) dispara na B3 após Investor Day: O que animou o mercado?",
+   "fonte": "Investidor10",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmRuYW1RalpHN1dITnFJWE0wdXVNcG93aEtwM3pSb0dtOWNXeDQ2NG9vNkdZY3BlQjNSYXNkOW1SS0tnbXA2VGlqc2Zsd3hrcEl6UmpWTTZ2Tk1teDNVQzYwZlJqUVNpQ3ZLem1mSEFKWTY2WHdhTUoxS052RzJodXkzaHNwdGxUSHFCcFdwS29HemFESVJzNW9ZQ0JPNWNoRU4xS3djUkpreXZwRmlzQtIBtgFBVV95cUxNQ0ZlQ1hGNlowMDN0Nk04am5RT0tnLUN5TEs2dDBENjhfS0czYmpheXBpMEl6b3I3S0pXT2xvelRWbVpEYjdPRHRQYWNldkUyelJ1QTNhS1I4Y1Q5cFlBSTNldFJHZ0JGSzc3ZXBFRUJyQXJIN0hEV3kwN08wV1NtOHpvS0I4dG40M3Bvb3dSS2U5Q3FFekhVYTV2NWI4OUNmZDVwZXBRYUlnUWg0LWltT0tZVWFnZw?oc=5",
+   "data": "2026-12-16T17:37:54.000Z",
+   "cat": "Movimento",
+   "empresa": "B3",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1833,42 +1869,6 @@
    "cat": "Lançamento",
    "empresa": "Google",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1n80t71",
-   "titulo": "Wall Street recua novamente com queda da Nvidia. Inflação ao produtor aumenta temor de juros mais altos em 2027",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdDFqZ1IxR2dIYzVmakRTS1BnRlBOM2tzTmUzeWJ6czJSZHh3RVVNaWR5bVBRdWpSSDhhTDdRVmVqczFTTk9LaXFkWXBfdWZJcW9PSks1dG1CTjNFNTBtd3NxYldqTS1OVk5TQnBjOF91OGV5Tl9KOFpBd1JqNk5XSDVJb3lPWnpodXRBN1pJSmdqVlgzQXJHcHRLc3ZaTTdCQlpvMWZsOEtuWmc5UVpjNnZTLW03YzRSNzZHNDFFQkIwZ3RqQ05VOG9VLTBpMGhia0l0SmQybF91YzI5eXNz?oc=5",
-   "data": "2026-12-15T15:56:23.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "16kbhzh",
-   "titulo": "Dollar near stability with Copom meeting minutes",
-   "fonte": "bntonline.com.br",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSW5tb2QtUW5pQmJzOXA0T0s4aGtmM01IVmVmbEY2SmxLcjBRNGlONmdXN25XWUEwNFE2bjdnSzN0TFgzOVd6bnZ4VUw3RmxrOGoyZ053WXEzQ3RWekppMFFodExDMG16N0kwa3djYnU5eFVMTnBGR0NNdTdfTEtIMmM5LVlxblF0TVJtWQ?oc=5",
-   "data": "2026-12-15T15:50:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1d9jbw2",
-   "titulo": "O boom de IPOs de IA está perdendo força? OpenAI e DeepSeek vão testar em 2027",
-   "fonte": "BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHWDRha0VpMnZuRUp6c25vbVI0aXhpWm80UW5ZeEJucmdNcXVGNXlVSDVCZWdNNFAzU1lEWlJYSEprbzM3Vk9MQVJ2RlhESmhXTEtJRmw2N0tiVGlxRUtXNEVyaUlVYzlnMm9fa0NyVTFuZw?oc=5",
-   "data": "2026-12-15T15:49:17.000Z",
-   "cat": "IPO",
-   "empresa": "OpenAI",
-   "score": 9,
    "marco": false,
    "avisado": false
   }
