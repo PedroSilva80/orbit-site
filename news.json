@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-17T10:00:33.144Z",
+ "atualizado": "2026-12-17T10:29:00.944Z",
  "agendaCal": "2026-12-17T06:30:33.435Z",
  "eventosAvisados": {
-  "dig|2026-11-27": 1795773634083,
   "dig|2026-11-28": 1795860032584,
   "dig|2026-11-29": 1795946430659,
   "dig|2026-11-30": 1796032831076,
@@ -59,6 +58,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "wpocr3",
+   "titulo": "Samsung vai imitar a Apple: Galaxy A pode ter cortes para aumentar lucro",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNl9WTFNFSXdtRFc3Skx5UjhRMVFDWEJvRm1hNlZLaEVmeVJEdXJORmpxS0lMY1dXQlNjU1lUTUZJbWFhN2w1d3NQYTJuS1lCMTNIWWF1d3Y1ZDUtYXFpVzQ2VVRMMlRicjNDUmlodlNsVExfYUZmWHZBVHg5dzQ5UFNVNFk1cW84MXNDSkMtaFBHY0pKUVB2YVVR?oc=5",
+   "data": "2026-12-17T10:14:46.000Z",
+   "cat": "Resultado",
+   "empresa": "Apple",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "6hzzz4",
+   "titulo": "Gemini Live Duplex 1: Google lança IA que vê, fala e ouve ao mesmo tempo",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGctQ1ctV1V0UC1FVGlCdnNFSDNtMW1wV1pWTmVPbGVSUzNjOHFaSEwxVXFkZ1Nlc3VDcWZ0dzZNOTQ2YllGeWRVVmdIRUQxT05WQmx4Tl9iR3pRLWxnOVpaMlRPUFlfTXctSXdQX1Vrc2czQUM1c2syNzVTVURmaTh6ZmRRUHZWXy1SRzFqSWxZcUhQQ2RDdWRjM3FIVGc?oc=5",
+   "data": "2026-12-17T10:13:15.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1063h04",
+   "titulo": "Com R$ 6,5 bilhões sob gestão, Fator Asset mira nova aquisição para crescer no crédito privado",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX3lKcmFZUS1nOVZmOUdoelZHUnE5RVJWLURHX3ZXQk9iQldBZGlKRmh6SzJJSnZSdDFNWGNUejI3RDNrSVhKaWwxcW1FMmxqOGhQUnFncG5ZdG9pXzJydmpzVF9oZ3c3Q251b2RUem5SSVNHRHdVRVJTTGdVZjNFcFlRZ0kyQlJhTGM2R3dEb3BoaXpxMExSeGYyMUxrQ24zVXhaTXZyOHp1MHAtbF9iOHBXQ01feWFCdk1aMkZpa3NYQQ?oc=5",
+   "data": "2026-12-17T10:03:56.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1qwj0cb",
    "titulo": "Ações da Anthropic a US$ 131: Segundo Fechamento Recorde, Duas Sessões Antes da Entrada no Nasdaq-100",
@@ -153,7 +188,8 @@
    "empresa": "OpenAI",
    "score": 10,
    "marco": true,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797503340944
   },
   {
    "id": "g2sbag",
@@ -1827,42 +1863,6 @@
    "cat": "Mercado",
    "empresa": "Petrobras",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "5jpr00",
-   "titulo": "Dólar fecha a R$ 5,771, perto da estabilidade, após ata do Copom",
-   "fonte": "Poder360",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNelNWT2JvSm9PZHlyY05kUFJvVXNTZWlIOE83RE1rbEdweTR4UjhWaVpKRVBYTDBOcWVndkVzU0pXbkF1MXlnVkFPWUx2bVMxeGVTaHhqMTdUX2pBTmQyY0VySzU3Z3JpODFidHo0MHYwX2hnQy1OemJyLVZxV1FvUTF4SWs3V1luX000Qk9FMXNTbE1jNzY4aDBRVEtXQ0NOSTZNY3otNA?oc=5",
-   "data": "2026-12-15T20:34:06.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "yaxe1h",
-   "titulo": "DIs longos recuam com ata do Copom e alívio nos Treasuries",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ2RIT0hWc3VSWVVtSkxXdS1BNjh2dC1LbldjMWJuNHNwT3NVZXp3dGxNeDBaaWVKSGNGVjZob29fR0oxOGs5NG0yV1puM3psQnl2NW1IQ1NPMjVaSWxaQkgtZFR5dFpadXp4a3prZTB3b1Q3TFYzX2VGVHhqY0pEem0wZW5SdU9VNmFaUG96c2FHbWN2OW4w?oc=5",
-   "data": "2026-12-15T20:19:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "i6cxr7",
-   "titulo": "Petrobras (PETR4) bate recorde no pré-sal e supera 1,3 milhão de barris por dia",
-   "fonte": "Investidor10",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY1dKalVrbDRXdTJNelJCa1pSbnE0RHVOcjN0SGVKYmJ0QjZUZzBfRGFiWWtLX1U5b1dfTmtiU25ORU51UHoyeDFMYUR5bk1BbWlMU3YycjFZaVROd3E0c0NpWDB0RUtOY1laRGdWajRnUjJ2bzFuWkhHUkp1dFFNbFBQLXhNbEx5QzRNbktCSTl4bDVNekZDMzRfRGxUWENZdE0yZDBUSmtkWUZ6SkkzR3NjOE1JZ1Vqamx2RjhHVdIBxAFBVV95cUxPZGFFaEhmVkhHT0RsOEIwOVUwa0JNRkJGQW5fdGFBMkJiZDlDenVmRFc3RHVsSWg1UHlELWNGclM0NWFjTUV3TjdDODM4RHVzbl83dXpoc3NOQjJIRE9odEZqYVUzWFViUVJDU2xZTU43emxhRmpSNVh2VTd0YXd1R2U1dmVMMW9fNDJFeC1JXzZUMVNJYTF5Snh5c2x1STVRVlRKSHFCZElhWnJYdGwtcVJVaFhBMklvMEFieDJnUkpxaVVY?oc=5",
-   "data": "2026-12-15T20:17:44.000Z",
-   "cat": "Movimento",
-   "empresa": "Petrobras",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
