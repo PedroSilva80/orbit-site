@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T16:00:34.629Z",
+ "atualizado": "2026-12-17T16:30:36.226Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
@@ -74,6 +74,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "6x0ua6",
+   "titulo": "Presidente do BCE diz que inflação vai subir e superar meta em 2028",
+   "fonte": "Jornal de Brasília",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSzBReUVOZ05BQUw1X0xTb3VfOVVjVmNXQ1pyQ3Z4VGNuMmRnMGZHaHpCWkEzSm5aNUNBWFQ4V3hWN2t5MzVHMVBNYXJxblFYdlVGUkhLSEd3VnBEcVBBZXBUNXdJYjB1X19nWm9DaF9RMXA5a1VqZFR0TjZjYThYTm5SWUU2Z3JDYU5EVEgwR2FFLVJpUm4yMnZfSlJlZEl1Z2tjYm5GVHVGRS1uVklPRWVVWTZSaWRJb250bUZuM2ROZjUxbVloY2FjNA?oc=5",
+   "data": "2026-12-17T16:05:24.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "dpdq13",
+   "titulo": "MP investiga responsabilidade da Suzano por avanço de plantas no Rio Pardo",
+   "fonte": "Campo Grande News",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORjZsdWNOSVZ1VXVnNXBTTzNmNzRTQ2lXdU5LdldmNmhwWXVzazE3MGoxMFdWdW50N0hrX0xjMkJIcllsclBVRmVKc1VLSmoxbzh3aGF3ZUdhNm5wNi1VckdjNk5WblVNWUZJZEZqeXY1SlI3UXVld3RNWlRFZXhpUDB0Slp4YlBjeGRNRXRNOUtmRExNOWFCUjFqc2hzS1lMX0FVUFlJSEYwLVkzbkpGTGR1YTBpYVRRaFNHR202Z3M?oc=5",
+   "data": "2026-12-17T16:02:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Suzano",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "12fmu7o",
    "titulo": "Ações da Nvidia disparam enquanto Lutnick defende as restrições à exportação de chips para a China",
@@ -1854,30 +1878,6 @@
    "cat": "Mercado",
    "empresa": "Itaú",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1jvaw4p",
-   "titulo": "Google lança agente do Gemini que responde e-mails, organiza agenda e faz compras",
-   "fonte": "diariodenoticias.com.br",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOWw0eTl2UGwxWDB5b29jWG9KdkxsRWhKc05QMFBrYmJSM3BKRXlQd2JEeTRFclYxbFhXMTYzLV81LTZHNUVVTDZ6M29qV2Q1OHczVk9xM0xWQ3hObjBfdjEzYWxtNGI1NjNrRVZjMkt2QmNOMm1qNFVaSXVxR0hmdkFxaHhtNlVuUjBIeFVLTHd5WW5vb2JRM2R0NG5FV0tqSU5IdmJ5RzZERTVhTUFn?oc=5",
-   "data": "2026-12-16T08:54:50.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "y1j12i",
-   "titulo": "OpenAI lança ferramenta que permite controlar o computador apenas por voz",
-   "fonte": "Notícias ao Minuto Brasil",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPamVZRzBPU1JrcUxNTjZKNkZYZW5keFFoR3hZQlcxekQ3V1h3eWpLZzA3ekVwQVZoSHdjWldVanhTa0NtR0dnSlVDZG9BM2V0cThURmttcUE1czV3TTlneUtRaTlFZDJwUlhsZ3RZaXpJOFV6SThtcnNiZ2tPWTFsZy02NnllWUItQU9KN01vZWJBa05Ja29QSTBuVzczZmlyUHBFSXdLNU1oUmFYZVB6MDBlTmszVEVpS05Jc1J2SQ?oc=5",
-   "data": "2026-12-16T08:44:28.000Z",
-   "cat": "Lançamento",
-   "empresa": "OpenAI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
