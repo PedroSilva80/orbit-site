@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T14:00:32.484Z",
+ "atualizado": "2026-12-17T14:30:29.919Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
@@ -66,6 +66,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "cmn1vk",
+   "titulo": "Meio-Dia Mercado: Ibovespa sobe mesmo com risco de recessão em 2027. Wall Street avança puxada pelo setor de tecnologia",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNckVrMnE4MkUxOHdhcEQ0Z3Q0ZVFDcS1QYkQ5Y3MtRlI0SGF5ZHZGaWZSMXljalVuQ1RWV2xzelU2V3FvOUxZY3dlYWdTZ3o1SmhEeXY1NWJEdGhoWGVHSkdJMXc0cksxWWk0X3B3aTdmTzhyVmJjZG5YdGhpMnc4aDBBbnBWdk1qRGZwTjRWSnZsb2ZRVXZSVUVBWWxsSnpwdkt5LU84dko0ZTd0bnhjajFkcjZnTTdBTlpfNEFobjV4cHB1UEhMSGliQmtWVWVoaUNwVlUtcGpHbG1HZ3dSdGNpMmVNSHUw?oc=5",
+   "data": "2026-12-17T14:22:09.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1eqk55l",
+   "titulo": "B3 Brasil Bolsa Balcão (B3SA3): Firma TCC com CADE sem multa",
+   "fonte": "Acionista.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZEVzaEZLNHlFejZMZnhMZDhqa1Fkdm8zbjB2bnBtSThBcU5Pd2NsUmJpMjgyOGRMZE9XMjNNWVRqcm1fTFJZMEM5bWhjNDl5QmRoRTlLN200TmFfMUdZaG1fTVNRbDRSN1EzZDNwTUNaWXF0Y2VJS2QxLUVPaVFnZU1sdC1ZLTVYdVlv?oc=5",
+   "data": "2026-12-17T14:21:46.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "x3zoff",
    "titulo": "ARTIGO | Plano de marketing de 2027: quem fixa a meta antes de entender 2026 compra o mesmo erro mais caro",
@@ -447,6 +471,18 @@
    "cat": "IPO",
    "empresa": "",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "13lmugn",
+   "titulo": "Tratamento das Carteiras dos Indices da B3 em Virtude da Oferta Publica Voluntaria Parcial para Aquisicao de Acoes Ordinarias da KEPLER WEBER S/A (KEPL3)",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUURQUGw0NUl4YUVhUk9SR1dfVmNSU0laQzBQUTBBUldNT1huUGxuT3o2blZqREhlUVpVWEQtS2VmX1doTGdPcWYzWG5vOVRyX2xLd010eDA1MjVNOFdLQVdNVzJmU0RGTFFQYlNZb1NJTFQ5TVpvbmNlZzZORjlXMXRBWjZ2c29LSUZ0eDJlM0RaRWNfRWFRYmw3NDNuN24zX2tuakd5bmlEUnNZSGdUazNiVlVzd3NUUGNoY2c3Ni16cnBGdFdSQ1dNNW9YOUZQTjJnRTNhTHNfZU5ZOXNLaVhqX0thd2ctZ1I3eXJFQ1NGRnUyVFMxX2tHdjg?oc=5",
+   "data": "2026-12-17T08:04:35.000Z",
+   "cat": "Corporativo",
+   "empresa": "B3",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1835,42 +1871,6 @@
    "empresa": "AMD",
    "score": 6,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1hmdw4u",
-   "titulo": "Lenovo lança internacionalmente um novo mini-PC potente com 128 GB de RAM, 10 GbE e AMD Gorgon Halo",
-   "fonte": "Notebookcheck.info",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOb203UnJZeXZMcXlKdEV2NjVmbGxPdzBCcjJ0aWlrWEdaRFhmdll6M18zWkQzV29HZk1BSUlBcF9TRWhYXzFDY3U5MVpGaEhSQ0VDTnAya2VYWG5fQnVRWkZTb2huMVRoSG8tQlVMNm9ZaEx3WGFndVFyVFB0M2xpX3dfUzBsNU42MnFGNm5NLTJ5dnd6enhxaDU2RTRMNkl2RmZRdnhkUDdmb1FYY3laakFicWRBd0JEcUdrWXlPazJwR2VDUnBmclo4YUVzMjlZd1NKYk0wYlg0TmlF?oc=5",
-   "data": "2026-12-16T03:28:29.000Z",
-   "cat": "Lançamento",
-   "empresa": "AMD",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1lj2y1m",
-   "titulo": "Apple Watch lança desafio de Ano-Novo com prêmio especial em janeiro",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQmt5YURXWTcxd3R3c2lsR1duYzVUVGZSWDFoTlJfWUh3b0RZYkxKUDhPVkYtUkxLZDRrVmt2Y09RSk5RY2R3TnFYTjhENzczSFRSVVctX1VuSjNFdlU1OHhEZF9vcTlqUURkQ0lEOWNrMV9MMzNGMm04bDlmUXZ4cW1MbmpVS2c5eHVMTkhZdl9UNEsxVW9nZ1JZTWFOMXlYWUFYVg?oc=5",
-   "data": "2026-12-16T01:45:30.000Z",
-   "cat": "Lançamento",
-   "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "kg7yox",
-   "titulo": "Apple lança novidades no iOS 27.3; confira",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdzV6VkdJZ05iZXZaa0xVbUZkRkpydTVmNnRySGxYN001S0ViUWdQNzN5X0FobXkwR3BDeEQ5WmN3bUdJRmRpSVVBcG10dl9qTzdyV1FEM1pIa2ZHQlhnamNxM1ZkR2RVQk42Yzl3MlRzeEhkTk9US2NEeG4wZDJ5XzFlVThOOGwxVHFFYnZyeFRiRE1MSHB3cUo0dmVDVGhidVVEYUlxYw?oc=5",
-   "data": "2026-12-16T00:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Apple",
-   "score": 6,
-   "marco": false,
    "avisado": false
   }
  ]
