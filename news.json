@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T10:29:00.944Z",
+ "atualizado": "2026-12-17T10:30:29.322Z",
  "agendaCal": "2026-12-17T06:30:33.435Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
@@ -116,7 +116,8 @@
    "empresa": "Nvidia",
    "score": 9,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797503429322
   },
   {
    "id": "mr2lc2",
