@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T13:00:42.769Z",
+ "atualizado": "2026-12-17T13:30:33.875Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
@@ -66,6 +66,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "1pxd1ci",
+   "titulo": "GTA VI: um jogador terminou o jogo em menos de 22 horas",
+   "fonte": "Instant Gaming News",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd0tCbkQzOHNxQmtBa29EOWR6RzY5enVFT2RYYzdvalp0Zm9XNVZNa3REZHJxeExBZGJ3ck5adlZZZGt1TF9LUkpud3dsUjB0aXlhbDZHYXVqTld6T2lGYVdoYTlSeElOYzNxRG92YzhaQ1JuNVlQVE5LS296RnotMmpmMV91bk5qX0NDT2JvSDAxQ2lxMXhWbTZPY2NIbVdycnA3RFpqbkJXX3FwXzEtOEpPdlg0OW1MV2pxNkk5QkE3bXhtcGo1d2U3c3d1VGdoYURHUUo3Yw?oc=5",
+   "data": "2026-12-17T13:27:19.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1vo2ybr",
+   "titulo": "Bradesco lança canal para explicar consórcio ao consumidor",
+   "fonte": "Let's Money",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdE1pMEUydGwwZVVweVdydlV4YUFuMHdqNGwwVlNnSlRobGZiUVBzeTN5UUZ2NHpUTE5BeTB5WEFrSE44NkZaZWxhVm1JZEVCdmczY28wc29yaG5FNWtydF9BelQteFZTZU9saDdtVThtZTJUZnZHSllad0lhaEpJLVZRZjNrZTd5RWItV3A2WlQzX29PWUE?oc=5",
+   "data": "2026-12-17T13:26:55.000Z",
+   "cat": "Lançamento",
+   "empresa": "Bradesco",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "gijnaj",
+   "titulo": "Ibovespa hoje: Banco Central projeta piora da inflação para 2027 e cenário segue desafiador para os juros globais; veja destaques desta quinta (17)",
+   "fonte": "Empiricus",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOQnFJYnBEdUx2M0x6WTBqeFd0aGd4VDdNXzRMbzVDbzk5Y2d1NWphS3ptX2lxZjNScnAwSXRMUHc3akkyUnIyM2xPOThvN1BtaHJMQlR1MlhQMEhJVjZMZ2x5UUh6bXJUeU1VS3IyU1BLbFl0NlBQd21yY0w2RWwyRS1nODBhX2xJOTdqRjJBX0ZnMnVIR3libktBSlY4c2paV3JWMGdqVHhDazEyNVBia0dmaVNDeldreTZlSkQ0LTdSZFc2UjNyRmRBWlhZV3BQZE91WGl1Y0htY3gwdWE1c0hJZXZhcDBiellqR0k5VEVJamV1ZmdtS0EwSldKakdZblU1ZUdJSkxFYV9LZTdxeVNzZUJySkM2enBSWFY3cmkzV2NmNndr?oc=5",
+   "data": "2026-12-17T13:14:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "yki15f",
+   "titulo": "Controladora da Kraken aposta na tokenização para ajudar empresas de capital fechado a captar recursos sem IPO",
+   "fonte": "CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUkt1OVEwbEJaRE43dmUxS01ucFAwLUY3TnJ0Q2xTRHNCT1FER1QzU3phMHlRVEdKeHFGMU5aMW1uVEpNcks0eGQ5bGhNc2dmQlRfbG80NTVBX2V2WkNXTzVFTjlsc2JiWWxzb0VlSHRfSUdaX3RMRWtyaW5HRWRSa0drVl81Qy1Idm5VdDZ4LUJXX2xOckFoNVVNNFVMUnQyQUVSTUs0SkpMekJnY3htUmhELVhfRnNjaWxYQVFPQUlMWG1FaDRmRnI5SjN0eWcwRmdVZHdEQ1d4ZmltdWZ6X3dYY19vVGJqbFE?oc=5",
+   "data": "2026-12-17T13:00:00.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "5jpo72",
    "titulo": "Escritora gaúcha no topo da Amazon lança livro nesta sexta em Porto Alegre",
@@ -1822,56 +1870,6 @@
    "cat": "Lançamento",
    "empresa": "Google",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1g07vx",
-   "titulo": "Reino Unido manda Meta manter IAs rivais no WhatsApp durante investigação",
-   "fonte": "Painel Político",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRllfM3E1T3lYeTJic1E4dHpzUU9UUlgwM1k5SENYSE40UEd1OV9iNS10dC1NLVdIQlcxazYzdHk2eEZRMlhKbEx2ejJLRTI5UW53QWg4QkxObWZqQnZhcmtDUEl0V1QtcVIwUFFTcHdCVEU1QW1CcXlEdnJBWUFFVjJaRjZXUnJMdVhYQVFYdjA4N1dfaGVOUGxfRlgwaS1rcVE?oc=5",
-   "data": "2026-12-15T22:49:55.000Z",
-   "cat": "Risco grave",
-   "empresa": "Meta",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797417026872
-  },
-  {
-   "id": "m3y938",
-   "titulo": "Mercado de juros fecha em baixa discreta com Copom no radar",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVmFWV0Zsb3djVmNLTERrS1RlWFFENTliYmJCWTNzcjRlTi1URWVhQS1Jako1Z1I0TUJvM0RLZVpjb2doTjN1bk9VTW1BQ2ZfdU4telNTSjZWNi1uVWJGZjBEVVhpRzlrS2E1MXptZC1NMXJTc05hd2w2eWpmeXItVG41Sk93OHFPajhDMA?oc=5",
-   "data": "2026-12-15T22:27:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "nvwovf",
-   "titulo": "Eric Balchunas: Direxion solicita lançamento de ETF pré-IPO da OpenAI",
-   "fonte": "Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOelRWUVc4SEQtMmVQLXVnUW9sSmg4ZlFUTDNOU1E5MzF3UERrTmlJWC04VnI3RURSYkFlOTlCN0VKMzRGZ3NRa251UUVKSmZCWlZ1cXR0WmFBRGdSeDlqckxRNV9RR04ySjRXQkoyS3RLYkdBbld3WW0tMlptaFlfaHU2MEl6QkhWTlRDTjBDdUY?oc=5",
-   "data": "2026-12-15T22:23:48.000Z",
-   "cat": "IPO",
-   "empresa": "OpenAI",
-   "score": 10,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797415238617
-  },
-  {
-   "id": "1ua0foh",
-   "titulo": "Ibovespa (IBOV) perde os 163 mil pontos após Ata do Copom; MGLU3 dispara 5,5%",
-   "fonte": "Investidor10",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaTBpUVh0RHpOUjliZkdHVEpCSGFjTkNYUDZfSmtwRVFKQUVDejctQWlqMXM2bDUwWnc1a19uNjFhVTUyNGM0bzJMOWFreU0yZG5yYUpqZnlDajlpVzY1SmdidjljRnI5WllRckVoZkJta0hxbjh5T1M5LWItQWU2bU10X2FNN2Z0VUJmM0ZsT2Y4QkhKSUFsS2xlMHhIZy1Zc21yQmd4by1wa2Q2bUJScGJYWi1mekFGS0HSAb8BQVVfeXFMT095bmdvOEo3cW9kMFpEMEdiRC1Sa3RjM2VYTEFsOTNOd3RlTzZtcjdyXy1UdGtPRFlqVmlIQzNMRDZrY1RtQWJFNU5aVF95VkMtUjd6S0hVU3N1TDFhZHQ3UUNDT1hLOUFXRFZxREI3X0FwLTQ3ckoxbDAwSzE0Qm14dzAxMk9YZG9aQ2JyM3hnRnZGeWRwOUZpNWNIUTNnM25RMGZqRFdTX2ZMcmlVbFJ0aGp2bkFIRzBCeEwxZkU?oc=5",
-   "data": "2026-12-15T22:18:22.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
