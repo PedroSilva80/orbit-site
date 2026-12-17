@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T22:00:55.993Z",
+ "atualizado": "2026-12-17T22:30:38.267Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
@@ -131,6 +131,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1wgjng3",
+   "titulo": "Ibovespa fecha em alta com petróleo em alta e agenda fiscal no radar",
+   "fonte": "TradeMap",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aR3ZpUXdKaFRMbWNQX1piOUU4UWNvZ29aX1Q4Tkc1ZHB2R3JfNkZBaFdPVllMdXo2VFVDZ1lnZmV1ZkZtUmR3WVpsTWwzX2dsV3hnYUtOSzk?oc=5",
+   "data": "2026-12-17T21:18:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1867,19 +1879,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "mtxg5x",
-   "titulo": "De SpaceX a Anthropic, todos os IPOs trilionários disparam no primeiro vencimento do lockup",
-   "fonte": "TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYXFBLVQwRFRJdlR3SHRJaHZiSG9ZV2hVNk1KOGxtNnBPQ3REbVpBYTVmZlVzUlI2SEdkQTJEZDNiSDFBNzdOTjRVZjNLNERDUU96TTN0QWhlNGZpYmstWW5RZ2c5YlRPYWlJUllQOWZ5T01iS3Y3d3pURVRxRF9RYUdGX2ZJQWFETnY4VVo3WWxGajAwbkhWZXZVZ3Y3VkRONlhRRGVtc0hGMF9OeHFhSUFjV0dYU1ZEbDdpRlFYQkpvTVczcTVNM19n?oc=5",
-   "data": "2026-12-16T17:51:19.000Z",
-   "cat": "IPO",
-   "empresa": "SpaceX",
-   "score": 10,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797458444824
   }
  ]
 }
