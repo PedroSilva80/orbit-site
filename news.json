@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T19:30:28.495Z",
+ "atualizado": "2026-12-17T20:00:37.393Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
@@ -75,6 +75,54 @@
  ],
  "itens": [
   {
+   "id": "1ggab65",
+   "titulo": "Bradesco lança simulador gratuito da Reforma Tributária",
+   "fonte": "ConvergenciaDigital",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUC1LcXNuek93bnNaRmdpSkZpb29rZThsblhBQ2ZNN0tFUjVHVVNfSXNDb1k5anNIT2lOYlpHN1pxS1k3eFZIeDZIVUF6MThvVU9CYUpoOEVPcDhkR3RhM1FadUYxNE9tVlVZcmpkTXNVbDllVHRiVmY4MnBfaWtDTnY3NW53ajh3dDl6QWptVjVCT3ZQeDVNRExHX1lzS2pF?oc=5",
+   "data": "2026-12-17T19:54:05.000Z",
+   "cat": "Lançamento",
+   "empresa": "Bradesco",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "15z9yqe",
+   "titulo": "Procuradora-geral de Nova York abriu investigação contra Nvidia",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc0lMUWZjMUxRb3IyLUdSVFoyRU5hd1FIQjZvVzIzdFBsVklQZ01SRmVzakhyYXpYSG5raUhnODgyY0gyT0RSU1dyZmVyblpxSGM3V3FOYXBqR25sbl9BZ1Q4VVFQTG1Wd1Q3RHVMb1RVVmlaV09jRUpMelhYa2poTFRmaVVSZi1rR3BRWk5kb3NsRS0xcWMzVURvanpoQzhmbkpzSXRJSlZhYnJNaXlNdWFGaHVFQU1sbjNsVWpTRTRiYTQ0VlY5MXVPZFE?oc=5",
+   "data": "2026-12-17T19:38:10.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "m05ih6",
+   "titulo": "CADE APROVA COMPRA DA MEDLEY PELA EMS POR R$ 3,2 BILHÕES COM RESTRIÇÕES",
+   "fonte": "Bahia Econômica",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZVlnQ19veVUwRlB4YnVpQVFoZ1lGR05XeFVFWDR3clItUmhaeVVNR0pUZE44c3V5d1hoLVUxUDc3WkxYeVc5OXZ3Nk81UW1hTXVYeEc2ckU2NEYtZ2d4WWlHZ1c0eURKbUFGOHN0T1IzR096dEVMQWtSdk95R0tiSFY2S0dpVlVlUnJtaFEyVm5uaHZXaG5Ob2hOQnVkazBBS0htWmlDbW5uQjBwb00yaXAxZThGUEZ2ai1PdEQ3dHliNjNr?oc=5",
+   "data": "2026-12-17T19:28:47.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ogq0c7",
+   "titulo": "Ações da Nvidia disparam após depoimento de Lutnick sem provas decisivas",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb1NTa3pBUWFHZHhDb0ttRHFIaHc0aHU5WGZjREtYUE81c29PMnlYLUhmcDBpQmpWV0J6Y2JCNFl3MmlMaThRU0tVZFhBU3ZndGJRdnVjcFdjeWc0LUZ6X2ZsbWFCbjBWLW45VDR4V1lXbTExMDNESVJ1WHBpQTdqVUR4VTk0TEtPVUJCU19LY3dNb0Nibzd1dWVwUl84emo2bUQ4MzJFcmwyeTJYaXlQMVJmOFlTQTlIMWdONlhjaFNLNFk?oc=5",
+   "data": "2026-12-17T19:28:28.000Z",
+   "cat": "Movimento",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "q4d1lb",
    "titulo": "Anthropic lança widgets personalizados do Claude no iPhone, iPad e Android",
    "fonte": "TugaTech",
@@ -82,6 +130,18 @@
    "data": "2026-12-17T19:18:50.000Z",
    "cat": "Lançamento",
    "empresa": "Anthropic",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1lo3s7b",
+   "titulo": "Google lança aplicativo para iPhone com IA para finanças",
+   "fonte": "Jornal de Brasília",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVnYyTlVpQjVIdGxrOFBkZWdtQ3dfVHVwV1BUVnRsWmVydHotMEYwdDUxbWRHYVE3bllNRlV5dDY0XzBxT3BqUmhocXhLckViM3pZWThOcjduNGNZS0FzNmV6aEMtTlB2dk1tbmpyeF9YUTlCZXluQThjU3A5eTJOdWs1RktrVzAzZkY2QlFkWG5iZ21HT3o4TXpVbXBENnk2bkRROTRpY2NVbXNUR1NrRXhNWEEteUlZdVVBTQ?oc=5",
+   "data": "2026-12-17T19:16:47.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -95,6 +155,18 @@
    "cat": "Movimento",
    "empresa": "Nvidia",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1p5ktz8",
+   "titulo": "Presidente da FCC afirma que investigação sobre diversidade na Disney continua em andamento após tribunal bloquear revisão de licença",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zUXpUQ0RsRGh4ZUtDMnZnWHRWZmhHNi16VXNqUUJ6WTVjcmNudHZpM1NpaktueExxUFNNU0xxQkxQbGxPQjhkbE9qNW5KU0RkUnc1bzlYLURHRU1Gem9LSkFqd0N4eVZzbjdPV0xGQlJpVnRpNGpz?oc=5",
+   "data": "2026-12-17T18:58:03.000Z",
+   "cat": "Risco grave",
+   "empresa": "Disney",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -1806,78 +1878,6 @@
    "cat": "Lançamento",
    "empresa": "Apple",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "jgjbat",
-   "titulo": "OpenAI enfrenta resistência de bancos para ampliar linha de crédito antes de IPO, dizem fontes",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTEM4T1ZkejlMamQwRnAxaHhSejJkZk9DcGVxb1RieWcxWlFncFZ5VVgxaHpnd1lldWlUS3h4LWJEcF9xU1lORXU0cThsVzdpNEwyR1R0VGMzS0xHOHI3SV9vOERRZmlRY3c3N012bG9SbHAwdWZLRmNlUGVxcEl6cTEyWkt1cUpLRGxhNFZXQUI4WlQ1bnNmSWczQ0UyaUhMUm1FMzRISWRKY1d2amkzbFY3bURrb05QX2I0cGlXbTRRcmp6RVhRaW1DZlZDQ290cmV4cWxDa0cwSlpzVXYyVHcwRHgwZ9IB9AFBVV95cUxQVkM2QXllaXNNdktPZEJ0aUo3bGo1dW9xZDVlcUgxMVdMZU9BT2Q5eG1VeTVNSmFDaEREdXBmb3ptcExISFFlVEplTU5XNElNRVIxRllvanh1X05Oa1VaTjJLQnpNTEMwYmFkUkcycXgyZFE1ZF9NVEdWaUI4eGFmcnowRk5ZUkd6QnZGTGQ3RDZ6OG52S1ZSNmxkT0tydTBacnpFNDNkWmJ1dTNfRGVDaWJ3cGxPUkxPT1VtOFpaSF9OWWMza21La193OTltRktzSTZoV0pYX1R1elhjS1B5elVfdGVRc3FHWE5RWGtpYjV6YTZE?oc=5",
-   "data": "2026-12-16T15:52:56.000Z",
-   "cat": "IPO",
-   "empresa": "OpenAI",
-   "score": 10,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "8v3q04",
-   "titulo": "Apple lança tvOS 27.3 com podcasts em vídeo, Siri em português e novidades no Fitness Plus",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZXRrUENhQlJ6OU1HVmY2NGZwdUpPdl9heHpNYURhUXpTeXZ2QzhBMUVBVEQ5SlVFX1M4SEE3R0tQRktFYTVDSV9IblZycjRuVV90eTd2WlY4bHB6OEJaV1RmZlB2blEzMXlJeV81cTU2cmdvTDFwMU1WRXdVWmdUdlc2MWZmcTdFZVBvQkMwT3V1UnRzbk45NDZWQUlGM1dQd0xlb2VMZ09Pdw?oc=5",
-   "data": "2026-12-16T15:50:27.000Z",
-   "cat": "Lançamento",
-   "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1hcfutq",
-   "titulo": "Depois do Muse da Meta, Google lança os minis, inteligência artificial que pode virar sua colega de trabalho",
-   "fonte": "GZH",
-   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPV0xBMHczbHZwR2M3Q1lXLXhtNFpCVmRJQ2RtTVo2aUhWd1JpOE9oWEd1dy00OHdwcWFCX2JGYmdFejUwT3BzN053ZFlpM0pZTjlyQnBON3lVQTRpNnE3WnRrRUQwTHY5V2R1eWg0bWt5V0lscm5Ma19KV3I3T0ZjNUNTM3p6QTN3WjVjZS1Dc2FQQmdVejJpMzBHMVhlMnJtRXk2VGltanl6clo1OXJZRThSOXgtOWl4aU83WlFuNEtQSU9ua3pWZ2tnWjlzZElDLXZaZzVfLVYyYk0zcG43c3pTT3B4T1k3RzJwUjlObTJYeEw1NUdKZWJxdlg0b09VYWx3YkZEdVdhajJrbEVodjBnOHhMdTF6ZEMxTUl4UjZEUml6bFpwaE4tSVN3eVJKdFBhUFFn?oc=5",
-   "data": "2026-12-16T15:41:49.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "kavsmr",
-   "titulo": "EMS recebe aprovação do Cade para compra da Medley, em negócio avaliado em R$ 3,6 bi",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSGszaWp3MWMwSzYyWVQ1dk5HMERGcXpFbkZ5ck8wcGxUMXZwSTdJSmhGSnRzRlMzQ2lndTR6NHBGOWdPWFhFaG9ndExHUTJ0UUk3d3JIalE1Vm1TV1JhcW9tbUVjc1JmSHB5YXhVTUhzWmdrUVlDRFhuNEk2U19mTnlwR1FiUUZncTQ4enFBbVlQUXpmWEE4dFlyZXpHNHN5emhxVXFzb2JOS0lMa0JHYmlqVzZHOWI0N28wVlNjUHRXWEtRMXcxUGRuZG81VHM2MnVPQjhB0gHkAUFVX3lxTE52MENsVDc3MTRBOHN2eDNHSVNwNUktamJnX1NsS3YyZTM1ekk5Tk1OVmgzeUlNcTM1TmRTYzhXak5IYnNBaS03QWY0VHZWd0pTS3ZOa0JlbTRnY2VJbDhWM01LTWlaYk03d0ZaSXN1bEpEMWhGc2V2X0FmUTg2SkswU0NEZTV0WExDTTRjVkU1Z1ltMWI5VU5pbHREWVhMelhCcGpMOE9CcUxYc1FKcWw0MUdNTDk2a3NSbmd4ZG5ldDVwYy1mdzQxdnBER1hPSFlCYTRqT01SakJVQWJtM2FmY2FOVQ?oc=5",
-   "data": "2026-12-16T15:40:35.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "63auhk",
-   "titulo": "Mercado de games no Brasil cresce com estreia de GTA VI e desempenho da Black Friday",
-   "fonte": "VEJA",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTUJ0LVdrZVFNOTNjdFFPaDlXN1ZIV2VJRENJZVM1TkNqXzQyamZnUTNJWTFpdUpnMUY3OElZRklTdVJlQUthaFgzNThwXzdnVTQ2dFNhSHIyQlN4ckVJb29fclJMUDBkaGs3QWk3VUJBNmxsUWdoQU9KLUpfMlVPNGgxTmpVcEV3MkgwRXpsQzVGcWpKYWJ1YkdJLXdWMHVQWHhUYUVrMlppRGg3Nzl4V004ejRjNGxYSVlsbw?oc=5",
-   "data": "2026-12-16T15:30:04.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "k0a1n8",
-   "titulo": "Moradora da Baixada Santista compra iPhone 17 na Amazon e recebe relógio; reclamações disparam 371%, segundo Procon",
-   "fonte": "A Tribuna",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSTFhR2NSV1hwQjNGbDJzSUI2WEhYRGc4Y1M5OE9ueEl1UVBuZGk5ZFRFQllxMnRNQUtQT1hkdVdwanBtTGItTVh2dXZNVUtjR19yc3RjSUJ5QWNzYmVETDBCenhPSjR4eHJwdEVuMUc3MS1WazBDOThKRjFPeG5xc1J2b3QxY3otdUV3M2w2YVB1QVRQMTVVMHZPMGdoMEYxeWcxSzhPS28yak1XbkpQbHFNNEpyQ1JlMXlUSWpjenlfMGRnMFh1NFpmck9CUDNnZTgwSUJhLVhFdEZpQzZOYThsNmZGR1lTQVZlZ2Vn?oc=5",
-   "data": "2026-12-16T15:23:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Amazon",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
