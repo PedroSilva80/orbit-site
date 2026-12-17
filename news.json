@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T06:30:33.435Z",
+ "atualizado": "2026-12-17T07:00:32.924Z",
  "agendaCal": "2026-12-17T06:30:33.435Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1xno0s9",
+   "titulo": "CEO da Amazon Pay na Índia renuncia",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5aZUVPM29hbkxrcWVCMVhLRU1WaGdXYWdNMzdpa3BoTjNyd3N1LVFfY19BNERHNGN3Vy02X3FXbFkySWRVMjVRVkxydW9LU285VVdzOWVXdGtsaWQ0Y21VZ21MTDhOVnJVSTVXS085UkRFN3pTWHNF?oc=5",
+   "data": "2026-12-17T06:31:00.000Z",
+   "cat": "Liderança",
+   "empresa": "Amazon",
+   "score": 8,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "1dd9utt",
    "titulo": "Nvidia lança IA de pesos abertos que decide sem escrever textos",
@@ -1850,18 +1862,6 @@
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13lza97",
-   "titulo": "Linux investiga queda de desempenho do Redis em servidores AMD EPYC com dois soquetes",
-   "fonte": "SempreUpdate",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZeVo3cEVaRWg2VE9wOWZUZW1SUE8tUHN1dThmck9HaGx1YkV3TllHLTBlZ183YzRIN1dMbk9hdExJREhnWTdwNXNfQllkWUtHWU52UVo4QkdDN01LY20zcVdtRVVJQ1ZQdEVkTm9lRVhXSG1xTllMWkJB?oc=5",
-   "data": "2026-12-15T20:05:47.000Z",
-   "cat": "Risco grave",
-   "empresa": "AMD",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
