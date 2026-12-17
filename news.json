@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T07:00:32.924Z",
+ "atualizado": "2026-12-17T08:00:41.266Z",
  "agendaCal": "2026-12-17T06:30:33.435Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "mr2lc2",
+   "titulo": "Ibovespa hoje busca pistas sobre o futuro da Selic de olho nos juros na Europa",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT1Bjenh3U3MzdWhWUjk0czBYY3VuRDJkM0JVSXBWSW8zWm51TnNJVzhpLWVGS2cyVnc0NWthUzU1ZmFxV01QOS02S05wSWlpMENreGdWTFJ3c2s0OWZkRkVQTkJIUXdUMHVoSWhsdkJnbFllZk40QnVBSzRERUl5SzhKWTVEOXdPNjNzNjktTFo2cmxab0o5ZFNyeE90bWNvOGhLRmZ0bDVXazh3bUtPaE1Xd0NNRUNDS1VGMWhSU194MDB4cy14N0RWdGhGYnlfZjg1akxDQ1JzUzdsdmc?oc=5",
+   "data": "2026-12-17T07:36:54.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1xno0s9",
    "titulo": "CEO da Amazon Pay na Índia renuncia",
@@ -1850,18 +1862,6 @@
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "lflejy",
-   "titulo": "Dólar se mantém a R$ 5,77; bolsa cai 0,66% de olho em ata do Copom",
-   "fonte": "VEJA",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ0N3TUhmZVpwZGJ5XzJTOWFUMnZvaUJoQW14Ry0ya2E3clhLXzYtbUVTcDZJOVB4RXh0TzNNM0FzVlJlU01VZzFLVlBFaEg5cTN0NHpxc185RHNJbm1JU0lac2dDZ3hnV1hRSUpPVXI0ZXd5NHA2SDZUMnNEMm9GQWIyOHk2ZURQMENONm1IMG5zYnFwUXEwV2tfUEI?oc=5",
-   "data": "2026-12-15T20:07:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
