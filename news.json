@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T12:00:31.362Z",
+ "atualizado": "2026-12-17T12:30:28.372Z",
  "agendaCal": "2026-12-17T06:30:33.435Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
@@ -58,6 +58,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "qxb08t",
+   "titulo": "Por que as ações da NVIDIA estão disparando hoje?",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSmZRLVE5MXNxVnFrakZsVFdJOVMzSHVQWmpfV0tNQjNvb1dURkdCeUYxSTZWdU8wZENMdU9Zd1NiaTRZZlRxREJTN0k3NzA0OUNXbWQxUHVkY1EyNVlTTTVyczlPX0NwOW5BcVhVcl9oMTNDQUVRRUxFQWo5dzBtdG5pU3JyRlNsTVZybUxwODVILVBLT28xYWhSU05xZ3ZLR0M5enBfYTAxSFp4a2c?oc=5",
+   "data": "2026-12-17T12:21:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Nvidia",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "14nuepv",
+   "titulo": "Polícia Federal faz operações para investigar fraudes bancárias e venda clandestina de medicamentos em São José",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPeGI1S2FxWDJmWnA0bkx0S3lKUEFVekpUOGI0WTBkdWdnX1h6anhacS1EcnZ2eGRoY09jdVZqUHhFSzJ1ZUZMUFBiWE9JMDI5eEVpWVJhRFNNRjFoY1NaeEhyUTNSMVRLaXdyNTJicWVBYzd1YXdjeVVFM0dwLWticlktTUkwT09nMUUtbmtXSldwZjNsclpOb3JfQk5OVGJOWTVWT3hGSE90b1VmeVRGZ1lTNnNnOFJEU2ZSalNZeWpoZGdiWEtQTFFEcDNxOEs3VXNQRElIRzItbjkwTklvUkVyTXZSUVA4ZnEydnFUcEtxdkVOb2J4Sk0waElralpkV0JYU29TV1ZoaERyczNnYtIBnwJBVV95cUxOdC0zNzdtUTZvcUtQbmRmaDY2dG9oQWNhVEFXSW5EdFZ2VmUzLWFLbkpfUURBTjVLcVd2c0lfeVRReDRvUzBreWZia21OdkxoYnFuYmVKbmF5UXZiSkVjOGQ4eW01S1FKNEJqc3NESWM3S0k1dWo5Q1R6UkJvNlJ0NE5naXFjZE85TThnYTB0VXRodHY4VFVBVnRWOGYwaTNFZTJPU1VMR05GMHdiMHVaTjlrUVMwNUUzUndJUTBSU1ZNQk1Zamo0UURsdDhXVndpX0w4NGUxM095M1d4cmlPWW43U2xLYjQ5WFp0TUlMbTZnRnZTWmN4bDF2c1A0ZnZXeFlNeVBwMktJUkRadmdubGxhOHktWUNtcWJaazJPUQ?oc=5",
+   "data": "2026-12-17T12:05:45.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1v480kv",
+   "titulo": "Amazon lança Echo Time no Brasil por R$ 1.499",
+   "fonte": "Jornal de Brasília",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZldCdWt0SEpKX3p1WnZPX1NtWHZkcHhBMzE4aEpSVWR6dFRjS0M3d1RGblJreHdXRUtXMWptRWVhR1NiTVNabG1YaTVQeVlpQi1OenJjcW9Ha0VuNi0zV2FyYkxWNndPLXUzLVJJbmoxdDRQQmw5SDNxbnZIY1BESEV5MkpxOXE0RXpGMTc1cnk5TXR3ZmV4bmdGMVd5V2NYNndtRmV1ZnRDcklH?oc=5",
+   "data": "2026-12-17T12:04:43.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "o5k27l",
+   "titulo": "Google lança Gemini Titanium, IA de cibersegurança que identificou mais de 100 falhas em 48 horas",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGtBbW05OEFRNklIWDZjbzlVdmNOQjlzRWp0clpqQ2hVS1ZUejB3ck50MUJCQUxZTE9xaDBIV2o1aHotbVdMcHBISnY1NXRyMEdKcHZRc3JVT3ROUk91TXNocjMwYlh4czFxSU1vdHluRUd5M050TktIQlFWa0xaakpRZkZiQXBMY1dWRnE4TkzSAZ8BQVVfeXFMTlJFOEhmeGY4cVR4SDcyRHdESkp5cWdwamI4cGY4b2JfUUdzNEtuRmVOQmJXS1I0M2MxTkxFU2taWTFrRTZ0bUlSOGJXdVhrZGRQcU1LbGt4bmhDRWNteU50ZE0xbWJpREplN0ZiTk5PREgwSDJleThTMG41aDAzVjBiYmY0U0FKWjBiYzB0N2VvcW9yVTdoOHdjcmh0WGJB?oc=5",
+   "data": "2026-12-17T11:59:51.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "4ayae8",
    "titulo": "Banco Central eleva para 67% chance de inflação superar teto da meta em 2027",
@@ -1816,54 +1864,6 @@
    "cat": "Regulação",
    "empresa": "Meta",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "eskvvl",
-   "titulo": "CVR Energy conclui aquisição de duas refinarias por cerca de $4,2 bilhões",
-   "fonte": "Securities.io",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV2FZYU5Ia1BhemJrYldYUWdobnBDamVnVVNwbHFBNW9mNEFHN0ZWOVNIMDBaaUJmcklkRnJrQWpPOTZFVEZBMEdyTWlRSXFsS0pnVG9tblFTaS1LeXpCY3kzRzdPUXE4akpEOGRqUVdCcnNSUWc1cmZaa3JBbUQtYVFnU2ZrQjVYM1RkbjZ0eU43ajkyaUE?oc=5",
-   "data": "2026-12-15T21:43:02.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "8cbitu",
-   "titulo": "Ibovespa cai pela quarta sessão consecutiva. Ata do Copom mantém pressão sobre ações",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLXlOdnRoZk9YRjQwaEtNd2F4M0dmUk4wR3lIdmlETzhlS2I0VUFSVDlzck5xX0FOdkxTM05MdDNrMHlmYV9PMWtBTUtYWWw2R29vdG1zMjZEVmRqcUl5MzlzbkRtODJ5VWpLQkk0S0NIS0pVd21hXzg0eE1sa01jNGRvZEFzMnVNWUVHeFBpR2VwNEw1Y2pWYzdwd3M5eXk5Z2lUdm92bDB3eVdkeDNXRVpLUFR3Nkg1SDNn?oc=5",
-   "data": "2026-12-15T21:42:53.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1p07x3x",
-   "titulo": "GTA VI no Xbox e mais: confira uma seleção de jogos em promoção na Amazon",
-   "fonte": "Olhar Digital",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcE45TXhKX1RKb09YT0hLQjh1VFlmRkJjbTE0MEM5ak9TVS1JOTN4U3NqLU56NXF4ZThIUGFwQ3Q1WThVdHJPTjQzbDN1SFdZSkxJZ3FFclB1aEROdGF6NDdueTRoRE1rNjVTMVd1T3RXam13NjRKZlVTZkloQl9Sdl9SQ0dTNjZtUkQ4WVhvdzJvVV9WMjczQVVHeC1Qa3lQUmVUNW1zblRzLW1vT0xGYVNNalBKLXZ0cldjaQ?oc=5",
-   "data": "2026-12-15T21:37:02.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xo4bhp",
-   "titulo": "Ibovespa fecha em queda pressionado pelo petróleo e pela ata do Copom",
-   "fonte": "TradeMap",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBN21mRTFQb3RBY0NfRnZuSlhpVU5MNVA5QklhTjVmdl85UnNRQTktNE51d0dXM0Y3b2wxR1k5aHJ6UmhQMDhMdGI5U3ZBSzFXS1FWbFd0Ym0?oc=5",
-   "data": "2026-12-15T21:36:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
