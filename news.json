@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T11:30:36.888Z",
+ "atualizado": "2026-12-17T12:00:31.362Z",
  "agendaCal": "2026-12-17T06:30:33.435Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
@@ -59,6 +59,66 @@
  ],
  "itens": [
   {
+   "id": "4ayae8",
+   "titulo": "Banco Central eleva para 67% chance de inflação superar teto da meta em 2027",
+   "fonte": "Canal Rural",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMkJ6VkViMVdFZVd5QXQxN0poU3oxSVRnSlhvbmU1blBFSUx4LXFSdWNvODB4aGpfaGZJZm9SaG1EXzktSkhoVWVrSVNDUS1HU1lnQWVCZkEzeTNCcnl6Nkhyak4wXzRGZDZvb095MU9kR3JtNFJQR3dEMFA0Q1lydzdrTWdib0NwTUpUUjZjbUhqemprc1htSlFyUmRjMy1MM3c2UU9aNjlYVWtCQnoyNzNiWmp3UQ?oc=5",
+   "data": "2026-12-17T11:47:32.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "56j7ph",
+   "titulo": "B3 fecha acordo com Cade para mudar regras de concorrência no mercado de ativos",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRDl4NVNHMS1SZWhCLVVjZkZUeXhmVGxqNml4NWxJeG9EZlpXMWJPMFdlN3Q2RlZwU0FqdERZck5jYnZqTWl1QkhjZExPb0F4TG9FeHZvX2xmYjlQWk5oMkFXVlh5OWtCWERQM0pydXFGd3BweVpfQjh1VGVmX0FUdV9vT0x3d0JSVFBNc1I2MzMyWjRpaVpoSE81MGpHd2FxWExSQ2MxZFNlb002dHQ2R2V3dXlfZw?oc=5",
+   "data": "2026-12-17T11:47:07.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ejj8lq",
+   "titulo": "Inflação tem 100% de chance de estourar a meta este ano e fica ao menos até meados de 2029 acima de 3%, diz BC",
+   "fonte": "O GLOBO",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNLUhTRnlrVTRCUlp6MFl1OWFIVUtTMm5BZ0k0d1ltWFk0WXp1WFVxOFdJQkN3OEh4eDVlMFdiN1pweWZsWXkwSDBZSk1VZ2FxMFpBYkF2S09nTGlveVFYNlhaOFhEeVoxdkhxaHVsMDJGQkdYVHRtNkNVVW9DdjVjVDZZdU5iamEzWlBZcmNmX2Q1aUNFMHNLNlZ2Zmc4NlN0aE1VVjdXMHRGU3N0SnB5UUtNNDhXdEN6cGtnTjBHbkhTOFNiMHBld0tRTUZfQUtfenBnVm1nYlZMc05KQUZieVpJZDFrOTZYNEZERlUwM0hmaENEMWtmdVdXeDdXbGw5d3JDWjRveGY2YTZU0gGbAkFVX3lxTFBoeXZhMWdNV3p4d1NlYTZvX0R4UDF2X2Q5RHdIUGZIUlMyWWV2cjdlT1NEeFdaeE1aYndHVnJtbWFITTFRS09pOHVlX0RqZnU2Q3c3ODhueUR6M2Q2Z3dNUDZQaHp1UlppUHNJcUQwVUhfOEVRblh0ekNIenZGZTdCdktnZTFEaGI2cVhCYnhyelM5bWJCQnNpNjFTekswZXpGMUhDUTl4d21LaldVV1dQakZsNkZTNFdzeFdOSVhTa3Y5Y1BSM0hMdjJGNE02S3NDOUFyd0NOdTUxeWVxdnhPZU1ORi1OR2R4RC1ZUlRBYzdSMWxRRlhRbjA2bW5hMGdCeUVuY0JPRjhnTHJBaWE2UzVjemtVVXNfV1U?oc=5",
+   "data": "2026-12-17T11:40:51.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "vd1y99",
+   "titulo": "BC: chance de estouro do teto da meta de inflação no 2º TRI/2028 é de 26% e de 67% em 2027",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRVlvWVREamVaYWtSR2JZVGlTelE5YkpWMGZFMnBvaTUyaExjSlM1dmtWVlF1WnV6YzN1b1pWRUJtNVJ4ZXYxN2lrUmRkQ0pPUl8yNzgyRmtIQV91LVNDN05TYVgyVm9MMWpDbnM4N0Z1TXplc3pxTmFudHhRbWpGSU1fQ3MzWGJ5cmc1eHFMMVhzWVF6dTJKYWZQZnpoUHJlT1hmWjB2SXBXb1pWUXltT3hDZDZLZVdjMkN0OVBkeGNEcXlvT0U5Z2V2VUcxbWYxMDB6MGZmZklBMUtvOVFqSVRNWVNLeE8wLWc?oc=5",
+   "data": "2026-12-17T11:40:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "h9dxud",
+   "titulo": "Banco Central prevê inflação acima do teto da meta até 2028",
+   "fonte": "SBT News",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORjZQRDk5Z3ZoMzFFSHcwQmdTemU1bFU3TWhGUThVeWRzVXNQQjM0R3BhUUppck5NdzlhaFJCbGRaS1FUTlZoRnJrZlFFZjRwUjJucjFkdEF5Um84dWJ5LVh6MldUSThlUlBRaUNDSVlycW5EeUdIelFLOTQ2ZjZjYUV1a3FtdHRVVzdaUVZGSFc?oc=5",
+   "data": "2026-12-17T11:33:58.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1i4ztgu",
    "titulo": "IPCA tem chance de 67% de estourar meta de inflação também em 2027, diz BC",
    "fonte": "Valor Econômico",
@@ -79,6 +139,30 @@
    "cat": "Mercado",
    "empresa": "Meta",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1tntuu",
+   "titulo": "Meta lança Muse Video 2, que gera vídeos de até 30 segundos com áudio e lidera rankings de IA",
+   "fonte": "EpicGeek",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WUTlKTnhwRzhVTmxqc1ZCdU9Mczh4dHAzam05S2RyQjlIVW1XTHJjV1g3Q0ttaUh2eTBsNDhmRWJPWDJ6cUJ0V0xZVFAta2VaV2pXZ3ZHTFAzc1NvTk9WeWdiQndfY21NRHh1d21nSXlTZzZ2?oc=5",
+   "data": "2026-12-17T11:14:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1x83jyf",
+   "titulo": "GTA 6: Rockstar lança música das Real Dimez no Apple Music e confirma qual letra é canônica na história",
+   "fonte": "gamecentral.com.br",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMTNJQWdYQm1paEdoR21IVmNNQnZibXN1a0NuZEFtd2RjTkpXVzhBZDZXVzFqZUE2Q05JUWtZTnJidzk2QUlaaW9aVmNTOEZGZjBneHVDLXhJSXh1VEdTd3cxQnh4NEIzRFpPbk5oeEdqU0FfYklXQTFCajJvNldfTFBHZlhmWDhWbGRSSGNkeEpzREI2NXYzeWN1SXRySHVzcXpZcW9xVXRkY1BZc0xUT2dtNDE0Zzd5VDQyMWJZTFFwOEpMRW9CaThYdnU0cms?oc=5",
+   "data": "2026-12-17T11:11:09.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -191,6 +275,18 @@
    "marco": true,
    "avisado": true,
    "avisadoEm": 1797507036888
+  },
+  {
+   "id": "e8dqyp",
+   "titulo": "A HD Securities (HDS) concluiu seu IPO, arrecadando mais de 4,737 bilhões de VND, com o volume de lances superando a oferta em 3,39 vezes.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVM0SkpNaUk4cGZZRTFjNkNYN1hCclVDVUJ6ZVg1bmlxMzRBYVdyNVlGUTJQM1hFazFEeExPaVhXS2lSNmFtNWdFZ3N6QjNqVFdCclBjTy1PckJqbUUzRTk1SlAwbUZoVThCSlF2MlVvdTljQzBMM2hjT0d0Zzg2U3cxZ0xXRFEyWVpyMnUwNHJDQnVyeGQ3OTd2ZHBWMnpTaEwtV192NktxUUtUUjMxa1hIUGNfSWFFRnNTbA?oc=5",
+   "data": "2026-12-17T05:11:39.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
+   "marco": false,
+   "avisado": false
   },
   {
    "id": "1dd9utt",
@@ -1768,102 +1864,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3haqjv",
-   "titulo": "Dow cai quase 800 pontos, Nvidia atinge nova mínima do ano enquanto Oracle contraria tendência e dispara mais de 10%",
-   "fonte": "TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQW1yNnJkNHVpUmZfeU9ZcHI3dV90SkVyM1RYYzFpTG5kMFg4bVVUd001NGNvUkZqXzI2ejFNNXRlVk52Y3BabUkyR2VsSnE4NFNEUVNsLTAwRGQ2cWtsMkhRVFBqM0xSUV8wSGY3al9nVkRzZ2ZWRUZkQjFGaEpyX09aQ3FTbURVQnFVU29JOXZacFVXTkgxaGlsZkEycm0wUEd6RVhmVDktc2VGbnpZajFwdXE5QWZNZ1JRSS1IcENERjBwV0xuX2dJZWNUQ0l6WGtSeTVqa1VsZw?oc=5",
-   "data": "2026-12-15T21:29:16.000Z",
-   "cat": "Movimento",
-   "empresa": "Nvidia",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "6qwgio",
-   "titulo": "Bolsas de NY fecham em queda com Fed no radar; Nvidia (NVDA) renova mínima do ano",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUFVJN3RHWHNQQ3lSNGZRck5oQmJ4RXVoaEFocWZrUmNfMFdaZGdrRG1VMXhmRTYwalpMSXpRMGhxbm14Qlk2WVNqN3dsNnZWOHpaeGxNWWRCUE43VzdyTlNxUUNoeW9xWWxwQzNzdTZ5bTl5Y2h6TERGc3BIT2V4U2lfTEpramFsOXhjbzFxMDJ3VFJLeTY0Y2ZWWmZlSERxMHg5YVpnVVdiRGJ1bUE?oc=5",
-   "data": "2026-12-15T21:29:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "140qlhh",
-   "titulo": "Dólar cai e fecha a R$5,77 com foco em ata do Copom, G20 e EUA; Ibovespa recua",
-   "fonte": "MundoBA",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ3UzM1FfR2RCdUE5ZjZXNXQ0OGJybERxWmVrbDFhWHJWTVQzSXhybXE0bUpuUHVwWjJ2LXptTjhsTXJDSUFCb3RqLTJ0VUNWTGdnd0dJOG1wUGVLSnkzbW5nZk1rOVJQTkFvZy1PaUZGNG9BaEFWVS16RXIycWluYmhraHJVcU9sY29zaXhNZlg4ZllncklBaUFIWFRUUmxKcVhjZVYyVWVHMHc?oc=5",
-   "data": "2026-12-15T21:25:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1wz9uts",
-   "titulo": "Ibovespa cai pela quarta vez seguida, com ata do Copom e exterior; dólar anda de lado",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUV5TENYeF9hX2VGUEpMUW5KaHdLcGUyaGJXMXFDalNDZTlhRWFBdk9wRTlwNXlhZVlNRUNPQjc5U0xtWFVRTXVkbTBoVlhoa292NjRDYzEyQzJESms2UGZNTEpNOU1uNEFiN0lXQkNWMjVXbmJzRDhfcVRyMUkyQkNObFRjX3hmWEpjX2Z0VQ?oc=5",
-   "data": "2026-12-15T21:23:32.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ncox1t",
-   "titulo": "Ronaldo Cordão lança Instituto Arte Brasil após carreira no Bradesco e sucesso da Center Panos",
-   "fonte": "www.correiodamanha.com.br",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNNmo2MnQxUlkyQ0ZMN2RyMXVJTG9ZSnBXUEcwc3NWOUpIcGJpT2hyZVFrUkdSSzlNSG1ReTdNWWpyWVFWSEpHeHVia09tOUdhNnhCcWllQXA0M2xveEVtWjVFQmNNRU1OaFFCOThpYkZWeUtvRTdrZHE0MXFFaUxRakUtc3poaF9veTFoLWFTSmhyZFBPTWhoMC1GLUhfQks3akoxRnRNZkNmZlY2UkJhNl9jYW1LR0hvMjJxcWFiamVLNkFxYVdHeEo4aG5hcTBpQ1F3ZU13b3lOUHl3MnVuR1d4SjJCY3ZLbjE3UHVabXBSdVk1ZGFndTUwZnEyNTF1WEZEdWdTUXZoc29TaGdoUHFKV29EZWozaE1B?oc=5",
-   "data": "2026-12-15T21:19:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Bradesco",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "dfa5v",
-   "titulo": "GTA VI, Spider-Man 2 e mais: selecionamos ótimos jogos de PS5 em promoção na Amazon",
-   "fonte": "Olhar Digital",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ2dDRlR6NHY0WnZkTTh3NVk4d1ZzT0FiUjRLUk15aHZiNXJYWWJ4WW9UZ252RWJ0VngzUUFscXZpOXUtLWRSUXlHM1hTMW1VQUQ0cU1odzdlcmN5eGdXZFFOSnlVMWNJREEtV0wtc0p3WGpJM3ZYbWY3aTl4WjVRZE1QbDVGYUlsTTZHRjQ4TW01WURqVlkxU0FPNjQ4U3daa0xHMHpGRnZxb0JhTGxiVU85N09WM3lBLS1lZU9YeHd5QUhiQTlVUA?oc=5",
-   "data": "2026-12-15T21:12:02.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1efca4u",
-   "titulo": "Santander Espanha obtém registro na CVM para OPA de permuta",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUzBsWlZPdGFIT3c0bHV3clVMVS1WREtaeURqSHU0aGRlNTV5MDZNR1BESDJ1MWl6UXJSV0xkd2R4Tlp6M29nVmtWMVhUUXlrZko4QUlXTGlJVnI1WTMxSkpqSnJtTWVjNFRfcENPeFdGWFh2SEg3dEJZUGgxYlRrSnVGLXF4REExaWhQWkRLOEVvWXBO?oc=5",
-   "data": "2026-12-15T21:06:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "r3ntod",
-   "titulo": "Bunkyo Suzano encerra 2026 com balanço positivo e projeta um novo ciclo de realizações",
-   "fonte": "Diário de Suzano",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaUoxNDRyUGhkMEdSQlVFejdXdEtvbl9aTzlqdnYwaEtqNkRzTzNQOXczNXJ3WmlvWkNfeVRnazZkMmFoNEtraUFJS0J5NmJaRDhISXdSQkNxN2VKYjdMRGpobzk5Q1l0R2FqNS1mYkNqeTlBSHRhaGk3cUN0UU9nNEpfOWlHZkpwQWF0WXBGNnYzUF9yMFpKblk5czVOc3lZdXZfSk01X0hzdFV4NXZuYjNnTVlma1N3ODVLVHgyYlpMbGc3bjhmclE3aF9STkdkSDNHaGp5NEdUTTlz?oc=5",
-   "data": "2026-12-15T21:04:00.000Z",
-   "cat": "Resultado",
-   "empresa": "Suzano",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
