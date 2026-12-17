@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T02:00:33.467Z",
+ "atualizado": "2026-12-17T02:30:26.418Z",
  "agendaCal": "2026-12-17T00:30:29.115Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -74,6 +74,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "slewgt",
+   "titulo": "Meta lança travas para adolescentes no Instagram e cobra o mesmo de TikTok e YouTube",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNME1WTXFhc21YYzBfcm5DU0hqVnFaTW9mZEVQQXcxWFVtcGdSNUtiUDMyMG9fNlZTUDBXRVlEdl9MNVYxdWc0bGJ4Q1lXSkktcTdkUnFSMFBXLVpvdE1jN01RN3M2RnV4bUhmdGdaa3YwOGp3cmpXY1pGdEV3enAtd2pCSGdka0pRbDVGYllXN1duTUVMajU3VlpKd3VFSl9lbmg4T1FKVm1xNGM5RmFVMXBtZFg5ZmFLQzBjODY5M0h6Y0ZOTG10ZjBR?oc=5",
+   "data": "2026-12-17T02:07:56.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "ubqwmo",
    "titulo": "OpenAI retoma processo de IPO com registro público já no final de fevereiro; SoftBank salta mais de 5%",
@@ -1111,6 +1123,18 @@
    "avisado": false
   },
   {
+   "id": "d8tqvd",
+   "titulo": "Outro Canal: Fundação Bradesco lança peça na Globo sobre vida do fundador do banco",
+   "fonte": "UOL",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT0JUMDJJOFMxenl5N0hrc1ZYZENoYUtoY096VllnUVhDa2g5WXdabjM1ZEktNFhRREtaNkFrX2V6Skc2UVRxbUltbEFIOWlLNkdFa3NDSHFPRVZhNjFIQlBfeE4tVWNvME9lQkJibWdoRlBvbW9nS1ljSGZUUzV0cWNoVnZSNXI3eVltQ183ZjVnUlFBQ0FVNFZfXzNTbGRtdkpDMjNnVXM3NzlKVFROTXROcXV5X2tka040NmdxNUhwQmlDdVE1NUVmRQ?oc=5",
+   "data": "2026-12-16T10:45:58.000Z",
+   "cat": "Lançamento",
+   "empresa": "Bradesco",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "mmj2sw",
    "titulo": "Meta lança Muse na Índia após barrar agentes rivais",
    "fonte": "www.ativovirtual.com.br",
@@ -1853,30 +1877,6 @@
    "data": "2026-12-15T20:02:00.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "5dhp1y",
-   "titulo": "De melodias cantaroladas a músicas completas: Google lança Lyria 4 para produção musical",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbjJRdGFneFBDNVVILWVkWVlDa1ZPamlLR0lrQVRXZWJlN2pDcmJuYlJwbHpGM2g5eDFEMGdJeUxOUXhaRWF0V1NWYzh6TVU3alpYaUFYU2RNUHZ5eVdxQUd1NUhpZmJ1azJxMktJRlBqYlAyUTkxQlhWa3dqNnhOeDhUbmROa3UwUVNJOERZZW5ZX0p3Q20yUnRINEFWdw?oc=5",
-   "data": "2026-12-15T19:51:30.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1qjpz71",
-   "titulo": "IPCA deve fechar 2026 em 5,1% e seguir fora da meta em 2027, projeta CNI",
-   "fonte": "Brasil 247",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQekhqOEsyekl1T282eU5MRENIc1FKRnFiSGc0YkQ5RkdYWDMwNjZGLTdoNHBhU0IwYW9NQjdSMkZHb2xuREpPMl81OXhCZU5fUEQweGtrd1lQekUtVmVsN2IwejBSc056d041MGF6Y190b2tqOW52dk1GejJlbDlsUmVlNmNXRkhESkhQbTZ1RV9RcTBaS1F4UWVSYTJ3UG5udWhwSW5raUU?oc=5",
-   "data": "2026-12-15T19:49:56.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
    "score": 6,
    "marco": false,
    "avisado": false
