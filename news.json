@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T15:00:40.026Z",
+ "atualizado": "2026-12-17T15:30:32.368Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
@@ -74,6 +74,66 @@
   }
  ],
  "itens": [
+  {
+   "id": "1fgvx8c",
+   "titulo": "AMD lança plugin do FSR 4.1.2 com IA para a Unity; veja o que muda nos jogos",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM0JFYUxlZ2UweV82Q2lKX1hNUUhSQk1KSDZnQTB6aUZVNndVQmh5THh4LUJmaV81NXRkQ1IzZFd5cE1tZkZvTWxhRE1SQmxkX0xaOUpUeWVzcERLUHkzTjM0Z1NRdmNKOVk2QS0zUkQ5UzZ4RnNPdjZvd0tYb1djWXJGUTZiTWtMSGhOSG1naHcyVFRuN3hwRWFvczEtQk1HaGpxUGNmUmR2UQ?oc=5",
+   "data": "2026-12-17T15:03:47.000Z",
+   "cat": "Lançamento",
+   "empresa": "AMD",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "v96c34",
+   "titulo": "EDP deve chegar a todos os municípios do Espírito Santo com nova aquisição",
+   "fonte": "Canal Solar",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVWpENmxKdlVBYzFDUmI0NHNmSDBHTGp3cFJFZGdGQUlBaTl0OEQ2MVJaRzZWNVNtQ09Hci1tSkRzRVRWTmFtUXVGekcwLVJmNzZsajVwZ2Jzb1dTMUppU25aVk53VHJLVDZ3Mnl0SVVUOEUyLTBEbjIweXA5VVFyN0FoWQ?oc=5",
+   "data": "2026-12-17T15:01:14.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1te6oxh",
+   "titulo": "Wall Street sobe pelo 2º dia com Nvidia disparando mais de 9% e Nasdaq aos quase 3%",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTEhQc1Jwd0luaXk2YWVXS1lRZllBSFA1SGNpQUppMDh4ZkthcG9rYVRXSHU0U1JCX3k2MnE2M2t3anJ6SzRzdVpHdm5aOG1qb3pQVnpMNlF4QmtSaDNKa2pkTXpFSjBkeXN5RXpyVmdqQXd5aW9QTDFmWmdmdkxmaXZwa2lEQQ?oc=5",
+   "data": "2026-12-17T14:59:58.000Z",
+   "cat": "Movimento",
+   "empresa": "Nvidia",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1wwb156",
+   "titulo": "Impulsionado por GTA VI e Black Friday, bundle do PS5 Slim movimenta R$ 51,6 milhões no Mercado Livre em novembro",
+   "fonte": "Gamer Point",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTDVpbE5pOFI4Y2hBZ2VCZF8wd3dqY1I0U0lzY2JZUWExa3lWbW4waG9pYjFMWWo5dk9oM1d1dHQ3cmpCZC1nMkxkUGpLai1vOTNBVkt6b1JIWXNjZExzelNkY3RKX29xU0dTYW0zc1J5OXVXV21XdXFhVkJRRzFZUkMyWUF1bHR6ZTRiRUJ5bEM5YUgxbHBUWnBkSUZVcXFnRTJFQlotN0pPampTQnlST1hWZWRXYXl4bERDcTkwT0tPTVJfVlhUSlFENlBxcjMxQ3Z1WFE1bVpZUEZqQ3N3QWhfTEY?oc=5",
+   "data": "2026-12-17T14:59:25.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "74jsak",
+   "titulo": "Ibovespa sobe com exterior positivo e alta do petróleo",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbmN4ODFPUUlfaDVUcUpfbXV2a2hiY1QtSVlWRkljWkY0ZFlRWjZJLXVzcHhXdzczLUVjOTYybmNoZVZrdW5PRFkxZFloVFc3Z0FwUUdQV0N6LWtEcTBtWHVFYnN5R2ktVXhfSFdOTXp4Q2tfSjMwZ0czOVVqNGNzMUhQclp1Y2p2R1U4VHdrbi1SbUJrRmFTa1JtRnZ3VXMyU084NXNiSVNIY2dJdUdlUUtQbEpyN0hfZ1NMd2tUa0U?oc=5",
+   "data": "2026-12-17T14:53:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "o1e15n",
    "titulo": "Inflação tem 100% de chance de ultrapassar a meta em 2023, aponta Banco Central",
@@ -1818,66 +1878,6 @@
    "cat": "Mercado",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "tgniee",
-   "titulo": "Ações da Anthropic a US$129: Fechamento Recorde Após Desbloqueio de Ações",
-   "fonte": "FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPblYxRnNROEhja3d5d0tLWmcxQ09mZDJ5TGVhb2h2eFZTQkJFc2o4V0hpNGNRcXZ2R1UyWFJUMTBncDRSQXFoQi1sV1k5OHk5aE5nYWZKcWZ6MFFVUWVFblhpR1dsalJBSS1nZTVkLWVUUjhob2dkci1wVERTb0JheGh2dnc?oc=5",
-   "data": "2026-12-16T08:01:48.000Z",
-   "cat": "Movimento",
-   "empresa": "Anthropic",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13kkgn2",
-   "titulo": "STF forma maioria contra adiamento da escala 5x2; nova jornada vale a partir de hoje",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTG90RGlNdkpVYTNFUjZQMTl1anpXU2VsR1draUQzVU03MWZRTW11d3hNdWNVWjA1QkNVbGhhZ0JpTkdMRkNVRFN3Q2J2M2NtTjlvUFBvdllfTDRsS08yZUU0bmpzMWZ3YXNKQlhIN3lHNjBVSm5BdE5hdGN5TFBtTjVLdF9HX3FlTEFETWlQTVFPeEVCY05xTmdub3AwLUR1WE1iNjhYNFp3RzlnVnZNWlR4OUx4UEIxX2hMTnR2RXRmMy1zOUt3ZTJha1REVTJlWG50SE5NannSAecBQVVfeXFMTWJrZjBpeVZLWUFFVkxRN282dUtidTd6QkhNdTFnSVRYMmtxTU45d1RmbkdYeTQ0SWNhUGpsM2M0UUxYSWFkclIzYlZXUDRLRGs3TS1nb19XQVozamxoamV3N0pVMFlqTGpEUXZydjZZLWVSSXZ3aUNUY2tGR194TXh5cjFwMU5RWWZQZXVCT2VVMnVWdDRUZXd0M2NHX0l6TnBSU3JrUnk4R2dVLVU3Q29kc0VySFFOLUtzM09pQzdTRmhhRnVvdFJ6QV9LY000SGFQRUJOa3dqVGExb1ZWZkNRT0ZfMjBV?oc=5",
-   "data": "2026-12-16T08:00:02.000Z",
-   "cat": "Lançamento",
-   "empresa": "Vale",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1cd1a73",
-   "titulo": "Inteligência artificial poderia criar um jogo como GTA 6, sugere diretor de operações da Epic Games",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaDRGckFMb05FWVhjSldDSlhfWVRRMmRiSGxPRVhva3hVc1Z6Rlc5cjlxNENad0NvSEl4X2dBM3FETUg0NEo5R0xJR2ljYkljMk5EM0tnNmtaamdJVFB0c1Z2LWNGNjZvRTVoUmRUT3U0Vjd1dlJDdFFrOGVPeGJOcUhuN2JQV1hUUnFuaEFCLWVKWkhUZUJOXzlFaXZTNWdsSHpHWjRMaVNXZTc2dV9XdmVTQ3M5Q0lOcU9OOFFRQmFlUUJQN2VHRXQwSXlaX3pHbDl6Q1F4Mk_SAd4BQVVfeXFMTXV6N3RzcVRsRmpUcHBOSWJfU3g2czF4TU9JUUh6S1huWks4MWpMN045MnQyUlk2LUZ5aVBCTEh1NnlmUzhKQmpVUzhrZG4yeE9HakdNN2wyVzd1d2hkZlNrcDdzblk0bjF4OERpcUZ2WTJZZGtZcVNSN2l3Mlp5T3pwNkpsa1RwbVVfLVV4YzV3U3hKUEZ1dnljelJPdnY3a2l6R29xTldwNkpzZ3dtMVVhdjEwdXBRMTdlQ1VMbnpmNzB1dF9RQlItWXRNWXNqaFNMa29BREZDU1NiaERn?oc=5",
-   "data": "2026-12-16T08:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xtewe2",
-   "titulo": "Meta lança agente de IA Muse na Índia com acesso pelo WhatsApp",
-   "fonte": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWmY5SlJyZG5temJqd1I4ckloQWlrMlNOWFE4WXhSZElCazE0b0Q1ejJrWlhVak81cmZiYmxYLTc0ZGtEWldvTWl1dXp3MEt6MnJDSklDMF9UWE5OZFFVSU4tcjEwVHJOT3IwNHRtbThGQ044eDZWZ1FSTnFsWThsRGM3c1pGbnh4TlE?oc=5",
-   "data": "2026-12-16T05:38:09.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xviwit",
-   "titulo": "Procuradora-geral de Nova York investiga se a diretoria da Nvidia tinha conhecimento dos casos extraconjugais de Huang e das relações com cliente, diz WSJ",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5PcTFzQWdCWTlRbHAya3B2MjlwZXA5V0xaQkNXSTA3cFBLRWt1QzJjNXNBZzBreE5SQ2tHRDdwSXhLelozVjl2NHExZXg2ZXVfaTNVWThHNHJHd01kcjdjSEhjNUhTOGRYQ1N0VHBxMFJYeEtMaG1n?oc=5",
-   "data": "2026-12-16T04:05:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
