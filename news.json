@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T21:00:35.053Z",
+ "atualizado": "2026-12-17T21:30:30.103Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
@@ -74,6 +74,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "194x9fe",
+   "titulo": "Ibovespa B3 sobe 0,87%, com alta de ações ligadas ao petróleo; dólar cai a R$ 5,67",
+   "fonte": "Bora Investir",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOUEwQzBOeVFPU3Q0cVdsazhSUlc3Vmd0MHdnNklpcm1FMXVEVTBSeHMzMzlHUVdEUlpvcUYzU0NmMmVGSXRwV2xmaHlSRnVKRkFEZk5IVVItLVRDMFQ0V0lNRVJmVThJUUJfeW1GRUZCb0dNbEdvSWVJeHpGdUNybWJXNWNGWXIwSXNrSTI3eHRja2oyRFA4eGcwSjVqSUhWRWduS1lfWGwwZXVJMXhPa2xQRlFrazdOY0pqeWNDZXBrbjA?oc=5",
+   "data": "2026-12-17T21:23:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1u20076",
+   "titulo": "Ministério da Cultura reúne Escritórios Estaduais para balanço e reforça meta de enraizar políticas públicas nos territórios",
+   "fonte": "MINUTO MT",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUFhwaEkzY2h5N0FPaTRCVnlXVmtsczBwY1hDYUZEb1lHUWd1YTlZb3lYcVhkRUhOZmFCMk1TMkZKaHRyMGliTXU4aWs0MnlzNHFKeVdkaUxnYWpxcENlenkzVTVUY3JBcWxHempHSWZNMnBocWdKejZGV3UyczVSN3dsSzAwS1FVcVF0ZE80Q1pHR09OVWFBbXFhMFpPLTFYMFNIX1VPbTVUZzRLV1d0YjAyTzNCSVh4Q2piWjg5Ymx4dVBrS1JUQXFaVEZ6N2JLTE1Ga2kxSXhkYWc1YXY0R3hlaU5zVzF1MFlB?oc=5",
+   "data": "2026-12-17T21:10:08.000Z",
+   "cat": "Resultado",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "v30hmx",
    "titulo": "GTA VI por R$ 418,41 e PS5 Slim em 12x: vitrine gamer da Amazon",
@@ -469,7 +493,8 @@
    "empresa": "Vale",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797543030103
   },
   {
    "id": "2e9gce",
@@ -1851,31 +1876,6 @@
    "data": "2026-12-16T17:16:56.000Z",
    "cat": "Lançamento",
    "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "b6jepm",
-   "titulo": "OpenAI considera IPO na primavera após estreia bem-sucedida da Anthropic",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQakViZmsyNEstTEt4VmVRbGtGYnZvZ0Fzc3lLdF84bGNfTFVEX3lTZ1ZyODVyYnB2ZGtQcWJDczFNZGw2MG9sRzlNdTVCWlJITTVLRWhsNjBINXFzNFhlZmk5UDZCWXlaSTFmaktJQWtBTjRJY3U0cU11QUVHYlZIb1NlRmo5U2hJaW5KU2MzQllsYVVidkdJN0sxSHJkd3pDaXQ1OGtaaDlfZExtWGhlTDRKMjl5WkJRR2JWYWRFTHFCQ2FMeVE?oc=5",
-   "data": "2026-12-16T17:05:00.000Z",
-   "cat": "IPO",
-   "empresa": "OpenAI",
-   "score": 9,
-   "marco": true,
-   "avisado": true,
-   "avisadoEm": 1797460226933
-  },
-  {
-   "id": "wwhywb",
-   "titulo": "Cade aprova compra da Medley, gigante dos genéricos, pela dona da EMS, mas exige venda de dois medicamentos",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTjExdjgxYmdpMmliM2VpRDAwVTFQS3I1ZW9rZUN0ZUxlVWJwU1pVOGFxTFpIX3M5RURsRlVDV01aYkkxWFJTUVJWQnIyWVVTRDlnUWZCXzZCeWVuUUlJc21jSElKUnpzdmU4c0FwU1h1cmR3dTRLTmI0ZnJwdGF2U0RUZHFFSi1GTlo5Z3VpeHVkRmEtNnVIVXZEb091c19TdEQ3UENZME1DVUV0d3VPZlZoOHN1UlYwLUFGeGVnSmpRYW9pN0ZIc19FbGtMN3RPUGUtNGMwREpuV2lUNkdZRExkUHBhVzA1YXVsRXMtX2dfd3BiZzJUMDhGMzfSAYsCQVVfeXFMT1drNUl5V0s1VllCZnFfYUl1MGZobDdmT3RKdm5vUkF1RUR3Mkg2Q0tzRnBpdmFhWncxWmFQSVgzbkc1V1EwSlIxTjRTUGlfYWx5UXYwWXhhT0tsREY3MGdPbnhxYWtpeFdWUTI1eFF3czZPWFk1X0o3MHY2aDdwUFRLNXczUC1sbWQ2QV85bTNkSmlJYUFEbVRhVEdRZUlreWJXNHI3cjc5dkg5Z2d0NVJlSlBVdDc0RXhLQ0FBUjVKdHNtZUpFdURZcklXb0Fqa2p3SEZZSHJOZkdzeUdEbDVPWmRLXzMyTURhUEhhV0k5MlBDV0pibDdWdldhUGt1cGg1TXJiODlZREo4?oc=5",
-   "data": "2026-12-16T17:03:43.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
    "score": 6,
    "marco": false,
    "avisado": false
