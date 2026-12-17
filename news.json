@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T10:30:29.322Z",
+ "atualizado": "2026-12-17T11:00:36.237Z",
  "agendaCal": "2026-12-17T06:30:33.435Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
@@ -59,6 +59,18 @@
  ],
  "itens": [
   {
+   "id": "ngosyi",
+   "titulo": "Meta lança modelos que criam vídeo com áudio e leva recursos ao Instagram e WhatsApp",
+   "fonte": "TV Guararapes",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTDNwUXJhSVEwLVMyQUNrNXQ0dkZxZEVOcjdSbUhCNk5aSGVEalNFZW83WmRoT0R3alJuZzBDM09MWW9BU1o2clNIZzhvUHE3QXFVZzd3YzJZX0VrNU4tX29KZ0VuM3lpUFc2UGZFYjhoWE56SmtQZk5ZWEx0YlVoTm9fNzdKWXE3d3Z2ZE9OZFhLZlVZeWF1M2dYeFBzbXY1UmFhSEtHbko0cFZUd0E0X0pQSVczSUpJZ1JGMWpUREt6S1VLdVIwaE0tUjI?oc=5",
+   "data": "2026-12-17T10:40:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "wpocr3",
    "titulo": "Samsung vai imitar a Apple: Galaxy A pode ter cortes para aumentar lucro",
    "fonte": "TudoCelular.com",
@@ -90,6 +102,18 @@
    "data": "2026-12-17T10:03:56.000Z",
    "cat": "Corporativo",
    "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1cp89l0",
+   "titulo": "Apesar de ser o maior lançamento de jogo gratuito do mês, Path of Exile 2 não atingiu a meta de jogadores",
+   "fonte": "IGN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQclRRdHJrcGR4UGpZS3liZ0RNVmEyM1RqMGw0RGhUNEZid01PbWRfa3J1SEZaN3hoSm44TUFKRjR0ZDhzZUZBM2FrdHFiREo5ckxDMUJjcjBiemJDX1l5Y18xc3RFOUpSTzJZRnBNc3hIQTh1eG5pc2Y4WVZVVmNoZWp1a29kT0lUV2VGcC1ZMTNsemZ3b3lRaDZ6YzNWUngwSGZaNDB5dVoxUFh3ZTFybUVqQU1WVDN6OVM4ZDVlUzFSZDNvb1pIcmNGNG1lNWVnNE9mYk5uZFRwUQ?oc=5",
+   "data": "2026-12-17T10:03:22.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -381,6 +405,18 @@
    "cat": "Lançamento",
    "empresa": "Google",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1s8uy2e",
+   "titulo": "Ben Carlson: Anthropic sobe mais de 60% desde o IPO",
+   "fonte": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGpaSGRmVDI2Y19nVkcxSXN3T1JZZUtuRkNtNjdvTnFEOE5OSGpTSkw2OGNLXzVSZFJ5RFg2S3NwWW96bHdOY0RITHJDSGhjOVU4a25OSWZnUGluQzUxSUFhTTllNEtHcVJaY2k0UlpsY3NRemkwYnUtZnpRNUREejlFb3ZLeXJBNGRjQ0tlZkw?oc=5",
+   "data": "2026-12-16T20:32:00.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 9,
    "marco": false,
    "avisado": false
   },
@@ -1830,42 +1866,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1797372032054
-  },
-  {
-   "id": "ltrdle",
-   "titulo": "Mais da metade dos gestores veem o Ibovespa acima dos 180 mil pontos e apostam em queda da Selic em 2027, diz BofA",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWmpXaWlOXzh5dkpNZVROdkR1aFc3UXp4MWFnMFpTQ1FUcTZIMzg4RnZ2SWVZbW9ER29oMDhKZ2ktTjFkVFBIZDZPNlNFYzBfNE1NSFFMUzZHeW1YUGlQRDZUdFZCLWF3ZWpZc0JjWVpncDhubVllU0VWb2FMNHljVlN5bEVYSE1fcGFTQmMtRWg2aHpxYzNrV2stOUcwRno3MEhNZ1V4U0tQUG94ckkyaGlwb2sxcWV5by00ZUw0YXo4cUxrb0l1NlRfek9oeV95MEllX3plVkRoLWVOUjBWTQ?oc=5",
-   "data": "2026-12-15T20:56:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "plg4rn",
-   "titulo": "Dicas gratuitas: Apple lança série de vídeos tutoriais para Final Cut Pro e Logic Pro",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUUYwb2NlOElKVUQybU84a2FxNEZDb0N6T0FJWUc1bml0Nk13VnJLcWYyNk80Zm11R0xsV0FCZ0RzYVhEelZ3QUtCSk1FRHJ4aThwQWZkQ3JuODdyQzFWNjdXb3k1clV0SG42enF1VUdvelpaUUdzN1N0ODkwLTFoTjc5X0xuS2RUNXRueXlodUVUSGhuU21yaXY4XzlfZnU4OV9tZklrSGRaZi1KQXc?oc=5",
-   "data": "2026-12-15T20:51:43.000Z",
-   "cat": "Lançamento",
-   "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "c9hdef",
-   "titulo": "NO G20, LULA COBRA FIM DOS COMBUSTÍVEIS FÓSSEIS ENQUANTO PETROBRAS DESPEJA US$ 87 BILHÕES NA PRODUÇÃO DE MAIS PETRÓLEO",
-   "fonte": "Diário 360",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdzRKZWZXa0pla0VMT2JYdFFvMkpsZnRoRlYwMzBsOGVwbFlrLUs2RTEzd0Zhd19NWmdJX0EyWlZJZnAwNUo5SDE4ZUxUTmRKMzNnaGQ1Q0Ffck1KNXo0NTkwcUlDNmo3bmZwUDFaaURfV05NbDBsVUpKM3NOZG5nRHAxLVRzY0NZMi1ZakdUa1NpS0Qyd1JTM0pBTFB0ZlBZeGpDclBCVkF4amcxQUg0YTlsZmFXUlk2Nmh6RmRXeEFucUVINzhYdUVpMWRjTVp6MUZYYWx4MVNXV3hQSHhxZ0RMWE44cEdL?oc=5",
-   "data": "2026-12-15T20:51:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 7,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
