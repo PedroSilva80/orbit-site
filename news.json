@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T22:30:38.267Z",
+ "atualizado": "2026-12-17T23:00:40.613Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
@@ -74,6 +74,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "77atqb",
+   "titulo": "Hackers norte-coreanos arrecadam US$ 8 bilhões em recorde; IPOs de IA podem afetar as criptomoedas: Asia Express",
+   "fonte": "Cointelegraph Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYTR1VnUwOTR2SmVUSldwbzFpNTRZb05Ld1R4aTRmVERfTTcwNkpIaDVYSUhnY25YOGY4ZEFTaURpVVNCWXRkRlZxUVdpVjFZY1FPdF8tZ2ZEUDM5TkcxZGxTWmJ3X0xvT1RRcUxmY0gtOWI4dHVqVy1vbVdCeTRwNnZLSkx2b19IbllPbGRhX1BuTE1NWlFSYW5vS0htUWdUSFpWbmEyRzlibTFvRlcwSmpMZw?oc=5",
+   "data": "2026-12-17T22:45:17.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "pt5j63",
+   "titulo": "Base lança grupo de trabalho pós-quântico com meta para o primeiro trimestre de 2027",
+   "fonte": "CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc3F6VHp5VndsMkF6bkU0RVRxVVVtZU5vd1hsYWRzbWJfUG12ZEpIMVF1REVVN0NMTXV1R1puQjA4QnhXVjJ3M1lIOXFWUVpOWmNxWU5qaTNNWktBa1Z5TGJiNzhwVzI2emF5bkxaanAwb1N1UlBZNFJpSm1nUlBPdndCVXFPenp1ZDNITw?oc=5",
+   "data": "2026-12-17T22:30:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "48wvy7",
    "titulo": "Ibovespa volta aos 165 mil pontos, Yduqs (YDUQ3) dispara 7,75% e dólar desaba",
@@ -154,6 +178,18 @@
    "data": "2026-12-17T21:10:08.000Z",
    "cat": "Resultado",
    "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "168uzwx",
+   "titulo": "China proíbe lives de “GTA VI”, mas jogadores driblam o bloqueio",
+   "fonte": "Mix FM",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NZ2ptbjREUFMyYnpGV1hEdjZaM3RvOUZkMmM5OEtyUmM4UVRjUFpkYkY4RGJqbndNYUQ0WndZVU9nZGZrbWM5aEVCOVpEVnNfazkyNjZaQUlYLUZHbWJLVkFn?oc=5",
+   "data": "2026-12-17T21:00:56.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 7,
    "marco": false,
    "avisado": false
@@ -1841,42 +1877,6 @@
    "cat": "Resultado",
    "empresa": "B3",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "oqv0rz",
-   "titulo": "GTA 6: chefe da Rockstar explica como hardware mais potente torna difícil saber onde parar nos detalhes",
-   "fonte": "gamecentral.com.br",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMDMtckhkNzAyV051dkxTckhQbGc0c2dLSnRrb05ZNE9NeldKTFBjVjlOTVpSLVU1Q2ZxQmQ5MGpQNEdWeFNEZ3pSb1g1NXFsUFhNbDNDZEFBMmM0VDJvdUNSYlgyRHkxaHRtV3hGN05vZVBocEs2LXNaNUlNOG50MHRZZFNtalczUDdYTkdWNUhKRlE5YnVFLXlJeHFSZm5MNVRkVkg1Vnp0YzR5S1llQXY3Sk5TcWZqekdKNC1YWjB0UGFONlY3NEV2cjl0dEU?oc=5",
-   "data": "2026-12-16T18:20:59.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1s5n4lg",
-   "titulo": "Por que Lula deveria aumentar a meta de inflação, segundo Ricardo Berzoini: 'Pode inviabilizar esse mandato'",
-   "fonte": "Revista Fórum",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU25kSk9iSEJuUlEyX2E4aElhNHA1MVp5YmRqMzlzbElPOTFpWjRONm1kRUtMSnVKSXdhamxqbnZkaTY2RUllY3haaWJhUE9iSy1kaHVDUW55SzNOamJtdnNPM1U5ZWxhVVJrVXozR25YM2IyUmxoc1V3bWsxa1lsRXg3U3hZdXlRWlU4ZHlDbkRSVE8xMC1GMklxaE0tYkE?oc=5",
-   "data": "2026-12-16T18:18:17.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "zvmuuu",
-   "titulo": "Google lança IA de cibersegurança com acesso restrito",
-   "fonte": "Tecnoblog",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTUFGS2hValRCcElvM3ZvVWJlTkxDWnNLbjUyRnYwSmpPTWI4ZC1QdjltbDdoeGJ5ckJ5dU15M2ZTU2NGQVMxNlhBN01iejBsVTNVaDVQUW40dUh2SUs2Nk5aTzN1NHc3b0oteGhqNFR3ckxJYW9uZGludWYwSHQ0d2t3VjF1WThyOFktVkpn?oc=5",
-   "data": "2026-12-16T18:12:52.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
