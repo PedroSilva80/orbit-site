@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T08:00:41.266Z",
+ "atualizado": "2026-12-17T08:30:40.564Z",
  "agendaCal": "2026-12-17T06:30:33.435Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "6uz8cx",
+   "titulo": "Procuradoria de NY investiga a Nvidia",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaEpibi1MdmN5Zi02R3BheGRiYXRPYjJFZl9lV1JSQUtGcFJ1aTNyc0VGbTNHcjY4Q3JTYzUwUEZlZkFmZlZnbWJHT3ZsTjE2YThrR3gyWFdGeTFPNHdNTWw3NHNoT0FkcXh6Vk5tbjNRVElIRXplYjBuelVfNkMySWhBUXVaeVc4M012LTJYYjJqUVl5c2xDQ29Od9IBqgFBVV95cUxORnRGcTFOT1p5WlI4d0tOSzhoRlVZS2lOWld2V1E5ZzljYXZoa0sxOVp0UjNzV1F5TVpTeWJBZTROcldwRkxCOUR5VEw0X0tFOHU0ZnphT0tDaF91Q1FEb0JwSWVYaVBmQ1BBSE1UR2JGLVZBWmQwaDFybVRpX1JuaEduYlpvbW54dG1uMzludVM5Ty1PQjBWSVVRNHd1UGJMd2Nib1NVVk5RZw?oc=5",
+   "data": "2026-12-17T08:00:05.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "mr2lc2",
    "titulo": "Ibovespa hoje busca pistas sobre o futuro da Selic de olho nos juros na Europa",
@@ -1851,18 +1863,6 @@
    "empresa": "Anthropic",
    "score": 5,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1e89y6q",
-   "titulo": "Dólar tem ligeira queda e fecha a R$ 5,77 em dia de ata de Copom e inflação nos EUA",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JRkk2dkR0Q2lxSlpXT0luY2dETEQ5RkFHeDB4Uml5Y0RfNHFMaUk5bVZLUGNzVWxZRHU0TDFzZHA5cWxiQTdNUWtWejI5UFpHVXJmdF9Ua3pKenNGWkhV?oc=5",
-   "data": "2026-12-15T20:09:02.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 7,
-   "marco": false,
    "avisado": false
   }
  ]
