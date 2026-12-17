@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T18:00:39.768Z",
+ "atualizado": "2026-12-17T18:30:31.192Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
@@ -74,6 +74,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1abtejq",
+   "titulo": "GTA VI e Zelda impulsionam recorde histórico no mercado de games...",
+   "fonte": "Combo Infinito",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSHB5MXh1d3NkajdkaWtRZVA3TzQyb05UdjBpRnB3RGtLZThINjRNcXZPeG9kSWpmRTBVQ3lKenlhUi1JSUNEZHhUR19kMktyNjI1aDZSX1pfbTBranJ5TnExWWNqLUN4RkMxaG43VzRDbmEteWlZRjFnMldMUEM3MHJyV0JNZFZWTGZBdWFxbFpYVk9JVWFr?oc=5",
+   "data": "2026-12-17T18:01:16.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1j42klm",
    "titulo": "GTA 6 é zerado em 21h38 no PS5 e bate recorde; chefe da Rockstar levou 80 horas",
@@ -203,6 +215,18 @@
    "data": "2026-12-17T17:02:31.000Z",
    "cat": "Lançamento",
    "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1g6fy2i",
+   "titulo": "GTA VI no Xbox e mais: seleção de jogos em promoção na Amazon",
+   "fonte": "Olhar Digital",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVXJhMmJRWWRmWXM5eTV2U1hGZXVEVHdDdDVJUERTcm8yZEwybW1hMHF3Y1FxenQzbkUwQlNIWXlXaVl4bnJhRk1VaTJVbUNvUXUxU3lOa1lsVi1WQXlOaUtDV20xZW5PWjRjUUxzNzZaYVhJSGRoNnVWaFN6Rm15Q1AwVmFlTnBzNHl4aDlDdmFRd0YwRzBwYndWTXp5TXJHa19UdTBmbmJCd0lOTG8w?oc=5",
+   "data": "2026-12-17T17:01:04.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -949,6 +973,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "19hgv4",
+   "titulo": "Altria e Japan Tobacco elevam proposta de compra da Imperial Brands",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yUEs5czdqOFpXUVI5VWttZWhaMmJsdEx5N250R2otRkwwR0Nkd2Q0emJqYlNOSkw3ZFV2NHF5Tk9HLW5aZVBoTmZTdFo1NkprbldIYjUyU29uYlZyYzg0UV9zOGxNdw?oc=5",
+   "data": "2026-12-17T07:19:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1842,42 +1878,6 @@
    "cat": "Movimento",
    "empresa": "Apple",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "95sx45",
-   "titulo": "Cade aprova compra da farmacêutica Medley pela EMS",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYkJxdmVVbzMtLXNQQTZ0RG5WMzZKLV9Ua2ZWSG5OQXdQRC1WT0YteDliQjZQel9peGphMWYxUEJzdC1iZDZMUHhLODF0Mk1lTWtwbElWbVg0QXhyM25USlh6UlZqODZyWGZhSnp5cnZDVWZwN2R2ZlpXeW5GTm16QnlhN2J4Zw?oc=5",
-   "data": "2026-12-16T14:16:17.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1j815f4",
-   "titulo": "Procuradoria-Geral de Nova York investiga se conselho da Nvidia sabia dos casos de Huang, diz fonte",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2Tm1TTWtfN0ZrZGVMbUU1SkVGUXpublQxSElLWjZseGU1MW5MaGd0ME03Ti1CY1ROUFFTbGRNNjVOajFVZ1VRTFNVYWhjMVQ3SkdqT0ZiaGNPQlNJUUJVZHg0ekN3cEdhMVdMM0VOOS1QenFCX2p3?oc=5",
-   "data": "2026-12-16T14:03:36.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1a1i93w",
-   "titulo": "‘Friends’ gospel? Netflix lança comédia cristã ‘Os Crentes’ com Supla no elenco",
-   "fonte": "Mais Goiás",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU0FpSWR4NnZxRTlpc1lPX093eU91VGI5MW1sMllFYnc0TVlqSl95RVdveVVyTWFQdFZsUXVjSHhOdlkxcHlGZkJ4VVdKSUJOVjJ1bnk4UDRyNWIwdnZnT0luQUROWHJMcHZBZjgwZVRfTTRWdWY0bG5KZFUxd2RMdFMxWnhTYVh6YjdOVzZiTnY2X2dzVTFybmlEMzFGWlFDbG40WXJTN2RfbTBvUDdlQ1Y0NWNSb0lQMndB?oc=5",
-   "data": "2026-12-16T13:46:49.000Z",
-   "cat": "Lançamento",
-   "empresa": "Netflix",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
