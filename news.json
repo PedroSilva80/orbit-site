@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T01:00:33.518Z",
+ "atualizado": "2026-12-17T02:00:33.467Z",
  "agendaCal": "2026-12-17T00:30:29.115Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -75,6 +75,18 @@
  ],
  "itens": [
   {
+   "id": "ubqwmo",
+   "titulo": "OpenAI retoma processo de IPO com registro público já no final de fevereiro; SoftBank salta mais de 5%",
+   "fonte": "TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQS1aTkJKMGlaRTUtRXN1VmNsNHFDczJZdnVSSDVkcUphUE5qdHR3NVJLb0pGRWVsbWxzNy1sek9Ud2o1WTJlOXppU2dPNERJZk9qbnZOY2VnaVQ0WXlLS2NmeXM1U3U5ZUxENTNXU1BhRlFMSXlTdTVTcUNuMnlFWFY2MnY1UTlQUFdGdlZuTEhibl9hLUZVbVlETElJZG85RkNvRjUwbVVncU9yOGhpUGwyaGZOZy13Z1RpcGQ0TXFTUHpHbXc?oc=5",
+   "data": "2026-12-17T01:51:42.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 10,
+   "marco": true,
+   "avisado": false
+  },
+  {
    "id": "g2sbag",
    "titulo": "Cade autoriza aquisição da Medley pela EMS, mas exige venda do Clomid e da naratriptana",
    "fonte": "BH 24 Horas",
@@ -107,6 +119,18 @@
    "cat": "Lançamento",
    "empresa": "Google",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "3xo2jt",
+   "titulo": "GTA 6 fatura US$ 3,79 bilhões em 24 horas e vira o maior lançamento da história do entretenimento, segundo a dona da Rockstar",
+   "fonte": "Olhar Digital",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPQXlaczZlbzVFdWxTMGFoTmI0T2d5Y1g1NDZrVkFtTkxnem5hU3lDNXFSbmtsaWtlSWUxODRBMTUtdmZvYW0xdVF4QTJPWUNPWFVtWnZnUUI5VU9ZOEt2T0pfd0VZZjNucWFDS2VocnhZenFadThHeUF0NEFVY3RBVEN4eXhEY3hnME01d0l0THNfZzVoRnlaS291MmxoUVhyN0pZS19pdmJlUGFwMDE5cklOeVNJcHZ1djRGekw2WFhmLVBST2RMcFpQQTlwbVh2dnFyN1JiTXZablFjdkg5bjFXQzBZQ0JKcHZMNFVfQzZPSGJPM2htUkh4Y1gtLUVWMW9tMHZYSQ?oc=5",
+   "data": "2026-12-16T23:17:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -335,6 +359,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1uliesn",
+   "titulo": "Cade autoriza compra da Medley em negócio superior a US$ 500 milhões",
+   "fonte": "Portal IN - Pompeu Vasconcelos",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEViSUhBNmZFZW9lamo1aFk5bl9ES2Q5X1dnMFVydDdiekh4NUpJeTQ3SzFtRDFMRmhMYlItRDc0a25wRnZ2R2xfOXJvQkpFWE16ZTRFM3JRZFY3MVNKQ3VpXzBhMVBxMlFUaWdoZ0xqYVlLanU4R0dzLXc1cDBFOEN3a09PbnI4UU1XU1FmQ2U5eWd1SHh1SlF1MnF3ZVRaMldWMEdFTlY?oc=5",
+   "data": "2026-12-16T19:53:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1839,42 +1875,6 @@
    "fonte": "Brasil 247",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQekhqOEsyekl1T282eU5MRENIc1FKRnFiSGc0YkQ5RkdYWDMwNjZGLTdoNHBhU0IwYW9NQjdSMkZHb2xuREpPMl81OXhCZU5fUEQweGtrd1lQekUtVmVsN2IwejBSc056d041MGF6Y190b2tqOW52dk1GejJlbDlsUmVlNmNXRkhESkhQbTZ1RV9RcTBaS1F4UWVSYTJ3UG5udWhwSW5raUU?oc=5",
    "data": "2026-12-15T19:49:56.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "obhw30",
-   "titulo": "Apple remove contas de desenvolvedores ligados à Rússia após sanções da UE",
-   "fonte": "MacMagazine",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLUEyUV80QmkzNGFJWkpPZlA4LU1na1lBYzZRYjlhTms1YTB0d2kxZWM1dE1jNHU1cW9RdDhmbUhJR2JfanRQaGpLUk01VlA5blNOZGRhYUJyeUR2REtFbjNSa2o3RzhJUjh1bVdzSm1KcFBxR3JjcWxNOHl4SThDOVFucW5zZDRDb19GNmJvRzZiRjlhNHlSb0g5eWx6bFNVSTRfUXBiN2syRDB4Mk9BUDh0X1BTNVI2WWc?oc=5",
-   "data": "2026-12-15T19:25:24.000Z",
-   "cat": "Regulação",
-   "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "8m95rx",
-   "titulo": "GTA 6 agora roda melhor em PCs top de linha do que no PS5 e Xbox Series",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeFo0cFN6N1NSbGNDSnRoemE0cG1qSTY0ZHpubzFyeXdNamNGTUJqdXR6Tm9zcGxNUkRGOVJzMW1yNW1NVm1rVl9VSzJUQkxmcERGdnBMZFVETEtBbTlzV0ZvYWlZby1nZWpwMHlYS21wVU00cFlYSTNRRFl6bXotMHhnTzZ5QUVLYmVTbGc1NDRvZXc1TmowNUxRRjR5TE9aWWpWZ2lPRjh3ZWN3bGRORlh5TUVYX0x0RTJNTk9BMA?oc=5",
-   "data": "2026-12-15T19:25:18.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "igtal",
-   "titulo": "Dirigente diz esperar que Fed atinja meta da inflação em 2029, mas com alta de juros no caminho",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTXNSNHEydW1ReTJPZzYzNzI4Um5NYS0yNjUzVnVZUk42eDhYUlZCaFNFa2dfMnpxeUt1b24zaGIxSUYybS1GdXJJNGJIQkd5MmRqX2JNWVBWenFzSVdEMXFJV1ZwamFrZnRMcjBuVTRsY0xyU0djSXdYSDhPczF6WDFmNUo5c2M0R2xjWDBGcDlabkF1WG80amotLUdVOFdLb1czb2dhaGx4SmZlWDRpMXc0dThQLTdBWGZMT2x1YS1DTGdSdlJFTzlIUThVUHBNV1BYcnhyX0c0d0VYV1BlV3g0SjlZWkI5ejUyU1RRSWFyNW9Uc2c?oc=5",
-   "data": "2026-12-15T19:23:00.000Z",
    "cat": "Mercado",
    "empresa": "Meta",
    "score": 6,
