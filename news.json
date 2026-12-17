@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T23:00:40.613Z",
+ "atualizado": "2026-12-17T23:30:25.531Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
@@ -74,6 +74,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "wmihmv",
+   "titulo": "Microsoft e Lula acendem o alerta. Ataques hackers e bolha da IA estão abrindo a porta para o prejuízo?",
+   "fonte": "VEJA",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRmNCT3NhekxmSjBaYVZvSVYwNEQwUVdOelU2TU1PeUV4WXpfejYxVnFSVld6SllBWlJhUk5OdUd3NnpldlBtXy1zaU9xRE5OZGM5dldHRkRDWlp6T1lnY2lHWXg1Zm5CdFdmQUFoT2lrakFjNmJDQ0UwOHhWRENLb1RQbzdNMmFsUHFYUUMwdVdtTTNRVUxiWjlERWRJc2Rvb0twRkpyQnMtT1JqRG9kRFc4aDJIbUk5WTJtdXVnRTdweWprT2s1N3ZBRWZKWkZTMVZfb05IemxyYUlpclVmMG13?oc=5",
+   "data": "2026-12-17T23:08:40.000Z",
+   "cat": "Resultado",
+   "empresa": "Microsoft",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "77atqb",
    "titulo": "Hackers norte-coreanos arrecadam US$ 8 bilhões em recorde; IPOs de IA podem afetar as criptomoedas: Asia Express",
@@ -1865,18 +1877,6 @@
    "cat": "Lançamento",
    "empresa": "Google",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1wdotbu",
-   "titulo": "Fim da escala 6x1 pode custar mais que todo lucro de varejista da B3; veja as mais e menos afetadas",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQajFqZGpOVEZ0dm9lYmlqUjBIajAycjhMdEhFLThYQUkwZVFyX2dYUFJNWmZ3OERLVXZQNHBPYTFJbVk1QTRfZmRJT1hJQ1YzckVkQ3lFNUx2RjVlWDJjNmhnUENFdC1MTTdQSVVab3NRVkNnVXhQVnpVMzgxUWFIYnRQMU1heUNZM1RCRlJtY0h3ZUpnNWhHMFJHcXAxS0tVTXAwWUVqWGNfM2R2NmVVUFNhMTNYNGtxWGV4bVFJamNFeThheWk3bW1PYWRnX2Y5STdFTzI3R05tUWZIaHRCODNwel9rUlNtWjdFZjlB0gHzAUFVX3lxTE5DLWFyR193ZlhNUEpLbFFNVGwxRGRuTVQ0N0ZzazdlcGtJb0I3dE8tUWhwaVdxTnpORnVkNUNBOVVNcVRSaTdIYThScnIxd0cxb2RTa1FIM0liYVRxNlROaXBYS2s3NjRWZ1prTmVRcjZMS1lXWkZUU0toWTlOVm01UEtKOUxfREZFZ203X1dxeHlPTmxYdDhCRFhoTDNjaGM5TWlPd2ZTR0NYQjNEY0pwUnNYd29PdXJESlBEUlhEVWV3THhXZjkyM2VJWERRWlAtc09taVJMTmFtejNwTWllV0xCal9uSHh2ZnVXNTNseHhPUQ?oc=5",
-   "data": "2026-12-16T18:26:04.000Z",
-   "cat": "Resultado",
-   "empresa": "B3",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
