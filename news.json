@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T15:30:32.368Z",
+ "atualizado": "2026-12-17T16:00:34.629Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
@@ -74,6 +74,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "12fmu7o",
+   "titulo": "Ações da Nvidia disparam enquanto Lutnick defende as restrições à exportação de chips para a China",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TMUtQVGh4dnhpd0V5ZEFqR1dXR0REckE0RU1KbUZnaEd5UVFqLV9PT1ZpSHo0b0V2T2xtazJFLXI4a255c1U1aldyRXZpUkJlZFVXcVBubW1VSWlfcE9sRVdVOXkzYkN5dFNJcEVQZEYyREQ5VTdR?oc=5",
+   "data": "2026-12-17T15:53:54.000Z",
+   "cat": "Movimento",
+   "empresa": "Nvidia",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ppcdb5",
+   "titulo": "Nvidia dispara 9% no intraday com aumento das expectativas de expansão das exportações de chips dos EUA para a China",
+   "fonte": "TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUkliS0loeWw1RFc1ZUZyWWxPODl4UEFoM0p2REJSNXFDd2VDcDBZTWxycnd5NTB6UWhjTncyNWZVRXVLb0RDU2x1bUdaRGRjcTk2M2NpRGVGOVFxOWxQTENFWklpZVN5VHdOZ0xBWGFpM25Xd1RYM0E0SS1NcTFzRGZUbDJxMFRKaXdHbU5TOXZzY2ZidjlDdGtySXczbUtIWTlwUGx4TDF3UEtENk5RMDljN1BTaktEUl9v?oc=5",
+   "data": "2026-12-17T15:31:22.000Z",
+   "cat": "Movimento",
+   "empresa": "Nvidia",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1fgvx8c",
    "titulo": "AMD lança plugin do FSR 4.1.2 com IA para a Unity; veja o que muda nos jogos",
@@ -203,6 +227,18 @@
    "cat": "Corporativo",
    "empresa": "Meta",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1pt1d7b",
+   "titulo": "Google lança modelo para defesa cibernética de ponta-Application Security",
+   "fonte": "CISO Advisor",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZkYyRDNNTUpjMndxOWFiT191ZGNyYkFwM3FNcEhYczdENUs1RVhVMldKZmhpUHJRRHB0UGR6Rmc4dUdLNnY4Q25uUUhVakhwQUdsTG5xOVJ4bzZla0RJSmdjQU8zOWlOSENDOVNlX2k0dW9hWUtyY0dqa3lGOGFjdVh6enFZZw?oc=5",
+   "data": "2026-12-17T13:39:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1842,42 +1878,6 @@
    "cat": "Lançamento",
    "empresa": "OpenAI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "csp5xc",
-   "titulo": "Tribunal da UE decide a favor da Nvidia em disputa antitruste sobre Run:ai",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWG5uUHFaOEI4YVd1WDZrUDR1T2thcjlGenAwYUR5VmtMRXNEdlJFcXdjQV9Na0gzbzYwZ0xyWTVWT2N4QmJKUUFxSVpVSWYyemVURkZhQVUtaDBsM3RHclphYmN5N0NmYUVhTk5fTm5GVHhXM1JRVFhCRGFFc00wcFRxdklOeFh2LU1CQWxTSkFqQ091M2N0bjNjY3RIaWV0N3JURWp1aGJYQTRzWVJ6N1VtLWxYaVFmUFpiN2hRQjZNWEFTZDhremZ0NE5UdnM?oc=5",
-   "data": "2026-12-16T08:42:00.000Z",
-   "cat": "Regulação",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "plkuk3",
-   "titulo": "Tribunal da UE dá razão à Nvidia em disputa contra escrutínio antitruste da UE sobre startup de IA",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1c3dIMC1lYmJqdVozMEdSYm9ob0ZPemdwR2wtWTBlOWZrd0RrNEhHb2FHWFhlQ2FZYmtWWWl1LXJHOE1BV2ZoNDkwZmxmWHB2SUdWRDJZNnBpbzl6REdQM2NvOTJLeXJuNnNUM1pobnZLc0F2bjYw?oc=5",
-   "data": "2026-12-16T08:39:34.000Z",
-   "cat": "Regulação",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "vvw7u",
-   "titulo": "Taxação de títulos isentos pode provocar corrida por investimento que paga IPCA + 9,23% sem IR",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaHE1dGpBeUlqeVhaR2ZmQzg5ejZuZ1FPSEROcjJOc1dWMlZ4dHJwaE5HVEV3Z20zRHphLUN0Mm9GS3dwa2pDc1FoY1Qwa2gxelJOUVFwODRESHp0c19iOGNyNVpoNDZWOGxGSGFzNzlLUkFWYVliTDBGbTVUUnU2ci1WZ1lXR1ZDTGMxeHB4R1ZkUUt4QUlLRm5PejZkOFlrazV4OTFSUWc4M1FraWhmLXZlUlZiQUpKckRQbjR6d3BESi1RcmxVeWlRQlhmcnpTdTY4OEJ6RzdrWmtB0gHiAUFVX3lxTFB2Q0FLQnBtRTdNTzc2eTNWd2RLT1JsaE53UTVpRm4wdnQ3aXFjVk05ZVB1MW5Ea09uUFRvdTBkZENySWczdlRRZkpTWFVZOTkzaUZ3LXlYREIxdWtOM0hSR2hxV3R3bF85TGVRWGMxb2xEcjVxS3F6bll4SnEtWEx1VmtoVmgxUXNRRE1ZcmhJZzdVTFJjdm1odkVLV3pvZlBJYVJCbnhwN2dfVEVJcHlCOTNkWFhzeTBVQ3ozUk9HNVpXMWthdkRRQ0tBeFFKM2tLY2JPWldoYjFRYWxhbWZQQ2c?oc=5",
-   "data": "2026-12-16T08:30:00.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
