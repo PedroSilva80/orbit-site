@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T13:30:33.875Z",
+ "atualizado": "2026-12-17T14:00:32.484Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
@@ -67,6 +67,30 @@
  ],
  "itens": [
   {
+   "id": "x3zoff",
+   "titulo": "ARTIGO | Plano de marketing de 2027: quem fixa a meta antes de entender 2026 compra o mesmo erro mais caro",
+   "fonte": "Acontecendo Aqui",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUU41dFBBR0pKWUxQUnVMdWJRLW0zNFF3clNLbVlTdjZUU0RIMkZFX21FaE40Wnpvd2loNlI1MC1CczlDZTVVcHJBRU5iYncwNDFia0l0WEMzY3REZmE2RllXQktfRmpkT0NELUw0ZzIwN1JidFQycWlJcTQ4TTF3SFQ1Yk1Nd1dHUXJuZmhObXNFdGpZTG5aaFNLMzQya2NpLWNUSEJ3QlRSZjZrckJfR1lnSUF1U2dLOC1aTkp0dTVDaS1Nd2ZFN1FENk9xY3dHYzhPQlRrMGV3ZHViX3c?oc=5",
+   "data": "2026-12-17T13:55:51.000Z",
+   "cat": "Corporativo",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "s3lewz",
+   "titulo": "BC reduz pela metade projeção para o PIB de 2027 e prevê inflação acima da meta",
+   "fonte": "Bloomberg Línea Brasil",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRENpOWFtcGZ2dUI3VWpKMmtIVUQyaGU1U1RZdFBUTDlnckx4cTM5OHBKWU1QWFFoTWxrNlZJdEZqa054aWwtWnV2NzZ1cXdYTmt5VDlXNHROU0EtMjNnemRvS2dNV2RJVnhDRWlXNS1ERlNmaG1vQWNRdElRVlhuU3ZiOXNVYTZsenJ5MkVXLVp0LTYwNHlvb2s3NThFOFI2SHBqTjlHcGI5NHNBT2t4Z01KVVpTMUY3V2wxbm530gHSAUFVX3lxTFBCNlVVdm1GckpYTU83R1ZGRXJRZjVOdmNvbjF3WmNQWjZJcy0zNUhLR05uSkNRc2g3a3VlRHRUUlA4dHpFQjRTbV9QaVZGOGlEd01FdFdkVEF0YXdZN0YyNHU4Q3NpVW9PZ0hqVWZRUXRoek5ySkRLQkZtRUdMYWxOZ0xsMjZOWHllbGc2RGlpMmloclhFeUxMMXA4OFBDVERLMmJGU1hHTkZrQzA1SWVHTVVuVWFfRG1sU3plUXpVcFNJblVHUjdYOGR3X2hnanhHdw?oc=5",
+   "data": "2026-12-17T13:33:08.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1pxd1ci",
    "titulo": "GTA VI: um jogador terminou o jogo em menos de 22 horas",
    "fonte": "Instant Gaming News",
@@ -98,6 +122,18 @@
    "data": "2026-12-17T13:14:00.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "19wlqha",
+   "titulo": "Atriz de Peggy em GTA VI rouba a própria scooter no jogo e a reação é hilária",
+   "fonte": "MeuPlayStation",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZWo4OVNQaWhiRXZDX25HaVN2TXhSa1Z4WnZ4VEc2UmVOMHg5ZzBrZDlPS3BPZGZIQmdZdUlFbWktbmc4b1F5eEFUX2djUlIxWVlzZnFnVDlMV0FJYXRiSm1Nc0ItcWNuWTQ2cmVOUC10bmxISFp0VzhueGZGVXVKaVlPWmRkQQ?oc=5",
+   "data": "2026-12-17T13:07:21.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -266,6 +302,18 @@
    "data": "2026-12-17T11:33:58.000Z",
    "cat": "Mercado",
    "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "nixum1",
+   "titulo": "B3 (B3SA3) evita multa, mas abre caminho para concorrentes em acordo no Cade",
+   "fonte": "Investidor10",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcVNwTVRGcXh6R3Eya19zbHNsdHRsYTJhUDQzb3VJMGE5d2ZHeEtRRWEzcUNESG5ZdHc1bDBmaEUzenZCSHd6OHpWaVpDVjB6UlNVWUVjRHVQejJneUJkWk9NSFI2cVlWLVd5cE9PaDItOVAwdGhxM0JpRlFOUVR2bEhyeC11eEdTVGpsOUZPTFJPZG9rYXRINldsYTJoanVScW9TcFljVHUyTTZFT3g3TGYzeHJhNmRMdFHSAb8BQVVfeXFMUFpuLTdYZzA5YXFyNVA0alNqSjRuRGZfUHRKR09xRWRxZWJJc29lbkhlMmNwUjllQ0tySTJvMFFfakZIalM1dkx3S1NfX1NtS3lVUEdtaDRjaVdPTG8xbi1mdXdMM3JDcnBoRjVRQVNCS2dyTkRHTlNXQ0RhNG1rUHF1T255OXE5SEtiYnJ3MFJ5TDNTYXl6c09tX0hUREQ2MUpoNE4yUThwYWlud2VJVG1BY0F1UEJ5aEoybS02NlE?oc=5",
+   "data": "2026-12-17T11:26:12.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -847,6 +895,18 @@
    "empresa": "Rockstar",
    "score": 6,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1hcmqjx",
+   "titulo": "\"Nova Raízen\" estreia na bolsa: o que muda para quem tem ações, debêntures e CRAs",
+   "fonte": "InvestNews",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZHVFdXNWbGNONWFIVjl3bXpGVWZ5NTNHLVBYN040aDV1M0dueXkxOXFOT0tPMjUwZVk3MTdIRmVCS1lFV2JPTGtiTGN2TVBkYm43TnNLeFQ4by1MMEotbEFOdnBSZ2JHTHB5TG9qWDdKb0M3WDBYRThYZV9tVmVKSDdTQjZOV1VWeFNnWU1UV0xmRXN3NkM2N3REb2lyekpqYVNlNmhOdkZSZHVHbUJWRkhXWGw0NTdHa3fSAb8BQVVfeXFMT1VBcFROdGJSbS1MMzZQazlvNlgtVEZ0SnIweFVtRFZLdUVGbUdKUThlT3lXWkdSQ1NIeTVmendBQjZHQnR6RVltRGFySDdDUDNYaFpJQ2taMHc4Zm5wLTJ2SkJwZlQwYVZOeUhUNDVOUUx3dXh0QkVWTndqVnQxLW5ORm5LSnRUWHFLcjRIRjB4TDlRazU5TXlrQmVZQjZ1RjRHX1Z3OUo4RjkxS29haXV0N2l2dmpvUERsZ1pJdms?oc=5",
+   "data": "2026-12-16T19:20:01.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
+   "marco": true,
    "avisado": false
   },
   {
@@ -1809,66 +1869,6 @@
    "data": "2026-12-16T00:00:00.000Z",
    "cat": "Lançamento",
    "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1hv1ybo",
-   "titulo": "Diretor de GTA 6 afirma que ‘é difícil saber onde parar’, à medida que a nova geração se aproxima",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT2pXN0ZZcnFlSEttbG8wMUZVUjZtVVN1RU1NV2V0RThucU9VcUNOTDRDeklLdVFKUVdvbWRLNzQ4b0RsSWpXdTczVVBqbGdTRXk2dGxvU1RZS1pVZlQ5YkdBdThtVlNLOXdVVDB0SHRNNWtUUWRpTE9sSGc2aG44OVZZYlN5aEplYWd6TW12NFVlQnh3OURNTUtHWGZyUFp1QWhhY29HdHhtYVMtQlZMUXlpU3NhWnJQRjR6Zi1RQ2JGbGNVdHFvVUUzQlBjWmdBbW040gHYAUFVX3lxTE5oX25IQlpBMHNPT0NkRHNRbnpHU2dFVWxQX3VTTk1mYnF1bDRGckRUQk9ncHlWUFdfWFJLVEtCUXpzN2ZYd0lEMV9IVV9LWEw5UDY3Z3cyUm9sY1JSX0pBeE83T2dkU0tGZUVBTVNtMWMwNF9DMGRlNUVqWGNjbkUzcVVZTWk2MHlMUDRvd1V4MFdFV3l5d3hzd2k4WlpiQlBUM24zS0tISGhkOWhZS09UbnR4NkM1ZDFnQkRPUEtCU2xIdUQ2aF9fRDNqUHBBQUcwYjJTdU5RMg?oc=5",
-   "data": "2026-12-16T00:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "198ovm7",
-   "titulo": "Copom agenda oito decisões sobre a Selic no próximo ano",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcUwwdWdWOGM1S2s4N0VHZXVDckxwUEl3SFM1b0ZCbE1WclBkZWs2UEhEbjZNMEVrVnZOQ2drM0lTaHdldWFFWjZ5X1RUTEZ3WEM5SV9SRE1Vdl9fVjhjRjd2aHVLWVJaVmw3dHk2a3NFVjVXWC01cjdjUWZUQ2kyX3Q0Zw?oc=5",
-   "data": "2026-12-15T23:59:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "j9v66q",
-   "titulo": "A Beta Securities estendeu sua oferta de 40 milhões de ações até o final de 2026 e investiu 70 bilhões de VND na compra de títulos com taxa de juros de 12%.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTkozUXpPdjB3MnV0dWRIdGdiRnk1VDdlblVJR2JlbWc1bnVwWTdfajhtbU81WnBvVXpTVEEzNDJwak9VWlY2Q0s3ZHlYdmlaek5FS242cGJyZVFCQ1Zsdng2V0U1ZzFVeXBlV3ZRZU10QmI4T0VjZ0hobmRFbGc0ZVh1V3NaQ01vd0FsdmcyWmFsb05iSUEyUVkyYmJCazV5Y3BCV1hZLXMtUEpwcFNUcmRuS0djekhRdkZMY2l5MkJsWF9SSFM3aElHYmp1UlpGZ0E?oc=5",
-   "data": "2026-12-15T23:25:01.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "634mo6",
-   "titulo": "Temporal atinge o Vale e portal da entrada de Redenção da Serra desaba",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUU1sbFFCdXZjZjdHTC1DVDFjYjIzT29qOW1CUDNOeXJBVDN1WmRrY2lMb3ZJRExWUTFKcHhmbkJFblpkTmJ2bGFsQUFfV185ZTZiSFd0ZmI0dDQ5SFRWVEd2NHJNWUpNUVQ5bEJPSncybjV0UEhmWDZaS2hJWXFsY2ZUeFlpNGUtM29DWEJYV2M2LTBENkVlSjNkbnN6b0d3d3F5VW1mcU1OM0U0TEZnd2NrbTU5NU1VVXBVWWw3RjJHdmE5WmlFa09xMHZ4YzBobFA1TkVuM190NDR5ajJrWHJ2ZWliMkZsYlVNYkEwajUxdDFD0gGDAkFVX3lxTE9wOFhxbDhMUkhfYklJWUswSER2TXpDaWxrVHlSLWZNUUkyMS10MDJlbTZLU3l3bTkyZ2hleHVpNU45RmM3MklMaERfZmx1UVppQlhlVnhTZ0VZN1g1SExRZXJVYjI2UklIZVNWT0hfWmFibWRyYllJMFNWbnA3Vi1TTGpsNmdJb3p3MGNQNF9xN2x2SGFwSzZmRF9NZV90TzNxeDhUTkZtVC04TTRxSkxkYUJzUFk5WkFBLWMybzQtRzVtcUNvb3ZHLW4xMW1SQzlaSWl1RmhGMHE0Y2EwQmRPZjU3SERFTVFzVkN5SlBlbmxwQkpJU0RPUVN3RHZ2SEZwVTg?oc=5",
-   "data": "2026-12-15T23:18:02.000Z",
-   "cat": "Movimento",
-   "empresa": "Vale",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "rfe7up",
-   "titulo": "Google lança Lyria 4, atualização do gerador de IA com múltiplas funções para artistas e produtores musicais",
-   "fonte": "Mundo da Música",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaFRlT3EyMDZtb1ZPeGwyVU5CLXE0V3VQekdvdmQ5dGxHQzRLMHhNemVhM2VQUkdFcjJGOWlVTGZJS1gzeW84WHNYZ3BaN3JnNGQ2ZFNMMFZnUUNNaXVSQlJydk4xVmR3SWNLZ25LVmpPRmhqRWhlMzd6VHZ4NlNBajZleWFtb0FNZGc?oc=5",
-   "data": "2026-12-15T22:50:17.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
    "score": 6,
    "marco": false,
    "avisado": false
