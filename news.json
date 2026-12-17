@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T21:30:30.103Z",
+ "atualizado": "2026-12-17T22:00:55.993Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
@@ -75,6 +75,42 @@
  ],
  "itens": [
   {
+   "id": "48wvy7",
+   "titulo": "Ibovespa volta aos 165 mil pontos, Yduqs (YDUQ3) dispara 7,75% e dólar desaba",
+   "fonte": "Suno - Investimentos Inteligentes",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSXVpYmNsNzJkZndCRzMwazRkWDBqSzlZR2NtWGkxYmg2bHJuUTlWVkw4RFFrNEExbHVPS1ZYeUMteHRST0pfazRQMkxBV2tGVmJON0ZaUWZ0Mnl5OW1JUm54SThuQ1NzUW5RSWZOVFQwV1lDakRGMmJSOVFIQW5fQjh30gGHAUFVX3lxTFBJVUxhWktXa21Dd0x2NnRlbnBjN2hseWpKVDdTaXI3eEk0Q2ZnZU1kQS1xQ1o5R0lZUXc2R2tuSDdGa0YwU1AzbVVZLTlmTjlfUGRRS29kYTdzcWVrdmUzYWNoTnFLU3h0TV9xWmxYV0E2YVpzMDFqWklvdkNjRzVaaGUtbnhpTQ?oc=5",
+   "data": "2026-12-17T21:51:32.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "5ydsya",
+   "titulo": "Ibovespa sobe com apetite ao risco no exterior; petróleo impulsiona Petrobras",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSzcwcXJNeWxyOEhRQ1Y1RUdUWEhBNndzek4zNXhlNUJOei1vRl9nVjY2OHRobU5mVlFaWENYWHJHRnY3MGFSb0stQ084UDg2NVRLbnJUOHVidlplWjhLM3VfZjFILWdfYnpQWDdBQ3hvc2szamNkYktYZzJESGphc3NCNHIzMFBkRG5QMk1MdE5lUUxKWHJpNS1oYVRXeGpRSnh1Q3o5M2JTd0hMN3BEM2dpd2VfMHRsYy13WVBkakhNejVlTzRPZ21LLU05M3VHek1lZzBzRTA4bEZ4TEE?oc=5",
+   "data": "2026-12-17T21:36:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "83d9jn",
+   "titulo": "Cade homologa acordo com a B3 e amplia competição no mercado",
+   "fonte": "Misto Brasil",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU0ZiRVpZMmRKcC1WRFk0ZkM0ZllTdjNMODhUWjJ6eEMzUmwxWWY0NWtlUTVsNjBvc2IwYS1SWFo0MGlDdUxfcHBEbGRvQmp6bXFkSzNlRzZ1aC1lSVNHSFNNLVhaYlV3S2N4Sll4ZEI0YVVqTnNNMVhVVTNhdDBJb3FlQXNMQXFYdVQwY0UxbEhJNDUtREVNOVVSN0zSAaQBQVVfeXFMTlduanlOTkUyUE1DdE5PMjAtak53Z3VtVHNrOWk2cUtwY3J6RVIyY1RET0NSWUFOanREUkFGQ3R3MktYYTNvTWFRUGlFTW8xVXNBd1JPRENMcndYVFRxMS1aVG93M29fZHNxZHR2eTRuc19iemphd29qTlBLRm1acDNRTzRKY3pkZE02a3JhUHFKOGpLSTZUS1E0MUVvTGtKMERiejY?oc=5",
+   "data": "2026-12-17T21:35:47.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "194x9fe",
    "titulo": "Ibovespa B3 sobe 0,87%, com alta de ações ligadas ao petróleo; dólar cai a R$ 5,67",
    "fonte": "Bora Investir",
@@ -83,6 +119,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "188e0zx",
+   "titulo": "Ibovespa sobe 0,87% e retoma os 165 mil pontos com disparada do petróleo e rali em Wall Street",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPejRFejRwWWFSTHRjYmZ6LWQyZHc3Z2dYYWVLbzZqczJrTVJUazR3VUNtd1E0VzNtRldWa3M4Q09nRF92UGh0S2c1TjF2UlhBWVNmeVQ3clZXcGxhQ1JPUm95a3hCUUFRN0p2WDl0YlZ3b3hVbWkxaWllTGw2MnhOeENhdTdncVhlMVhKN2FsZkdrVkk2aVBOc0xKc01sNzJWSy1xZUNBdWpkNGVXMUp5UVBBN1ppaEphbTBDMEpuVE16ZzZVeXNPUzdjeTVXNTFJemRQVHhBSQ?oc=5",
+   "data": "2026-12-17T21:22:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -554,7 +602,8 @@
    "empresa": "Suzano",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797544855993
   },
   {
    "id": "19jekyc",
@@ -1129,6 +1178,18 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "wwhywb",
+   "titulo": "Cade aprova compra da Medley, gigante dos genéricos, pela dona da EMS, mas exige venda de dois medicamentos",
+   "fonte": "cadernomercado.com.br",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTWRLbnU0a3hLOTVlWGJqODJobHFRUzBRUjBsOEFoVnlfUk5CUGUteUxOLTRGTE14SU16RGlQUEd1VDR5V3M0STE2dlRYd29jNG1uUHRvOFdxYzgxdzkya3dkZXJEQlBzTmFTUXp5UGZpdmgzdlh2RU5DVS15bUx2cDJ2dnRZc20xUEJfUEc2aVRhUVBtaF9NeFJBN3k1VWtUZExRZ1JnWUxLSktOS0VqVkpfbWpLMHFRT3NPWWltUGtNOThnREVSRGdSTGktZUJYUlhhTEFaWlVlU2t6?oc=5",
+   "data": "2026-12-17T10:59:38.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1819,66 +1880,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1797458444824
-  },
-  {
-   "id": "1bujpfc",
-   "titulo": "RECR11 despenca mais de 14% na B3 e amplia desconto patrimonial",
-   "fonte": "Fiis",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40TXF1dXFBUS1NNHd1dnptcVFIOHNMX01hOGJvMlZ5YmhnelBrVlk2eVgxWkRicS00bHJKY1l5NHAzVDlOX3ZabXNHMURRQW1FVFhzdUJyRjdfYmtNczRfQ1lFS2lhd0hJeW9nZ1FBSDdST2N4dFF0VA?oc=5",
-   "data": "2026-12-16T17:50:06.000Z",
-   "cat": "Movimento",
-   "empresa": "B3",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "5jy7k7",
-   "titulo": "B3 (B3SA3) fecha acordo com o Cade e encerra processo sem multa",
-   "fonte": "Visno Invest",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMnVYdUJYdFZIeXdBYmFCY0FubVk4ZTl5X205WHEwUGVsTUtSSFp3cXBYdlZYNHl5Nlg1YTllSHBlSGdYWjRWSkZhWmpLdWJkbmxCYUN2YTMtaFpGWnFZWFh6c01UT2lwWV9XbXItdWRVdU5iVUVWdnM2TnRuRm5SM1pQRVVTM25rbVNWdkdLQzVKdC1wemtPWUJUTW5UbDcx?oc=5",
-   "data": "2026-12-16T17:40:35.000Z",
-   "cat": "Regulação",
-   "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "i6kvg4",
-   "titulo": "Tenda (TEND3) dispara na B3 após Investor Day: O que animou o mercado?",
-   "fonte": "Investidor10",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmRuYW1RalpHN1dITnFJWE0wdXVNcG93aEtwM3pSb0dtOWNXeDQ2NG9vNkdZY3BlQjNSYXNkOW1SS0tnbXA2VGlqc2Zsd3hrcEl6UmpWTTZ2Tk1teDNVQzYwZlJqUVNpQ3ZLem1mSEFKWTY2WHdhTUoxS052RzJodXkzaHNwdGxUSHFCcFdwS29HemFESVJzNW9ZQ0JPNWNoRU4xS3djUkpreXZwRmlzQtIBtgFBVV95cUxNQ0ZlQ1hGNlowMDN0Nk04am5RT0tnLUN5TEs2dDBENjhfS0czYmpheXBpMEl6b3I3S0pXT2xvelRWbVpEYjdPRHRQYWNldkUyelJ1QTNhS1I4Y1Q5cFlBSTNldFJHZ0JGSzc3ZXBFRUJyQXJIN0hEV3kwN08wV1NtOHpvS0I4dG40M3Bvb3dSS2U5Q3FFekhVYTV2NWI4OUNmZDVwZXBRYUlnUWg0LWltT0tZVWFnZw?oc=5",
-   "data": "2026-12-16T17:37:54.000Z",
-   "cat": "Movimento",
-   "empresa": "B3",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1icgrde",
-   "titulo": "O que aconteceu com a EA Games? Entenda fusão com a Savvy feita por fundo saudita",
-   "fonte": "Jornal dos Jogos | Substack",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdkNKRWJTa1NSd01zbHZEM0thUDlMZjFmZV9zNk94MkFMYW1JVWF5OXFlbFM1NU0wS3BLNkxHaHFrQ1N5UEZKa3lYV0RPNENLMXNKdmE2LWNJNngwNWdBMDFLc2hIdEV5Z2Q4cmxwNUR5dkl3eGJoMXJNbUY5Y1c0X3RhOG9tMmMt?oc=5",
-   "data": "2026-12-16T17:28:47.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "e9hbff",
-   "titulo": "GTA 6 no PC pode chegar em março de 2027 por meta da Take-Two",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ3JyWks3aXZiTktxaE1YS1FZT2haY2tURG9CZzFSZUo2RFhzQ2dLdGpyX29PZG1zS1NocWJzam5GVXM0M2Y5SGhUUTlYT1pNRzBOdEFXcTZtQ3VHZGJTV0Y0dmpkWktiR0RyRF9mRE8yM0N0WXZSRGJkRmhJVlFYbHdaQ283eVdua0xfaElGa1YwSUdaQnRBTWpYQ0g?oc=5",
-   "data": "2026-12-16T17:16:56.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
