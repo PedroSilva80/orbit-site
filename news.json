@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T08:30:40.564Z",
+ "atualizado": "2026-12-17T09:00:29.981Z",
  "agendaCal": "2026-12-17T06:30:33.435Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1qwj0cb",
+   "titulo": "Ações da Anthropic a US$ 131: Segundo Fechamento Recorde, Duas Sessões Antes da Entrada no Nasdaq-100",
+   "fonte": "FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc2dVc0dVM0U5N2JWY2doSmJ5MkNlcHoyd2dWV1FSSV9wbGhkNjNXem8xcXFRU29mbjF5UVd4RDNvekpoVWUwdXJHSUcydDJlR1FCRTAxUjJqNVd5UHEwQXc0eW96TmhCR0Y3OFJLRXJ1eTRtTnFGY3kwOG44M3p6VHFXOUVGM1VaS3R5Z0RTcw?oc=5",
+   "data": "2026-12-17T08:00:10.000Z",
+   "cat": "Movimento",
+   "empresa": "Anthropic",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "6uz8cx",
    "titulo": "Procuradoria de NY investiga a Nvidia",
@@ -1851,18 +1863,6 @@
    "empresa": "Petrobras",
    "score": 5,
    "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "bhebi7",
-   "titulo": "Ações da Anthropic disparam com data center de US$ 1,9 bi",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMktlLTFRcmlDVV90MlFhdHV0RHYtX1hWd2czREJRbF9aSGh4b0x2WVJOdW1rVmtGV0pGcUtnR2o1c2ZzdXBpZ2Zfc2hCM1FGSERlYlRNUGpyckl0MElJMUJoRk9OYjdPbUw5VnhCTlBndVZaNS1QRDROQVkxLWx1SU5MbVpJemxFWjJkNlFWYThYUQ?oc=5",
-   "data": "2026-12-15T20:17:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Anthropic",
-   "score": 5,
-   "marco": true,
    "avisado": false
   }
  ]
