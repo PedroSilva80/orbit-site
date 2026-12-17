@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T18:30:31.192Z",
+ "atualizado": "2026-12-17T19:00:34.087Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
@@ -74,6 +74,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "9bmdtr",
+   "titulo": "Rocket Lab conclui a compra da Iridium e passa a construir, lançar e operar constelações de satélites",
+   "fonte": "Space Today",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BdUFSenQxcGUyWUZ6akdHRUhiX2tkNmhvWmNMTVY3cE5zQnEtSWtBTGh4dEJ4cVdEM21UOWZ3VUF5WXNrMzRNNjJrS2cxanpQWVN0OFdBdkFnWGljMGNWZ0xpUVVoZUlmTmllY3pVVXA?oc=5",
+   "data": "2026-12-17T18:38:26.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "muvt5t",
+   "titulo": "Cheryl Stern se diverte ao roubar a scooter de Peggy em GTA VI",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeERRdG1XLXJ6NEo3QXZHNXJhbXJTazJESU0zdGhCaEtlemhRYkNqUEMtdmdBQi1MSFJHRGcyZmpwVzlOaGlnQXpLY1dzWWpEQ0pvUld6dW5ILXJhbDdJVWpEOHp1ZzRqT0ZPVmY2aDR1bC00MjNKMHI5SHZSbEgyekhtQXpBM0xPSzZoSHhZR1FYMmtkMEFoUjFtdmNkdw?oc=5",
+   "data": "2026-12-17T18:37:37.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "p29os1",
+   "titulo": "Rocket Lab conclui aquisição da operadora de satélites Iridium",
+   "fonte": "TELETIME News",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNSFlsYmZXX3NvaEVQNGoxa0loTE5HZGt3M0NqNUR0aE1Sb1V3aHJZUFRRU3lId2F0dlFySW1Sc1RCc0xhRkdnWlpCSjhqSXV3SUtGUUR6MkJsVnRTZG1oTFluc2xaaC1sRnl6ZEdERDljUQ?oc=5",
+   "data": "2026-12-17T18:35:36.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "17v4dxi",
+   "titulo": "GTA VI domina rankings de consoles em novembro e lidera lançamentos do ano em receita",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNXzgycE5Ta0U1UXpzSTFrUDdqejZVeVVUYjlsbk5Vc2dfQkRaT0NWbTl4VnZGdlg2YmJ2bFQtRjRxS1JXclNCRmtWaGc2cnZRcE1SUnEzOFRVOGI1MkJZQTRmVl9FZzlVcl9OMURKTzIxQnd0UnpkNjNzT1QtdXo2T25Eb3l5Sm9mTWpFX3pnQmIxQjBfNlBycm9NczNlOXcxWjBNZ2VWbkJTZS1tYXQ3QUVSSVRCR1dIM1pkOFBGYkVHMlhaS2JZQ2pBdG5FOTdVNXZNMjZjakFMNVnSAeoBQVVfeXFMTUlCQ0ktUllwWWEtSGlBNDQ4YVByZzF2Z1dQTzFtVk1JTmsyX2NrQ25NTWR3b2xGc0hCbktoTWFVOFpWWWhxSm9XcUREWFlGWm1WZ0dkWS1LLTB1UFJ1WENxbTNfX0I0dHhlUmJVdS1vMk1mOGNUX3FveXhQLWRXNmZEQXRSR2ZWX1BZR1NFRFl4aERSeV9IYlVpU29FMldxM3IzUkhidllYeWpJc3hzaWNXWGJESDNjRkVXMUxIbGxTRm1ZX3h2Z1g3UGhrTWtoeGkteXcyWHgtVXVzYjltRXdlb2tEa1lCcUdn?oc=5",
+   "data": "2026-12-17T18:31:06.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1abtejq",
    "titulo": "GTA VI e Zelda impulsionam recorde histórico no mercado de games...",
@@ -252,6 +300,18 @@
    "cat": "Resultado",
    "empresa": "Vale",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "2e9gce",
+   "titulo": "Cenário de eventual descumprimento da meta de inflação é diferente dos anteriores, diz presidente do BC",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUG55VFI5RjBMU2htaTBTa2dKLUN0cmk2bDYySUF3aDItWlJwbzFYalpTQ0NwWWZiWEhFZ3FXZTBOclhCb1F4eTB5clVFREJTdUdBVGJQbWtVR3JubTdmN1FsbUFWRmZRNDU0cnZCVVd3cm1pclJ1eWg2MURhdGVQMmRTTm05SlBfTk56dGZudVU3ak0yMFMyV1h1Mnc3dDg1NXRXMW94NlF5T3oyZzNHWGRhZDNKUUFCNlZYOXlpblVMSW9Hb0lRODZTdVEwcE5VY21DSGlhdW5lcG0yVmcwaWxnZzBIWUtDTWI5SWZlVFJ6Z9IBgAJBVV95cUxOVWdEN0w5dHduTkxOdlVrYkdkbXp5TUNQVGpPS1N0OXhrakIyVzZTV3JJamI4S1lLejEyV2U0SXdfRkRZcVJONFRhSFQyYlAwRGg1ZnVybklfT2NzZi1JZTRVODZfa1RJWHdOb1Jib0JscEl0emJYc3J6R2xmMGZ1Sl83MjFOVWZCMkJJbm1kYzNDSFhmNGlyMUZYbGZULV8tNDQ5NGhhVjZ5V0ZMWndEMGpIaHJnTVpPZHI0d0JZRkQ4OERlT1lVZ2dyRkRVZlREbUlNbkZVVW05UkJUVG1hVWtsczdla081WVhvYXFxQkVVNldXbHMxSHBfcmFDNXNt?oc=5",
+   "data": "2026-12-17T16:32:45.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1818,66 +1878,6 @@
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1b4dgku",
-   "titulo": "Ações da Anthropic disparam com analistas otimistas e expectativa de novo modelo de IA",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVjhPT1ByTmQ2NG1QVFFSNUlWeDU5UDd1Ty1IQy13cFkyMC1NeFROa1lWVVJzNDd0bTBqS3Y1ZzI2elpRS0tmV0E1UUdTMHlhYzdWVnRGM1AzY2RRS2daaXdCTzNnVXFjVWZ6ZWdtb3VLc0RYWGl3V2FWd3R6a0JYeWEydkx2RHVkMVhlcGpfcVFoTDZDRFZHREI1RVBVNmp2c0sxV19QbWRvVjF5WXZmQnJmWVA4Y19Mc0NRWmhJM3VBWnQ3WjJGR2dGZEM0VmdVQ2h3UElNMXRYUWh5WVVXRQ?oc=5",
-   "data": "2026-12-16T14:43:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Anthropic",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1gbxdov",
-   "titulo": "Para jogar GTA VI: PS5 com leitor de disco ganha cupom no AliExpress",
-   "fonte": "MeuPlayStation",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOTQ3Y1BTcUlxQVNISVgzeU1zdHVULWxKQzd2eERvN1haenllbnc2dTh1YmdQb3RMXzZLem56OThHU3NVXzdkaVlwRlU1WEVFb0hfbnpobEVpRXJsQW9RbUJ4VTJnUjIycWFaeGRybXVEMTFoU2w0X0xTTmkzZXdCdA?oc=5",
-   "data": "2026-12-16T14:39:32.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1cb9fkb",
-   "titulo": "Ações da Nvidia despencam mais de 50% dois meses após alcançar seu maior valor",
-   "fonte": "Jornal de Brasília",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbHhSbV9xcDJqWmIzMnQ4SkwyYW94dF9KNUhHNGthYTB4U0c3VU1SMnliWTVtcUQ4dzVmM3N5X3FadWdSSUVIbjdGZGh3bEhIVXdfdmVEWVN4dVJ4LU1BdE1BOUcwMWtCZjVGZFk5TU9halE5bDlBQlg4b3BPVDk4T0FJS0hTdDlDQmVTdFdPQVRxSFg5M0hZWDdyZnRzRk4wS1hTYmprT2RDSmEzR05lNTQ3MFZQdU5Hc19YMTZQUDdYdlJNVDUw?oc=5",
-   "data": "2026-12-16T14:34:32.000Z",
-   "cat": "Movimento",
-   "empresa": "Nvidia",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1lwte0m",
-   "titulo": "Meta lança Muse na Índia para fazer tarefas cotidianas após veto de uso de IA no WhatsApp",
-   "fonte": "cadernomercado.com.br",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbkYzWjFNMk5SREdQT2t0SEYycUlWSVJOZ0lUMHp3WkJDZ3pCWno0bDhDcU9JYlNPRVdOSWl4YU94cXpVTTRyeG9XUHdaVHphX1owWVU4XzVqYWdCdTlEclJfUjhFQ2IxX3g5c1kyNU5VS0U0UWhfZHZUUUVIMGpqYTd6SnQ0THV0a3RwcGQtaUUtdVJDOVhmV1RnOXBJTTd5SFV3MHBjUUdKV1ltbVNqN243bEttcDdvRXQ0aDlmNW1EQkx0?oc=5",
-   "data": "2026-12-16T14:33:35.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "yy8pxr",
-   "titulo": "Ações da Micron disparam após Apple fechar acordo para memória 5G fabricada nos EUA",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZjB5dS10dnBzT0VZclZuWEpIcjNWMThGcXNZeXZINVdyWVcxckNTcGFRWURNamw2T0RWd1NOWHZKbW5BaGtQcmhIdjZFWFd6VXhxbk1lQWY4aFh0M2N4UmtLcERNRkk3Zi1PbmFCSm1sZTlVVWUyQXZOUDVWZ0tWc1Z1eVdxdm5fWXQyYUI3YjF5TDRWRUlPUXI3YUNOZnZKQlRFUXJ3aUMtUXVSaWMzU0dISHBtWXZoMFNVOWtpTmhWMkR1ci1zV3FxRGs5cDAtdDBkNUhn?oc=5",
-   "data": "2026-12-16T14:26:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Apple",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
