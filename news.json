@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T16:30:36.226Z",
+ "atualizado": "2026-12-17T16:54:17.383Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
@@ -75,6 +75,18 @@
  ],
  "itens": [
   {
+   "id": "1qh0uir",
+   "titulo": "Líder do PT defende meta de inflação de até 5% e novo CMN para baixar juros",
+   "fonte": "Brasil 247",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSld2eEFzMFc3LUFyOEp5NnE1SVB3RE5jNVIwR2U4OElrQnFGbk1Ga1lia3BoNlZxMGhFRmxFb2hDUlNSbkp3dDdDODRqZFNVZm4yS0lzZVBUNzF6a3hvVXRmMXAzT2Zra3gxcjNfRUJ3TDViUU1zVUNjVWs1NEx6Q3RnMjlQZnloQ2F5NnRjWV9NRFRCM1dsRWJlbVkyd2g3dmszV3V1U2RmVkU0dHln?oc=5",
+   "data": "2026-12-17T16:14:26.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "6x0ua6",
    "titulo": "Presidente do BCE diz que inflação vai subir e superar meta em 2028",
    "fonte": "Jornal de Brasília",
@@ -95,6 +107,18 @@
    "cat": "Risco grave",
    "empresa": "Suzano",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "19jekyc",
+   "titulo": "Ambev vence pregão da Prefeitura de São Paulo e garante patrocínio recorde para o carnaval de rua de 2027",
+   "fonte": "Fato Paulista",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84enBLeC1TQWZoTTM5bkZseEpialJxMDMwZXRBLXVxNE5RTHVTdV85M2czcEFZdHVMSjJqdDlXd1dOVTNIcjZISlNiNGJNeHI3cmFmQ2ctQVY0bGFfWWQ0N3BBNTJ1ZmpCaWdzQVJnbWJfN1JRWVBnLQ?oc=5",
+   "data": "2026-12-17T16:00:46.000Z",
+   "cat": "Movimento",
+   "empresa": "Ambev",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -183,6 +207,18 @@
    "avisado": false
   },
   {
+   "id": "1r8qxdo",
+   "titulo": "Meta lança modo de voz em português para o assistente de IA Muse com 19 opções",
+   "fonte": "www.radio96fmns.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOckF5MEhnY09iYVBhVUNxbV9nV25zSjVqSDZ1N1Z3TXc2ZmJwbGdhZEkxRHR3RllEZWxBUU9qMmlrVFJmanoxV2k2WTNfd1dwZnZHMTRJMlgzRzgtVEo2TFg2aGw2T0Q2cnczMm5FQ0NaSHpJdzViVEoxNTI5OEdNZFlLRXlfX0ZJbE5YdlFIbFY0bW9HTExXdTBLOXJWV1FBLWxWRXJWX2dfSUNxdWR2MV9tbnhTd1cyU2lnZW5MWTNVSzA?oc=5",
+   "data": "2026-12-17T14:41:02.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "o1e15n",
    "titulo": "Inflação tem 100% de chance de ultrapassar a meta em 2023, aponta Banco Central",
    "fonte": "Tribuna do Sertão",
@@ -202,6 +238,18 @@
    "data": "2026-12-17T14:37:00.000Z",
    "cat": "Mercado",
    "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "uew88g",
+   "titulo": "GTA VI e Zelda fizeram mercado de games bater recordes",
+   "fonte": "MeuPlayStation",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTTBOTmU2Slo2WFNGQzRKeFYwbmJ2OVlKMDlXYUZ5dmw5MkI1cVB2X0cyZ1BGdVlOTlNRY2dKaFFQOUhGUmxwSFlNanlyUWZwZm5iLWd4Q1RXZzNFMmNCQzVMeGc2cDhnVm1nU3NXRk1XV2lTSzVPLXJYa1VZM3ZxVzVHLXFNeXBXTWItZGln?oc=5",
+   "data": "2026-12-17T14:22:25.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -250,6 +298,18 @@
    "data": "2026-12-17T13:55:51.000Z",
    "cat": "Corporativo",
    "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1s8qwte",
+   "titulo": "Recorde: jogador completa speedrun de GTA VI em menos de 22h",
+   "fonte": "MeuPlayStation",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xeHJGR3BaY3NNV2tQQkl5TGxMbUYzbllrWnJWVmtMSV9TX0tCQnJDWlNRMFVGXzFFRzdRb0EtTTVRdHVwcUQxWFFFanVtblZFejdaRGRpZjZqQlRVNnYzYkNGeVBITms3R1Q0OFpNc3Y4a3BLcUoyLTRCemJtQQ?oc=5",
+   "data": "2026-12-17T13:39:46.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 7,
    "marco": false,
    "avisado": false
@@ -1818,66 +1878,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "d8tqvd",
-   "titulo": "Outro Canal: Fundação Bradesco lança peça na Globo sobre vida do fundador do banco",
-   "fonte": "UOL",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT0JUMDJJOFMxenl5N0hrc1ZYZENoYUtoY096VllnUVhDa2g5WXdabjM1ZEktNFhRREtaNkFrX2V6Skc2UVRxbUltbEFIOWlLNkdFa3NDSHFPRVZhNjFIQlBfeE4tVWNvME9lQkJibWdoRlBvbW9nS1ljSGZUUzV0cWNoVnZSNXI3eVltQ183ZjVnUlFBQ0FVNFZfXzNTbGRtdkpDMjNnVXM3NzlKVFROTXROcXV5X2tka040NmdxNUhwQmlDdVE1NUVmRQ?oc=5",
-   "data": "2026-12-16T10:45:58.000Z",
-   "cat": "Lançamento",
-   "empresa": "Bradesco",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "mmj2sw",
-   "titulo": "Meta lança Muse na Índia após barrar agentes rivais",
-   "fonte": "www.ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObzB1OWJDMzl0ejdVU0o2SUx6bk0zWGZ6cmNmajluQXNuVk9wdG9NZllVUEhSQjJhZ2ZteWExNFllZWFET0dBbVlwZ1h1dUN2bTRROHJDY1pOVGdLN0U5OXNCVndzMkVPME0zVjBRSWRDaThNUkk3Y3JPbVFyUHJ6T1JURGlRZ1R5SmlMcVhXU3VFaGV1a0d1S0RrNk51bHM?oc=5",
-   "data": "2026-12-16T10:20:49.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ecib7t",
-   "titulo": "Lyria 4: Google lança IA musical que edita trechos",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbHdPUmhOb0J0X1k4dVJINlpySERBLTJBa1NVVlp6aDk5WVBKM0tSN0JmM1c4bFZoZ1NRak10WkFDcl9JdDh2Zm1LTjdFTlpQNFJfMzJuOVpUNi14LURGTjJENzNkcWtfYlpJYThESGZtMFR1UFNzdm9rRW9jQi04dkx5aWVTNUdhVE9mR1dKQWtVVnBjemJmcTkwV0Y?oc=5",
-   "data": "2026-12-16T10:03:29.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "2wysdt",
-   "titulo": "Da brita ao cimento, como a chinesa Huaxin avança na compra da CSN Cimentos",
-   "fonte": "Revista Empreende",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOekJ1MDRLMDV0TmlUdUdlLURIOVgzOG44dkt4bk11eTNqTHF6ckJXNHFFdnV3TDRTY1dWRU43VU5SVWlBUjB0ZGR6dHJkVXFTS2dRbE5JdVVZZndyZ3UtTVJSc0phNTFiSUhlR0p3VVJxR1pNZUJrSkE2cTc1VTAxeTBR?oc=5",
-   "data": "2026-12-16T10:00:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "18bdak5",
-   "titulo": "Mesmo com Selic parada, Bolsa pode subir em 2027 se juros longos caírem, diz Itaú BBA",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdGJibHAtbW51SzlNZTVqOF81eEtGeUlYOWR5a2h5WXFaMndJak5XbVBrRTVFRVUtSl9JMUNWVzhZQzdVelEzMEg2QTIwOTgwLTYwS2ZoN2o5TTR6TnFpUVFuTnRWN1Y5X3QxZnkzM2t3Z3BRUUZsQWlQVWQxbG50YzMtaWM5VUc4bzF5MmJiS3NQZmVtOE14UTFJQ0NiTXZOdktkYlUtc1k5SEk1cmgyTTczcGdUbmk0YUU4UzNBRWzSAcYBQVVfeXFMTlJZR3RxRmJkOXBVZHRJeWJkZHhqNkg0OUs0QnFVUWxIZE1LOTN4NExWSV9pMnlDWTB6Q1BWWWVIVmM5M2R4VkJ2OUd1Z2N5X2tmVXZIUU44RWF4TmdRYmhwYVBWcWVJSjFoNWRZZHc0ZWNxdWZ5SEVrcTMxWEN4SEplMHhucXRURHVVN3pQMlBhTG5jWVE5SEhmOFRncFNXcWZ4TUh1SDZTSzZ6ZVp4MHo1TjFISHhJOWJyekRmTTlkZENOaXlB?oc=5",
-   "data": "2026-12-16T09:00:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Itaú",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
