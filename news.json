@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T03:29:56.254Z",
+ "atualizado": "2026-12-17T04:00:35.813Z",
  "agendaCal": "2026-12-17T00:30:29.115Z",
  "eventosAvisados": {
   "dig|2026-11-27": 1795773634083,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1dd9utt",
+   "titulo": "Nvidia lança IA de pesos abertos que decide sem escrever textos",
+   "fonte": "O Cafezinho",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ2VMdW5IQmhaaERkUHRHY2RqZkJFV3hvaUljZlV0R2VYeVVGc0d5ZHZ5bG9UaTRPYzRXbUdVcHBmMklWTmVhdHBoZWFFcXpISlMxYkhKOGlLRjBZejFqcGNwY2g3ei1RV3NpdlNuc3hTdlRSNi1ZcEh3djJIZGtNU0E5SnVMZ09qOFIzc3RMS2J4WG5YbkRLMXBVdmV5Y3gwckV5QtIBqgFBVV95cUxQQ2J0S0g4ekc2NHA4OGVxOTdNaWppRXhtX3ZJY0xsUjh4dlkzWGptV0NTbXZrbWVrX0RVRDdOMTU1S183d2NvUzloNXZZU2ZpR196NFhTendROTlxZ1JLdEVQTFRMaWVZYXBrcWQtdWptR0NGSmRVWUNnYmhjVzNnNm5RZmVPc01tbHpLYWRESU1aa3VDRHV5SUdpQmxVSWRzMTdRMG1xdWU5dw?oc=5",
+   "data": "2026-12-17T03:40:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "okpcst",
    "titulo": "Ações da Take-Two continuam caindo mesmo após GTA 6 dominar o TGA 2026",
@@ -1850,18 +1862,6 @@
    "cat": "Risco grave",
    "empresa": "AMD",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "4jgfmk",
-   "titulo": "Pedron lança Vale-Kit Escolar 2027 com benefício de R$ 150 por estudante",
-   "fonte": "Jornal de Beltrão",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBocGVUcHJWSTcyMlJpOFgzMllySG1MeEswVmpER2QwN2ZWdEUzTUs1R1VVNGJRM1FpTW9tbm5YckRMQUhkZVdEVXF6cWVFLXo2dXJsZTBOMmlrNml3Z0duUTVQQ0taVThoZVJMSFRtd01WVElYVkE?oc=5",
-   "data": "2026-12-15T20:04:50.000Z",
-   "cat": "Lançamento",
-   "empresa": "Vale",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
