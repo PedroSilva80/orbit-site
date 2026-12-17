@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-17T12:30:28.372Z",
- "agendaCal": "2026-12-17T06:30:33.435Z",
+ "atualizado": "2026-12-17T13:00:42.769Z",
+ "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
   "dig|2026-11-29": 1795946430659,
@@ -41,6 +41,14 @@
    "manchete": "Raízen Adia Para 18 De Dezembro Estreia De Novas Ações E Units Na B3"
   },
   {
+   "data": "2026-12-18",
+   "tipo": "Lançamento",
+   "empresa": "Amazon",
+   "origem": "GZH",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQd2thOWlzNjZZNWh6QWVFMXBLVnR1Vkp3aFJrbC1hWWxXODNDQjg5R24zT2Q5Sk9lWnptcGtQT0pDUnBLRkNsY29PT1dFR2VlM094aWRGLXhpZ3NDenFQaG03d01TR2dRMVg3bEZiYnlUYlVKWkZMajhackRtVWhVNVFVT3U4YnFLQmNEVy1MRFFOYkhPa0toWW40ZEw2bmUtMnh3Sm1BV0NrYTRmV0tJcVdibW9xZURGT2hIM0F5VVhzcGlzblctZzM1Q1k4Q3JnaUV2Q05WUjM2c05YdEUySF9EVUtnN0J3d2ctTk9HaWZPREFuZ0xRbk9hdDRfQmZreUFRVWExcEM0S1gt?oc=5",
+   "manchete": "Escritora gaúcha no topo da Amazon lança livro nesta sexta em Porto Alegre"
+  },
+  {
    "data": "2026-12-20",
    "tipo": "Lançamento",
    "empresa": "Netflix",
@@ -58,6 +66,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "5jpo72",
+   "titulo": "Escritora gaúcha no topo da Amazon lança livro nesta sexta em Porto Alegre",
+   "fonte": "GZH",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQd2thOWlzNjZZNWh6QWVFMXBLVnR1Vkp3aFJrbC1hWWxXODNDQjg5R24zT2Q5Sk9lWnptcGtQT0pDUnBLRkNsY29PT1dFR2VlM094aWRGLXhpZ3NDenFQaG03d01TR2dRMVg3bEZiYnlUYlVKWkZMajhackRtVWhVNVFVT3U4YnFLQmNEVy1MRFFOYkhPa0toWW40ZEw2bmUtMnh3Sm1BV0NrYTRmV0tJcVdibW9xZURGT2hIM0F5VVhzcGlzblctZzM1Q1k4Q3JnaUV2Q05WUjM2c05YdEUySF9EVUtnN0J3d2ctTk9HaWZPREFuZ0xRbk9hdDRfQmZreUFRVWExcEM0S1gt?oc=5",
+   "data": "2026-12-17T12:37:36.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "4mzgp4",
+   "titulo": "FII vende agência do Banco do Brasil (BBAS3) pouco depois de renovar aluguel; veja o lucro estimado",
+   "fonte": "Seu Dinheiro",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOeUJrODNwX3JuaWxKQl90NUY2bmYyTHAzWDJ2c29HYXRiODlQUkZCZVcwcndmNWdPOS1WdWpSN3gtMHhGblU3cGdrNXNXMVhjVzBYVXhKcGZpUzh3UkNscTdxS0EtZTZ6VDVQM1FZTTJISUdOLUN2NXM3UGM5RmFuNzdVTDZzLVBnLUt0X19FRDJEdGZ0Nzh3VlJOVTVKOGFKbkIycTJSa3JYZU9QSzc4S3R2bzhpdklXR1BXemdnZ1NxbXI4aWtNcFo5RnpOUlhsZXNIbHhVQW12aWtzbF82MnBsREIwT2E2aUJCaWlRcEU5ZU1QYjlxdjBXaE5nNDgtZnVjR01Jd2k?oc=5",
+   "data": "2026-12-17T12:30:00.000Z",
+   "cat": "Resultado",
+   "empresa": "Banco do Brasil",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "17vhevs",
+   "titulo": "Copom segura Selic em 13,75% enquanto Fed eleva juros",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObzlhLU1RUk82NFFXWmlqUnlqa21lMlFWaEZjaHdTYlpkMWJrLXNhVUx3cVQ5ZlUzN01UajIxRHNfWUE4OGcwdjFBNUJYRU11cEpYUmx5ZEhYZnpJR3hIZGV2TlkxNGUwbUN0RUFpVy1fcmpydmRaYzVoZEZSZ1cxMnJZXy1nR084?oc=5",
+   "data": "2026-12-17T12:27:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Copom",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "3snxvn",
+   "titulo": "Petróleo reage após renovar mínimas: Petrobras (PETR4) pode acompanhar?",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUtuSnZSb1hKV1NRZE1raE1TOHVTMmxaM19ta3RRb3h2amlfeGlFVnl4RjQ3YzR3UHNubk10R3U0c2hiM1JDdEJ6NXFaY0ljclltS1V5bzdya3JkT0lmbEpXc0lIZ3VnNW92UW5fVEgyZlpVdGFacGxTQVdGSmppUkJDTnZ3THpEbmNkVVFJdHhIQ3dBNV9idFRkcWo3dTZZVTZJYk9fU2F2Z9IBrwFBVV95cUxQU3ZRTWROX2tESThob1lobmdPU3dCcnJiNEVNRFJWbkRvbVRXcEJIUlROSFNPLXB4SXJSdDVnUmR2ZFVaemJZaUVKN1VxZE44cVR0anlrUzF3OC1jdjBjbFcwQmVEb1pJZ2Z6LVI0N2h0RFNDMUxXMnNwWnhCMldEQjluRHBKSTZJek9RYmJGZjk5X04zX0JRR3NIeVMtc1EtaWpUSnFxRFVtZWNxZkZJ?oc=5",
+   "data": "2026-12-17T12:26:37.000Z",
+   "cat": "Mercado",
+   "empresa": "Petrobras",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "qxb08t",
    "titulo": "Por que as ações da NVIDIA estão disparando hoje?",
@@ -179,6 +235,18 @@
    "avisado": false
   },
   {
+   "id": "nbirpw",
+   "titulo": "O que esperar da Rockstar e GTA 6 em 2027",
+   "fonte": "IGN Portugal",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMGZrX1I4b2dYTEd3dy1JRW8zcjZKTzJ4SkpLSEY3N1NmU0hnOUpKVk8wUGdTSXc2Nk5KYy1yUDRTZTd3cXJ3ZHBsVV9zOVg3dXdac1VFMDV4cndtWEp3cXpwZmJMRl95LXBsUnJOQTh3OGszVl9QYUV2dFRnbVpndVF0SUY2eVcwWFZXMzR4dUQ?oc=5",
+   "data": "2026-12-17T11:18:34.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "19dixr1",
    "titulo": "Banco Central prevê que inflação deve se distanciar \"ainda mais\" da meta",
    "fonte": "CNN Brasil",
@@ -271,6 +339,18 @@
    "cat": "Lançamento",
    "empresa": "Meta",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "15513t6",
+   "titulo": "A HD Securities estabelece um recorde de IPO de 5 anos, atraindo mais de 16 trilhões de VND em subscrições.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTUszblJsNTZnYkhDRWkzR0NHc1JZeDZCZVN6T3JHNVM2S1U4Nl9GZDFlMHViV01LOHVuWmgzd0QwTFNzbWk1dG50eFFFcXB3cHFRQVlPSVhTM3RmNnNrNlRnMnVYTlVNYnRLX29qRFp3c3h1S1UxRWdDUXN1UlVrLVJKWVBjVTlINU1yak5OYXhMVWFfQmQwd2dFQQ?oc=5",
+   "data": "2026-12-17T08:21:49.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -1791,78 +1871,6 @@
    "data": "2026-12-15T22:18:22.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "j36i7l",
-   "titulo": "Ibovespa perde quase 16 mil pontos em dezembro, mas Magalu (MGLU3) dispara",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wU0NsRkw2ZnhsT084dXBmazBlcjdoLW1XR3hZYTNveUdvY3EzRjZxekt1QWpVRU9rRlpROVpldi02Nnlwc3FDeHhrVU0wOGUwc2lSd3kyWEVZcFNmaDNpV1JXWnNuQ3ByQjhIMEpSYXAzTDlUdnBrbkVn0gF_QVVfeXFMTUJXaVp2QTRnSUJUR3Q3ZExhQmR5eUFqTGtlWDhFaWdiaS1jLUNGTVNhWGUtanRKbzZfOWx2U0VLemVzSTIzN0xSX3RkODdTNkVlSE1sbXVfV05RRGVucWJPVXA4cmNCZUVkcGoxdjRlNTVkT05SM1l5aDR1Qm8xYw?oc=5",
-   "data": "2026-12-15T21:56:30.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1k03s80",
-   "titulo": "Dólar Tem Oscilações Limitadas ante o Real com Ata do Copom e Exterior no Radar",
-   "fonte": "Forbes Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR0wwbmttTDdjOEM1NFphS1VmRkJDVkxGNHF0UXY1Z0ZrZUZ5X2RYVDI0ekhzVlZsNTRVR20tSXcxUjhsNE1yVVBsTHh4Zkg1dW1Wcy0xNWEzTTlDMVdZZjk4ZE5pSkFsUkhqNkRIMEZoclV5UFFTRUVldzZTeklQWm5lRVlfU21Ob3QzUnZrTnlYMnlkRlFQVlBCZWZ3WmJaMHM2TkQ0aFZGS0hYVEtwVWxYb0luX2R6LThZbWZEc2I?oc=5",
-   "data": "2026-12-15T21:55:57.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1qe0q71",
-   "titulo": "Ibovespa cai 0,66% com ata do Copom e pressão de NY; dólar sobe",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zdV82eENNVkxjUDBmTURUYkxYVE9JZTMtRzBrNkRkcHVteVBQVFZtT0RBRngxZWhtZzRnU1RLanhzWWR1Yl9sLTRJQzlSekd3MWs3SWF2UURvYzZJTzFhWXRIWQ?oc=5",
-   "data": "2026-12-15T21:53:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1r61hk8",
-   "titulo": "Bolsas de NY caem com Fed; Nvidia renova mínima",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLUVoQnFKRVJPQjNNTHdpS3ozd3JVbUw4WUZnVmZUa2FqanBZaG95aW85Zk9hMWNoNmJEUFRUQVNyVFVOQU9Gekc4amhRYTdfaTVjOFZncThxQnBxWnpucEFZYlVvZlN5blZmWWN2Wk5LV1dobWpqdGk5ZVh3eUNSb2JkRW4xYWk5Z3ZLNmVpeVE5TF9EbTl0Vw?oc=5",
-   "data": "2026-12-15T21:52:09.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "b28he8",
-   "titulo": "Dólar avança com ata do Copom e dados dos EUA, enquanto Bolsa oscila",
-   "fonte": "Diário do Comércio",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPallTdmk3WjVIMFRheWw1N2wwbEJ2OTBZZXhjcm90aElFb2l1eVVsVXIzWkM4Z0piVGdxYWNQSkFuVUd3WUQ0SkROMkhnYkNPNklMX1ByX0dwMXpFc2kyQ3UyMG53Tk1WQmdpdDZVb2RIcEpYdlR0cmlmM0xUS1VjMzZzNA?oc=5",
-   "data": "2026-12-15T21:44:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "4p345",
-   "titulo": "EUA e Índia fecham acordo com tarifa de 17% e meta de US$ 500 bilhões",
-   "fonte": "O Cafezinho",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcnAzcFhNamlDVE1wNzFwOVJ5c3FaX1lwMjd5Tm16TlF2d2FNY19Eb2g3ZXQtSDhYOEV2WTVIeXFtQU1zclFwcThWeWJpczhldmtoSE9iSWdFYjJnX1VnRjJWY1FCSjNmRHdIYmtoRzhBWjFKc193LUpSbm9wVEhUMUwtSkd5SWl4TnhrTDF4UzBSNGI1ZVNGS2doS3NaZWVSMmZoVFVJc1UxZ9IBrwFBVV95cUxQZmU2dkJaYzJtaWxIdE0ybXZsTEdGeTNTMDYxZE52UWFxT0t0VmRuY1AwWG9pTGRnWWoxWFFxbzFRRHc3SWhPLWhvNHc3VkVZV3RFS20yWUluZ1FmVnRud1dMdEVsd3l0YXlKWVg5UE9kZXZKWlRPeXdzQXItWUVkUjlXY1A1UXJDME9XUVpGYnJYOGljNk1RRlk1R0NYVy1sZ3JWVWg2alRPclRhMWc4?oc=5",
-   "data": "2026-12-15T21:44:00.000Z",
-   "cat": "Regulação",
-   "empresa": "Meta",
    "score": 7,
    "marco": false,
    "avisado": false
