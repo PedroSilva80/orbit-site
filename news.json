@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T10:30:36.137Z",
+ "atualizado": "2026-12-18T11:00:49.946Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-29": 1795946430659,
@@ -66,6 +66,31 @@
   }
  ],
  "itens": [
+  {
+   "id": "1yxxl9m",
+   "titulo": "Ray Gunn: animação da Netflix leva investigação criminal a uma cidade futurista habitada por alienígenas",
+   "fonte": "Observatório do Cinema",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLVAwWDlYZGNtaDVJOW9sTDVwaWExSTk0MTlITHFFcS1sSHhEOEc3RmZWNkZEM01vR3JoS2tLLTA2aF92Xy1oaEJhZnhRdUZmZUs4U2VWQWs3cTdRVFVFQVllZkhuLWYzVHFDM2FtbnAzRlVHQk5xZnVhWWUxZXVrbTM2QlJ5NmNjYU9FOWpVZTXSAZYBQVVfeXFMTWdrSDJWd2V4RTc0Rzg1eGxXcmpHTUhpMUdWWkU0a2FBanpIMkxLV3lneGgzZTlHbnl1blNJMkdmU0cxZlA5Q0R3MDJ3bGkwM25yVW1VRzlybkNHTUtJUVAwWGRmTWt0OWhNckhaeDJYOG5CMlJIVlo2WFV2S1pxdlVGQV9xMjZKdUIxQWJ1cnkwODlYTmNB?oc=5",
+   "data": "2026-12-18T10:30:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Netflix",
+   "score": 8,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1797591649946
+  },
+  {
+   "id": "2zzvju",
+   "titulo": "Rating da NVIDIA reiterado pela Raymond James em meio a investigação de chips na China",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbkVHNXpoVmFxV0hobHdJTFFITTJSYXVGaVJBRlJGYWY3LTNDVTF1a0VuTVIxN3ZwOS16aDNzeDFZQlVmMWZ1YURUYmwycmhzVVoyOHJHamZyb29xc1hGWnlNMUpoaHhKRXJ2UE4yTHp5OGt2RW0yRFVKUXdvazFrUm9CTVZHZ2thVkxZSFpYWEVITXpFRHE3azhYR0ZxU2FlNHRlSGxZQUpmaHk1OGJfclNtSEJpWlFaa3NZU3FQcE9NaVhMakxiYXVEZFJxNFNJZWpqQ1BTbmRkU2lUeUE?oc=5",
+   "data": "2026-12-18T09:50:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "wokt20",
    "titulo": "Grupo Foxconn colabora com investigação por suposto roubo de chips da Nvidia",
@@ -1845,30 +1870,6 @@
    "data": "2026-12-16T21:50:28.000Z",
    "cat": "Lançamento",
    "empresa": "AMD",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "zvccnt",
-   "titulo": "Rand Miller deixa cargo de CEO da Cyan Worlds em 2027",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcmd3Z0tEMWlUbVRzRlRkV19qSVdLbVlldkNYcFkzX0xiVDcyZ0RaRUZqc2V3NnpVdm5zYTR1VWxYNVdMcnNyRkhwY09NWGtmQzZDQ1NFdVoxem9sRU1qaTlzUThyalFmaWdHb1dqMjQ3Y09VajN1YUlub2J2VjRzMnJvS3JPaHFmeWFVV05CTkNGQQ?oc=5",
-   "data": "2026-12-16T21:42:22.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ksjyey",
-   "titulo": "Ibovespa fecha em alta com valorização dos bancos e recuperação do petróleo",
-   "fonte": "trademap.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FXzVuUF9yeVZqUnNKamtkanhLTmJOOUxTVThwTmpMM1hzQXZXTFFXS2YwN1BNNXBPLVc5YjlHOTF2VlNPVE9mMlV5WUF3akNnR1dkekRHS0E?oc=5",
-   "data": "2026-12-16T21:37:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
    "avisado": false
