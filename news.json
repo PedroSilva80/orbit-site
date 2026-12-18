@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T07:30:33.245Z",
+ "atualizado": "2026-12-18T08:30:31.861Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
@@ -67,6 +67,18 @@
  ],
  "itens": [
   {
+   "id": "1pvosie",
+   "titulo": "Lycia Therapeutics lidera IPOs nos EUA em 2026: por que o setor biofarmacêutico supera outros setores",
+   "fonte": "TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbGFnVFdBU0tYUmg3RU9nRFhxLUZhRWVSVkRlamhSc09XcFZ2bUhZTlA5bkMyYmkxWTBaOG5JWFl6Y3dWYUhidW44clRKLVVva2wtS3lJV290VGg0QnFldnBOalQ2UEVONU9HSE5oVXFNZzFFWkozMU1iWHI1S3haWjc2eHlId3Rwczk1czk1eUpodi1PMDdGWEFmNDcyblkydkpXUFI5WTBKNkZ4WFRsbVMzS2ROT2s?oc=5",
+   "data": "2026-12-18T08:21:55.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "a1s6py",
    "titulo": "Análise: BC constata que a credibilidade vale mais do que Selic",
    "fonte": "CNN Brasil",
@@ -75,6 +87,18 @@
    "cat": "Mercado",
    "empresa": "Vale",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "3w8k2v",
+   "titulo": "Embraer cai 6,68% na B3 após EUA proporem tarifa sobre aviões",
+   "fonte": "Vero Notícias",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdEtjLUlCRnR5ZFZlZmFTZVQ4UzhjWUctbWE1MlU3Y19taUFDamNKY2t6amNyRGU0d0VXNUxfVktqbnItdHh0STQ0TUFuOHBGSUdkMDdab0o2Wjh1dkl0bDM2X3k2TGRxM3ZaWnVxWXVnQlFsMDN4RWpzTHkxQ3hNT1J4Wlp1VVhaY2MwTWVXRFFWRmdhM3RzMlZ0OGhwcG5wQ0tBUlBoMkNwcjNraTlDUkUzS0tGNjQwcGZqUTFqR2FwMDlKT2pzQ09Pbk5ZQzdQOWZfWlRzR2hwZ3FtNlFnMmJEaTFkdF9NNEp4QWttNWF2eTJQUnc?oc=5",
+   "data": "2026-12-18T06:58:14.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1845,30 +1869,6 @@
    "cat": "IPO",
    "empresa": "Anthropic",
    "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1e94t9m",
-   "titulo": "BDRs disparam até 715% em 2026 e multiplicam capital na B3; veja lista",
-   "fonte": "Investidor10",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUU1nWFpyOVFiYzd5eGlWblRMTVVEVUNSZ2IyQlpXSGdkNl9OVlFuOTlKZVZTdGlxbDZDcGtEY2d4WTJSaWxieU9pV3Y3Q3AyVmFpeWJUZzM1dmpLcml0V3hxNl9tYTJ0S0N1MU90U01nNXhwWG1ndFNmU1Y1NDUwd3E3NVR6Y1YwRE5rOUVrdGJyQUJkZjVEa1pQdXN2TUZBS0JGc3lqNE1RYnN5YzlHRWM5QdIBuAFBVV95cUxNcVdHaGhTYzRnNXlQbUxNTGx0WnR5c2ttVDFBMl9YeHFYSXZjUlJNekxfQVhSNGEwS2NTd243eF93YjQ4RzhuWGcxcWc4NWVNTTBxRkF1MzM3OEFzdlpLMHM5cTlZaWJZamo5Y1lESWJ0ZEJ3dHd6TWdpVkJwblhVQ3BMckJ0ZFRQY3BzYk9oYlpWSmc4N2xsWUVKOEc1Q21PVTRyaTl5bG9HOGdSSktaSkxEcnAyRVQ4?oc=5",
-   "data": "2026-12-16T20:17:27.000Z",
-   "cat": "Movimento",
-   "empresa": "B3",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "kct0lz",
-   "titulo": "B3SA3: Cade aprova Termo de Compromisso de Cessação com a B3",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcFdSNDFHdzJIR0JGRGp2cC1GWkFHZmpwbU1aaF9LTUFhYWVNd0dLbEgwalA3djhCUE1NTHZZcl9RUkZEVjNYZEN4Vm5JR1ZYeGdvZHFyODNFSXVmV2w5cXM5aU5TcHduRmpOT29PcVBGU3poNTZOUGRoZWVSQWtLc0Z2d1_SAYoBQVVfeXFMUGNQUTU5Ui1yaEc1NE4yR1k2dk9rQ2pNYTdRWlQtbVJ3NmRTVlc5dC12ZE9HZmZwWnBTVk0wTmRVb1liMEUxbks1d0hOWmxPSE1DaHhTeV9ORXplZTR3ZTZsOGFRSnhFNkFJdDdYYzJkZzFEZVVjNEhXWk9aeEtuY054MmVZZUVIRWF3?oc=5",
-   "data": "2026-12-16T20:13:21.000Z",
-   "cat": "Regulação",
-   "empresa": "B3",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
