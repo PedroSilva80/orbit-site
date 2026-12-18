@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T15:30:33.252Z",
+ "atualizado": "2026-12-18T16:00:35.795Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-29": 1795946430659,
@@ -87,6 +87,18 @@
    "cat": "Lançamento",
    "empresa": "Google",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "4kw5k8",
+   "titulo": "Departamento de Justiça tentou questionar autoridade do Comércio sobre papel em investigação de contrabando de chips da Nvidia",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LWjVnWWZDTm50bWVvek1fY204R3Fha29pTEpoM1dCZXZmUFh6WHNia3RNOU92ODNsellXRW9Bd0lLcjJ0YlhtVnJRMlJFN21TSkstU3h2Tmt2V1k3Wlk1aFc2U0pDUktqSU1Gb0N4bVU4QWRLY2hZ?oc=5",
+   "data": "2026-12-18T14:55:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -1857,18 +1869,6 @@
    "cat": "IPO",
    "empresa": "",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13lmugn",
-   "titulo": "Tratamento das Carteiras dos Indices da B3 em Virtude da Oferta Publica Voluntaria Parcial para Aquisicao de Acoes Ordinarias da KEPLER WEBER S/A (KEPL3)",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUURQUGw0NUl4YUVhUk9SR1dfVmNSU0laQzBQUTBBUldNT1huUGxuT3o2blZqREhlUVpVWEQtS2VmX1doTGdPcWYzWG5vOVRyX2xLd010eDA1MjVNOFdLQVdNVzJmU0RGTFFQYlNZb1NJTFQ5TVpvbmNlZzZORjlXMXRBWjZ2c29LSUZ0eDJlM0RaRWNfRWFRYmw3NDNuN24zX2tuakd5bmlEUnNZSGdUazNiVlVzd3NUUGNoY2c3Ni16cnBGdFdSQ1dNNW9YOUZQTjJnRTNhTHNfZU5ZOXNLaVhqX0thd2ctZ1I3eXJFQ1NGRnUyVFMxX2tHdjg?oc=5",
-   "data": "2026-12-17T08:04:35.000Z",
-   "cat": "Corporativo",
-   "empresa": "B3",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
