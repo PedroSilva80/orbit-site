@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T16:30:33.442Z",
+ "atualizado": "2026-12-18T17:00:38.778Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-29": 1795946430659,
@@ -66,6 +66,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1go1roy",
+   "titulo": "Policial com atuação em Suzano e filhos morrem em desabamento em SP",
+   "fonte": "Diário de Suzano",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLXR4NmdaTk9TMHZEYjNCalF1d1hGZkdPV1hUcGppSlBCX25NbUdQWU16cTFzb2pSS0hiODJwVFJYc2hvOGxkQWZrbkZxS0FxOFJieWNjY0RNeEJ4ek5aM1pNcWIyelZOZm9oTmhsMVZPU25ESXJMYlFVYUk5Rng3SDlRUmN3MHc5V2FzalBqallsUEQ4eTBvbzN0Q2RNU29pN0hoTXhEQmVSLUVYZVd5OWl5UHI2QXNneWZMa25mY2pqM0E?oc=5",
+   "data": "2026-12-18T16:51:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Suzano",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1k7vm8l",
    "titulo": "GM anuncia compra da PACE no Ceará e aporte de R$ 1,4 bi",
@@ -1857,18 +1869,6 @@
    "cat": "Lançamento",
    "empresa": "Meta",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "wpocr3",
-   "titulo": "Samsung vai imitar a Apple: Galaxy A pode ter cortes para aumentar lucro",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNl9WTFNFSXdtRFc3Skx5UjhRMVFDWEJvRm1hNlZLaEVmeVJEdXJORmpxS0lMY1dXQlNjU1lUTUZJbWFhN2w1d3NQYTJuS1lCMTNIWWF1d3Y1ZDUtYXFpVzQ2VVRMMlRicjNDUmlodlNsVExfYUZmWHZBVHg5dzQ5UFNVNFk1cW84MXNDSkMtaFBHY0pKUVB2YVVR?oc=5",
-   "data": "2026-12-17T10:14:46.000Z",
-   "cat": "Resultado",
-   "empresa": "Apple",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
