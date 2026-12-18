@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T21:00:35.100Z",
+ "atualizado": "2026-12-18T21:30:33.405Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-29": 1795946430659,
@@ -66,6 +66,19 @@
   }
  ],
  "itens": [
+  {
+   "id": "105hr7z",
+   "titulo": "Bradesco (BBDC4) tem renúncia de Trabuco; Glüher assume o Conselho",
+   "fonte": "Visno Invest",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT1UzaGFpM1ByYnlaQl9YV0N4LW1aaURobk9aZUFaaWo5VFJYZHBIa3Q0UHdNcmdSN1BSRW5ZUGFOQzJId29YT0x3TTdwRzNVTzF5MnB4c2F0Q2FDX2E3N2VJcmlFSVVqVU9CQVlOczE4S201YUZBdjZhNWwxcnVWUFFkUllTYmJMQy11Wk5xQlNsRGp0MDVaX2xBLTRlWDVYN1RZ?oc=5",
+   "data": "2026-12-18T21:10:29.000Z",
+   "cat": "Liderança",
+   "empresa": "Bradesco",
+   "score": 8,
+   "marco": true,
+   "avisado": true,
+   "avisadoEm": 1797629433405
+  },
   {
    "id": "1gggunl",
    "titulo": "Notícia - Udesc Alto Vale lança editais de apoio à capacitação e à participação de docentes em eventos científicos",
@@ -1857,18 +1870,6 @@
    "data": "2026-12-17T13:26:55.000Z",
    "cat": "Lançamento",
    "empresa": "Bradesco",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "gijnaj",
-   "titulo": "Ibovespa hoje: Banco Central projeta piora da inflação para 2027 e cenário segue desafiador para os juros globais; veja destaques desta quinta (17)",
-   "fonte": "Empiricus",
-   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOQnFJYnBEdUx2M0x6WTBqeFd0aGd4VDdNXzRMbzVDbzk5Y2d1NWphS3ptX2lxZjNScnAwSXRMUHc3akkyUnIyM2xPOThvN1BtaHJMQlR1MlhQMEhJVjZMZ2x5UUh6bXJUeU1VS3IyU1BLbFl0NlBQd21yY0w2RWwyRS1nODBhX2xJOTdqRjJBX0ZnMnVIR3libktBSlY4c2paV3JWMGdqVHhDazEyNVBia0dmaVNDeldreTZlSkQ0LTdSZFc2UjNyRmRBWlhZV3BQZE91WGl1Y0htY3gwdWE1c0hJZXZhcDBiellqR0k5VEVJamV1ZmdtS0EwSldKakdZblU1ZUdJSkxFYV9LZTdxeVNzZUJySkM2enBSWFY3cmkzV2NmNndr?oc=5",
-   "data": "2026-12-17T13:14:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
    "avisado": false
