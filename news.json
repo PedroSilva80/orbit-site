@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T13:00:39.720Z",
+ "atualizado": "2026-12-18T13:18:32.130Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-29": 1795946430659,
@@ -66,6 +66,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "agte92",
+   "titulo": "3 ações sobem com lançamento da SpaceX no domingo, e TD Cowen ainda vê alta de 47%",
+   "fonte": "BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HWE9UNGdXQlNfVWlmNUx6OFBmTVJIWHk4T1dkdEJlazJlZVFadHRwRlJGdnFHS2VwMUd3WEVNUkNwdW42RlFNYlZIRkRqcWwyUmJqWkRaX0YycTF3ZkVVRlFfZTQ2WG9rVXFxekVhUi04dw?oc=5",
+   "data": "2026-12-18T13:07:30.000Z",
+   "cat": "Lançamento",
+   "empresa": "SpaceX",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "vw58v0",
+   "titulo": "Africa Creative lança filme de fim de ano em sua estreia com a B3",
+   "fonte": "Propmark",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ0dYRzJ6YWNSdXdmWW9VZGMtclM0dGxrUTkyUHgyTTlLN1FRdlJ6V1lPRENXZzJyNmFKUjRCNk0waWtabFV4RGx6OXFGU19ycWttU0pFZ2hxSmVlREdaX09UX0ZtdFZNNERmT3l6WFBxYWM2bzlmaERqeWJKTWtTODhtUDFBb19DZ3UwY0NGb0NocndIMWdVQThUWUhrTzZr?oc=5",
+   "data": "2026-12-18T13:05:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "B3",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "189cwdh",
+   "titulo": "Brava reduz em 80% preço de aquisição do Polo Pescada da Petrobras",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcEdWNFdJZENuOXpxNTZZM09LaC1vcGFYWEI1bndlT3lhdllLNFhLNjBLQjhCSlpka00xWFdhSkVzbzdkWU81STJXc1gwMlJYSEJIa0M1MkxCVVIteHp6YVdzWkdxUXJObW5IN0NUeVdqcGJYaTh5LUlieUhyenREUjRuOFNGRWk2YzdsMU1ZT2IyNFMzeE1LQW40dlZaOHc4MUkzVHVjSWJwY3V4ejR6OVNyYw?oc=5",
+   "data": "2026-12-18T13:04:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Petrobras",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ws13y8",
+   "titulo": "Elizabeth Holmes, fundadora de startup do Vale do Silício, pede anulação de condenação por fraude",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdmttcHJlM1BqODF6eE9Eb0ZkRDhfSU1kUVJsMGpmY0pZYmxEM2RPS0JWMkFtZ19VLXhvMFRCNU5HYnZ4LTdPWVB3a0o5dUJqOThrb2gwdjVZV3NHMUc1dEpRUGVlcTduNDZSY2x0SC1seWVWanFHcWg0M0ZxcW9TMDcxS1lLYko4a3JSS2FEMjVTSUg0VElYcEdhQnBKaXpPZmZ2UVA4dW5GNWNzZGNnanJBTlZVRUk3Q2R0eHFfVFhLc2cyRXh3NUUwMEZIX1BuMDVVZW9MRTJoS0ppSkNKTjFjOA?oc=5",
+   "data": "2026-12-18T12:58:49.000Z",
+   "cat": "Risco grave",
+   "empresa": "Vale",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "zr39w4",
    "titulo": "Ex-CEO da Wellhub Brasil, Priscila Siqueira assume vice-presidência executiva da Alun Business",
@@ -1822,55 +1870,6 @@
    "cat": "Lançamento",
    "empresa": "Nvidia",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "okpcst",
-   "titulo": "Ações da Take-Two continuam caindo mesmo após GTA 6 dominar o TGA 2026",
-   "fonte": "MeUGamer",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4Z3Fxd01JcDdnbVBWNF9JVXVNUHFNaWc2RXpsUlhDMzd5NjVaLVRwTmZfZXEzcGRiVVdkanZkUUExd1hRa09uWFRLNXlPeUpLVjRaVW5YQnBqcXh0cDh1LUNWSndlSWRsX0JRYWo3VzlsbXlPakVBSjBGcw?oc=5",
-   "data": "2026-12-17T02:43:31.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "slewgt",
-   "titulo": "Meta lança travas para adolescentes no Instagram e cobra o mesmo de TikTok e YouTube",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNME1WTXFhc21YYzBfcm5DU0hqVnFaTW9mZEVQQXcxWFVtcGdSNUtiUDMyMG9fNlZTUDBXRVlEdl9MNVYxdWc0bGJ4Q1lXSkktcTdkUnFSMFBXLVpvdE1jN01RN3M2RnV4bUhmdGdaa3YwOGp3cmpXY1pGdEV3enAtd2pCSGdka0pRbDVGYllXN1duTUVMajU3VlpKd3VFSl9lbmg4T1FKVm1xNGM5RmFVMXBtZFg5ZmFLQzBjODY5M0h6Y0ZOTG10ZjBR?oc=5",
-   "data": "2026-12-17T02:07:56.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ubqwmo",
-   "titulo": "OpenAI retoma processo de IPO com registro público já no final de fevereiro; SoftBank salta mais de 5%",
-   "fonte": "TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQS1aTkJKMGlaRTUtRXN1VmNsNHFDczJZdnVSSDVkcUphUE5qdHR3NVJLb0pGRWVsbWxzNy1sek9Ud2o1WTJlOXppU2dPNERJZk9qbnZOY2VnaVQ0WXlLS2NmeXM1U3U5ZUxENTNXU1BhRlFMSXlTdTVTcUNuMnlFWFY2MnY1UTlQUFdGdlZuTEhibl9hLUZVbVlETElJZG85RkNvRjUwbVVncU9yOGhpUGwyaGZOZy13Z1RpcGQ0TXFTUHpHbXc?oc=5",
-   "data": "2026-12-17T01:51:42.000Z",
-   "cat": "IPO",
-   "empresa": "OpenAI",
-   "score": 10,
-   "marco": true,
-   "avisado": true,
-   "avisadoEm": 1797503340944
-  },
-  {
-   "id": "g2sbag",
-   "titulo": "Cade autoriza aquisição da Medley pela EMS, mas exige venda do Clomid e da naratriptana",
-   "fonte": "BH 24 Horas",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaXd3Z1FtNEZ5TmVIREVoZnZfdXNzdlRPaS1FTmJYdjlQdGp2NmpoOHB4Wmt5NWFoVElCYkNiSTcxR1BScnNSMVRsQ3hucVE5c0dHNUtBMnNvT2pZa09YQlZ2SzFpbTFYWDNzaFg1bGJHRHVKenBOMlJidEdrQnB0dUlkU0RvUlA1VXNqTENHVHFTRXQ5aExtYXZTUXgxaVNDbVp2aFFfTTR3bW1hU0tHbWpnd1BUazl5ZHVvZS1n?oc=5",
-   "data": "2026-12-17T00:34:48.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
