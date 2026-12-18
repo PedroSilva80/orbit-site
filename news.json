@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T08:30:31.861Z",
+ "atualizado": "2026-12-18T09:00:37.521Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
@@ -66,6 +66,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1t8r72t",
+   "titulo": "Emissões ligadas a grandes produtoras de fósseis batem recorde; Petrobras está entre as 20 maiores",
+   "fonte": "Portal do Triângulo",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRkNTRDkyOW1NZWxDamVOU2Q0SnBCRUFNbVQzOGtNY2RxaHFRRXlvQWZDMk9NTFl0Wm1Zdlg4VDVHemZVVG9hS2hQNkRtSTNxX3lLOElzbUJ6UzNSTTN5V2p2THJjaHVNYlJuTzZvQTNMdWRlclk5bTdPZVBDVDVjeHQ3eTRXTmNaaS1tQzhXaWt1T0k5Wmh1OHQzQ2VQTkdEOU8tRElsQVhnb3VyX0RCcDQxWVpuMUdGQ1dmbXlhb2w2VlVqOU44MG1UYw?oc=5",
+   "data": "2026-12-18T08:56:17.000Z",
+   "cat": "Movimento",
+   "empresa": "Petrobras",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1pvosie",
    "titulo": "Lycia Therapeutics lidera IPOs nos EUA em 2026: por que o setor biofarmacêutico supera outros setores",
@@ -218,6 +230,18 @@
    "data": "2026-12-17T23:08:40.000Z",
    "cat": "Resultado",
    "empresa": "Microsoft",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "yjl215",
+   "titulo": "Netflix confirma compra da transmissão das Copas de 2030 e 2034 para os EUA",
+   "fonte": "UOL",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMDVqTWo4RVpiY0FmejgyaVF5N3ZkTmllTWpxYUFYelRjeUJmWXJ3Rlp1M2F0TGR3Xy0xbWJiZElKSldVcDFLeVJWMkl5NUdxQTFUaGFsY3V1Qk9MdFlLUXZWM3NvMkxEUVhNNkJJTWwydnp6ay1WVW8xRU1jWnZYRl80LWRZRkRsSmRxcEc0ZjUxNFh0SVZlaUtzT3QyWnBFUjRlVDUwRWdEYVVZVmtTLTRLNjlLcDdNblpHMzhyNWNmTEZoV2Q2clB0cFNiR1hsN1g3X2dKcldDLUZrNS1NWlFUNDBMbjNWRmZaQlBR?oc=5",
+   "data": "2026-12-17T23:07:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Netflix",
    "score": 7,
    "marco": false,
    "avisado": false
@@ -1845,30 +1869,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xepjyo",
-   "titulo": "Google lança Gemini Titanium, IA especializada em encontrar falhas de segurança",
-   "fonte": "Olhar Digital",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcXNyd3N5WURzeE9fbHBVTU1DS3ZVWlpmQWE1MDJBcHpreEFuZXdMWWZOVm1BWDZ6elROOGhKS0JXdWNSZngzSXpJUGs4aHBxNzRha3h6UnNmS1lPVWRQSkw1WTBwMVExUzRHeVRXOC1Cc2I0M2h6U3UxbDU1NjY3YUtQTEs3YWJQQTJfM25FaG5ONFZzR0Fxd0txNTdtV1dlbFBubEphbFY4dmg4LTNhSXVJbXFUeDZpUWJmQU9fZ2p5ZkdwbGpTMVFhUFgxZ1h4V3NpWmk3UUZadw?oc=5",
-   "data": "2026-12-16T20:52:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1s8uy2e",
-   "titulo": "Ben Carlson: Anthropic sobe mais de 60% desde o IPO",
-   "fonte": "Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGpaSGRmVDI2Y19nVkcxSXN3T1JZZUtuRkNtNjdvTnFEOE5OSGpTSkw2OGNLXzVSZFJ5RFg2S3NwWW96bHdOY0RITHJDSGhjOVU4a25OSWZnUGluQzUxSUFhTTllNEtHcVJaY2k0UlpsY3NRemkwYnUtZnpRNUREejlFb3ZLeXJBNGRjQ0tlZkw?oc=5",
-   "data": "2026-12-16T20:32:00.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 9,
    "marco": false,
    "avisado": false
   }
