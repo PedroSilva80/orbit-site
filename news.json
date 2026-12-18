@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T13:30:32.064Z",
+ "atualizado": "2026-12-18T14:30:50.862Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-29": 1795946430659,
@@ -66,6 +66,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "bn5u5c",
+   "titulo": "Com GTA VI no topo, GOTY do PS Blog tem vencedores divulgados",
+   "fonte": "MeuPlayStation",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMVNZNkpUamhMZnJrUWg4VWNOcWhsUXBJdVpOLTRsRkxhcVJBQk5sV2hSTkFrTkRTbmg3UzdoODNQSUhyTE1DcU1kWWozUWdzSTFtbHhZVXRrMzFYdzFrYjJsanhVRDF6ZmJsNk15UXNZV19BN2lKYzNaN0hxLTVxSVZB?oc=5",
+   "data": "2026-12-18T14:19:23.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "opegac",
+   "titulo": "Com desaceleração econômica e inflação, Bradesco prevê PIB de 0,4% em 2027",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd1BCWDVxNFYweXVGYzUyZEFkMmNtTF9SM0Mxek4tUFZOWEhBdmpWckJFMzdlZUREZzVyQmdZNnF4R1hVVUxabjRPWUJRRUdGUFh1bWlnUFVfSXhWT2U4bm5McEdtel9sN1VJR21xaWI2QmdRS2dlaHY1X1UyYnZQcUdnZE52UHk2bV9Eclp0Q01XM0d4MldEbGN6TU5ITThXR3NGNTRTaUlfWUU3R3E5RDRvUmdRelg2N3RHcjluaDhqYzZ0M3FCM2V3?oc=5",
+   "data": "2026-12-18T14:14:24.000Z",
+   "cat": "Mercado",
+   "empresa": "Bradesco",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "bflfv2",
    "titulo": "Renesas Electronics acerta compra da fabricante de softwares Aras por US$ 2,25 bilhões",
@@ -294,6 +318,19 @@
    "score": 5,
    "marco": false,
    "avisado": false
+  },
+  {
+   "id": "1tb0k0o",
+   "titulo": "Lucro da Petrobras sobe 21,5% e chega a R$ 39,75 bilhões",
+   "fonte": "Vero Notícias",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLUtJYkpLc0swa19kVUpCa3ZjR201aGRiYTdyVTF3bkczSWhiM3hsYjEyRnBBZ2trcUtyQnptVVp4YjRQNVJyYUtBYnBNRXNmV3JUQ0Fia0NFZ3JtUTdjNy0yWVNlcGJpMU1oY2tSMTNYQldQVzdnWmlOUG0yZERUcTRTTy1vQ0ZLakJ3NUM1aFY3aGpDTlBpNXZLNUZOWXpJVURRdjZQSHlQbUV4RUp5amo1dFJPUTVCRzZ2ZHpWSnFDWFN6dmhGT2JJQ2h4NC1PSm82WW1EVXR3YWFPcUVCN1B6WWhfR0JPclNqaw?oc=5",
+   "data": "2026-12-18T08:40:11.000Z",
+   "cat": "Resultado",
+   "empresa": "Petrobras",
+   "score": 8,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1797604250862
   },
   {
    "id": "1pvosie",
@@ -1835,43 +1872,6 @@
    "score": 7,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "19hgv4",
-   "titulo": "Altria e Japan Tobacco elevam proposta de compra da Imperial Brands",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yUEs5czdqOFpXUVI5VWttZWhaMmJsdEx5N250R2otRkwwR0Nkd2Q0emJqYlNOSkw3ZFV2NHF5Tk9HLW5aZVBoTmZTdFo1NkprbldIYjUyU29uYlZyYzg0UV9zOGxNdw?oc=5",
-   "data": "2026-12-17T07:19:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "jgjbat",
-   "titulo": "OpenAI enfrenta resistência de bancos para ampliar linha de crédito antes de IPO, dizem fontes",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tT29SUEFubHpvNDhlUU5SWGxXOEJCdkE0NlBHNFp1QWRUYnFHZUJPcEVoS2VrdTJjbkV5dkpET3pqUE54aEVVQVZ5UUI0UDRwVmdGYm01QXNWb2FhM3NFSVhZQVRndw?oc=5",
-   "data": "2026-12-17T07:17:00.000Z",
-   "cat": "IPO",
-   "empresa": "OpenAI",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xno0s9",
-   "titulo": "CEO da Amazon Pay na Índia renuncia",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5aZUVPM29hbkxrcWVCMVhLRU1WaGdXYWdNMzdpa3BoTjNyd3N1LVFfY19BNERHNGN3Vy02X3FXbFkySWRVMjVRVkxydW9LU285VVdzOWVXdGtsaWQ0Y21VZ21MTDhOVnJVSTVXS085UkRFN3pTWHNF?oc=5",
-   "data": "2026-12-17T06:31:00.000Z",
-   "cat": "Liderança",
-   "empresa": "Amazon",
-   "score": 8,
-   "marco": true,
-   "avisado": true,
-   "avisadoEm": 1797507036888
   }
  ]
 }
