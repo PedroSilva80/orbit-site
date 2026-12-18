@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T23:00:39.385Z",
+ "atualizado": "2026-12-18T23:30:32.479Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-29": 1795946430659,
@@ -67,6 +67,18 @@
  ],
  "itens": [
   {
+   "id": "1rrhbwn",
+   "titulo": "Rockstar espaça atualizações de GTA 6 após sequência inicial de patches",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdUViRm5MM2pYRXVkNTl5RjBQZzZueHdCeG1fV1ZfVVd6MGw4cTVRUUNYVDdzU0FBdW1Ba1FGZnZVR2VIVDVxYTVqbHRZVnA3NzNaRndYNC1ZR2tGREt6MWdSLTNNSFd5d29xTDFla0ZHME1mSDcxWUZxOVgySm1VTVNPOXI0Z3h2OFZCNzBZbklQTk95SlY4NXFpMElKclJ2cFZqOXlzS0NMZw?oc=5",
+   "data": "2026-12-18T22:57:38.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "bs5862",
    "titulo": "Anthropic dispara 12% e vale mais de US$ 2 trilhões",
    "fonte": "SpaceMoney",
@@ -87,6 +99,18 @@
    "cat": "Lançamento",
    "empresa": "Meta",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "37g7ea",
+   "titulo": "A dimensão da fusão da Korean Air representa grandes desafios para a ANA e a JAL.",
+   "fonte": "ipc.digital",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW5hZkVEYVNjOGJxSjhrSEE5ZnZaR1BpTHhuUURvZ0xucjBmMXVVWDdJQmhsY3RPelU2eF8xQWxfSHJTWFoySXZqWWFFb0h4SEduSGNYTGRuVEZ0cEpGbjNOVDhBbHJubnROZlFfMl83WVdjVG1OSm1nMGw3YzRUUlA3WU0zYkUyRHpld1FGNUpfWkhjdndwc19KSXMyazhleHk2MlhCVHpkNUhJUG9WTWRB?oc=5",
+   "data": "2026-12-18T22:24:09.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1847,30 +1871,6 @@
    "data": "2026-12-17T14:40:00.000Z",
    "cat": "Mercado",
    "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1fg00w",
-   "titulo": "Lagarde alerta para crescimento econômico \"modesto e desigual\" e inflação acima da meta",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPT0hBaHBGUi1UeXozT3NldVh1ZlkyeGtxV2ZYVi1feHhWU3FjbHRPRDd0bldYWXRxOG9NaElqR2Rrd3ZBNE40YkF0NW1IZ1VCY19neXFqUXNQOWQ1aW1WSVJEUmpXM0YyUjNrNy13VGFsZExYWUk5Qm11V3RRVGlhak8tcEx4SHJYUDV2eDNlaFNKcktqY0dLd3I1SnhuVmxSYXNBX1lCYjZQRi1RNnZfU0VTSGpIRHRTVVo5YWIyWmxKTHdiYVY3OWh4R2UzNWhaOGFkd2xLWDFHWWZ0RTNlb2hKZWYtc1g3N3c?oc=5",
-   "data": "2026-12-17T14:37:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "uew88g",
-   "titulo": "GTA VI e Zelda fizeram mercado de games bater recordes",
-   "fonte": "MeuPlayStation",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTTBOTmU2Slo2WFNGQzRKeFYwbmJ2OVlKMDlXYUZ5dmw5MkI1cVB2X0cyZ1BGdVlOTlNRY2dKaFFQOUhGUmxwSFlNanlyUWZwZm5iLWd4Q1RXZzNFMmNCQzVMeGc2cDhnVm1nU3NXRk1XV2lTSzVPLXJYa1VZM3ZxVzVHLXFNeXBXTWItZGln?oc=5",
-   "data": "2026-12-17T14:22:25.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
