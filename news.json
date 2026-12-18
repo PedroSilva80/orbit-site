@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T22:30:32.443Z",
+ "atualizado": "2026-12-18T23:00:39.385Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-29": 1795946430659,
@@ -67,6 +67,30 @@
  ],
  "itens": [
   {
+   "id": "bs5862",
+   "titulo": "Anthropic dispara 12% e vale mais de US$ 2 trilhões",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeVdYUFQxcUJEZHIzWTRkbk5pMld1WVBaX1FrN25xSnFvTVRldVVGMXRTeFVrT2kyNV9fMllXRE9SOEcyd0wzT1JFVDZwQzRBb2FNRzRsRkdJSHBBR1M0c1N4Q2JTYVpsb0o3NWROTmVraHpWY1MtYmtuTmNpWmY5bWtpTnlhZFpRcVJGeWtmSzFfVVI3Q0pkdFln?oc=5",
+   "data": "2026-12-18T22:48:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Anthropic",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "g2m4oj",
+   "titulo": "Meta lança Muse Glimmer 1.5 para programação agêntica em GPUs de consumo",
+   "fonte": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNkNiR2M5d2R2Z1B1T0NRdWpkVHRMZVBLZ1hEcHJ3UnRidU8wYl9oTDFnWWpaWlhMc3FPS0pLMjBwVkI0WEVnaVhXS016YWkyYXZkY3BFSHhBTVhUUGJEX1R4alBjR0RjRW5HS0tPNTZZMFp5THZlSHcyZ0MwUHhZU0pQTnh0c0Zwcy12VVFLUVZIaHl0MlE?oc=5",
+   "data": "2026-12-18T22:40:06.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1mqcgpr",
    "titulo": "Ações da Anthropic disparam 12%, elevando valor de mercado acima de US$ 2 trilhões",
    "fonte": "news.lavx.hu",
@@ -91,6 +115,18 @@
    "avisado": false
   },
   {
+   "id": "717nl3",
+   "titulo": "Anthropic dispara 12% e encerra o pregão com valor de mercado acima de US$ 2 trilhões pela primeira vez",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZkFhSDRGNzhMNVVacjZrcXpLcG1SUi1TXzJVY0xSNTV0YS1oaWNsWWtlaFl4VWt2UXMzUUFpQTNlc09iTV9JajhYVFRKMVlqeGZiUTFJTVlFRWF4cjRVNFo0WHg1WUwwU1ozeDdsOTkxMjYzTFQtb2hqSWFvclNBUnlUZGRwanZBREdQdWNjVnZGRVZCRm9Qb0tncEhEdmRvMmw0cFhtZHV2STVVb0RyNm5CaTIwd0pGSERhM21SRmI0X1V0azNJOURNLXhZRXA1RDVwaEN5UENvOWVNMWpQUFA0Zw?oc=5",
+   "data": "2026-12-18T21:51:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Anthropic",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "nxcqtn",
    "titulo": "Luiz Carlos Trabuco renuncia ao cargo de presidente do conselho de administração do Bradesco",
    "fonte": "Valor Econômico",
@@ -112,6 +148,18 @@
    "empresa": "Bradesco",
    "score": 8,
    "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "1x04b6r",
+   "titulo": "General Motors anuncia aquisição de fábrica no Ceará e investimento de R$ 1,4 bilhão",
+   "fonte": "O Otimista",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcUJRWXYwYVBKb01EZElSemtJY1F0TExabkZ1UDAzUkR0MUZjcVZtaEl5M2l4WVJVYU5yWDZLMDVCcVVFa295eWRQMEZCRGxHbDVvc1ZXRlB6aFlfZTJxOUFJakZWdE01TzI1MERHNEhjekFqRjJWcmVLRFhRZEpqYWY0ekJCZHU2QWZ1VWlsbDRmbUZOMmxNU2FEN3FxT0Y3N3Q4WVNtWlJpNTUwYlRsRXJSQkRlVFdSUjZqcWNjNVJET2RUTU5YaTVXRzBkY2Jlek9EbmdNRQ?oc=5",
+   "data": "2026-12-18T21:35:22.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
    "avisado": false
   },
   {
@@ -1824,54 +1872,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "cmn1vk",
-   "titulo": "Meio-Dia Mercado: Ibovespa sobe mesmo com risco de recessão em 2027. Wall Street avança puxada pelo setor de tecnologia",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNckVrMnE4MkUxOHdhcEQ0Z3Q0ZVFDcS1QYkQ5Y3MtRlI0SGF5ZHZGaWZSMXljalVuQ1RWV2xzelU2V3FvOUxZY3dlYWdTZ3o1SmhEeXY1NWJEdGhoWGVHSkdJMXc0cksxWWk0X3B3aTdmTzhyVmJjZG5YdGhpMnc4aDBBbnBWdk1qRGZwTjRWSnZsb2ZRVXZSVUVBWWxsSnpwdkt5LU84dko0ZTd0bnhjajFkcjZnTTdBTlpfNEFobjV4cHB1UEhMSGliQmtWVWVoaUNwVlUtcGpHbG1HZ3dSdGNpMmVNSHUw?oc=5",
-   "data": "2026-12-17T14:22:09.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1eqk55l",
-   "titulo": "B3 Brasil Bolsa Balcão (B3SA3): Firma TCC com CADE sem multa",
-   "fonte": "Acionista.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZEVzaEZLNHlFejZMZnhMZDhqa1Fkdm8zbjB2bnBtSThBcU5Pd2NsUmJpMjgyOGRMZE9XMjNNWVRqcm1fTFJZMEM5bWhjNDl5QmRoRTlLN200TmFfMUdZaG1fTVNRbDRSN1EzZDNwTUNaWXF0Y2VJS2QxLUVPaVFnZU1sdC1ZLTVYdVlv?oc=5",
-   "data": "2026-12-17T14:21:46.000Z",
-   "cat": "Regulação",
-   "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1dl7hs9",
-   "titulo": "Compagas Anuncia José Eduardo Moreira Como Novo CEO A Partir De Janeiro De 2027",
-   "fonte": "Cenário Energia",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaldTNVhoVXhDdEtOZ3dWUTFDRGRjZnJoQTZ3ZEpsaGZQa1JWNFU1VXZjR2ludUdnV2NhR3hoYmxJWjZqQUxuNXN3QWpvOUVBaURkNTYtN0VPbDdXd1pfcG50WHBQVE1nZkpmYU12UlJpemIzbWVDS2swemtNaWZ3eTliN1kwR05taWU1b0xkUWdqaDYtTmMwOU1QT1ZZX0Y5RjhhTnNRZ2dQbHFvcWtPeVNlMUN4QUZKZ1FSX1ZR?oc=5",
-   "data": "2026-12-17T14:16:13.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17ansqd",
-   "titulo": "BCE eleva juros novamente em meio a cenário de inflação persistente",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZXBLcGZkMFAtNGYycDd2M0k2X3FjVXNJSllEU1hGYmUtRTlGUmY3QkdBMVYzNVVtczFVLUxyR09YVEV3NVhQMDFxcW5BWGk3M3VhaDREd0RHaHlVZGJRS3AwRjFPMlh0bXprX2phV2JCbEc5MEZGdHItLUx0QWZOUl9sZ3otQXRYdGd2ZXVTSEZ5MHJPVk5uTFM0S0dYZjJkaUJKX0pOVUt5WDdUb2pFQW1FQlI2dVEwcHkydGFDWnpaQms4?oc=5",
-   "data": "2026-12-17T14:08:08.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
