@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T20:30:33.822Z",
+ "atualizado": "2026-12-18T21:00:35.100Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-29": 1795946430659,
@@ -66,6 +66,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1gggunl",
+   "titulo": "Notícia - Udesc Alto Vale lança editais de apoio à capacitação e à participação de docentes em eventos científicos",
+   "fonte": "Universidade do Estado de Santa Catarina (Udesc)",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZXVXTDIybkVNaEtsOHNJa2c5MG91OWV5VHNvUkZzZ05rbVR1Yjh5ZXhURDRvNmc5bk1SY0ZHNWhjNWdrLU81M2JvdzBIMG00dzd2NVJBTFo0ZjBqeGFrQk1VSEljLTBmLXY1ZEJwQTVaNXZ5QUhDcjRVUGJUdk9KZkd4MU8wWkNlcG05eFdNQkw2OVdSRXp1blUtVG81QmtIUFB6VnlkbTQwb1M1bXJKYWw1NnJHeDl4bFVJajZOVTRNMm04My1vMHhKZDFOdw?oc=5",
+   "data": "2026-12-18T20:33:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "j26djs",
    "titulo": "Panini e Rockstar lançam cards físicos de GTA 6; saiba mais",
@@ -740,6 +752,18 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1797618096584
+  },
+  {
+   "id": "e8t7qc",
+   "titulo": "Ibovespa recupera terreno com alta do petróleo e força da Petrobras; dólar fecha em queda",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbHoyekozc01kZ1M2SWJRa2V3cG4tdEpyN25HZ0dQT2luNnFtOThtNG93UGRqU1ptQW5xazItYWFQNmxrWXU5M1ZqaXdoNGtZLWcwRkRBRTJDQ1IzZmxuU3ZKa0pHS0I2VDN4RllsZDZfa0hab2dQaVBoVkQ3REhFb29renVraE50RFRVWldGbW1BNWVUemkzNEQ1OThYNEdhTFVJWGY1VU1scTJVRnNrUFFHZ0ZjSm5Ec19Ud0Q5V2RzOXdNc2FfLWxCa2ZpSVIzM0NQT9IB2gFBVV95cUxPanpHV0RsWE4zWUhRQ2tIYU9Wc3BWeFpXcDcwV1FUZ2JnNGFBNFNIa1M0eFl2TFhQdUcxZWVmTEFQX1c4VXo3azJnaWxnbzNmOUdfQk1NYW1kOS1yeUkzZ3Y3NlRFSTVWU3ppLVctdF9wM2hrcVpreC00STA3Q0V4amRRUXhXd2FYMWtsaEJacjNUUW1HU2pQb0RwTTh3ZnhEa05OdURGcV9ma1FFRmk1dTAxcUxWaGFxaUtZN0NaeGdERjE4QWtkR00tX3Nqa3h4RzdyRm1GaFpiUQ?oc=5",
+   "data": "2026-12-18T07:30:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
   },
   {
    "id": "a1s6py",
@@ -1845,30 +1869,6 @@
    "data": "2026-12-17T13:14:00.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "19wlqha",
-   "titulo": "Atriz de Peggy em GTA VI rouba a própria scooter no jogo e a reação é hilária",
-   "fonte": "MeuPlayStation",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZWo4OVNQaWhiRXZDX25HaVN2TXhSa1Z4WnZ4VEc2UmVOMHg5ZzBrZDlPS3BPZGZIQmdZdUlFbWktbmc4b1F5eEFUX2djUlIxWVlzZnFnVDlMV0FJYXRiSm1Nc0ItcWNuWTQ2cmVOUC10bmxISFp0VzhueGZGVXVKaVlPWmRkQQ?oc=5",
-   "data": "2026-12-17T13:07:21.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "yki15f",
-   "titulo": "Controladora da Kraken aposta na tokenização para ajudar empresas de capital fechado a captar recursos sem IPO",
-   "fonte": "CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUkt1OVEwbEJaRE43dmUxS01ucFAwLUY3TnJ0Q2xTRHNCT1FER1QzU3phMHlRVEdKeHFGMU5aMW1uVEpNcks0eGQ5bGhNc2dmQlRfbG80NTVBX2V2WkNXTzVFTjlsc2JiWWxzb0VlSHRfSUdaX3RMRWtyaW5HRWRSa0drVl81Qy1Idm5VdDZ4LUJXX2xOckFoNVVNNFVMUnQyQUVSTUs0SkpMekJnY3htUmhELVhfRnNjaWxYQVFPQUlMWG1FaDRmRnI5SjN0eWcwRmdVZHdEQ1d4ZmltdWZ6X3dYY19vVGJqbFE?oc=5",
-   "data": "2026-12-17T13:00:00.000Z",
-   "cat": "IPO",
-   "empresa": "",
    "score": 6,
    "marco": false,
    "avisado": false
