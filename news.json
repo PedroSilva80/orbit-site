@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T16:00:35.795Z",
+ "atualizado": "2026-12-18T16:30:33.442Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-29": 1795946430659,
@@ -67,6 +67,54 @@
  ],
  "itens": [
   {
+   "id": "1k7vm8l",
+   "titulo": "GM anuncia compra da PACE no Ceará e aporte de R$ 1,4 bi",
+   "fonte": "Terra",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWENYVzJmLXNseGlDWFVhVUE3VkJMMTBKSkNfalY4M0NKWGwwRDFJR0Q4SlA4TmlNTkY0VFM0aFc3NzE1YW1od2pVTTRMVXUwR3pHeUlaTzA3blh1RzFGaDFrcEpSQVF3QnFyR1VIRkpLZ1lOeWRwb1ZkQlpEZ0NuRUlDUzZwdHFXUHVOLTliTFAyOE1oSkFzdUhVNk1uRlAzS3IwVjhvaDZZUzJpRTBBZi1mMXZPc3k1NlcxOVg1NTlmak9PTzJpX0w0enF3elQ5Z0E?oc=5",
+   "data": "2026-12-18T16:10:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "hk2r0o",
+   "titulo": "Google investiga app chinês de 2FA que promoveu uso em órgãos dos EUA e sumiu da App Store",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYzZ0OWhkNlZYUy1rTVVyQTA2MWdZeEhqNWYxMFhFT19mTUVFS2Y4QWxjcERta29lblJhNHhTRDIyc0RBY1NveWtUbnlwMEFMY0VnaklkaURndFdQZDU0NWRlRGhMOGw3NHpiZTZvLVJJY09HM19sNVR2ZE14dmdTanlYY2xQNGhWUk53Vkd1ejNpdkxySTU0dEpLMG41VmU3Vzl2MkhEMVZLU0t3RVE?oc=5",
+   "data": "2026-12-18T16:06:33.000Z",
+   "cat": "Risco grave",
+   "empresa": "Google",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1welwrk",
+   "titulo": "GTA VI ATRASA GRAVAÇÕES DE 'TERRA DE BANDIDOS'",
+   "fonte": "24Horas.pt",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUDNZb3I2MWZBSWY0V0ZJdS1vR2pzaVZnYXRWUDJHdVRrRy1XMElSWmN0REFqc2I1aUlOM0dEd3FObWNlRkhSZkFIVUVDYTBIelJzUEhsdk1qeG1ZeG9YZndSYUNMTUltTWxjVWQ3SFVpUlJpTDRhVS15UmIwRWlDR2J3UGhVR2t3SWgtSg?oc=5",
+   "data": "2026-12-18T16:01:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "fvabh8",
+   "titulo": "Replit compra a Cline, de programação com IA, em sua maior aquisição",
+   "fonte": "Paraíba Business",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTUEyWEtLOVdHUXlSMHVhU2lTMkR0ZDlGeEVwTkk3ZEVYWjdOTWpoQmVpSXU4S0FoVVBmMVFJYzg1aHMxMXhBZWE1OWVHVHJVa3p4Y1N4OE8zOTV1VDE1WDYzUlplaFVpQlMxdnI0VGh2Z1p2eG9VRE5CSWZjM1hUcl81WlhCTi1yM3M3QXVLN2drbWM2OGsteUF5YWlmME0?oc=5",
+   "data": "2026-12-18T15:20:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "ufn0uk",
    "titulo": "Google lança Lyria 4, IA que cria músicas de até cinco minutos",
    "fonte": "Fast Company Brasil",
@@ -87,6 +135,18 @@
    "cat": "Lançamento",
    "empresa": "Google",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1wdotbu",
+   "titulo": "Fim da escala 6x1 pode custar mais que todo lucro de varejista da B3; veja as mais e menos afetadas",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMHo1NDkxcy1ONnZmalkxeU9sZDhLdS15Z2ZjUzdqTkVJbVVnOVI2MGRNclRNemNCenZ2cFdEQlJsRC11ZG9XQTBURnBfWGptWTVMTS1YR21uSmJ0RUR1MWs1TmZILTJmT3VrOTVSbTFMVTVwSFYyM213anJHcDRSRVlQYzZoZVhob3JXLWZndjhJSHFRZDRMZHhzcVZpaHZUZjNjTkJZVkYxYWM3WVNNcjFOODZ1cTQ0aEFwSkZ5Y2drMDZFTVo4NGFaUUZHME1Xc0hwYVhsaWI4UTZ2RjVCV21vU1M5cExGeHR2cXRLMWxTeTc4QmZERQ?oc=5",
+   "data": "2026-12-18T14:59:01.000Z",
+   "cat": "Resultado",
+   "empresa": "B3",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -1809,66 +1869,6 @@
    "cat": "Resultado",
    "empresa": "Apple",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "k5bytj",
-   "titulo": "A Alemanha aprova uma série de contratos de aquisição de armamentos no valor de 22,2 bilhões de dólares.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV0w1c0FBdmpRVjUxZ2ZmaWlvUkJCejVKT0ZXSGhBdGo3N2ZoaGFPMFVodVBuaVJzVlkyUU9UTFhpRzVldzNnMzZna0swUldMUEpaSERHeDF5dUJHV2dwX3ZLT3JJU3Y4bl9qNF8xYVNMVmN3N0dGM21Cb1dwYUZzQi1Jd0p6UExfeDl3TFc3RTZRdw?oc=5",
-   "data": "2026-12-17T10:14:36.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "6hzzz4",
-   "titulo": "Gemini Live Duplex 1: Google lança IA que vê, fala e ouve ao mesmo tempo",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGctQ1ctV1V0UC1FVGlCdnNFSDNtMW1wV1pWTmVPbGVSUzNjOHFaSEwxVXFkZ1Nlc3VDcWZ0dzZNOTQ2YllGeWRVVmdIRUQxT05WQmx4Tl9iR3pRLWxnOVpaMlRPUFlfTXctSXdQX1Vrc2czQUM1c2syNzVTVURmaTh6ZmRRUHZWXy1SRzFqSWxZcUhQQ2RDdWRjM3FIVGc?oc=5",
-   "data": "2026-12-17T10:13:15.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1063h04",
-   "titulo": "Com R$ 6,5 bilhões sob gestão, Fator Asset mira nova aquisição para crescer no crédito privado",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX3lKcmFZUS1nOVZmOUdoelZHUnE5RVJWLURHX3ZXQk9iQldBZGlKRmh6SzJJSnZSdDFNWGNUejI3RDNrSVhKaWwxcW1FMmxqOGhQUnFncG5ZdG9pXzJydmpzVF9oZ3c3Q251b2RUem5SSVNHRHdVRVJTTGdVZjNFcFlRZ0kyQlJhTGM2R3dEb3BoaXpxMExSeGYyMUxrQ24zVXhaTXZyOHp1MHAtbF9iOHBXQ01feWFCdk1aMkZpa3NYQQ?oc=5",
-   "data": "2026-12-17T10:03:56.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1cp89l0",
-   "titulo": "Apesar de ser o maior lançamento de jogo gratuito do mês, Path of Exile 2 não atingiu a meta de jogadores",
-   "fonte": "IGN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQclRRdHJrcGR4UGpZS3liZ0RNVmEyM1RqMGw0RGhUNEZid01PbWRfa3J1SEZaN3hoSm44TUFKRjR0ZDhzZUZBM2FrdHFiREo5ckxDMUJjcjBiemJDX1l5Y18xc3RFOUpSTzJZRnBNc3hIQTh1eG5pc2Y4WVZVVmNoZWp1a29kT0lUV2VGcC1ZMTNsemZ3b3lRaDZ6YzNWUngwSGZaNDB5dVoxUFh3ZTFybUVqQU1WVDN6OVM4ZDVlUzFSZDNvb1pIcmNGNG1lNWVnNE9mYk5uZFRwUQ?oc=5",
-   "data": "2026-12-17T10:03:22.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15513t6",
-   "titulo": "A HD Securities estabelece um recorde de IPO de 5 anos, atraindo mais de 16 trilhões de VND em subscrições.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTUszblJsNTZnYkhDRWkzR0NHc1JZeDZCZVN6T3JHNVM2S1U4Nl9GZDFlMHViV01LOHVuWmgzd0QwTFNzbWk1dG50eFFFcXB3cHFRQVlPSVhTM3RmNnNrNlRnMnVYTlVNYnRLX29qRFp3c3h1S1UxRWdDUXN1UlVrLVJKWVBjVTlINU1yak5OYXhMVWFfQmQwd2dFQQ?oc=5",
-   "data": "2026-12-17T08:21:49.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
