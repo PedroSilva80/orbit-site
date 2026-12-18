@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T00:00:40.620Z",
+ "atualizado": "2026-12-18T00:30:28.567Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
@@ -435,6 +435,18 @@
    "avisado": false
   },
   {
+   "id": "1p1po0b",
+   "titulo": "B3SA3: Cade obriga B3 a detalhar preços e custódia",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMHhVeHdtRXBjOV9ra2JVWV8wY0I0bTlvRE11WnFzS2I1Um5lcDVtUU5MS3BWdHJmN1pCZEozTFFybEdseUhlaENPTFUxaHZtVXRodXBUVVU1enRTRmpoT3AyY0hGZUFDVlpZOTlWRWNad0YxOEV2clN5d1ZfbjQ3ZXNram9hcE9WbjBLeGxUdjQtWHd3NE5xdEFteGE?oc=5",
+   "data": "2026-12-17T18:20:57.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1abtejq",
    "titulo": "GTA VI e Zelda impulsionam recorde histórico no mercado de games...",
    "fonte": "Combo Infinito",
@@ -793,6 +805,18 @@
    "data": "2026-12-17T14:49:54.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ywtkij",
+   "titulo": "A Gilimex (GIL) prepara-se para mudar de nome e revela planos para uma oferta pública inicial (IPO) da sua empresa de parques industriais em 2028.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZnRfc1VGYVJPUTFIMERMcWcxa2NWbmxaV1ROY3NfMW1XbDhFQ1dBaEhkOGZ5eHVHb1hEMmZ1UXgzcEgzOVVHY2gzMXRTeS0zX1p6eXZjTGY3MEEtV3dabVBvR0c2a2tzVXZEWEtaRFJ5SWtaOEVKVDRUVDVhSlN0cDkzMWpBYmp4bE10X0gwM2xQSjllWmFIVFlJV2xDOEVYdTFtVEtjcmMwbXBJNkZr?oc=5",
+   "data": "2026-12-17T14:43:01.000Z",
+   "cat": "IPO",
+   "empresa": "",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1853,30 +1877,6 @@
    "cat": "IPO",
    "empresa": "OpenAI",
    "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "h5exe3",
-   "titulo": "Marcelo Pimentel renuncia ao cargo de CEO da Pernambucanas; Ernane Abrahão assume",
-   "fonte": "Mercado&Consumo",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSkc0Smk1cHY2Z1pZSnQtUV9NVDJYbnRtYndjN294X3FMaWw0MzhKMER6c1hoYVBXaEtVYXJ3SVZ6N0lxT2liSW9Wd0xxeElscUdTX2xhMUpYcm9qTkxsV2dxTDBBbkhwNTROUUZray1IUHpZSlVSUmpzeXA2bGJoSEZIblp5MDZ6aE9OWDRIdFU5SFVQajF1RG1OZ1lObWJYMkFqTTM3eG5KUXJZXzRJWno1RWoweVlGdGlJYzh1T2d5ZFlYMkJmMmZn0gHPAUFVX3lxTE1TckZPb2hpdWZ5OHViaFpsTFZiclRkN0JPb1h1ZFB1TVNST1R0MEhJRlp6ZVJaR1dfMzF5TFExZFljcVFFeThESHBqenBRQ2xJWTFnU0tULUZXY0plTjVRYmR6aDY2NXJuT1N3X0Z0clhTLWN5M3daTnZEcjlqWjFpZUV0UHFqdFJXbDJ0UXZTeFU3d01DS1k3MUloUUlOZE52NHZYMFhWMnk0Zlg0YzREdGNwR2dNdEV1S2pGcVFPemZSdnlqb2ltWUJMeHRjaw?oc=5",
-   "data": "2026-12-16T19:07:09.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1j7wnli",
-   "titulo": "Google lança o Gemini Titanium, seu modelo de IA mais avançado para segurança cibernética",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeGp4N2c4WTZvekRndjBSYUFGd0tNTGhFaEpaa25mRWZ3OWI0N18xZVl3aUswY2VrVVFZaEM4UmNOY1EzRGNibFZFSDE5UkdoTE9HWm5TR2tjVUw0bGtXeC1QOG5iRnY2UGVfY041ZnM4Mmd2ZHdGVVExbFhRaVRUNEJodXVzU2laRW1HX1BmaHBTQWFRS29sRDNCLUJiWnJCVlZNTWt3R2NiV1dodHlQLWlkWXNPUGFxcWtFdDdTVQ?oc=5",
-   "data": "2026-12-16T19:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
