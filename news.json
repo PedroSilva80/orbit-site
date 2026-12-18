@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T12:00:37.501Z",
+ "atualizado": "2026-12-18T12:30:33.115Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-29": 1795946430659,
@@ -67,6 +67,30 @@
  ],
  "itens": [
   {
+   "id": "1qjo6dh",
+   "titulo": "Brasil fecha o ano com recorde de 15,3 mil empresas em recuperação e falência e R$ 250 bi em dívidas",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ1FjWHRUcGNtMUpTaU4xTTBRQURxNE1id2tQcUZkWWtOLU9tbXNhQUdISVc5V0pDQndHckVEX3BtMzRkVm40ZzgyQ0NQeWEtUjFzNTVxXzJKUzZmM1c2YlkzZEMzOEhQd0JHaXVrX2N1Z1BfcTFoNC1iUFZIbEQtV3hLLUtUQ0Y5WG9xdTFVS3VWeXVE0gGaAUFVX3lxTE1jZDdxQnFtVkJNWk1xcmJFY3pDTE5sd21rWUVMY05PcjRha0t1cEdYWkl6ay1MMVlTWHZob2hZVE9QWUlBUDFYa3Bsd2taNkJwcGFiUFIzME0yTXhTYl95YVRPQUxiSDZja1hFTnJZWnNEUEowV1VmWXlCT0dydzJnZVBaWndFODM1dGxVMWxjMUJZeWtlZEMybFE?oc=5",
+   "data": "2026-12-18T12:10:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 7,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "8x6bm7",
+   "titulo": "iPhone 16e cai na Amazon e fica 48% abaixo do preço de lançamento",
+   "fonte": "Oficina da Net",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNE42bUZ6bkRtMjRIWXZnblAwWVd4ZzRmVE9NbjhvTkkzSEhEN3hpWnIzNEx5bk54OC1ZSm1USms2OWdKSDVzak1NX3g4S0FWUzE2UWV6NlpESkVfNmk5S2czM0NkRzM4UlBvbUJSbTVyVXJCSXZLZm9iRlRQLWY4NdIBhgFBVV95cUxQTFdvQ2E4MG81OW5aSFdpQjNPSXo3clNQVGw4ai1oamNycXlCN2p4SnQyNG56YUlIVHNBSlJqYnNzYm5vQVN3Z3NmX29EVVJFbkEwSGZNa1ZEb0UtMzNEdjdqNFkyME9IdjBlUktxamZWdGRoekdKelMxdmR5SlRIZTZDclNGQQ?oc=5",
+   "data": "2026-12-18T12:08:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Amazon",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "14qaq7m",
    "titulo": "Três principais índices de ações dos EUA despencam enquanto Anthropic contraria tendência, supera US$ 140 e atinge máxima histórica",
    "fonte": "TradingKey",
@@ -75,6 +99,18 @@
    "cat": "Movimento",
    "empresa": "Anthropic",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "jpws5b",
+   "titulo": "Com meta de chegar a zero espécies ameaçadas de extinção, MMA lança ferramentas para ações de conservação",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQU82YWVId2o0RHdyd1B1THpzUkhxTWFmNkFoOWZ3R2VkQkg0TzNHZ0pwQk4wcGtCTUd2TUx6dGhiaXhkc29mSjlON1pkWjlJZW1ydGJYRXdpelp0dm1sMlNxRk1VSHBPRWRHRGxqVlVhM1lVZEsxRkpTS1FDbGk2TlpOQnBPb3ZvSVcxUS0tcWNGbkNSaEN0N0d3Z09UdEtSXzFkU2xhZXo0cWQwSm5kZHgxdEFiU2JISTMxdnlreHVLUDVlU0FOZDUza1hNemVXaFEzaU1BR1lSUQ?oc=5",
+   "data": "2026-12-18T11:57:45.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1835,42 +1871,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xqyysh",
-   "titulo": "Ibovespa quebra sequência de baixas e sobe com impulso de bancos e petróleo; dólar vai a R$ 5,77",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yb01ndTBNMm9VSjN1bFVPR05OWlRlMXJvWUVDQWRoQmdKX3ZmcWJYR1ZURGhKMDEzZjFYWV9yQ3JnbzJVc3Zsc3o2Q244aDViY0RFZHhzQm9lTkhuX2ZuZmdTR3BHZ1BHNjZN?oc=5",
-   "data": "2026-12-16T23:00:55.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1dmr3lb",
-   "titulo": "Meta lança Muse Video 2 e Image 2, com clipe de 30 segundos e som",
-   "fonte": "Painel Político",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQllzY0tGLTc2Sldxd1dxbVVrN1c4ZkNyQ0RobXRzUXRQMDFQRk1qNVJOVklROVhGb0pJOS1lcTFNcHBRUjlJNEZ3YVh4M0RCdzU3Q1NzY1ZRWEIwR0l4ampLWWV1TEhldDVFblJxY1BtbmMtUGNTQmVfd3pHOS1FM3kyNXZPdFFOdEdPbU1JWEE0ekVoM0E?oc=5",
-   "data": "2026-12-16T22:56:45.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "10g4alq",
-   "titulo": "Procuradora de Nova York abre investigação sobre relações de CEO da Nvidia",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa3BRQWxIT24zbU5Sek5CSjF2N1JPZEJSNWtDTHdkd3hjUzNrRG5RWXk3dnVUaEdDZmxHRHpxclRNQzB5eTNXMkxfaFd2Uy13V3FTVXZ4YmYxNnNWem1PUlU3a29Xajh4aEVvd2R4ckZKUGtPMFl6YlE4ZnU1OHdGOGUtOWR3VEhweXNoQmZOV202NW9fZUZfQ1dIcU04c19mR2lDSGZOUFBrMERZdVJZd0Q3dDIzVzJtVDZBOXlLbw?oc=5",
-   "data": "2026-12-16T22:54:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
