@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T00:30:28.567Z",
+ "atualizado": "2026-12-18T00:58:33.936Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-28": 1795860032584,
@@ -74,6 +74,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ujdtfj",
+   "titulo": "Suzano conclui aquisição de 10% de participação em projeto portuário no Espírito Santo",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNXNGXzhyRzA5SUhRXzAtc0FBQm5IM29GZC01Z0w5cWpndWhCLW9ZczZhWmMwY3o5dXNBdG1hWVZVQVZjQ3lNZ1lJWHpqal80cjBNQl9RUkZLZTl6WlUzMmktRUFiZi02ZnM1SjlDTm5VUVdWVWlPbE9UZ0dPQzlDWVYyYnFPMWQycGxKTHR6aV9kVklhWnF1blFXSmlpS2N1aDBWSjMyZkVFaWVpbk5OcjJnRkNwNHV3aXNOUW9DdlVVbS15b0g1eUJLOGQ?oc=5",
+   "data": "2026-12-18T00:40:16.000Z",
+   "cat": "Corporativo",
+   "empresa": "Suzano",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "16hmcha",
+   "titulo": "Netflix e Fifa confirmam a compra da Copa do Mundo de 2030 e 2034",
+   "fonte": "NaTelinha",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdXM3Y25Zc2hMd1FOZkNvNHFkSkxzMmNhamxibGEtVDNHbXZacGgwZ2MtWGNsNHRESUpBd0t2bkFmNUVYRElsRnNuenYyb1Q5bjU0UEZXeU1odWQxWFYxQjZYRUEyVk5keEFuTGo0QjRSb3NPb0Itcklxd2ozandMRF81SjNiN2xqVTV0ZlptczhacjN0SEd6bmRWb2RkNzZBb0p2cU5xME9xQm1UN3h6amRpYTU4Yi1Da2htWVpSeVdoUdIBxwFBVV95cUxNZ1BuNEtscnpEZmlKbkc1V2w5Yl9qenY0X3N0Z2o5ek4yN2hjcmoxV2pNVWFYTWFsZnhoYnNXUkVWa2dlbFdFaklSRklVcmRRNE9rWUVJalRrTlpJWTlmZUY0UkMxQzQ2emFQYTJuTEljUmFLRHdIMDZxU0IwOG5YNXpMWHZQVVBjTFVPVVR6YW9yQ2hjRThJOUcwbE9qNjlDOG9aU0lsVVRiSG5YeFZBcS1fRkhhRFdwaUEzcy1CNzFYWEd3S21r?oc=5",
+   "data": "2026-12-18T00:30:30.000Z",
+   "cat": "Corporativo",
+   "empresa": "Netflix",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "wmihmv",
    "titulo": "Microsoft e Lula acendem o alerta. Ataques hackers e bolha da IA estão abrindo a porta para o prejuízo?",
@@ -1853,30 +1877,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1hcmqjx",
-   "titulo": "\"Nova Raízen\" estreia na bolsa: o que muda para quem tem ações, debêntures e CRAs",
-   "fonte": "InvestNews",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZHVFdXNWbGNONWFIVjl3bXpGVWZ5NTNHLVBYN040aDV1M0dueXkxOXFOT0tPMjUwZVk3MTdIRmVCS1lFV2JPTGtiTGN2TVBkYm43TnNLeFQ4by1MMEotbEFOdnBSZ2JHTHB5TG9qWDdKb0M3WDBYRThYZV9tVmVKSDdTQjZOV1VWeFNnWU1UV0xmRXN3NkM2N3REb2lyekpqYVNlNmhOdkZSZHVHbUJWRkhXWGw0NTdHa3fSAb8BQVVfeXFMT1VBcFROdGJSbS1MMzZQazlvNlgtVEZ0SnIweFVtRFZLdUVGbUdKUThlT3lXWkdSQ1NIeTVmendBQjZHQnR6RVltRGFySDdDUDNYaFpJQ2taMHc4Zm5wLTJ2SkJwZlQwYVZOeUhUNDVOUUx3dXh0QkVWTndqVnQxLW5ORm5LSnRUWHFLcjRIRjB4TDlRazU5TXlrQmVZQjZ1RjRHX1Z3OUo4RjkxS29haXV0N2l2dmpvUERsZ1pJdms?oc=5",
-   "data": "2026-12-16T19:20:01.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 7,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "9jhf0m",
-   "titulo": "As negociações da OpenAI com bancos por uma linha de crédito rotativo antes do IPO enfrentam cautela de alguns credores",
-   "fonte": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2RDTEItRlZOdUdqTnlQWTdpdFJ3eHJxTUgweUxCVGwxUEpJVlNVdTU0a2loTDdnWlZIOGNNNVNZUkdJTnBqbGNFeW5SZDl6R2stRFZjSlZ5ZTdoSHNPSFU1U2pTZlFuVGhoVFplSm4tNDhpRklfUG5EYmRyUzBYZGRtdjlmc1dnMUZrYkRnQ0VvNE16RXdv?oc=5",
-   "data": "2026-12-16T19:18:05.000Z",
-   "cat": "IPO",
-   "empresa": "OpenAI",
-   "score": 9,
    "marco": false,
    "avisado": false
   }
