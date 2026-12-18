@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T10:00:41.519Z",
+ "atualizado": "2026-12-18T10:30:36.137Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-29": 1795946430659,
@@ -99,6 +99,18 @@
    "cat": "IPO",
    "empresa": "",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1vll4es",
+   "titulo": "Nvidia dispara enquanto Senado investiga escândalo",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNWNkbWVla0g2Y2RjNWtBQ2pNQzRIWWVBSjg4SjBJeEo4ekU0a2pqWVZsVks5bGpaUGlsWFhIenVzVUVIU1g0djhpVTZhTWpKYlVsZlAtZS03UWJseGVKNXpkeU9FZ3lHbjdQVGhic0QxZ3JVdzZncWZuV0o1cFNQLUZSbXF6YUN2Tkk3TlprQ1g4eDVMLXlFWm40OWFYcWxFMjAwXzV3OHh0SGp20gG7AUFVX3lxTE1PY0NyU1o4VVp2LVV1MURlUDhyVXNMSUZMVENUWDBHaEE4OUEwN1NXMkxhOG1wNHF5VkhfZGg0SnpXUXdldXlvTnROdmdGNnFYd2RPZTZmTXBsN2EzbEJyMkVXTHUyNUZKQ3Jja1JCOTlkVDBYNEk5WFBSUE5SbFJFT2I0aWRhSXRvTUNuQ2hTMnZiekVvZ0dzRjc5V0NxVW1ja0IyODhMb3RYc3cySHM2QURHZm54c25DMHc?oc=5",
+   "data": "2026-12-18T08:00:01.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 10,
    "marco": false,
    "avisado": false
   },
@@ -268,7 +280,8 @@
    "empresa": "",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797589836137
   },
   {
    "id": "1n2uss2",
@@ -1856,18 +1869,6 @@
    "data": "2026-12-16T21:37:00.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1v5mm2g",
-   "titulo": "Cade abre processo contra a Meta por barrar IAs rivais no WhatsApp; multa pode chegar a 20% do faturamento",
-   "fonte": "EpicGeek",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUDVETUo2ZzJXb0tUQWtGUW1raGNpWkFBZlNxekNFMDlaU3hEWENWNndHU0VVejd3d3ZSeVJ3ZXZCMm9ZanphN1NEeF9wcWNKb2dXcjFENkxaRkV0bFc2VkRoMGdlSkdweHVLTktDNHVLV0lPeE1ObFpGU3JtZGFBYXkwcDRubWUtbUE?oc=5",
-   "data": "2026-12-16T21:20:00.000Z",
-   "cat": "Regulação",
-   "empresa": "Meta",
    "score": 6,
    "marco": false,
    "avisado": false
