@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T19:30:34.589Z",
+ "atualizado": "2026-12-18T20:00:40.738Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-29": 1795946430659,
@@ -67,6 +67,54 @@
  ],
  "itens": [
   {
+   "id": "179hfoe",
+   "titulo": "Secretário de Vale de São Domingos participa de debate sobre regulação do SUS em MT",
+   "fonte": "Canal Diário",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeWRYWGIza21rTEZpN1lfa1l2MExDek9Uak0wWHlUTmNUTzlHWDhrMUoybGsxV05OekZNeFZGZW5Dc1FaM1lHMWFBQzFlQUNDZXVkdGJucTFiODdrTU5kTTdERzJub3NEZjdRTENTcjRGWGRLbFJMY2JnMTdteDhqbXJsRUxIOVNlX3FUT3ZhWDVjeHRvSTdSeDlzcGRQbWladFc1dmR2RGU2QUpJaW9wOGdsR3Y0U1BITEE?oc=5",
+   "data": "2026-12-18T19:43:36.000Z",
+   "cat": "Regulação",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "oy20qj",
+   "titulo": "Google lança Gemini Helium com foco em tarefas cotidianas e economia de tokens",
+   "fonte": "MacMagazine",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVGk2N0dmSm5JcWc3MENOOV9mLXJLZ2s3NFQ0VkdNZHVvQTRNRmQtYlJVMEdzWnpZSXkxWnNxQ0ttOE1sRDBjbmlPUGNjY0xFZ1RvclN5NXpmR3I5ZG9SZ1hvNlNseHFUX1M2Ql9NWnJLZkJEQ252TGhDZGtmY3UxUkZ5ZW5VNFM4d2NBQmFTVmVISU1STWt6UHdsLWx4eXFCdVJsUUZNR1UzNFlZOWRWOVRKa01FaGNocHFhZzRCWQ?oc=5",
+   "data": "2026-12-18T19:39:32.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "7x6z9v",
+   "titulo": "GTA VI: o jogo adiado mais uma vez... Vê o novo trailer!",
+   "fonte": "Sortir à Paris",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdU40YnNDcnpqc3B0UklkdG1yT2NjVThBR1Y5MUZLd2tSci1qMjlva3JNUVhwOURiVUJwNzFaNk42SzhqU2xmaTczUGdET29BVHJqYTluZWZ2YzQtWUlMbV9PMi1xQ0xtZFJIZk5sekU1dUNKLVdVak1NN0tCemQtNncxNUlSaTVQTGpBeWY3SGd3QVM3UHhKSHVnNUVlZURuV3pKd0h4b0hyR0phZHpPLThMYjR3RnhlN3R0MWV4QzMyX2JDS3NQYkhMaW5WZGpLV0g3VnZhSjF0TmpEZ1ZjeWZMTXh6UUk3SzRXQnpn?oc=5",
+   "data": "2026-12-18T19:33:19.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "10jqrj2",
+   "titulo": "Google lança Gemini Helium, modelo de IA que pode reduzir custos de programação",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOTNCRTVUdVZfY3Z5MXJfOWV3VjdxOTV4SklUaDRwU2RYVkZqQkwyWFJDWEtQd2xJUlBjSW9IM2EzazdCbXNRLWYwbVdKVnFLd3psYzdITVh5WmZCRHJUdVBhNGwtNVFnWGxiSU1NaVNhX1BQZWw4MkNaR2ZSS19Ua0EwODNaeTlxNGlHT2VvbDlaMWRfaUxfVkxTblRqSjVyVFU4Vlp0b2N0RFNJUmNMTURxOVhoTEtHU0xwSWhIV3hrLU9maE1CSVFxWQ?oc=5",
+   "data": "2026-12-18T19:28:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1dze1va",
    "titulo": "Após um mês, GTA 6 mostra que é um dos melhores jogos já feitos, mas ainda é um videogame",
    "fonte": "Estadão",
@@ -111,6 +159,18 @@
    "cat": "Lançamento",
    "empresa": "Bradesco",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "6d268r",
+   "titulo": "Petrobras reforça apoio a iniciativa da CGU pelo combate a fraudes e corrupção",
+   "fonte": "Agência Petrobras de Notícias",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN3piRl9iQlhXZjVFZnNqOGVnWHl4bHplNnhXc3FESkY3d1o4R2tuZHN4SnM4OGxjSjNLaTR5LWlucXVPV2h6NlhQb0Fnc2pSVzhaNGlmTU9uNWpJbVlWc0loZ1RlWEpzTEkxMUpSZk9uUmpSQUxJTUhjSEx6ZUhJbXhBWjJOYW5KLUphd2RSdy1iaDZ4RzJOSnV1UHBYaFV2Zm1BN2ZMWjhpeXpPcVpZSmpNVWxxc3ZoWVUxcXA3bWRHbHlzQi1IX3VxOHVzQnhab2RCWmpuUVlXdw?oc=5",
+   "data": "2026-12-18T17:40:14.000Z",
+   "cat": "Risco grave",
+   "empresa": "Petrobras",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -1810,66 +1870,6 @@
    "cat": "Mercado",
    "empresa": "Copom",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3snxvn",
-   "titulo": "Petróleo reage após renovar mínimas: Petrobras (PETR4) pode acompanhar?",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUtuSnZSb1hKV1NRZE1raE1TOHVTMmxaM19ta3RRb3h2amlfeGlFVnl4RjQ3YzR3UHNubk10R3U0c2hiM1JDdEJ6NXFaY0ljclltS1V5bzdya3JkT0lmbEpXc0lIZ3VnNW92UW5fVEgyZlpVdGFacGxTQVdGSmppUkJDTnZ3THpEbmNkVVFJdHhIQ3dBNV9idFRkcWo3dTZZVTZJYk9fU2F2Z9IBrwFBVV95cUxQU3ZRTWROX2tESThob1lobmdPU3dCcnJiNEVNRFJWbkRvbVRXcEJIUlROSFNPLXB4SXJSdDVnUmR2ZFVaemJZaUVKN1VxZE44cVR0anlrUzF3OC1jdjBjbFcwQmVEb1pJZ2Z6LVI0N2h0RFNDMUxXMnNwWnhCMldEQjluRHBKSTZJek9RYmJGZjk5X04zX0JRR3NIeVMtc1EtaWpUSnFxRFVtZWNxZkZJ?oc=5",
-   "data": "2026-12-17T12:26:37.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "qxb08t",
-   "titulo": "Por que as ações da NVIDIA estão disparando hoje?",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSmZRLVE5MXNxVnFrakZsVFdJOVMzSHVQWmpfV0tNQjNvb1dURkdCeUYxSTZWdU8wZENMdU9Zd1NiaTRZZlRxREJTN0k3NzA0OUNXbWQxUHVkY1EyNVlTTTVyczlPX0NwOW5BcVhVcl9oMTNDQUVRRUxFQWo5dzBtdG5pU3JyRlNsTVZybUxwODVILVBLT28xYWhSU05xZ3ZLR0M5enBfYTAxSFp4a2c?oc=5",
-   "data": "2026-12-17T12:21:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Nvidia",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "14nuepv",
-   "titulo": "Polícia Federal faz operações para investigar fraudes bancárias e venda clandestina de medicamentos em São José",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPeGI1S2FxWDJmWnA0bkx0S3lKUEFVekpUOGI0WTBkdWdnX1h6anhacS1EcnZ2eGRoY09jdVZqUHhFSzJ1ZUZMUFBiWE9JMDI5eEVpWVJhRFNNRjFoY1NaeEhyUTNSMVRLaXdyNTJicWVBYzd1YXdjeVVFM0dwLWticlktTUkwT09nMUUtbmtXSldwZjNsclpOb3JfQk5OVGJOWTVWT3hGSE90b1VmeVRGZ1lTNnNnOFJEU2ZSalNZeWpoZGdiWEtQTFFEcDNxOEs3VXNQRElIRzItbjkwTklvUkVyTXZSUVA4ZnEydnFUcEtxdkVOb2J4Sk0waElralpkV0JYU29TV1ZoaERyczNnYtIBnwJBVV95cUxOdC0zNzdtUTZvcUtQbmRmaDY2dG9oQWNhVEFXSW5EdFZ2VmUzLWFLbkpfUURBTjVLcVd2c0lfeVRReDRvUzBreWZia21OdkxoYnFuYmVKbmF5UXZiSkVjOGQ4eW01S1FKNEJqc3NESWM3S0k1dWo5Q1R6UkJvNlJ0NE5naXFjZE85TThnYTB0VXRodHY4VFVBVnRWOGYwaTNFZTJPU1VMR05GMHdiMHVaTjlrUVMwNUUzUndJUTBSU1ZNQk1Zamo0UURsdDhXVndpX0w4NGUxM095M1d4cmlPWW43U2xLYjQ5WFp0TUlMbTZnRnZTWmN4bDF2c1A0ZnZXeFlNeVBwMktJUkRadmdubGxhOHktWUNtcWJaazJPUQ?oc=5",
-   "data": "2026-12-17T12:05:45.000Z",
-   "cat": "Risco grave",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1v480kv",
-   "titulo": "Amazon lança Echo Time no Brasil por R$ 1.499",
-   "fonte": "Jornal de Brasília",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZldCdWt0SEpKX3p1WnZPX1NtWHZkcHhBMzE4aEpSVWR6dFRjS0M3d1RGblJreHdXRUtXMWptRWVhR1NiTVNabG1YaTVQeVlpQi1OenJjcW9Ha0VuNi0zV2FyYkxWNndPLXUzLVJJbmoxdDRQQmw5SDNxbnZIY1BESEV5MkpxOXE0RXpGMTc1cnk5TXR3ZmV4bmdGMVd5V2NYNndtRmV1ZnRDcklH?oc=5",
-   "data": "2026-12-17T12:04:43.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1d7k994",
-   "titulo": "Dólar opera em queda, de olho em relatório do BC, petróleo e cenário fiscal; Ibovespa sobe",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50LVYwVFNteE9ZN3c3T3ltMFJoZnd5QTlpTWZzVi1GSlBLdTZVWUhQM2FUVEZXVnB0Z1U4WTVla21hSDd3WldzUEFSWlJ2UmY5b1E1YUhYMnB1Y0JQYXh6OVFBWm5SWk5mX3RDOTVpQXRlaVRfdUFIdNIBhwFBVV95cUxNUjNvSnp0djJOZE5XTkRUR1BoZG9OZ2NweWxJNXoybXBQbFlIcTdRaTl2UWNoQXpHOU41elJUQmtYa215aGFvc0ZIRGt2LVRwYkFVS29aY044bGs4c3Q2eGUwOTNPNmJ2aUhtYnBDdnBkanFCakhfVmllRVBSNkxMc2NVX2NBV2M?oc=5",
-   "data": "2026-12-17T12:00:23.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
