@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T18:00:36.624Z",
+ "atualizado": "2026-12-18T18:21:36.584Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-29": 1795946430659,
@@ -158,6 +158,18 @@
    "data": "2026-12-18T17:04:00.000Z",
    "cat": "Mercado",
    "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "14t4hg3",
+   "titulo": "GTA VI no Xbox e mais: confira uma seleção de jogos em oferta agora",
+   "fonte": "Olhar Digital",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVV80WUZoMmp3WTFNZFdMSHR5QjBZcFNmOC1rUmVfdVVKbmZqbmNOQUJ4UTlOeDYwMnltMHFUTHJEaTZtMHlVWHhyaWpqMDZOcXdPWWcxc3RiSkgwT1BDX3VzTHlVTFBhLTh5NGQxVkhmdG1hWjluRFlmWFRkek95SW5vMF9hQ1R4VWo2UFFGbkJybG90WktjWlBLbThKc3hsczNwbGkyRnFLemVHUTFnSHM1YWo?oc=5",
+   "data": "2026-12-18T17:03:45.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -606,7 +618,8 @@
    "empresa": "Nvidia",
    "score": 10,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797618096584
   },
   {
    "id": "a1s6py",
@@ -1857,18 +1870,6 @@
    "cat": "Lançamento",
    "empresa": "Google",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "4ayae8",
-   "titulo": "Banco Central eleva para 67% chance de inflação superar teto da meta em 2027",
-   "fonte": "Canal Rural",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMkJ6VkViMVdFZVd5QXQxN0poU3oxSVRnSlhvbmU1blBFSUx4LXFSdWNvODB4aGpfaGZJZm9SaG1EXzktSkhoVWVrSVNDUS1HU1lnQWVCZkEzeTNCcnl6Nkhyak4wXzRGZDZvb095MU9kR3JtNFJQR3dEMFA0Q1lydzdrTWdib0NwTUpUUjZjbUhqemprc1htSlFyUmRjMy1MM3c2UU9aNjlYVWtCQnoyNzNiWmp3UQ?oc=5",
-   "data": "2026-12-17T11:47:32.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
