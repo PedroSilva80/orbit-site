@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T17:00:38.778Z",
+ "atualizado": "2026-12-18T17:30:32.632Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-29": 1795946430659,
@@ -67,6 +67,42 @@
  ],
  "itens": [
   {
+   "id": "2xtubb",
+   "titulo": "Google lança Gemini Helium para acelerar a programação e o trabalho de agentes de IA",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ09LQ3J3UFV3d2dSb09namVqdXY3VnJ1dTVxeWRZNXR2Y3NuT3F5R1NMODRtRkEtOTJlSFRjQWpSQUZUSjZ2V3NtYkdSb2dJV1p3NFBGckxOX1BiWnpxbDBDckU4NGJkcTZMd3hEV0JVTTZMSVMwbW5LUDctNUxJSjRMZEJCbDVJRjFOVWsyY0psN3NPM05PUlBEenBrMjUyZTBsRWQ0YVRQM1hiTkhvUjFLQzVwc240RlRTZV9HME1DWWdqQXc?oc=5",
+   "data": "2026-12-18T17:14:02.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "rlj95r",
+   "titulo": "Inflação acima da meta trava queda dos juros, aponta especialista",
+   "fonte": "Canal MyNews",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcXZZQVR3anA5dlJQXzgyOXByb1JfZDlCSDktOVRLbkhuQlV2YlNQXzkzOFZzS3pVUlM4Y25IdGJwYVBiOHI0SDJCclJpRVhaeEFTM0dWWE5FOXhab2VwMGZmQWVxNE0zSXAxclZ0cWxRTlJmdjRyNk9rX3lsOXlQQ0x5dWFVNTNaZFRaRUJrbmN6RnFTanpRQWxFeXE2TVBidFo1aEVUV1NVWkU?oc=5",
+   "data": "2026-12-18T17:04:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1bulv43",
+   "titulo": "Devs de The Witcher 4 estão ‘impressionados’ com GTA 6, mas admitem que não vão se igualar a tudo",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM2d1OV9NRFJHamh2S1JGeFVsZkVMYkpXbXBZODVPMTFrQ1BVbGQzMk9WZlQ2QkJVRUo4OVcyN2JlTFJ2SmhSSUs5amtpcExXQUxFMTFVUFhTT2o5aHlzQzdlR3lvV2JqdEtra0xRQmxHWWdtZnpadWlfaVk1MnNma3NlWnlmZFd4eWFPcGFqVDVNS2gtQXR1M1BvYzBGVG9MYWNvSngtTVZMVFpFd3RlcUI5LVQxMll6aEU0M196LW1jTlNmdW1PNmdOeGR5VmhUdVBF0gHYAUFVX3lxTE1HMmh6b0dLVjRXd2p3RjJhYUdjQUdrWDNrek02amxJYnRSUlhvTF94TG1RVGdPZkg2d3JTR3FIZEYyaGxfb3RHcHFNRnpiOUw3T3dPbmtyUWU1SlJtdl9aLTVQTm5pSkhrcTNoUmZJV1FLRmtTRG1jNnBzM0dOMFREbFBSUlNqcjB4TWtQSUFxZ2dTZGNxNi1iSEg0Z0prT0pXX0xjV2VxMjhldlh2YWVfcnl6cDFEM0RSUW1qZGVLbTJJSTU4UWN2NGp2ZjhoRFUyTDJLdjI4Yg?oc=5",
+   "data": "2026-12-18T17:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1go1roy",
    "titulo": "Policial com atuação em Suzano e filhos morrem em desabamento em SP",
    "fonte": "Diário de Suzano",
@@ -75,6 +111,18 @@
    "cat": "Movimento",
    "empresa": "Suzano",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "cs8hsn",
+   "titulo": "Google lança Gemini Helium para cargas de trabalho de IA em grande escala",
+   "fonte": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYnNweU14MzJsUERpUHJSa0I3c09kSHJpV25na0FrSFdBNW5NbzVlT3Z3TTlzRmh2aWt2dzFQczR2TE0wTFNBR3NrSG5BaGZSUm1GMzRXa2hFaUtJdzNIRUdLaWRFemYxOG9UaEllTmw2dXVMOHhFZ0hjYnVsMzNZd0JTelNSMFA4MlFv?oc=5",
+   "data": "2026-12-18T16:23:07.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -158,6 +206,18 @@
    "data": "2026-12-18T14:59:01.000Z",
    "cat": "Resultado",
    "empresa": "B3",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "8czoqb",
+   "titulo": "Nvidia enfrenta mais de dez frentes de investigação e processos",
+   "fonte": "Olhar Digital",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ0xYbUxOdU1tTkU5UGxuUjFyYVRyNVdHaFl0V3hkQ3NwNE4xRXhON0d2RjZRaEJxSVQ3TFNHZldMdWlQNmN2WDdUQTRVQlYtLWZEZXYtamdpQ1l2OTU1NjdLTkdNSHpnWXgxSjZWT2RyVWx2VXdtbVFkTmpxZDlWakVXbDRpNTBsWWUzN1gyVzBxUnVtMTlJX3VDVVVUck9UOVI4WHRoTG45VmM?oc=5",
+   "data": "2026-12-18T14:57:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
    "score": 8,
    "marco": false,
    "avisado": false
@@ -982,6 +1042,18 @@
    "avisado": false
   },
   {
+   "id": "8dnru9",
+   "titulo": "Figma e Adobe: o acordo de US$ 20 bilhões que os reguladores derrubaram, e o IPO que veio depois",
+   "fonte": "iMasters",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QbUFXdm5oT3ppb1ZoQUhXNk5rWW9TVVQyUlZtTGhla2c5aEE0ei1PVE5VdXY1cnpKZk40Z29mN21CWUt6SU4ySUZLVEx6anBWRGM5ZHRjSFVoZ21TVllaMS1aZ24xakliTkdjODV3Yk0?oc=5",
+   "data": "2026-12-17T18:31:36.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "17v4dxi",
    "titulo": "GTA VI domina rankings de consoles em novembro e lidera lançamentos do ano em receita",
    "fonte": "Valor Econômico",
@@ -1797,78 +1869,6 @@
    "cat": "Mercado",
    "empresa": "Meta",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "nbirpw",
-   "titulo": "O que esperar da Rockstar e GTA 6 em 2027",
-   "fonte": "IGN Portugal",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMGZrX1I4b2dYTEd3dy1JRW8zcjZKTzJ4SkpLSEY3N1NmU0hnOUpKVk8wUGdTSXc2Nk5KYy1yUDRTZTd3cXJ3ZHBsVV9zOVg3dXdac1VFMDV4cndtWEp3cXpwZmJMRl95LXBsUnJOQTh3OGszVl9QYUV2dFRnbVpndVF0SUY2eVcwWFZXMzR4dUQ?oc=5",
-   "data": "2026-12-17T11:18:34.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "19dixr1",
-   "titulo": "Banco Central prevê que inflação deve se distanciar \"ainda mais\" da meta",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSF9yWTVBOXVoVTlpT1N2Q0ZmVTlHTDA3R0w2aTlYMU5yNzJta0NqRDR6MkgzbUQtSy1jWlhRT25ROUlGaVlrWHBSLUNyUUJ2bm1oMEdFZ254Mk53VVI5N1Mwckg5N1E3Z3E4eGQ3UFZEUXdPdTBJSUx5RllSLVczSHhMSmNIVDFwaGN5NXMtRWdlRFBKdTNMbHBCd05EQXBLbWQxZXExRmdvRVN1NnRBSFUxcXFYaFZuQVFuaGhQa3NVNmNzMXUtYg?oc=5",
-   "data": "2026-12-17T11:15:32.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1tntuu",
-   "titulo": "Meta lança Muse Video 2, que gera vídeos de até 30 segundos com áudio e lidera rankings de IA",
-   "fonte": "EpicGeek",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WUTlKTnhwRzhVTmxqc1ZCdU9Mczh4dHAzam05S2RyQjlIVW1XTHJjV1g3Q0ttaUh2eTBsNDhmRWJPWDJ6cUJ0V0xZVFAta2VaV2pXZ3ZHTFAzc1NvTk9WeWdiQndfY21NRHh1d21nSXlTZzZ2?oc=5",
-   "data": "2026-12-17T11:14:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1x83jyf",
-   "titulo": "GTA 6: Rockstar lança música das Real Dimez no Apple Music e confirma qual letra é canônica na história",
-   "fonte": "gamecentral.com.br",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMTNJQWdYQm1paEdoR21IVmNNQnZibXN1a0NuZEFtd2RjTkpXVzhBZDZXVzFqZUE2Q05JUWtZTnJidzk2QUlaaW9aVmNTOEZGZjBneHVDLXhJSXh1VEdTd3cxQnh4NEIzRFpPbk5oeEdqU0FfYklXQTFCajJvNldfTFBHZlhmWDhWbGRSSGNkeEpzREI2NXYzeWN1SXRySHVzcXpZcW9xVXRkY1BZc0xUT2dtNDE0Zzd5VDQyMWJZTFFwOEpMRW9CaThYdnU0cms?oc=5",
-   "data": "2026-12-17T11:11:09.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "wwhywb",
-   "titulo": "Cade aprova compra da Medley, gigante dos genéricos, pela dona da EMS, mas exige venda de dois medicamentos",
-   "fonte": "cadernomercado.com.br",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTWRLbnU0a3hLOTVlWGJqODJobHFRUzBRUjBsOEFoVnlfUk5CUGUteUxOLTRGTE14SU16RGlQUEd1VDR5V3M0STE2dlRYd29jNG1uUHRvOFdxYzgxdzkya3dkZXJEQlBzTmFTUXp5UGZpdmgzdlh2RU5DVS15bUx2cDJ2dnRZc20xUEJfUEc2aVRhUVBtaF9NeFJBN3k1VWtUZExRZ1JnWUxLSktOS0VqVkpfbWpLMHFRT3NPWWltUGtNOThnREVSRGdSTGktZUJYUlhhTEFaWlVlU2t6?oc=5",
-   "data": "2026-12-17T10:59:38.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ngosyi",
-   "titulo": "Meta lança modelos que criam vídeo com áudio e leva recursos ao Instagram e WhatsApp",
-   "fonte": "TV Guararapes",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTDNwUXJhSVEwLVMyQUNrNXQ0dkZxZEVOcjdSbUhCNk5aSGVEalNFZW83WmRoT0R3alJuZzBDM09MWW9BU1o2clNIZzhvUHE3QXFVZzd3YzJZX0VrNU4tX29KZ0VuM3lpUFc2UGZFYjhoWE56SmtQZk5ZWEx0YlVoTm9fNzdKWXE3d3Z2ZE9OZFhLZlVZeWF1M2dYeFBzbXY1UmFhSEtHbko0cFZUd0E0X0pQSVczSUpJZ1JGMWpUREt6S1VLdVIwaE0tUjI?oc=5",
-   "data": "2026-12-17T10:40:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
