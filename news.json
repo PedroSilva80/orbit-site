@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T11:30:34.678Z",
+ "atualizado": "2026-12-18T12:00:37.501Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-29": 1795946430659,
@@ -66,6 +66,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "14qaq7m",
+   "titulo": "Três principais índices de ações dos EUA despencam enquanto Anthropic contraria tendência, supera US$ 140 e atinge máxima histórica",
+   "fonte": "TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdzNkeXlsN2R1QkxTVXpzRWpaVDBFWGNGMnVrRERwbWo0eWNoWWc0WlRYdTE5VmVNdTNzeTUxcWdZeTQtc3dPSHFVdlNxNTN5LUVJRWNPMUltQXlOYXN6Wm5mR3o0d2M0S0ttdnNDUVRRRU8wTzNaYS1nbjRJMmk3MFl4SFJLRWVrS1Uyd2xSRkQ3WmZpd21ZdUlYVXRKNDc1ZGNjbzR6NThaWGpTeURsc2dIelNJcEV1d0E?oc=5",
+   "data": "2026-12-18T11:59:08.000Z",
+   "cat": "Movimento",
+   "empresa": "Anthropic",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "61seff",
    "titulo": "O UBS reduz a meta para o S&P 500 devido aos riscos relacionados à IA e à incerteza em torno do Fed",
@@ -1859,18 +1871,6 @@
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1jvuvs2",
-   "titulo": "Google lança Gemini Titanium, modelo de IA para ciberdefesa com acesso restrito a parceiros",
-   "fonte": "Gazeta do Povo",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb0VhMDlNa2M5T2ljYjFWUnB5Y05SODJUM3VkaUFUSUFZTTVaOXYwUjRBdW16Y2JuQkNMcEF4SElJV1NrQjczR29QNHA5TU5YYUVBd0dBaE1naGxGNjBsVk5BVDRPdHkzUnVaTGUtb1psZm5hbEU3ay1VSzdzck55T2JqZmRBWE12aFBlT3dhLUxsVGZhRjhKbm10eUwtdW4ycjJnREV6S2U1RWJfWm54NVFDdmhIN3pyQVUzc2ROdTJCa3B4VUlKNHNuSG4?oc=5",
-   "data": "2026-12-16T22:51:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
