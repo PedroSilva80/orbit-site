@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T13:18:32.130Z",
+ "atualizado": "2026-12-18T13:30:32.064Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-29": 1795946430659,
@@ -66,6 +66,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "bflfv2",
+   "titulo": "Renesas Electronics acerta compra da fabricante de softwares Aras por US$ 2,25 bilhões",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZW83UHRvUURzcXZBRzNjR3RhVXlsdDd4QjRBZHZERmFLNExWbTlSb1R2di1sUm9zQk5ZUUM5UVVXdXpTRWR0blRWM3FENHItSVhBOGVIc1F5aloyTlNITGx4VF9JM0pRdjlzMHVYd01CbnlhZV9ROExHd09venVkYjVhQnJsMGJOcW5jM240TXduSUhRRnNWZkYxR1dJZ09EakhPcGhISjdPeUViem5MdVNEa2d0a0d5bzMwSW4yVm1ORWVnZGc3bHlpb2VxeW80MFRGQmVYMFBMQQ?oc=5",
+   "data": "2026-12-18T13:15:35.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "agte92",
    "titulo": "3 ações sobem com lançamento da SpaceX no domingo, e TD Cowen ainda vê alta de 47%",
@@ -195,6 +207,18 @@
    "cat": "Lançamento",
    "empresa": "Meta",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1rhpm6q",
+   "titulo": "Nvidia dispara quase 12% após Lutnick dizer que Jensen Huang não deve ser acusado",
+   "fonte": "Euronews.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd0tYWV9qcVZFWjJWSGpNTVdJSHMyRmJ2RDFWb2UxTmRJVjNKNWpVTENPd1NKTUEwS0QwQmtYSUpDeUY4MkVjQndOU2NPa0JxZndoVXdWSkdnNFN5b2NNdktBZUVuUG9LWUdSbjY0dmc2Tmg2dWtYekV5Zm54c2hNeXFkcGNVRFVQNEFfSXJoQ0VmNVJxcVlPY05hLTN2d0Yyd1VBeF82WC0tRkhPYkNQX1Q0TXlZUQ?oc=5",
+   "data": "2026-12-18T11:36:29.000Z",
+   "cat": "Movimento",
+   "empresa": "Nvidia",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1848,30 +1872,6 @@
    "marco": true,
    "avisado": true,
    "avisadoEm": 1797507036888
-  },
-  {
-   "id": "e8dqyp",
-   "titulo": "A HD Securities (HDS) concluiu seu IPO, arrecadando mais de 4,737 bilhões de VND, com o volume de lances superando a oferta em 3,39 vezes.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVM0SkpNaUk4cGZZRTFjNkNYN1hCclVDVUJ6ZVg1bmlxMzRBYVdyNVlGUTJQM1hFazFEeExPaVhXS2lSNmFtNWdFZ3N6QjNqVFdCclBjTy1PckJqbUUzRTk1SlAwbUZoVThCSlF2MlVvdTljQzBMM2hjT0d0Zzg2U3cxZ0xXRFEyWVpyMnUwNHJDQnVyeGQ3OTd2ZHBWMnpTaEwtV192NktxUUtUUjMxa1hIUGNfSWFFRnNTbA?oc=5",
-   "data": "2026-12-17T05:11:39.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1dd9utt",
-   "titulo": "Nvidia lança IA de pesos abertos que decide sem escrever textos",
-   "fonte": "O Cafezinho",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ2VMdW5IQmhaaERkUHRHY2RqZkJFV3hvaUljZlV0R2VYeVVGc0d5ZHZ5bG9UaTRPYzRXbUdVcHBmMklWTmVhdHBoZWFFcXpISlMxYkhKOGlLRjBZejFqcGNwY2g3ei1RV3NpdlNuc3hTdlRSNi1ZcEh3djJIZGtNU0E5SnVMZ09qOFIzc3RMS2J4WG5YbkRLMXBVdmV5Y3gwckV5QtIBqgFBVV95cUxQQ2J0S0g4ekc2NHA4OGVxOTdNaWppRXhtX3ZJY0xsUjh4dlkzWGptV0NTbXZrbWVrX0RVRDdOMTU1S183d2NvUzloNXZZU2ZpR196NFhTendROTlxZ1JLdEVQTFRMaWVZYXBrcWQtdWptR0NGSmRVWUNnYmhjVzNnNm5RZmVPc01tbHpLYWRESU1aa3VDRHV5SUdpQmxVSWRzMTdRMG1xdWU5dw?oc=5",
-   "data": "2026-12-17T03:40:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
