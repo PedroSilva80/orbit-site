@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T18:21:36.584Z",
+ "atualizado": "2026-12-18T19:30:34.589Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-29": 1795946430659,
@@ -66,6 +66,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1dze1va",
+   "titulo": "Após um mês, GTA 6 mostra que é um dos melhores jogos já feitos, mas ainda é um videogame",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQM1pMcjAtZ2E4T2VJNzNPUU5ZTDFlelRLUGh2c3A3ZG9WeVpwcVZ6N1pUZ0htZWIyLVFqRVI1RzRNemUyQmJTRFBtU2Nwalk1NlltLXFvbGtyRGY4cGttdUhtclNQaFBrbFRkaU1pcldTNzF3WWNWQlhScXZaSWlTZXZUMTVSYU9qMFNIZ3p6UWtEWGhUTnJBVXNOM0JueVo0dllkWWt0eGh1ZzdJRWxFZ3dJZ0xfOVBwSWZnUmZyamdrWmxlM29YUEFR0gHPAUFVX3lxTE5oQVlBd09PLThxU3U5RDREcWNVTDZfMHB5REF3VjRpVWVDVnlOMmdsbmM2MnEzZGItQmVQWUdMZERKdHlCZkxfNXJWdERhWjNkZmM1UkZSTF95M3drdkNRVS1YMnBYZmdMYWt0amdOd0NMNnBNLS12N21MSXZUYjl5eW5Rak9YbG1vUWM3VV9lQW5RcFdwb1k4aGV0NUNzYTFucDhDRUxvdmp0cmhsUTNraGR3VXFvQTAwLVBzdGVhUnN1eWlvWjVPNUZyTmZkUQ?oc=5",
+   "data": "2026-12-18T19:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1ljk4k7",
    "titulo": "Bradesco (BBDC4) divide analistas para 2027 e enfrenta projeção de lucro quase estagnado",
@@ -1857,18 +1869,6 @@
    "data": "2026-12-17T12:00:23.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "o5k27l",
-   "titulo": "Google lança Gemini Titanium, IA de cibersegurança que identificou mais de 100 falhas em 48 horas",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGtBbW05OEFRNklIWDZjbzlVdmNOQjlzRWp0clpqQ2hVS1ZUejB3ck50MUJCQUxZTE9xaDBIV2o1aHotbVdMcHBISnY1NXRyMEdKcHZRc3JVT3ROUk91TXNocjMwYlh4czFxSU1vdHluRUd5M050TktIQlFWa0xaakpRZkZiQXBMY1dWRnE4TkzSAZ8BQVVfeXFMTlJFOEhmeGY4cVR4SDcyRHdESkp5cWdwamI4cGY4b2JfUUdzNEtuRmVOQmJXS1I0M2MxTkxFU2taWTFrRTZ0bUlSOGJXdVhrZGRQcU1LbGt4bmhDRWNteU50ZE0xbWJpREplN0ZiTk5PREgwSDJleThTMG41aDAzVjBiYmY0U0FKWjBiYzB0N2VvcW9yVTdoOHdjcmh0WGJB?oc=5",
-   "data": "2026-12-17T11:59:51.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
    "score": 7,
    "marco": false,
    "avisado": false
