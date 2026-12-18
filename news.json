@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-18T09:00:37.521Z",
+ "atualizado": "2026-12-18T10:00:41.519Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
-  "dig|2026-11-28": 1795860032584,
   "dig|2026-11-29": 1795946430659,
   "dig|2026-11-30": 1796032831076,
   "dig|2026-12-01": 1796119233587,
@@ -21,7 +20,8 @@
   "dig|2026-12-14": 1797242437560,
   "dig|2026-12-15": 1797328833790,
   "dig|2026-12-16": 1797415238617,
-  "dig|2026-12-17": 1797501633144
+  "dig|2026-12-17": 1797501633144,
+  "dig|2026-12-18": 1797588041519
  },
  "agenda": [
   {
@@ -66,6 +66,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "wokt20",
+   "titulo": "Grupo Foxconn colabora com investigação por suposto roubo de chips da Nvidia",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40cVVkVlBXZjIxcV94eExZVzFrRDVCbFMtUllDMjlnWmRLRXFaUlZhMFBjRG5VNnNGN2VVeTdGQnVHZVEyQ2FVdENoaWQ0M0pxeHRBVDhwNjZTYlV1NUNiRDhB?oc=5",
+   "data": "2026-12-18T09:25:44.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1t8r72t",
    "titulo": "Emissões ligadas a grandes produtoras de fósseis batem recorde; Petrobras está entre as 20 maiores",
@@ -1856,18 +1868,6 @@
    "data": "2026-12-16T21:20:00.000Z",
    "cat": "Regulação",
    "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "mifc5f",
-   "titulo": "GTA VI chegou e ainda tem LEGO Harry Potter: confira as melhores ofertas de Jogos XBOX na Amazon",
-   "fonte": "Olhar Digital",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNWFwSzAzNEJ5eDhHbEVscEcwN3hLS01aWXZIeDhjUWlYNV90LUhhQkhrM25Fc1JoZXBrRTNEMVdXYXU3S2JieU94ZFVGVXg5djU0QkpFWEpKQnYwYzVIRFgxVmtGdXBBQnVhbUtkd1hlSFBKdTdWOG11MV92b1VnaUN1aGtmQ2xkc29RbmFpSDJtSTdTVjgzZ2NzMEs0Sjl5UlRuV3RuSjBhT1VnMzFiQUxCSW8yekI5eVFfeS02aG1IYjJFYWJxLThFdE5wTndITjB6UGh4dXBSYUU?oc=5",
-   "data": "2026-12-16T21:10:27.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
