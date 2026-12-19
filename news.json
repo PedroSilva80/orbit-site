@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T16:00:38.367Z",
+ "atualizado": "2026-12-19T17:00:32.341Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-30": 1796032831076,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "dh1l5g",
+   "titulo": "Nvidia temia futuro sem Jensen Huang e decidiu reconduzir executivo ao cargo de CEO, diz carta",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObF9Tb21tN1hORzdfNzhvZUYwcGxPN3MtNjFqeFRVT1huNm4yaEEtM28wM2lxX1Itd3Vpc2t6cGpMRzMyZlFSSmdvWkMzVjg5Y3d6eGhaOHF6bGFYUmxzb1FfbGpzX21wdnFrUlpWU1ZzSnI3MXFRTGM1TnZzeER6UmZsM3ZvR1c0VnhiT2ptUUtPVTBZRGtrdVBTRWJfVFRKdXphcnBXTk9leUE0XzFXSk1KNzJxQ0xWRDR0ZG1oMFM?oc=5",
+   "data": "2026-12-19T16:58:14.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "y5wjm7",
    "titulo": "Nvidia diz que Jensen Huang voltou ao comando por falta de um sucessor claro",
@@ -1836,18 +1848,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "tbaubd",
-   "titulo": "OpenAI mira investidores de varejo antes de possível IPO",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVGpjOXRveEhwZnNza1gtSWlyNHdGajNieGZleFgzWG5GUWxiTmJVVFhSRFBJN2VWZGRYYUVjbUxCRnhRVkZDczIwVHFXWXhfTkVQUnkwdjYtVDJXVVlYTTJJZEhBbjAySFNaX0o4dnM3N29PYUhhN0ktVlhPN0V3N183QzdQV2E0WHdILWFZT0hSYWstLWRud3hRR05GZVdXNmVvMnlkSkE4dHpxRWhkTmVBTHo?oc=5",
-   "data": "2026-12-17T17:50:00.000Z",
-   "cat": "IPO",
-   "empresa": "OpenAI",
-   "score": 9,
    "marco": false,
    "avisado": false
   }
