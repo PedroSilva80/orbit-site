@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T14:00:37.285Z",
+ "atualizado": "2026-12-19T14:30:31.680Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-30": 1796032831076,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "17llnqd",
+   "titulo": "Nvidia falou com governo Trump antes de reconduzir Huang ao cargo, diz carta",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPanowT0xmTmtxVDB1Xzd1LTg0UGJUTGZSQU9Nekg0dC1SZzhKajJSTFFVcC1BQW5iTUFJVXRKdHUyVm4yZHR1UDhxWFA2Um1RZ0l2Q0Q5YkRLT1hraDdCS29DQ3JTTlpRYmVKNHJnY2ZDMTBIb0tpZjNEcFJYdDVfd2toTVFYczFQS1V5Mk5ZOTQ3bU9uY1o1N2Y0MThoajBHdmtyRXdpSEducUUwMnhld2xxbW7SAboBQVVfeXFMTWE3YnV1aDVVLTNmVXpvYXpJSmpDelBjNG9vY1BITGNzX0Y4ZXRobS1iRWUzYVE0RTdySXBySGZDdWRfRmloWU83RG9yYzVwMXIxcHN5M2V5c1BnWFl2WjBZTWh1dmRsNGxsaWdCWFhmclA4ZzRHWHUxeDF6RXJYN2N6bXJVV3BKRTVGM29YOWRmdU84SlgwQUM2ZTY4eG4tZ0N6clItUk44M0NQRXdBM1pwRXAzN3pHUU9R?oc=5",
+   "data": "2026-12-19T14:03:12.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1nkhozn",
    "titulo": "Trabuco renuncia à presidência do conselho do Bradesco",
@@ -1835,18 +1847,6 @@
    "data": "2026-12-17T17:33:00.000Z",
    "cat": "Mercado",
    "empresa": "Vale",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1vhp9xs",
-   "titulo": "Tom Hardy atrasa produção de Terra da Máfia por “obsessão” por GTA VI, diz site",
-   "fonte": "O Vício",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTkw3LUsyeXdKaUl2X080Q3dyOVBtaFkyZ0xDaDhIc1p5cWF5S0Y0aFZpX01CVlA0elhRWWF1blVwWTZEdnR0NThOd3VVampBbjZhVzlLbjdpRFJRdWxhYXlGclExcU1GeVd4aHY1UC1ENnNwaENiempIOGdWYzJ0VGtDZWh2dkpyZnZwYWFIa2lucFZPVGlydjd2MlBmU0ZN0gGmAUFVX3lxTE9QMEo0TUprXzRQblVIbEgtNy1Eb3Y3M010bm1iSW1tektCeTZCZFFhUkJ1bWktS1IyV0JTQjMwUnE1eWhJRUZrY3BFSkRZdzZ0bjNlS2ZFV2htZjdCWnpKTUJkV3VDWlZ1YzlCdWcycXJOS1NKXzY2WUF6TmcyVUZ5U3JmaFBPYXREWXptbTExQlQxYmJaMll2V2h0c1pZOEhfZ3EwNkE?oc=5",
-   "data": "2026-12-17T17:32:44.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
