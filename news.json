@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T23:30:32.479Z",
+ "atualizado": "2026-12-19T01:00:36.871Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-29": 1795946430659,
@@ -66,6 +66,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "5yardy",
+   "titulo": "Conselho da Nvidia justifica retorno de Jensen Huang e detalha conversas com a Casa Branca",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaVFXekVIbE9kTm9KNGNqYUhUSXFEOGlNcnAtVGkwN05QWUQ5dV8zLV9XRzE1eDVNTDh1OTIzeHRDOVlwMDFfeUMyS0FSSElDMTMxNmEzdkdtNjZycEk2UENLM2d5UWhtYUNuaG1oRjVsZGFhdVRMN1kyenVGTmVGRExiT282SUFNQS1ZM0otLVdXeU5lRUxaMnQ4dTRGR3BPeGdROHkxRU5qZw?oc=5",
+   "data": "2026-12-19T00:44:35.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1rrhbwn",
    "titulo": "Rockstar espaça atualizações de GTA 6 após sequência inicial de patches",
@@ -1858,18 +1870,6 @@
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOckF5MEhnY09iYVBhVUNxbV9nV25zSjVqSDZ1N1Z3TXc2ZmJwbGdhZEkxRHR3RllEZWxBUU9qMmlrVFJmanoxV2k2WTNfd1dwZnZHMTRJMlgzRzgtVEo2TFg2aGw2T0Q2cnczMm5FQ0NaSHpJdzViVEoxNTI5OEdNZFlLRXlfX0ZJbE5YdlFIbFY0bW9HTExXdTBLOXJWV1FBLWxWRXJWX2dfSUNxdWR2MV9tbnhTd1cyU2lnZW5MWTNVSzA?oc=5",
    "data": "2026-12-17T14:41:02.000Z",
    "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "o1e15n",
-   "titulo": "Inflação tem 100% de chance de ultrapassar a meta em 2023, aponta Banco Central",
-   "fonte": "Tribuna do Sertão",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMWFoYTluZ043a0h6QlU2d1h5dWJmVmhEdjlkWUtZeUNwSHM3d1hUMFlTN0pGSlhydU0zTHJCVHpLd0JnZlVFcjg5TUxEb0pvSThjd0RYU08wbG1mVGVpTWVtWTZBcGluUmp4OEN1dk50eFNSbWpDUURiOWF5TC1HVTZHel9TMjk5UW9XNS1RZ0Jfb1d1X2tfeFp0dlVuM05iamFlSkozbnJCQVN5SVpiX3BSemhOMVZlTHgwN2dfdWhGZmt0ZF91dnNyMG5LNjZQSl9xWE1CWQ?oc=5",
-   "data": "2026-12-17T14:40:00.000Z",
-   "cat": "Mercado",
    "empresa": "Meta",
    "score": 6,
    "marco": false,
