@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T20:00:36.570Z",
+ "atualizado": "2026-12-19T21:39:13.935Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-30": 1796032831076,
@@ -282,7 +282,8 @@
    "empresa": "Bradesco",
    "score": 8,
    "marco": true,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797716353935
   },
   {
    "id": "doywa2",
