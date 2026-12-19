@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T10:00:37.153Z",
+ "atualizado": "2026-12-19T10:30:32.340Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-30": 1796032831076,
@@ -87,6 +87,18 @@
    "cat": "Corporativo",
    "empresa": "WEG",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "mxp52c",
+   "titulo": "Qual é o potencial de receita e lucro da Tesla com a adoção do FSD na UE",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWGVxRTh2NnFKSGZHczNaT1kwRk1pMUY3UFUyRUhDNEptaWVsdkJBZ2VsMzROUTZLT3hXSUNmdjdiV1dOM2hSMjc4NkRDTG9OUE5ubENTdVFhbkhMRi0wd3p0RGR2bHpydDBUSEZITnU5UG1uaHpnempRbTY4TlRnX2xRQkZXZTJUYWFtelBHTXBUUEFpbUJqNVR3c1BadmQzb0tVZkR4MDBVVHYzcGJVbHd5aTY5dm90ZE9CQlRvczBaQl9uY2RR?oc=5",
+   "data": "2026-12-19T07:49:00.000Z",
+   "cat": "Resultado",
+   "empresa": "Tesla",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1835,18 +1847,6 @@
    "data": "2026-12-17T16:00:46.000Z",
    "cat": "Movimento",
    "empresa": "Ambev",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "12fmu7o",
-   "titulo": "Ações da Nvidia disparam enquanto Lutnick defende as restrições à exportação de chips para a China",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TMUtQVGh4dnhpd0V5ZEFqR1dXR0REckE0RU1KbUZnaEd5UVFqLV9PT1ZpSHo0b0V2T2xtazJFLXI4a255c1U1aldyRXZpUkJlZFVXcVBubW1VSWlfcE9sRVdVOXkzYkN5dFNJcEVQZEYyREQ5VTdR?oc=5",
-   "data": "2026-12-17T15:53:54.000Z",
-   "cat": "Movimento",
-   "empresa": "Nvidia",
    "score": 5,
    "marco": false,
    "avisado": false
