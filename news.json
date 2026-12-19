@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T05:00:36.323Z",
+ "atualizado": "2026-12-19T08:30:34.539Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-29": 1795946430659,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "4kt398",
+   "titulo": "Weg anuncia aquisição da Power Controls Solutions, nos EUA, por US$ 11 milhões",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeU9NN3h3bW54Si1sa2kyY3FkY0h6ZFpJSTlmZWdaa0R1MHpFb1BXbk1CbFl5VXV4MzR6bk9mYnlvSS1ET2hkUXppYVgzeUFmeWxVT0N2ZjladjFTY0FIdlVncWRKLWR0bEtGdG40cmE1eXRpSHNJR29OaXhySHVGVl8taVVNWGVFVHNHTzNlUGdkWGNrNXZER1otMVVCdF92UnlQOUtUUmFfSGpCUkJYR05jRVBCcF9KSUhsV2pVYw?oc=5",
+   "data": "2026-12-19T08:23:39.000Z",
+   "cat": "Corporativo",
+   "empresa": "WEG",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "66g0dc",
    "titulo": "A organização ligada ao CEO registrou a compra de quase 3,5 milhões de ações da AMY, fazendo com que o lucro do Grupo Amy caísse 34,6% nos primeiros nove meses do ano.",
@@ -99,6 +111,18 @@
    "cat": "Liderança",
    "empresa": "Nvidia",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1btruh1",
+   "titulo": "Navship lança ao mar PSV da Bram Offshore contratado pela Petrobras",
+   "fonte": "Editora Brasil Energia",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUtOUlY3TndWQzVLbXVVVmdCbVpRS21GZUx4dTcxWWNaOC0tWFFmYjhlZUp2RU9Kemw5Ylp5U2tSYVE3bHpFSTRSTzJEcEU5TkNNUllMQXNqdGkwNDdOTE1FWUpVcC1ZNFlYSG1tVExaMzBPUG5FMzlfXzU0TWZTLXVLel9HZGswWjNEY1Q5VzNOSlFhZ0Q2SlpJT0xPZmtCZUJTOXF6U0I0RE95dnhPNHQ5NlpzZjBkN2JB?oc=5",
+   "data": "2026-12-18T23:34:59.000Z",
+   "cat": "Lançamento",
+   "empresa": "Petrobras",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1824,30 +1848,6 @@
    "cat": "Lançamento",
    "empresa": "AMD",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "v96c34",
-   "titulo": "EDP deve chegar a todos os municípios do Espírito Santo com nova aquisição",
-   "fonte": "Canal Solar",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVWpENmxKdlVBYzFDUmI0NHNmSDBHTGp3cFJFZGdGQUlBaTl0OEQ2MVJaRzZWNVNtQ09Hci1tSkRzRVRWTmFtUXVGekcwLVJmNzZsajVwZ2Jzb1dTMUppU25aVk53VHJLVDZ3Mnl0SVVUOEUyLTBEbjIweXA5VVFyN0FoWQ?oc=5",
-   "data": "2026-12-17T15:01:14.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1te6oxh",
-   "titulo": "Wall Street sobe pelo 2º dia com Nvidia disparando mais de 9% e Nasdaq aos quase 3%",
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTEhQc1Jwd0luaXk2YWVXS1lRZllBSFA1SGNpQUppMDh4ZkthcG9rYVRXSHU0U1JCX3k2MnE2M2t3anJ6SzRzdVpHdm5aOG1qb3pQVnpMNlF4QmtSaDNKa2pkTXpFSjBkeXN5RXpyVmdqQXd5aW9QTDFmWmdmdkxmaXZwa2lEQQ?oc=5",
-   "data": "2026-12-17T14:59:58.000Z",
-   "cat": "Movimento",
-   "empresa": "Nvidia",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
