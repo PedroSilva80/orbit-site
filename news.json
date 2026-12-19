@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T03:30:31.774Z",
+ "atualizado": "2026-12-19T05:00:36.323Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-29": 1795946430659,
@@ -42,6 +42,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "66g0dc",
+   "titulo": "A organização ligada ao CEO registrou a compra de quase 3,5 milhões de ações da AMY, fazendo com que o lucro do Grupo Amy caísse 34,6% nos primeiros nove meses do ano.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX0xKc3JYS3lIM3BHdEIyYXhvb3ctd0ZJY19FOU0wUjAxX25JQ2lUQTJtQ3R4bERsTE8yNkZWLUNvVElJRlRCeUxlVklJdTFGWWlSMS05alcweVFjbzFZYjJoaHVldXRSeUhvWElONXpKOS03Wl9tUEVqOE96M1lyd3FITUhGd291RVhpRkIwYTJZLUhtaGppNnp5XzVuUVp6NUF4WVgxT2JMM3ZTM1ViNmNVcklWbXlWUW9jaXZldE0yYmFocE1UY043S00?oc=5",
+   "data": "2026-12-19T04:41:55.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 4,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "e1sf1",
+   "titulo": "Único filme brasileiro entre os 10 mais populares do balanço de 2026, O Agente Secreto está na Netflix",
+   "fonte": "Revista Bula",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZjdyOThjSVlTUFJKZzFtdS1QdDk4TG9IVVdnU1JlT0gyVVZnei1fUUdOOFdvY3NFaDNEMTR5YkRqSE1qRzFMdzBvSlRQTW9CbWJXZFJFR2JUYTZ5OE4zY211ZlhsYWs0SVBFRGQzcmtYTjctbTJFR2pYdXNoZTVRTmZuaw?oc=5",
+   "data": "2026-12-19T04:40:55.000Z",
+   "cat": "Resultado",
+   "empresa": "Netflix",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1dkko28",
    "titulo": "Segundo engenheiro do Google deixa cargo em menos de um mês por preocupações com a IA",
@@ -1824,30 +1848,6 @@
    "cat": "Movimento",
    "empresa": "Nvidia",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1wwb156",
-   "titulo": "Impulsionado por GTA VI e Black Friday, bundle do PS5 Slim movimenta R$ 51,6 milhões no Mercado Livre em novembro",
-   "fonte": "Gamer Point",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTDVpbE5pOFI4Y2hBZ2VCZF8wd3dqY1I0U0lzY2JZUWExa3lWbW4waG9pYjFMWWo5dk9oM1d1dHQ3cmpCZC1nMkxkUGpLai1vOTNBVkt6b1JIWXNjZExzelNkY3RKX29xU0dTYW0zc1J5OXVXV21XdXFhVkJRRzFZUkMyWUF1bHR6ZTRiRUJ5bEM5YUgxbHBUWnBkSUZVcXFnRTJFQlotN0pPampTQnlST1hWZWRXYXl4bERDcTkwT0tPTVJfVlhUSlFENlBxcjMxQ3Z1WFE1bVpZUEZqQ3N3QWhfTEY?oc=5",
-   "data": "2026-12-17T14:59:25.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "74jsak",
-   "titulo": "Ibovespa sobe com exterior positivo e alta do petróleo",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbmN4ODFPUUlfaDVUcUpfbXV2a2hiY1QtSVlWRkljWkY0ZFlRWjZJLXVzcHhXdzczLUVjOTYybmNoZVZrdW5PRFkxZFloVFc3Z0FwUUdQV0N6LWtEcTBtWHVFYnN5R2ktVXhfSFdOTXp4Q2tfSjMwZ0czOVVqNGNzMUhQclp1Y2p2R1U4VHdrbi1SbUJrRmFTa1JtRnZ3VXMyU084NXNiSVNIY2dJdUdlUUtQbEpyN0hfZ1NMd2tUa0U?oc=5",
-   "data": "2026-12-17T14:53:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
