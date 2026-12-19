@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T03:00:34.878Z",
+ "atualizado": "2026-12-19T03:30:31.774Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-29": 1795946430659,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1dkko28",
+   "titulo": "Segundo engenheiro do Google deixa cargo em menos de um mês por preocupações com a IA",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd1lYVkRMQmpLRjdzeG5GZjdGVXpFeU9rYnFLU0NIZmdYV3pwaDAtX1RCYTR0YjB2d1lXT2xWYThXb1JFOWJTemlzZjNWcm4xQ0pyaXRZTm43aHVEYTlURllCZEUzTmZwNTBPNzVDTE8yT0N4WFRjUzF2cWtPR2dDOTRXajRNRmdlYVg2NFBabnQ4NHNFdlRkMjR3OFBIaFk2ZDFzaTNzMXdaQmxNZ0tqamY4Nm1tWThtemNERjNUdFNpSXNrTGZNdjYzRdIB0AFBVV95cUxQWFB3VjQ3aU55ZldyMVROLXVDTmJyMnA1S2xRVkljdkhYRy1zRUt2QTdDS2NyRWhEZWpKVWJSSWR5U2ktXzFoQVZOSVo4TE5FUWs4RmpSZDhkMDBTZnpuN1pZQ2ZuUE54YWdZSWoyR1J4YzZYbFJYQ3RneWFWUXBKcnMyQmQ0WHZQaExseENlb2EydjVCaGFJbDdXa1A1eHhQenU3SWhZcUllLUg4bXFDM3hveTdNZmJWZFVEemo0bmVaRG9vTXlaZ0NHZmZVOXhB?oc=5",
+   "data": "2026-12-19T03:12:00.000Z",
+   "cat": "Liderança",
+   "empresa": "Google",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "189uk47",
    "titulo": "GTA VI na TV Samsung | Como funciona a compra do jogo e a sincronização dos saves",
@@ -1835,18 +1847,6 @@
    "data": "2026-12-17T14:53:00.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "jcg2tt",
-   "titulo": "Ranking Circana de jogos e consoles nos EUA em novembro de 2026; GTA VI é o maior da história",
-   "fonte": "PSX Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX1ZqTW9Bbm1YZ3pISGRPblNrQi1qS20xQVQzVkFsRnE4ZmFCb1NNc2ZfR0tqdGZ3elc4ancwNkJ3YjFpbFdFbEZFRHdLU2lpVThqT2JRbDF6WF8tdTE4SlFZRnlXejlXVHhxXy1WN0hsVmxPQWVYMkV1QUNtbWp3N01WWXU2bmUyYVZibFR0QmQzLXJGWXh4clp0ZV9ObTJuanM2ZFBSSGNzSmE5NklsWkhadWpublB0eFE?oc=5",
-   "data": "2026-12-17T14:49:54.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
