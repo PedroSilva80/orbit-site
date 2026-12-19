@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T18:30:32.445Z",
+ "atualizado": "2026-12-19T19:00:38.569Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-30": 1796032831076,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "9nlxwj",
+   "titulo": "12 detalhes que mostram o realismo de GTA 6",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbjZaMFlOZmt3VlQ4S0pxLXkwNFlLTk52Z2tTUXdSTUJlRjgtUW1aWWpYTkc0X296SEpxWUY5cklLVVNEUWM0VDFPTFgzRHR1SEMyaGNRR0hQV2lhbTJuc0NVN096XzNORTZLY050NnQ4ajJRbnEyc09VV2RseUZEbUNJZnZuOEE5YTdta0xLMNIBlAFBVV95cUxOUFppWl9xQkdLeEV4Q3FiaGFlR0JDZzl4T2lkSlltV1NGNzBFa1hodktpWFR1NGZGaWlpdlhTLXQ3QzNSMHRXWjFaY3pTWDJ0SUFWVm9jNVFMR0FrUFZhMldQNXRIOFNOMFNzSXo1M0hHaTl5M3JxRWtmc2NwRjc1dnRhTWU2ajAxdXFURXJ6OGZoTzZV?oc=5",
+   "data": "2026-12-19T18:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "15knzhw",
    "titulo": "GTA VI: 3 locais secretos para conseguir armas, dinheiro e um relógio",
@@ -741,6 +753,18 @@
    "cat": "Lançamento",
    "empresa": "Google",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "150c68e",
+   "titulo": "Anthropic entrará no Nasdaq 100 em dezembro após IPO bilionário",
+   "fonte": "Vero Notícias",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZHZlNUdLUUpJMWZiU2t1S3JQV0ZBSXQ5aVNESFgtTjF6ME9qbUFTWDFyUlp5U1ZpQXFHRURfWjRPN2YtZ0tUSE92UkRSTVRzeVU3VGc1TlZUNTRHWFo0YkVUakZuZTZXcWMzSldzRjhrRnI3TGxBZWZVdGVLeUNjckhoVE42bVlDMHNUX2FtZDRzOFdFOTRrV002Y0VnZlk?oc=5",
+   "data": "2026-12-18T19:20:00.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 9,
    "marco": false,
    "avisado": false
   },
@@ -1825,30 +1849,6 @@
    "cat": "Risco grave",
    "empresa": "Disney",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15mwom9",
-   "titulo": "Ibovespa sobe quase 1% com blue chips e humor positivo em NY; dólar derrete 1,7% e cai a R$ 5,67",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcW9QQVVFLVZuRThwV2h3ZzNVY01uUjhtODZZaENYZUFadEJnRmZLX25TODZFU09NMFMwSVVJRzdTUVpmWGkwLW9oZW42SUNJeTZlaFFxNGhYYjk5N1hFcXVVbUNpWkZhcUtWRlBaSXg2bGFaRjZ3aEtnTGlrT1lRaXFqaEY4eDVYX3k3WWM3ck5Ccnl6UjV3M1JOTDRIQmxHeVlNTXNvY0lFZmVGN19hZzNfVUVPQ3pybFdidE81TWU2NGdES253TFpkLWlsY2xfdVBR0gHYAUFVX3lxTE5PZnBGcHRmcGdkWnloaXhnUVpvZll1aXgyTG1rQTlrS0hodUZGV2dxeXJBQXd6ZjBPYktlNGFkOUVSM2YxNU9yMkV0bE9GVWMyYVBINnBrTHI0S2s0RmhUVFBpb2pOVFh0VHU3UTVmVHJac0ZXZVREdTJodlVuMlNzNjBCSW8xLXQ1RklnUGNmVktiQTV3anBOdG93Y0h6Ti05ZUNScmlzOWZHRk10ZmxTRXAwTk1zbHlzYkV2X25OQjd5M0xrMmNjdUU4SS1FMXpEeGdaZVJ4SA?oc=5",
-   "data": "2026-12-17T18:48:01.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "9bmdtr",
-   "titulo": "Rocket Lab conclui a compra da Iridium e passa a construir, lançar e operar constelações de satélites",
-   "fonte": "Space Today",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BdUFSenQxcGUyWUZ6akdHRUhiX2tkNmhvWmNMTVY3cE5zQnEtSWtBTGh4dEJ4cVdEM21UOWZ3VUF5WXNrMzRNNjJrS2cxanpQWVN0OFdBdkFnWGljMGNWZ0xpUVVoZUlmTmllY3pVVXA?oc=5",
-   "data": "2026-12-17T18:38:26.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
