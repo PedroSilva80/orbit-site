@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T22:30:31.384Z",
+ "atualizado": "2026-12-19T23:30:39.632Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-30": 1796032831076,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1p2q2gk",
+   "titulo": "GTA 6 completa um mês de lançamento; saiba tudo que aconteceu com o jogo nos últimos 30 dias",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQclcwODRxTi1mZU44TnY3VHhXRFEzUWlmZkVhVEQ0LVdIbVlkcmRTYVNSWHdud2tWNlRaR1BYbWo5WlB3dWZFVDh0UE1aNGVhVDN3SlI4VndSMXRlVFNEd1RjMDdubnZCREI3azBlMkdMVVgxTVh1cFJETktCZzZNN0JSSWZiTF9jODJXQ1FzSnJZU0ZfN29BckRONWNfdmgxWVNIeTZxS2F2RTBNamNDZUhXakFiSHZBOG1EOXpYMW8wUzM0RGhUN1Q3Tnl1TXfSAdQBQVVfeXFMTnVGMmNkZXVkMWRNUmFvV052QV9tNG5KRHJ6QkhMZjhTcUJnWm1SOXdJdTQyMEZlcTZiUjhFMzVlRl9YaDItTTlTRVY5V3Q4Nm9iSXEwX1BxSWZiTmRoS0Z2c2hSeEJJOWIzSUcxMzlwLVVQNlNNbWpfYkhZVmVwVno3S0RyMklobGZXVE0zSVdDLVhxS09wTFIxWVVwUXk2elNvUGxKSjgyQm1IcTRjMHZ2aEJmbG5oVVV5SlBnMjBSSnlyaGVCZjZia2RQaGU1NkdqeHU?oc=5",
+   "data": "2026-12-19T23:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1vhs2eb",
    "titulo": "Luiz CarlosTrabuco renuncia ao comando do conselho do Bradesco para assumir Ministério da Fazenda",
@@ -1838,18 +1850,6 @@
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "m05ih6",
-   "titulo": "CADE APROVA COMPRA DA MEDLEY PELA EMS POR R$ 3,2 BILHÕES COM RESTRIÇÕES",
-   "fonte": "Bahia Econômica",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZVlnQ19veVUwRlB4YnVpQVFoZ1lGR05XeFVFWDR3clItUmhaeVVNR0pUZE44c3V5d1hoLVUxUDc3WkxYeVc5OXZ3Nk81UW1hTXVYeEc2ckU2NEYtZ2d4WWlHZ1c0eURKbUFGOHN0T1IzR096dEVMQWtSdk95R0tiSFY2S0dpVlVlUnJtaFEyVm5uaHZXaG5Ob2hOQnVkazBBS0htWmlDbW5uQjBwb00yaXAxZThGUEZ2ai1PdEQ3dHliNjNr?oc=5",
-   "data": "2026-12-17T19:28:47.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
