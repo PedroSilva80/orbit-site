@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T15:00:36.922Z",
+ "atualizado": "2026-12-19T16:00:38.367Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-30": 1796032831076,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "y5wjm7",
+   "titulo": "Nvidia diz que Jensen Huang voltou ao comando por falta de um sucessor claro",
+   "fonte": "VEJA",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYV9qaVNIUWJpZGF5SnRTc1RWWVdwU3J6MGdKZmNrUVo4NHFaQzNOaGIxS2s2aHNBZ2Q4ZGVjd016MWNiVG5aN3ZtYWs0WG13bV91d0xVQ1Nwb1c0VHhMS2NnZzl3bnJVcVRvTVU5Q3NPU081NndMbHRnYy1DNlJMUENGZ1otX0JOUWZOa3lLbF8tV0tpU1pHX1ZKbzd1MEpiVnNnUUh2dFppNTlpYUI5WjhR?oc=5",
+   "data": "2026-12-19T15:52:41.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "166emzu",
    "titulo": "“Chernobyl com IA”: Cientista do Google renuncia com alerta sobre perda de controle da Inteligência Artificial",
@@ -148,6 +160,18 @@
    "cat": "Resultado",
    "empresa": "B3",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "o9vdh2",
+   "titulo": "Com Chloë Grace Moretz, ficção científica apocalíptica transforma a Terra no cenário de uma guerra: na Netflix",
+   "fonte": "Revista Bula",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOejFBM0hwS3RaUHg0Wk95SzRmdmF5OXlBZk84LXhuZ0xKdU9kSlhoTXdWZ2t6SzlaVjE5aHVzSnc3WHBfeG5oWGZ4ZEJ0ZnVEWS1PMk9hek9EeEMxaElOTGhuRlZOQUNBVEpsUmcwUmVueE9LVnN3VUhUa0JFcjdBTk0zNXBFc3hIai1LQ01QOWsxR09mU2luS19WcnhwVHMxeEFReXhzN3lfMVQ3eGdwdU9USWwzaUhMME5pN1htejl0enlIamY0S2oySlJ2SzBvUXN3LVR0NjJTSFh4?oc=5",
+   "data": "2026-12-19T12:29:38.000Z",
+   "cat": "Mercado",
+   "empresa": "Netflix",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1826,31 +1850,6 @@
    "score": 9,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "8xyye3",
-   "titulo": "Progress Software nomeia Loren Jarrett como nova CEO global",
-   "fonte": "IT Forum",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZFpESUdoeWRXLVFaQ0gxeURvTmR4QzRTc2pMWGZUOHNibHNReFJkd3l3ZmZsNFNtMXdQdUs1YXMyYTNGQ3VZb3p5QWxldnZCT1FxQXlpMWlxMVYwb01ZWW1MVkpKcEtJakd5dmI5OUtZOWRpY0tBS0txdEtnRnJDM0ItNl_SAYoBQVVfeXFMUFd1b2x5MlVMT1FDb1gwVWM4d2VsWHFZS2x0MHNHVXZWYkY5NXU5eENtUndMMVc0b0txQ3Nta2NKNUpIbEdmTkdKd2RVNUFCUFh1eWx6cTdOck1jQXE5X0VLNVNlNmMyMk5aalZ1cXpRZGx5UEZBVVk0WTNKeFRKVmN5cERLT3hWNy1n?oc=5",
-   "data": "2026-12-17T17:42:20.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1fer997",
-   "titulo": "Presidente da FCC afirma que investigação sobre diversidade na Disney continua apesar de decisão judicial",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXaWp4WWVtRzUyOVJ0VXhOOVZzajNzQlliM2RZeDR0RW1nQWVMNVJLbXJGaXhCUC0yUWt3REpLWlJkVHVkWEhvQ3IySDI0T0dlY2h2M0wxRFpRRnNVbFB2NGJsWmppVUlldlZ6VlBoQkFEQ2Z2LWFr?oc=5",
-   "data": "2026-12-17T17:38:27.000Z",
-   "cat": "Risco grave",
-   "empresa": "Disney",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797530439768
   }
  ]
 }
