@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T21:39:13.935Z",
+ "atualizado": "2026-12-19T22:30:31.384Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-30": 1796032831076,
@@ -42,6 +42,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1vhs2eb",
+   "titulo": "Luiz CarlosTrabuco renuncia ao comando do conselho do Bradesco para assumir Ministério da Fazenda",
+   "fonte": "Grupo Lomes de Comunicação",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTUVCQlFYaVFpdjFKcVdGS3FsX2lvSFNvbEMtNnZNLUt0bXAzWlY2LWlCU014US1Wb1NqbkhZSHZQQjluNFVQZUNHUTZhTnRHUHRBeTNjZVlNR3FsRkg3NmhucHZzRmRaVGptaVk4ZzRfa0JQY3p4aUhRNHNwQTBzMFkzTnQxWnVEWE93cXAxOFM2eVFpMUMyUVZvSTYxelYzYmNJbTFfUFBDSS1yMm02ckh6ZmxpM0cxNmVTNA?oc=5",
+   "data": "2026-12-19T22:15:00.000Z",
+   "cat": "Liderança",
+   "empresa": "Bradesco",
+   "score": 8,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "enhkd2",
+   "titulo": "OSX Brasil (OSXB3) sai da B3 em 29 de dezembro sem OPA; veja o que acontece com as ações",
+   "fonte": "melhorinvestimento.net",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFbkhZMk5oU3A2ekxfa1hrVENsSFktVnJpbmtVQTQ3YXVuMTM1VUtYUGVQWjJJT1hlNHE5Mlp5U0JobC14d3Z4U0JmT3RYSlFpaHM5WXRGeFFwX1o1YW9oQzFldFFPUy1penpvendlX05jTG8?oc=5",
+   "data": "2026-12-19T22:00:29.000Z",
+   "cat": "Corporativo",
+   "empresa": "B3",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "4htpji",
    "titulo": "Policial militar e dois filhos mortos após desabamento de sobrado são velados em Suzano",
@@ -1825,30 +1849,6 @@
    "data": "2026-12-17T19:28:47.000Z",
    "cat": "Corporativo",
    "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ogq0c7",
-   "titulo": "Ações da Nvidia disparam após depoimento de Lutnick sem provas decisivas",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb1NTa3pBUWFHZHhDb0ttRHFIaHc0aHU5WGZjREtYUE81c29PMnlYLUhmcDBpQmpWV0J6Y2JCNFl3MmlMaThRU0tVZFhBU3ZndGJRdnVjcFdjeWc0LUZ6X2ZsbWFCbjBWLW45VDR4V1lXbTExMDNESVJ1WHBpQTdqVUR4VTk0TEtPVUJCU19LY3dNb0Nibzd1dWVwUl84emo2bUQ4MzJFcmwyeTJYaXlQMVJmOFlTQTlIMWdONlhjaFNLNFk?oc=5",
-   "data": "2026-12-17T19:28:28.000Z",
-   "cat": "Movimento",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "q4d1lb",
-   "titulo": "Anthropic lança widgets personalizados do Claude no iPhone, iPad e Android",
-   "fonte": "TugaTech",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkpERS04eGhibUgtLV9VQ0NsdkgyQ0xLaHpMM3ZBWEdPX2hlY08ybXY4NGtKQUV6WXZMbFBGOGlHNk5JRWF1S2JZcDc5dERjUUoxR0RZaG9lZjV1X0Q0clpjenRZM0lZeUJUWnZGSnd1QmNBeVN5MS1yRWlsY2dJbW5QU2RBZFB2cGM3bmhRdHhzZ0VOT21DNkg2WHVSRXNJUUdsZzJsWQ?oc=5",
-   "data": "2026-12-17T19:18:50.000Z",
-   "cat": "Lançamento",
-   "empresa": "Anthropic",
    "score": 6,
    "marco": false,
    "avisado": false
