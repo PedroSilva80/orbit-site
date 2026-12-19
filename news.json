@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T10:30:32.340Z",
+ "atualizado": "2026-12-19T11:00:33.845Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-30": 1796032831076,
@@ -136,7 +136,8 @@
    "empresa": "Google",
    "score": 9,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797678033845
   },
   {
    "id": "189uk47",
