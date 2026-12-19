@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T08:30:34.539Z",
+ "atualizado": "2026-12-19T09:00:33.567Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-29": 1795946430659,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ayspi7",
+   "titulo": "Google lança o Gemini Helium, modelo de IA que promete fazer mais gastando menos",
+   "fonte": "diariodenoticias.com.br",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNDRmVHVZNC0xTVpMQndTX3pFWnU2bm1aakVVcU9rYnRYRGVHZFc3MVdfVmR6RFh0TkNfUzBTMVpFMHlONWVkQ1NFZ3l1YWkzbzJ4YXBfaElPWEtYSldBRWVwYjVLZzFLX0t6MWw3clpsa1VxZEdqUHZQazJyTEhGQUU1NUNVQlo4cWxfNFVyZlFwZ19aU1hvTVpOc2dKUlEwajBnVQ?oc=5",
+   "data": "2026-12-19T08:51:04.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "4kt398",
    "titulo": "Weg anuncia aquisição da Power Controls Solutions, nos EUA, por US$ 11 milhões",
@@ -1836,18 +1848,6 @@
    "cat": "Movimento",
    "empresa": "Nvidia",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1fgvx8c",
-   "titulo": "AMD lança plugin do FSR 4.1.2 com IA para a Unity; veja o que muda nos jogos",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM0JFYUxlZ2UweV82Q2lKX1hNUUhSQk1KSDZnQTB6aUZVNndVQmh5THh4LUJmaV81NXRkQ1IzZFd5cE1tZkZvTWxhRE1SQmxkX0xaOUpUeWVzcERLUHkzTjM0Z1NRdmNKOVk2QS0zUkQ5UzZ4RnNPdjZvd0tYb1djWXJGUTZiTWtMSGhOSG1naHcyVFRuN3hwRWFvczEtQk1HaGpxUGNmUmR2UQ?oc=5",
-   "data": "2026-12-17T15:03:47.000Z",
-   "cat": "Lançamento",
-   "empresa": "AMD",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
