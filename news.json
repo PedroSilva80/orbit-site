@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T14:30:31.680Z",
+ "atualizado": "2026-12-19T15:00:36.922Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-30": 1796032831076,
@@ -43,6 +43,18 @@
  ],
  "itens": [
   {
+   "id": "166emzu",
+   "titulo": "“Chernobyl com IA”: Cientista do Google renuncia com alerta sobre perda de controle da Inteligência Artificial",
+   "fonte": "Jornal GGN",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVUNvb05OS0M5R01NLVI5T002Y3dsVkozRmpSbVk5X2NQME5jX21UOUx6WVhmWFY1dkgxcWJneU5LMXZib21FUVFjVWZWWk52blp3RzVVSlZaeFhyaUt5ZmVPS2tSTFNmWkFwYkNqQVIzUUNFQV80ZEowN2NmUGRYWl8zVmFycFRtTkliT1h3LU1ES2ZVQk1XUUJuQ2hIYlNvQmdaUVhrMVVldXhvUDVMX2tqeEJ6WDMzWUV6UHJMWUFhWmw4WlZXQlBJYkVjV21tc3E1aHVDMmE?oc=5",
+   "data": "2026-12-19T14:30:00.000Z",
+   "cat": "Liderança",
+   "empresa": "Google",
+   "score": 8,
+   "marco": true,
+   "avisado": false
+  },
+  {
    "id": "17llnqd",
    "titulo": "Nvidia falou com governo Trump antes de reconduzir Huang ao cargo, diz carta",
    "fonte": "InfoMoney",
@@ -64,7 +76,8 @@
    "empresa": "Bradesco",
    "score": 8,
    "marco": true,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797692436922
   },
   {
    "id": "1krs4zk",
@@ -1838,18 +1851,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1797530439768
-  },
-  {
-   "id": "11muod7",
-   "titulo": "Selic a 13,75%: vale assumir risco na Bolsa?",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pbVQ1akI3dWdqbktXLXFCMXAtb0k3dGduek1xU2xFUnhkMHJCUnJIdmVhNUV2WG1pS2JuMU5SOGFTNnZJOU5SSGk3aDhYWVIzOXN6Szg0ZDBKamxsZ2YwcmVYNkNSRnFXaGFFYmU3eGYtM25jaGlENzR2Zw?oc=5",
-   "data": "2026-12-17T17:33:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Vale",
-   "score": 6,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
