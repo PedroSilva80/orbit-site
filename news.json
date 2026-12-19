@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T19:30:33.432Z",
+ "atualizado": "2026-12-19T20:00:36.570Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-30": 1796032831076,
@@ -72,6 +72,18 @@
    "fonte": "Pizza Fria",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX25iN0JNOFY1MDNudW9CMmNwMWJWbHdEX0g4VnRNS2x1bE5LZlFOZ0dLQnl6Y19GMkZ4NmU4S3czNWJVZ2FfWkM2ZExIVG81aXhTTjlvM1Q0cmMtaW5CaFB2ZTFUQmFUQmZyYW9ReDNtbXpqQ1hPLWZ5QlFKQ1JQcA?oc=5",
    "data": "2026-12-19T17:54:42.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "3cnz5w",
+   "titulo": "GTA VI chegou: aproveite as melhores ofertas de jogos Xbox agora",
+   "fonte": "Olhar Digital",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2c3bUkwSEg3cExCQ001ek5BanhEWmhPM2NOWHVRTVpXWVIzT0JfN0VoR0tZSEtlQ2lFTks4X2JLYktOc0kwN3BWOG90MkN4Vzc4UWw1VUdJaURYLVhZMEFGY1RHTFQ3bU9QNUduMlE1cXRaRU4xMmNGdGFjanR2dXYxbDNpa0JCNXV5M1hDS0FRcVlBRXZtczFvdG9SSXUybk81WktjSldFZmZkSVlIMQ?oc=5",
+   "data": "2026-12-19T17:52:17.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
@@ -1836,18 +1848,6 @@
    "data": "2026-12-17T19:18:50.000Z",
    "cat": "Lançamento",
    "empresa": "Anthropic",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1lo3s7b",
-   "titulo": "Google lança aplicativo para iPhone com IA para finanças",
-   "fonte": "Jornal de Brasília",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVnYyTlVpQjVIdGxrOFBkZWdtQ3dfVHVwV1BUVnRsWmVydHotMEYwdDUxbWRHYVE3bllNRlV5dDY0XzBxT3BqUmhocXhLckViM3pZWThOcjduNGNZS0FzNmV6aEMtTlB2dk1tbmpyeF9YUTlCZXluQThjU3A5eTJOdWs1RktrVzAzZkY2QlFkWG5iZ21HT3o4TXpVbXBENnk2bkRROTRpY2NVbXNUR1NrRXhNWEEteUlZdVVBTQ?oc=5",
-   "data": "2026-12-17T19:16:47.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
    "score": 6,
    "marco": false,
    "avisado": false
