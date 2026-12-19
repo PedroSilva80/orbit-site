@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T13:00:36.397Z",
+ "atualizado": "2026-12-19T13:30:38.706Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-30": 1796032831076,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "11mwp6v",
+   "titulo": "Bradesco formaliza renúncia de Trabuco para assumir Fazenda | #NewsSábado",
+   "fonte": "SBT News",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KRWhjQkU0dElBZ2xjUjQwQ2VsN3BnWG9LWXBGTzN0UkdKOVNyeWpxMTJtaDBCbVNIclYzMWFtLWotUXUzUzlKYVZpR1dhbnZ6VVluT3ZoVTU?oc=5",
+   "data": "2026-12-19T13:10:42.000Z",
+   "cat": "Liderança",
+   "empresa": "Bradesco",
+   "score": 8,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "doywa2",
    "titulo": "Com juros apertados, BC mostra confiança em levar inflação à meta em 2028, diz economista",
@@ -1835,18 +1847,6 @@
    "data": "2026-12-17T17:14:56.000Z",
    "cat": "Lançamento",
    "empresa": "Itaú",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "y3o3ez",
-   "titulo": "Google lança Gemini Titanium, IA especializada em defesa contra ataques hackers",
-   "fonte": "Fast Company Brasil",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQkkxSXNDOXhtN0gxdWNBUFloMGVzS3Q3dll5NEwteWhfdkUwNFJuMWZsdVBfamhOZWdFQjFZYVBiVUcxa3Y4RHVZVlRPLXhfeFg0VUt5b1A3N0NOb21hYkxFdDNPU1NOZjh0dS03UHVBQTYxZ25MdjNUV1pFNTlVa0JwVWtFSHhxY2xqdHozX2k0NURHX2Y5bWtkMGpfbEI0VVVyWlhB?oc=5",
-   "data": "2026-12-17T17:02:31.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
    "score": 6,
    "marco": false,
    "avisado": false
