@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T11:00:33.845Z",
+ "atualizado": "2026-12-19T11:30:33.002Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-30": 1796032831076,
@@ -42,6 +42,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "154jh8p",
+   "titulo": "\"GTA VI\" é o jogo com melhor lançamento de todos os tempos nos EUA",
+   "fonte": "Notícias ao Minuto Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc2dGclNydWxwMk94YWp3dDZaNmlwQUs3NW5SNGhzdXZwMjVsdHMyRG9QcFhPakNuTDRvVmNJb3pWX09QZEJmdVowclJDcGN4Ty1uY0hFelZsUTVwOG5XSVZqNjNSbGgxeFFKY2UyQXRCcElvRUN2TWE1cG0tS0w0X3Q5cGRJUERSd21zWXdkRE9HRzdUS3VoenZBMUdTQ2RKUDhpak42WjExWjZwQkZTeEpnQQ?oc=5",
+   "data": "2026-12-19T11:00:06.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "f8nrwp",
+   "titulo": "IR de 5% em LCIs e LCAs, queda da Nvidia e Copom: veja os destaques da semana",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZldpcnlfbm9OeHd0NG9BZ0kwQ3ZlVW1BNGxIU2V3WVQ3Ym1iX19OSUkyeHVTVV9IMWMydXFWNVZxaFgxRWZlRTAyTm9ya3pKUm9SbTJPeEMtZkZYS2VOS0lEWjM2ZXp3U3lpdTlWamtuOWFoM2NqV1Roc2d1RzM5NUxHSXBhcFY3VWFXNlY1SmxOczhLd3FiT2l6RWJZT21pLXEyWEYxRXlUQ1Z6M3kxeExfY3RYZTVFeDBBRXZDOWHSAcYBQVVfeXFMTkM5YV81ZlhqMEdXMzkzeHRIb1hQaFpuTkI5MlZZb05qcWxuUnl2M0lUNVNUUHRhTDBxb1FBbTZXZmZmV1VlMG1NaEdwY3BTQ2pWMm1wN0tXeEt3c3VRV2s2cE9XZGZEMWxaNnpoVmZCWGpxdlhxN3ZSM1F6SkRZUldCcjR6UWRNcU9Tc29YWlNpZDJRT2l5TzIwVm5jTzFJc2dtaGtFelF4bEE1REJtQTkzVlhoNEtlUEVleFc2V0RlNXdudlln?oc=5",
+   "data": "2026-12-19T11:00:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Nvidia",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "3b0u7d",
+   "titulo": "GTA VI une mundo aberto com um amor bandido; veja review",
+   "fonte": "O POVO",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUWdCT1p0aGJ1M1dDYnNBN0J3VThURWN2Um5zbkJUYzNmbXJnWEpSNXNMMDgxUDhxMjNkS0JMUG44TVA0V1NENjVWTXFUMC1iOXp1b28wdDFSUDNobFVZNGpNVVp1U0t6azBMWnlQUzVNSkhXRG1RT3VSbXpHR0lMV1VyWHF3aDhZVWhUVFV6T0w3MUZxM0ZiZ1RNNUtRTWlaUEs1Y2UyMlZFdTlLejAyZzJHdzNTQzBrbHVTQ3lB?oc=5",
+   "data": "2026-12-19T11:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1k58m7a",
    "titulo": "CEO da Nvidia foi reconduzido ao cargo porque não havia substituto óbvio, diz carta enviada a parlamentar americano",
@@ -88,7 +124,8 @@
    "empresa": "WEG",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797679833002
   },
   {
    "id": "mxp52c",
@@ -1811,43 +1848,6 @@
    "data": "2026-12-17T16:10:58.000Z",
    "cat": "Movimento",
    "empresa": "Google",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "6x0ua6",
-   "titulo": "Presidente do BCE diz que inflação vai subir e superar meta em 2028",
-   "fonte": "Jornal de Brasília",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSzBReUVOZ05BQUw1X0xTb3VfOVVjVmNXQ1pyQ3Z4VGNuMmRnMGZHaHpCWkEzSm5aNUNBWFQ4V3hWN2t5MzVHMVBNYXJxblFYdlVGUkhLSEd3VnBEcVBBZXBUNXdJYjB1X19nWm9DaF9RMXA5a1VqZFR0TjZjYThYTm5SWUU2Z3JDYU5EVEgwR2FFLVJpUm4yMnZfSlJlZEl1Z2tjYm5GVHVGRS1uVklPRWVVWTZSaWRJb250bUZuM2ROZjUxbVloY2FjNA?oc=5",
-   "data": "2026-12-17T16:05:24.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "dpdq13",
-   "titulo": "MP investiga responsabilidade da Suzano por avanço de plantas no Rio Pardo",
-   "fonte": "Campo Grande News",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORjZsdWNOSVZ1VXVnNXBTTzNmNzRTQ2lXdU5LdldmNmhwWXVzazE3MGoxMFdWdW50N0hrX0xjMkJIcllsclBVRmVKc1VLSmoxbzh3aGF3ZUdhNm5wNi1VckdjNk5WblVNWUZJZEZqeXY1SlI3UXVld3RNWlRFZXhpUDB0Slp4YlBjeGRNRXRNOUtmRExNOWFCUjFqc2hzS1lMX0FVUFlJSEYwLVkzbkpGTGR1YTBpYVRRaFNHR202Z3M?oc=5",
-   "data": "2026-12-17T16:02:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Suzano",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797544855993
-  },
-  {
-   "id": "19jekyc",
-   "titulo": "Ambev vence pregão da Prefeitura de São Paulo e garante patrocínio recorde para o carnaval de rua de 2027",
-   "fonte": "Fato Paulista",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84enBLeC1TQWZoTTM5bkZseEpialJxMDMwZXRBLXVxNE5RTHVTdV85M2czcEFZdHVMSjJqdDlXd1dOVTNIcjZISlNiNGJNeHI3cmFmQ2ctQVY0bGFfWWQ0N3BBNTJ1ZmpCaWdzQVJnbWJfN1JRWVBnLQ?oc=5",
-   "data": "2026-12-17T16:00:46.000Z",
-   "cat": "Movimento",
-   "empresa": "Ambev",
    "score": 5,
    "marco": false,
    "avisado": false
