@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T12:00:37.786Z",
+ "atualizado": "2026-12-19T12:30:35.257Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-30": 1796032831076,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "18mxb5o",
+   "titulo": "IPCA-15 e PCE se espremem em semana curta às vésperas do Natal e B3 fecha na quinta; veja calendário",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQck1XM09QNXNnY0xKeVRGQlZlOFBPRUl0WUhIT21hRHpCNW9fS3Qta3A0WXF3YjBVVUxDamdoTFUxcTh5ZW1iNmxjVGxQeW5SbEJMbVdMejdUdjFQQTVRMEgyU25HVllKOWxXdDJTTC00MnlLV0pINXBPQllFanA4cXg0WkFSU1B4bHJDS0pacHFNZC1vWWtFdkRiT1hSVnUtR3RWSk03dUNTMzMxNktYUFI1aFBvNXJQSHNrM1NTamI2UlkxV2t5SzhGbzl3SG5IZFpHdldudmJTYW9jbC15WUFGLTV4eFoxQklMbjhVbzh0c2JfY0VGY0tn?oc=5",
+   "data": "2026-12-19T12:05:35.000Z",
+   "cat": "Mercado",
+   "empresa": "B3",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1s3iuye",
    "titulo": "Justiça impede Caixa e Bradesco de negativarem vítima de fraude bancária",
@@ -1839,18 +1851,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1797543030103
-  },
-  {
-   "id": "2e9gce",
-   "titulo": "Cenário de eventual descumprimento da meta de inflação é diferente dos anteriores, diz presidente do BC",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUG55VFI5RjBMU2htaTBTa2dKLUN0cmk2bDYySUF3aDItWlJwbzFYalpTQ0NwWWZiWEhFZ3FXZTBOclhCb1F4eTB5clVFREJTdUdBVGJQbWtVR3JubTdmN1FsbUFWRmZRNDU0cnZCVVd3cm1pclJ1eWg2MURhdGVQMmRTTm05SlBfTk56dGZudVU3ak0yMFMyV1h1Mnc3dDg1NXRXMW94NlF5T3oyZzNHWGRhZDNKUUFCNlZYOXlpblVMSW9Hb0lRODZTdVEwcE5VY21DSGlhdW5lcG0yVmcwaWxnZzBIWUtDTWI5SWZlVFJ6Z9IBgAJBVV95cUxOVWdEN0w5dHduTkxOdlVrYkdkbXp5TUNQVGpPS1N0OXhrakIyVzZTV3JJamI4S1lLejEyV2U0SXdfRkRZcVJONFRhSFQyYlAwRGg1ZnVybklfT2NzZi1JZTRVODZfa1RJWHdOb1Jib0JscEl0emJYc3J6R2xmMGZ1Sl83MjFOVWZCMkJJbm1kYzNDSFhmNGlyMUZYbGZULV8tNDQ5NGhhVjZ5V0ZMWndEMGpIaHJnTVpPZHI0d0JZRkQ4OERlT1lVZ2dyRkRVZlREbUlNbkZVVW05UkJUVG1hVWtsczdla081WVhvYXFxQkVVNldXbHMxSHBfcmFDNXNt?oc=5",
-   "data": "2026-12-17T16:32:45.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 7,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
