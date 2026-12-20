@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T10:30:30.289Z",
+ "atualizado": "2026-12-20T11:00:37.336Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-01": 1796119233587,
@@ -59,6 +59,18 @@
  ],
  "itens": [
   {
+   "id": "xmj2q1",
+   "titulo": "GTA VI entra para a história: Rockstar doa arquivos do videojogo à Biblioteca Nacional de França",
+   "fonte": "Jornal SOL",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTk9rZmpVNUVxS1dSRy0yWVF1d21DR2tZWUpDMXdkdTdkbVZNcGRBelhJazRLdWdxcEJ3SWZNcWxIR21IVXNXbGRnQngxWDBkbVlteENiRkJ6bjh3UVByUXhQOFRIUHVlZGFxN2xsNG1WdUFvdVdUMnBNNzdrVDJoNDFGbEpfNUphX2k0RGZvUjdfUHgxVlZDcDBNc3dWcVNMREFhRURoaTNiN2ZkLXg0S0NNcVoxaFJkRzJQVWIzT2JNWnBjOFFGdmhXdFY5dTN3MlRickQ2QnFxYWZFd01ibzhMNjVPZTBkVzF2amxrbU9BUFBOQmVEaXVqeFY?oc=5",
+   "data": "2026-12-20T10:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1ij26cg",
    "titulo": "Apple lança aplicativo que calcula sua idade de saúde; veja como funciona",
    "fonte": "InvestNews",
@@ -92,7 +104,8 @@
    "empresa": "GTA VI",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797764437336
   },
   {
    "id": "mqrf9f",
@@ -1855,18 +1868,6 @@
    "cat": "Movimento",
    "empresa": "Ibovespa",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "5ydsya",
-   "titulo": "Ibovespa sobe com apetite ao risco no exterior; petróleo impulsiona Petrobras",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSzcwcXJNeWxyOEhRQ1Y1RUdUWEhBNndzek4zNXhlNUJOei1vRl9nVjY2OHRobU5mVlFaWENYWHJHRnY3MGFSb0stQ084UDg2NVRLbnJUOHVidlplWjhLM3VfZjFILWdfYnpQWDdBQ3hvc2szamNkYktYZzJESGphc3NCNHIzMFBkRG5QMk1MdE5lUUxKWHJpNS1oYVRXeGpRSnh1Q3o5M2JTd0hMN3BEM2dpd2VfMHRsYy13WVBkakhNejVlTzRPZ21LLU05M3VHek1lZzBzRTA4bEZ4TEE?oc=5",
-   "data": "2026-12-17T21:36:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
