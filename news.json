@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T17:30:40.374Z",
+ "atualizado": "2026-12-20T17:42:09.599Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-01": 1796119233587,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "jl8kow",
+   "titulo": "Irã proíbe comercialização de GTA VI; entenda os motivos",
+   "fonte": "O Hoje",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcHVjTkNmUHh4VXJsSUp4TUd2aG5neW9uUjIxY1J1bGZMLVFyUjJHbGdPai1yb2ZidFFMUk5mdHBXbUxxVUdtQ0FzRDlhTzFNZmhWTkZ4V3M4dzNndGl2RmgxWnFwR05sSG0tZ2N4ZFJRb3p2czdKbF9FUG9BaWRTbTF2NkJKZWNidXFNc1R3?oc=5",
+   "data": "2026-12-20T17:30:29.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "13dfeic",
    "titulo": "\"Bitcoin apresenta uma das maiores oportunidades de compra da história\", diz Stratety sinalizando nova compra de Bitcoin",
@@ -334,7 +346,8 @@
    "empresa": "Nvidia",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797788529599
   },
   {
    "id": "m0r7ul",
@@ -406,6 +419,18 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "e8t7qc",
+   "titulo": "Ibovespa recupera terreno com alta do petróleo e força da Petrobras; dólar fecha em queda",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTEp5cC1HSldmS0hHZDVTN2RUOWZ2VDJQVXFIMTJaY3pCeEFLeGU4SERnTWVrTE1TZUxCbGdDaW80dDZvZ2VveldONUFockZEZWNsc2pwMHNPX2xqeGFJU3hRM05XZXRGY2tlQ0VtdnBkMFdETzNvZjczZDZ0TGozV3BUSlBNQy1vWWFGaG9NbHFQaUxjVWt3SXhDWmFtZ1JpZDM1Y0JJOWhlUG5fOUVBRG82S3JPd002dXVwSmtTa1A5UEJsSkk3eGl1dTlpTEZWTU1nNjItX2ZJR1RwYTdv?oc=5",
+   "data": "2026-12-20T01:19:51.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1845,31 +1870,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1797604250862
-  },
-  {
-   "id": "1pvosie",
-   "titulo": "Lycia Therapeutics lidera IPOs nos EUA em 2026: por que o setor biofarmacêutico supera outros setores",
-   "fonte": "TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbGFnVFdBU0tYUmg3RU9nRFhxLUZhRWVSVkRlamhSc09XcFZ2bUhZTlA5bkMyYmkxWTBaOG5JWFl6Y3dWYUhidW44clRKLVVva2wtS3lJV290VGg0QnFldnBOalQ2UEVONU9HSE5oVXFNZzFFWkozMU1iWHI1S3haWjc2eHlId3Rwczk1czk1eUpodi1PMDdGWEFmNDcyblkydkpXUFI5WTBKNkZ4WFRsbVMzS2ROT2s?oc=5",
-   "data": "2026-12-18T08:21:55.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1vll4es",
-   "titulo": "Nvidia dispara enquanto Senado investiga escândalo",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNWNkbWVla0g2Y2RjNWtBQ2pNQzRIWWVBSjg4SjBJeEo4ekU0a2pqWVZsVks5bGpaUGlsWFhIenVzVUVIU1g0djhpVTZhTWpKYlVsZlAtZS03UWJseGVKNXpkeU9FZ3lHbjdQVGhic0QxZ3JVdzZncWZuV0o1cFNQLUZSbXF6YUN2Tkk3TlprQ1g4eDVMLXlFWm40OWFYcWxFMjAwXzV3OHh0SGp20gG7AUFVX3lxTE1PY0NyU1o4VVp2LVV1MURlUDhyVXNMSUZMVENUWDBHaEE4OUEwN1NXMkxhOG1wNHF5VkhfZGg0SnpXUXdldXlvTnROdmdGNnFYd2RPZTZmTXBsN2EzbEJyMkVXTHUyNUZKQ3Jja1JCOTlkVDBYNEk5WFBSUE5SbFJFT2I0aWRhSXRvTUNuQ2hTMnZiekVvZ0dzRjc5V0NxVW1ja0IyODhMb3RYc3cySHM2QURHZm54c25DMHc?oc=5",
-   "data": "2026-12-18T08:00:01.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 10,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797618096584
   }
  ]
 }
