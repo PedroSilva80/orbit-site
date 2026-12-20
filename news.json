@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T14:00:37.734Z",
+ "atualizado": "2026-12-20T14:30:33.542Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-01": 1796119233587,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1gxaytx",
+   "titulo": "Condução autônoma da Rivian: montadora lança chip próprio e sistema mais barato que o da Tesla",
+   "fonte": "Perfil Brasil",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRndVX1FWRmdna0tOWFk1ZmRiaEhyemFEcTVVZFJWeDYxYWZkT1FjVEx2QmNGOWVSekd1UVZ3eWlxa1BDYXFqaTUwSkxWN0RHRlA4a3lTNDI1dVlQVTQycS1TdGpMelhRR214djJuRTJCREp2SHFzSTRxNkJKZjVPdnlhb2FyXzB6c3pVR09NNG55Q1RiYWhONmJNMktfRUpNZ3Z5Mg?oc=5",
+   "data": "2026-12-20T14:05:06.000Z",
+   "cat": "Lançamento",
+   "empresa": "Tesla",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "833kg",
    "titulo": "GTA 6: Take-Two começa a derrubar versões piratas para PC",
@@ -1854,18 +1866,6 @@
    "data": "2026-12-18T04:51:17.000Z",
    "cat": "IPO",
    "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "11h8fcd",
-   "titulo": "OpenAI lança ChatGPT para Apple Watch",
-   "fonte": "Jornal de Brasília",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN1RnNGdSb0hPREVwT3k3bW5uRHU4Zk5PSUdxNFpuYkYtZjZlcUNOTGFLSTZSM2NCcTBzWjZoQUhCVnVZQmYxOTlxZ2k5SE9oTmxHandMN2hsQ09IZUFZcXlBd1VQRmdZTncwb1V6NTJrOEphLTFpeFJPUGxrZzd5V1pqZVBueUFUME1zRjAwU2xxc3M5ekRxMVhsdDlaWWhsOEN3?oc=5",
-   "data": "2026-12-18T03:41:04.000Z",
-   "cat": "Lançamento",
-   "empresa": "OpenAI",
    "score": 6,
    "marco": false,
    "avisado": false
