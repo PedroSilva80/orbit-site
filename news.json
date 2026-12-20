@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T23:00:52.588Z",
+ "atualizado": "2026-12-20T23:30:34.458Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-01": 1796119233587,
@@ -66,6 +66,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1e3j5mu",
+   "titulo": "Nomad aponta alívio no Ibovespa com suporte de bancos e alta do petróleo Brent no fechamento",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbG1tY0Z6d3c5czVkWjh5TlROYlZUdWhORlRaTkVyRVVmSmhJR2ZqQ0hYeWk3QzRXNWJtT1RYN3VpSTFpMXB5cEVXY1QwYThMVkZFN2NJU2lpaUhQTUNDcVlOVGVlZG5pbTVjMDAxR0RVSExFOFVWLWljM0FUWTA1bWZpU3FiZ1JGQlhCeEhUeXVaSTc0RXdIbnZtRzBHcGhkbk15eGY3UkxobFlvcFFwV0xLNk85QUUxcUpVeVNHR0Q?oc=5",
+   "data": "2026-12-20T23:25:08.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "14g5ex2",
    "titulo": "Sideshow sugere parceria com Rockstar para figuras de GTA 6",
@@ -1864,18 +1876,6 @@
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "bn5u5c",
-   "titulo": "Com GTA VI no topo, GOTY do PS Blog tem vencedores divulgados",
-   "fonte": "MeuPlayStation",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMVNZNkpUamhMZnJrUWg4VWNOcWhsUXBJdVpOLTRsRkxhcVJBQk5sV2hSTkFrTkRTbmg3UzdoODNQSUhyTE1DcU1kWWozUWdzSTFtbHhZVXRrMzFYdzFrYjJsanhVRDF6ZmJsNk15UXNZV19BN2lKYzNaN0hxLTVxSVZB?oc=5",
-   "data": "2026-12-18T14:19:23.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
