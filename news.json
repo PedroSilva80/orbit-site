@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T13:30:33.354Z",
+ "atualizado": "2026-12-20T14:00:37.734Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-01": 1796119233587,
@@ -58,6 +58,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "833kg",
+   "titulo": "GTA 6: Take-Two começa a derrubar versões piratas para PC",
+   "fonte": "Metrópoles",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQVA1QVlybERFR3ZEbmVoSThFMm04WS1xeEpCNXRTRUxqZGhZQzNkdnlLM0dyZ2cwVFN1aUZzRU1ROXg1Q1hnQ3hud2RLUHI4cEJiTEhPMlMwY0J3YU1xcGdfTUhQZHB2ZU9OQWRxYlp5c1IxS1dKNXRZTV9EMlNqQzJManh4UWxGX1k5eTJmRjlYa2dhWElETDduT1VXMjVJa29QWnJfV0JLdzhX?oc=5",
+   "data": "2026-12-20T13:35:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ov6wou",
+   "titulo": "Os motivos citados pelo Irã ao proibir a venda de GTA VI no país",
+   "fonte": "VEJA",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONXlTbVVWYlM2RHZEQUh6YTllRzQ1N254QXdzTmlVZnp4dDA2TThqVEtpaWZrQkRpZVVDOHU2VGtVRlF5Tk13cXZqVzlyMkRvcVpYUkctbmFDRi15SW1NZGgzeUhiQ0pkaUU5MGYzZnNBOWF1a0lfZ2xuYnVLd0ZjYm0wM2lzVWtUQ2o4aGtla1VBVTh2Vnp0RkdBbEwyQQ?oc=5",
+   "data": "2026-12-20T13:32:26.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "16b38el",
    "titulo": "Do pasto ao porto: carne de Rondônia bate recorde de US$ 1,53 bilhão e vale 67% mais no exterior",
@@ -265,6 +289,18 @@
    "avisado": false
   },
   {
+   "id": "8m95rx",
+   "titulo": "GTA 6 agora roda melhor em PCs top de linha do que no PS5 e Xbox Series",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeFo0cFN6N1NSbGNDSnRoemE0cG1qSTY0ZHpubzFyeXdNamNGTUJqdXR6Tm9zcGxNUkRGOVJzMW1yNW1NVm1rVl9VSzJUQkxmcERGdnBMZFVETEtBbTlzV0ZvYWlZby1nZWpwMHlYS21wVU00cFlYSTNRRFl6bXotMHhnTzZ5QUVLYmVTbGc1NDRvZXc1TmowNUxRRjR5TE9aWWpWZ2lPRjh3ZWN3bGRORlh5TUVYX0x0RTJNTk9BMA?oc=5",
+   "data": "2026-12-20T04:27:48.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "mdmbtx",
    "titulo": "B3 lança campanha de fim de ano e transforma desejos pessoais em códigos da bolsa",
    "fonte": "CidadeMarketing",
@@ -464,6 +500,18 @@
    "data": "2026-12-19T16:49:27.000Z",
    "cat": "Corporativo",
    "empresa": "B3",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "d1vy1g",
+   "titulo": "Google lança agente proativo do Gemini para rivalizar com Dot e Meta Muse",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSURaTVM5bWxPU1JqUjF1MFFXMGZzMGFHOXp5NzBjVTBaOUV1ektETXZMaGZodDhHRGo0eTBFbUo3MU9YQ201dGVwdlFhZ2pFQUstVmxTZXBxamVWUXB0ODRyUVlZYXZDMHNVdUNpUjgyUE9zTUpuSjZKalVvSkhSZGlXVW5DcTE5VElPVmJlTmUxNmZYQXhKQjlNbFhnbDNHR19DX2xQTDN6WV9hMXJFeEo5eEFzbnUxaTlSMy1DRVBBdnRsWUFXX2hyX0hHSnhvLTVYTzQ1dVlPQQ?oc=5",
+   "data": "2026-12-19T16:12:57.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
    "score": 7,
    "marco": false,
    "avisado": false
@@ -1818,54 +1866,6 @@
    "data": "2026-12-18T03:41:04.000Z",
    "cat": "Lançamento",
    "empresa": "OpenAI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ujdtfj",
-   "titulo": "Suzano conclui aquisição de 10% de participação em projeto portuário no Espírito Santo",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNXNGXzhyRzA5SUhRXzAtc0FBQm5IM29GZC01Z0w5cWpndWhCLW9ZczZhWmMwY3o5dXNBdG1hWVZVQVZjQ3lNZ1lJWHpqal80cjBNQl9RUkZLZTl6WlUzMmktRUFiZi02ZnM1SjlDTm5VUVdWVWlPbE9UZ0dPQzlDWVYyYnFPMWQycGxKTHR6aV9kVklhWnF1blFXSmlpS2N1aDBWSjMyZkVFaWVpbk5OcjJnRkNwNHV3aXNOUW9DdlVVbS15b0g1eUJLOGQ?oc=5",
-   "data": "2026-12-18T00:40:16.000Z",
-   "cat": "Corporativo",
-   "empresa": "Suzano",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "16hmcha",
-   "titulo": "Netflix e Fifa confirmam a compra da Copa do Mundo de 2030 e 2034",
-   "fonte": "NaTelinha",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdXM3Y25Zc2hMd1FOZkNvNHFkSkxzMmNhamxibGEtVDNHbXZacGgwZ2MtWGNsNHRESUpBd0t2bkFmNUVYRElsRnNuenYyb1Q5bjU0UEZXeU1odWQxWFYxQjZYRUEyVk5keEFuTGo0QjRSb3NPb0Itcklxd2ozandMRF81SjNiN2xqVTV0ZlptczhacjN0SEd6bmRWb2RkNzZBb0p2cU5xME9xQm1UN3h6amRpYTU4Yi1Da2htWVpSeVdoUdIBxwFBVV95cUxNZ1BuNEtscnpEZmlKbkc1V2w5Yl9qenY0X3N0Z2o5ek4yN2hjcmoxV2pNVWFYTWFsZnhoYnNXUkVWa2dlbFdFaklSRklVcmRRNE9rWUVJalRrTlpJWTlmZUY0UkMxQzQ2emFQYTJuTEljUmFLRHdIMDZxU0IwOG5YNXpMWHZQVVBjTFVPVVR6YW9yQ2hjRThJOUcwbE9qNjlDOG9aU0lsVVRiSG5YeFZBcS1fRkhhRFdwaUEzcy1CNzFYWEd3S21r?oc=5",
-   "data": "2026-12-18T00:30:30.000Z",
-   "cat": "Corporativo",
-   "empresa": "Netflix",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "az2jzm",
-   "titulo": "Ibovespa sobe 0,87% e fecha aos 165 mil pontos com avanço de ações ligadas ao petróleo",
-   "fonte": "Brasil 61",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd1Q3UjNUTnpBZkRDeTBvelVvSk1rM3dwVXhrbVBWMnFaNHdCYkRocE9sUS1oTktIeV9KNzZJZ1hCOUpNTjlJdnozSlRyVzRPVklYMkR4VkhVN3hZR2hfWi1COGdCM3c4MWhac0E4bERMMGJfQ184Vm9mc3psTF9kUkNpQ0pKbjZnT2JoZ25CQXp1RXZFWmJQOXFjczBZd0dsTDB0Z3lPVEZEa19kelk3TmdReE9mVmNaSTcxQ9IBwgFBVV95cUxNTUZkWTBmY3E3cHAwRXJ1YURub2NuM1pLUUwxajlQZE1TdTZSMEZ6MnZJN1pPSXd5M0s0RkMtM09TQWl6ZkpCYUZjMjR3UkVqVjdxN3Z6cVFzaEZxb21NRnFuR0IwWGNGS2NlOFdwWDk2R1lkNlh4Nkc1S3IyQlJvR0xYNnhlblRROXpOdzY0emNsZFczbHVkcjBZX2EyRTl2YjkyVW5GeDlLTUZIUFRURExGZzZBYzhiZ2cyQk5NMFRtZw?oc=5",
-   "data": "2026-12-18T00:20:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "fsrvpn",
-   "titulo": "Ports não oficiais de GTA 6 seguem ativos apesar da pressão da Take-Two",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSlRTb1FuWkJ0Y250QmItX19IZUo0NFBNaTF6d0JsNTBhT0V5TW03cWx4X0VfWFJKbkZ6dGo2bUg5bnh3Q1hUSzBnSFBNMVlWWUNoY0hrNXdURHRUVGtWMjVCU0VkT3Z5ZW5oR3Vtck9lZE4yd1Z5QmlsZGhQYmF3NjRZTU92X3p2d1ZqX010OXJrNFhwbGFJWUVGZWtUNkpJRVhSNG5GWVUxQQ?oc=5",
-   "data": "2026-12-17T23:54:44.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
    "score": 6,
    "marco": false,
    "avisado": false
