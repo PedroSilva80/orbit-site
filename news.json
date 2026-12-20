@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T03:00:33.775Z",
+ "atualizado": "2026-12-20T03:30:33.787Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-30": 1796032831076,
@@ -50,6 +50,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "6of8vy",
+   "titulo": "Renesas compra a desenvolvedora americana de software para chips Aras por US$ 2,25 bilhões",
+   "fonte": "news.lavx.hu",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU0RvMDEwMm9jc0hpZU9YdHF6UVMwWmNQei1VcHVCQURvdUlkZEVFa3FDY0xWaGxkNUJIVEdJYUdad0VYbVBNc1lDbGNhUjFIVF9GWlZ5dWd4WG9DeWtKWkVlY0I4eklqXzJYNmRGLXMyVF9reVlDa3pNZURTTzZOZjZ4TWpld3NtR1BCWFk5RjNGSDFxWDRjcmUzWkcxWUVHNENqZmNzYTc1dk1mZmt5RHk2bVR4RV85eG5WSXc0aml3Zw?oc=5",
+   "data": "2026-12-20T03:01:05.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1p2q2gk",
    "titulo": "GTA 6 completa um mês de lançamento; saiba tudo que aconteceu com o jogo nos últimos 30 dias",
@@ -1845,18 +1857,6 @@
    "data": "2026-12-17T20:05:34.000Z",
    "cat": "Lançamento",
    "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ggab65",
-   "titulo": "Bradesco lança simulador gratuito da Reforma Tributária",
-   "fonte": "ConvergenciaDigital",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUC1LcXNuek93bnNaRmdpSkZpb29rZThsblhBQ2ZNN0tFUjVHVVNfSXNDb1k5anNIT2lOYlpHN1pxS1k3eFZIeDZIVUF6MThvVU9CYUpoOEVPcDhkR3RhM1FadUYxNE9tVlVZcmpkTXNVbDllVHRiVmY4MnBfaWtDTnY3NW53ajh3dDl6QWptVjVCT3ZQeDVNRExHX1lzS2pF?oc=5",
-   "data": "2026-12-17T19:54:05.000Z",
-   "cat": "Lançamento",
-   "empresa": "Bradesco",
    "score": 6,
    "marco": false,
    "avisado": false
