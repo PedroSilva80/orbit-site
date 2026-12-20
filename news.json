@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T00:30:33.261Z",
+ "atualizado": "2026-12-20T01:00:47.950Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-30": 1796032831076,
@@ -75,6 +75,18 @@
    "cat": "Corporativo",
    "empresa": "B3",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "66v481",
+   "titulo": "Denzel Curry revela personagem rapper em GTA VI inspirado em Trick Daddy, Bernie Mac e Young Thug",
+   "fonte": "Jornal do Rap",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcGg1S2xvdC14ZE41S1BGd3g4cGdOcVVVVUd5U3pXM1Zoa051enpLSHhGLXNxNmJOaWxBMlBpOUZydVB2NVV1MkVBcHVQQTVxRG1iUW9NYzdqdExpOTVHbF9hMU5tN1VuS1hOV1hrS0tia3FxTU5UdUsxcUFZUnlXeDhR?oc=5",
+   "data": "2026-12-19T21:01:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1838,18 +1850,6 @@
    "cat": "Lançamento",
    "empresa": "Bradesco",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "11a8w7c",
-   "titulo": "Brasileirão ganha seis minutos por jogo com novas regras; cera no tiro de meta desaba",
-   "fonte": "ge",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOHZsaUxLN053aTFMY0RCQ2NhV0piQi05NWUxS0N0RUhyRndrSGtyS1FOUFg4OG5RczFtb1M4ak1HZ0lEVjdwdnRYVzBRVXZidGFNMkxEQ0NYTmZGTnV2NEt4bWVNcWdpcGluMUpCQlVCMWRTck1aUWlvZmM1WWNJeFpfdWRkRU92ajF6TXJDVGdpdlpDUXktVlE2S29rRHJOeW1GYVVCUENXYlNNRVB5TEFHYkk5eGh5cUFEYUZOVUpIbG8xT3VrbWJaeDVxSjFVTldvTkgzTnE?oc=5",
-   "data": "2026-12-17T19:48:30.000Z",
-   "cat": "Movimento",
-   "empresa": "Meta",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
