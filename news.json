@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T10:00:36.574Z",
+ "atualizado": "2026-12-20T10:30:30.289Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-01": 1796119233587,
@@ -163,6 +163,18 @@
    "data": "2026-12-20T04:48:29.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "mdmbtx",
+   "titulo": "B3 lança campanha de fim de ano e transforma desejos pessoais em códigos da bolsa",
+   "fonte": "CidadeMarketing",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSmpIdVBIaXB4WV9YVzJ2UkxERll0YVZ3X2VSOUZ5WDFBQ3VwN085cmYtRGVWX0hnUEpTdE9hZ2d0M2g1ekVkcmh4bExtM0hzOFRFRTByMlVRX1hQRzFBSFB4MFBkYjdkdnJiT0NXMDg4LThWUjVhcXJ0QnhHR0xwTHB2MDZJd2pHUjJVSFloeWtqMWVFOU9pS1lIa253eUVqd3o3NXFIRFI0b2g0TS1IcE9HcHd0MXNxOFF1TUhtMWVHa2VLYlZTSTgzQ2xfNkMzQlVWZdIB2gFBVV95cUxQTmhNRFNwTk8zbjNXeVZVZk5iZEx0WDB1cEtMSldzbzQ0QnVuZHpnM19DLVZLUWFJYnFfeUd0aFhtc0VmeVBaVmVrV1EwSXFsVjh2amRyMGhFZkRRZGFIWGRpaENJbVhfM1hmc2FOWGRSYjdISVdpWW9xd1MzUE05VUhLTnhBLTBNbWY3aHM3eGF1QTRrM0dubEgwcGstOGpKT1lraUVDXzR6aXQtcnUydEFFMFJBSUFaXzF0eWFCaktQSnBxWVVqREFZR2RZREVBUDhiX29pbnBUZw?oc=5",
+   "data": "2026-12-20T03:33:36.000Z",
+   "cat": "Lançamento",
+   "empresa": "B3",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1854,18 +1866,6 @@
    "data": "2026-12-17T21:36:00.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "83d9jn",
-   "titulo": "Cade homologa acordo com a B3 e amplia competição no mercado",
-   "fonte": "Misto Brasil",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU0ZiRVpZMmRKcC1WRFk0ZkM0ZllTdjNMODhUWjJ6eEMzUmwxWWY0NWtlUTVsNjBvc2IwYS1SWFo0MGlDdUxfcHBEbGRvQmp6bXFkSzNlRzZ1aC1lSVNHSFNNLVhaYlV3S2N4Sll4ZEI0YVVqTnNNMVhVVTNhdDBJb3FlQXNMQXFYdVQwY0UxbEhJNDUtREVNOVVSN0zSAaQBQVVfeXFMTlduanlOTkUyUE1DdE5PMjAtak53Z3VtVHNrOWk2cUtwY3J6RVIyY1RET0NSWUFOanREUkFGQ3R3MktYYTNvTWFRUGlFTW8xVXNBd1JPRENMcndYVFRxMS1aVG93M29fZHNxZHR2eTRuc19iemphd29qTlBLRm1acDNRTzRKY3pkZE02a3JhUHFKOGpLSTZUS1E0MUVvTGtKMERiejY?oc=5",
-   "data": "2026-12-17T21:35:47.000Z",
-   "cat": "Regulação",
-   "empresa": "B3",
    "score": 6,
    "marco": false,
    "avisado": false
