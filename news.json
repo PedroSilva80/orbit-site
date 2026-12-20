@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T05:30:31.313Z",
+ "atualizado": "2026-12-20T06:00:44.555Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-30": 1796032831076,
@@ -58,6 +58,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1e3roc5",
+   "titulo": "Foxconn demite suspeitos de desvio de quase 100 chips da Nvidia",
+   "fonte": "O Cafezinho",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPckpzX29YdVlwMXRZQlllN3ZJZmN1Q2tEVVByYWk4OGQ2SDZrdERqZGRKSmJYTGMtQ244Nmk0cUdwRU5SR19aZHNvUFpkY3UyTllCVHlZQUxHb0ZpYnhVaVFtUnd3dks3VGF0TU5SUmd2bHJxMHRiQ0s2bnotR3g0NHNjM0lMQnlmdVFETm43dnd4VjRRSk5oOWRrb0JhVE5nbnhZNtIBqgFBVV95cUxQS2FrNzBpNkF1N3FiT29uakFRZWFjbnJDV0VQZ0JlSkRGeHQ2YWtKUU4xZ2dEcjhfbkp4a3ZVem8wQ1VubTdsY0NKZG4yODNOUTBqSjV1dk9PWDRyYUxNVEdiYnlLbHdMQ0VDZHFab3UxLTJBRThPMklMSDkzSFVxdk5wQTZsU2REMXRkVmpnSWdhOUdYSjBBV1NEc2VrN2k5YWxqZnMzUk9NQQ?oc=5",
+   "data": "2026-12-20T05:55:00.000Z",
+   "cat": "Liderança",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "m0r7ul",
+   "titulo": "GTA VI: 25 segredos que você provavelmente ainda não descobriu",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53eHpJUWxKdFR1R0FHQjQzNmt6MWhlUERadlRCSGswN290Nk94Y0hvTW0xdEtUX3Rpc3hSSnk3NlF2WWJMU3NyaklCNm5ITUN5QUM1eFMtMmNQdk1UOWhDZHp0V19FZG5tSFotR29SX3E2VFBUcUZ2d2N0Y2tTMkU?oc=5",
+   "data": "2026-12-20T05:46:53.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "18wgwi1",
    "titulo": "A Anthropic ultrapassa US$ 2 trilhões em capitalização de mercado um mês após sua abertura de capital na Nasdaq.",
@@ -1842,30 +1866,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "v30hmx",
-   "titulo": "GTA VI por R$ 418,41 e PS5 Slim em 12x: vitrine gamer da Amazon",
-   "fonte": "Painel Político",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MQXlSXzRnbF9KVGE2QnFYOXphNFE4YU1Sakp2UDhMNkpEdHdXcUpPRm9SeWZZdU4xeUgxSkdUZnFHOXNudVRKUjdzNUZ5Vl9UY0hObldPN1J0dFMySE5zVENleUc1T2VkSTRoU2NqdDc?oc=5",
-   "data": "2026-12-17T20:35:42.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1dgmzky",
-   "titulo": "GTA VI receberá colecionáveis pela Sideshow",
-   "fonte": "O Vício",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DdjBpLWhFc3ViSi1yblVRQXRSVkJmbTFkYTVVSmd5cWx4a2RIbzRtSzhGR1Awb0EyQmk4a2ExeWdYeGgtYTBSSWVmZ1ctNnN5SzRvdGdoa0VXdTl4Mi13aVhOMGJlNzl5YS1YaFFheGpPWms20gF6QVVfeXFMUGt1X2FUM1FlYXA2LXhGQm14MldSSklZM0YxY1JoZ09YNHVUNVQ0czd5WXlXc0RiNDFwaGs4bXZBcmZpcEZhcmI5bURMU25WeGd6eko4Y1A5eUk0WFlwVjRkQjI0dS1NSlE4NlZhRTN6SlpDS0N3Yi1kc3c?oc=5",
-   "data": "2026-12-17T20:20:54.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
