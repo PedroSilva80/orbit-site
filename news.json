@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T12:30:33.187Z",
+ "atualizado": "2026-12-20T13:30:33.354Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-01": 1796119233587,
@@ -59,6 +59,18 @@
  ],
  "itens": [
   {
+   "id": "16b38el",
+   "titulo": "Do pasto ao porto: carne de Rondônia bate recorde de US$ 1,53 bilhão e vale 67% mais no exterior",
+   "fonte": "Expressão Rondônia",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUFdDVVVVRkwxNjZxNHppblBVWXlEVlhRckZ3T29WbXdZUmxCZWpfc29oODgtaHY3dF9qM3dzWnMzcXRid1FYVXYybUloX1JCdVV6UC0yc21IZ1pKZG5mWHdvNU5UYkZWYnBPLWkyaVlaXzRNdEhac0JqWFJvdndmZWZRbnZObVU?oc=5",
+   "data": "2026-12-20T12:12:23.000Z",
+   "cat": "Movimento",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "15tbm1i",
    "titulo": "GTA VI: Irã proíbe venda do jogo por conter 'violência intensa e realista'",
    "fonte": "Exame",
@@ -115,6 +127,18 @@
    "cat": "Resultado",
    "empresa": "",
    "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "o6s9cd",
+   "titulo": "Violência e nudez levam regulador iraniano a proibir GTA VI no país",
+   "fonte": "RTP",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMmtMeF9IbW1WbHNnTW9iWldIOGxSZ0FKdzRjZDIwWG43bm56ZHVvQ1AtMTlxUnZ6aWF5M1YxT0dkUVN1R3NqNkMyaVBPN1l5SDBwam9UT1FaY09QeEhSNW9EVnVXaEZ6R0hyUHJUUGFiTmRmcE1yVXU5bVdoVFU1b180N0tvWk5NcEFkVTVMTU1qcDVzYnFFWUxGZlBZSWI5RGlrQlJYT0kwWTVoalpnWUR3?oc=5",
+   "data": "2026-12-20T10:14:25.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -309,6 +333,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "kgca72",
+   "titulo": "Jason e Lucia são rasos? Rockstar Games explica a construção do casal de GTA 6",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3F5YjhPb2Z0T1FkY1ROcUNweTlycUxpUXpQVkRrUWt5TGFHdC13bFF4R0tFOUo4UDRfWHFiZVhMb3FNQnhwTHAxRVBhR0xkTDdSbEdqOXh2Z2Y0Z280bFA1SFR4Mi0tOExfNXBRWm85V200QTBHT3luVnloNU9uZk9Ca1BzeVVSWFBiRzZKcWtXYU5QejAwdElZLVByVGl2X0k5MHVra0hTaU8ycDQ5M1JTMFNDMHlmZ0N1R09fOU1sdG5WN0RB?oc=5",
+   "data": "2026-12-19T19:58:14.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1831,42 +1867,6 @@
    "cat": "Lançamento",
    "empresa": "Take-Two",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13zkp7t",
-   "titulo": "Silêncio do Copom afasta Galípolo de reunião com Lula",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeU5ybENBcHJ6WVFKY2VPR0VTS1ZBN2x2R0tRSTY3a3dGVmpYT09aMXdEVXA0aXFnN1YyYzBScFgyalB3bGNibDhFb0xvTlUzUGlGUW5hcFVNem9ySXlNT2JSODhxRmJ3YnJUQ2dJa0UydHpsN1RCakVwMkNyZmhYTWhHVGdXNllhdElJS3hn?oc=5",
-   "data": "2026-12-17T23:44:41.000Z",
-   "cat": "Mercado",
-   "empresa": "Copom",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "wmihmv",
-   "titulo": "Microsoft e Lula acendem o alerta. Ataques hackers e bolha da IA estão abrindo a porta para o prejuízo?",
-   "fonte": "VEJA",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRmNCT3NhekxmSjBaYVZvSVYwNEQwUVdOelU2TU1PeUV4WXpfejYxVnFSVld6SllBWlJhUk5OdUd3NnpldlBtXy1zaU9xRE5OZGM5dldHRkRDWlp6T1lnY2lHWXg1Zm5CdFdmQUFoT2lrakFjNmJDQ0UwOHhWRENLb1RQbzdNMmFsUHFYUUMwdVdtTTNRVUxiWjlERWRJc2Rvb0twRkpyQnMtT1JqRG9kRFc4aDJIbUk5WTJtdXVnRTdweWprT2s1N3ZBRWZKWkZTMVZfb05IemxyYUlpclVmMG13?oc=5",
-   "data": "2026-12-17T23:08:40.000Z",
-   "cat": "Resultado",
-   "empresa": "Microsoft",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "yjl215",
-   "titulo": "Netflix confirma compra da transmissão das Copas de 2030 e 2034 para os EUA",
-   "fonte": "UOL",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMDVqTWo4RVpiY0FmejgyaVF5N3ZkTmllTWpxYUFYelRjeUJmWXJ3Rlp1M2F0TGR3Xy0xbWJiZElKSldVcDFLeVJWMkl5NUdxQTFUaGFsY3V1Qk9MdFlLUXZWM3NvMkxEUVhNNkJJTWwydnp6ay1WVW8xRU1jWnZYRl80LWRZRkRsSmRxcEc0ZjUxNFh0SVZlaUtzT3QyWnBFUjRlVDUwRWdEYVVZVmtTLTRLNjlLcDdNblpHMzhyNWNmTEZoV2Q2clB0cFNiR1hsN1g3X2dKcldDLUZrNS1NWlFUNDBMbjNWRmZaQlBR?oc=5",
-   "data": "2026-12-17T23:07:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Netflix",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
