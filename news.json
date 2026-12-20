@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T15:30:33.181Z",
+ "atualizado": "2026-12-20T16:00:48.064Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-01": 1796119233587,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1k00e5t",
+   "titulo": "GTA 6 está entre os presentes mais desejados no Natal; jogo já arrecadou bilhões no lançamento",
+   "fonte": "Folha BV",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOR1lmM2Z2RnBKU3JmS0Mya3J5SDRMeGN5SFlKNW1KeDJIeER5TE9EWVFWVzZ6SHJSZTlpRVNlZGZxTzBfZ25VVDIydlQxbnBFT1AtM3I3dlNkRmR4eDRuSUVUangyUFFGZVlqeEJVQy1qZTFZVlpmYVI0Mms0Um5pcDNSZ1l0bWY2bURiOHk5RXktSUkyV1gzVkJ1N3B1bDQwTlhQRG0yWXc3T01EbEV2cnMyNTNkdmR3OTFuREpGQTd5MDdzVHJNdWZZMA?oc=5",
+   "data": "2026-12-20T15:37:45.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "eumdd3",
    "titulo": "Irã proíbe venda e distribuição do jogo GTA VI no país",
@@ -1856,18 +1868,6 @@
    "cat": "Mercado",
    "empresa": "Vale",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3w8k2v",
-   "titulo": "Embraer cai 6,68% na B3 após EUA proporem tarifa sobre aviões",
-   "fonte": "Vero Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdEtjLUlCRnR5ZFZlZmFTZVQ4UzhjWUctbWE1MlU3Y19taUFDamNKY2t6amNyRGU0d0VXNUxfVktqbnItdHh0STQ0TUFuOHBGSUdkMDdab0o2Wjh1dkl0bDM2X3k2TGRxM3ZaWnVxWXVnQlFsMDN4RWpzTHkxQ3hNT1J4Wlp1VVhaY2MwTWVXRFFWRmdhM3RzMlZ0OGhwcG5wQ0tBUlBoMkNwcjNraTlDUkUzS0tGNjQwcGZqUTFqR2FwMDlKT2pzQ09Pbk5ZQzdQOWZfWlRzR2hwZ3FtNlFnMmJEaTFkdF9NNEp4QWttNWF2eTJQUnc?oc=5",
-   "data": "2026-12-18T06:58:14.000Z",
-   "cat": "Regulação",
-   "empresa": "B3",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
