@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T11:00:37.336Z",
+ "atualizado": "2026-12-20T11:30:34.077Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-01": 1796119233587,
@@ -58,6 +58,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ej66ju",
+   "titulo": "IPOs devem movimentar US$ 410 bilhões e crescer 130% em 2026",
+   "fonte": "Jornal de Brasília",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORXY4QjV4b0dSYzB6TUhhTmFkcDVHaWpTWG10UVgwclBLek1Ca25jUnBvMkRkbm8xYmJmNnVoQXJDelFMNDF6eG1HX2JNZDVXSW8zZWRxcGdCdjB4aElGcWUzMTJ2QmpkTjNCQ1JrbnBKSjR5RVZITmwtX0V2bTNGUlFmbUtwTXAzTzdaS2VNZXZyTlVSUm9jb1NnZ1NGa1g0Z1RTbEl1ODlGUFJmb0VjNTdaNVU0SFdaTkExRGxuMA?oc=5",
+   "data": "2026-12-20T11:04:50.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1kue6yi",
+   "titulo": "IPOs multibilionários de inteligência artificial: veja as 5 ofertas de ações que movimentaram 2026",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNmhfLW45MExPZEtDQ0JJTkFKRnRzdjE4UzYzUEdabzZmbXcxWF9PQW1SNXBDSnpEVUdGejkwZmpMTXYtZXk0dktaRHpIVEtlWGl1VU50SWI1R0xXLWRDXzJnLTZqV1kwOUc0bUVxVXVHLXBsZDJBcXpuRGJ4VTRGczFVMDNpY0UwdzdtUUFaOXUwRWl1RUFaU2FWVmZSX202X3J3RjA2bjRHV3o2UHZjeldLRTNCRmt6UzZJY0U1bXZpeTRtS1ZFaW5hYl9sZw?oc=5",
+   "data": "2026-12-20T11:00:00.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "xmj2q1",
    "titulo": "GTA VI entra para a história: Rockstar doa arquivos do videojogo à Biblioteca Nacional de França",
@@ -1841,30 +1865,6 @@
    "fonte": "Bom Dia Mercado",
    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOeUFsSkNvZXY4WEw5b29zNEwyb3Bzc3dMdjlzcFdXbm0yekwxWWpvWDMxX2lkSHM4Y1phLXlnaUVqMU5WbjZKd1ZIV0Q5Sm5pc0R6eXBwcGhDSmRVZkV3UGdvTVlqR0ExZUhMT2pubnlySWFtMDZZd2VsdkEtby1NWGwyMDczOFlxWHo2WUFRUHEyM1NxZ1ZGU29pYXBWcjNxZkJHeVhBYjl4RlJSYlNVMWtLbWlKMDRhd0s1cnItdzJjZmZySEY5ckdhWUU3eW9fVmpWTTB3SXNhSXlfbUREV1QxNXdNc0ZfdGFHeTM0VDdfRmlJTGJ3eVpPU3haUFZsdFFYY3lEWUNNV1l6djRIQXl0VnZLQ0tYOTNHVQ?oc=5",
    "data": "2026-12-17T22:42:59.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "pt5j63",
-   "titulo": "Base lança grupo de trabalho pós-quântico com meta para o primeiro trimestre de 2027",
-   "fonte": "CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc3F6VHp5VndsMkF6bkU0RVRxVVVtZU5vd1hsYWRzbWJfUG12ZEpIMVF1REVVN0NMTXV1R1puQjA4QnhXVjJ3M1lIOXFWUVpOWmNxWU5qaTNNWktBa1Z5TGJiNzhwVzI2emF5bkxaanAwb1N1UlBZNFJpSm1nUlBPdndCVXFPenp1ZDNITw?oc=5",
-   "data": "2026-12-17T22:30:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "48wvy7",
-   "titulo": "Ibovespa volta aos 165 mil pontos, Yduqs (YDUQ3) dispara 7,75% e dólar desaba",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSXVpYmNsNzJkZndCRzMwazRkWDBqSzlZR2NtWGkxYmg2bHJuUTlWVkw4RFFrNEExbHVPS1ZYeUMteHRST0pfazRQMkxBV2tGVmJON0ZaUWZ0Mnl5OW1JUm54SThuQ1NzUW5RSWZOVFQwV1lDakRGMmJSOVFIQW5fQjh30gGHAUFVX3lxTFBJVUxhWktXa21Dd0x2NnRlbnBjN2hseWpKVDdTaXI3eEk0Q2ZnZU1kQS1xQ1o5R0lZUXc2R2tuSDdGa0YwU1AzbVVZLTlmTjlfUGRRS29kYTdzcWVrdmUzYWNoTnFLU3h0TV9xWmxYV0E2YVpzMDFqWklvdkNjRzVaaGUtbnhpTQ?oc=5",
-   "data": "2026-12-17T21:51:32.000Z",
    "cat": "Movimento",
    "empresa": "Ibovespa",
    "score": 5,
