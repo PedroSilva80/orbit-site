@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T15:00:35.336Z",
+ "atualizado": "2026-12-20T15:30:33.181Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-01": 1796119233587,
@@ -58,6 +58,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "eumdd3",
+   "titulo": "Irã proíbe venda e distribuição do jogo GTA VI no país",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcThESzkxVU55dGJpVUsyZVg0YS1uTnhVTkk0eGdwTU0wbnB5akZvdUJBaVlmR24xV2xOVkw2bjhYdURxdDlEVjVhOUlCZ3RvQ2NRN0Fqem1UUHJDa05neG9qQjdXeDRCeDBacnJOYm90eFRxQmdXbm1XeUVNTDN0QlFnZ3NXZk5fOXZNMWhiLVI0RE1PS01SeUpmVV91MVk?oc=5",
+   "data": "2026-12-20T15:16:33.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "5rrmfx",
+   "titulo": "Inflação acima da meta e juros elevados devem limitar crescimento do Brasil em 2027",
+   "fonte": "Enfoque MS",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT0Y2Qi1LZmZjeGZaOFBEU0JHbF9kczZMdHhzRThGNHNlblc0Sm1hNFFpcktWNkQ4RTlQaXhmeHc5ZVpiUDdtdnlQZ013MHdMMXg5YzRWMWg4SmRzUmpZX2Noa1g5cFhKYlBVY3h5OHU4SF8xTjZVNVc2UEFCeENUYk1ZQ2x4aFA2bDgyaFBSWnFVUld0SWVRYUZ5dnFpeUtBZWtqTW1GR1B4Y29kSmUxVS1RMA?oc=5",
+   "data": "2026-12-20T15:00:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "16qns01",
    "titulo": "Homem é preso por tráfico de drogas após investigação no Alto Vale",
@@ -1844,30 +1868,6 @@
    "cat": "Regulação",
    "empresa": "B3",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "179s9i2",
-   "titulo": "Foxconn demite funcionários após furto de chips da Nvidia em Taiwan",
-   "fonte": "TV Sim Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTFB1RzM3YlVvVlRiaDRIWndFOTlVeEt1UzdKZzdGZl9ESDc1WnVNS0c0SEJCWHRPNFVxa3dOOGdrcUZxc0p5ZVQyMlJTZ2VxanJjdlkyQzFER0taTENkWm5zMGI3cWt1bXgwYlM1WXY4M1AyaHRBR2lLV2VZdDBOLXFnWGxZUkxJenUzdFRBd0FrMmJRWmZhR0ZZMVc1cjhUaEJjQVA5ZmFkTnNaRnJzT0c4dWhzeTV1?oc=5",
-   "data": "2026-12-18T05:26:44.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "zds5it",
-   "titulo": "Renesas do Japão anuncia aquisição da Aras por US$ 2,3 bilhões",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT044Z0VxVVBaSkhreDItbjZMRTlVRmJld3BVLXZLejhXY0JfSktlR3Z2NC0ta1dwRUtBZkdLMEpRWFlpMGlfam43UkNfNW9hRzF5MDZQX0x2ckdBeDVSTTZXZU93UW5DQnUyLV9wSGluQmwxeTJXaFBVNWxGdnRRZzVLbWVvNy1Md0xvRUNjWDlTeFZTZllqWWVtTUQ3NXpwYkZVVkJMZi1Sa1Fab3Q4V3o5VmE2aTg?oc=5",
-   "data": "2026-12-18T05:17:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
