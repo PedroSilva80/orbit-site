@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T07:30:35.288Z",
+ "atualizado": "2026-12-20T09:30:40.986Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-30": 1796032831076,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ij26cg",
+   "titulo": "Apple lança aplicativo que calcula sua idade de saúde; veja como funciona",
+   "fonte": "InvestNews",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ1J4amdRUmJfcDA1cy1DUGdLblBzcVFyVWpWQkR1LXFHLU1sQ0QyNDg1M3lFMHdnZVBZdGhSOVpHanpaSU1OYW5SMEZ3SW5GTXJMazVLeDJmdzV2Yi05Q2Z2UFFIY2xLREVHQjhGcUhrZ01PSklEalNmdG9Tblp4R3UzcWtlai0wYVMtM29KbGtZLWxMaXMyRW1WbHJtVWZPSWR6alVUeGdpdU8yM3VweXp2Vkk5SFZESVhMUXdkZDHSAcYBQVVfeXFMTVFOLTJFWG5TUXJqbFJNWmREZmdpVjZlWnBUVk5EWVcwakg3cWdma1NhWW1YMHR3cVBUalRLRE1FektDbnVaYjhrLVRmak1hQ21oS09qT3I0Wl9KUjVmZm5aMkk2eFE0SlpuZGdWYndCMEhvX29jdDZOeGZqWEtqZkZ1SXRLZDRDRW1Ia19IVVJzc21tcGJGZGN1bkFVb1NGcXNHSzBFTGwzNkhvVTBIanhmOUs5U0pLWk1mVVVBSF9xX2RyQ2Fn?oc=5",
+   "data": "2026-12-20T09:05:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1uhtlq2",
    "titulo": "Irã proíbe videogame GTA VI por conter violência e nudez",
@@ -1854,18 +1866,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "188e0zx",
-   "titulo": "Ibovespa sobe 0,87% e retoma os 165 mil pontos com disparada do petróleo e rali em Wall Street",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPejRFejRwWWFSTHRjYmZ6LWQyZHc3Z2dYYWVLbzZqczJrTVJUazR3VUNtd1E0VzNtRldWa3M4Q09nRF92UGh0S2c1TjF2UlhBWVNmeVQ3clZXcGxhQ1JPUm95a3hCUUFRN0p2WDl0YlZ3b3hVbWkxaWllTGw2MnhOeENhdTdncVhlMVhKN2FsZkdrVkk2aVBOc0xKc01sNzJWSy1xZUNBdWpkNGVXMUp5UVBBN1ppaEphbTBDMEpuVE16ZzZVeXNPUzdjeTVXNTFJemRQVHhBSQ?oc=5",
-   "data": "2026-12-17T21:22:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
