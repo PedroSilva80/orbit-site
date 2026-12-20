@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-20T09:30:40.986Z",
+ "atualizado": "2026-12-20T10:00:36.574Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
-  "dig|2026-11-30": 1796032831076,
   "dig|2026-12-01": 1796119233587,
   "dig|2026-12-02": 1796205631589,
   "dig|2026-12-03": 1796292033073,
@@ -21,7 +20,8 @@
   "dig|2026-12-16": 1797415238617,
   "dig|2026-12-17": 1797501633144,
   "dig|2026-12-18": 1797588041519,
-  "dig|2026-12-19": 1797674437153
+  "dig|2026-12-19": 1797674437153,
+  "dig|2026-12-20": 1797760836574
  },
  "agenda": [
   {
@@ -66,6 +66,18 @@
    "data": "2026-12-20T09:05:00.000Z",
    "cat": "Lançamento",
    "empresa": "Apple",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "mclpa1",
+   "titulo": "Irão proíbe venda do videojogo GTA VI por cenas de violência e nudez",
+   "fonte": "CNN Portugal",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNnhuUnNFVVdlYm11aFFNeWdtWVRkdUlyMGNqSXVRbTBzdUNhLU5uZldBRHJCZkZxd3JVc2pZSmZqY25lMHdXanA1aVBaZ0xSTThmLS1tVktmREdRZ0pmRUlkTEtXckpMZkZXdWh5M3lZUmtUWHBxVVZTMEtKT3NxQmhqT1hjZTdHQ181dlRMZzcyRjJPTFFucllhdW1Ka084bmhDQ2VwRjR5NlhmNkxFdlZpNU1WMnZCeVFPWHZyNzltZEEzMk1BcXE5MUdTem5EZnRZdmoyUF9lVkFKMlg1QV9n?oc=5",
+   "data": "2026-12-20T08:53:27.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 7,
    "marco": false,
    "avisado": false
@@ -140,7 +152,8 @@
    "empresa": "Anthropic",
    "score": 10,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797760836574
   },
   {
    "id": "16yxf00",
@@ -1853,18 +1866,6 @@
    "data": "2026-12-17T21:35:47.000Z",
    "cat": "Regulação",
    "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "194x9fe",
-   "titulo": "Ibovespa B3 sobe 0,87%, com alta de ações ligadas ao petróleo; dólar cai a R$ 5,67",
-   "fonte": "Bora Investir",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOUEwQzBOeVFPU3Q0cVdsazhSUlc3Vmd0MHdnNklpcm1FMXVEVTBSeHMzMzlHUVdEUlpvcUYzU0NmMmVGSXRwV2xmaHlSRnVKRkFEZk5IVVItLVRDMFQ0V0lNRVJmVThJUUJfeW1GRUZCb0dNbEdvSWVJeHpGdUNybWJXNWNGWXIwSXNrSTI3eHRja2oyRFA4eGcwSjVqSUhWRWduS1lfWGwwZXVJMXhPa2xQRlFrazdOY0pqeWNDZXBrbjA?oc=5",
-   "data": "2026-12-17T21:23:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
    "avisado": false
