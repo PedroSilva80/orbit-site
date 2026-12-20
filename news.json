@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T22:00:41.495Z",
+ "atualizado": "2026-12-20T23:00:52.588Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-01": 1796119233587,
@@ -66,6 +66,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "14g5ex2",
+   "titulo": "Sideshow sugere parceria com Rockstar para figuras de GTA 6",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWHItSzZGNFlCMV9DTmpkc3pxXzVYaDJIcE5Cdk5HYWRjbnZuTC1HN0NsSHVDMmNOd0tucUotUkljUkphVXFmeTZFQTMzY3lpLXZETmNRMmQzaXlsUXVHZlRFVmZwVUl1M0pxak9ZY040VHRKLUdFaDMwMm95Z29QOGwxQk12bFQySFhzaks5NnlEdWt5TnlKczFR?oc=5",
+   "data": "2026-12-20T22:23:18.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "o87hrd",
    "titulo": "Walid Al-Faraj dispara: João Félix vale o Al-Kholood inteiro",
@@ -285,6 +297,18 @@
    "avisado": false
   },
   {
+   "id": "j44ohr",
+   "titulo": "IA favorece ciberataques, alerta CEO da Microsoft",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWGZFSENFVTZYR2ROekNBcmNRY1E0aDRMSmVsNHRCZ1E0UWgwN3Z1MlpGTXExUTFXV2FRbVRkYl9WNk9Hbmc4TjdDMmxtQTIxdXNrVUdnQ0swWW9RRG1mWjZkdm8tT1I2dUktQzZwRHZoSGk5bzZBelVTdDk3MTVVTmFGeXN1RmUxNHdtRF9hd1ROSmM4ZGw4SGx1Zw?oc=5",
+   "data": "2026-12-20T16:49:50.000Z",
+   "cat": "Risco grave",
+   "empresa": "Microsoft",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1bbsitf",
    "titulo": "Como o King Gizzard & the Lizard Wizard foi parar em “GTA VI”",
    "fonte": "Igor Miranda",
@@ -315,6 +339,18 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOR1lmM2Z2RnBKU3JmS0Mya3J5SDRMeGN5SFlKNW1KeDJIeER5TE9EWVFWVzZ6SHJSZTlpRVNlZGZxTzBfZ25VVDIydlQxbnBFT1AtM3I3dlNkRmR4eDRuSUVUangyUFFGZVlqeEJVQy1qZTFZVlpmYVI0Mms0Um5pcDNSZ1l0bWY2bURiOHk5RXktSUkyV1gzVkJ1N3B1bDQwTlhQRG0yWXc3T01EbEV2cnMyNTNkdmR3OTFuREpGQTd5MDdzVHJNdWZZMA?oc=5",
    "data": "2026-12-20T15:37:45.000Z",
    "cat": "Lançamento",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1yoqoj3",
+   "titulo": "Trump anuncia relatório sigiloso sobre fraude eleitoral nos EUA",
+   "fonte": "Metrópoles",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbGQ1T19HUF9fenU0TURKZHY3OTIyTzUzTnRIV2lfanpSbzNtZ0R6OVN3eWJZSHZ1YWNvVXhpUXFVT1dFYVNUNHJEUnB4MTF6N09Xam00OUZyaXNfYUs1TEw2SlBIYjZtTVB5eUVpd1d6dWxJSU10WG1CYzFxcFZTRVp3SHFQYzRtOTRGcHJCZmktd1FYU1Jfek9EOTA?oc=5",
+   "data": "2026-12-20T15:36:00.000Z",
+   "cat": "Risco grave",
    "empresa": "",
    "score": 5,
    "marco": false,
@@ -1839,42 +1875,6 @@
    "data": "2026-12-18T14:19:23.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "opegac",
-   "titulo": "Com desaceleração econômica e inflação, Bradesco prevê PIB de 0,4% em 2027",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd1BCWDVxNFYweXVGYzUyZEFkMmNtTF9SM0Mxek4tUFZOWEhBdmpWckJFMzdlZUREZzVyQmdZNnF4R1hVVUxabjRPWUJRRUdGUFh1bWlnUFVfSXhWT2U4bm5McEdtel9sN1VJR21xaWI2QmdRS2dlaHY1X1UyYnZQcUdnZE52UHk2bV9Eclp0Q01XM0d4MldEbGN6TU5ITThXR3NGNTRTaUlfWUU3R3E5RDRvUmdRelg2N3RHcjluaDhqYzZ0M3FCM2V3?oc=5",
-   "data": "2026-12-18T14:14:24.000Z",
-   "cat": "Mercado",
-   "empresa": "Bradesco",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "16j00yb",
-   "titulo": "Invoga bate recorde com 54 marcas e põe Bradesco e P&G no mesmo feed",
-   "fonte": "Jornal de Brasília",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ240SEd3WjJQSzZKZEhlcEt4OE9NSVhDRU5OallUTVR0Y0JCSDBXUlNkbzJ6aHQ5ZUFvN3VOdHVvNzNFNHNBRzRpRmFaZzE3Y2tpRi1vWS1rVDgwUS0tbWdoVXkzM2hWWG5iR21xUWkyeWh4NjdBOFRIYm5yX0NYMDFzVFh4NzFTSElJc2owVXg4cG16TzJLSHR0bFpOOXhhS1kyZXpCTXY0amZtTWxXRHc3d2o4U3gybDhnMU1rZVROUkxDSVpB?oc=5",
-   "data": "2026-12-18T13:30:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Bradesco",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "bflfv2",
-   "titulo": "Renesas Electronics acerta compra da fabricante de softwares Aras por US$ 2,25 bilhões",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZW83UHRvUURzcXZBRzNjR3RhVXlsdDd4QjRBZHZERmFLNExWbTlSb1R2di1sUm9zQk5ZUUM5UVVXdXpTRWR0blRWM3FENHItSVhBOGVIc1F5aloyTlNITGx4VF9JM0pRdjlzMHVYd01CbnlhZV9ROExHd09venVkYjVhQnJsMGJOcW5jM240TXduSUhRRnNWZkYxR1dJZ09EakhPcGhISjdPeUViem5MdVNEa2d0a0d5bzMwSW4yVm1ORWVnZGc3bHlpb2VxeW80MFRGQmVYMFBMQQ?oc=5",
-   "data": "2026-12-18T13:15:35.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
    "score": 6,
    "marco": false,
    "avisado": false
