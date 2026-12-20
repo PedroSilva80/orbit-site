@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T04:00:35.377Z",
+ "atualizado": "2026-12-20T05:00:38.543Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-30": 1796032831076,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "16yxf00",
+   "titulo": "GTA VI: quarto misterioso em Tallaloko pode esconder segredo perturbador",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DVEZxX2hweGVQSHlZcUljaUpyS2VhR3l6X3N3NUZsSVpGb2pMNmFaODNpSGYyVHRseElFeW9WLVNyclEzZ1c2RThkMVNQM1BaUkRES0RSdTA1aVFQalRxOXpGZ3VkZUtFYTl6SUczV1BCdnJhczBnVG1KQWg2QQ?oc=5",
+   "data": "2026-12-20T04:48:29.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "6of8vy",
    "titulo": "Renesas compra a desenvolvedora americana de software para chips Aras por US$ 2,25 bilhões",
@@ -1854,18 +1866,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "dm5vig",
-   "titulo": "Apple lança primeira beta pública da versão 27.4 do iOS, iPadOS e mais sistemas",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeGtoa2Q4cGVnTW1kVTZQYjh2bjZWNTZBbElxcWdoVERUakJNbW5KaHpBUkJEdFBLcm9MYjNWX0pmZ3o4NEk4aEVrNEpZN3ZrR1QxMmJjM2RidEN4Y3BMM0xaNlBpckJON2dUaVRlWG1PTUNJdzB3MTNPR3JSbk1NQUYyY2lsZnhLUERhRzJSWHNTRk8xdXlNeXRsakI?oc=5",
-   "data": "2026-12-17T20:05:34.000Z",
-   "cat": "Lançamento",
-   "empresa": "Apple",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
