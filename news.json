@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T11:30:34.077Z",
+ "atualizado": "2026-12-20T12:30:33.187Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-01": 1796119233587,
@@ -59,6 +59,30 @@
  ],
  "itens": [
   {
+   "id": "15tbm1i",
+   "titulo": "GTA VI: Irã proíbe venda do jogo por conter 'violência intensa e realista'",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORktTcl9ZVWlVSlV2dWFLTnYwMHRxRnlzNW1JOUFNaVlaeF9fMnN4SUtiYVZNWnZpTVc3UW1WOXZfT2VIeGZpZ1laY1pVUWpTT000WHFYa0xrOUh2WGNsRU1OVjhrTDJUcGNvS2YybUtHTHpSaGpFOTVXZGtBWHVnRTNsUzlPNzdQVWdpajlYN1hWQzlGV1BxR2RlYWo?oc=5",
+   "data": "2026-12-20T12:01:53.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ehnj9c",
+   "titulo": "Take-Two sinaliza GTA 6 para PC ao combater ports não autorizados",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHk5MWZrTDRMMkFYeVFvX3BIOGpHR0NnNlREWHlJbEN4TzMtazJXb09DcEM0cG5FYnY2VXlJeG0zekhNTmNIcWt6Q2I1THROUHRZQnFQS01razcwd09Bd2VJYURRUU9LYlJoLXljLUJrNnp4S3NsdHVCZWYycW9CeldqOEtzSWRTN0xfaC1UWDJkTlpkSE5mS3dIanhsUFlhZ1E?oc=5",
+   "data": "2026-12-20T11:44:02.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1ej66ju",
    "titulo": "IPOs devem movimentar US$ 410 bilhões e crescer 130% em 2026",
    "fonte": "Jornal de Brasília",
@@ -79,6 +103,18 @@
    "cat": "IPO",
    "empresa": "",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1tdctm",
+   "titulo": "BBDC4: JCP de R$ 3,9 bi e DY de 11,9% mudam a tese? O que o balanço revela",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbTJPb3otQjFaY2lDbXQ4bmtYLTlzY0cteVoydmNfV2xrZzdfd1E0SWdfQUtDdnVGWmtjUllaTk9jb1o0R3hZalNjdW1BMU1UNDhUNXRSUHRaQ2xVc0M1di1IbnQ2YWpRemphV0plblFJZGZMdWE5UWt5ZjdVNDRKMVRqdFpjLW1VVkdCUUpRLUxDeUpyYjF1S243MUViSmVTdHc5SFkzekU0R05LNEF0THZlRUlFUDho?oc=5",
+   "data": "2026-12-20T10:45:26.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1831,43 +1867,6 @@
    "cat": "Corporativo",
    "empresa": "Netflix",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "77atqb",
-   "titulo": "Hackers norte-coreanos arrecadam US$ 8 bilhões em recorde; IPOs de IA podem afetar as criptomoedas: Asia Express",
-   "fonte": "Cointelegraph Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYTR1VnUwOTR2SmVUSldwbzFpNTRZb05Ld1R4aTRmVERfTTcwNkpIaDVYSUhnY25YOGY4ZEFTaURpVVNCWXRkRlZxUVdpVjFZY1FPdF8tZ2ZEUDM5TkcxZGxTWmJ3X0xvT1RRcUxmY0gtOWI4dHVqVy1vbVdCeTRwNnZLSkx2b19IbllPbGRhX1BuTE1NWlFSYW5vS0htUWdUSFpWbmEyRzlibTFvRlcwSmpMZw?oc=5",
-   "data": "2026-12-17T22:45:17.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797589836137
-  },
-  {
-   "id": "1n2uss2",
-   "titulo": "Ibovespa recupera os 165 mil pontos com alta da Petrobras e de NY; dólar desaba 1,72%",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XMm1jbFVLUldoNkl2ZGc2TG0zNUU0NVZGN0VEdHVSMWkwc2NMbng0RXk2cUpUc1g4Sm0xQjB5UHdDb1JnaE5KQ3lUdjc4R1ZDWXdaWDN6NklWQWc0bTNuNWF1R3hUaTZlTEpj?oc=5",
-   "data": "2026-12-17T22:45:15.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "uwu1s1",
-   "titulo": "Fechamento: Ibovespa sobe na esteira de NY e retoma os 165 mil pontos com impulso de Petrobras; dólar despenca para R$ 5,67",
-   "fonte": "Bom Dia Mercado",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOeUFsSkNvZXY4WEw5b29zNEwyb3Bzc3dMdjlzcFdXbm0yekwxWWpvWDMxX2lkSHM4Y1phLXlnaUVqMU5WbjZKd1ZIV0Q5Sm5pc0R6eXBwcGhDSmRVZkV3UGdvTVlqR0ExZUhMT2pubnlySWFtMDZZd2VsdkEtby1NWGwyMDczOFlxWHo2WUFRUHEyM1NxZ1ZGU29pYXBWcjNxZkJHeVhBYjl4RlJSYlNVMWtLbWlKMDRhd0s1cnItdzJjZmZySEY5ckdhWUU3eW9fVmpWTTB3SXNhSXlfbUREV1QxNXdNc0ZfdGFHeTM0VDdfRmlJTGJ3eVpPU3haUFZsdFFYY3lEWUNNV1l6djRIQXl0VnZLQ0tYOTNHVQ?oc=5",
-   "data": "2026-12-17T22:42:59.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
