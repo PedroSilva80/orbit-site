@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T16:00:48.064Z",
+ "atualizado": "2026-12-20T17:00:35.638Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-01": 1796119233587,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1bbsitf",
+   "titulo": "Como o King Gizzard & the Lizard Wizard foi parar em “GTA VI”",
+   "fonte": "Igor Miranda",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNHBEVnh6a3czTFJjNW1NNUM0cXdRLTBfakk5Z1ZIbmVLclNXNERodndzTzZJMm8yR2d4UlhKRTJNTjY0emlHRmFTVWNHNUgySFRtZU5ORFA0eFRpT190cWZCczRqWGVVTmF2ZVZ3RDdVRDNfcFVhb2FkdHljamV2bGJzSQ?oc=5",
+   "data": "2026-12-20T16:40:29.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1k00e5t",
    "titulo": "GTA 6 está entre os presentes mais desejados no Natal; jogo já arrecadou bilhões no lançamento",
@@ -1855,18 +1867,6 @@
    "data": "2026-12-18T07:30:00.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "a1s6py",
-   "titulo": "Análise: BC constata que a credibilidade vale mais do que Selic",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUUtCd0p5Q2xULVVKclgtaHJlMllsNlJnT0xpZi1RLXctTGhPRTg0NG9NbVJtSDMwZXJad1g5bk0tYThOMUU2ZkVxNC1xcENDZF82dUduV0tlTkc0V2o1N3YwaThrWmJUQmpxbGpzTjBkaGUtMThVYUdIdGRKZ09peGlIa09jbWxZOVQ5RUNtUTE5dmJ5dktKVzE3c0djTmhqbjdPSzYteUtjRWw3NzRic2RSMFNSMXp2QU1maXRhMDlrSHlxaWFtMlhGQWNONGtTVGFaTlljRQ?oc=5",
-   "data": "2026-12-18T07:10:52.000Z",
-   "cat": "Mercado",
-   "empresa": "Vale",
    "score": 7,
    "marco": false,
    "avisado": false
