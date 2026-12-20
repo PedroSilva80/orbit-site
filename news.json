@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T07:00:42.468Z",
+ "atualizado": "2026-12-20T07:30:35.288Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-30": 1796032831076,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1uhtlq2",
+   "titulo": "Irã proíbe videogame GTA VI por conter violência e nudez",
+   "fonte": "O GLOBO",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMGRzUzBORkRLai0wdWUzeVlkLS1OUmhjNnRxZFRldzlMTUR0NjI1dmNVZGxxODY3VDZYaXFwbDFPbDJ5TXpzTmxJNUJ2cnNVWUlPV1dKNU02a3ZKRmRVM2RGLUd2X1NnbGxNekVERTcyQnQyUHYtZndURldlMjN3OHRqZ2laQVl3SF8xMWhxTUJja0JKazEtdGlWVHhNTGJjbDljX3BqaVB4T21sWmRsOGI5elFUNElhX2NyU1ZyMVgzeDVH0gHTAUFVX3lxTFB0UDgyWXNnMXI5ZE41a01wN1Bhb3hZUXFscUxPamRyU3JrZDZrT2xEblA5QndCYTMxTXJnRDRKZGl2Mlh4WG02cUdUSTBSdTNEOHNhTXJ1cElucGtSa1JpQnRVSW9QeDk3OHh2bHRGRFVxZ1loTkFBbUhpblRIcGlDSTMtMFpmUmN4UUR5LU1mNVNGSTNDT2pUbWZ6aFMwVlF3c2M1OXZkV1Y5OVkyampwUzZsM2d1TV9qcjBQOXZHWDV3cmpBajRLTGNVZnFOTnNUSEE?oc=5",
+   "data": "2026-12-20T07:11:48.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "mqrf9f",
    "titulo": "GTA VI: rascunhos do jogo vão para a Biblioteca Nacional da França",
@@ -1854,18 +1866,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1wgjng3",
-   "titulo": "Ibovespa fecha em alta com petróleo em alta e agenda fiscal no radar",
-   "fonte": "TradeMap",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aR3ZpUXdKaFRMbWNQX1piOUU4UWNvZ29aX1Q4Tkc1ZHB2R3JfNkZBaFdPVllMdXo2VFVDZ1lnZmV1ZkZtUmR3WVpsTWwzX2dsV3hnYUtOSzk?oc=5",
-   "data": "2026-12-17T21:18:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
