@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T17:42:09.599Z",
+ "atualizado": "2026-12-20T18:00:38.344Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-01": 1796119233587,
@@ -91,6 +91,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "5clfyl",
+   "titulo": "Petrobras tem lucro líquido de 105,7 milhões de euros no segundo trimestre",
+   "fonte": "RTP",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQjB2TFJRak5oR2RpcThscTB3ZUlXcmVHeHVnZDdyUTU4U1pWQkFuOEJZbnVlRGVScE5fQTduR19NRjdBYjgwZjVfWno2YXdMRnQzZjlDOC1QYS1TdWJ3TkZUSVBCZHl5UUhQMllVWkp1bnNaRkJxMmJRSmZzUHFmN1JIdU1sVUF6dTMzbnNnSk9VT0JSUGZsdnNEd1RSeWZnRFJqNmR5QVhpSEROQVBsSXlUcTVLN093STNV?oc=5",
+   "data": "2026-12-20T16:30:33.000Z",
+   "cat": "Resultado",
+   "empresa": "Petrobras",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1857,19 +1869,6 @@
    "score": 5,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "1tb0k0o",
-   "titulo": "Lucro da Petrobras sobe 21,5% e chega a R$ 39,75 bilhões",
-   "fonte": "Vero Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLUtJYkpLc0swa19kVUpCa3ZjR201aGRiYTdyVTF3bkczSWhiM3hsYjEyRnBBZ2trcUtyQnptVVp4YjRQNVJyYUtBYnBNRXNmV3JUQ0Fia0NFZ3JtUTdjNy0yWVNlcGJpMU1oY2tSMTNYQldQVzdnWmlOUG0yZERUcTRTTy1vQ0ZLakJ3NUM1aFY3aGpDTlBpNXZLNUZOWXpJVURRdjZQSHlQbUV4RUp5amo1dFJPUTVCRzZ2ZHpWSnFDWFN6dmhGT2JJQ2h4NC1PSm82WW1EVXR3YWFPcUVCN1B6WWhfR0JPclNqaw?oc=5",
-   "data": "2026-12-18T08:40:11.000Z",
-   "cat": "Resultado",
-   "empresa": "Petrobras",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797604250862
   }
  ]
 }
