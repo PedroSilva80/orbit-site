@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T06:00:44.555Z",
+ "atualizado": "2026-12-20T06:30:29.483Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-30": 1796032831076,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "kv4cj7",
+   "titulo": "GTA VI: 12 lugares para conseguir dinheiro e armas gratuitamente",
+   "fonte": "Pizza Fria",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbzBNMU45N1lPMnhTZU1oWkNWVmkxU2pzODliUHNTQ0ViLW1MYXNCMVlpdXFnMjVZM3dhQ0pDdWRCZ1RVbFh0dFBGUjB3R3lPYnJ6cmViRkt1ajBMclRnbVV2RGllQklhRWIxWWZwSW5xcUtPY0ptMG54c0syNmZ3Tg?oc=5",
+   "data": "2026-12-20T06:21:56.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1e3roc5",
    "titulo": "Foxconn demite suspeitos de desvio de quase 100 chips da Nvidia",
@@ -1853,18 +1865,6 @@
    "data": "2026-12-17T21:10:08.000Z",
    "cat": "Resultado",
    "empresa": "Meta",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "168uzwx",
-   "titulo": "China proíbe lives de “GTA VI”, mas jogadores driblam o bloqueio",
-   "fonte": "Mix FM",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NZ2ptbjREUFMyYnpGV1hEdjZaM3RvOUZkMmM5OEtyUmM4UVRjUFpkYkY4RGJqbndNYUQ0WndZVU9nZGZrbWM5aEVCOVpEVnNfazkyNjZaQUlYLUZHbWJLVkFn?oc=5",
-   "data": "2026-12-17T21:00:56.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 7,
    "marco": false,
    "avisado": false
