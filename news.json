@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T05:00:38.543Z",
+ "atualizado": "2026-12-20T05:30:31.313Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-30": 1796032831076,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "18wgwi1",
+   "titulo": "A Anthropic ultrapassa US$ 2 trilhões em capitalização de mercado um mês após sua abertura de capital na Nasdaq.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbG1FNUNBbzRGMFhzZ2pSSGhDWGw4TXNpaGVUamctU0N2cUVxRVdPVmxiQ1lmSFNOOVBqMGdjSHR6T0E1MkxxTmhGM1libEJzVHVWaDZyS1FLanAyVlk3X0dpbnpnZ3NsSjdMOWJXMnpYcUg0REI1TWRvbDBua2lCeFh6dlhkTEc0bDNjSlpuTDhXU3Mz?oc=5",
+   "data": "2026-12-20T04:51:45.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 10,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "16yxf00",
    "titulo": "GTA VI: quarto misterioso em Tallaloko pode esconder segredo perturbador",
@@ -1854,18 +1866,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "11zgfnp",
-   "titulo": "‘GTA VI’ e ‘Zelda’ impulsionam aumento de 31% nos gastos com games nos EUA",
-   "fonte": "Bloomberg Línea Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOelZNN1NYaGlmN3BEaUN3UXJxaDFnaUpmSXZlaWhzRXAydmgxU1FOcTJnTFZlVXF4dGRCY1NZRmNTcVlFb2RqUGpwSmtlNTh2V0ZKTk9pajN0YUxRT3hmT21BcmlEeFg1ZW5CVi1Pel8yR0RKYUdndE5EVHFQVEZ1RFp6R3d6VElvMTVfem1QenFQNWZIZzZrcmRjejRSMlYxU1k0QkVxSmQzUXVxZmJRSERkMNIBxwFBVV95cUxNV09xb0lXU21MZ2NLYWhIM2FWenk3NDRicGtGWnhVQV81cmp0TC16QklvZzlfM1NhMXBIYlpQck1oS0xsMkdYR19UMnU2OTkwbS1kbE0yYUJ0UVdXVVljS0ZZc1pkN21jcW5yaG83S0NxbjhYRm1La3hsWE4teFBSR2toWXNMU05fTmI1eU9LaDkyU0ZPRTY3NVI2UGtiY1pBWkN4N2t0NDlPRzJkVTNDQ3FETlU5OC0zaWFzbHRPRzZKUFc4Slo4?oc=5",
-   "data": "2026-12-17T20:09:58.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
