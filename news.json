@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T23:30:39.632Z",
+ "atualizado": "2026-12-20T00:30:33.261Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-11-30": 1796032831076,
@@ -523,6 +523,18 @@
    "cat": "Resultado",
    "empresa": "Netflix",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1069ej2",
+   "titulo": "Como versão pirata de GTA VI, exclusivo dos consoles, chegou aos PCs com ajuda da IA",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeW1YR1FMQ0J3eVdaVEt3bFJsc0lqaWg5am5HVW1UWmlPREU5S1FQWFBaLW5Ga2NyMlQ0VGZESDFhel9uMjNrVWFUX3Mzb2t6RklxOENEbW83TGJBbTZFd0VBVjhxQ3NHZm9venY2bDRQVU9zdzJ6a3JXeG5JT3FmLUZBRWthU3ZCb3JKbTVZX0M5cU1zdkhZTEdhOUxhREs3TWlXT1NpYXczaTdiZU1qS1pSTnpWTGhpUHhUOFVIU2NZSXM?oc=5",
+   "data": "2026-12-19T04:31:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1838,18 +1850,6 @@
    "cat": "Movimento",
    "empresa": "Meta",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15z9yqe",
-   "titulo": "Procuradora-geral de Nova York abriu investigação contra Nvidia",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc0lMUWZjMUxRb3IyLUdSVFoyRU5hd1FIQjZvVzIzdFBsVklQZ01SRmVzakhyYXpYSG5raUhnODgyY0gyT0RSU1dyZmVyblpxSGM3V3FOYXBqR25sbl9BZ1Q4VVFQTG1Wd1Q3RHVMb1RVVmlaV09jRUpMelhYa2poTFRmaVVSZi1rR3BRWk5kb3NsRS0xcWMzVURvanpoQzhmbkpzSXRJSlZhYnJNaXlNdWFGaHVFQU1sbjNsVWpTRTRiYTQ0VlY5MXVPZFE?oc=5",
-   "data": "2026-12-17T19:38:10.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 9,
    "marco": false,
    "avisado": false
   }
