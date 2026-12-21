@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T14:00:41.998Z",
+ "atualizado": "2026-12-21T14:30:35.152Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -50,6 +50,90 @@
   }
  ],
  "itens": [
+  {
+   "id": "f26nce",
+   "titulo": "SpaceX adia lançamento do Starship após vazamento de combustível no Texas",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUy04U3B6V01EOVFheVN3MG16YVRINW1LT1hpWTVrbzhQcTQ3RER2M0twRllJcmZuRUJyc3p2SHFwSWtCWlFiUnM4WVNDOFFGZmd4ZHVCY1Y4MTdHWVRoU2dVdmlySGFLWW1tQ3JqTTU5dDVHcmo2Y1E0NHJPd3BnWTVISDZtVkt0OW5UTGFZSmozYzY4R0R5V3Z5U29wM1JodzhPQlN3?oc=5",
+   "data": "2026-12-21T14:23:41.000Z",
+   "cat": "Lançamento",
+   "empresa": "SpaceX",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1p6jsfn",
+   "titulo": "EMAE encerra trajetória na B3, após CVM aprovar cancelamento de registro",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcUM2cVVXSVdubjlEOVFpX3R4LXVzTXk4UU1YVnp4TWpFNmluczM5eTJvcnVEckVpazV5UEVmX0hLNU53R0JVOWhwQURIQlhmSGxIM1hNYlNJaGdJZjdfa3NJWTZpbXN2cm1jSFg0VGdqUU8tc3hHNW5pb0R2QmRqNlVBaDJoYWNjaVdtYzMzczktcEZvelRRQmJSVmJQNHd5UEdXYTNtbUNfZFk?oc=5",
+   "data": "2026-12-21T14:13:54.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "14nruf9",
+   "titulo": "Por que as ações da Alphabet estão disparando hoje?",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcUYwUkFqZHVzcFFwSDUxQ0Z6aW4wVUpBY0RsTVZPOFBiUTZwNEtjZS10VUppS2xRRTZLbGM2cGY0VjQtTFFoUnFEVHQzemFDdElqRVRpUVFub1UxclJHWGt1cXRXUEpmcXJWb3g3YXRwdUhBLWpSYWIwc09tcjJFRlVUb013U3RqMTJKZDJRa1VQTFdRQ0ZhazFLWm9McXZHUHdEcF85SElWdTRRZ3Rxag?oc=5",
+   "data": "2026-12-21T14:12:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Alphabet",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1lmhnky",
+   "titulo": "ICE conclui aquisição de US$ 5,9 bilhões da plataforma MarketAxess",
+   "fonte": "Invezz",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWUZid19WOEVWbWxURHdRblQ5WHFvQ3JPa0pZaGZZaHdxTDQ5YU8tNHVvUVNpWmxzd1JWT0lvcjNfQzhsOVYtSnV1MHAwX1hBMDhwTHJxMEprTDRpMjdFdjN0cklwRGJRRGNtSjdlQ2cteG8yM2FEcnJia2RZSXYtRmZlNnV0V2dkempUb09lX0FkQ3F4M1pMVElqMjExZkw0RFE2Z0xoUFMtMFlfU2tQbmpDTQ?oc=5",
+   "data": "2026-12-21T14:05:14.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "gpl5p",
+   "titulo": "Alphabet dispara com elogios ao Gemini Helium por custos mais baixos",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOTBFcHRGWmVNU1VybWFaaURoMUtadGQ5U2N5Ulp6Mmh2WWxZWmNVak9uUnZ3R0tyV2x2UmctRWIycmFvUjhjYThLVDJUaUdDYzNwZng0NF80SVpLcHpmRm56OXowSXE4bGVzcDYweFBza3p6MGFIZmpNZjdPb1VmcFg5RlhXODBWQm9yRDRwNkg3WUkxaFVET0pJRUlUSTZHblB0Q1BxRDJIQ3N3X193MUtiVTlqZGNZYVFRLTVMSWVjQQ?oc=5",
+   "data": "2026-12-21T14:01:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Alphabet",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "17wckpk",
+   "titulo": "EMAE deixa a B3 após CVM cancelar registro de companhia aberta",
+   "fonte": "Monitor do Mercado",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVFNBYmY1U3hubDFoZGM5YUJaTTdOdzJwX1FGNXZNTzlwSm5sMUZlQk52d3pBRVlVdnhQYmlocDJrVGhnVEJhQ0d5T29FUHZwT185SWVlVlhVLUt0eWpwcGVraDRvWEgydmhVdFV0Y3ZFdWpEaXZoS29UZHI0ODAzVHl2MDFwaFQ4MDYzWXdJdm9iME9MTEVTWXZFeXBFQ3dtZndSbjBRMWdpcDVKUE92Tw?oc=5",
+   "data": "2026-12-21T13:59:16.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "wxcmxk",
+   "titulo": "Brasil registra receita recorde de R$ 55,5 bilhões no Turismo e antecipa meta de 2027",
+   "fonte": "Brasilturis",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOak94dGhUMndzbUNPZTMtQnFIZHg5QzM1Vmctb0huVEYyemhyYXJ0cm5xMmxiWmhOZVNLSk1uTlh0bjVLVkVjWHlMeFlGR2xxaGhZUlRJQkdxN2xoaHV6M1Q1cC1LbEpST25heDFkaFZ5cWtMZzFjOGRNWXRKaXU3Z1dPMHdsbGc1T2R4Z1VLdU12Z0tjUUpaSE1BWE9pb0JZbzluX0RtUXdaUGp4YU9JSHNnaDdOSmxvQzRYb2ZjUQ?oc=5",
+   "data": "2026-12-21T13:59:16.000Z",
+   "cat": "Resultado",
+   "empresa": "Meta",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "g3zdhg",
    "titulo": "MERCOSUR: Amazon reúne três jogos para Xbox, incluindo versões digitais de GTA VI",
@@ -1775,91 +1859,6 @@
    "cat": "Resultado",
    "empresa": "Tesla",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1j8kq2g",
-   "titulo": "A Trump Media está se fundindo com uma empresa de fusão nuclear sem dinheiro – será esta uma jogada inteligente do presidente ou apenas perseguirá a última moda?",
-   "fonte": "Segunda Base",
-   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNTUVlLW83bW0xN3lnRDFVTUpROVdXZVNfWmMwUzFHckxMUFRob05UbmpWSEt0SGNSSU9Pd1l6cEd1RExNWG1uRFZrVklWM0tnSmpSRlBCczVIckhack1lOU9sMzVuTmZGRFFBUW5DNENLNTVpbElUZUkwaDBxM3NFbENUQXZSRGNfSTJMcFVPajBCQWtsTnpFREkyaV9GOVhsTVJ0QVVPbWxVQ3dmbU5POFFQN2RMTDNEOW1KNjRfVld6Ml9kWE9KYl8yNWc1c3U2R1hBb3BpU1FENWdXLTFSM0JQcjlEeUhPOGh4N0tNQVpPcTVxUFZNaUR1TnRCbGxRQzlqU0dWUFg0SnRfN0VZcVRFcS16U2MySDVxY2E3a0ZhUklWQk4xbEhXZUhjVkE?oc=5",
-   "data": "2026-12-19T06:45:27.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "66g0dc",
-   "titulo": "A organização ligada ao CEO registrou a compra de quase 3,5 milhões de ações da AMY, fazendo com que o lucro do Grupo Amy caísse 34,6% nos primeiros nove meses do ano.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX0xKc3JYS3lIM3BHdEIyYXhvb3ctd0ZJY19FOU0wUjAxX25JQ2lUQTJtQ3R4bERsTE8yNkZWLUNvVElJRlRCeUxlVklJdTFGWWlSMS05alcweVFjbzFZYjJoaHVldXRSeUhvWElONXpKOS03Wl9tUEVqOE96M1lyd3FITUhGd291RVhpRkIwYTJZLUhtaGppNnp5XzVuUVp6NUF4WVgxT2JMM3ZTM1ViNmNVcklWbXlWUW9jaXZldE0yYmFocE1UY043S00?oc=5",
-   "data": "2026-12-19T04:41:55.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 4,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "e1sf1",
-   "titulo": "Único filme brasileiro entre os 10 mais populares do balanço de 2026, O Agente Secreto está na Netflix",
-   "fonte": "Revista Bula",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZjdyOThjSVlTUFJKZzFtdS1QdDk4TG9IVVdnU1JlT0gyVVZnei1fUUdOOFdvY3NFaDNEMTR5YkRqSE1qRzFMdzBvSlRQTW9CbWJXZFJFR2JUYTZ5OE4zY211ZlhsYWs0SVBFRGQzcmtYTjctbTJFR2pYdXNoZTVRTmZuaw?oc=5",
-   "data": "2026-12-19T04:40:55.000Z",
-   "cat": "Resultado",
-   "empresa": "Netflix",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1069ej2",
-   "titulo": "Como versão pirata de GTA VI, exclusivo dos consoles, chegou aos PCs com ajuda da IA",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeW1YR1FMQ0J3eVdaVEt3bFJsc0lqaWg5am5HVW1UWmlPREU5S1FQWFBaLW5Ga2NyMlQ0VGZESDFhel9uMjNrVWFUX3Mzb2t6RklxOENEbW83TGJBbTZFd0VBVjhxQ3NHZm9venY2bDRQVU9zdzJ6a3JXeG5JT3FmLUZBRWthU3ZCb3JKbTVZX0M5cU1zdkhZTEdhOUxhREs3TWlXT1NpYXczaTdiZU1qS1pSTnpWTGhpUHhUOFVIU2NZSXM?oc=5",
-   "data": "2026-12-19T04:31:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1dkko28",
-   "titulo": "Segundo engenheiro do Google deixa cargo em menos de um mês por preocupações com a IA",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd1lYVkRMQmpLRjdzeG5GZjdGVXpFeU9rYnFLU0NIZmdYV3pwaDAtX1RCYTR0YjB2d1lXT2xWYThXb1JFOWJTemlzZjNWcm4xQ0pyaXRZTm43aHVEYTlURllCZEUzTmZwNTBPNzVDTE8yT0N4WFRjUzF2cWtPR2dDOTRXajRNRmdlYVg2NFBabnQ4NHNFdlRkMjR3OFBIaFk2ZDFzaTNzMXdaQmxNZ0tqamY4Nm1tWThtemNERjNUdFNpSXNrTGZNdjYzRdIB0AFBVV95cUxQWFB3VjQ3aU55ZldyMVROLXVDTmJyMnA1S2xRVkljdkhYRy1zRUt2QTdDS2NyRWhEZWpKVWJSSWR5U2ktXzFoQVZOSVo4TE5FUWs4RmpSZDhkMDBTZnpuN1pZQ2ZuUE54YWdZSWoyR1J4YzZYbFJYQ3RneWFWUXBKcnMyQmQ0WHZQaExseENlb2EydjVCaGFJbDdXa1A1eHhQenU3SWhZcUllLUg4bXFDM3hveTdNZmJWZFVEemo0bmVaRG9vTXlaZ0NHZmZVOXhB?oc=5",
-   "data": "2026-12-19T03:12:00.000Z",
-   "cat": "Liderança",
-   "empresa": "Google",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797678033845
-  },
-  {
-   "id": "189uk47",
-   "titulo": "GTA VI na TV Samsung | Como funciona a compra do jogo e a sincronização dos saves",
-   "fonte": "Cromossomo Nerd",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX2J4V1loanJBQXhaYWxiRnhOd29XUngydDBGVVlJUHE5emRCXzVSRDNHS3dpeVdEaGduSnhZQWNYbGt6Q1dDcjd3N1k1WWZIZ2FmSUctcVhOQ3N0Z0ktNVFwZWxfbUpCaGowZm94TjJGMUJVakdXVE42NEFma01CMVlNQnRVUm5oMnJteQ?oc=5",
-   "data": "2026-12-19T01:55:35.000Z",
-   "cat": "Corporativo",
-   "empresa": "GTA VI",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "5yardy",
-   "titulo": "Conselho da Nvidia justifica retorno de Jensen Huang e detalha conversas com a Casa Branca",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaVFXekVIbE9kTm9KNGNqYUhUSXFEOGlNcnAtVGkwN05QWUQ5dV8zLV9XRzE1eDVNTDh1OTIzeHRDOVlwMDFfeUMyS0FSSElDMTMxNmEzdkdtNjZycEk2UENLM2d5UWhtYUNuaG1oRjVsZGFhdVRMN1kyenVGTmVGRExiT282SUFNQS1ZM0otLVdXeU5lRUxaMnQ4dTRGR3BPeGdROHkxRU5qZw?oc=5",
-   "data": "2026-12-19T00:44:35.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
