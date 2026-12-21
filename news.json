@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T20:00:43.679Z",
+ "atualizado": "2026-12-21T20:30:33.766Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -50,6 +50,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "18pna0s",
+   "titulo": "Novo presidente do conselho do Bradesco prevê 2027 desafiador e diz que Trabuco 'não terá vida fácil' na Fazenda",
+   "fonte": "Expressão Rondônia",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORDdzUHdNOGlwSXVxOHd3VzBTaVFIUlF6NnRiaUJLdkFRZDdzZUVxN00xZlpkeHg0a09PckRNZlB4NHFQSFdsclE4dkxfRG1tcUt3TEVtWjZhWFJkWWtEWVc3eUZoUmdtZWhjRkFsajZabm4tSFpXTmhGSDg4cmd6c3dia292a1pWNlBVZWVwbHd4SnFzR3c5Ni1qMlVKTjBFcWZyWGhqcFFfaExjYTJSSzU0MWhhaHd6OUlTMndEYmhlLXlxMWlPTDl6SnhSdGxDUXFMUmhYeHNWSTRL?oc=5",
+   "data": "2026-12-21T20:06:07.000Z",
+   "cat": "Liderança",
+   "empresa": "Bradesco",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "a1khc0",
+   "titulo": "Google lança app de rival do Claude Code para celulares",
+   "fonte": "Canaltech",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd3FoT3hSTFRiQkRJQ0FkMnp1eE53Y2hpbEU1b3FmZ01LalVuRm5YdXl4U2ZHQzd1dVhtdUVHbTdmRUROaUI2dlJUWGd2QVpCb0s0Z3RJVnlVdE9IVUFILXNkY0IwYXFpa1UwSDRDX1FUOExzTlhodklfVU9BQWYzVUQyQnp6SG1XWUs4Rm1YQ1FSVTRYUC1VQVBZT3Y5UlVCQUdhTHFORTY?oc=5",
+   "data": "2026-12-21T20:06:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "rtmiyf",
    "titulo": "Suspeito em investigação sobre grupo de hackers mandou matar pesquisador do Google, diz promotoria da Holanda",
@@ -1831,30 +1855,6 @@
    "cat": "IPO",
    "empresa": "",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1tdctm",
-   "titulo": "BBDC4: JCP de R$ 3,9 bi e DY de 11,9% mudam a tese? O que o balanço revela",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbTJPb3otQjFaY2lDbXQ4bmtYLTlzY0cteVoydmNfV2xrZzdfd1E0SWdfQUtDdnVGWmtjUllaTk9jb1o0R3hZalNjdW1BMU1UNDhUNXRSUHRaQ2xVc0M1di1IbnQ2YWpRemphV0plblFJZGZMdWE5UWt5ZjdVNDRKMVRqdFpjLW1VVkdCUUpRLUxDeUpyYjF1S243MUViSmVTdHc5SFkzekU0R05LNEF0THZlRUlFUDho?oc=5",
-   "data": "2026-12-20T10:45:26.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "o6s9cd",
-   "titulo": "Violência e nudez levam regulador iraniano a proibir GTA VI no país",
-   "fonte": "RTP",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMmtMeF9IbW1WbHNnTW9iWldIOGxSZ0FKdzRjZDIwWG43bm56ZHVvQ1AtMTlxUnZ6aWF5M1YxT0dkUVN1R3NqNkMyaVBPN1l5SDBwam9UT1FaY09QeEhSNW9EVnVXaEZ6R0hyUHJUUGFiTmRmcE1yVXU5bVdoVFU1b180N0tvWk5NcEFkVTVMTU1qcDVzYnFFWUxGZlBZSWI5RGlrQlJYT0kwWTVoalpnWUR3?oc=5",
-   "data": "2026-12-20T10:14:25.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
