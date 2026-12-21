@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T19:00:40.255Z",
+ "atualizado": "2026-12-21T19:30:35.417Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -50,6 +50,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ezyw7f",
+   "titulo": "Google lança aplicativo do Antigravity para iOS e iPadOS",
+   "fonte": "MacMagazine",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd2h6Ri14MV8td0JIR2FMNlMwSUE2SFgyUWhkWlhLVUpWYUQzTFhvNGpsM0dJU3JLNF9wRTZ3aHJaMVlwVlhRdkx6V3VHYkx4UkI4MG9rdkYzS3BELWhCem9YYXZQMmVmMzRwY3E2bDhlS3BCSjI0SDQ1Q0F4VERLNjdYMEM4d1NBdzNiOTFSaXhaQ3FtZ2dRNXNGTFNsYmFYdEE?oc=5",
+   "data": "2026-12-21T19:19:27.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1wh93l2",
+   "titulo": "Chevrolet confirma compra da Planta Automotiva do Ceará",
+   "fonte": "Diário do Poder",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPckl2d05wakZvUk8xSXR5SjdCMU9BeVhnZjJwQjN0bFc2b0hkaHJ5a0xvTi1kY3VnSkVPYllON014Z2cxZlk4QVJYQzdrTkJvZGpCMVFYXzNFVWI3X3BuMmtzZlBTSVd5RXlhWURMZUozVWpsZzR3S1Y5b1NlRHFmVHRMMFhzOXdvWTBuZzVEMFpjbXhCQ1NOOXBHb1dlZ9IBowFBVV95cUxNR3l4Y09fb1FOS0pqZFY5bUs3Y2o2VHlQQ2czc2JYSHBwQlQ3anFQTVFpN2RRUVdVWldiZHV3MmYwSlA3cUdmSnVBYy1IX1MzbDJrUEphWXFjOEkwRzd4Sk9ZQ3VtV3hNMklCYjgzRkdtdzhlcUpDaUFnanFDcThaUzc1TGxyQ2p3U0tibFVCYzBjdzZ2eUZWQWlUdzY1ZThPSFE0?oc=5",
+   "data": "2026-12-21T19:12:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "n7pim2",
+   "titulo": "Cinemark lança nova coleção de pelúcias “Minimark” inspirada em personagens da Disney Pixar",
+   "fonte": "ABC Agora",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VUVQ2bV8xclFxTE1waTZ6ZGFOUnRJbHR2aUk2eFJkTXJQUmYtRy1PRnlwVXJIM2FMeHdCUHVWY0p2ZVB6VHBDekNudkY3alpmTG04Y1VsNXJ3UUh4Ri13bmYtY2JGem5pR2s3LVQ4cVNQTFV3UFlld2Jn?oc=5",
+   "data": "2026-12-21T19:04:13.000Z",
+   "cat": "Lançamento",
+   "empresa": "Disney",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1mzesii",
    "titulo": "Sucesso de GTA VI aumenta procura por consoles e acessórios em Londrina",
@@ -155,6 +191,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "yzoyqv",
+   "titulo": "Instituto Raoni cobra investigação contra a Meta",
+   "fonte": "Diario de Cuiabá",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdDZxUmFGYU81dk5lOTM3OVBOWlJYZWh4ZkxUTWVvaUl5VDFGcDUyenRGVlBOMGpodktJWllnRmZqUGNtRERISXV4NlMwZmxsVERuaDFZRnNELWVCY2xWR1prMF8wUXRpVUN2NVRkYmJIaXI0aXJ4TEZ1TVlyYmkxcWJHeGVhWjNqeFJqSGRHWWdnQWRuR01FdmpheExrNmRZWmhxR1drdw?oc=5",
+   "data": "2026-12-21T18:00:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Meta",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -1809,56 +1857,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "kv4cj7",
-   "titulo": "GTA VI: 12 lugares para conseguir dinheiro e armas gratuitamente",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbzBNMU45N1lPMnhTZU1oWkNWVmkxU2pzODliUHNTQ0ViLW1MYXNCMVlpdXFnMjVZM3dhQ0pDdWRCZ1RVbFh0dFBGUjB3R3lPYnJ6cmViRkt1ajBMclRnbVV2RGllQklhRWIxWWZwSW5xcUtPY0ptMG54c0syNmZ3Tg?oc=5",
-   "data": "2026-12-20T06:21:56.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1e3roc5",
-   "titulo": "Foxconn demite suspeitos de desvio de quase 100 chips da Nvidia",
-   "fonte": "O Cafezinho",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPckpzX29YdVlwMXRZQlllN3ZJZmN1Q2tEVVByYWk4OGQ2SDZrdERqZGRKSmJYTGMtQ244Nmk0cUdwRU5SR19aZHNvUFpkY3UyTllCVHlZQUxHb0ZpYnhVaVFtUnd3dks3VGF0TU5SUmd2bHJxMHRiQ0s2bnotR3g0NHNjM0lMQnlmdVFETm43dnd4VjRRSk5oOWRrb0JhVE5nbnhZNtIBqgFBVV95cUxQS2FrNzBpNkF1N3FiT29uakFRZWFjbnJDV0VQZ0JlSkRGeHQ2YWtKUU4xZ2dEcjhfbkp4a3ZVem8wQ1VubTdsY0NKZG4yODNOUTBqSjV1dk9PWDRyYUxNVEdiYnlLbHdMQ0VDZHFab3UxLTJBRThPMklMSDkzSFVxdk5wQTZsU2REMXRkVmpnSWdhOUdYSjBBV1NEc2VrN2k5YWxqZnMzUk9NQQ?oc=5",
-   "data": "2026-12-20T05:55:00.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797788529599
-  },
-  {
-   "id": "m0r7ul",
-   "titulo": "GTA VI: 25 segredos que você provavelmente ainda não descobriu",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53eHpJUWxKdFR1R0FHQjQzNmt6MWhlUERadlRCSGswN290Nk94Y0hvTW0xdEtUX3Rpc3hSSnk3NlF2WWJMU3NyaklCNm5ITUN5QUM1eFMtMmNQdk1UOWhDZHp0V19FZG5tSFotR29SX3E2VFBUcUZ2d2N0Y2tTMkU?oc=5",
-   "data": "2026-12-20T05:46:53.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "18wgwi1",
-   "titulo": "A Anthropic ultrapassa US$ 2 trilhões em capitalização de mercado um mês após sua abertura de capital na Nasdaq.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbG1FNUNBbzRGMFhzZ2pSSGhDWGw4TXNpaGVUamctU0N2cUVxRVdPVmxiQ1lmSFNOOVBqMGdjSHR6T0E1MkxxTmhGM1libEJzVHVWaDZyS1FLanAyVlk3X0dpbnpnZ3NsSjdMOWJXMnpYcUg0REI1TWRvbDBua2lCeFh6dlhkTEc0bDNjSlpuTDhXU3Mz?oc=5",
-   "data": "2026-12-20T04:51:45.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 10,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797760836574
   }
  ]
 }
