@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T22:30:34.237Z",
+ "atualizado": "2026-12-21T23:30:33.768Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -50,6 +50,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "1mgfab3",
+   "titulo": "Apple lança iOS 27.3.1 com correções para três vulnerabilidades",
+   "fonte": "mobidevices.com",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16R09odTYyV2VkLTV0T25SOG5pMlZxbXR6SVBXODB5TjZOb09IYUFJQ3FERG8tU2F4ZFVPT0pNcHJFTnZVYlpxTUxOVTNUZw?oc=5",
+   "data": "2026-12-21T22:46:18.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "i90ui4",
+   "titulo": "Ibovespa sobe 1,41% com otimismo no exterior; CSN dispara mais de 10%",
+   "fonte": "Suno - Investimentos Inteligentes",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYjQ2VjBFZEFqaGhpakN6SVJhd2ZGVnJjaDljeEYxMjdMZHdTZ0ZSYUhjZDVNTHJnazdNSVBCeENqdWNCVk5jUGNVZWoyWEE5cWdNZng3aGNRNTgwZk1Kd1h0ZTl5YVh4RjU3YUpJQkh1QjdqMFdKS2F2cDVpM1NSYlBwWjZVNWpP0gGOAUFVX3lxTE1mcDhPOVFka0ZJd3h6VWFLRXJqRURXdEdSbVJqZXY4QVppek4wLVd0cEVVNVE5U25mMVRqbWtzdUVnS1A1NEtfQi1pekU3WU84SDU2NW0yMnBVdmFOZ3BpWmdOREZXem9NWkliQ2txallabXRIcHlrdG0zWUFjTktmaHVOdWZtcnV2M05JSHc?oc=5",
+   "data": "2026-12-21T22:41:08.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "r08xiq",
+   "titulo": "Apenas 11% dos jogadores de GTA VI concluíram a campanha",
+   "fonte": "O Vício",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUVJ6dng0MjlXZGd5RmQ1RjFpbExuSWVLWHNUcFlSTEZqSmlaalJwU3p3OS1ZdEo3ZXhoVXI4YmlOU2I5QlNYZW5VSEYwRzIyY2lQZDhwc1hoeVZXN3BXaXdOVjlyZEZrTzd6RW0waEdoX0lYTGhZRDdNdDgtT1RlNnc5UDbSAYoBQVVfeXFMUGZtdVVLTkZGOGktRFU4ZUtvV3VZcFlhUk5RendNMVN0OThoLXBRUHE1VHJwRTlXWDFKNjM5ZGxhdmk3RlY3ekRuVGJFVE95Yk01S2x3aXRYQnJFZ2RSOU9BdFROVlBlU3ZLN0p5bHp6ZDkzTlJiX0xUcVJUU1F4RXlaemtzZ1lhS1hB?oc=5",
+   "data": "2026-12-21T22:35:36.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "f8o5hz",
    "titulo": "Anthropic lança os modelos Claude Opus 5.6 e Sonnet 5.6",
@@ -1819,42 +1855,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "bqw0sg",
-   "titulo": "Lançamento Starship Hoje: Voo 16, Horário e Ações da SpaceX",
-   "fonte": "FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPamJJU1pUQlpZUmZFSlRBenpUMEJCZldmdkd5OGFNNTZHbFZXdUhoWTZIVHVJTFpjSzVaYlRQZUR3bmtYRWRJX1d4a2UzNk1hd0hOdnFraHRxRXIzd3AzTlE1aEFnVmswYmlRWHNGbkU2VDYyX3hKdllfajJnSTJiOVlR?oc=5",
-   "data": "2026-12-20T15:10:43.000Z",
-   "cat": "Lançamento",
-   "empresa": "SpaceX",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1qr7pgq",
-   "titulo": "Balanço 2026: Aracaju supera meta de arborização, fortalece proteção dos manguezais e amplia serviços ambientais",
-   "fonte": "Prefeitura de Aracaju",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPM2pNY21NclB1LXFYVDgyV1o3Um00czJJN0k5UHY2SmtGYktZbFpJaDdZOUprb3dBZ19Jd19DTTVuLWsxN3cxalkwVFBBLVZpUS0yUDBHamxiYzlQSjFCMk9wRDFPYVFmNlh0SzllRktHbGZqMkZWYkhob0VMOGt4X0RXSkdDUzlDTkN6VnJKYkxsd1ctNG9FRUxIcXI5dExBNThfWkllVG1INm1XQ3haR2dOdFZPc0J4VXlDdkV0ZTV5QXZ3ei1oVlZaVGgtV1ZEajdiUExmODZHZm5GTHI4OGpKaHZuMDRSb3RKbA?oc=5",
-   "data": "2026-12-20T15:01:52.000Z",
-   "cat": "Resultado",
-   "empresa": "Meta",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "5rrmfx",
-   "titulo": "Inflação acima da meta e juros elevados devem limitar crescimento do Brasil em 2027",
-   "fonte": "Enfoque MS",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT0Y2Qi1LZmZjeGZaOFBEU0JHbF9kczZMdHhzRThGNHNlblc0Sm1hNFFpcktWNkQ4RTlQaXhmeHc5ZVpiUDdtdnlQZ013MHdMMXg5YzRWMWg4SmRzUmpZX2Noa1g5cFhKYlBVY3h5OHU4SF8xTjZVNVc2UEFCeENUYk1ZQ2x4aFA2bDgyaFBSWnFVUld0SWVRYUZ5dnFpeUtBZWtqTW1GR1B4Y29kSmUxVS1RMA?oc=5",
-   "data": "2026-12-20T15:00:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
