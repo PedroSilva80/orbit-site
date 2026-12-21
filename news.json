@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T23:30:34.458Z",
+ "atualizado": "2026-12-21T00:00:40.048Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-01": 1796119233587,
@@ -74,6 +74,18 @@
    "data": "2026-12-20T23:25:08.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1e6bs2e",
+   "titulo": "Camada não oficial Vodka 0.8 para GTA VI no PC adiciona perfil para PS5 Pro e traz correções",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSlBWdTNPcjFWWVljbDFyUElHYXFpLUNieTdPcTRZckkyTFVfeDkxMU9BeGVtS0RIUk1aXy1vQ0wteWZ3V1lPZHFaNTNzMF93MFpqSnJmUkszdVY5dnVYNGNOS1E4TDRnWDVJNHJHQVd0eDFPTDVFWTRuWVlHX1hJZldhc2V0VnVIQktLVGI3bkxQcHQ2SUtMbjVWSnAxTEg1N1Y1RnI3TF9BRm1FdmRMQ00yV0wzZkpJQ1dYRnB0dUJwa21XclVHcDVnSnEwd0tpQTdGYw?oc=5",
+   "data": "2026-12-20T23:04:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1861,18 +1873,6 @@
    "fonte": "Olhar Digital",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ0xYbUxOdU1tTkU5UGxuUjFyYVRyNVdHaFl0V3hkQ3NwNE4xRXhON0d2RjZRaEJxSVQ3TFNHZldMdWlQNmN2WDdUQTRVQlYtLWZEZXYtamdpQ1l2OTU1NjdLTkdNSHpnWXgxSjZWT2RyVWx2VXdtbVFkTmpxZDlWakVXbDRpNTBsWWUzN1gyVzBxUnVtMTlJX3VDVVVUck9UOVI4WHRoTG45VmM?oc=5",
    "data": "2026-12-18T14:57:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "4kw5k8",
-   "titulo": "Departamento de Justiça tentou questionar autoridade do Comércio sobre papel em investigação de contrabando de chips da Nvidia",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LWjVnWWZDTm50bWVvek1fY204R3Fha29pTEpoM1dCZXZmUFh6WHNia3RNOU92ODNsellXRW9Bd0lLcjJ0YlhtVnJRMlJFN21TSkstU3h2Tmt2V1k3Wlk1aFc2U0pDUktqSU1Gb0N4bVU4QWRLY2hZ?oc=5",
-   "data": "2026-12-18T14:55:00.000Z",
    "cat": "Risco grave",
    "empresa": "Nvidia",
    "score": 8,
