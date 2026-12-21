@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T19:30:35.417Z",
+ "atualizado": "2026-12-21T20:00:43.679Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -51,6 +51,42 @@
  ],
  "itens": [
   {
+   "id": "rtmiyf",
+   "titulo": "Suspeito em investigação sobre grupo de hackers mandou matar pesquisador do Google, diz promotoria da Holanda",
+   "fonte": "UOL Notícias",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVHhwaEs0eDVmVjg2MkN6RDN6ZG8taDVxbFRaNGlLNjU4ZHY0TEd5Ri1iZ0R5bzVJdWV3RlhZb3VEVjdPVHdkVmZ2a1F4VXlJNEkxU1dhNkcyUDlmckVMNTdGM0NDSEVKMDBBU1RTdjBZZ190OS1jOGQ1Q3VEb2pKc19icHR2c1l0XzhsaWo4VzlRT0h4ajRGZkV3M1V0S3pfOXJaUU53Mm8yMGpON24wYTJpYW5iRXRLbzNGNnU1QWhnaldvMWdCeVVsaHpEa1hpU3FVV2JIMXdDUGRnOWN2WTJUVktBWXhHSFNzbFN0T2pwMkJzTEJGR0tPaFQzZHZURzEtRVV3?oc=5",
+   "data": "2026-12-21T19:41:32.000Z",
+   "cat": "Risco grave",
+   "empresa": "Google",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1yqbb7g",
+   "titulo": "Deputados aprovam reforma administrativa do governo com fusão de secretarias e meta de economizar R$ 1 bilhão ao ano",
+   "fonte": "Repórter MT",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSW9NbFZnQ2FKc3F6NW02QWN4dFhjTEI5V0VkanZMV3JPRlB3Ym5KSm4zb2RrZWxRWk45RFBWekdLZlYySGx3ME1wZ0thSUJEMzhhUC1XQlE2VDF2TmVyaW5RcjNhSU5lYnpzWUhkMl9aZ0pGcEh2S3BCdGxVbDd1WnEya3k4VnhSZndzNnlqbENPSDBqRDlGYm43elVRYWI4dWNyenZaQU9ObGRUZ0ZwNGtLQTlfaEVwMG5ZQW95UVZOcXNNLXZqQmdjcGFmeEZSdVprU0ZJRVJKeGNSMEdJR2pGV1UtR1ZLMnc?oc=5",
+   "data": "2026-12-21T19:31:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Meta",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "15cyj2n",
+   "titulo": "Camilla Orlando deixa comando da Seleção Sub-20 Feminina",
+   "fonte": "Esportes Brasília",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaXVEWlF1T1ZJejNyY1Vic3VaRGQxLXpnajlaUkpyWE5uT0FYOHQ3U25YaUdhREJqbjhOWTltNlg3TGxKZmhxWnFWZThZUFhUeXZqQWJSNFZvT0V0T0QtWi1YWUtlbzRERmoyOWxTVlNOejg1ZHRTZ1RnZG5YUDlBcWxtRVplUElYS21Cdko4MUpBQ0RoZGxMVkdvN2NBTkVDQ3VrbWxjaXI?oc=5",
+   "data": "2026-12-21T19:30:14.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1ezyw7f",
    "titulo": "Google lança aplicativo do Antigravity para iOS e iPadOS",
    "fonte": "MacMagazine",
@@ -95,6 +131,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "c4rq0t",
+   "titulo": "Natal Bradesco do Palácio Avenida bate recorde e reúne 246 mil pessoas no Centro de Curitiba",
+   "fonte": "Prefeitura de Curitiba",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQX3lyVzZSSTAtZm5CNzV5UHlqck9kYk5iYUFvWUxScGozZmxTX0lEUGg0Z3Noak9WVnJLSHJaVE1qT3B6VV9MOWRIdVY4QzdjSmdBcTNTNGVkM2VsazJmN1FmdUpEbkZ6UVVfaklaOWFSZWp2ODNoc004WjNWaDRZcmhFaWtUdFV4X2QxUWlMZkNCMXhzTUdVa2w5bmFrZW5hcVhub29WMVE0WE5uYUpCenAyMUZKT0tqZ2ZvSXFOSGhTbmxMc3Q3SEpLZnhTNF9KcFpRbVFpdWRrOGp5d1N6MDVsYklIUm1Obl80?oc=5",
+   "data": "2026-12-21T18:53:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Bradesco",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -300,7 +348,8 @@
    "empresa": "Anthropic",
    "score": 10,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797883243679
   },
   {
    "id": "xmsc8v",
@@ -588,6 +637,18 @@
    "empresa": "B3",
    "score": 6,
    "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "h7or18",
+   "titulo": "OpenAI lança Voyager com prévia empresarial do GPT-Ada disponível apenas por convite",
+   "fonte": "Securities.io",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOGxqMmhiZWhWTkVxbTZhc2kxbElZOFJqRi1LazJOV0dTdndDeG91MkJZWkJvYlJOZUsxZGN1bkFaYmRfLUs2b0dUOWsyaXE4Y2tkc09OcmlGODBBVVAtR2pTS3ZVVG4tOUdsTG5qSk9zNFVzeUxBR3o4aGVoT0dKLU14dUJrRFlEVng4Rkhzcl9LSWJFX1MxYXNpbW1oZw?oc=5",
+   "data": "2026-12-21T14:12:03.000Z",
+   "cat": "Lançamento",
+   "empresa": "OpenAI",
+   "score": 6,
+   "marco": false,
    "avisado": false
   },
   {
@@ -1791,67 +1852,6 @@
    "fonte": "RTP",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMmtMeF9IbW1WbHNnTW9iWldIOGxSZ0FKdzRjZDIwWG43bm56ZHVvQ1AtMTlxUnZ6aWF5M1YxT0dkUVN1R3NqNkMyaVBPN1l5SDBwam9UT1FaY09QeEhSNW9EVnVXaEZ6R0hyUHJUUGFiTmRmcE1yVXU5bVdoVFU1b180N0tvWk5NcEFkVTVMTU1qcDVzYnFFWUxGZlBZSWI5RGlrQlJYT0kwWTVoalpnWUR3?oc=5",
    "data": "2026-12-20T10:14:25.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xmj2q1",
-   "titulo": "GTA VI entra para a história: Rockstar doa arquivos do videojogo à Biblioteca Nacional de França",
-   "fonte": "Jornal SOL",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTk9rZmpVNUVxS1dSRy0yWVF1d21DR2tZWUpDMXdkdTdkbVZNcGRBelhJazRLdWdxcEJ3SWZNcWxIR21IVXNXbGRnQngxWDBkbVlteENiRkJ6bjh3UVByUXhQOFRIUHVlZGFxN2xsNG1WdUFvdVdUMnBNNzdrVDJoNDFGbEpfNUphX2k0RGZvUjdfUHgxVlZDcDBNc3dWcVNMREFhRURoaTNiN2ZkLXg0S0NNcVoxaFJkRzJQVWIzT2JNWnBjOFFGdmhXdFY5dTN3MlRickQ2QnFxYWZFd01ibzhMNjVPZTBkVzF2amxrbU9BUFBOQmVEaXVqeFY?oc=5",
-   "data": "2026-12-20T10:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ij26cg",
-   "titulo": "Apple lança aplicativo que calcula sua idade de saúde; veja como funciona",
-   "fonte": "InvestNews",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ1J4amdRUmJfcDA1cy1DUGdLblBzcVFyVWpWQkR1LXFHLU1sQ0QyNDg1M3lFMHdnZVBZdGhSOVpHanpaSU1OYW5SMEZ3SW5GTXJMazVLeDJmdzV2Yi05Q2Z2UFFIY2xLREVHQjhGcUhrZ01PSklEalNmdG9Tblp4R3UzcWtlai0wYVMtM29KbGtZLWxMaXMyRW1WbHJtVWZPSWR6alVUeGdpdU8yM3VweXp2Vkk5SFZESVhMUXdkZDHSAcYBQVVfeXFMTVFOLTJFWG5TUXJqbFJNWmREZmdpVjZlWnBUVk5EWVcwakg3cWdma1NhWW1YMHR3cVBUalRLRE1FektDbnVaYjhrLVRmak1hQ21oS09qT3I0Wl9KUjVmZm5aMkk2eFE0SlpuZGdWYndCMEhvX29jdDZOeGZqWEtqZkZ1SXRLZDRDRW1Ia19IVVJzc21tcGJGZGN1bkFVb1NGcXNHSzBFTGwzNkhvVTBIanhmOUs5U0pLWk1mVVVBSF9xX2RyQ2Fn?oc=5",
-   "data": "2026-12-20T09:05:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Apple",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "mclpa1",
-   "titulo": "Irão proíbe venda do videojogo GTA VI por cenas de violência e nudez",
-   "fonte": "CNN Portugal",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNnhuUnNFVVdlYm11aFFNeWdtWVRkdUlyMGNqSXVRbTBzdUNhLU5uZldBRHJCZkZxd3JVc2pZSmZqY25lMHdXanA1aVBaZ0xSTThmLS1tVktmREdRZ0pmRUlkTEtXckpMZkZXdWh5M3lZUmtUWHBxVVZTMEtKT3NxQmhqT1hjZTdHQ181dlRMZzcyRjJPTFFucllhdW1Ka084bmhDQ2VwRjR5NlhmNkxFdlZpNU1WMnZCeVFPWHZyNzltZEEzMk1BcXE5MUdTem5EZnRZdmoyUF9lVkFKMlg1QV9n?oc=5",
-   "data": "2026-12-20T08:53:27.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1uhtlq2",
-   "titulo": "Irã proíbe videogame GTA VI por conter violência e nudez",
-   "fonte": "O GLOBO",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMGRzUzBORkRLai0wdWUzeVlkLS1OUmhjNnRxZFRldzlMTUR0NjI1dmNVZGxxODY3VDZYaXFwbDFPbDJ5TXpzTmxJNUJ2cnNVWUlPV1dKNU02a3ZKRmRVM2RGLUd2X1NnbGxNekVERTcyQnQyUHYtZndURldlMjN3OHRqZ2laQVl3SF8xMWhxTUJja0JKazEtdGlWVHhNTGJjbDljX3BqaVB4T21sWmRsOGI5elFUNElhX2NyU1ZyMVgzeDVH0gHTAUFVX3lxTFB0UDgyWXNnMXI5ZE41a01wN1Bhb3hZUXFscUxPamRyU3JrZDZrT2xEblA5QndCYTMxTXJnRDRKZGl2Mlh4WG02cUdUSTBSdTNEOHNhTXJ1cElucGtSa1JpQnRVSW9QeDk3OHh2bHRGRFVxZ1loTkFBbUhpblRIcGlDSTMtMFpmUmN4UUR5LU1mNVNGSTNDT2pUbWZ6aFMwVlF3c2M1OXZkV1Y5OVkyampwUzZsM2d1TV9qcjBQOXZHWDV3cmpBajRLTGNVZnFOTnNUSEE?oc=5",
-   "data": "2026-12-20T07:11:48.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797764437336
-  },
-  {
-   "id": "mqrf9f",
-   "titulo": "GTA VI: rascunhos do jogo vão para a Biblioteca Nacional da França",
-   "fonte": "Diário da Guanabara",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBeXZCUlZLR2E2RmM2N1d5d1B2YVk1ZHlaU1Q3MFMtNFFjcld1NG83ek45MElEb2lNOFNPQm9zcXNWTXc5TTR6Z1IxLXhNRFFnMXMwRnZfS0lLQmZmOHlzVDJaS0FveHRfeXdHZWVUWQ?oc=5",
-   "data": "2026-12-20T06:30:46.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
