@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T21:00:38.009Z",
+ "atualizado": "2026-12-21T21:30:30.841Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -50,6 +50,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "1dpnm01",
+   "titulo": "Ibovespa sobe 1% com apetite a risco global e adiamento da Reforma Tributária; dólar cai a R$ 5,65",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94SWw3MG5yM1ZVaWZicG5jdWhaOWUzM3lGbVFidk55OGdJYWhuaHM3aXZkaU0wWG5fUTBEWURtV2tmZW0xVHd0UVdheU0yYkRiTjFnTTJ0YjdmVXdHMEVXZGVuMA?oc=5",
+   "data": "2026-12-21T21:24:40.000Z",
+   "cat": "Lançamento",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "g1woe1",
+   "titulo": "Ibovespa salta 1,41% e volta aos 167 mil pontos puxado pelo exterior",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXRVdmltTWFDUGlLeVY2TlEyajhPbXRMWmdHdG9pRlJDd252R3hRRmV6NHVIYUJ6ZHR3RnZWUFJuR1JtVHY0N3QyUmdMWW9INFlENUJjbVM4Rlg0eWFsRXpTSlFqV2FtVC1wME83dzBIbUplMjd0Qk9sZXNzeWtSMEFmNS10V1IzWXlac05QYw?oc=5",
+   "data": "2026-12-21T21:24:37.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "adj045",
+   "titulo": "Ibovespa acompanha exterior e fecha em alta; CSN dispara mais de 10%",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93ZlE1UUhaUi01eFpyUGw3TzR3N0JaTGFDWmFhaXktUzh3Y3J3Uzdtem9GLWFDTGhfRi1GNXR1am8zYlhSWk40Uk1wUEhYNkkwT3MydWFpZ0UyamdEQ1hoSGhNYndBYTVVMlhSbWt2QUpTSDg0YzFJ?oc=5",
+   "data": "2026-12-21T21:00:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "10h0swh",
    "titulo": "Meta lança a Muse Network para coordenar planos entre agentes de IA",
@@ -1818,42 +1854,6 @@
    "data": "2026-12-20T12:12:23.000Z",
    "cat": "Movimento",
    "empresa": "Vale",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15tbm1i",
-   "titulo": "GTA VI: Irã proíbe venda do jogo por conter 'violência intensa e realista'",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORktTcl9ZVWlVSlV2dWFLTnYwMHRxRnlzNW1JOUFNaVlaeF9fMnN4SUtiYVZNWnZpTVc3UW1WOXZfT2VIeGZpZ1laY1pVUWpTT000WHFYa0xrOUh2WGNsRU1OVjhrTDJUcGNvS2YybUtHTHpSaGpFOTVXZGtBWHVnRTNsUzlPNzdQVWdpajlYN1hWQzlGV1BxR2RlYWo?oc=5",
-   "data": "2026-12-20T12:01:53.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ehnj9c",
-   "titulo": "Take-Two sinaliza GTA 6 para PC ao combater ports não autorizados",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHk5MWZrTDRMMkFYeVFvX3BIOGpHR0NnNlREWHlJbEN4TzMtazJXb09DcEM0cG5FYnY2VXlJeG0zekhNTmNIcWt6Q2I1THROUHRZQnFQS01razcwd09Bd2VJYURRUU9LYlJoLXljLUJrNnp4S3NsdHVCZWYycW9CeldqOEtzSWRTN0xfaC1UWDJkTlpkSE5mS3dIanhsUFlhZ1E?oc=5",
-   "data": "2026-12-20T11:44:02.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "bo7hbl",
-   "titulo": "MUDOU! NOVA ATUALIZAÇÃO DE GTA VI CORRIGIU VÁRIOS BUGS NO XBOX! MELHOROU OS GRÁFICOS?",
-   "fonte": "Xboxers",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcFNyWi1POUN6MjczUVpSYnFXRmE5bzVyaV85NWs1ajdJY3BQUURqbXhkUG1yamJJOXV4S3hOWmdkSERKcGQ4dk1rX0pFSDBGWWpyOHBOeU5VLU9tMHVVQmtvNWlETHl4LS11amxEMmVNRE01b0hNS0E3enY1S1RWeDljaGZOVFpOTXljaVFvcGZKMUNCUzhBY05ZU3lQQWhnVWUyWmE2U0FHQQ?oc=5",
-   "data": "2026-12-20T11:07:09.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
