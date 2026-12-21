@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-21T09:30:32.055Z",
+ "atualizado": "2026-12-21T10:00:42.991Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
-  "dig|2026-12-01": 1796119233587,
   "dig|2026-12-02": 1796205631589,
   "dig|2026-12-03": 1796292033073,
   "dig|2026-12-04": 1796378432731,
@@ -21,7 +20,8 @@
   "dig|2026-12-17": 1797501633144,
   "dig|2026-12-18": 1797588041519,
   "dig|2026-12-19": 1797674437153,
-  "dig|2026-12-20": 1797760836574
+  "dig|2026-12-20": 1797760836574,
+  "dig|2026-12-21": 1797847242991
  },
  "agenda": [
   {
@@ -50,6 +50,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "10tgvms",
+   "titulo": "Lançamento de GTA VI impulsiona venda de consoles no comércio de Londrina",
+   "fonte": "Folha de Londrina",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMXpSdG5aTk9vWG1rMmk1YklnQzFnS1E3TkMxZWVra213YTVSNEtQd0hfeVhHSlpQS1o1ZFdMaHYzVFFZNkdLZ0hSc3VpcTFRcWVwV0NkTHlGS3FIcDR1c0lBamFsX0VRUHpJaGpxbmlCU1JCT3AwNm9jc0VpZkw4cTJvVDBXOGF4N0FuN1NkV0l4UFJrblVrUjdUSWhmQWtxT0ZDR2ZqZVFEVnNTMDVJTENBaFlRYVppenB5UWhnaFNoMTJORURTWUlR?oc=5",
+   "data": "2026-12-21T09:54:47.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1c8k9m9",
    "titulo": "Midway, do grupo Guararapes, busca pistas de fraude no consignado pelo Google Street View | Inovação",
@@ -131,6 +143,18 @@
    "cat": "Lançamento",
    "empresa": "AMD",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "hin69m",
+   "titulo": "American Barrick Gold mira IPO em 2027 com valor de mercado estimado entre US$ 40 bilhões e US$ 60 bilhões",
+   "fonte": "EBC Financial Group",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4VklvMkFMN2Via2MwdGE1eWZTcUI3MFNpYklCYk9fNlFsTUpSWXlkSWJRODBnSktMazNBTTRFb1JKbU1ubVdwZUVwRmVqWEZWeFE?oc=5",
+   "data": "2026-12-21T04:27:00.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1836,30 +1860,6 @@
    "cat": "Movimento",
    "empresa": "Meta",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "y60stp",
-   "titulo": "Ned Luke, de GTA V, exalta a narrativa de GTA VI: “Muito melhor”",
-   "fonte": "O Vício",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWkhEOWItVDdqZHZ0c0w1d3U3TkdTQkIySG5kTTVqbmFvU2czc0pDT2w0QXY0ZE1QZUVhNnVEQl8wbS1MNjlHbHVXaUU4dXotczh6Y1pkZmRrYlZhd0h2NVZwR3U5QTRnSUtkRUR4aDJCdi1NYi1JMGd1QUVzSXpyR0xFcV9vV1NORkHSAY8BQVVfeXFMUHBVY2daNDkyRWlsSUtMeTR5anA3QmNkTktKZHY4XzZrV1BDS2c5TERfbzVjUFdYeEZKUk1uUjhlQXM0VG1HRFh0T0JLc0IyV2JIajAxY1pRUzM5cEl4RzU4LXlYZ3BRMWI2ZVRscGtxN0o2b1BON000MnRkdUNLbUVVTmlnREc2VlJHNVJIZXM?oc=5",
-   "data": "2026-12-18T17:34:09.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1wz7jgu",
-   "titulo": "Google lança Gemini Helium, IA mais rápida e econômica para substituir o Hydrogen",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeGdrVUVGYzllOXVLRFJHaWdNSHB1UFVUUEJUUngwWWRSS1lFR1hVbndBUmpFejhNYUdnU2w2Wl9rRzNwTHR1RDBZSFY1dFlrOFZrYUw1RGZhaEw3RTRPa0lsbUUyRnB4QTAzbFViYXl6OWZBakNiemV3SlFVNUwyYjFHcngtYWtOS3QxUmRzcG4xVXJpWjMtamhWSk1jQQ?oc=5",
-   "data": "2026-12-18T17:31:42.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
