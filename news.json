@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T00:00:40.048Z",
+ "atualizado": "2026-12-21T01:00:50.680Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-01": 1796119233587,
@@ -66,6 +66,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "akyb3t",
+   "titulo": "Ações sobem na Ásia; inflação e Nvidia continuam sendo um risco",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzN0RuajRDU2FyQjlMNEtRZ3NHaHNNV1lkdHZ2WW9BX3JxdjFEZWg0eTQ3WV80eGpwQThMN1FaS2FrR3B4bzNCOTBoSEdvLUFzZkwyak0wU1hJSjVEOXljc3QxR2xaeFN6RUs3T1FvUzU5MEFvZG9Z?oc=5",
+   "data": "2026-12-21T00:44:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1e3j5mu",
    "titulo": "Nomad aponta alívio no Ibovespa com suporte de bancos e alta do petróleo Brent no fechamento",
@@ -1863,18 +1875,6 @@
    "data": "2026-12-18T14:59:01.000Z",
    "cat": "Resultado",
    "empresa": "B3",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "8czoqb",
-   "titulo": "Nvidia enfrenta mais de dez frentes de investigação e processos",
-   "fonte": "Olhar Digital",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ0xYbUxOdU1tTkU5UGxuUjFyYVRyNVdHaFl0V3hkQ3NwNE4xRXhON0d2RjZRaEJxSVQ3TFNHZldMdWlQNmN2WDdUQTRVQlYtLWZEZXYtamdpQ1l2OTU1NjdLTkdNSHpnWXgxSjZWT2RyVWx2VXdtbVFkTmpxZDlWakVXbDRpNTBsWWUzN1gyVzBxUnVtMTlJX3VDVVVUck9UOVI4WHRoTG45VmM?oc=5",
-   "data": "2026-12-18T14:57:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
    "score": 8,
    "marco": false,
    "avisado": false
