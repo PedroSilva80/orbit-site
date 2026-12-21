@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T15:30:53.870Z",
+ "atualizado": "2026-12-21T16:00:40.336Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -50,6 +50,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "1g5w0np",
+   "titulo": "CVM aprova fechamento de capital da Emae e ações deixam a B3",
+   "fonte": "Agência iNFRA",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdHdQWFJoWHZPSEdSYmdhdi1SSzQ0MHFaNFNuM0NBeXhqUWQzV01rUVBhMTU3SDVBWjVuOTVMaFVtTTBSVHM2d1hFQ3JtSVF3SE1yMWgtMXhJbXM4QVBOaW8tOEJqTjBsYXJvR0RhbkswSmUzakRIdVBSdDR2QkVvUFZsYXp3S3hJOU1uZmlKRnpqVUp1SXc?oc=5",
+   "data": "2026-12-21T15:56:15.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1plcb75",
+   "titulo": "Prio, PetroChina, TotalEnergies e ExxonMobil levam cargas no 12º leilão spot de petróleo da União",
+   "fonte": "eixos",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeWtNQU54ME1sdzF1RWV6M01KMzRGRW1SWldENmppZnhqWmlTV2QzNkNjN3VmZDc3LXBTUTBfT3hYYmFmYkRIRTVWOU1fVV9oY1NuSnJaLUlSNzFVbS0zejVBSlpTNmNydldFeFZybmZ1dFNzWlluMWNscF9UNkFKYjdrUXQ0YjBaTnUtazJreTJrbVdLRzcyVFpsYUdWa1Q3S280eFpSb2lrY3NOZ0pEN1RWUkVIOVNXenZIZEZ4MFY5OXFWd0E3b3JlSkM?oc=5",
+   "data": "2026-12-21T15:44:48.000Z",
+   "cat": "Mercado",
+   "empresa": "PRIO",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1qwp6ef",
+   "titulo": "Expansão de GTA VI pode aproveitar áreas planejadas para o mapa",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTEE5ektMT2RFczB6TVE4bUpYdnBaQVE2VW1QRHhfd3Q3TmU5bXRjSnpYSUZxNkY3ZmxlU05VY1pDLUVmM3dvZGQ4T1JlVnBZbXV2SHJPcnNUenBsNU1lUF8zUVFZQmVfWFpPVEE1bU5CNl9EaWszX2NueFR0RzhlenFET3M0dWF5ajJQc2pKYkh6WVVpT0ZFLVFqZmJwRWs?oc=5",
+   "data": "2026-12-21T15:41:48.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ktfdki",
+   "titulo": "GTA VI pode ter dado pistas envolvendo expansão; Confira",
+   "fonte": "O Vício",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNlM5aGpuVjExbmthWGFHWjM5VEltZmQ0RDFCLVBnNmVWanlXTnoxbjU0RWNpQUU2b1BSekFOUllMY1JSaVpMS0toTTVDaUdndzZoZjRNeGVQdXd0ZjNjaVF2RmotZHBOTUY0dDJ2XzNEYU5vdFluQ0JXZk4yUTVIcVJHY08?oc=5",
+   "data": "2026-12-21T15:35:41.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "uxeexb",
    "titulo": "Meio-Dia Mercado: O Ibovespa sobe, mas deterioração do Focus para 2027 acende alerta para a trajetória de juros e inflação",
@@ -130,6 +178,18 @@
    "data": "2026-12-21T14:29:45.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1pwr7o6",
+   "titulo": "Netflix confirma informações sobre Charlie contra a Fantástica Fábrica de Chocolates; animação terá lançamento nos cinemas",
+   "fonte": "ArrobaNerd",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOV01UY050dFpZcFk5THRwMldUME42ME9rN1JMdWMzMTlGY1EtREZRVVpXU3Z0U0dwbW9hdmh3bXVZSnZJbzhzYXRlT2x0UjFPVmowMUptWHdiTHRVR09zS1hlNDNORlZ1VUN6T1ZDczZvUmRuUHZJem8zdjlZei1FRDVnRHFVVlRWQzVkNVBUZV9tSmM4MTgyd0djM2g0VGhwWU9LaVNtN3NieHY1VEY1MDJqS0pQQWUwdHVFVk1PSFpxWDZ5V2xhbEdxUFZqUUMwSEJkSEZ4cFZ4NUVnUFMzY0I4VzB3WnM?oc=5",
+   "data": "2026-12-21T14:29:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Netflix",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -372,6 +432,18 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "3kz1i6",
+   "titulo": "Após investigação, DHPP localiza e prende suspeito de tentativa de homicídio no Cristo",
+   "fonte": "pb agora",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY2dLMGdRSmg5ZTBNR3RWcEgzY2QyZFlnWkliTGx2ZGdueE82Z1g0cnplS2lvd0NNX21odG9BSlloUWdhUFNlN2tnNFh5NjI3YkkxRDRnSjI1d09POWdULU85RTR4bmxJTFVEcDEzbUoyV2xKZ21XQzZrSnVkUktuZ0ZxNUZFVVE4eVFXQlJqT2JGOGxzNjd5UWxuSVd3UzdxbUd2VUV0M0k1c1FPTDJDUWJ4X2FleFFobmVRX25fbktISEV1RmtnRzhR?oc=5",
+   "data": "2026-12-21T12:13:16.000Z",
+   "cat": "Risco grave",
+   "empresa": "Localiza",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -1789,78 +1861,6 @@
    "marco": true,
    "avisado": true,
    "avisadoEm": 1797716353935
-  },
-  {
-   "id": "doywa2",
-   "titulo": "Com juros apertados, BC mostra confiança em levar inflação à meta em 2028, diz economista",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYy1QalFSWkZJbWVRTC1MaUhkVXVZWVE5dV8zOC1jZkJ0SnNXSm1LdTBZQ1dTb2phcUJ3eDVlVFFGdUI3NG9UR3E4OHhtcU42SmdFQTZ3RjQ0dXhMV0kzV0o0WEJhdGs4ME5XRlAtWjRoYnBkM1BkVHNTY0hIUHhudjBnUHlDV2o1R1RUaGNrMC13MnQ3VDNybnJial9aYnJCNm1ncjNJS1FNeUk1UlY1b3FUTWZvUHA2cU1pSXRSdHo4UUczNzBFOUdGQ2tyNFFDOTlTTlhRbXZUaWZvdGxJ?oc=5",
-   "data": "2026-12-19T12:40:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hxppxv",
-   "titulo": "BB Seguridade distribuirá 100% do lucro, B3 pagará R$ 925 milhões e MDIA3 terá dividendos mensais",
-   "fonte": "O Petróleo",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU2F0SWcwaW1LM1dXNmROcVpCS1AyeXhyRUNGNnJNV2NNWjVfR0sxRnB4M004S3hKRm9kN2RCQzIyNXB0eF9UVWNVbVNXVnZhUWRYQVFsSXdvMTZzdTlBdlFVdlFCWl9RVWV4TTNlT1BHT1FmYWxGazlqN3JtelVLLWRKWDZSaVZ6cEpRT05mVEpRZ192T204aTBuVmpobzdIdU5ETUNINGx5MDBuUng2TUlmMFI0VXJhZWo4Vg?oc=5",
-   "data": "2026-12-19T12:30:44.000Z",
-   "cat": "Resultado",
-   "empresa": "B3",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "o9vdh2",
-   "titulo": "Com Chloë Grace Moretz, ficção científica apocalíptica transforma a Terra no cenário de uma guerra: na Netflix",
-   "fonte": "Revista Bula",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOejFBM0hwS3RaUHg0Wk95SzRmdmF5OXlBZk84LXhuZ0xKdU9kSlhoTXdWZ2t6SzlaVjE5aHVzSnc3WHBfeG5oWGZ4ZEJ0ZnVEWS1PMk9hek9EeEMxaElOTGhuRlZOQUNBVEpsUmcwUmVueE9LVnN3VUhUa0JFcjdBTk0zNXBFc3hIai1LQ01QOWsxR09mU2luS19WcnhwVHMxeEFReXhzN3lfMVQ3eGdwdU9USWwzaUhMME5pN1htejl0enlIamY0S2oySlJ2SzBvUXN3LVR0NjJTSFh4?oc=5",
-   "data": "2026-12-19T12:29:38.000Z",
-   "cat": "Mercado",
-   "empresa": "Netflix",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "18mxb5o",
-   "titulo": "IPCA-15 e PCE se espremem em semana curta às vésperas do Natal e B3 fecha na quinta; veja calendário",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQck1XM09QNXNnY0xKeVRGQlZlOFBPRUl0WUhIT21hRHpCNW9fS3Qta3A0WXF3YjBVVUxDamdoTFUxcTh5ZW1iNmxjVGxQeW5SbEJMbVdMejdUdjFQQTVRMEgyU25HVllKOWxXdDJTTC00MnlLV0pINXBPQllFanA4cXg0WkFSU1B4bHJDS0pacHFNZC1vWWtFdkRiT1hSVnUtR3RWSk03dUNTMzMxNktYUFI1aFBvNXJQSHNrM1NTamI2UlkxV2t5SzhGbzl3SG5IZFpHdldudmJTYW9jbC15WUFGLTV4eFoxQklMbjhVbzh0c2JfY0VGY0tn?oc=5",
-   "data": "2026-12-19T12:05:35.000Z",
-   "cat": "Mercado",
-   "empresa": "B3",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1s3iuye",
-   "titulo": "Justiça impede Caixa e Bradesco de negativarem vítima de fraude bancária",
-   "fonte": "Jornal Gazeta de Varginha",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOc1dPelJjN18zSXJtNHRhX1JYOUJWMmNpcjhlWkVFUnRndm4tMlFNRnZsZXprd2w0aFE5Tmh2NXViWGxKaEV2WFAxVk5hUXlfRl9wRGswRmNNeEdxbWRTdnBsekhfNlhPY0RGY0d6MjF6U0pOQzFlZk12NUVjTWtZSEI2R2NDc0RObXhiQU1fMzM0NkxiSkVQdnBiZzFYeXVQRkpvcVNVY3EtV1RHbld4NzZXUnB1UC1OTnRkZG8zUUZUN2N3bXFr?oc=5",
-   "data": "2026-12-19T11:41:13.000Z",
-   "cat": "Risco grave",
-   "empresa": "Bradesco",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xzuth5",
-   "titulo": "GTA VI tem o melhor lançamento da história dos games nos EUA",
-   "fonte": "www.bra1.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOai1qeWIzNHZPWDdsbzBWRHc3Z3Rpd0hoOTFJUWQ3OWluVTJvNTM1U3VkUHFjSUF6V05uQnFOR0wwOHBWVlAtdm5uc1l2ejR4ZkFvZ19UZFEycVk3S2d0eGFRQUFUX3V5Y0UzY3V1N1JiNUtqOHNyVXFieWZvbE45cjRiWExKX3ZWQjMzNmdYMmlyOGh1bFJURlNMd3hnT3RpSW5oVV9IeUU?oc=5",
-   "data": "2026-12-19T11:40:13.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
