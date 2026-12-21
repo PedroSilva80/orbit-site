@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T10:00:42.991Z",
+ "atualizado": "2026-12-21T10:30:35.467Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -51,6 +51,30 @@
  ],
  "itens": [
   {
+   "id": "mguhuw",
+   "titulo": "O prejuízo nitrogenado da Petrobras",
+   "fonte": "O GLOBO",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQczd4c1hxd0hHcEFwTUpBZml2M3Z6bkRsM3FlMUxKODVTNFhJR1M1R21YLV9TU2NEOG13cW9nSnFiZzBieGk0RWdBX210dGNxSnpEMlA1ZDBwR2s5Q2JaQ1RqeEIza1dDZXI2WEdEVGtERzNpcXBHYkxZN1o3eDhNUnAxVjF4Wi0yVE5JWDlqdW5hMHZrYk5oVENzOHBuZjjSAa4BQVVfeXFMUHJsVWw0U1dCdDg5eXIwN0dMZ3FjUFl3TlBHRXo0al9vaUc1M1hCNUdrWWRfMGFTeF9Oamg1NHpxcHR0OXowTXIwMkg0Z2JGTjBybG5lZUt5SW12WVEzTGlzM19DZlJlU0x5QU1wZ2ZEYVk1ODFaVXJfSUliV0lzNklWVUljeFZ2N3I5RElvSm1GTzF2UEJ4VEQwRjhnZzlQYWk1enVtdmo5TVdoTk9n?oc=5",
+   "data": "2026-12-21T10:22:00.000Z",
+   "cat": "Resultado",
+   "empresa": "Petrobras",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "4ebkmv",
+   "titulo": "IPOs de brasileiras: após mais um ano fraco, ofertas ensaiam retomada gradual em 2027; entenda o cenário",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2Y1ZmE2eVRtTEZNQzhXa01XOWQxRkRlQzcwbHhIcTg4aVI4aUpOWXhMMHdPaUJmcWRXUWd5b2VxT0gyQm5NdF9vRkxmT2E1NTg1TjV3bmZWLTRHSC16WjJObXA4c1pqUWhYNUdfMGhSeUc1dW9iVG1ZOHkxVlVhTWRDY09uZDA1RXJ4bmwzT2IwenlRd2tOb1Y1YUtlUlRfUFZFR3B0dFlLekp1dW1YbXIzTGFYQXBNWWxV?oc=5",
+   "data": "2026-12-21T10:00:00.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "10tgvms",
    "titulo": "Lançamento de GTA VI impulsiona venda de consoles no comércio de Londrina",
    "fonte": "Folha de Londrina",
@@ -73,6 +97,19 @@
    "score": 9,
    "marco": false,
    "avisado": false
+  },
+  {
+   "id": "1bmrln6",
+   "titulo": "Pressão de financiamento da OpenAI aumenta: como o aperto nos termos de empréstimo afetará o IPO?",
+   "fonte": "TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZGxYT3l6ZzFmNjFWQUN1bmFmRk1hUk9sRmVObGRIc2F6anZucnlmdUxzZTZyZERnTGozbU91NWdNZXZIRXRvUFhyMlI1UDRseWQ4R2VDWTk4T2lUcGg3dVp6WHN1RlFHZFJFbkZsRkJOYThWS1A5MmtOSkE4TlFfeU01M3hwbzlQYmZsdkxCazlfVUU2UG5fa0x2MmRnaWdmSTBLb1B5Y1FjWjZDVG9Hc2VtM0dsMWN0MzBmVUg3WGxEb2xucGdyRmZDQQ?oc=5",
+   "data": "2026-12-21T08:36:06.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 9,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1797849035467
   },
   {
    "id": "1vq75wm",
@@ -1825,42 +1862,6 @@
    "empresa": "B3",
    "score": 5,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "136j4k4",
-   "titulo": "Bradesco lança ferramenta para simular impactos da reforma tributária nas pequenas e médias empresas",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMW56XzBKb0g3SzgyeHgwZW1Ed2U3S3FmUWNSbVJJYy1ocEp6eV9jSmRfUnpYRlVaX3E3YVVzdkdTTVJ6Tzg2emY2QW0wUzM5eGR3eFJwRTduWWRwZERnQkt5akpheVE0cXprenQ1d1BpV296cjdENDlTcnBfVXV2Ml9ac1BheUNVaEpKMEEwNkZOZVE2djNXVm4zcW9Fd0tTSks2V09OdF9zaVk2bXFHM0pSZ0NVbnk2OC15S19jek9pVkVhVmQ0ZUw1QmU0NEdUMmtCN2tOU1pDUFlUUjJWSkV3?oc=5",
-   "data": "2026-12-18T17:45:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Bradesco",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "6d268r",
-   "titulo": "Petrobras reforça apoio a iniciativa da CGU pelo combate a fraudes e corrupção",
-   "fonte": "Agência Petrobras de Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN3piRl9iQlhXZjVFZnNqOGVnWHl4bHplNnhXc3FESkY3d1o4R2tuZHN4SnM4OGxjSjNLaTR5LWlucXVPV2h6NlhQb0Fnc2pSVzhaNGlmTU9uNWpJbVlWc0loZ1RlWEpzTEkxMUpSZk9uUmpSQUxJTUhjSEx6ZUhJbXhBWjJOYW5KLUphd2RSdy1iaDZ4RzJOSnV1UHBYaFV2Zm1BN2ZMWjhpeXpPcVpZSmpNVWxxc3ZoWVUxcXA3bWRHbHlzQi1IX3VxOHVzQnhab2RCWmpuUVlXdw?oc=5",
-   "data": "2026-12-18T17:40:14.000Z",
-   "cat": "Risco grave",
-   "empresa": "Petrobras",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "pvvi5j",
-   "titulo": "Brasil supera meta do PNE e registra recorde de estudantes em tempo integral em 2025",
-   "fonte": "RRMAIS",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcU5uSXdLQ2xtci1BNWFFUkdrMElNMUJFclZIUHBHUzRaRHR6MERUTldpSC1iaVFNYjBDQmJReW8zTktQVHE5SDdsVXQwSzgzTXQybDhEWDVaeV8tVXZFS1RsZWhhbEkyTXQwMGZhT2Fvd2JRMUxkaUR0RlhpcFAzZ01sUjZyV1JaQThlaXl6WmpMdlNUdG1Ld1JXYnVhUVJqeklEU3RGOVJIUFdvSnpLeWx1MzdhYjlVU1JNM2NKRHNHLXZhS0kzaFdn?oc=5",
-   "data": "2026-12-18T17:35:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Meta",
-   "score": 5,
-   "marco": false,
    "avisado": false
   }
  ]
