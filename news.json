@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T06:00:40.378Z",
+ "atualizado": "2026-12-21T07:10:29.682Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-01": 1796119233587,
@@ -51,6 +51,18 @@
  ],
  "itens": [
   {
+   "id": "hojnuf",
+   "titulo": "Singapura amplia investigação sobre empresa suspeita de desviar chips da Nvidia",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbW5MNXJITkNRNGdRdjdpV09fWGc2UGdVSkE5ZHZlbkM5TzFTYnJ6NnlYNENjUVlxSEJWdE8yN3pNOTJFQm8zMVhBS3RqWFlTek1XVmFwVlc3NENjMlpEdHJCaHZvblFBM1B6b18zU0wxTDF6cnYtSVJSVFczVXJCR3JLellzUHRWakNXWUNXaHlxZ2s4RzZpNVliOTNPdW5DWHhKWmJpN2pnczExZFRCZTN3WW5DNW9aNE5GTE1ISURralBBbmZJV0lZT3RqeDhB?oc=5",
+   "data": "2026-12-21T07:02:50.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1ij7ts6",
    "titulo": "Ações sobem na Ásia; operadores se mostram cautelosos em relação à Nvidia e à inflação",
    "fonte": "TradingView",
@@ -59,6 +71,18 @@
    "cat": "Mercado",
    "empresa": "Nvidia",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "g2r7hr",
+   "titulo": "Nvidia e Broadcom: mesmo lucro por ação, avaliações distintas",
+   "fonte": "Phemex",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40MWlLRDcxc0x5bE45T2VRUXN6eVJ3djI1UWhJeDdwM2lwdHppZmpDQVZwaHRsV1pPelMtZVVqSW1pWnFjSmlHNFlIcHFsNVdhVTU2UElIbHBxVXd0cXlxbWlfeDBlYWtnM3JhLS11NW5RQmJaT0ZDRg?oc=5",
+   "data": "2026-12-21T04:48:50.000Z",
+   "cat": "Resultado",
+   "empresa": "Nvidia",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1836,30 +1860,6 @@
    "cat": "Lançamento",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1go1roy",
-   "titulo": "Policial com atuação em Suzano e filhos morrem em desabamento em SP",
-   "fonte": "Diário de Suzano",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLXR4NmdaTk9TMHZEYjNCalF1d1hGZkdPV1hUcGppSlBCX25NbUdQWU16cTFzb2pSS0hiODJwVFJYc2hvOGxkQWZrbkZxS0FxOFJieWNjY0RNeEJ4ek5aM1pNcWIyelZOZm9oTmhsMVZPU25ESXJMYlFVYUk5Rng3SDlRUmN3MHc5V2FzalBqallsUEQ4eTBvbzN0Q2RNU29pN0hoTXhEQmVSLUVYZVd5OWl5UHI2QXNneWZMa25mY2pqM0E?oc=5",
-   "data": "2026-12-18T16:51:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Suzano",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "cs8hsn",
-   "titulo": "Google lança Gemini Helium para cargas de trabalho de IA em grande escala",
-   "fonte": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYnNweU14MzJsUERpUHJSa0I3c09kSHJpV25na0FrSFdBNW5NbzVlT3Z3TTlzRmh2aWt2dzFQczR2TE0wTFNBR3NrSG5BaGZSUm1GMzRXa2hFaUtJdzNIRUdLaWRFemYxOG9UaEllTmw2dXVMOHhFZ0hjYnVsMzNZd0JTelNSMFA4MlFv?oc=5",
-   "data": "2026-12-18T16:23:07.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
