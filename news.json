@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T03:00:36.409Z",
+ "atualizado": "2026-12-21T03:30:35.222Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-01": 1796119233587,
@@ -50,6 +50,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1xvw9id",
+   "titulo": "Modder transforma o console decorativo de GTA VI em um PS2 funcional em um PS5 Pro desbloqueado",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX3hHTzl3TXB4WjB3MXg5YkFEZzA2bDV2eG82TmZNUjQ2SS1jcXNtOXQtSTFSX1V6RVBkYjVTNUlyMGNwUl83bGhNcC1LZ2swb2pRU3llZGNKN2h2cUtfMU1fb2k1OVFjUXV3N1hpVGRtcEp1R29MZDMwblFvamlFOV9VYVZJQkI5aE9jNkNIRTZhYnVZZU5TNnh2a1pIdW5lU004TU5YbXZHMVNwdWVJMVdubkRveVVUSlZHdldWbGRaTUhfNFF0ZW5aLU1rakpvVk51QjVWYWQ?oc=5",
+   "data": "2026-12-21T02:51:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "akyb3t",
    "titulo": "Ações sobem na Ásia; inflação e Nvidia continuam sendo um risco",
@@ -421,6 +433,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "bqw0sg",
+   "titulo": "Lançamento Starship Hoje: Voo 16, Horário e Ações da SpaceX",
+   "fonte": "FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPamJJU1pUQlpZUmZFSlRBenpUMEJCZldmdkd5OGFNNTZHbFZXdUhoWTZIVHVJTFpjSzVaYlRQZUR3bmtYRWRJX1d4a2UzNk1hd0hOdnFraHRxRXIzd3AzTlE1aEFnVmswYmlRWHNGbkU2VDYyX3hKdllfajJnSTJiOVlR?oc=5",
+   "data": "2026-12-20T15:10:43.000Z",
+   "cat": "Lançamento",
+   "empresa": "SpaceX",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1835,30 +1859,6 @@
    "data": "2026-12-18T16:01:00.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "fvabh8",
-   "titulo": "Replit compra a Cline, de programação com IA, em sua maior aquisição",
-   "fonte": "Paraíba Business",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTUEyWEtLOVdHUXlSMHVhU2lTMkR0ZDlGeEVwTkk3ZEVYWjdOTWpoQmVpSXU4S0FoVVBmMVFJYzg1aHMxMXhBZWE1OWVHVHJVa3p4Y1N4OE8zOTV1VDE1WDYzUlplaFVpQlMxdnI0VGh2Z1p2eG9VRE5CSWZjM1hUcl81WlhCTi1yM3M3QXVLN2drbWM2OGsteUF5YWlmME0?oc=5",
-   "data": "2026-12-18T15:20:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ufn0uk",
-   "titulo": "Google lança Lyria 4, IA que cria músicas de até cinco minutos",
-   "fonte": "Fast Company Brasil",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVGVIaC1nbTNCd3lpMXRWSnNNbEhDMkpBVVVXWl9WejFZMlY1QXRacjB2UUNsTUtyLU0xT0F2V1ZqN29xZjMyMFNsRXpFczE3SmVsSnJDZkM4UmN6bWxJVVJnR3g5Z0ZtX3lqTGdQMnJQbWhkQ2U1cEl2YXpMNHVUTkpIei1DVmFrb3NBTVJjZXRrUQ?oc=5",
-   "data": "2026-12-18T15:12:53.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
    "score": 6,
    "marco": false,
    "avisado": false
