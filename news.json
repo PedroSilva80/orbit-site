@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T07:10:29.682Z",
+ "atualizado": "2026-12-21T09:00:37.238Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-01": 1796119233587,
@@ -50,6 +50,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1vq75wm",
+   "titulo": "Série de investigação da Netflix tem 5 episódios para segunda (21/12)",
+   "fonte": "A TARDE",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbXhaN0ZoakVteFZjMmp2aDZPNUJuTUFDbUpPUkthMm1ZaHpVS3lRcGQ0enBPSkwzUHplcHM5NnVaSnloQUFVOWtrYnR2WlVZUS16eWRvZGI2WDJ3S1I3bV8yRFR6dE9ETnh0NHE5Q3hVUWxvcmllT3RKcGJfbWg1SU9Lb0xCcFdiN1lwc1N0dlV3VXpZY29oM3ZIM2dNaUgxcEY4enRja29NTGfSAbMBQVVfeXFMUGd4d3YtaU40TDBzWFp1cTE4d252Z3ZkZmZCSmtnMkNvOXMxSHRRTnRwQm1mVVVuLUJlRVFrZnVEOFAzbEE0eDV5YzMwbEs3ZURPeDRIUnZkMHo2ZURDR2xmeVNCV0h3TGg4Vm4zb2Vja0xvMFBNSUxuUUl6el8xTFNmTVI2Ty10Y013Wkp1dU9Qcm1iMkJ5ZkE5b0c5cnNKZGlqTFhrYXV0a0FZeHIxMEJnblU?oc=5",
+   "data": "2026-12-21T08:32:12.000Z",
+   "cat": "Risco grave",
+   "empresa": "Netflix",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "703gef",
+   "titulo": "Jefferies retoma cobertura da Sysco com recomendação de compra após aquisição do Restaurant Depot",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNckFZUmt2UzZJbzNma0JmYlJyeXNWZFVRcDBkZEZrUzRVQV84OEZxbDBGOHZzbFBVMVBmdlBsUFFwZXE2dVMyT2VRbXVzVmRDMVlLem0yS0lvNWRnZDNNVGdRdVZqQVdBOEZ4eWdpQzl4R1QwTTZXRDI1MHlUdzd5NHI4clhjOVF6ekZYSUhGcVVhdVdfOVV2ekN5M1dHV2tNU3pyZHpEZm02YlR6V251MFRBY2ZLLU9GSXRlNkVETkVZdmYxRGNGSEp1QkpuUXFDY0lfMVlxcFpNMnp4dXlZcWNYRTVCNm5PcWxPYQ?oc=5",
+   "data": "2026-12-21T07:24:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "hojnuf",
    "titulo": "Singapura amplia investigação sobre empresa suspeita de desviar chips da Nvidia",
@@ -1836,30 +1860,6 @@
    "cat": "Mercado",
    "empresa": "Meta",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "14t4hg3",
-   "titulo": "GTA VI no Xbox e mais: confira uma seleção de jogos em oferta agora",
-   "fonte": "Olhar Digital",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVV80WUZoMmp3WTFNZFdMSHR5QjBZcFNmOC1rUmVfdVVKbmZqbmNOQUJ4UTlOeDYwMnltMHFUTHJEaTZtMHlVWHhyaWpqMDZOcXdPWWcxc3RiSkgwT1BDX3VzTHlVTFBhLTh5NGQxVkhmdG1hWjluRFlmWFRkek95SW5vMF9hQ1R4VWo2UFFGbkJybG90WktjWlBLbThKc3hsczNwbGkyRnFLemVHUTFnSHM1YWo?oc=5",
-   "data": "2026-12-18T17:03:45.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1bulv43",
-   "titulo": "Devs de The Witcher 4 estão ‘impressionados’ com GTA 6, mas admitem que não vão se igualar a tudo",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM2d1OV9NRFJHamh2S1JGeFVsZkVMYkpXbXBZODVPMTFrQ1BVbGQzMk9WZlQ2QkJVRUo4OVcyN2JlTFJ2SmhSSUs5amtpcExXQUxFMTFVUFhTT2o5aHlzQzdlR3lvV2JqdEtra0xRQmxHWWdtZnpadWlfaVk1MnNma3NlWnlmZFd4eWFPcGFqVDVNS2gtQXR1M1BvYzBGVG9MYWNvSngtTVZMVFpFd3RlcUI5LVQxMll6aEU0M196LW1jTlNmdW1PNmdOeGR5VmhUdVBF0gHYAUFVX3lxTE1HMmh6b0dLVjRXd2p3RjJhYUdjQUdrWDNrek02amxJYnRSUlhvTF94TG1RVGdPZkg2d3JTR3FIZEYyaGxfb3RHcHFNRnpiOUw3T3dPbmtyUWU1SlJtdl9aLTVQTm5pSkhrcTNoUmZJV1FLRmtTRG1jNnBzM0dOMFREbFBSUlNqcjB4TWtQSUFxZ2dTZGNxNi1iSEg0Z0prT0pXX0xjV2VxMjhldlh2YWVfcnl6cDFEM0RSUW1qZGVLbTJJSTU4UWN2NGp2ZjhoRFUyTDJLdjI4Yg?oc=5",
-   "data": "2026-12-18T17:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
