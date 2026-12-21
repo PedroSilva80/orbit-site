@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T16:30:33.085Z",
+ "atualizado": "2026-12-21T17:00:39.003Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -50,6 +50,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "a331eb",
+   "titulo": "CD Projekt RED exalta GTA VI, mas evita comparações com The Witcher IV",
+   "fonte": "O Vício",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVTgxRlpTbnR2dHE5WTI5aWdhN0NBWDlGcjNrUUNib25jeUJUX2pDZ3o5RGFiVnJiSkpIVldCUHhyUW9aUlpfdTZLQjEtLXlrT1d5dWs5bkhJd0V6UW92QktBZE9NX29hZUJXVVV4bGRJejJMeGV0QWtiVnByWEVuNDg2ZzUwMHVCS2Z4XzA0WE0xRlktXzg00gGcAUFVX3lxTE9lRmtrUU5aRkdNem82MnN6WFF0Y0hybEhVZ2JHWkp3Rkk3T1p2VXVncDhLbzdVdVYtV1hZS0xhSy1vQUwtUUdJYkJxTF9zYnhqSHY3dWZNSnZTaU8xcXU0a3diVUthblVqZmJlMjFnWWF5MW5OS0lGNk02RE9pdjQ4bFZWbFd0T3ZDU0JZYkJWanRmbGJYTTNWRzktdA?oc=5",
+   "data": "2026-12-21T16:43:41.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1ecfh0l",
    "titulo": "Smart Fit dispara na B3, após Itaú BBA destacar valor bilionário das operações andinas",
@@ -123,6 +135,18 @@
    "avisado": false
   },
   {
+   "id": "fvs3ek",
+   "titulo": "GTA VI lidera Jogo do Ano 2026 do PlayStation Blog com nove Troféus de Platina",
+   "fonte": "Gamers & Games",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQm9pRzhXM3B0VE9DQThyVEllWDFiR0NwWFhWcnhLTm1vRHhYRmE1X3RGSnhCUkNRT18zc01JV2hJdHV1eUttTUNYRENGRTRPTTVxbmlpQmlNSWxyYjJ5MTR2Zk5XeTlCOUpsVVdKdHBCR1FCaHF0dmEtWGtmN25sX29oaFBwcUc4QVVMR3NHM0lxNUphUkpKMlJKa2UzekVqa2RzS0NkSjdMUmdOMUl0TUNiLTk4eDNxemg0MUdaSdIBxAFBVV95cUxOMmRyWXV2OWQyX0RlS1NEdGloNmFFYjluQzNWS0NQMkEtM0VqY0M2d2owQ1BXQjZ4TjJIU0l3b3RseDBsMGNlaDRfZEJPdWdPMG1uNjRGbnlra2hxdklYclNtOTM0blhadWt3YjAyb3d4dW5jTVpLbHNBUW1BQzdOWEtnX2pMODdQSDVpLUQ1YWo5cWVRUndicVVnSDU4amk3MDZZbXhYUFBLVXdIOWJ5NEVWZGVSbHd0YXVVdlZpVkRJN05K?oc=5",
+   "data": "2026-12-21T15:35:08.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "uxeexb",
    "titulo": "Meio-Dia Mercado: O Ibovespa sobe, mas deterioração do Focus para 2027 acende alerta para a trajetória de juros e inflação",
    "fonte": "ADVFN",
@@ -179,6 +203,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "6ktcbp",
+   "titulo": "Ação da Casas Bahia chega a cair mais de 6% após novo prejuízo no 3º tri",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcS1YTlF4Sy1GT3dvRzJNR1pNSnR0bUgyVnBLdHFiNUYyU3VTTVVDVmc5SXBjWFBUM2paMUJsZV8zUlBXcUI2b18ycHc4a3RhWE5LamdNb3RYRkNZUVN6Q2RCNC0zQl9EcnlSbWZzY00wLXpJXzRjZ3ZzRVlRTTJRZjZlT0lfN3l2bzJRZ1dhUkhRSkw4aUxCRFdIb2dDOGUzTWR2UUQ2RTB0T1BCN0xubA?oc=5",
+   "data": "2026-12-21T14:53:51.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1820,43 +1856,6 @@
    "cat": "Liderança",
    "empresa": "Nvidia",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "g6za2z",
-   "titulo": "A justificativa da Nvidia para o retorno de Jensen Huang ao comando da empresa",
-   "fonte": "VEJA",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYV9qaVNIUWJpZGF5SnRTc1RWWVdwU3J6MGdKZmNrUVo4NHFaQzNOaGIxS2s2aHNBZ2Q4ZGVjd016MWNiVG5aN3ZtYWs0WG13bV91d0xVQ1Nwb1c0VHhMS2NnZzl3bnJVcVRvTVU5Q3NPU081NndMbHRnYy1DNlJMUENGZ1otX0JOUWZOa3lLbF8tV0tpU1pHX1ZKbzd1MEpiVnNnUUh2dFppNTlpYUI5WjhR?oc=5",
-   "data": "2026-12-19T15:52:41.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "166emzu",
-   "titulo": "“Chernobyl com IA”: Cientista do Google renuncia com alerta sobre perda de controle da Inteligência Artificial",
-   "fonte": "Jornal GGN",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVUNvb05OS0M5R01NLVI5T002Y3dsVkozRmpSbVk5X2NQME5jX21UOUx6WVhmWFY1dkgxcWJneU5LMXZib21FUVFjVWZWWk52blp3RzVVSlZaeFhyaUt5ZmVPS2tSTFNmWkFwYkNqQVIzUUNFQV80ZEowN2NmUGRYWl8zVmFycFRtTkliT1h3LU1ES2ZVQk1XUUJuQ2hIYlNvQmdaUVhrMVVldXhvUDVMX2tqeEJ6WDMzWUV6UHJMWUFhWmw4WlZXQlBJYkVjV21tc3E1aHVDMmE?oc=5",
-   "data": "2026-12-19T14:30:00.000Z",
-   "cat": "Liderança",
-   "empresa": "Google",
-   "score": 8,
-   "marco": true,
-   "avisado": true,
-   "avisadoEm": 1797705032445
-  },
-  {
-   "id": "17llnqd",
-   "titulo": "Nvidia falou com governo Trump antes de reconduzir Huang ao cargo, diz carta",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPanowT0xmTmtxVDB1Xzd1LTg0UGJUTGZSQU9Nekg0dC1SZzhKajJSTFFVcC1BQW5iTUFJVXRKdHUyVm4yZHR1UDhxWFA2Um1RZ0l2Q0Q5YkRLT1hraDdCS29DQ3JTTlpRYmVKNHJnY2ZDMTBIb0tpZjNEcFJYdDVfd2toTVFYczFQS1V5Mk5ZOTQ3bU9uY1o1N2Y0MThoajBHdmtyRXdpSEducUUwMnhld2xxbW7SAboBQVVfeXFMTWE3YnV1aDVVLTNmVXpvYXpJSmpDelBjNG9vY1BITGNzX0Y4ZXRobS1iRWUzYVE0RTdySXBySGZDdWRfRmloWU83RG9yYzVwMXIxcHN5M2V5c1BnWFl2WjBZTWh1dmRsNGxsaWdCWFhmclA4ZzRHWHUxeDF6RXJYN2N6bXJVV3BKRTVGM29YOWRmdU84SlgwQUM2ZTY4eG4tZ0N6clItUk44M0NQRXdBM1pwRXAzN3pHUU9R?oc=5",
-   "data": "2026-12-19T14:03:12.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 9,
    "marco": false,
    "avisado": false
   }
