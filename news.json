@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T17:30:35.042Z",
+ "atualizado": "2026-12-21T18:00:38.221Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -50,6 +50,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "1uvvtim",
+   "titulo": "Órgão regulador da Itália investiga Google e Microsoft por IA e jogos do Xbox",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FOG04RHJKeUEzWGdkSG51bmpzWTYxSVpZamMwc2VkYWlkYUVGVFpOZnJlbExwb3ZFN0ZNN0Rfc3VJd0pjbFFYbU1MdVBzTGRQT2F2YXhFcWRTYzEyYi1mTDBXcVNXMzA5TmllOTFWaW9aV1dDWFJN?oc=5",
+   "data": "2026-12-21T17:47:09.000Z",
+   "cat": "Risco grave",
+   "empresa": "Google",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "h92q2e",
+   "titulo": "CD Projekt RED vê sucesso de GTA VI como incentivo para The Witcher IV",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUzNOTWRqamVPNzcycmsxREFxQk9wUVRLME1xTXNXRF81Uzh3djhKaTdoNTQyTHBJWGpNRlZUQ3FwbmxfZGFQODBBc3JLcC0tVm0yRWNyZUtZekRTWmdvbHFKeFdWRTdtdXY2NUVwUWZNSkpYR1AwQklIR2FNYTBTOGpiQk1RaXh4NmZMajRFcC1GbDVFQTQ1VjlzM2FQbUVhLVVQNFFVTkM?oc=5",
+   "data": "2026-12-21T17:43:55.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1d6534x",
+   "titulo": "Ibovespa sobe 0,9% hoje; AZEV3 salta 22,6% e PMAM3 cai 15,4% na B3",
+   "fonte": "Visno Invest",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUlpjN1dMSXF1WjJDZ1J1bXY4QTFYU3A4bTJ3Z3NiQzdEM3UzRU5WSjItRm9jb0syYm5tcUxONEhHZlZVNTBUWlZHcG1EY3FrQ0E2d1VsMlV4N2tyQno2bWtaUlJySll0RGpJTFVTNFVkSmVpVXU4c291MnBONG5IakpCTS11UEVfSHExM3pGeEpiSTI5eUd6bmtobWZsUQ?oc=5",
+   "data": "2026-12-21T17:35:45.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "h7ijt2",
+   "titulo": "Google lança Antigravity no Workspace e permite criar projetos com agentes de IA sem configurar a nuvem",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZnhZQXc5empLS3VQWFdBTzlBRW94T3hocWRCWkN2Umk1OXg0Q256TjZRV0xRLWV2Q2xncVltX1hMSmVNZ0NSWXh4Y0tvdUdtbUNzZXVieHV6eDlCSG1XVGlTZ0tfSWlhX2UyNm5Fc3RLM2RZRHZsZW9PcG1jODdzRWxGeEtjXy1iUXV3RkxzTFhuVjJFcElKZ09lcVVHNkFFMTJXa2FLWU45ZzJBb1FKN0dVWnNERGU5WlVPek5vRlI?oc=5",
+   "data": "2026-12-21T17:30:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "au112n",
    "titulo": "Autoridade de concorrência da Itália abre investigações sobre Google e Microsoft",
@@ -135,6 +183,18 @@
    "avisado": false
   },
   {
+   "id": "u2v8p5",
+   "titulo": "CVM oficializa saída de empresa da bolsa; veja quem deixa a B3",
+   "fonte": "Investidor10",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM0lId1NrengtZ183MVVqYWxuMXFRc05KZjBacVd6N2MtTVg0YUs0ZFp2MHNkX3dPTmNWbElRWDZUTjROYnFXQldUcnBSa3JzVDJWRWF1c3lGb2laRnJaS3BPMkIwOUpXTWNPbUZvNXByVVpGVXp4eHBKd1hXU0hPTFBOSzVQY2xDdXVDM3UwQklHc05GdFR1WVhOVjNsYjVJNE5VaU5iZXplQdIBrwFBVV95cUxPdlpSY3gwUFlFcWI0b0R3MjlmZlZpMm0yY1IwVm9aX0xYOTd1aldwSk8yWDBvVXBDVi1selhqT1dBcWlYVkhSZi01SnM2SnExb0hRUGhtTVJXdnZINFNSRlFkbVZqeDJYU3RXMlI3d0J4T3E1SDBUYlZpeDBIVURmQ1lCX3BsZ3VJdnFaV1RjT1RBTk5aUUdqUXJBZDFTeGlsTGY0U1dkV0ctMGRkeDJR?oc=5",
+   "data": "2026-12-21T16:03:00.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1g5w0np",
    "titulo": "CVM aprova fechamento de capital da Emae e ações deixam a B3",
    "fonte": "Agência iNFRA",
@@ -190,6 +250,18 @@
    "data": "2026-12-21T15:35:08.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "17fbic1",
+   "titulo": "OpenAI lança o Voyager, levando modelos e recursos avançados para empresas selecionadas",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQ3h3NGlKYzRLcjZsa2MzdElIX05jRVRuSTdvN1ZBcGo4LVZFa1RJUHhlQy1yYkpxbkJsN09jTXNxd3JIUURJUEgwLUFDZ2lvekJLRlU2VExNZkNVd2RmeDJXZWFhRzVtUDdZd3Q0UnktNlpfMUFlUlNTcjNuTmVkUEZyWVEtc1o3X0ZCMURyQ3doWFZicjNyeHM1RkZWMXFYNWtYbkJTWG54aFlBWXdGMTkyRkdYUVp1bkF5SEVlWXdkVXk4bGZZV0I4MXQ2SHdOdmdKXy1pcGRUTUVOeWpwOUlPQk4zUDFodmhWMQ?oc=5",
+   "data": "2026-12-21T15:20:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "OpenAI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -818,7 +890,8 @@
    "empresa": "Google",
    "score": 9,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797876038221
   },
   {
    "id": "1bmrln6",
@@ -1784,78 +1857,6 @@
    "cat": "Lançamento",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15knzhw",
-   "titulo": "GTA VI: 3 locais secretos para conseguir armas, dinheiro e um relógio",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX25iN0JNOFY1MDNudW9CMmNwMWJWbHdEX0g4VnRNS2x1bE5LZlFOZ0dLQnl6Y19GMkZ4NmU4S3czNWJVZ2FfWkM2ZExIVG81aXhTTjlvM1Q0cmMtaW5CaFB2ZTFUQmFUQmZyYW9ReDNtbXpqQ1hPLWZ5QlFKQ1JQcA?oc=5",
-   "data": "2026-12-19T17:54:42.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3cnz5w",
-   "titulo": "GTA VI chegou: aproveite as melhores ofertas de jogos Xbox agora",
-   "fonte": "Olhar Digital",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2c3bUkwSEg3cExCQ001ek5BanhEWmhPM2NOWHVRTVpXWVIzT0JfN0VoR0tZSEtlQ2lFTks4X2JLYktOc0kwN3BWOG90MkN4Vzc4UWw1VUdJaURYLVhZMEFGY1RHTFQ3bU9QNUduMlE1cXRaRU4xMmNGdGFjanR2dXYxbDNpa0JCNXV5M1hDS0FRcVlBRXZtczFvdG9SSXUybk81WktjSldFZmZkSVlIMQ?oc=5",
-   "data": "2026-12-19T17:52:17.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13iqttq",
-   "titulo": "GTA VI: onde encontrar os furries e conseguir a submetralhadora exclusiva",
-   "fonte": "Pizza Fria",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94c3ZxY1hRUTQyZ3UxYmhvUHNhQUZmSUwtLXVUekZuWS0zUV93NXpMSnN6cHppSEFhMUY2NklFQXhiZ00zYlhyUVZld2pFRldVQ1RiUkZNT1V6LS1PUkhmd05VZGNkR2ZiaDN3THYwN1pic19ubnYyU0tlSWg?oc=5",
-   "data": "2026-12-19T17:46:39.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15y1w7e",
-   "titulo": "Regulação dos streamings pode deixar Netflix, Prime Video e Disney+ mais caros?",
-   "fonte": "Canaltech",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUTFrYTNlU1U4YzFaYVBGV1FEUUNxSmNJLWd4UGtaUEFHanM2RUtxbmcySW5DNUgtWjlQVW5sa2F6bnZObjhjTDlmRkhCM1Y0QWtOUlNLdUQyT2hHNVl6MzlPNkdxcVhtN1J5TWhzYlkxVFhEV2t4bXVWOFZLTGhBa2l3dGN5RjhEZk53eFp1NzhHaVA0V0wxT3FsZnJSdU1PNXJTbG1DRTVFZUlTT1BZbVE3cW9lQQ?oc=5",
-   "data": "2026-12-19T17:30:05.000Z",
-   "cat": "Regulação",
-   "empresa": "Netflix",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1q0cm2v",
-   "titulo": "Amazon lança Chronos-3 Synth, previsão treinada só com dados sintéticos",
-   "fonte": "Pasquale Pillitteri",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWG1BTGlIUjhMYlNaZUJBWm1YNVNQYjkzRFlnOFRELURjM2hFOHR0SlpwdzZhTXlXd2VkdkMzLWdEX3FXOXlJWjEwY0dQTExLUHhYY183NFRFVTVYU2ZORHdRMHYwNnR1TjBOb2NDdmRJQU90dTZMT256d1BQNHJPNExCVVhjd2ZhNHhnd0VfaVp1aHdJQVd3WDRuejRPbzA?oc=5",
-   "data": "2026-12-19T17:17:51.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "18k1g68",
-   "titulo": "Tesla Cybertruck: com fim da produção anunciada, preço de usadas dispara nos EUA",
-   "fonte": "O GLOBO",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdUpCT09NS1dyU09BX1JkY0FuV2o1NmtqMHVDeGNtVXE5Vm5OX1dVSnh2em43UEk5ODFraHFQOUU3TXBGRUN6VjZzQjhIX1BSRXVzTml5YWFpNWVLUV9IT3JlaGg3NUdpSm5NMEVEeHNHdXpCdUxoSmtaMk82OXgwRE04eUExMEdzM2VtcU14ZDhvOGVJajQ2QjlDZFA2SWR2RXZWcThNc05IdUM2LTAxSWVmRUjSAcMBQVVfeXFMTTc2VGYzRlhTN18yOGpsQjY1dGRuUEdhelpmMDBEZmJqb1V2WnBvY1lTMmtFRkstdGx3TUhDTGVaZW1DMWlMNWVDbDBPOEFqaHl4aDU4NlExaDIxRi1CV1FqV3IzYWZyc3lIWnc0ZjRZTkJjUXBzbkpmNk1CN1hYM3FsSGtybHR3cGxMUF8xczVVVW1uekdkX2ZHV2wzcThNR21sM21scFFJc0pwRmFsTVFJWVJmdUM3S0lnSm15U055TDFV?oc=5",
-   "data": "2026-12-19T17:12:33.000Z",
-   "cat": "Movimento",
-   "empresa": "Tesla",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
