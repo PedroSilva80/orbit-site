@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T11:30:35.063Z",
+ "atualizado": "2026-12-21T12:00:43.144Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -50,6 +50,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "14zti1u",
+   "titulo": "IPhone 16e de 128 GB despenca de preço em oferta de Natal na Amazon",
+   "fonte": "IGN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMUVGTkJnTXI0d1BEQjFTX0ZFWnVzRlo4YWYxVTRJSWtTdE9ZV3NzUDZOWXdoRTJaWlhPWUNjNEREQ1Q5NTJIUUg5dU4yWkFrdGR0dkliUGI2QnlOYTNzSFFOM1duekVicFJmWjlZbXh2blZJeVNxcHhNdlBxWFR2aGp0a3oxb2ZqVWY4QWhORDQ1M0RTTkZSQjhLa1VMak9YNE1BQWtn?oc=5",
+   "data": "2026-12-21T11:43:45.000Z",
+   "cat": "Movimento",
+   "empresa": "Amazon",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "umazti",
+   "titulo": "PM prende quatro homens e causa prejuízo de R$ 200 mil ao tráfico em Ubatuba",
+   "fonte": "THMais",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRU9ZQjVsaHN5anp2SXJqblBfTGJ0elR2MF9zakppOXBuM1g5cUg5Umdsbkozc3RjTTNUeU9QS1RsUXAtRzFrYUhGeWQtVU9fSmhuM3JMUTFyR2s0Z2JDdTBuMVlpTkJncWk3TE9jUjN0UnAwQzlsNzdnSG1CR3NReGo4aGdqR3lzUThBUExqd3BqRzFzeU5tVkxDYzRWWUpybTBURFdRN3NmbTlabFl2ZUs5WEVaOGtfTWVfamxVQjJPUQ?oc=5",
+   "data": "2026-12-21T11:37:16.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "11d6p6h",
    "titulo": "Dona do Claude estreia no Nasdaq-100 com ações mais de 80% acima do preço do IPO",
@@ -1839,30 +1863,6 @@
    "empresa": "Vale",
    "score": 6,
    "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "oy20qj",
-   "titulo": "Google lança Gemini Helium com foco em tarefas cotidianas e economia de tokens",
-   "fonte": "MacMagazine",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVGk2N0dmSm5JcWc3MENOOV9mLXJLZ2s3NFQ0VkdNZHVvQTRNRmQtYlJVMEdzWnpZSXkxWnNxQ0ttOE1sRDBjbmlPUGNjY0xFZ1RvclN5NXpmR3I5ZG9SZ1hvNlNseHFUX1M2Ql9NWnJLZkJEQ252TGhDZGtmY3UxUkZ5ZW5VNFM4d2NBQmFTVmVISU1STWt6UHdsLWx4eXFCdVJsUUZNR1UzNFlZOWRWOVRKa01FaGNocHFhZzRCWQ?oc=5",
-   "data": "2026-12-18T19:39:32.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "7x6z9v",
-   "titulo": "GTA VI: o jogo adiado mais uma vez... Vê o novo trailer!",
-   "fonte": "Sortir à Paris",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdU40YnNDcnpqc3B0UklkdG1yT2NjVThBR1Y5MUZLd2tSci1qMjlva3JNUVhwOURiVUJwNzFaNk42SzhqU2xmaTczUGdET29BVHJqYTluZWZ2YzQtWUlMbV9PMi1xQ0xtZFJIZk5sekU1dUNKLVdVak1NN0tCemQtNncxNUlSaTVQTGpBeWY3SGd3QVM3UHhKSHVnNUVlZURuV3pKd0h4b0hyR0phZHpPLThMYjR3RnhlN3R0MWV4QzMyX2JDS3NQYkhMaW5WZGpLV0g3VnZhSjF0TmpEZ1ZjeWZMTXh6UUk3SzRXQnpn?oc=5",
-   "data": "2026-12-18T19:33:19.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": true,
    "avisado": false
   }
  ]
