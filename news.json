@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T21:30:30.841Z",
+ "atualizado": "2026-12-21T22:00:39.547Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -50,6 +50,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "11nndtf",
+   "titulo": "CVM absolve Seara e dois executivos de acusação de manipular preço de milho na B3",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZVFlWWhSN2ZtTTY1ZUtOY2ZHYmlHR3hTYjJtQmpkTFdka05rZy1iLUxmeGFVNUZwRTJ4ei1XYy1xenk0LTFpZkYtNFBNSEgyWTc5MFhzTHk1NGRvM29QQjNvd1RfOW9mRDF6WHQ5OXFOT1BtbUtIa1Fhd3kwOC1tTy1uYzdCRHpaVm4ycnhJdEZFNFY3VWhZQkV3?oc=5",
+   "data": "2026-12-21T21:51:37.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "hdqqui",
+   "titulo": "Ibovespa sobe com otimismo externo e adiamento da implementação da Reforma Tributária",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOekNOOURKMW9Hd1hQdWZ0M244aHhKUWdDRENCMWViYlpUZlBmcDhYLS1aaW1JN1BwVUtBdW81anFwaVZfeHlZY0NHUGEteXMyQWMwc3Vvak9DZkc4dWp4anZ3VE0tYzNtMTJld292R0psUVpBY2wyYXV6eHdNNURiMU9GdEtjcnJRdENza0tOOUlEc0RUNU5tZ1Q1UUFZQl95VGhJVkRxbHljLWs3Mmp6WXpRcW5nM1AxVTJJdF9n?oc=5",
+   "data": "2026-12-21T21:28:01.000Z",
+   "cat": "Lançamento",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1dpnm01",
    "titulo": "Ibovespa sobe 1% com apetite a risco global e adiamento da Reforma Tributária; dólar cai a R$ 5,65",
@@ -130,6 +154,18 @@
    "data": "2026-12-21T20:06:00.000Z",
    "cat": "Lançamento",
    "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "91oi7j",
+   "titulo": "Meta lança no Brasil IA que acessa dados pessoais e pode agir por você; entenda os riscos do Muse",
+   "fonte": "Tribuna do Planalto",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04N2laME10cUpXbVMzdjJiREJaRDJxeUdTQWN3ZmtpV1NyR1d4ZFRBUGV2OUEyWS1IVWVIOXh5VzEyWGRzLTBkWGFuQWN4N0xoM1BtTVVjMlRvWEowWTk4TjVDdE1HRnk5MHFaendmaXg1N0FWVU9LOWVORFE?oc=5",
+   "data": "2026-12-21T19:54:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -505,6 +541,18 @@
    "empresa": "B3",
    "score": 6,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "gjsnnj",
+   "titulo": "Ações da Anthropic despencam na estreia no Nasdaq 100 em meio ao movimento \"DeClaude\"",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdnNWQzFjZ0NUTURfR0dOUUV4cnJwZ1g0ZG9mdHJHUzFLbVpubW1MbkpxUTNRTmZCVVhCTmprMmQyZmhRa3dxbl8ydnA3b0xRR2tqVVVJcFQ0NmdqbGVXR0w2R2Nfb0RJZUJmeU9TM2pwZmNQM3lSOWU0Zm1hcV9MM09SUHN4TWZRZllfeVhTeWRHaEoxVG5CdWFZUng5Y2NEM3ZwLU5XcGtwS3NIbWQ2bk1YOF8?oc=5",
+   "data": "2026-12-21T15:45:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Anthropic",
+   "score": 5,
+   "marco": true,
    "avisado": false
   },
   {
@@ -1809,54 +1857,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1797778835336
-  },
-  {
-   "id": "1gxaytx",
-   "titulo": "Condução autônoma da Rivian: montadora lança chip próprio e sistema mais barato que o da Tesla",
-   "fonte": "Perfil Brasil",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRndVX1FWRmdna0tOWFk1ZmRiaEhyemFEcTVVZFJWeDYxYWZkT1FjVEx2QmNGOWVSekd1UVZ3eWlxa1BDYXFqaTUwSkxWN0RHRlA4a3lTNDI1dVlQVTQycS1TdGpMelhRR214djJuRTJCREp2SHFzSTRxNkJKZjVPdnlhb2FyXzB6c3pVR09NNG55Q1RiYWhONmJNMktfRUpNZ3Z5Mg?oc=5",
-   "data": "2026-12-20T14:05:06.000Z",
-   "cat": "Lançamento",
-   "empresa": "Tesla",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "833kg",
-   "titulo": "GTA 6: Take-Two começa a derrubar versões piratas para PC",
-   "fonte": "Metrópoles",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQVA1QVlybERFR3ZEbmVoSThFMm04WS1xeEpCNXRTRUxqZGhZQzNkdnlLM0dyZ2cwVFN1aUZzRU1ROXg1Q1hnQ3hud2RLUHI4cEJiTEhPMlMwY0J3YU1xcGdfTUhQZHB2ZU9OQWRxYlp5c1IxS1dKNXRZTV9EMlNqQzJManh4UWxGX1k5eTJmRjlYa2dhWElETDduT1VXMjVJa29QWnJfV0JLdzhX?oc=5",
-   "data": "2026-12-20T13:35:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ov6wou",
-   "titulo": "Os motivos citados pelo Irã ao proibir a venda de GTA VI no país",
-   "fonte": "VEJA",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONXlTbVVWYlM2RHZEQUh6YTllRzQ1N254QXdzTmlVZnp4dDA2TThqVEtpaWZrQkRpZVVDOHU2VGtVRlF5Tk13cXZqVzlyMkRvcVpYUkctbmFDRi15SW1NZGgzeUhiQ0pkaUU5MGYzZnNBOWF1a0lfZ2xuYnVLd0ZjYm0wM2lzVWtUQ2o4aGtla1VBVTh2Vnp0RkdBbEwyQQ?oc=5",
-   "data": "2026-12-20T13:32:26.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "16b38el",
-   "titulo": "Do pasto ao porto: carne de Rondônia bate recorde de US$ 1,53 bilhão e vale 67% mais no exterior",
-   "fonte": "Expressão Rondônia",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUFdDVVVVRkwxNjZxNHppblBVWXlEVlhRckZ3T29WbXdZUmxCZWpfc29oODgtaHY3dF9qM3dzWnMzcXRid1FYVXYybUloX1JCdVV6UC0yc21IZ1pKZG5mWHdvNU5UYkZWYnBPLWkyaVlaXzRNdEhac0JqWFJvdndmZWZRbnZObVU?oc=5",
-   "data": "2026-12-20T12:12:23.000Z",
-   "cat": "Movimento",
-   "empresa": "Vale",
-   "score": 6,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
