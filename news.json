@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T20:30:33.766Z",
+ "atualizado": "2026-12-21T21:00:38.009Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -50,6 +50,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "10h0swh",
+   "titulo": "Meta lança a Muse Network para coordenar planos entre agentes de IA",
+   "fonte": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS3ktSkYtcVJ1TTVZbnhpVFZhQWcxWjZPMmp1aEpWWkxHaTRkMWQzdkNrLUJvbUxvRzZVRWNNdVFQQ1ZfNktLUG9jQVUyTjAwYnF2UkhkYkEyQ2pVTEJnX2ZmZ0ZaT2N1RE5FLVRHem1sOUJtSlJPWGJ6bWtRN21vXzNkSVRJWnZrTmZZcl9WdlBEUW8?oc=5",
+   "data": "2026-12-21T20:48:05.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "169ttde",
+   "titulo": "18 ações de empresas que nunca deram prejuízo desde 2009",
+   "fonte": "Investidor Sardinha",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSU13QVZPU0tGNzZESm5oVm5zRDlVVmVwV3hPNGlUMjQzNFVZN0tJZVFSVTZRbFJteTdjNGplcGxZWHhtejdtWVkxUGdQa1dCalpvWS1sNnowQ09KV3Q3eXB3Yk8wa1pvNGpRREhDTHlEVGlIUXJZZTd2WnFjX2x2MjVNVQ?oc=5",
+   "data": "2026-12-21T20:44:40.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "18pna0s",
    "titulo": "Novo presidente do conselho do Bradesco prevê 2027 desafiador e diz que Trabuco 'não terá vida fácil' na Fazenda",
@@ -1831,30 +1855,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ej66ju",
-   "titulo": "IPOs devem movimentar US$ 410 bilhões e crescer 130% em 2026",
-   "fonte": "Jornal de Brasília",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORXY4QjV4b0dSYzB6TUhhTmFkcDVHaWpTWG10UVgwclBLek1Ca25jUnBvMkRkbm8xYmJmNnVoQXJDelFMNDF6eG1HX2JNZDVXSW8zZWRxcGdCdjB4aElGcWUzMTJ2QmpkTjNCQ1JrbnBKSjR5RVZITmwtX0V2bTNGUlFmbUtwTXAzTzdaS2VNZXZyTlVSUm9jb1NnZ1NGa1g0Z1RTbEl1ODlGUFJmb0VjNTdaNVU0SFdaTkExRGxuMA?oc=5",
-   "data": "2026-12-20T11:04:50.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1kue6yi",
-   "titulo": "IPOs multibilionários de inteligência artificial: veja as 5 ofertas de ações que movimentaram 2026",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNmhfLW45MExPZEtDQ0JJTkFKRnRzdjE4UzYzUEdabzZmbXcxWF9PQW1SNXBDSnpEVUdGejkwZmpMTXYtZXk0dktaRHpIVEtlWGl1VU50SWI1R0xXLWRDXzJnLTZqV1kwOUc0bUVxVXVHLXBsZDJBcXpuRGJ4VTRGczFVMDNpY0UwdzdtUUFaOXUwRWl1RUFaU2FWVmZSX202X3J3RjA2bjRHV3o2UHZjeldLRTNCRmt6UzZJY0U1bXZpeTRtS1ZFaW5hYl9sZw?oc=5",
-   "data": "2026-12-20T11:00:00.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
