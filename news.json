@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T02:30:32.634Z",
+ "atualizado": "2026-12-21T03:00:36.409Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-01": 1796119233587,
@@ -24,22 +24,6 @@
   "dig|2026-12-20": 1797760836574
  },
  "agenda": [
-  {
-   "data": "2026-12-20",
-   "tipo": "Lançamento",
-   "empresa": "Netflix",
-   "origem": "GZH",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPR1ZBU3V2Rk1RNjYzM1NrTTNVbURiWEFfZ05wWnhNNXZLWVRIci02YXZzZGxnTGZacEt6NHctaVItNGR2V3Jja1U1WFE1Y3pOQWlBVGlscXF3RXhoRmZHNkRVQlhfNE1MbEJGVDBuUklwaUZRRlVwWU1JQnFMY2g1NzEtdFZhVkxGZVV5MHd1RkgwejVwRkxEQWQwdlM0d2VZRXFkekxucnhiV29HTVJDcXJsY3lidFBpQlMwWm9nMTV5ZlZNcktoVGpHSEJMOG5UM0xmU3lIRTZGMzVMTWppZzZQZHhLbG8?oc=5",
-   "manchete": "Lançamentos da Netflix: veja o que estreia entre 14 e 20 de dezembro"
-  },
-  {
-   "data": "2026-12-20",
-   "tipo": "Lançamento",
-   "empresa": "OpenAI",
-   "origem": "NCNews",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcGo4NU1jbExwOFNoemtTSTZUWmZ0RGRnRWlnSTlFMDlTWThiSkx3YVh4cGpWT24ycUZkTGRmUHJ5N0hmZ3hBLXpIT2ZBM2VweEwyd2NjbGFaWkRCUWJTMG5aN3dTSF9MSUwxNUdKVU1ZRURWRGdzeXAwd0I4LW5QVjZVZDVtVU5MeXN0TWxFbi05MHNieTMw?oc=5",
-   "manchete": "OpenAI enfrenta aperto financeiro e lança GPT-6.3 Astra hoje"
-  },
   {
    "data": "2026-12-21",
    "tipo": "Lançamento",
@@ -147,6 +131,18 @@
    "cat": "Mercado",
    "empresa": "Petrobras",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1qpkjr6",
+   "titulo": "Preços da manga disparam no Vale do São Francisco com alta de até 53% em uma semana",
+   "fonte": "Edenevaldo Alves",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRmd2S3VDeS1HejdlRmxidEFEV0ZTd09SUV9id01ZOGZjcVItQjBHOXFLRlVVT2xxMlBrQVJPZjFLQk1mT2JjLTcxdlZEcVlhTm44bFFjNXBqOE1fRGpDNW1DekFDakZQcjZQSDVVYTF3aU10MU10dFBMN3o1YjNuZ0wzSVFLOG5tZHUwc0JJd2pob1BsSmJPOXpPWUUyX2dDVFJtT0FmUUViSHR4YkNRMEM4V2g?oc=5",
+   "data": "2026-12-20T20:00:25.000Z",
+   "cat": "Movimento",
+   "empresa": "Vale",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -329,6 +325,18 @@
    "cat": "Lançamento",
    "empresa": "OpenAI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1wdotbu",
+   "titulo": "Fim da escala 6x1 pode custar mais que todo lucro de varejista da B3; veja as mais e menos afetadas",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMHo1NDkxcy1ONnZmalkxeU9sZDhLdS15Z2ZjUzdqTkVJbVVnOVI2MGRNclRNemNCenZ2cFdEQlJsRC11ZG9XQTBURnBfWGptWTVMTS1YR21uSmJ0RUR1MWs1TmZILTJmT3VrOTVSbTFMVTVwSFYyM213anJHcDRSRVlQYzZoZVhob3JXLWZndjhJSHFRZDRMZHhzcVZpaHZUZjNjTkJZVkYxYWM3WVNNcjFOODZ1cTQ0aEFwSkZ5Y2drMDZFTVo4NGFaUUZHME1Xc0hwYVhsaWI4UTZ2RjVCV21vU1M5cExGeHR2cXRLMWxTeTc4QmZERQ?oc=5",
+   "data": "2026-12-20T17:00:53.000Z",
+   "cat": "Resultado",
+   "empresa": "B3",
+   "score": 8,
    "marco": false,
    "avisado": false
   },
@@ -1852,30 +1860,6 @@
    "cat": "Lançamento",
    "empresa": "Google",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1irgw9y",
-   "titulo": "Google lança novo modelo de IA para análise de dados médicos",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMDQ2SXd0ZFFvQ3Y0S1ZfcWlUSk5fVF9oRFlibXh1Y0Q5OTVuQUZmMHpxcXZfcWlvYTBHVVUxYWNVTldwMlBGbGhjX28yQy1GOGZraWg3RFBYWm5FMXU1OE9NaW82aHNuV01qSjZocjBCNU5NUHZheWJYVW81cjRDRm1VRlVrRFUxRUZscGFZWXZkbHR0aXpWd2lMeTFvZ2x5dHNBbHVVQ2VTU0V6b0YtQ3U5SzlPQ0FtN1ZIZkZqTDRxdHdhNXd3ZQ?oc=5",
-   "data": "2026-12-18T15:06:31.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1k9boer",
-   "titulo": "O CEO da Vin Oil & Gas nega rumores de aquisição de ações da BSR.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcUdhMlg2UVZmVG9nVVA2V3BJMjhUNmpBS2ExMnJhUmszbURRcTRxMjU4a19aZThUdUtWTEIyMnk0YXNEaUV0TFdIcEF2ZGRoTnBjdExuTjVGc1AyZU5SY1VkMWZDZEdQdFp0ZzZxZThZR1o5R1ZfNDB0ZDk3akFfY1VhWV9BUQ?oc=5",
-   "data": "2026-12-18T15:02:33.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
