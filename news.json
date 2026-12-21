@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T17:10:31.086Z",
+ "atualizado": "2026-12-21T17:30:35.042Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -50,6 +50,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "au112n",
+   "titulo": "Autoridade de concorrência da Itália abre investigações sobre Google e Microsoft",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50anUwVkV5dGFGM0tVeEpscWpuTW5zNzhtSThweDN3LUdsdTFhUjBXZjJoLUxaWThaM3IwbFRsTW9UWG9lQzdFRGM0bC1BeTZ5LTJfajd5V1dabzlRUHE2QmVEU3duT2RBei1VM2d4YUlFMWIzSG5V?oc=5",
+   "data": "2026-12-21T17:20:11.000Z",
+   "cat": "Risco grave",
+   "empresa": "Google",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1jt2rso",
+   "titulo": "Casas Bahia enfrenta prejuízo bilionário e abre espaço para Magazine Luiza e Mercado Livre",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV0M1cnhEMGFrSE5OQmI0dG9RRVhaSHl2OTE3RVNPMWFZVTZFVjdsODFsSEp2OGhiS29JTmhobE01ZFZpWkE3Nm5mbVdYMlNiYUtYU1VVeWUwVDdVcjNFY0RPd3NURjVzRV9sZ21lR1lwWU5teV9JU0Fpbk15NkpQY2VyNGF3SEVIX1VPVFlOWnozbmRRZGZ4ZWVRcHhrUkVibHN2VGd1VXFjVUY0aEszYk85SEdYNWxaajFuVTBkSVBubjRl?oc=5",
+   "data": "2026-12-21T17:19:43.000Z",
+   "cat": "Resultado",
+   "empresa": "Magazine Luiza",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1qf0h2x",
+   "titulo": "Parceiras da AMD teriam adiado aumento de preço de GPUs Radeon para janeiro",
+   "fonte": "Adrenaline",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRXNaUjBkNlZsbmlHVWFpT1RabnhPXzdpb05wcjBheWdmOGF0OHI2VHpodDZRSktRQlBXdmYtdGQ5YjZXRlBNcVl4V0ViVUo0bUlvVHktcmRFOWYwdUFTRE4yTExjRldUTWR4Y3lJZEdpUGFDbjl3NWR1T1JUZHdhNnVlYndRdjdrUlR0XzQ2Tlh2U0VIeHdJQkdCa3F2b095N25yd0hCVVR0X282TGtR?oc=5",
+   "data": "2026-12-21T17:12:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "AMD",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "1n8p4fk",
    "titulo": "Anthropic caminha para pior queda desde o IPO e interrompe sequência de seis dias de alta",
@@ -1820,42 +1856,6 @@
    "cat": "Movimento",
    "empresa": "Tesla",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "dh1l5g",
-   "titulo": "Nvidia temia futuro sem Jensen Huang e decidiu reconduzir executivo ao cargo de CEO, diz carta",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObF9Tb21tN1hORzdfNzhvZUYwcGxPN3MtNjFqeFRVT1huNm4yaEEtM28wM2lxX1Itd3Vpc2t6cGpMRzMyZlFSSmdvWkMzVjg5Y3d6eGhaOHF6bGFYUmxzb1FfbGpzX21wdnFrUlpWU1ZzSnI3MXFRTGM1TnZzeER6UmZsM3ZvR1c0VnhiT2ptUUtPVTBZRGtrdVBTRWJfVFRKdXphcnBXTk9leUE0XzFXSk1KNzJxQ0xWRDR0ZG1oMFM?oc=5",
-   "data": "2026-12-19T16:58:14.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1rjs87v",
-   "titulo": "Contax (CTAX3) planeja grupamento de ações após alerta da B3 sobre 'Penny Stock'",
-   "fonte": "www.ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMFE0SFEwNGNfWTZfRkFqSFRsTGp6Q1kxMXlTMHpPNTB6MjlXMDF3WFJjU0JMQzRod3h5am5CbHBMU3dGV3kwdFl0OUlkQnBhaUJ2ZUNVWDNtalR2MFcyRldHX3hqenNRXzdJNnJTTGt1VnJ0YVdOZVEzdHhqSjIyclVYdXdVOHdWZVBmTzNHZTUzcmR4eTkyRFdEelhhTk8zMnM0N2d0Y29PQkpWUDFhWmNkT29lWHJoQlFGZS14MHA?oc=5",
-   "data": "2026-12-19T16:49:27.000Z",
-   "cat": "Corporativo",
-   "empresa": "B3",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "d1vy1g",
-   "titulo": "Google lança agente proativo do Gemini para rivalizar com Dot e Meta Muse",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSURaTVM5bWxPU1JqUjF1MFFXMGZzMGFHOXp5NzBjVTBaOUV1ektETXZMaGZodDhHRGo0eTBFbUo3MU9YQ201dGVwdlFhZ2pFQUstVmxTZXBxamVWUXB0ODRyUVlZYXZDMHNVdUNpUjgyUE9zTUpuSjZKalVvSkhSZGlXVW5DcTE5VElPVmJlTmUxNmZYQXhKQjlNbFhnbDNHR19DX2xQTDN6WV9hMXJFeEo5eEFzbnUxaTlSMy1DRVBBdnRsWUFXX2hyX0hHSnhvLTVYTzQ1dVlPQQ?oc=5",
-   "data": "2026-12-19T16:12:57.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
