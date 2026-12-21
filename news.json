@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T09:00:37.238Z",
+ "atualizado": "2026-12-21T09:30:32.055Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-01": 1796119233587,
@@ -50,6 +50,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1c8k9m9",
+   "titulo": "Midway, do grupo Guararapes, busca pistas de fraude no consignado pelo Google Street View | Inovação",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcG1sd1lad3BualZSc25qcktXZXBOX0o0OXB3QzNUS2lRa2tfN21NaDYxem1vZjRjSnpTNjFKZHhlVWlLY1F1UUJHczZ3aUpLX1NjODFjbHNKQ0kxbklzSmwxR1NuSTNaVXJGcDVKSHFWMENZZjhRaWZzdDBfV1hSRERyYW5UXy1aeGVUYndlTjdUNnB1Mng5ZVN1emVJanRNWVhVYVVUcmNWMjRvTWYxOVdaRm5lZXFkQ3VqX08wR0ZaQVhkOHVmd1RWOU9aSWxDSXVEb3RaS1FXcW5McHc?oc=5",
+   "data": "2026-12-21T09:00:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "Google",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1vq75wm",
    "titulo": "Série de investigação da Netflix tem 5 episódios para segunda (21/12)",
@@ -118,6 +130,18 @@
    "data": "2026-12-21T04:45:00.000Z",
    "cat": "Lançamento",
    "empresa": "AMD",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1hgvb9z",
+   "titulo": "GTA VI chegou ao Xbox: confira uma seleção de jogos em oferta na Amazon",
+   "fonte": "Portal Revista Kdea 360",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOVhUeVgxLWRmU3JmNUQ4TzdMbFhMcVI2eDJ2dDkyTXh3NFFTN2l5WUFVell1SXphT2ZBZFNZZ3Q1bHpUVzljOTUzSk9HSWdZZ0czblRHcGxOX0YxRjFGd05wSDRfaHFaQmEySzRiQndxblQwQ2F6eGViM3hiNy1sa0FSOVYzLThzY3RZU3ZJVGhGXzZtb0xZQkJET1dMaEtCaEw2b3B6b0JnSHpRQkVkOVR3RG05dw?oc=5",
+   "data": "2026-12-21T03:54:25.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1835,30 +1859,6 @@
    "data": "2026-12-18T17:31:42.000Z",
    "cat": "Lançamento",
    "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "2xtubb",
-   "titulo": "Google lança Gemini Helium para acelerar a programação e o trabalho de agentes de IA",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ09LQ3J3UFV3d2dSb09namVqdXY3VnJ1dTVxeWRZNXR2Y3NuT3F5R1NMODRtRkEtOTJlSFRjQWpSQUZUSjZ2V3NtYkdSb2dJV1p3NFBGckxOX1BiWnpxbDBDckU4NGJkcTZMd3hEV0JVTTZMSVMwbW5LUDctNUxJSjRMZEJCbDVJRjFOVWsyY0psN3NPM05PUlBEenBrMjUyZTBsRWQ0YVRQM1hiTkhvUjFLQzVwc240RlRTZV9HME1DWWdqQXc?oc=5",
-   "data": "2026-12-18T17:14:02.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "rlj95r",
-   "titulo": "Inflação acima da meta trava queda dos juros, aponta especialista",
-   "fonte": "Canal MyNews",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcXZZQVR3anA5dlJQXzgyOXByb1JfZDlCSDktOVRLbkhuQlV2YlNQXzkzOFZzS3pVUlM4Y25IdGJwYVBiOHI0SDJCclJpRVhaeEFTM0dWWE5FOXhab2VwMGZmQWVxNE0zSXAxclZ0cWxRTlJmdjRyNk9rX3lsOXlQQ0x5dWFVNTNaZFRaRUJrbmN6RnFTanpRQWxFeXE2TVBidFo1aEVUV1NVWkU?oc=5",
-   "data": "2026-12-18T17:04:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
    "score": 6,
    "marco": false,
    "avisado": false
