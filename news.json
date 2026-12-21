@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T12:00:43.144Z",
+ "atualizado": "2026-12-21T12:30:35.704Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -50,6 +50,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "d4h1g3",
+   "titulo": "Anthropic cai mais de 2% após entrada no Nasdaq 100 e alta de 87% desde o IPO",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQelpYNXJYajdLU3hmTWFzZDEtSW02ZTdpaFN5SVpJQkdFdDZFX0lZYVA4Y2w1ZEhtODkyR25saVRsX0UtbkplclZ6ZGxHaDZpMFJ6T3RERzZaWnhDWUMzWVVWNjlfRnBaTFJ1Qlh0a0I4Z1AwZ3RvU3VxbzY3RVNDalgyWV9uSFVWNV8tQlowRGJqVjdKV2o4SDNEcVFCd200?oc=5",
+   "data": "2026-12-21T12:08:47.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1jw9ehs",
+   "titulo": "Ibovespa Futuro recua com inflação dos EUA e reforma tributária no radar",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZzhqYUFEdnlnaUthek5Zd1MxM25xel82NmRjWWZ6cThCUC10UXAwVGxKdTBLVjFEWkU0MHk1MlZ0Yy1TdEZYeThNdWt6S2dPZjJCbXVpcXhiVlFYUmFmTTR6NTZXcUNZQjBSdEtqVm1lZEF0NjVXRWUxTVNwQzhNbXRaS0ZXWkdBSWEyQ0JrNGhJQ1F4RkNFZ3BCR2dyR2F2aFVEa2YwVEU2QW5YMmNzR9IBtgFBVV95cUxNeHdoMWVaeG5hTF9vU1czM0xaS2FkTjA0RElrR2FweXFLV0FycFpmRkljWmV4SXdPR0NBUmF3SzBVUzJNZWpiTWdXSks5eWdhUHhKbmdhcnYzZ2p3SjdKaGJNOGJFTjFTS05vRDZDOG9Qak1zbHFoM25xTERpcE5WRmFrM1dlVnF6bnJYMDdIS2pXSEdMRmJaemh4X1Q3Ni01YlhJRU5mcGVwSE9LWkd2S3dqbFZuQQ?oc=5",
+   "data": "2026-12-21T12:07:01.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1lid4l1",
+   "titulo": "Boletim Focus: previsão para os juros em 2027 cai, apesar da piora nas expectativas de inflação",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMW1zWFk1LTRqNGIwUnVfSlI3aFFUYmoxRjVvSEVhaUNFNXU5THNOQ3huMVVZZVFnelVVRlJPNXdnTExIS3ZIaW03aU1vOUFkNzV0S2xuQnpsRW9ZS0dJcWdWSWJWZG4wbWhhSk10NGFvTER4LW5YYV9ibjZsTFdKc2NoZHVOTWVpUWtITV9LNUU5c1ZuTjB5aHhlaENQTXJCaUo0WGtNWFNNMmYtR0N6NktqTE9qbFBVaUt1THk2c3RYdnhlelR4bmhoaDRqbzZRZXN1V3lOLU1DMF9VbWpqeTFJcnVkaWfSAewBQVVfeXFMT0tSOWVUOWgzNjhBNWhMNElpVGVTME9UV3RzSE9mSmxvWVlZdnNqU3dDWkVFMVZTY3cyVVE1VkZiZXdrWHRBWGhib2pnbWN6OElDcFVPcGpVNUt5cFJ0SjMxU3UzX0hvZW9hMC1WRUpNZ25jQjB3ajJKcGx5cDk2OVQ2Uldfa3lLUEI3NF9nLW1NcGxiaFkzeTNvNWlsaGJublFLTVBvUHM5bk10ZEVBUFFJdkRkdWxPYy1FZ2F5SXNFN2pVZU56TFdXcGVFc1dFOEgwX29RXzJRcGxpMGNQOWU5Wm5qVTFTQmV5dXQ?oc=5",
+   "data": "2026-12-21T12:04:32.000Z",
+   "cat": "Mercado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "14zti1u",
    "titulo": "IPhone 16e de 128 GB despenca de preço em oferta de Natal na Amazon",
@@ -119,6 +155,18 @@
    "cat": "Movimento",
    "empresa": "Amazon",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "14tn0qj",
+   "titulo": "Mega-IPOs ameaçam mudar as regras do investimento passivo",
+   "fonte": "Funds Society",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVnJxTTZOeXZxcng0dmJmUFo1N0lMMHpWTW1YM210ZkdnWWpSbGh6MTRWeWpUUmVuYjY3OEVOYUJqLTBEOVRyN3Q4R282eGhxX0U0YzBZM094ZXEyZ0VPSXlPWXdTQi1ucXU3Y1Q4cFRMaGVFTmtPeVQxazh3M3prcTBHVXc3WVpIbFhWTDFQRC1GOFppaDRsQzhNZw?oc=5",
+   "data": "2026-12-21T10:56:11.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1811,55 +1859,6 @@
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZXVXTDIybkVNaEtsOHNJa2c5MG91OWV5VHNvUkZzZ05rbVR1Yjh5ZXhURDRvNmc5bk1SY0ZHNWhjNWdrLU81M2JvdzBIMG00dzd2NVJBTFo0ZjBqeGFrQk1VSEljLTBmLXY1ZEJwQTVaNXZ5QUhDcjRVUGJUdk9KZkd4MU8wWkNlcG05eFdNQkw2OVdSRXp1blUtVG81QmtIUFB6VnlkbTQwb1M1bXJKYWw1NnJHeDl4bFVJajZOVTRNMm04My1vMHhKZDFOdw?oc=5",
    "data": "2026-12-18T20:33:00.000Z",
    "cat": "Lançamento",
-   "empresa": "Vale",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "j26djs",
-   "titulo": "Panini e Rockstar lançam cards físicos de GTA 6; saiba mais",
-   "fonte": "tmc.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMWM1NlNIbkcyTzVxTGNEODVFWk15bjd0eExWSHVIWVpMNG5lRkc5UWVhQUx3ejRTT1pxNGFNRWY3TXE1R04xcHpCckgwa1gtNzBUaU5KNmcwaU9qT0RpendVb1NHRjVlOFBESG9ScXZXWkl3dTZYbXVfVUhaWXdEenFIWmhXU0NVVVZR?oc=5",
-   "data": "2026-12-18T20:15:46.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "167eq24",
-   "titulo": "Vingadores: Doutor Destino pode quebrar recorde de espera no Disney+",
-   "fonte": "UOL",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYkl5N3BlU0tkWk02QU5FU3dxZnhza3NybldjUG9XT2QwSHIwbkJ3LW92SGc1el9Tcm1zNnhVcDFTZklvQTN4NjhtSDFVemIxSVVKMHIxQkoyWFAzdVMxNU9kR24yVDAtQkJLQUVmcWtNMW5iZTdLMk1DcVFLVUlIcmdpV05DalBicE1qa3d0bEZBT0twemZaMHppT2pCYzh0cjJ0bUtCSFl4YkR3UUl4YkhQaHgydw?oc=5",
-   "data": "2026-12-18T20:00:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Disney",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ewoqzj",
-   "titulo": "Turismo internacional gera receita recorde de US$ 10,1 bilhões no Brasil e supera meta de 2027 com um ano de antecedência",
-   "fonte": "Embratur",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZzVLYnl1VXNDRElZbkJ5V1VQUWVsc2FqbTloRUxCRU5qNTdGMkxtMFZZR0ZGRHQtZ1ZRMld3emJ5OUNmcDRybC1uWlI0U005QzFDMFRuSzI2YmVtQlFuMWtTczJpUGtEdkxpeHBUbTVGaU9xbGVHQVVtcVJJUGdEWHBVTjR2Z3RoejlmcDJkemJCSmlpZUlsSDk5NXdkTHVwbi1tVGtzNWlfRnBuZUtrV3p2NGY3M09manYyUHY3M3BhWGlOUEZsMW9hUVFqUngwNHZwWXpEdV84TmtOdDRxRjhNOVVLNzc1?oc=5",
-   "data": "2026-12-18T19:58:34.000Z",
-   "cat": "Resultado",
-   "empresa": "Meta",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797632660797
-  },
-  {
-   "id": "179hfoe",
-   "titulo": "Secretário de Vale de São Domingos participa de debate sobre regulação do SUS em MT",
-   "fonte": "Canal Diário",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeWRYWGIza21rTEZpN1lfa1l2MExDek9Uak0wWHlUTmNUTzlHWDhrMUoybGsxV05OekZNeFZGZW5Dc1FaM1lHMWFBQzFlQUNDZXVkdGJucTFiODdrTU5kTTdERzJub3NEZjdRTENTcjRGWGRLbFJMY2JnMTdteDhqbXJsRUxIOVNlX3FUT3ZhWDVjeHRvSTdSeDlzcGRQbWladFc1dmR2RGU2QUpJaW9wOGdsR3Y0U1BITEE?oc=5",
-   "data": "2026-12-18T19:43:36.000Z",
-   "cat": "Regulação",
    "empresa": "Vale",
    "score": 6,
    "marco": false,
