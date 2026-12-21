@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T22:00:39.547Z",
+ "atualizado": "2026-12-21T22:30:34.237Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -50,6 +50,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "f8o5hz",
+   "titulo": "Anthropic lança os modelos Claude Opus 5.6 e Sonnet 5.6",
+   "fonte": "mobidevices.com",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyN2p5eC1HMjN2TVg1cmZwSUQ2SkhHbW1aN01fNVBHZnkwbDZlbjc4QlkwNkVsRUJOOHF0N0lVWjVBNUlpT1hPMkZ2WmloaWxHQ2xlNFIzRnZHMHFZbHZtdzRqTU43Umpp?oc=5",
+   "data": "2026-12-21T21:58:29.000Z",
+   "cat": "Lançamento",
+   "empresa": "Anthropic",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "11nndtf",
    "titulo": "CVM absolve Seara e dois executivos de acusação de manipular preço de milho na B3",
@@ -288,7 +300,8 @@
    "empresa": "Bradesco",
    "score": 9,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797892234237
   },
   {
    "id": "kjfh0w",
@@ -1844,19 +1857,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "16qns01",
-   "titulo": "Homem é preso por tráfico de drogas após investigação no Alto Vale",
-   "fonte": "AJ Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTjZpWHljbFhJTHNWckJWTHYxdDVLeDFNVWhfYzlfRmN3VkRONl9ON2U1WFJuVnhiU3RDQ0JGNlprMnZlSENFQldjR1E2Nkw2bjJvZkE3ZWt6TndFN3diWnprcUdma1BseGFBWTdITm1PLVZjM09mdFZtSFZWSTB6V2h3dXlra3JpZXl4ZDN0NTFMZUVBcTlsRDVNM041cGt2LUItMnZVNWRGZw?oc=5",
-   "data": "2026-12-20T14:33:45.000Z",
-   "cat": "Risco grave",
-   "empresa": "Vale",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797778835336
   }
  ]
 }
