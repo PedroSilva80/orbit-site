@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T15:00:37.048Z",
+ "atualizado": "2026-12-21T15:30:53.870Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -50,6 +50,54 @@
   }
  ],
  "itens": [
+  {
+   "id": "uxeexb",
+   "titulo": "Meio-Dia Mercado: O Ibovespa sobe, mas deterioração do Focus para 2027 acende alerta para a trajetória de juros e inflação",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRnJrY1dPQ2JFcHkwdTA4LXJGNVZFTEJaeFBfWnEzM1h4TUpCVnJydzFoUGItbmw3eTY1MWFyRnpTcW1YYk8xS3dEcFJBRFRjamxMS3ZWN180MU5GU0RGMnlaeXFvNDRJVHVXMTlGNUtGQnF3UWxlcFpSOTFScnU3WE5sV2Fwd0FxakpCTmhHdVpiX20wRVJXTjMxcEhaZ0gxZmU2VW03dl9yUjg3U2s3aTN3T0doNjBvSWFGQWk1V1g3MnpHTmEyb1BuRE9sd1dBSXhMRkxmNEhXcVpUYlJIOXpUMGVKOG9FT01RNQ?oc=5",
+   "data": "2026-12-21T15:07:28.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "5ahkyx",
+   "titulo": "Bradesco Seguros lança novos filmes inspirados em poemas de Carlos Drummond de Andrade",
+   "fonte": "CQCS",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbDVfbmJVblBTbnFzaXp3YTJQd0VrMDI5RXFTWXQydHhheXoxaWtEUmlxRC1fWXdtalJ6TDRZZHA2R2VrMTU5ek90bmR2NFR3NjZ3aWlOYXBkN3R6c21zaHBCcm1vd3hWdEpVZGQ2OUpCZVoyemh0d3dsYTlBRHlrZHBOOVBEdThWOWZNYkRDVmNVZ0lFLTd6clZxRkpkUGVwNGxDVGo5dUxCVENZdjM2YWFCZFFBZw?oc=5",
+   "data": "2026-12-21T15:06:22.000Z",
+   "cat": "Lançamento",
+   "empresa": "Bradesco",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "19ns9cq",
+   "titulo": "Strategy triplica compras de Bitcoin e investe US$ 68 milhões mesmo com prejuízo de US$ 26 bilhões",
+   "fonte": "Portal do Bitcoin",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWG91SHpWQi1Mb1VodUlhWkhnU0VHeTM3R0VkZzVWX0JhcS04LWl6dy1RRUV5Zm01ZU9JWTh4UFYwdkdnenJjNFY5ckNDMlFyVkk0M21OeU9NRE84TXp2WkJPNkdZcGZhb0hzcUtTTHFYcHVKMFE3UmpoZ3ZnRlNMMElIb2NKelZfVEJoMV9LMk1JVzB5Q2dhNnE3VGlZTUhVcW13TnB0VDRhamRTZzlfRXIwZUJQZ3laa1BocDlQc2N6XzFkN2EzcVF1UkLSAdIBQVVfeXFMTXM0RkplSC1lMkFrY1BZdlNKeGwwd1BXUzVGRk9YUW5LV3VZTjlQV2NNbHp0b3oxNnhPZTk2WFJUQjBHbm42MzFfbVhfZXg5Szg1bGFBaVJWeXlZck5CeUt1RkZTX2dpcVY0VEY0c1JtQkJoemY0djQ2elAyM2FmMzBGakJUcktBdDd6NXM4d0RiTTE3cWRpTXJnNTR2Q2E1RmNiTXF6bWF5T2l6Z3ZRN09qYUpidUo3WkRpY3Rwa2ZHUmZTUmRkUUxETzg2UEh5Rkl3?oc=5",
+   "data": "2026-12-21T14:57:00.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "18m7n5z",
+   "titulo": "Ibovespa sobe com bom humor externo com IA e petróleo, mas minério limita",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbHBSM0k4YW15REZNb2w1WWI3bDgzbmx5MlZRWTY1ZHZjMGVpZDZCd1ZGOUV2RktzaGV2NnAwNHpxbHFWUWJtU2RKa3lvQ2JDR2E3TWNZZHVZTlk4ZnVpLUJNV0FJcXh5dFk4Tkh3X183Z3NEbGthRVg5RXNRN1VEcGEwcnRhZDdFRjNLS19LM19HZzJWczFQWHEyUGFBLVJlVldvZ3Y1ZncxQnRkNFNISkUzUEhEZkptQlpXSWZzTmRDQ0JOdWI3eWFoX2pGTGE0eDBZMzhoSHM?oc=5",
+   "data": "2026-12-21T14:55:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "7zfj1b",
    "titulo": "Operação da Polícia Civil investiga furto de tratores em Jacareí, SP; 5 são presos",
@@ -1811,54 +1859,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "154jh8p",
-   "titulo": "\"GTA VI\" é o jogo com melhor lançamento de todos os tempos nos EUA",
-   "fonte": "Notícias ao Minuto Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc2dGclNydWxwMk94YWp3dDZaNmlwQUs3NW5SNGhzdXZwMjVsdHMyRG9QcFhPakNuTDRvVmNJb3pWX09QZEJmdVowclJDcGN4Ty1uY0hFelZsUTVwOG5XSVZqNjNSbGgxeFFKY2UyQXRCcElvRUN2TWE1cG0tS0w0X3Q5cGRJUERSd21zWXdkRE9HRzdUS3VoenZBMUdTQ2RKUDhpak42WjExWjZwQkZTeEpnQQ?oc=5",
-   "data": "2026-12-19T11:00:06.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "f8nrwp",
-   "titulo": "IR de 5% em LCIs e LCAs, queda da Nvidia e Copom: veja os destaques da semana",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZldpcnlfbm9OeHd0NG9BZ0kwQ3ZlVW1BNGxIU2V3WVQ3Ym1iX19OSUkyeHVTVV9IMWMydXFWNVZxaFgxRWZlRTAyTm9ya3pKUm9SbTJPeEMtZkZYS2VOS0lEWjM2ZXp3U3lpdTlWamtuOWFoM2NqV1Roc2d1RzM5NUxHSXBhcFY3VWFXNlY1SmxOczhLd3FiT2l6RWJZT21pLXEyWEYxRXlUQ1Z6M3kxeExfY3RYZTVFeDBBRXZDOWHSAcYBQVVfeXFMTkM5YV81ZlhqMEdXMzkzeHRIb1hQaFpuTkI5MlZZb05qcWxuUnl2M0lUNVNUUHRhTDBxb1FBbTZXZmZmV1VlMG1NaEdwY3BTQ2pWMm1wN0tXeEt3c3VRV2s2cE9XZGZEMWxaNnpoVmZCWGpxdlhxN3ZSM1F6SkRZUldCcjR6UWRNcU9Tc29YWlNpZDJRT2l5TzIwVm5jTzFJc2dtaGtFelF4bEE1REJtQTkzVlhoNEtlUEVleFc2V0RlNXdudlln?oc=5",
-   "data": "2026-12-19T11:00:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3b0u7d",
-   "titulo": "GTA VI une mundo aberto com um amor bandido; veja review",
-   "fonte": "O POVO",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUWdCT1p0aGJ1M1dDYnNBN0J3VThURWN2Um5zbkJUYzNmbXJnWEpSNXNMMDgxUDhxMjNkS0JMUG44TVA0V1NENjVWTXFUMC1iOXp1b28wdDFSUDNobFVZNGpNVVp1U0t6azBMWnlQUzVNSkhXRG1RT3VSbXpHR0lMV1VyWHF3aDhZVWhUVFV6T0w3MUZxM0ZiZ1RNNUtRTWlaUEs1Y2UyMlZFdTlLejAyZzJHdzNTQzBrbHVTQ3lB?oc=5",
-   "data": "2026-12-19T11:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1k58m7a",
-   "titulo": "CEO da Nvidia foi reconduzido ao cargo porque não havia substituto óbvio, diz carta enviada a parlamentar americano",
-   "fonte": "O GLOBO",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSGw2Skt0eWVzUWszb3VBNFhxbjZzeWd1bTBJSW1wRGZBRVR6ajdla3FtbmNXWFI3NXR2b3ptZHRMTlNTb3hrU3l1WXBsWTlWcWxQQ2RRSEZ3cV9UUTB0eW55X2tSSDFRTXNYWTFKb0ZYY1NKNk0zUW9SZEJGYVdVUlNJLTIwN0x5ZjU3eXlycWVudG5ZM0NSemRjaXNvLURjZEpIU2h0RjRRclJqQ3FhRXl6WDJLU1pVUzV5RlVpOHA5ZnZRNG5qb055UlcxR3FzOTIwU180UW94V0g4czdFZDJrVWg0MG9BakhzRDlhSEo2bUpGdE9qNmgwdC1qR1FjcHow?oc=5",
-   "data": "2026-12-19T09:45:27.000Z",
-   "cat": "Liderança",
-   "empresa": "Nvidia",
-   "score": 9,
    "marco": false,
    "avisado": false
   }
