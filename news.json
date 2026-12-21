@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T14:30:35.152Z",
+ "atualizado": "2026-12-21T15:00:37.048Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -50,6 +50,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "7zfj1b",
+   "titulo": "Operação da Polícia Civil investiga furto de tratores em Jacareí, SP; 5 são presos",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOEIxN2cxdllPVmQtallrblhBYVNCdkNLTi13R2VnVnMyR2g4aXI0aEhha251azlGM1hTcDREUDFxNHdzTlJYSFdScHoweWEycU15R040N01vZENtU3IwdEMtcnFtdnlQRERhNVk2ZFl2QlFXQUVmMmRwbGRQa0tyM1lLS3JZYkFIRVNfVWtmQnN4Mlh0VWhfX1N1MlJMd0RDTm0yaEs1RkRZR3FRYmlVWjhyQ29WYWE1ZVNFazdnaFpzYkZMWmtUTTR6c0FRdXVyV3FWNWNB0gHkAUFVX3lxTFBCZEliZkEycEFtcmY1Yl84SkF5ZFIyYUx4bjlrZFh2Q1BpazZnRklFMFl2S2N6ODJucFRiNHlqQ3lYZW9GakNtMmxPTW5rSEpkbnA1NzhuMjFTZlNnd3ZLeDdTa3I2X2p6UWlXYm5DVjRmNzdQY0dZeF9jOGZveGVoWlB1NGhCcFJ5VG9qXzJXUktRRkpTMUg1eDBDMDByeDJlUjJnZkw1dGVXYWNUdnplOFc4RmFuTTd5LVBibXlaOUU2cGVfVWs3WlpBUXVwR1pnREs0ejJZWEUwWmM2aFNKUURqLQ?oc=5",
+   "data": "2026-12-21T14:49:16.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1c59a4n",
+   "titulo": "Anthropic (ANT) e SpaceX puxam US$ 219,9 bi em IPOs",
+   "fonte": "Guia do Investidor",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOC1JMFVqNG1FckR0UDcxZUtNVVNEckt5eXBPaVFqa3ZXbU1rZ1ktT2x3MXgxRk1iTjBwamh4VE81QnNjVHFaYl9sWEVXbU1JUGdjTHhVNHpId1V3WGFrYzB4bjBLN1pNLURDSEQ1U1ZubG5xOHlWV0JwYTA0M3dSM0s1UDRDbG5RbkV2QnNIS195T0VnZUgybGEzRDA1QQ?oc=5",
+   "data": "2026-12-21T14:48:06.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "wnv8oz",
+   "titulo": "Ibovespa sobe 1%, mas Focus piora e petróleo mantém tensão",
+   "fonte": "Guia do Investidor",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR0NSM1FveF9wYXpCX0ZnMWE5SkpVTVlhY2ZVc3BLRktObFcwWUpfaWQ3d0RUekU5a29qYUFtaGFpVlprbjgxeU1rNEJuYVV2TkMzMGtzWWNEcFFBMTFKS25talhVa3hPT3JJcU5qYXFqcjBvS1lMR2xzTnkwblRxeUtrSGNrcTRnNWVWbFg5VG5xQUw3TkxTbHZB?oc=5",
+   "data": "2026-12-21T14:29:45.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "f26nce",
    "titulo": "SpaceX adia lançamento do Starship após vazamento de combustível no Texas",
@@ -132,7 +168,8 @@
    "empresa": "Meta",
    "score": 9,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797865237048
   },
   {
    "id": "g3zdhg",
@@ -167,6 +204,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "imti1q",
+   "titulo": "Compra da Hugging Face pela Nvidia preocupa senadores dos EUA",
+   "fonte": "Olhar Digital",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdmdIcjRDNXdmemdnTF96bXRQSEpxbWgzc3FVNU03eDVrUkRRREVLLXRtanIzeTZEQjExaHdmYmFhUEdHX092eHNvbjVkVHFxMkswUHZKWXlVNXlLelRLTTlkNEswMWRxVmNZQkJ1T0RYN2ZWejlpeHBwTkJWNkJPVTA1YWFKaFhlN2NqNWdlNDgxQnJ0UkNIb19rTmxuV3hEbGRIekdlNHRnRHRkZHJpZTA4aG1ONmJFX0pnZjdMWTVqYWc?oc=5",
+   "data": "2026-12-21T13:24:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "Nvidia",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1810,55 +1859,6 @@
    "cat": "Liderança",
    "empresa": "Nvidia",
    "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "e2zql1",
-   "titulo": "AGU aciona Meta e TikTok na Justiça Federal e pede R$ 3,14 milhões por lucro com anúncios de bets",
-   "fonte": "WebTV Paracatu",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRW40aWRsZXdjWGlJRElNaDFJdGJlYmQ2VnZlLVB6b1pPak93XzRxNHJvRDc2bVVPelM2RHhXVWJMcUlWbnI4di1nb0wyR2VxRUVzRWMwQVlTMTFadmJpc1NsYlJTRHFnLVpUV0VsMTJSRFVpb25iVDNkWTd2Uk1QcnJVenpzcFMwcHpUM21Lb2NYazlFT3QxdWppZmRMTS1FTWVUbGtKUU42bS1ial9pQW4yRi1lS1BZeXZVTWJvTlg3UHhYYjVHekhfV0loMzJmR0p5dA?oc=5",
-   "data": "2026-12-19T09:41:27.000Z",
-   "cat": "Resultado",
-   "empresa": "Meta",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ayspi7",
-   "titulo": "Google lança o Gemini Helium, modelo de IA que promete fazer mais gastando menos",
-   "fonte": "diariodenoticias.com.br",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNDRmVHVZNC0xTVpMQndTX3pFWnU2bm1aakVVcU9rYnRYRGVHZFc3MVdfVmR6RFh0TkNfUzBTMVpFMHlONWVkQ1NFZ3l1YWkzbzJ4YXBfaElPWEtYSldBRWVwYjVLZzFLX0t6MWw3clpsa1VxZEdqUHZQazJyTEhGQUU1NUNVQlo4cWxfNFVyZlFwZ19aU1hvTVpOc2dKUlEwajBnVQ?oc=5",
-   "data": "2026-12-19T08:51:04.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "4kt398",
-   "titulo": "Weg anuncia aquisição da Power Controls Solutions, nos EUA, por US$ 11 milhões",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeU9NN3h3bW54Si1sa2kyY3FkY0h6ZFpJSTlmZWdaa0R1MHpFb1BXbk1CbFl5VXV4MzR6bk9mYnlvSS1ET2hkUXppYVgzeUFmeWxVT0N2ZjladjFTY0FIdlVncWRKLWR0bEtGdG40cmE1eXRpSHNJR29OaXhySHVGVl8taVVNWGVFVHNHTzNlUGdkWGNrNXZER1otMVVCdF92UnlQOUtUUmFfSGpCUkJYR05jRVBCcF9KSUhsV2pVYw?oc=5",
-   "data": "2026-12-19T08:23:39.000Z",
-   "cat": "Corporativo",
-   "empresa": "WEG",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797679833002
-  },
-  {
-   "id": "mxp52c",
-   "titulo": "Qual é o potencial de receita e lucro da Tesla com a adoção do FSD na UE",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWGVxRTh2NnFKSGZHczNaT1kwRk1pMUY3UFUyRUhDNEptaWVsdkJBZ2VsMzROUTZLT3hXSUNmdjdiV1dOM2hSMjc4NkRDTG9OUE5ubENTdVFhbkhMRi0wd3p0RGR2bHpydDBUSEZITnU5UG1uaHpnempRbTY4TlRnX2xRQkZXZTJUYWFtelBHTXBUUEFpbUJqNVR3c1BadmQzb0tVZkR4MDBVVHYzcGJVbHd5aTY5dm90ZE9CQlRvczBaQl9uY2RR?oc=5",
-   "data": "2026-12-19T07:49:00.000Z",
-   "cat": "Resultado",
-   "empresa": "Tesla",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
