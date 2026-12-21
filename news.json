@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T12:30:35.704Z",
+ "atualizado": "2026-12-21T13:00:41.002Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -50,6 +50,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "dh3e2m",
+   "titulo": "Meta lança Muse Glimmer 1.5, um modelo aberto que corre num único GPU",
+   "fonte": "TechBit",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VbzhpM0kyZy11LWFPVXJFZUozLW53SEhMd2FnbnF6cnFXQ0paZkxtVlQ1X3ZiS19KVDE5bzR0S1lVSUZmbm5tYmpvQV95RUJKZGdtMlRUSURGdjhYbEc0WWdxa0Nwdw?oc=5",
+   "data": "2026-12-21T12:53:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "d4h1g3",
    "titulo": "Anthropic cai mais de 2% após entrada no Nasdaq 100 e alta de 87% desde o IPO",
@@ -1851,18 +1863,6 @@
    "marco": true,
    "avisado": true,
    "avisadoEm": 1797629433405
-  },
-  {
-   "id": "1gggunl",
-   "titulo": "Notícia - Udesc Alto Vale lança editais de apoio à capacitação e à participação de docentes em eventos científicos",
-   "fonte": "Universidade do Estado de Santa Catarina (Udesc)",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZXVXTDIybkVNaEtsOHNJa2c5MG91OWV5VHNvUkZzZ05rbVR1Yjh5ZXhURDRvNmc5bk1SY0ZHNWhjNWdrLU81M2JvdzBIMG00dzd2NVJBTFo0ZjBqeGFrQk1VSEljLTBmLXY1ZEJwQTVaNXZ5QUhDcjRVUGJUdk9KZkd4MU8wWkNlcG05eFdNQkw2OVdSRXp1blUtVG81QmtIUFB6VnlkbTQwb1M1bXJKYWw1NnJHeDl4bFVJajZOVTRNMm04My1vMHhKZDFOdw?oc=5",
-   "data": "2026-12-18T20:33:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Vale",
-   "score": 6,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
