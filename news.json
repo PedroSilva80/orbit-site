@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T05:30:30.969Z",
+ "atualizado": "2026-12-21T06:00:40.378Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-01": 1796119233587,
@@ -58,6 +58,18 @@
    "data": "2026-12-21T05:13:00.000Z",
    "cat": "Mercado",
    "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "19t28id",
+   "titulo": "Lenovo lança novo PC desktop com AMD Ryzen 5 e memória DDR4 custando menos de US$ 450",
+   "fonte": "Seletronic",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd2JweWhiT3IxS05KYVpCY2RudHdpcFIxX2pKTGY4eFA1OGpZVWRKd3Q2Q0QtRHdpSWlRVGpPSTJrck02blVzU1dQRklXLWZIdWNPVGYydVFfZzFucnpveXlPamt5Nkk5b3AxM2hpZzRqUklzbjlDcERnNlkxcjBRLTNIdHg?oc=5",
+   "data": "2026-12-21T04:45:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "AMD",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -218,6 +230,18 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1797796839686
+  },
+  {
+   "id": "10py8zd",
+   "titulo": "Como os operadores russos usam IA para atrair estrangeiros para a guerra",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ1N1T0JDN2ppZ2tkMmVjRExKZmdDcUtNQTczM2liRzNhd05fbDZsS2s3Q0tCZVdoNVVWR2Y3dFM5YTc4b1QxUnc1TTNuZTVUVFFtc2FzX0JiVG9WWHBvendCT0pJOWl3TURLM3FJeTZqemRueUlLT0FxY08zVzBIMnVvYWFvQkhHaUFKdHlaaFZKUlJWN3p6LUhzcndEQWdtaGx5OGo4QVh2azdVWm0xVFEzbEbSAboBQVVfeXFMT1U1ZzhJRjM2c3dycDc1TVpKNFB3WVYwYTFFVk9iX1c2VHNSVDZWNV9oNUZNTUYxUDJDdUVHWnRucmM0TkZHOUhIREc1TktOTXFqQ1Nsd0hLSHd2Uk1PczlLRGhTVUw0Z0pOMDlUMklIRU9lQ0VKeVR2c3F1NEJUcHFUaFktdTREdDFVakQ0Ukw5UGFUalhhQVpvSTV3SGpTdzBraGthTm9XeHU1WDhXaGFIYmFBcjlwemRn?oc=5",
+   "data": "2026-12-20T19:41:00.000Z",
+   "cat": "Mercado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
   },
   {
    "id": "17dhomt",
@@ -1836,30 +1860,6 @@
    "cat": "Lançamento",
    "empresa": "Google",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1k7vm8l",
-   "titulo": "GM anuncia compra da PACE no Ceará e aporte de R$ 1,4 bi",
-   "fonte": "Terra",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWENYVzJmLXNseGlDWFVhVUE3VkJMMTBKSkNfalY4M0NKWGwwRDFJR0Q4SlA4TmlNTkY0VFM0aFc3NzE1YW1od2pVTTRMVXUwR3pHeUlaTzA3blh1RzFGaDFrcEpSQVF3QnFyR1VIRkpLZ1lOeWRwb1ZkQlpEZ0NuRUlDUzZwdHFXUHVOLTliTFAyOE1oSkFzdUhVNk1uRlAzS3IwVjhvaDZZUzJpRTBBZi1mMXZPc3k1NlcxOVg1NTlmak9PTzJpX0w0enF3elQ5Z0E?oc=5",
-   "data": "2026-12-18T16:10:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hk2r0o",
-   "titulo": "Google investiga app chinês de 2FA que promoveu uso em órgãos dos EUA e sumiu da App Store",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYzZ0OWhkNlZYUy1rTVVyQTA2MWdZeEhqNWYxMFhFT19mTUVFS2Y4QWxjcERta29lblJhNHhTRDIyc0RBY1NveWtUbnlwMEFMY0VnaklkaURndFdQZDU0NWRlRGhMOGw3NHpiZTZvLVJJY09HM19sNVR2ZE14dmdTanlYY2xQNGhWUk53Vkd1ejNpdkxySTU0dEpLMG41VmU3Vzl2MkhEMVZLU0t3RVE?oc=5",
-   "data": "2026-12-18T16:06:33.000Z",
-   "cat": "Risco grave",
-   "empresa": "Google",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
