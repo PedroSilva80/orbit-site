@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T23:00:41.077Z",
+ "atualizado": "2026-12-22T23:30:35.124Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "67yhmz",
+   "titulo": "GTA VI pode receber “mega expansão” com 5 capítulos adicionais, diz rumor",
+   "fonte": "O Vício",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTmxQUWhhRjQtNnpxT1BJNElUakRhOXVLQ1hucGx4M1NreGRGWkFXZ0Z2YWc2VDU1Wkp5VjhwV05BY01YY0c5a29hVXdlV0N4THZINi1rLTRoSXVuM1hoWkhUZG11QUtRZFZhbm5LOWh0MDN1OGpCS1JmVG9VZF9NVlNISDBFeExFb2R6Z1dFTlJod21LdXhPR9IBngFBVV95cUxOM0NjbU5zNWRrZjZMQVBQRWlOWHhzOXlMMUF2QUFhU3VfQjNqc3RiR2hnaDNFZW9yVXlzUlZtZk5NR05LVmNpN1R1aUN5WkdxXzVkc2M2ZUtHaGIwb0F6VDItcG9zc083c3hIbHVFUVlsZDhjeWlYano4UzJVc1ZCbkpFeUZESlQ4NmNveEJ3VGVGTHBkVFNBU09GRlgzZw?oc=5",
+   "data": "2026-12-22T23:11:01.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "7pba3b",
    "titulo": "CVM amplia limite de RLP de 15% para 20% em minicontrato de Ibovespa, em caráter experimental",
@@ -536,7 +548,8 @@
    "empresa": "Meta",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797982235124
   },
   {
    "id": "8egswy",
@@ -1849,19 +1862,6 @@
    "score": 6,
    "marco": true,
    "avisado": false
-  },
-  {
-   "id": "wxcmxk",
-   "titulo": "Brasil registra receita recorde de R$ 55,5 bilhões no Turismo e antecipa meta de 2027",
-   "fonte": "Brasilturis",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOak94dGhUMndzbUNPZTMtQnFIZHg5QzM1Vmctb0huVEYyemhyYXJ0cm5xMmxiWmhOZVNLSk1uTlh0bjVLVkVjWHlMeFlGR2xxaGhZUlRJQkdxN2xoaHV6M1Q1cC1LbEpST25heDFkaFZ5cWtMZzFjOGRNWXRKaXU3Z1dPMHdsbGc1T2R4Z1VLdU12Z0tjUUpaSE1BWE9pb0JZbzluX0RtUXdaUGp4YU9JSHNnaDdOSmxvQzRYb2ZjUQ?oc=5",
-   "data": "2026-12-21T13:59:16.000Z",
-   "cat": "Resultado",
-   "empresa": "Meta",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797865237048
   }
  ]
 }
