@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T06:36:23.837Z",
+ "atualizado": "2026-12-22T07:00:38.329Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1315kqr",
+   "titulo": "Ações da Tamron despencam 17% após Sony desistir de negociar aquisição",
+   "fonte": "Invezz",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNamlzY1NJTmlHYlQ3RkxJTFUwalFKMzFpWXdsSVUzZWJWa3p3TTFseFU1ZE1FM0hHdVFRQ2ZnTUpncl9CT1FHQ1pQZF90NGtXZUk1U2h4N2RRTFduSFpfQ2NjRmIyZHppRXdPaXF3c19jdmJFZVN4bWxrOC14b2s2R3JPN0Y2LS1aWXRtTVZwS0pkdFRzNUN6dWFlRkI2QjVscGZSaks1MEVXNkg1NG8wSUoxZEtUUGtiaW5z?oc=5",
+   "data": "2026-12-22T06:39:56.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "3nxzch",
    "titulo": "GTA VI ainda tem mistérios não revelados?",
@@ -1836,19 +1848,6 @@
    "score": 7,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "1ujdtfj",
-   "titulo": "Suzano conclui aquisição de 10% de participação em projeto portuário no Espírito Santo",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNXNGXzhyRzA5SUhRXzAtc0FBQm5IM29GZC01Z0w5cWpndWhCLW9ZczZhWmMwY3o5dXNBdG1hWVZVQVZjQ3lNZ1lJWHpqal80cjBNQl9RUkZLZTl6WlUzMmktRUFiZi02ZnM1SjlDTm5VUVdWVWlPbE9UZ0dPQzlDWVYyYnFPMWQycGxKTHR6aV9kVklhWnF1blFXSmlpS2N1aDBWSjMyZkVFaWVpbk5OcjJnRkNwNHV3aXNOUW9DdlVVbS15b0g1eUJLOGQ?oc=5",
-   "data": "2026-12-20T17:41:27.000Z",
-   "cat": "Corporativo",
-   "empresa": "Suzano",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797804041495
   }
  ]
 }
