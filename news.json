@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T22:30:34.510Z",
+ "atualizado": "2026-12-22T23:00:41.077Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "7pba3b",
+   "titulo": "CVM amplia limite de RLP de 15% para 20% em minicontrato de Ibovespa, em caráter experimental",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZjB3VzZWYno1N18wVzhYdUhHZFQ0WFFrRkZrM2NLY2NfTHVtWXhXRDFkYlM4WUhKQVhVZW9hQTBhTXVUOE1XSE5GVWxGTDh4VURNdThkLWtyZHNZMFNPRDdDMjlEbDMwT2FRZzJxLXdmQVJaaGgtYTRiaERWYm8wY2liRmJsMkFWUjFSM3EwNXFxb1JUM2FfUGVpNjZSTUJPZ2I5eTVfX3ozbEhPTWxrUHFSd1l0Tzk2REJ0TGZHSnppeXZpalVhNzZQWmhmeXl0Vm10THd3QklDSDZsRm1rbHZoZFMtTFJFN3FUNWdlMEVjU1VO0gGDAkFVX3lxTFBiUm5wX2ZMaVZwa3JKMVZmOV9CS3ZmNTVUSkhuMmlYUkZ1bTUtMC05Um0wekZoUlY1TXdpbTR4cXBsUUpya2FJczNoeHpGUW1LUXVtSkx0QUkxeUpaN3hseEttQ0hRWUNqZ215N0wxZm8yRVluU0Y0RGxFelk4c3RMVE9nTkpQalNLczJsU1U0MHlXOVF2RHNuQ0xiNUY2OUlrS3JqTlc0OGxMdk9sVmkxZ1JXVmxidFRkRG5aZmpyclRpdzRjeVR5Vk5CUXloVHBvaEpBUTlhT3lDN0w5NFNwMTNMNDA5RV9sUWpIeVotR3NJSWJhUWloMHhpT2dRREVQUWs?oc=5",
+   "data": "2026-12-22T22:43:19.000Z",
+   "cat": "Regulação",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1dn4b2m",
    "titulo": "GTA VI | Manni L. Perez fará Lucia em live-action em clipe musical de Travis Scott; Confira",
@@ -1850,18 +1862,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1797865237048
-  },
-  {
-   "id": "g3zdhg",
-   "titulo": "MERCOSUR: Amazon reúne três jogos para Xbox, incluindo versões digitais de GTA VI",
-   "fonte": "Prensa Mercosur",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeWpWQTFNcGFZa3YtVG55N0lKVWhLS2dtR2VqQzd3bHVWRjdCRDgwaUdOeEhCb2pfY2ZqTWo5VVJNSFo2Q196MklTZV8xMzhRemNaZm1yLXV3cUpfZ2FiNkFNS2VwRnlva0lveWVobVpGdlJkeVB5TjVKVEdpeS1fM2JFZ01uYlJZQngwaHZEUnYwRDZsOGxJZHhzZm5sU0VIbjhxUTlxRnBRclR4ajhOZjYzZlBTM01MbkE?oc=5",
-   "data": "2026-12-21T13:58:08.000Z",
-   "cat": "Lançamento",
-   "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
