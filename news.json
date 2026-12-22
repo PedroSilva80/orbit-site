@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T16:30:36.718Z",
+ "atualizado": "2026-12-22T17:00:41.109Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -50,6 +50,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "iffzqh",
+   "titulo": "Sobre um GTA VI criado por IA e outros delírios",
+   "fonte": "Meio Bit",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeDhIQ2JzQ1lqUmg5Qzc0WWVXNlhlR0Fza0ZpNnRuZm9oaWVXdndZMVJ0U3hwS2RKTkhPQUhyQkRpYnYwZ1ZwV2pVTzRvaFJMeGlkTjFfV3VWTndKUjNxSkZOeHJEdDRmbGdOUnIyNV94TVh5QVdJdENGODFua05kSGVuTm54YjQ0d0hfM3RDUlRYWld4YWw0bWhFNA?oc=5",
+   "data": "2026-12-22T16:41:24.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "lbt6d6",
    "titulo": "Banco Central corta projeção do PIB de 2027 para 0,7%, prevê inflação acima da meta",
@@ -1840,18 +1852,6 @@
    "cat": "Mercado",
    "empresa": "B3",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "njac44",
-   "titulo": "Ações da Vistra e X-Energy disparam com acordo nuclear da Amazon",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMXB1cDFXQ1dzczNYSVlGMkhxVm9EMk1RbkpOMUR5T3Q4dkpWWVpxcnhERENISEZlVnFMTldMcnpZTWc5ZGtTU3QtWEhKbll4bWRzWVJKUEE2Q2hka0tUekkwVVhwaWg0X1pvQ2FKS19UWUNiZEh6dkVzX3NlOWVGVTM5TmNZS0dPU3c1czVmTWJZdXlmZWE2amhaUGUzWlZIN3ZWZDJBQ0VBZHhyQ3dlb083aDlFX1kxc21CU3ZVZnM3dw?oc=5",
-   "data": "2026-12-21T11:02:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Amazon",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
