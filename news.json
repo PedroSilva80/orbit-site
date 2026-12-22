@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T01:30:43.707Z",
+ "atualizado": "2026-12-22T02:00:37.603Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -191,6 +191,18 @@
    "cat": "Movimento",
    "empresa": "Ibovespa",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "izr9jy",
+   "titulo": "Carro de leilão vale a pena? Veja cinco cuidados para não transformar economia em prejuízo",
+   "fonte": "Portal do Trânsito",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZEVfcDRac3RRMmpwdzExTG52ZDBnTWtxWEIwVGh4WmgyU1hPQ05DUDQzUlFveGtzWm9mazliVm9OajdmNXVnT3ZwcllxeVczMXJjR25XV0g4bG9pZXoxckZLVFBlMzNsLWZpdDNaeElWUWE4OGIwWjR5dmlGRnR3N0pWelVpQ3YteXlnVGVjUUJtelZiRHJMUDhHbmJsSnZxZlpfcUlxUnEwMUtaQ3FaNFlnaUQ0U2lJNF9INVFpUzRSTlhrazJvemNZWC1DMVY1ZnF2TnVJSlhpM2R1bUVqLXFqWlRDYTVtZVB3aTJPeXRPOTRQSnJ1RzAtN0XSAYICQVVfeXFMTlZhWF9Xb3dOSUNVYjhENEVWX0tGYTNaTEUtNEluMzdwbkQ2LWZLUVVicjExNGVCQkM0clQxR1Q0clNlVW0zVUpodGJKRzFmR21JRXR5SVZONUl3ejNROWY1S2hENjNQclVHMElwQzZwOE9sRUVvbjBPMHdYZnQxeU56UERwb2V1dGRlYmRqY3FLYVdURTFxcmtfdjZRdTFjN2Q0WnlldlpmbWcwbW52Szd3bmYtOWxaOWlJX2UzSl9OUldocHpNSXo0NEhXZXpUampXNVY5d3pHbDBSLXFvTDRESTBVNEp6a29RVC1yZ1g3RnRrVkNmUG94cDhWWjZuYlNB?oc=5",
+   "data": "2026-12-21T20:55:34.000Z",
+   "cat": "Resultado",
+   "empresa": "Vale",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1843,18 +1855,6 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ws13y8",
-   "titulo": "Elizabeth Holmes, fundadora de startup do Vale do Silício, pede anulação de condenação por fraude",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdmttcHJlM1BqODF6eE9Eb0ZkRDhfSU1kUVJsMGpmY0pZYmxEM2RPS0JWMkFtZ19VLXhvMFRCNU5HYnZ4LTdPWVB3a0o5dUJqOThrb2gwdjVZV3NHMUc1dEpRUGVlcTduNDZSY2x0SC1seWVWanFHcWg0M0ZxcW9TMDcxS1lLYko4a3JSS2FEMjVTSUg0VElYcEdhQnBKaXpPZmZ2UVA4dW5GNWNzZGNnanJBTlZVRUk3Q2R0eHFfVFhLc2cyRXh3NUUwMEZIX1BuMDVVZW9MRTJoS0ppSkNKTjFjOA?oc=5",
-   "data": "2026-12-20T16:59:13.000Z",
-   "cat": "Risco grave",
-   "empresa": "Vale",
-   "score": 9,
    "marco": false,
    "avisado": false
   }
