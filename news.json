@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T18:00:40.138Z",
+ "atualizado": "2026-12-22T18:30:40.702Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -50,6 +50,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "t72eem",
+   "titulo": "Lucro por ação do Ibovespa em 2026 cai para 21.193 pontos",
+   "fonte": "Safra",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kenpqbUZ4dEF5OFZKOUVNVHFWTnAySTVub2tUZHUzSVNhOWs1UjE1V2piQmJ1dzV5Q1ZRajBPczRVZWdaOE9HY2lKUEVub3NJZnF3MmdWa1pyT2VQR05CU2Yxd2F1Y09SSnk3b0lVLXJ6dw?oc=5",
+   "data": "2026-12-22T18:22:24.000Z",
+   "cat": "Resultado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "noci4v",
+   "titulo": "Mágica e mistério: Netflix lança especial de ilusionismo de Oz Pearlman; veja detalhes",
+   "fonte": "O Tempo",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa2lkRUNJMkgyVktsbDBxTnVvQmdoOFBVLW52ekZxcUpSSUwzdGNPRW1LaGpkZ2ZyZWdqSmV0VlVZMFVCY09wRURvTzJ2UmFmdWZQZUxpYUZGR3JOdk9URUNKSFhkM3o5ODg1NlhQQ1U3YmtJQTZMV3FQYjJYYkpfSXJaZXdWaEdpa0Z5NXFrdXhtZC1lYWVyUlhISW5VQXBiSmRTV3ptbmJrQ3dpNnk1Q0ZYY3lzSVdMYkYzNHBWRHdmX0UzeXpxMkh0ZlZ4bm1pQ1E?oc=5",
+   "data": "2026-12-22T18:04:29.000Z",
+   "cat": "Lançamento",
+   "empresa": "Netflix",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "x8e3or",
+   "titulo": "Prefeitura de São José lança programa Aqui se Faz, Aqui se Compra",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQcTk4TTZjNUh4UjBwOUZZcGVoam5VZ2hJUkYwZEVKVGdIRVM2TUx5LW9xSWFUYnJ3ZEx6TXNZZHZpNUJfNmUtaTVsUDVOXzBaT2IyWms3Wm1RNVJLRE5RLXVZamdVb2lsc0JDU2s0V0cwNDJkMVdXNUNGMVl5Xy02c29vUWNSMTdXV3Z1dzlCdldGcGhhNWlTdjM1VU40YjgzcXNkbHdDV2g3UU12dVN1SFREdWhIV2t2V25OUklTUWxRSW03LUc0dS1iN3p4N0ZBMmk3bHNfR1FDSEdZb1hncTVIeEYxT2xKdXhwM3BGazF0dUhtUjN6UGFNVVZqTlJNa1ZZdG5SRml4QVF6aXhmWFU2UXFhcTVZTk9NemVuQUZscERyaWlocEQ0YW96Vksx0gG_AkFVX3lxTE9QM2hlVHNqMlpQZURLa0VrdHpBTkhLbTI1SkJLVG9GUmpjcENiQTFRVkJFakFjN3E1TnpsSUdqUFlNTEVlOUdkdkxBR05TNVFIaVdBVkIxcWQtWVZnQVA1cHBfbXdMZmwtV2Mwc2x4U2dvTmRUbGJnZGsyd2R0WWw3allRc0N6ZV9CTEZCNzFrNFZqZjd2YkJhT3dxeFVqYVpQQ2ZKMVpGMUtBcUYzUnRqU01rRzZXTVFyajV2NWppVk5wSU5ibGFkSGhHbzdlTVR0dTkzTDk4V2wzakhpTTNvdURqSDBoem9DV2tZS2NzdTFwQS1naWptRjJpdjN5RzBuMkZrUTJ0LXFjN284TUt6Z05aZ3V5aHQ1cWZrRURxWi1LbXZoR3BlTGFmNlZSRmNTZ0dqbWt5VHdRZ1lhdVk?oc=5",
+   "data": "2026-12-22T18:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1gubu3b",
    "titulo": "Antes do fim do ano, turismo nacional já supera meta e movimenta setor em nível recorde",
@@ -1816,42 +1852,6 @@
    "cat": "Mercado",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1awo2hl",
-   "titulo": "Dólar e Ibovespa operam em alta, com adiamento da reforma tributária e quadro fiscal brasileiro no radar",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DZ0VZdFRhc29HUkhNY2M0THBDN2ZZZ2tSb0RnTnM4M0o4TnhmODZfYkxpTlZZOHNjSkV4ZHFQSVp6bG9Cbld6YkNNWTIxZTF3SS1YZnRockFHRmQ0M1VfQko0Y19fN2pGbGdMTUU4SEhTZGRJRkxybdIBhwFBVV95cUxNTWQ4RlBCVzlweDdCejZPemRqRFAzX09ta2I1Tno3RVQ3TUMwQlA0bnFSTng3cGswTkUtR3ZZeXRwQjRpc0NXdmczS3JFZW9EbmhEdWlwQS1DaDlwbWE4bk5vd3pteWNycTliN2hfQ2xvTi1GdElwbnJnZFVVUnkwXzUxQ3JkZEE?oc=5",
-   "data": "2026-12-21T12:00:27.000Z",
-   "cat": "Lançamento",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "dog09p",
-   "titulo": "Dólar e Ibovespa sobem com possível adiamento da reforma tributária no radar",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DZ0VZdFRhc29HUkhNY2M0THBDN2ZZZ2tSb0RnTnM4M0o4TnhmODZfYkxpTlZZOHNjSkV4ZHFQSVp6bG9Cbld6YkNNWTIxZTF3SS1YZnRockFHRmQ0M1VfQko0Y19fN2pGbGdMTUU4SEhTZGRJRkxybdIBhwFBVV95cUxNTWQ4RlBCVzlweDdCejZPemRqRFAzX09ta2I1Tno3RVQ3TUMwQlA0bnFSTng3cGswTkUtR3ZZeXRwQjRpc0NXdmczS3JFZW9EbmhEdWlwQS1DaDlwbWE4bk5vd3pteWNycTliN2hfQ2xvTi1GdElwbnJnZFVVUnkwXzUxQ3JkZEE?oc=5",
-   "data": "2026-12-21T12:00:27.000Z",
-   "cat": "Lançamento",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "14zti1u",
-   "titulo": "IPhone 16e de 128 GB despenca de preço em oferta de Natal na Amazon",
-   "fonte": "IGN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMUVGTkJnTXI0d1BEQjFTX0ZFWnVzRlo4YWYxVTRJSWtTdE9ZV3NzUDZOWXdoRTJaWlhPWUNjNEREQ1Q5NTJIUUg5dU4yWkFrdGR0dkliUGI2QnlOYTNzSFFOM1duekVicFJmWjlZbXh2blZJeVNxcHhNdlBxWFR2aGp0a3oxb2ZqVWY4QWhORDQ1M0RTTkZSQjhLa1VMak9YNE1BQWtn?oc=5",
-   "data": "2026-12-21T11:43:45.000Z",
-   "cat": "Movimento",
-   "empresa": "Amazon",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
