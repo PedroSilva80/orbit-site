@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T05:30:33.492Z",
+ "atualizado": "2026-12-22T06:00:40.292Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -52,6 +52,18 @@
    "empresa": "Meta",
    "score": 7,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "5v71y",
+   "titulo": "Anthropic recua na estreia no Nasdaq-100 e lança novos Claude",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWHFJckRVeGloU1R6LURra2E0cVJYelNpaF9KNGQ2Wm1HOUhtS2RtajRsQU1wc2xkNkZ5SnN3VDE4RF9TYjNuN2YtOFZrTGRtdDFqUFZNYWx3clFpT0VpY3BaUENNRjktQVpTeUJJN0pLVllzTXZDQ3NPdXFzOUw5RThKNnBFR0FVdUVsMml5V2daSlNSbXc?oc=5",
+   "data": "2026-12-22T04:37:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Anthropic",
+   "score": 6,
+   "marco": true,
    "avisado": false
   },
   {
@@ -1835,18 +1847,6 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1c3zzzi",
-   "titulo": "OpenAI enfrenta aperto financeiro e lança GPT-6.3 Astra hoje",
-   "fonte": "NCNews",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcGo4NU1jbExwOFNoemtTSTZUWmZ0RGRnRWlnSTlFMDlTWThiSkx3YVh4cGpWT24ycUZkTGRmUHJ5N0hmZ3hBLXpIT2ZBM2VweEwyd2NjbGFaWkRCUWJTMG5aN3dTSF9MSUwxNUdKVU1ZRURWRGdzeXAwd0I4LW5QVjZVZDVtVU5MeXN0TWxFbi05MHNieTMw?oc=5",
-   "data": "2026-12-20T17:21:02.000Z",
-   "cat": "Lançamento",
-   "empresa": "OpenAI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
