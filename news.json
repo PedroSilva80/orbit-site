@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T16:00:42.678Z",
+ "atualizado": "2026-12-22T16:30:36.718Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -50,6 +50,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "lbt6d6",
+   "titulo": "Banco Central corta projeção do PIB de 2027 para 0,7%, prevê inflação acima da meta",
+   "fonte": "cenarium",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTJqLXg3R28yNEVlQXZBSVdFOHBlUm1qWEc2MFZyTUZrcm1ZUHUzQU43MV9wUTZHdkdialR1QnNYWnFRMHZXbjdsWXNCRzc5ZlZCNmRHVV9HcGdyX0JwbFpZZzJtaGZfV3RnMTFDSGxkbGJRNFEwTFN5czZVR2hnQkQ5QkdVbTMwOHlyOU9WSGk2bEc2d3h5UERYX1RmNlh0dTIzQUhuNFNiZHh2X3o3Wkhn?oc=5",
+   "data": "2026-12-22T16:06:34.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "qsulv6",
+   "titulo": "Coil Raiden em GTA 6: como roubar, registrar e recarregar o “Tesla” do jogo",
+   "fonte": "Arkade",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNlU1YjBCbWtKV0FqMkVnMXU5eURxOGhVckVoQTUyNS00bjZWRWV5eXhLdVoxQWFTb2EzbVJUcXJ1dnkzUWpiR0o4S0FyWGRXdTZmV3VwLUJtT1RoUzNMd2djTHltOEN3c0VvanpJb1dMd2pZVkhLLU9YXzhmUHpSMmhXdjR3TlUzbVBudWlTZ1ZIZGgxdnRSaGd3?oc=5",
+   "data": "2026-12-22T16:00:34.000Z",
+   "cat": "Lançamento",
+   "empresa": "Tesla",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "3wcksa",
    "titulo": "GTA VI é o primeiro jogo que entregou uma experiência de nova geração, diz criador de BioShock",
@@ -1828,30 +1852,6 @@
    "cat": "Movimento",
    "empresa": "Amazon",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "14tn0qj",
-   "titulo": "Mega-IPOs ameaçam mudar as regras do investimento passivo",
-   "fonte": "Funds Society",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVnJxTTZOeXZxcng0dmJmUFo1N0lMMHpWTW1YM210ZkdnWWpSbGh6MTRWeWpUUmVuYjY3OEVOYUJqLTBEOVRyN3Q4R282eGhxX0U0YzBZM094ZXEyZ0VPSXlPWXdTQi1ucXU3Y1Q4cFRMaGVFTmtPeVQxazh3M3prcTBHVXc3WVpIbFhWTDFQRC1GOFppaDRsQzhNZw?oc=5",
-   "data": "2026-12-21T10:56:11.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "4l1r5",
-   "titulo": "Comissão Europeia avaliará proposta de aquisição da Hugging Face pela Nvidia — comunicado",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9la05sLXRVVlN6dzFQQzZzQlZUNWRsbVByTTdGUHdZMFBKTm1OTjE3UU5VZ1BZeXQxRXdSaHVmT3JyVGFsM2FoNEY4NjN5WWYtVTNBSjhEZFVEVlZVRGRpWWhDVzBsM0Z5ZEhfSFhBaUFYR1BxQmR3?oc=5",
-   "data": "2026-12-21T10:52:33.000Z",
-   "cat": "Corporativo",
-   "empresa": "Nvidia",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
