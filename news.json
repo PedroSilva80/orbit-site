@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T03:00:41.426Z",
+ "atualizado": "2026-12-22T05:30:33.492Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "9k334x",
+   "titulo": "Adiamento da Reforma Tributária pode custar quase um terço da folga do governo em relação ao centro da meta de 2027",
+   "fonte": "O GLOBO",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUnV3cThPbjFJMkR2S1FXNG5zSl81WlNKdlY5ZXZBZW95QnFseXVyQUZYVXExdW9GbDlwMVBEckEtV3o3andBLXB1SkJnemE4ZWJSVHdfRDJLQ0hfNzgzMFd0S05sOUhFeEZFd0g3WDBFMEZPVmRFeHFDU1NZMmVIMkRkRzNWODhnN2VvYWtBQ0hXdy14RlVwdDBXVDdlU3NOWG81UXp0X2ZXbEJXcXpNaU9RVl90SFlpaHFMYURpcFQ5MHl6RFU0cVNNQVdaeXdXbjJmMzFIUWNiNUl0SnVtTjhpT3lPVnBONjlQZjNHTk96bmFzRHVoeV8wMjFPdjJLZGp1LdIBkwJBVV95cUxPRWtFbHhsWURwNXNrUjEzSU5yRk0zM0hfdF9nZkJsMnY1Wkh4aVJPc1hRNnh5THY0XzRqNkNaN1JZZXJDQWNvWWNsbFpCTWI2QWZpSGRaRGRqUEtEcDdfNGw4cGhIVG81MFBXTjR6MzJOS2pQNDFWVUdIRXNXMW1EUXZxRUg4NDZ6WlI4c0VfRGliTEdLV0ZSZk9UbDRDR182cUh5dzFTTXJnWk1oU1FoaFlyTUNuTVNvdFlTYXVTaW9xcS1nUlU2Nmw5V19TQkVNX29VTnZwN2xUZUhoOHJmaUVmTUNRZ3F6TndJNVgwaTdiWERrU3VqY1pROGh4UndFck9CdE8tM3h2VS1uSUV3amFHcw?oc=5",
+   "data": "2026-12-22T05:00:01.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "14ribry",
    "titulo": "China — Brasil: compra da Serra Verde por empresa americana redireciona exportações de terras raras de Minaçu",
@@ -1835,18 +1847,6 @@
    "cat": "Lançamento",
    "empresa": "OpenAI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1wdotbu",
-   "titulo": "Fim da escala 6x1 pode custar mais que todo lucro de varejista da B3; veja as mais e menos afetadas",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMHo1NDkxcy1ONnZmalkxeU9sZDhLdS15Z2ZjUzdqTkVJbVVnOVI2MGRNclRNemNCenZ2cFdEQlJsRC11ZG9XQTBURnBfWGptWTVMTS1YR21uSmJ0RUR1MWs1TmZILTJmT3VrOTVSbTFMVTVwSFYyM213anJHcDRSRVlQYzZoZVhob3JXLWZndjhJSHFRZDRMZHhzcVZpaHZUZjNjTkJZVkYxYWM3WVNNcjFOODZ1cTQ0aEFwSkZ5Y2drMDZFTVo4NGFaUUZHME1Xc0hwYVhsaWI4UTZ2RjVCV21vU1M5cExGeHR2cXRLMWxTeTc4QmZERQ?oc=5",
-   "data": "2026-12-20T17:00:53.000Z",
-   "cat": "Resultado",
-   "empresa": "B3",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
