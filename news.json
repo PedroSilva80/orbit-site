@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T11:00:39.191Z",
+ "atualizado": "2026-12-22T11:30:40.637Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -42,6 +42,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "3gvtu3",
+   "titulo": "Pernod Ricard e Carlsberg apostam em IPOs na Índia com expansão do mercado de bebidas premium",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNelJfVEdhbkhxek53Q1dPS1ZvM2FLVmxtZzlWTHQ4d09YUThYX1pfYW5TSzNxVkowSF9sRzRQTGxKcThaUWlMWVRwcmdBUERBTlUzby04elNFTm4tcDFKNjQyTm9yX2JDTDdhV0Q2SUpLWFVGcEM4eXk5T0VBbDBKYjl0T1JnSHFScEFMUVdGVFRwbk55ZHFwVkEtT29PWWZyTjlJOUJYbFVDSUZtMC1Ua2lQdVA5QUVQU3l3SEk3c2JmS3hSM3JfTQ?oc=5",
+   "data": "2026-12-22T11:15:52.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "wjpika",
+   "titulo": "Bradesco lança simulador da Reforma Tributária no aplicativo para apoiar a gestão de empreendedores",
+   "fonte": "Contadores.cnt.br",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRGE2dXBjdjdiM2lPUWxEZW80LWFva0xKNXM4clpRVUdPb05QamZXeFhUeTJKV3BFS0RoZFRtd0ZTZ0ZtV0RZMVFNWUNENHlMQ19VbmZsellqclFfTXJNYzM5SVVlT2gxNEh1RnNRRWxqY0VyTndKZU95THVMQzFWbUlXd0owbVhrcEZJMDRxbm1zZ3RORXpPT2FtdVZsbzVnVDRhX2VpTkduRm10SXhVT2tHUUxPSG1fYnliZlU4YkN3dUJFNUQ4dVhwM2FPRDNIdUs0SGpycW1jZHZmOXNXaXZRVjQyYmc5cmdmY2FPUUtES1Zo?oc=5",
+   "data": "2026-12-22T11:11:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Bradesco",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ikshkp",
+   "titulo": "Scherm adquire Altoria AI e lança nova unidade com meta de R$112 milhões",
+   "fonte": "O GLOBO",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZzlzOFhQZDVzVk5scjFKWFFwWnh3eTBreUVZeGpKc3p5Y3o3SVR3YVJLZjJjSFg3akY3a1hoOGd5cTMxT0x2dHBXbUEtYjIxQld5VjlfR0Q3RHBWbWpobGIyTEpZdDRfeFZPd2hwbzFOTlBNd3kyWGFhZ2FlNG9ORHNRaHV4dkZpMlZYQU5aeVNrWFJRQTZzSFoxandRd3U4ZUFTQ25ocjVHX2RadGgtcWZWaWdNR3ZVajJCR2xxWnlfcnVsdU92aWxKblIycms5VFM2QVpfWlVmOEJSdEhfZ9IB7wFBVV95cUxQdy1NbkZPS01CSFNZZTl4YVNHWFJjcEE0MkRGTzhEN0RFQTZ4V1ExOFgzNlBURHNmeXhSd2RVbVpNUlplQmFyUnFEdVRRUXN1VmZlU2FoQURPNGJrTEx3cDZXeGwyaF8xQlRlNDhTLWtfOXByUGxSc1pyV3otbmVvLVJpWEFoYXNuMmZlcTdyR3hQTE1nU1J4LXJFTkFHWlNnTzJURGc2MXdHRHFZdWJUM09leVJ6VlBOeVZabEx0Szd5R3cxZkhKSWdiMXpJdEtGSi0wUzRRai1Hbkg4ckgzS1E0UVk3MzdyRHBDTk85QQ?oc=5",
+   "data": "2026-12-22T11:01:03.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "18491si",
    "titulo": "Apple lança versão 27.3.1 do iOS, iPadOS, macOS, watchOS e mais sistemas",
@@ -1809,42 +1845,6 @@
    "data": "2026-12-20T20:20:00.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1486sde",
-   "titulo": "Petrobras caiu mais que o petróleo: o que mais está pesando na ação",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRGZOMzI0UnE3Z0FWQm9SRC1xaE1XWFlhcFB5bTlsYTRqa1N6Qlctc2d4TVc3ZEtJWU8zVmFMS1lHTV9NR1BlNjhBaHZHMEllc1NtN1ZWcHczWC11SnhkbDlZWUhjVV9hWG1udVc5X0k3Y0ZMaWcxeHZqWVRucEpYQUNiVXZDdnB1dUVMU25qckFaSWhfNkwxMDJFejZnYUVNWHpCdg?oc=5",
-   "data": "2026-12-20T20:09:16.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1qpkjr6",
-   "titulo": "Preços da manga disparam no Vale do São Francisco com alta de até 53% em uma semana",
-   "fonte": "Edenevaldo Alves",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRmd2S3VDeS1HejdlRmxidEFEV0ZTd09SUV9id01ZOGZjcVItQjBHOXFLRlVVT2xxMlBrQVJPZjFLQk1mT2JjLTcxdlZEcVlhTm44bFFjNXBqOE1fRGpDNW1DekFDakZQcjZQSDVVYTF3aU10MU10dFBMN3o1YjNuZ0wzSVFLOG5tZHUwc0JJd2pob1BsSmJPOXpPWUUyX2dDVFJtT0FmUUViSHR4YkNRMEM4V2g?oc=5",
-   "data": "2026-12-20T20:00:25.000Z",
-   "cat": "Movimento",
-   "empresa": "Vale",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "evtqj2",
-   "titulo": "Por que o mercado não acredita na meta de inflação?",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdVJpVWdMbGk1cDRaSnl3VnlsdFhxT1gweWJqLTgzNTFoYkhIc3ZDc3ZrSWxsc0ZiWF9tOHlnLU1KWElVaVJEZ2dPYkV5M0VzWnc5N3FQY2U0U3VUR3M0Ny1KajhweEpJUF9VN1pRdWNKdGZxUFV6WWtGTjlWa0ZXOXdZRmhYdzRQTGJjN2ZHeWZIdkwxaEpad1NzVVJVekFxVFJJMUUxeW1IRGRiZnVYRlB30gG3AUFVX3lxTE1WR3htQ1Z2V2tLTDdJY3BRblVGVGpDcmVEd0hyNktSZVdRVGxrX0RCRi1FM2k3T1M2dG9QMS1hV0ZjZDR3NnAwckNPSGtVcmxrMmU2N25vZXBPOExOS0xBaldITVI1WlNrbmlSX1hMcjBPTFZsYnU3YWxsM0xvbm9YWkxraUFWam5KY0pSVnEtaHhiRExSMHU0Y3dIWXo0Mi1leUlpaDhvRUNmSmNyd0ROZFVfVGs4TQ?oc=5",
-   "data": "2026-12-20T20:00:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
    "score": 7,
    "marco": false,
    "avisado": false
