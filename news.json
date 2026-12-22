@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T13:30:36.888Z",
+ "atualizado": "2026-12-22T14:00:42.980Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -42,6 +42,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "uxp2l9",
+   "titulo": "Ibovespa opera em queda de mais de 1% após adiamento da Reforma Tributária",
+   "fonte": "Metrópoles",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1obDBEN0plbXN3QWFvb3JzOENSb29WRUhMemh1d3FRVE1MQjZYNnVoY0lZcHhScUk4aXF4MjZBY2ZXZGZZZHlJSEp2QXBnMDRBS25LVWJISzRUTjh2ZE9rSGdJNA?oc=5",
+   "data": "2026-12-22T13:57:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "d7wfu1",
+   "titulo": "Reforma Tributária Segue Adiada? Veja o Que Vale para as Empresas",
+   "fonte": "Forbes Brasil",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV2V1MzJHNmVaTW1HYmpTc0twc05jYi1taDZqRnRqblVJSDVhcFMyaU5UaTRwNFdnblRsOXB5Z21PWk42TGJQaHpSR1hYWm5FUzJiRmNfam5NMjdGSEFUSE5LQUFRQXdFR2dpYjA5ZG5xSzg0YWdfSW5wUWRIbm5zT3hZQ0JTTFlaeXNWV1p4a19McFFmY3JhRDZYRERFbS15b20yNldjRFYyaGda?oc=5",
+   "data": "2026-12-22T13:36:29.000Z",
+   "cat": "Lançamento",
+   "empresa": "Vale",
+   "score": 7,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "7fteqv",
    "titulo": "Índia investiga Meta por bloquear agentes rivais de IA no WhatsApp",
@@ -111,6 +135,18 @@
    "cat": "Lançamento",
    "empresa": "Meta",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1frlmpy",
+   "titulo": "General Motors dispara 7,44% e Anthropic cai 4,24% após entrada no Nasdaq-100",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMLU55ZVVNdzlkZWpCdHJzQUFrNTVvUlFjT1lUbHRMLXpoY2M1RmR1ck5aZ2NlLVUyQTFwd2NBVVM5UEZVNFRhZURNX2c2NmFpeVExZ1hnR09BYllCMEFRWFktRVZ5TG12SXc?oc=5",
+   "data": "2026-12-22T11:55:46.000Z",
+   "cat": "Movimento",
+   "empresa": "Anthropic",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -735,6 +771,18 @@
    "data": "2026-12-21T18:45:00.000Z",
    "cat": "Mercado",
    "empresa": "PRIO",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1p07x3x",
+   "titulo": "GTA VI no Xbox e mais: confira uma seleção de jogos em promoção na Amazon",
+   "fonte": "Olhar Digital",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR0hlRmJqVk9RSDRzcUI2RVhESGNoQXJvYjNRcVE4ZDNhdkNJd3pVYTQ4Ym9fMS10ZDhrQTF6RXdHazFPMDQycUY1RnBQMkVYOXo3OWRnMUZzeDVqTUhhdTdlRWdZUWtic29FODlBRFh0aUZZLWt5VGVQNXZBYVhYT3FMTkdWRkRzVHFPUXdId3Y4SGd0T0ZqVzFCN0pOVWFoZWtnVEl2QV9tOVNoT2NNT0pNVjFCM1pkdHVPcjI1MA?oc=5",
+   "data": "2026-12-21T18:42:11.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1798,54 +1846,6 @@
    "cat": "Corporativo",
    "empresa": "Meta",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "703gef",
-   "titulo": "Jefferies retoma cobertura da Sysco com recomendação de compra após aquisição do Restaurant Depot",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNckFZUmt2UzZJbzNma0JmYlJyeXNWZFVRcDBkZEZrUzRVQV84OEZxbDBGOHZzbFBVMVBmdlBsUFFwZXE2dVMyT2VRbXVzVmRDMVlLem0yS0lvNWRnZDNNVGdRdVZqQVdBOEZ4eWdpQzl4R1QwTTZXRDI1MHlUdzd5NHI4clhjOVF6ekZYSUhGcVVhdVdfOVV2ekN5M1dHV2tNU3pyZHpEZm02YlR6V251MFRBY2ZLLU9GSXRlNkVETkVZdmYxRGNGSEp1QkpuUXFDY0lfMVlxcFpNMnp4dXlZcWNYRTVCNm5PcWxPYQ?oc=5",
-   "data": "2026-12-21T07:24:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hojnuf",
-   "titulo": "Singapura amplia investigação sobre empresa suspeita de desviar chips da Nvidia",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbW5MNXJITkNRNGdRdjdpV09fWGc2UGdVSkE5ZHZlbkM5TzFTYnJ6NnlYNENjUVlxSEJWdE8yN3pNOTJFQm8zMVhBS3RqWFlTek1XVmFwVlc3NENjMlpEdHJCaHZvblFBM1B6b18zU0wxTDF6cnYtSVJSVFczVXJCR3JLellzUHRWakNXWUNXaHlxZ2s4RzZpNVliOTNPdW5DWHhKWmJpN2pnczExZFRCZTN3WW5DNW9aNE5GTE1ISURralBBbmZJV0lZT3RqeDhB?oc=5",
-   "data": "2026-12-21T07:02:50.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "11onp0w",
-   "titulo": "A WeDoctor, apoiada pela Tencent, retoma plano de IPO em Hong Kong e pode captar US$ 1 bilhão",
-   "fonte": "news.lavx.hu",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU3VKMDBUT2hfVVZZU0w3ZjJkeU84Sm5qdlU5bFBVZVdpTGdrRlRfa3pWNzNSbVNtSlptbHdMSmYwcHhjSkdoWlRHTlMxNUZMRmd6bVVFRTF2dGpHeHhtLTk1dHpSRTVkTS0xcFp2WmZCc24wdFlWWDZnY3hDNDc0VC02b3g4T1EybVpFS2NHdGJyeEgtYk83bVBud1RUc3Z6VkdsMWhnb05pdm1XSTBGTkwzMVlxeFRLMTZPQVZWV0NsR0E?oc=5",
-   "data": "2026-12-21T05:31:22.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ij7ts6",
-   "titulo": "Ações sobem na Ásia; operadores se mostram cautelosos em relação à Nvidia e à inflação",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PVVBUbE1BSlE4bFFtUElNeVhiY1hiU29ERFRHZEdhdjdaQzNDX0g1N05ONVRpdkZwQUNHZGZRa3UxcDdLR2RTQUNwaFNYOWFkTHQ2c1hQRFpqMWZtM2dCQ3gyOUw4MzYycXUwSTFJendTRVJJOTBz?oc=5",
-   "data": "2026-12-21T05:13:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
