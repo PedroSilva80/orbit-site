@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T14:00:42.980Z",
+ "atualizado": "2026-12-22T14:30:37.560Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ojnnbh",
+   "titulo": "'Alma Selvagem 2' investiga crise climática e perda de habitats pelo mundo",
+   "fonte": "Folha de S.Paulo",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSDZaVDM0S3VXbVE3bWZHOWVfOWF1ZTU1ZXZnbnQxZWFnQUtTVUU5Z1dsZjNnWnl3Ymc5ZURaWVRraHlyYjFwQmpWSjg5UDA3cWlDRFhNXzhLQkVrQzE3VmlKZGFzY3NoT3hVY3J5ckdtT0w2R3lsbVREbEhqb3B3bzNTQk1WRzVBSUhKT1dnYkxJOFhVTFhjRDBKR2pLTXFITE1nTTZoMVRhUTNyeU0xVEtHT1RyMER6azdjTHRjSGNMWHJ5cmZJbl9RNE9XajhLOHRMamxRbEU?oc=5",
+   "data": "2026-12-22T14:16:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "uxp2l9",
    "titulo": "Ibovespa opera em queda de mais de 1% após adiamento da Reforma Tributária",
@@ -1834,18 +1846,6 @@
    "cat": "Risco grave",
    "empresa": "Netflix",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1virdy9",
-   "titulo": "Plano de marketing de 2027: quem fixa a meta antes de entender 2026 compra o mesmo erro mais caro",
-   "fonte": "Startupi",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZzJnTmVSZjZaNUR3OXhsajhLOUV5N1YtRkRVZXpxdUtXMjNrMXBaeGcwSmJLMjRDZVozMEJjdVVVWElWS3ItSTJZUnQ3Z2pyRzdhX0VESWRmUU9mdG4tMmZjYXVhb2RPR2RiWTNlU3hZNnJLaHlpZU0tNWhndjhtc1U1VkxrZFRNTkw1MWRnQVFTQU5oRzMtS3NZdlFMbDdIT01iOTNPbTROTzhaaXR2eVZnOEdiTWRINEo5eElR?oc=5",
-   "data": "2026-12-21T08:00:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Meta",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
