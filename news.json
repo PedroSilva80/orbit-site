@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T20:48:35.682Z",
+ "atualizado": "2026-12-22T21:00:38.456Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -106,6 +106,18 @@
    "data": "2026-12-22T19:18:00.000Z",
    "cat": "Mercado",
    "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ylt6fz",
+   "titulo": "Apple lança iOS 27.3.1; veja quem recebe e como instalar",
+   "fonte": "TechTudo",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVkVjS3hPTElmVUdybzcycm9uTEpJVk9Qb3V0bThNLXVDclVrT29YaUFOS0FUamN3SnYyUFlNQ0p0NnBnSnNHOGFkVzlMclNzRGc2TkwyRFBwZC1MajVrcElvTjZDYmJPcnJmTTh0LVpOM0c1Mkl2YTNVT3pHdTZpZU9pdEVTUkJIRWVtYTN5c3Z6R20yV3lYNVgxTDRjTEl6WWhPOUZGYnNpNTBGSTJEV1c4UlBScXViVjM5ZdIBywFBVV95cUxNcEtEaWR2d0c0dUtvd29ERjBvdzZOOEJSVFA3MXZpeW9XN25hR3A4N2lDa2NtNTcyZkhGSDkwX0k1Qnc2UERtWFl0eGVXRDZPMnNmWFkzRE9raURTN1ExdVVnUW1Kck9RUl9HMTFVdjZXa002VFNabzFuRzJtWU9xR2FkeXBOd08tRXFXTDVQTEJWRTFPd0o0Vl9RRWplZDNERkJTU0tyOWFNNWwtWmNTNTgzekF0THo2QkgzQTVEMThPMU1WUjQxRnpSQQ?oc=5",
+   "data": "2026-12-22T19:01:22.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1839,18 +1851,6 @@
    "data": "2026-12-21T12:53:00.000Z",
    "cat": "Lançamento",
    "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1i3v0h3",
-   "titulo": "GTA VI Online pode ter coop, crossplay e melhorias nos servidores",
-   "fonte": "MeuPlayStation",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMlBLempHV29UZXJET0RFSklxWUxsc1p4OHAwS244YWoyREVFcHY1YkFZX2hoU2ptcE4tMVY5VkVNalRvN1R0MjJGSFZlR0diQTYyNDIwbnBTX193c2FzSGNncFctSk1rZk94WnBUYVdWeWNMVTBOU3hfcEhpc3lsNlB1aVRkUzRHcl9qTDQtQlhEbmI5MnZYQkNEUQ?oc=5",
-   "data": "2026-12-21T12:46:51.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
