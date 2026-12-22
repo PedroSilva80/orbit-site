@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T17:00:41.109Z",
+ "atualizado": "2026-12-22T17:30:36.787Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -50,6 +50,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "19mi6yv",
+   "titulo": "E-commerce precisa investir na fidelização para transformar aquisição em compras recorrentes | SEGS...",
+   "fonte": "SEGS Portal Nacional",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeENVQVVnOVpmYkhWdGF2ODdmSFFWblpLX0tjRWVKMlFIV2syWndyNE5wb2RFclJwZk90NDZzQlZxOW1WNU9sNFc5NEhqVXh3TkZGVklxMm5qSTZ5TzlPWURROTRLRHFVczdiS1ZVdDNwQ3lKWmV0M01mUENRMWZBRWlPbXdvWENENkxwNXJIdkVscXAxc0xDZ0k1Mk1vQVFjYmUwSTBsbUdEYXlYSEYxNXZWbGVMN18yd3lZZjdEcG9KRWJtUkxESkM0a9IB0AFBVV95cUxOWWJxUnZZX1hONm9QbzlDeTF2Y1E3V2VLS2F0RGE1OW9zZjNqVHlrREttUTdXeURpMDZUT1lYVzVYcmYwRXhQMUJzWjRTdWs1T0JzSG1PYl9sbzlkUmdZSEg0T3d0OVVScVJHZzlXR1J5VWV0NGNpQUxuMWcyTTRjWERVMi0wY0N1SDRKc1lXQWUxY28tWDFCSDVFZ2l2cWdrdmNmZi02TnFFZ1VKRjlHbHk0czhiZmRYUFNRTHZQd2pSYlJUcWJlM2o4blE2T09B?oc=5",
+   "data": "2026-12-22T17:23:27.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1alsqf",
+   "titulo": "Google lança plataforma Antigravity nos smartphones e amplia controle de agentes de IA",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOTdYN2stVjhmRDFWLWhfZkVVR3o0MS11dFYyR1RodFB3ekNxcE91cVFMcUJiN3E4VU9ZUkFQZVQ0aC1lUnFNejllUUs5Sk1Ec3U4bnk0UXJGQ2N4aTBUNFZjR1FVckJqdjJzajVJOUh2bHJ6aDN3TlJpYUh4U3VRVHJfTnBSRlZJLTBoSlFJMVFmSGV1eURNdTZtT3ZxeFNEUThmS0ZNTTZJOFJiMmlneTdjU2xWN0xUMnVIMWViQUpTbmJ6OXgzWDg3V0wyc1FJUnNKXzJuNThITXhOamJTSmZ1Mm5qMGdaeHhF?oc=5",
+   "data": "2026-12-22T17:15:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "3yasq7",
+   "titulo": "Apple, Samsung e Motorola: a guerra dos celulares dobráveis em 2027",
+   "fonte": "Mundo Conectado",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVkhxWmoyYjRvajhENVFKOFBGQkZON2FfUzhNSlBGS2ptOV9yYk9pbnlfX1dxOS05ZXB3czBkTGFwY2FNVnZRZjZqY0xLRVBONHhrekJWMFNIeDFkaDZVZ091NkRPTUxlUzNFeHpEQ2pkNFhJdl9rc1QzN29LM2k1SVVpVmtKU2lMbjUxSWFMUF9KZ1lKUUliazYzZXlyMDdKY0Rv?oc=5",
+   "data": "2026-12-22T17:05:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "iffzqh",
    "titulo": "Sobre um GTA VI criado por IA e outros delírios",
@@ -1817,42 +1853,6 @@
    "empresa": "",
    "score": 7,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1w7u68l",
-   "titulo": "Travis Scott e Manni L. Perez, intérprete de Lucia em 'GTA VI', são vistos em gravação",
-   "fonte": "Terra",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTnhEUFBIU0ZhZjl6bWJJWU5yaHBXSHYtV1RMXzZDVkh3clI4MjM4aVh3N25XOUFJX3VHWGViN2U2ak1lSUxlLWVNeUt0Yy1HUmM1OUJ5UDNObkU0VFJUaGRiZm9JNTVqOWFpbm01WER4RXh0cUo4VHBscXAyX2hIWVQ4ODU3YXM4V29DVzVXQ0V0NUpPZHpaRTdGRUVjejZjSFFheGRFTVh2UlNocDJDaGpyWHdBX3NfemU0T3Fjb2pqcmgwYzZwam9pQXNrN3U5dmlkcmNOWnJSZW9iSkVoTGhEc2tLTFdIS1AwdXZjS1Jvd3lDSU5CdHduZUM?oc=5",
-   "data": "2026-12-21T11:21:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "mxnx5z",
-   "titulo": "BB Seguridade vai distribuir todo o lucro de 2026",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObHNFX3lDYmRwLUttSzYtdFg4NXBnWE9Ec2xOMzM3ZXB5cjZzdWZjbS1kTFFIdDlwRzdEQlQyV1Bsa2x0RGdtY0FPZy0zUXNKcDJGOTNpdUl5a2pUMS1nZUVWdUVqQXVWNGxaN2F6S1d6Q2V3UEFuMTZjZXJrRXRZT2QxLVd3SjBmblU2Sm5aMlJILXJ0UUdrYVNSTHhZWjY0VkFvYXE2TkZNamw1SHJtNjZMa2ZaSko3bE0xMQ?oc=5",
-   "data": "2026-12-21T11:19:00.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "18mxb5o",
-   "titulo": "IPCA-15 e PCE se espremem em semana curta às vésperas do Natal e B3 fecha na quinta; veja calendário",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQck1XM09QNXNnY0xKeVRGQlZlOFBPRUl0WUhIT21hRHpCNW9fS3Qta3A0WXF3YjBVVUxDamdoTFUxcTh5ZW1iNmxjVGxQeW5SbEJMbVdMejdUdjFQQTVRMEgyU25HVllKOWxXdDJTTC00MnlLV0pINXBPQllFanA4cXg0WkFSU1B4bHJDS0pacHFNZC1vWWtFdkRiT1hSVnUtR3RWSk03dUNTMzMxNktYUFI1aFBvNXJQSHNrM1NTamI2UlkxV2t5SzhGbzl3SG5IZFpHdldudmJTYW9jbC15WUFGLTV4eFoxQklMbjhVbzh0c2JfY0VGY0tn?oc=5",
-   "data": "2026-12-21T11:09:15.000Z",
-   "cat": "Mercado",
-   "empresa": "B3",
-   "score": 7,
-   "marco": false,
    "avisado": false
   }
  ]
