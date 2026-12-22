@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T19:30:45.500Z",
+ "atualizado": "2026-12-22T20:30:52.243Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -50,6 +50,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "8sho61",
+   "titulo": "Negociação de derivativos dispara 49% na B3 em novembro, puxada pelos juros",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZG1MSlhBazYya0xURlREZDdCMU1VajNESGI5OFg1YTVlTXRaQ09CenFPN1o1YlduYk1NMUt2djJ0NUZnTXZMbEJYTmVxTEJoRDJsSjFsYVZORV9Ga0pZR2l6dnFrNHBOamFoc0lxclFIYy01VTNpU0s2M1VoV0hqS2JvclhlWmpqVXdUX0dsdE5rSjFiQmRUUk5ZTWxLMnVlUWhqaUZmcU1TTlhoU3YzbkU4RlFFZ3IyNXFmZTF1ejhBcTlVS1diaGVRQWRQWDhSVVcwQnJ5QQ?oc=5",
+   "data": "2026-12-22T20:12:30.000Z",
+   "cat": "Movimento",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1i4laun",
+   "titulo": "Com 148 premiações em 2026, cervejaria do Vale do Taquari bate novo recorde",
+   "fonte": "GZH",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxORnBjRXBHN1VxX1lWVzRTY3pSTFFQNjVnamJqclpDdGloZWJISFIyaDJiNE9zdXVMdEREWHBKNVI4dldtY0hnRjZQc0R2bE5HN0hJZ2ljaGptWU5USEVQTmlZV0Y0SDBmYTlfOFVaSFpJdE1la3JFUmxHeV9GM0dEV0xJUnlBQ1BXX3A1OXFxa3pGQ2dkZW5KbFRuUGdhSGZDMnMtSFZWd0cyZTV2UnVOMXhrTXJ1c0JtNTZmbXRiWlBzZzZJMEpqSEVtX3h4UlFDdlNwVjJsc2VyOU02UXVXcmRyczhvUFhXUmh4VnlxcmlNZi1WT0E4cENEN2lyQlNzQ0V3bUJkcmMwSEFN?oc=5",
+   "data": "2026-12-22T19:32:57.000Z",
+   "cat": "Movimento",
+   "empresa": "Vale",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "126hhkm",
    "titulo": "Rockstar explica o retorno de Niko Bellic em GTA 6",
@@ -310,6 +334,18 @@
    "data": "2026-12-22T14:16:00.000Z",
    "cat": "Risco grave",
    "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "3fvsmn",
+   "titulo": "Dólar sobe a R$ 5,67 e Ibovespa recua com inflação e reforma tributária no radar",
+   "fonte": "Portal do Agronegócio",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQXlWZHFEcno4QkVJRVF0VEJCU2FhbFFuMlN1SU50ellPbi1xdndKckVfYXBrc2E5T3huSzhMZXh6QUdzZ0VydHA2T3ZTTnF3a2s3LUZRc1hnak41VTJMTy13ZDRrc2o1cUhRX2Y5SVNmeThaRmhKdVNHZnotdDBQdnN3c2RJRG5BTGhjZnVaWXNTeklTZkN4V1lHMEVWZUtyRXhuaFBPWTlpQlNjajhvZWJRWXV2XzBQOW1lQWYyZnhFUXBVcHp4ekNoTWp5aWwyd1BpcEloaUdaLXpwOGxqNHhCdG5MOWFscHA4?oc=5",
+   "data": "2026-12-22T14:10:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1816,42 +1852,6 @@
    "cat": "Lançamento",
    "empresa": "",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "t58xq3",
-   "titulo": "Cooper negocia compra do Grupo Top para ganhar 30 novos supermercados",
-   "fonte": "NSC Total",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2lfWTVwUWlCcTlqLUdRYkxBakF2SG1zQ3hHRXFkcFZHQWxrNWk5cXpIZm0zbzJGTXY4eU5Uam9yVHF4MEk3MVc1cWxxOGlyb0lQc21OM2FLRk5rTFp4VTRNd1JtMXQ4Z2hrNDhFOEIwZ0lzdHhSdEdaU00wU25BdTREVG1aS21TSE1DcXBrX0F5d1ZQMjMxMy04TGJFN3cwSnA4RmREWlo2ZEl3UzE3dENaMjc0YzY5QzIzUzdB?oc=5",
-   "data": "2026-12-21T12:15:49.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3kz1i6",
-   "titulo": "Após investigação, DHPP localiza e prende suspeito de tentativa de homicídio no Cristo",
-   "fonte": "pb agora",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY2dLMGdRSmg5ZTBNR3RWcEgzY2QyZFlnWkliTGx2ZGdueE82Z1g0cnplS2lvd0NNX21odG9BSlloUWdhUFNlN2tnNFh5NjI3YkkxRDRnSjI1d09POWdULU85RTR4bmxJTFVEcDEzbUoyV2xKZ21XQzZrSnVkUktuZ0ZxNUZFVVE4eVFXQlJqT2JGOGxzNjd5UWxuSVd3UzdxbUd2VUV0M0k1c1FPTDJDUWJ4X2FleFFobmVRX25fbktISEV1RmtnRzhR?oc=5",
-   "data": "2026-12-21T12:13:16.000Z",
-   "cat": "Risco grave",
-   "empresa": "Localiza",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "d4h1g3",
-   "titulo": "Anthropic cai mais de 2% após entrada no Nasdaq 100 e alta de 87% desde o IPO",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQelpYNXJYajdLU3hmTWFzZDEtSW02ZTdpaFN5SVpJQkdFdDZFX0lZYVA4Y2w1ZEhtODkyR25saVRsX0UtbkplclZ6ZGxHaDZpMFJ6T3RERzZaWnhDWUMzWVVWNjlfRnBaTFJ1Qlh0a0I4Z1AwZ3RvU3VxbzY3RVNDalgyWV9uSFVWNV8tQlowRGJqVjdKV2o4SDNEcVFCd200?oc=5",
-   "data": "2026-12-21T12:08:47.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 9,
    "marco": false,
    "avisado": false
   }
