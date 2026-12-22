@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T20:30:52.243Z",
+ "atualizado": "2026-12-22T20:48:35.682Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -50,6 +50,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "fhfvmb",
+   "titulo": "Dólar recua e Ibovespa cai mais de 1% enquanto reforma tributária é adiada para março de 2027",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeUExTG5jSzc4ZXc5cjFaalFhVTNXNE45M2ctMEdGbkdCOHJMN081YjR1bXJoNllyM0swMnB5OHFNSmNRR1JNclM0aURZWFk1OG9WdjJHeU5ZZ19ZakZaWmFJd25kM1NQaURwN1ZZNFlPT3QyM3V2Sll4ejJ0cXNpLUZnZ1VZZFcybkFwOA?oc=5",
+   "data": "2026-12-22T20:43:23.000Z",
+   "cat": "Lançamento",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "8sho61",
    "titulo": "Negociação de derivativos dispara 49% na B3 em novembro, puxada pelos juros",
@@ -1840,18 +1852,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1byxd3y",
-   "titulo": "Red Dead Redemption 2 bate recorde de jogadores na Steam após lançamento de GTA 6",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRnZXTUdQemlsY3lOaC1maHNHV3pWdjdQSjl4a1VyLWtpOV9qRGptd0JBR3VvNVNzOXZSbjExMjVMQXJOSHFUc2d3S3NHNkdUdk9OUUp6ckdzdWU1MW1oUklEYVBKVGhKeWpRODNEaVpGWHZvSy1lNktRaG1pWGRUc20zbWNQa19rbUlOUjN2YVV6QTdRVGdqOUNPMlh2R085S3ZEb0tNUlNkUXE2WC1JYWgtMnR5N0xVMXpaRkZ1TUFldkRUb3VhSFlNdF8?oc=5",
-   "data": "2026-12-21T12:19:09.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
