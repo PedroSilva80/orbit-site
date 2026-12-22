@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T12:30:34.367Z",
+ "atualizado": "2026-12-22T13:00:39.328Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ppapdt",
+   "titulo": "CEO da Nvidia pede desculpas a funcionários em meio a investigações e anuncia mudanças",
+   "fonte": "sentidohorario.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ3lVdnVhQnZsVnZ1WU1zVlJfRVZxaGRTWVRJTE5iMjZsNnRwZTVvVWgzaURsSnNidlRIWGFwWlpybVVfVWZNYjF1WTQ1LTRKbDNWZFRydXRDWU4taVFMbWhDNWNacHdZcklPczdYMmdzTEQ2ZlItbVRKTWFjSUkxWDdQWkJ6WDBYVGFRZlc3SWQtTk1YdmstWVN6NEFseFV4ajU5TTdkdTgyUTItd3pHb3R1aDdmWVpq?oc=5",
+   "data": "2026-12-22T12:51:33.000Z",
+   "cat": "Risco grave",
+   "empresa": "Nvidia",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "e045lj",
    "titulo": "Vale a pena voltar a jogar Path of Exile 2 com o lançamento da versão 1.0?",
@@ -1833,18 +1845,6 @@
    "data": "2026-12-21T00:44:00.000Z",
    "cat": "Mercado",
    "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1e3j5mu",
-   "titulo": "Nomad aponta alívio no Ibovespa com suporte de bancos e alta do petróleo Brent no fechamento",
-   "fonte": "Brasil Inovador",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbG1tY0Z6d3c5czVkWjh5TlROYlZUdWhORlRaTkVyRVVmSmhJR2ZqQ0hYeWk3QzRXNWJtT1RYN3VpSTFpMXB5cEVXY1QwYThMVkZFN2NJU2lpaUhQTUNDcVlOVGVlZG5pbTVjMDAxR0RVSExFOFVWLWljM0FUWTA1bWZpU3FiZ1JGQlhCeEhUeXVaSTc0RXdIbnZtRzBHcGhkbk15eGY3UkxobFlvcFFwV0xLNk85QUUxcUpVeVNHR0Q?oc=5",
-   "data": "2026-12-20T23:25:08.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
    "avisado": false
