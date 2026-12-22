@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T11:30:40.637Z",
+ "atualizado": "2026-12-22T12:30:34.367Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -42,6 +42,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "e045lj",
+   "titulo": "Vale a pena voltar a jogar Path of Exile 2 com o lançamento da versão 1.0?",
+   "fonte": "IGN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVlB4NlVuZWZHWmgwV0JaSGpwbkp1M1VST2V2amdLLUJCd0duN3UtZVNOX2Ywb1paSFJob3dJZUFVRkhjcFBEUWRuVWZ4VWJLaFpEWmJSbDZoT0tIVWtGRnBZLUZOOHJjRkJPMjFncWdPNGhaOWZrMDd4TWJvQVB5WmpKanFsLWE3Y052bzZZM0E0WUhUeldBYndhWDBpMS1qeFkxaGY4bmwwM1Q0?oc=5",
+   "data": "2026-12-22T11:43:48.000Z",
+   "cat": "Lançamento",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1f94910",
+   "titulo": "EMS conclui compra da Medley por R$ 3,5 bilhões; Hortolândia em destaque",
+   "fonte": "Portal Hortolândia",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYWlnenJHM3NVdmxSV0RuX3pFVF9zbkZVVGRxaVVRaGljYkhfUnBBZnJKcDZzWGxqZTQyRVctcV9WNXBxTjI3eDg4RDRMaU93UU1xU3B2V3BEOW1rUzlwTXlyMUxGVTI2ZXppTjVJV0VMNXdsUDMtWDFsc3JuNl84bGl0a1liUTNiZTV6UWVvYw?oc=5",
+   "data": "2026-12-22T11:28:58.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "3gvtu3",
    "titulo": "Pernod Ricard e Carlsberg apostam em IPOs na Índia com expansão do mercado de bebidas premium",
@@ -126,6 +150,18 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1797935442427
+  },
+  {
+   "id": "iuua5a",
+   "titulo": "Por que as empresas aceleraram a recompra de ações em 2026 e o que muda em 2027",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbzE5T1lKWkVRTTFwRmpOYUhvRTE4UjNxc3lJdnZkSWQ1X1hYOGRfbzJjUHBwOGpKRHhMTm02RHNMLW5aUWRSMl91SzFIeHA3ZmpZVUtqdko2eU1YeWg4cTI5UDRUdDM5bF9ueHFIVTZTRy1GdmlIRzA4OC1WYTBTVkZTRTZqLWM4cnJqdHhnMlRzSXNoTldSMmlyVW5YbFFjYWc?oc=5",
+   "data": "2026-12-22T10:00:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
   },
   {
    "id": "gl4tgv",
@@ -316,6 +352,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "wwvawi",
+   "titulo": "Anthropic lança novos modelos de IA após restrições ao Claude provocarem críticas",
+   "fonte": "O GLOBO",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUkdaQ2FsY1c3ZWxpd1E4MlZPdWhPalFNcENfTnNyRy00dnZzMHliSjYtb2dMYlJJZm1UeW94djc3ZmY5Y3lxOE9hLXFsRlBGRWsyMm5BWEN0dlJKdEREUUVNSjJzTEdrWl9iUV8wYlF1d1YtYVVfUXdOeDJfcllMWDFGeC1DT0VMQ0dJMWZPYTQyUXRNMXVTMkZVdUh2RHNXMlpXTzlxa1J2Sk40WGlBeTN3dkxqRm9jNWpxVTE3azVheXpnN2NvbHgxXzNmTDJRNFNCN1ZLaEQwTHBsMlh5X3VRQjdvUdIB9AFBVV95cUxNZGlpa1JZSWI1MzVvMm5GcjdvWEFNamJHMzdpR2liTDBmbE5pTkRWUEtkX05vMlFaNU5ST3p1bDBOYjM1c0F1X19maWRGck9tMjBiTTdlblpiRFJEbDM0d0J4T21keVhyQ1lIVFZzaDJHbEFXbEM0MTN1MjBhb0RJbVpGVS1jdjFoeEQxRWRYUUplcHVPYWJ4cFVtQ2RZbXpqd0VVSS0tSXFlVHVCYk80ZlVpX2gycXlLNVgxMmxyTlFVXzNPbGltY2Q5aXFSRFBfcWxBRm9ROFZNUDZvbFdzMVJ6bHUwellZSC1ZZF9oNGY5R0pN?oc=5",
+   "data": "2026-12-21T22:33:39.000Z",
+   "cat": "Lançamento",
+   "empresa": "Anthropic",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1798,54 +1846,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1e6bs2e",
-   "titulo": "Camada não oficial Vodka 0.8 para GTA VI no PC adiciona perfil para PS5 Pro e traz correções",
-   "fonte": "Notebookcheck.info",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSlBWdTNPcjFWWVljbDFyUElHYXFpLUNieTdPcTRZckkyTFVfeDkxMU9BeGVtS0RIUk1aXy1vQ0wteWZ3V1lPZHFaNTNzMF93MFpqSnJmUkszdVY5dnVYNGNOS1E4TDRnWDVJNHJHQVd0eDFPTDVFWTRuWVlHX1hJZldhc2V0VnVIQktLVGI3bkxQcHQ2SUtMbjVWSnAxTEg1N1Y1RnI3TF9BRm1FdmRMQ00yV0wzZkpJQ1dYRnB0dUJwa21XclVHcDVnSnEwd0tpQTdGYw?oc=5",
-   "data": "2026-12-20T23:04:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "14g5ex2",
-   "titulo": "Sideshow sugere parceria com Rockstar para figuras de GTA 6",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWHItSzZGNFlCMV9DTmpkc3pxXzVYaDJIcE5Cdk5HYWRjbnZuTC1HN0NsSHVDMmNOd0tucUotUkljUkphVXFmeTZFQTMzY3lpLXZETmNRMmQzaXlsUXVHZlRFVmZwVUl1M0pxak9ZY040VHRKLUdFaDMwMm95Z29QOGwxQk12bFQySFhzaks5NnlEdWt5TnlKczFR?oc=5",
-   "data": "2026-12-20T22:23:18.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "o87hrd",
-   "titulo": "Walid Al-Faraj dispara: João Félix vale o Al-Kholood inteiro",
-   "fonte": "Goal.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNekZURUNxakxGanJQcEFFaU92QnVpaloxdGdWa1lmby14V3RSZzhKaG9jQnNsTXBHZVRqcEl5c0VTZ0FPMUMxUFdNcWVCbnpabUl0UWhHVGxHQXFQQlpDek9LZ2dxWWQxaTJ2S09USks4UEN0SGZXbGJiaVNnSERkcFo0Y1BNcFg2U3JENTdKSU1seFVKanVialdhQ1dxLV8xVDRzYmlnSVpNLUc4Z2dWeS1JVjZfWUdS?oc=5",
-   "data": "2026-12-20T21:33:01.000Z",
-   "cat": "Movimento",
-   "empresa": "Vale",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "16nnafy",
-   "titulo": "Irã proíbe a comercialização de GTA VI por considerar o conteúdo inadequado",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUC1jLWZGMnNyRUEzN1VYRjNqUnlJUGZXX0JGNHREMV8wT0tIM1gxQ2xmT09obmpLT29pbnBQa1ZXUElER2I5MHZyekFXSW1qYmUwcFBzQTdpejZUaExWY1BrREFVdzdIWmY1R1hCSDg3VUpaLWFuMTUxQVd0RDVaejlLZ2NKTXoxQXViZmpMM3RJbUNoTmVZTW1oVWpGSUgtZmlER0V1U1ZmdTQ2cWtEcUR2alE2dU52ZlNGZzNTcmVsblV0ZlBLUXd3RDg5RWF5ak1vZmw1cDVoUzluckE?oc=5",
-   "data": "2026-12-20T20:20:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
