@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T06:00:40.292Z",
+ "atualizado": "2026-12-22T06:36:23.837Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -42,6 +42,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "3nxzch",
+   "titulo": "GTA VI ainda tem mistérios não revelados?",
+   "fonte": "MeuPlayStation",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16RXdlaWFvSXJtSFBUMENfanNYN09xZ3pJbVBvQnR2YkltZ3NEVjExTmRSUjA0aWlzcEcyU0JmVlgyazVEM1NrUVZQbm43bjRGODhyWVpjRl93bDk3X3RKQmM0V2dqZkJHVUFmb01zdzBKQUR5YjRyLWM3WQ?oc=5",
+   "data": "2026-12-22T06:31:04.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1rmuqpc",
+   "titulo": "Vivo lança Hub de Agentes com Google para ampliar inteligência artificial em PMEs brasileiras",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS2pTc05GNzhRUTFMaUFlRjAyb0FneVoxajd0N2J3Vjl0Z1lMdDZaZGwxTUY2Q29uM1pZR01EV2V4LVdVcVpza3dMODFvTUNoTU9QdlM3MEdBQS1JLVNpREFmeENic0NFZVQ1S2NHdG15UjFzQTNiUTBJUnhYdXpUaDJpSnEweHoxTGk4YTE0dXFMQkp4cnE3SEkyS2FQRnJUN0ZjUWlacVlFUnRhakU4Qk9IdTVhNFVHZ1pET1NuNG5Udw?oc=5",
+   "data": "2026-12-22T06:30:07.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "9k334x",
    "titulo": "Adiamento da Reforma Tributária pode custar quase um terço da folga do governo em relação ao centro da meta de 2027",
@@ -1825,30 +1849,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1797804041495
-  },
-  {
-   "id": "jl8kow",
-   "titulo": "Irã proíbe comercialização de GTA VI; entenda os motivos",
-   "fonte": "O Hoje",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcHVjTkNmUHh4VXJsSUp4TUd2aG5neW9uUjIxY1J1bGZMLVFyUjJHbGdPai1yb2ZidFFMUk5mdHBXbUxxVUdtQ0FzRDlhTzFNZmhWTkZ4V3M4dzNndGl2RmgxWnFwR05sSG0tZ2N4ZFJRb3p2czdKbF9FUG9BaWRTbTF2NkJKZWNidXFNc1R3?oc=5",
-   "data": "2026-12-20T17:30:29.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13dfeic",
-   "titulo": "\"Bitcoin apresenta uma das maiores oportunidades de compra da história\", diz Stratety sinalizando nova compra de Bitcoin",
-   "fonte": "BitNotícias",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1c3l4WUpmOWVvdjM2Wnlwc0FfaFFhb2t0VmFEYmxRVzQ2S2dFanY3Y0NvbGEydGRjZE13YVlsMnNYTHhiSm15eU8zb1ZvaTlVdTNmeFFQdTRCeE9Ba3FMUTVUN1RYaHZETGREWEVCMnlzR0ZkQU5Bc3E5OUE4QQ?oc=5",
-   "data": "2026-12-20T17:23:47.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
