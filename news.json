@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T21:30:34.081Z",
+ "atualizado": "2026-12-22T22:00:39.966Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -50,6 +50,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "e0kqyv",
+   "titulo": "Ibovespa cede à pressão de NY e fecha em queda na véspera de IPCA-15; dólar cai a R$ 5,65",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNR2RjSmJQUXFybE1TNDJtVkJTTFlyZXNyX2w4STZXOEZwNWxnZUN6ODRCbnc4dmszdUtfcFkwYVdYT1oxT3l0aWo0NWpXOTBXM09NakJDUXE1MUF5VUF2WVlsaw?oc=5",
+   "data": "2026-12-22T21:33:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "uyxtb0",
+   "titulo": "Ibovespa interrompe sequência de altas, com cautela externa e expectativa por indicadores de inflação",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcTgtekZXN09UeHhoUE1xRjdzU1RLYnFwZGM4QlctRzVXek0tVmVhZzNIeGtXNllQU1pPQkh6WEdlaFNvUU9fVTdGVlZkaDNWdFc3cTBKcHFlN25JRFlyWnVqeFNibWtVa3hSdGlody1TUUZGMjBXNVlOT2xUYTBlemlXSWF2cnJqaUdWUlRsY05jeVJCaUh6czZVLUxWM0t6ZS1oTWFwamZlaTZqazdwakNHbDgzcS1GSXlaaFZHeVZuRUxNRjFnRWhJR3VmTGFUdVE?oc=5",
+   "data": "2026-12-22T21:30:28.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1ji8mli",
    "titulo": "HCLTech lança Centro de Fábrica de IA com AMD",
@@ -119,6 +143,18 @@
    "cat": "Mercado",
    "empresa": "Meta",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "gaqki5",
+   "titulo": "E se a Selic cair antes do previsto em 2027? Veja as 3 ações que o Itaú BBA recomenda",
+   "fonte": "Valor Investe",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVjc1aXZrQWVxV0EwMjBhNTFtZGh0MGdtcWRTYlhlNmI0RzJLMEpSeTBNajU1WEwxU1lqUDNzUGtScFJhdTJmOFoxSEs2UXZYdW1FVFJsRlYxUUwxb0NhZkN1dUZhR1d4RmVMT3d4RUpQdlNyeGRXaEJHWnBSMEg5VG1PeVpyZVcwc1ZqclFKNldTTkZCUmNzY2c0Tm5nc0ROSFpyWG00UExRZXkxenF3WjlhZWJXNUlFRHV6VnBMUDMyUlhmeHJXTTB3NHJTakF1Z0l0eTVOczN0NngzLVZYUldQOFNESkcyaFBLZjd3WDFuNW1kVlhZ0gGGAkFVX3lxTE8yaDlSNjlQRW5Ka0tmSmpoWlV5Um02b2JyZVBJN0RBZTVXRUZzUkVZUkJWbERBZndoS19VMnlSN1ZGakVfb2dTVWcxa2pfZ2pHcjBJRlo0MlA1aVdOMllkdXdiYnJ6V2QxRkhPLXoyQkg1YnR2dElDclRJT1lyT010WHlXZm1FQUFxc0RJejFBWUVaN0pNVFRPNkZ1MmlvcHlhUXFKOWRDN3B5MUVxQWJ4d1RUN1JlNjBhRGw4UGJ4VnYxM1lEUEFsYXRIbTFmTGUwcHVpcFNPVnFaM0V2LXZ3SDlVMVYwWFFKb2VMaGZpZ3QyYTFUNHhxZWZvSUw1d3hvcHJQSHc?oc=5",
+   "data": "2026-12-22T19:13:46.000Z",
+   "cat": "Mercado",
+   "empresa": "Itaú",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -239,6 +275,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1oco9d6",
+   "titulo": "AAR conclui a aquisição de 65% do controle da MRO Holdings, com valor implícito da empresa de US$ 4,0 bilhões",
+   "fonte": "Avi-Go",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PbE5jeFVKTHpYZC1PVk1mdVhaSDJNYkR6bmdNSndPRmQyMEszalZJbzZJaDFzTXkxcXA0VFprLWx3eENXTHhENGt4dkFvT1ZaRFVFU2xpR0xYalJKcGxIU1ZMWURZR0FMU1lMWGJ2TkZBNXJySEppajBxSXFmUQ?oc=5",
+   "data": "2026-12-22T16:39:21.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -1804,54 +1852,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1gbnlna",
-   "titulo": "Ibovespa abre em alta com Focus e adiamento da reforma tributária no radar",
-   "fonte": "TradeMap",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PQ0tYWG1nZmZ1ZXBrZFZRU1RpR01NS18tOU9IWm5oNUVvRUYxSGF5V2dORE9pOUlWZXBadDV5SzRPZS1ERk1VSVFNZUN6b19YcHBwU1BLeHY?oc=5",
-   "data": "2026-12-21T13:15:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "6rsyak",
-   "titulo": "Casas Bahia tem prejuízo bilionário no 3T, abre caminho para rivais e BHIA3 cai forte",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ2pyc3ZxVThCS2NyeDFncEhIZ2V4RlpnUFQxa2dyQW1XUFRwdHoySE1veXNkc0o5aE5OZ3Q2UGF3NDVkT3BWVWdsc3E5VklGUFNMRDhjdzc4VVlRZVQtekN1X2huTGt6eFhaa2lDd0Q4alFWSS1mRW10enkxN3ZJdjc1STNNVkdKdExsODFPODBfVzd2eEZuTVZhWXM1Q1pYQnVPV0FadVJycGNLdjhuWWZJQnJIZ05aRTBNSDdOUWpWbDVMa1ZB0gHMAUFVX3lxTFBmcy1SMmFvVzF0am41UnlqYTV1eFpUYlJ4cnlYSFRmM2V4N2kzU0R0YmVoanFaXzBJeVR4eElmRXJRei13R0FsN2hyU19rUldPdk5CYUFuTTFOT3NaOExyeHRBaW40ZnVSWXo5MTk4T3VGbGY3c0xwRlVLbFE0Qk5Ja2YtdDBCbURtZko1X1hDM1VSSzJ5ajNteUpNQW13WTlMUl9OeFF1WjJLS3EyRkJRM0tGMDRsM05RZERIczM4MkZoNlg0ZHYyZnl0WA?oc=5",
-   "data": "2026-12-21T13:14:34.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1l2oj8v",
-   "titulo": "Rômulo Mendonça vence liminar e proíbe Amazon de usar sua imagem e voz em publicidade",
-   "fonte": "Jornal de Brasília",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN3UydWh4cTJhaFNZbTNXV0FSeE8yeDZITi1nN1ZtQkljZWg0bjAydnk4bFlRblZIaW40T3lSZ2kwcDJheG1FZG9wU1NkUzdvSldzODVWbjV2T0ZTZnpXQUxPT0FTcFQ5OTdOQjhpSkd1RzRnYUZlYkFORTNJZl8xeWRVSDA5Wk5QeWc3WnRqMnRJYm1GQzJValNHTDRnU0RvWWVvM3dtdWRXX0hPeWYxUml6QmZla3d2MHFTZ2ltYzdHV3pjTzZKNWJxTEN1eEtCSU1kd0pkd2RuamRBMEM4?oc=5",
-   "data": "2026-12-21T13:08:48.000Z",
-   "cat": "Regulação",
-   "empresa": "Amazon",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "zktvyw",
-   "titulo": "A ação da Anthropic dispara no Nasdaq 100: por que pode recuar",
-   "fonte": "Invezz",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTVBYS2x1WW4yclczNm9BNGtiNTN2TU5hYlNDY2VJcHhjS3d6d1ZxLXZ3dnJJbEdZUWJ1QzZxQ3dxNVJtbmp2MXFIYkF1Z05qN2cyWnZ0bzZ2Zk03WFlwRkVDVXo4MGNzT09VUnkwcWlRSVVYTzYzWmJZTE9WTUNGUTFVMWFTVC1iNHdmeG82M3RwaW1nZkxWRmlTSTdBSjZaempOQnZwZw?oc=5",
-   "data": "2026-12-21T13:06:55.000Z",
-   "cat": "Movimento",
-   "empresa": "Anthropic",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
