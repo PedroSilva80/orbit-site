@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T14:30:37.560Z",
+ "atualizado": "2026-12-22T15:00:40.812Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -43,6 +43,42 @@
  ],
  "itens": [
   {
+   "id": "bvxgu0",
+   "titulo": "Nvidia desaba 5% com lei de exportações de chips para China e pesa em NY",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMXBSbldhMk5iSkwxVmZwV0tDYmRDSWhvOVMyd2lybEN4WjI4Y2l6T2tNM0hxVzJPbGJ1UzFQVEVRYVE1T3JIVU1aN29VQWJ5M0xIenJKVHpibk5GTkpkUEh1aGRTTUlTRTd5aFJtQ19ETjFwaW9jR2p6N1lQMWhEVFdQRkk3Z29BbGRsd1dJY3NTSjFnNU5nMTYzaEQ4MElVa2NyU21ic2NUVGRDSk5FNVZ3NzFSUTZnelgtNHE0UDVWM3NxUW9JWkhVbUtDeWpUZTdxWkdPanI?oc=5",
+   "data": "2026-12-22T14:49:35.000Z",
+   "cat": "Movimento",
+   "empresa": "Nvidia",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "azjxm6",
+   "titulo": "Ibovespa recua 1,3% com pressão de Vale e bancos; petróleo sobe mais de 3% e dólar avança",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSE5PWGVZV0tiU1g3U2UwbGVCQXNEN1NMMUIwVlZ1U19XdTlZSnN4UUxOMEROVWpQUWxUbTVhcHJSLXZIZW55OGQ4X1FsOHZJNjBsNmlfRmxXckd6bVNaaXZtci0wMGJ1LUNWTXhKSUwwa2pqUVR0OGthbDNjanlfdlIzcEJJSE0yZ082MEYzZVhQX3ViLUdaag?oc=5",
+   "data": "2026-12-22T14:37:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "6h0p9q",
+   "titulo": "Menino ou menina? GTA VI está sendo jogado em um teste de gravidez",
+   "fonte": "MeuPlayStation",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFZ08wX05iZXlLYzdsNUNKcXY2RTB1LVVzSmF4TXEzc0M1cTZXTEptVDFfMHlqNnI4eGdFalduMDZvLU9oRy1mdDFNYjJwMDFvQ0xIdEdzSWJTa1lMekhtZUFuaWdhdFZ3QnFxZFZPdlRxRlFzWEpZWTJKRmQ?oc=5",
+   "data": "2026-12-22T14:34:58.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1ojnnbh",
    "titulo": "'Alma Selvagem 2' investiga crise climática e perda de habitats pelo mundo",
    "fonte": "Folha de S.Paulo",
@@ -51,6 +87,18 @@
    "cat": "Risco grave",
    "empresa": "",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1djn589",
+   "titulo": "Bezerro bate recorde de preço em SP e exige 9 arrobas de boi gordo para reposição; B3 sinaliza possibilidade de melhora",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XaEpjNUhjQXcwUlV5RmhpbThKWmxPQWVUV3N5UjVvR293alRMdXNQLUY4c2pUcTR2cmpybXRqcUZtMlcyTmNjOWFidmhseXk3NkJHMWJ4SnoxeVhTanZJQWEzZkhFUHY4cFNVcUpVWXJpX2NT?oc=5",
+   "data": "2026-12-22T14:07:56.000Z",
+   "cat": "Movimento",
+   "empresa": "B3",
+   "score": 5,
    "marco": false,
    "avisado": false
   },
@@ -353,7 +401,8 @@
    "empresa": "OpenAI",
    "score": 9,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1797951640812
   },
   {
    "id": "1315kqr",
@@ -1796,56 +1845,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "kye0dx",
-   "titulo": "GM compra a fábrica do Ceará que monta Spark EUV e Captiva e prevê mais R$ 1,4 bilhão",
-   "fonte": "A Crítica de Campo Grande",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMWx1S2dVd3JwaGprbmNDdHNLc2dqcHZYQ3kwMUs4ZUItdTVHc0JZT1cxWXludFA5RmJjZjY0ZE8xamFFazBWbmV6SWNUZDI5UERYM3pwRmM5ZEhhaE5RSnRrUnl0YUZSLWlGc3J6ZWUzR2xvS1VWM0pSaEhiZmw1MEMtWFQ5N3NVZ2JGSmhn?oc=5",
-   "data": "2026-12-21T09:17:21.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1c8k9m9",
-   "titulo": "Midway, do grupo Guararapes, busca pistas de fraude no consignado pelo Google Street View | Inovação",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcG1sd1lad3BualZSc25qcktXZXBOX0o0OXB3QzNUS2lRa2tfN21NaDYxem1vZjRjSnpTNjFKZHhlVWlLY1F1UUJHczZ3aUpLX1NjODFjbHNKQ0kxbklzSmwxR1NuSTNaVXJGcDVKSHFWMENZZjhRaWZzdDBfV1hSRERyYW5UXy1aeGVUYndlTjdUNnB1Mng5ZVN1emVJanRNWVhVYVVUcmNWMjRvTWYxOVdaRm5lZXFkQ3VqX08wR0ZaQVhkOHVmd1RWOU9aSWxDSXVEb3RaS1FXcW5McHc?oc=5",
-   "data": "2026-12-21T09:00:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Google",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797876038221
-  },
-  {
-   "id": "1bmrln6",
-   "titulo": "Pressão de financiamento da OpenAI aumenta: como o aperto nos termos de empréstimo afetará o IPO?",
-   "fonte": "TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZGxYT3l6ZzFmNjFWQUN1bmFmRk1hUk9sRmVObGRIc2F6anZucnlmdUxzZTZyZERnTGozbU91NWdNZXZIRXRvUFhyMlI1UDRseWQ4R2VDWTk4T2lUcGg3dVp6WHN1RlFHZFJFbkZsRkJOYThWS1A5MmtOSkE4TlFfeU01M3hwbzlQYmZsdkxCazlfVUU2UG5fa0x2MmRnaWdmSTBLb1B5Y1FjWjZDVG9Hc2VtM0dsMWN0MzBmVUg3WGxEb2xucGdyRmZDQQ?oc=5",
-   "data": "2026-12-21T08:36:06.000Z",
-   "cat": "IPO",
-   "empresa": "OpenAI",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797849035467
-  },
-  {
-   "id": "1vq75wm",
-   "titulo": "Série de investigação da Netflix tem 5 episódios para segunda (21/12)",
-   "fonte": "A TARDE",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbXhaN0ZoakVteFZjMmp2aDZPNUJuTUFDbUpPUkthMm1ZaHpVS3lRcGQ0enBPSkwzUHplcHM5NnVaSnloQUFVOWtrYnR2WlVZUS16eWRvZGI2WDJ3S1I3bV8yRFR6dE9ETnh0NHE5Q3hVUWxvcmllT3RKcGJfbWg1SU9Lb0xCcFdiN1lwc1N0dlV3VXpZY29oM3ZIM2dNaUgxcEY4enRja29NTGfSAbMBQVVfeXFMUGd4d3YtaU40TDBzWFp1cTE4d252Z3ZkZmZCSmtnMkNvOXMxSHRRTnRwQm1mVVVuLUJlRVFrZnVEOFAzbEE0eDV5YzMwbEs3ZURPeDRIUnZkMHo2ZURDR2xmeVNCV0h3TGg4Vm4zb2Vja0xvMFBNSUxuUUl6el8xTFNmTVI2Ty10Y013Wkp1dU9Qcm1iMkJ5ZkE5b0c5cnNKZGlqTFhrYXV0a0FZeHIxMEJnblU?oc=5",
-   "data": "2026-12-21T08:32:12.000Z",
-   "cat": "Risco grave",
-   "empresa": "Netflix",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
