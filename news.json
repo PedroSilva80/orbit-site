@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T07:00:38.329Z",
+ "atualizado": "2026-12-22T08:00:46.672Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -42,6 +42,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1qmof02",
+   "titulo": "Strategy amarga prejuízo de US$ 26 bi com Bitcoin: por que continua comprando?",
+   "fonte": "Invezz",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXRIMzc2LTdvT1RBNWk3X0RWSjFtUFdKTk9sU3NrTE0xQkFHZ0ZTZlI2dExId3QtaGVyUnJ5aDRDSmJxMXprRjFidGppZWd2QVFibVFHaTVJVzNtN1RuVGdVTUdzR25aQ0h1N3NnSUNLZG9nRVd5NTRhdmVnMnFUbHRvVWEtUExKM1Vvb1VQWUJ6SmpzTm53M0UwYW5BSXVzWkRCUDAzdnQxRWR0MFpENUxZeVRXcHdpVndfNHRDbGNKZw?oc=5",
+   "data": "2026-12-22T07:54:06.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "10dmt2g",
+   "titulo": "Nikkei do Japão reverte ganhos com queda da SoftBank por preocupações com IPO da OpenAI",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BOVVRUDRxVEtXbXdyb256VS1nWnVoZzZSWmY1NmJna3YxTGs3a2I4STFOa29VZzhPZ3ZjX28ydzFpcGlHc29vUDRpYlVSVm5IVy0xMHhadm8zUmUyS1ppYm5FMnNlNDBDc2F0LU9IcmpVMXA5cmdF?oc=5",
+   "data": "2026-12-22T07:30:00.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1315kqr",
    "titulo": "Ações da Tamron despencam 17% após Sony desistir de negociar aquisição",
@@ -1822,30 +1846,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "zade7a",
-   "titulo": "Fãs usam IA para rodar GTA VI no PC antes do lançamento oficial",
-   "fonte": "Olhar Digital",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWlI0VTlPQ0d0TGw0X3J4RzZUdWUwY3QtQmtQM0pPcFFvT3RZUHhmaTIzWEJPV2xXb0VaTFZBOWxDXzVDb1VoX0VoeWhibjEzMFdhdC1MQkYtRVFCSk9sRm5xaU1lRXZJZWphMC12c2ZJMXJfeFdsSElJdUIwLXpzaFhwYTRpeHh0WUlpanV4N3hDeW1EYXVma0F2anJPTHIzMGI0Ym5hSFNmUmJMa25UNjQtbDZ3WTZPcWE5Vg?oc=5",
-   "data": "2026-12-20T18:04:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1gsddru",
-   "titulo": "Irã proíbe GTA VI por violência e conteúdo adulto",
-   "fonte": "Portal do Marcos Santos",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpVzhpbjBKYzNhdm9iMGhOVDRRS25LZER0a3R3aXNrZmpNYzJ1S2J2eEpFaHVFbXIzY2dEc1I4dFpkbkEzQ3dCQ0FNUWlVVTRwOVoxRlV3YWxYcVlZNld4Qm5hVm9hMk1WRW9KNEpjWTluMEppLVE?oc=5",
-   "data": "2026-12-20T18:00:21.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
