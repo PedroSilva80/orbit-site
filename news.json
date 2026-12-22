@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T21:00:38.456Z",
+ "atualizado": "2026-12-22T21:30:34.081Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -50,6 +50,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ji8mli",
+   "titulo": "HCLTech lança Centro de Fábrica de IA com AMD",
+   "fonte": "PR Newswire",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ0lJdHM0TG1NQzZJT25wZFg5VUc2Y2tiSWlucjN4NlBGUEdyWXpXZkozRVNPZG9hN0Q2WlpvT2VqbS14VW81aEJtRDlIeEJ6ZW95X1ZUOEt3T3hqQURoQ3RkejZncmd4andrcFNvVk5ldTNNYWtmTHdPTldMcTA5TkU4U0c1R1FtX3Y2WjdicWxudzFaUC1SUENjWmQ1Vm1QeGRfd0RBb0Q1UTBWUEZ5X0swTWRfeV94Y1E?oc=5",
+   "data": "2026-12-22T20:56:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "AMD",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "fhfvmb",
    "titulo": "Dólar recua e Ibovespa cai mais de 1% enquanto reforma tributária é adiada para março de 2027",
@@ -1840,18 +1852,6 @@
    "cat": "Movimento",
    "empresa": "Anthropic",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "dh3e2m",
-   "titulo": "Meta lança Muse Glimmer 1.5, um modelo aberto que corre num único GPU",
-   "fonte": "TechBit",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VbzhpM0kyZy11LWFPVXJFZUozLW53SEhMd2FnbnF6cnFXQ0paZkxtVlQ1X3ZiS19KVDE5bzR0S1lVSUZmbm5tYmpvQV95RUJKZGdtMlRUSURGdjhYbEc0WWdxa0Nwdw?oc=5",
-   "data": "2026-12-21T12:53:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
