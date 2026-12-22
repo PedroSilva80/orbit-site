@@ -642,6 +642,8 @@
         var lim = !aberto ? 20 * 36e5 : force ? 20 * 60e3 : posT[t] ? 35 * 60e3 : 100 * 60e3;
         if (e && e.d && e.d.closes && Date.now() - e.ts < lim && (!disk[t] || e.ts >= disk[t].ts)) { cache[t] = e.d; disk[t] = { ts:e.ts, d:e.d }; return; }
         var dk = disk[t];
+        // Com o servidor ligado, o painel NAO consulta a brapi: usa so as cotacoes que o servidor ja buscou (economiza a cota gratis).
+        if (S.ghTok) { if (e && e.d && e.d.closes) { cache[t] = e.d; disk[t] = { ts:e.ts, d:e.d }; } else if (dk && dk.d) cache[t] = dk.d; return; }
         if (!force && dk && dk.d && dk.d.closes && Date.now() - dk.ts < (aberto ? TTL : 20 * 36e5)) cache[t] = dk.d; else faltam.push(t);
       });
       for (var i = 0; i < faltam.length; i++) {
