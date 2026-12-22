@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T01:00:38.641Z",
+ "atualizado": "2026-12-22T01:30:43.707Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -50,6 +50,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "14ribry",
+   "titulo": "China — Brasil: compra da Serra Verde por empresa americana redireciona exportações de terras raras de Minaçu",
+   "fonte": "Prensa Mercosur",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNEFnMVdwVFplNERUNnlxMUduNEJQSXRic05tM09UaUg5eGVyZERtTGoyQkk5bEd6eHVSMnZsMkI2ZGxJb1NBVHFlUDV5NGQ5amhfTnFsOUFmb3JnREtFOXNRVVdMV3VKWlFaZHM0bC0zRnAtTjltWGo3N3ZIU0VzWmcxZTVHQVI0djlndmJHaG1rckVhcWZaYVlsWTd4SzdUNFJlVk1WQzVrZnNvVENhQW9MNy1aWWhnR0Q3OTRDMzlMS2VIbUw2UjBqQ0ZWWXNMdnE5M2RWdHp5aHdnWFE?oc=5",
+   "data": "2026-12-22T01:05:37.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ng303j",
+   "titulo": "Prio, PetroChina, TotalEnergies y ExxonMobil ganan subasta de cargamentos de petróleo en Brasil",
+   "fonte": "Jornal Portuário",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSlh6WWNwYkVmUjhjVzhNWjlBN25vZEJxay12UElRQkJIUlhYRnQtUXZFS25BUk1rdEZhX1ZlUXRsQi1JRV9mNFRhUERjTDB2cVNZbnRyTExNMXExdnpYSUplUWtCX3p0QXhDZGtuV3hZWThRbEVpMm9Zazl4YWF3UEZ1Ui1iblcxOWIyaFlPUVEzLXZhallvMWJfckRHalUzRFRDbGVBWjFuNEN4YW1mM20zVmc1U0puMENVbzQtMGx6ZXF6VmNHNVhDM1ZyZw?oc=5",
+   "data": "2026-12-22T00:21:55.000Z",
+   "cat": "Mercado",
+   "empresa": "PRIO",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1jhzr8g",
    "titulo": "Bradesco (BBDC4): lucro dispara, mas inadimplência ameaça recuperação das ações",
@@ -1831,30 +1855,6 @@
    "cat": "Risco grave",
    "empresa": "Vale",
    "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "j44ohr",
-   "titulo": "IA favorece ciberataques, alerta CEO da Microsoft",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWGZFSENFVTZYR2ROekNBcmNRY1E0aDRMSmVsNHRCZ1E0UWgwN3Z1MlpGTXExUTFXV2FRbVRkYl9WNk9Hbmc4TjdDMmxtQTIxdXNrVUdnQ0swWW9RRG1mWjZkdm8tT1I2dUktQzZwRHZoSGk5bzZBelVTdDk3MTVVTmFGeXN1RmUxNHdtRF9hd1ROSmM4ZGw4SGx1Zw?oc=5",
-   "data": "2026-12-20T16:49:50.000Z",
-   "cat": "Risco grave",
-   "empresa": "Microsoft",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1bbsitf",
-   "titulo": "Como o King Gizzard & the Lizard Wizard foi parar em “GTA VI”",
-   "fonte": "Igor Miranda",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNHBEVnh6a3czTFJjNW1NNUM0cXdRLTBfakk5Z1ZIbmVLclNXNERodndzTzZJMm8yR2d4UlhKRTJNTjY0emlHRmFTVWNHNUgySFRtZU5ORFA0eFRpT190cWZCczRqWGVVTmF2ZVZ3RDdVRDNfcFVhb2FkdHljamV2bGJzSQ?oc=5",
-   "data": "2026-12-20T16:40:29.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
