@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T09:00:53.645Z",
+ "atualizado": "2026-12-22T09:30:51.237Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "gl4tgv",
+   "titulo": "Por que corte de juros e revisão da meta de inflação são prioritárias para economia brasileira em 2027",
+   "fonte": "Brasil de Fato",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWmh6MGFzUE9hMU8wM2dmeXAxOWtnckI1bm5ES0hSNWs4N2hVdVptU2dWRGs4TVdqYTZuQl9JNTJkc1N5SnBQcXM2ZmZEbEVHQ1h6Znc5aUpOTjRUeWptZ2NvNENpcldqU0xpMHA4ZURrYmtJYjFEYnlxZUN6NnQxczJReXMtRlZSTm5PbmZITEFwSURYS2RUSGZKTGhqa01Zd19QS0M3ZFNPXzIwWkJYSkYtNjBuZEd2QWp6V3RXWnpfX3J4T1lFLTU4NldIejFnMWRaaG92V2lVcXRTRVU4?oc=5",
+   "data": "2026-12-22T09:00:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "sn4kdm",
    "titulo": "SAP negocia compra da Pigment por cerca de US$ 3 bilhões",
@@ -362,6 +374,18 @@
    "data": "2026-12-21T19:54:00.000Z",
    "cat": "Lançamento",
    "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1s9ueey",
+   "titulo": "Anthropic lança novos modelos de IA com travas de segurança",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUUgtd0xPSERFTm1mWGY4WEhlVGFQajRvdnRrMmpjd014akJLSENEM1dtTHZYaGsxZkRhUFhEVXc1bGJ3ZTJPVXAyYmhaTDYxRGhSMzZJSFBfWDdkaTR1TFdHd0U0TkxETlRGZm9sZE1NclB6bEo2RE9GVEFVYjdzV3ljZXVHaUVxYWh6R3pLaXNhVHhaZ1Rvb3E4aw?oc=5",
+   "data": "2026-12-21T19:49:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Anthropic",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1820,30 +1844,6 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ1N1T0JDN2ppZ2tkMmVjRExKZmdDcUtNQTczM2liRzNhd05fbDZsS2s3Q0tCZVdoNVVWR2Y3dFM5YTc4b1QxUnc1TTNuZTVUVFFtc2FzX0JiVG9WWHBvendCT0pJOWl3TURLM3FJeTZqemRueUlLT0FxY08zVzBIMnVvYWFvQkhHaUFKdHlaaFZKUlJWN3p6LUhzcndEQWdtaGx5OGo4QVh2azdVWm0xVFEzbEbSAboBQVVfeXFMT1U1ZzhJRjM2c3dycDc1TVpKNFB3WVYwYTFFVk9iX1c2VHNSVDZWNV9oNUZNTUYxUDJDdUVHWnRucmM0TkZHOUhIREc1TktOTXFqQ1Nsd0hLSHd2Uk1PczlLRGhTVUw0Z0pOMDlUMklIRU9lQ0VKeVR2c3F1NEJUcHFUaFktdTREdDFVakQ0Ukw5UGFUalhhQVpvSTV3SGpTdzBraGthTm9XeHU1WDhXaGFIYmFBcjlwemRn?oc=5",
    "data": "2026-12-20T19:41:00.000Z",
    "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17dhomt",
-   "titulo": "Petrobras deve retirar nove plataformas de extração de petróleo do Ceará",
-   "fonte": "Diário do Nordeste",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb1V0aGlMTVRVT1FDWmhGLTRMcFhVU2d4MDBhS1FfZUxYd051UUJKVFRWcjE3dzI5LWNkVGdsY3BLYnNfQnozYVRqYlNIU0dVQXJoSGhIc0x6anpSS1VzbjVZMm9naFJ2STRtTUlQNkowWjg0VXZxZDU2SXVvR3BfTUdkakJaVzM1R1BCNGJGREZtakVOTWMwUUtqVnRYek5yWDFScS1HVTR0QWMwSkswaXR1NmoxTllITExOSTNieW1YUWZtOWVqRm9EYmhfbnlL?oc=5",
-   "data": "2026-12-20T19:00:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1jqwslv",
-   "titulo": "Irmãos Batista, da JBS, querem comprar o SBT da família de Silvio Santos após aquisição de outra emissora de TV",
-   "fonte": "Portal Tempo Novo",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb2o1RXdLb3g3emFSRVZJSVlsVXYyeGx4a3I3d0dUNUtNc2N5a3FYekxfOGxaT01fb3d2TGpTMHNnUWk2US1XQ09xeVFKT0p1TlJpMW9uSHFWTGQyTG1OX2pTcEE4TlJPMHR4ZGFweC1pZ0ZwS1ZOb2kzVXBRMGJNUm1IMzM?oc=5",
-   "data": "2026-12-20T18:48:00.000Z",
-   "cat": "Corporativo",
    "empresa": "",
    "score": 4,
    "marco": false,
