@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T18:30:40.702Z",
+ "atualizado": "2026-12-22T19:30:45.500Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -50,6 +50,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "126hhkm",
+   "titulo": "Rockstar explica o retorno de Niko Bellic em GTA 6",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWnk3UzNsY2NWNGhGWnAwZzVBZnBWNGlVMUtmdVBzd2tCUTJhNWhRSkE0TXI3TkJ5dmF3Sm9WM0pOek1Ma19oNTRQMVU5Q2Vla2RKeHNDM1B3RlFQQ05nV3F3S1BUd1dHbTNLaFlpUU5wYWhGRjlhS3N3SmFhTjU4dTBBbE1BZ3dXWnNsQ2pB?oc=5",
+   "data": "2026-12-22T19:25:42.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1o3mnph",
+   "titulo": "IPCA deve fechar 2027 em 5,1%, acima do teto da meta, diz o BC",
+   "fonte": "Agora RN",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lb2VnTUh6akVyOC0wY0FjcTVRdi1iLTFuWFRnMk05V0tzUWRaNUVSR1gyQ2czbGVYVUdLM2tuOHAyandtZjc3bWJZT0NVSGh1TkJPeFVjU2w0N2w4YzRtZVZaSjhoaXZlajNObVlHUTdYWlJyYVE?oc=5",
+   "data": "2026-12-22T19:18:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "t72eem",
    "titulo": "Lucro por ação do Ibovespa em 2026 cai para 21.193 pontos",
@@ -1828,30 +1852,6 @@
    "cat": "IPO",
    "empresa": "Anthropic",
    "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1jw9ehs",
-   "titulo": "Ibovespa Futuro recua com inflação dos EUA e reforma tributária no radar",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZzhqYUFEdnlnaUthek5Zd1MxM25xel82NmRjWWZ6cThCUC10UXAwVGxKdTBLVjFEWkU0MHk1MlZ0Yy1TdEZYeThNdWt6S2dPZjJCbXVpcXhiVlFYUmFmTTR6NTZXcUNZQjBSdEtqVm1lZEF0NjVXRWUxTVNwQzhNbXRaS0ZXWkdBSWEyQ0JrNGhJQ1F4RkNFZ3BCR2dyR2F2aFVEa2YwVEU2QW5YMmNzR9IBtgFBVV95cUxNeHdoMWVaeG5hTF9vU1czM0xaS2FkTjA0RElrR2FweXFLV0FycFpmRkljWmV4SXdPR0NBUmF3SzBVUzJNZWpiTWdXSks5eWdhUHhKbmdhcnYzZ2p3SjdKaGJNOGJFTjFTS05vRDZDOG9Qak1zbHFoM25xTERpcE5WRmFrM1dlVnF6bnJYMDdIS2pXSEdMRmJaemh4X1Q3Ni01YlhJRU5mcGVwSE9LWkd2S3dqbFZuQQ?oc=5",
-   "data": "2026-12-21T12:07:01.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1lid4l1",
-   "titulo": "Boletim Focus: previsão para os juros em 2027 cai, apesar da piora nas expectativas de inflação",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMW1zWFk1LTRqNGIwUnVfSlI3aFFUYmoxRjVvSEVhaUNFNXU5THNOQ3huMVVZZVFnelVVRlJPNXdnTExIS3ZIaW03aU1vOUFkNzV0S2xuQnpsRW9ZS0dJcWdWSWJWZG4wbWhhSk10NGFvTER4LW5YYV9ibjZsTFdKc2NoZHVOTWVpUWtITV9LNUU5c1ZuTjB5aHhlaENQTXJCaUo0WGtNWFNNMmYtR0N6NktqTE9qbFBVaUt1THk2c3RYdnhlelR4bmhoaDRqbzZRZXN1V3lOLU1DMF9VbWpqeTFJcnVkaWfSAewBQVVfeXFMT0tSOWVUOWgzNjhBNWhMNElpVGVTME9UV3RzSE9mSmxvWVlZdnNqU3dDWkVFMVZTY3cyVVE1VkZiZXdrWHRBWGhib2pnbWN6OElDcFVPcGpVNUt5cFJ0SjMxU3UzX0hvZW9hMC1WRUpNZ25jQjB3ajJKcGx5cDk2OVQ2Uldfa3lLUEI3NF9nLW1NcGxiaFkzeTNvNWlsaGJublFLTVBvUHM5bk10ZEVBUFFJdkRkdWxPYy1FZ2F5SXNFN2pVZU56TFdXcGVFc1dFOEgwX29RXzJRcGxpMGNQOWU5Wm5qVTFTQmV5dXQ?oc=5",
-   "data": "2026-12-21T12:04:32.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
