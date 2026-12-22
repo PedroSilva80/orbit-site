@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T00:30:33.346Z",
+ "atualizado": "2026-12-22T01:00:38.641Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-02": 1796205631589,
@@ -719,6 +719,18 @@
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaFo3eEI2czNGQlhfc0s0enowMmxHMWJ2b0pwaXB2UzRHT2dQUUMtVEViYVFaeDZmQndDNEw2Tk1mSnFHNXFla3lBbVpkLXpVbUM5YjV1bUw1MG43ejJNZVIyVVVSTEJhc2x2alVXUDViOGkybkJlX0ZaWWIzeHhMMnpuaEdlTGdaYjBzQzVZSU1kNkY0aXcw?oc=5",
    "data": "2026-12-21T15:02:57.000Z",
    "cat": "Resultado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1pw2lx9",
+   "titulo": "DLC de GTA 6 pode trazer três novas áreas para o jogo, segundo rumores",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeXBoLTk5VGdsbnFWd3FyS0NjdzNHREZjeTV5SEhHcWJxRHR2b01paUNibUx6NzBXVVBJX0I0RFN4cjEydVlUUGFWUGt1R1dTU193bld3X3A0ZTZhMDY5aklUNmE4TlNXM0xfd2tkeFFxSE5DZHgyR3RMREgwdy1URjFYQUp3dmpfVEgxZllsSlVfeHNMZTJIWmNMeE9aUHRfdHpiOGRTU1dVcW5PZkJDY2tn0gG3AUFVX3lxTE9yUmtveDlZYUxhbGJkNHZZUjc2VlNNcWtOeFNxOEFkblhCMC1pWHdCdHNvYW5uOFROTDRZNTd2Z2hPWmYwRTZ0Z1hpU3JBeXRTSlcxSFFnUU1pREdXVlJBdGl1TU54bGxrY0VQQi1VUEo1eWd2bl9RQzZyMFR3XzQxSG5lcE5iemJOQUhicXI4aWRWOGFGbHZ6bnllQmRHMWd6blBabklGNmFnUmdxTnZHbnNDS2duYw?oc=5",
+   "data": "2026-12-21T15:00:00.000Z",
+   "cat": "Lançamento",
    "empresa": "",
    "score": 4,
    "marco": false,
@@ -1843,18 +1855,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "5clfyl",
-   "titulo": "Petrobras tem lucro líquido de 105,7 milhões de euros no segundo trimestre",
-   "fonte": "RTP",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQjB2TFJRak5oR2RpcThscTB3ZUlXcmVHeHVnZDdyUTU4U1pWQkFuOEJZbnVlRGVScE5fQTduR19NRjdBYjgwZjVfWno2YXdMRnQzZjlDOC1QYS1TdWJ3TkZUSVBCZHl5UUhQMllVWkp1bnNaRkJxMmJRSmZzUHFmN1JIdU1sVUF6dTMzbnNnSk9VT0JSUGZsdnNEd1RSeWZnRFJqNmR5QVhpSEROQVBsSXlUcTVLN093STNV?oc=5",
-   "data": "2026-12-20T16:30:33.000Z",
-   "cat": "Resultado",
-   "empresa": "Petrobras",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
