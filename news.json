@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T22:00:44.985Z",
+ "atualizado": "2026-12-23T22:30:35.533Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-04": 1796378432731,
@@ -67,6 +67,18 @@
  ],
  "itens": [
   {
+   "id": "cffc1z",
+   "titulo": "Adiamento da reforma vale mesmo com destaque de Dino, diz governo",
+   "fonte": "Poder360",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNW96MXBJOGJFZlRzWUZKUTAxczFpRi11MkdsV0QtX2JDV0U5ZnF2M1JoRWhCN19pZVNqZ1ZNamxDZWZKRDNRWjNlMU1xRzJtdXpHSktiLUhlZVJYQkN3cDBvOHRPcUdMRHBCam5qMTFiaTdaWllvNHZnZTRRbHRnWlUxdGk2dTFCa01yTVJrWTNtd202WU5KTmhtY1NXQ2xCSXhqelNwX3lNRmVL?oc=5",
+   "data": "2026-12-23T22:20:27.000Z",
+   "cat": "Lançamento",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "yt22p5",
    "titulo": "Trinity na Netflix: como a série coloca o Brasil e os BRICS na mira da guerra cultural",
    "fonte": "luizmuller.com",
@@ -79,6 +91,18 @@
    "avisado": false
   },
   {
+   "id": "i1d0hz",
+   "titulo": "GTA 6 não ganhará cinco novos capítulos em 2027! Entenda boato com jogo da Rockstar",
+   "fonte": "Jornal dos Jogos | Substack",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMGNyOE9qY3F1VEZ6eFhrdVFWNzZFRW9ZUXZlQ2lHNlJfUmhPNlozek1BX2lmUjl4WThjY1J5QkR1Wjktc2ZkT2RnS01TbWtPdi1aOWxqZWQ1cGdOV3RsUDFaMWV2UTMzdk91YXVQZXlFc2Z5eHVHMlJoa3ZLenZyd0JWSGU?oc=5",
+   "data": "2026-12-23T21:56:23.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "ako4eq",
    "titulo": "Ibovespa tem valorização de 0,63% com IPCA-15, índices americanos e equipe econômica de Trabuco",
    "fonte": "VEJA",
@@ -86,6 +110,18 @@
    "data": "2026-12-23T21:51:41.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "8fbwww",
+   "titulo": "Travis Scott lança clipe de música de GTA VI com a atriz de Lucia",
+   "fonte": "MeuPlayStation",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ1pCUG9xT2xMUVZrUXlJWXpHUHd6MTRWY2NITXZ1dDZmZERlZ0k3T1pGNkZGRUhLUEEyODRzQmZzQmxLM2UzLWQ2dUFCWmlnR19lTFozb2gyZkZHa1cwaWJINTNkelY5M3ZvUFFxNVBldWRlU1g4Um1ZT3YtMFpTUzN5UF9SeG5Ha2c0eA?oc=5",
+   "data": "2026-12-23T21:51:05.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -127,6 +163,18 @@
    "avisado": false
   },
   {
+   "id": "5rnik8",
+   "titulo": "Wall Street fecha em alta impulsionada pela Nvidia, mas mercado oscila com cautela após dados de inflação",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80WkdnaGhhei1sZVhZY0dIbjFBclpjaHlfcjZiZmxRMWo0eTA3cWlLLTJsUEtxeEcwTTZjS3BseVJSMGk5cm9pSmpHcXQwcjI0czN0TzZOZ0xiakhyVGJ4NUllWldJV3pjRzV3NGtYSFN5THN2LURN?oc=5",
+   "data": "2026-12-23T21:30:47.000Z",
+   "cat": "Mercado",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1hxxg4n",
    "titulo": "Wall Street ignora inflação acima do esperado e fecha em alta com Nvidia (NVDA)",
    "fonte": "Money Times",
@@ -147,6 +195,18 @@
    "cat": "Movimento",
    "empresa": "Netflix",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "z8vgm6",
+   "titulo": "GTA VI chegou e tem mais: as melhores ofertas de jogos Xbox que você não pode perder",
+   "fonte": "Olhar Digital",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWTd4SVhWZTMtWDhvYk1jeGl4OWJkcldBTldfQ1NoQVdoXzJEZHdndF9JRGxzaHplWVdkcXFQMVdiSHBuODVCbkJ5ZUZFYWRzeVNPU1ZCUVVzOEtadHJUZ0w4TkpuNEQ5clA4UUJ0SDcyN3F1LW9zeEpNWHZPZ3JIeHJ4R0NvRDdmMWUzUzhDdkZod01qWE9YLUc2em9HMkRnTWpueG5sbVJSMDlOUnE5cnJHT3pZLTBYSVpkYnZGWlNyMEhFRWdzM0g5bw?oc=5",
+   "data": "2026-12-23T20:33:42.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1809,66 +1869,6 @@
    "cat": "Movimento",
    "empresa": "Nvidia",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15m2asb",
-   "titulo": "Navship lança ao mar o PSV ‘Bram Manaus’, contratado pela Petrobras",
-   "fonte": "Portos e Navios",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeVNOQ1hEYnlkdkRPbFZVU3F0MVJDcllFYWJEaFFuSnlPT3lyaGE3MERIUF95eXM2T0l6OEY0M0oyQ2ZUTHZpWmo2YVRHLTluMkp2RlJDcG43dkZ2bG85MlB0cWVZMENISlNjTjFlY1d6OV90ZS04SmZYUmNHTjh0VkNCclNxUllpQ0NORHV3MWdjMDM0VWgwT0c0MW1JUXNKS1V2Mkg4TUlGdHB3N1RTQUQ1UDJXZ3hZWm42NUtxTm1KdnFQY2c?oc=5",
-   "data": "2026-12-22T13:03:18.000Z",
-   "cat": "Lançamento",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ppapdt",
-   "titulo": "CEO da Nvidia pede desculpas a funcionários em meio a investigações e anuncia mudanças",
-   "fonte": "sentidohorario.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ3lVdnVhQnZsVnZ1WU1zVlJfRVZxaGRTWVRJTE5iMjZsNnRwZTVvVWgzaURsSnNidlRIWGFwWlpybVVfVWZNYjF1WTQ1LTRKbDNWZFRydXRDWU4taVFMbWhDNWNacHdZcklPczdYMmdzTEQ2ZlItbVRKTWFjSUkxWDdQWkJ6WDBYVGFRZlc3SWQtTk1YdmstWVN6NEFseFV4ajU5TTdkdTgyUTItd3pHb3R1aDdmWVpq?oc=5",
-   "data": "2026-12-22T12:51:33.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "167px09",
-   "titulo": "Dólar avança no pregão com imposto adiado e IPCA-15 em foco",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLTRlbnVVLXIwYUhoM25KYVJWU2U5V2VBcmNscVFXTVdrODl2dW15T2ZyeHU0b2xWMGlJWW1sWHROQkJkdFYwN3pFSzZiT2FXT0gwT0dtQ1BSTmpXVkZWYTVqN2RGaUVMUDRNVEpCM0cwa0lPVUVDam9LV2UxMVYzNWVlcW1EQQ?oc=5",
-   "data": "2026-12-22T12:38:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1x40yep",
-   "titulo": "Adiamento da cobrança dos novos tributos complica ainda mais meta fiscal - RADAR DO DIA",
-   "fonte": "SAFRAS & Mercado",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ3ZoQmxKSnFkMk5DOV91U2o1aWhTWHE2cldROFRqLTNTMDkwblRZTURneXp3aTl6NU5pdHQwMmtfbXFJM3hlUnB3Q2xzalptNmQ2WFhpdzdUSDVlR3dVZ2w2VjlfS3BSaVoweVpDb2Z1U0gyNEdGbGZUbi1YeEVIZEd0TmNZSXlBMWxIYkJ2T3ZBVXFERUhkZlhxeWFQV0RELV9RTTNjYkItWmgx?oc=5",
-   "data": "2026-12-22T12:07:35.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "u6xrxa",
-   "titulo": "Justiça proíbe Amazon de usar imagem e voz de Rômulo Mendonça após fim de contrato",
-   "fonte": "Portal Making Of",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVW8tMzN6d0hTZVJTMDNUTFk2a0t3Uk9WejlVQTZ3SFk2SkhXVzZyeG5pRkN0NGYxOHVNaDZkRE9GZTVZdVFBcWl0b3NtYU5WdHZYdUdTQWdIRUdfY3lSTmFKV2lrM0JuVTdOUU1EN3UtNG04MjYtdl9iUWt0M1daQ19rdTI4S3Y0VlF3Zll2b3F0d3pjMll6bnR0SXJJNU96eTVrYWRiWF9rWGJrTFJiUmlnUQ?oc=5",
-   "data": "2026-12-22T12:07:25.000Z",
-   "cat": "Regulação",
-   "empresa": "Amazon",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
