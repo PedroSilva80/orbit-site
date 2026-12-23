@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T18:00:43.656Z",
+ "atualizado": "2026-12-23T19:00:54.650Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-04": 1796378432731,
@@ -66,6 +66,31 @@
   }
  ],
  "itens": [
+  {
+   "id": "6eshns",
+   "titulo": "Tesla entrega primeiro Cybercab a cliente particular em meio a investigação nos EUA",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPclp4T2k4TW1oWm1mRUFIc3ZlRVpTTl9mVHBGYlktMFVkeDJEVG5jNEJmNTJibFNJdHhpNF9sUDk2bWFteHE2YjY4YVoxTHVDQWtSSjFIU2NRLWtOdG9EbHJVOHVyczVYTVNzdm1DdmtpLVRMdVp4QS1xTTJaSzFVLTlCMEU5LUpaMjNvSGhmVi1QNjM5SExjVWtHdzB4UDBqd0tSMVYxRDZ1Q1hhZmp6NXlKS0hlVlUwbS1yMGpzN1RLNE5hR2MxWEw2LXU1SnVocE43VkZCaGd6cjA?oc=5",
+   "data": "2026-12-23T18:42:34.000Z",
+   "cat": "Risco grave",
+   "empresa": "Tesla",
+   "score": 8,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1798052454650
+  },
+  {
+   "id": "1au8hdz",
+   "titulo": "Rockstar explica por que GTA 6 não terá pós-jogo tradicional",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd1pyQmlObjVhVmxvMHV2N3lxWjFBd1JmRU1PZzhsYlQ1OWl2S0VycmcwNjlSSkt4akRySl9kTmNEMFk3RkhuOW5tdWE3WHpBZ0V3bDBCb29PaWY3YmhVZFVDQ1F0VWNRenNvd2tXM21vdnNKQl9DWkhaRGpFNktFNV96Y1R6QkpudXI4bTlSX2JBY2VnTjRhVUM2QQ?oc=5",
+   "data": "2026-12-23T18:35:30.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "18ayyhb",
    "titulo": "IPCA-15 acelera e índice fica acima do teto da meta em 2026",
@@ -1847,30 +1872,6 @@
    "empresa": "Google",
    "score": 6,
    "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "9k334x",
-   "titulo": "Adiamento da Reforma Tributária pode custar quase um terço da folga do governo em relação ao centro da meta de 2027",
-   "fonte": "O GLOBO",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUnV3cThPbjFJMkR2S1FXNG5zSl81WlNKdlY5ZXZBZW95QnFseXVyQUZYVXExdW9GbDlwMVBEckEtV3o3andBLXB1SkJnemE4ZWJSVHdfRDJLQ0hfNzgzMFd0S05sOUhFeEZFd0g3WDBFMEZPVmRFeHFDU1NZMmVIMkRkRzNWODhnN2VvYWtBQ0hXdy14RlVwdDBXVDdlU3NOWG81UXp0X2ZXbEJXcXpNaU9RVl90SFlpaHFMYURpcFQ5MHl6RFU0cVNNQVdaeXdXbjJmMzFIUWNiNUl0SnVtTjhpT3lPVnBONjlQZjNHTk96bmFzRHVoeV8wMjFPdjJLZGp1LdIBkwJBVV95cUxPRWtFbHhsWURwNXNrUjEzSU5yRk0zM0hfdF9nZkJsMnY1Wkh4aVJPc1hRNnh5THY0XzRqNkNaN1JZZXJDQWNvWWNsbFpCTWI2QWZpSGRaRGRqUEtEcDdfNGw4cGhIVG81MFBXTjR6MzJOS2pQNDFWVUdIRXNXMW1EUXZxRUg4NDZ6WlI4c0VfRGliTEdLV0ZSZk9UbDRDR182cUh5dzFTTXJnWk1oU1FoaFlyTUNuTVNvdFlTYXVTaW9xcS1nUlU2Nmw5V19TQkVNX29VTnZwN2xUZUhoOHJmaUVmTUNRZ3F6TndJNVgwaTdiWERrU3VqY1pROGh4UndFck9CdE8tM3h2VS1uSUV3amFHcw?oc=5",
-   "data": "2026-12-22T05:00:01.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "5v71y",
-   "titulo": "Anthropic recua na estreia no Nasdaq-100 e lança novos Claude",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWHFJckRVeGloU1R6LURra2E0cVJYelNpaF9KNGQ2Wm1HOUhtS2RtajRsQU1wc2xkNkZ5SnN3VDE4RF9TYjNuN2YtOFZrTGRtdDFqUFZNYWx3clFpT0VpY3BaUENNRjktQVpTeUJJN0pLVllzTXZDQ3NPdXFzOUw5RThKNnBFR0FVdUVsMml5V2daSlNSbXc?oc=5",
-   "data": "2026-12-22T04:37:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Anthropic",
-   "score": 6,
-   "marco": true,
    "avisado": false
   }
  ]
