@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T22:30:35.533Z",
+ "atualizado": "2026-12-23T23:30:35.682Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-04": 1796378432731,
@@ -148,7 +148,8 @@
    "empresa": "PRIO",
    "score": 8,
    "marco": true,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1798068635682
   },
   {
    "id": "t9hina",
