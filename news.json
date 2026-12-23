@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T16:00:41.134Z",
+ "atualizado": "2026-12-23T16:30:35.390Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-04": 1796378432731,
@@ -66,6 +66,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "9hsqcp",
+   "titulo": "Trabuco anuncia Felipe Salto no Tesouro Nacional; veja suas propostas para meta de inflação e ajuste das contas públicas",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNaWxvV3Z2TDVuTEE2VnhOTmZuU1FlT2kzOTBqUGgyMGpMa1p3bzRJSUd5dTl5aUxheE16ZmppdW5UZDEwbEgwNW1GYklia0RjcThzQWFfZE9XcENjc1BDdWU1SmdXVVlMdjc2VGpTOHh0UWUzbkNHRlBkYnZEbXN5aFNPd3ZDSXNoMTlwaFU2b0dmX2RjZ2laRzNvRVY5MEpENE9reUlveFBqcUZNR0x2RzBuM1Q3YTJydUdKTVNxRTdNQVJQT2l6LVo0OVJaaU1ic29MSVA5dUFKR2w3aXZ2alVKeVZ1SUs4S3pDVlcxUktaXzN1Wm52RDRZU1ItT1ZaVXF0S9IBkwJBVV95cUxNM1k3V2RwcDZwVHgyczdUdGlPUk5EYmowNXctRFN2T0IxeFhoWUU5VDZzRVlTWUdSZFVlMmxVOWk1dW9Cb242dm5reDZ5ZTNmN0V3OXhMSmJvUTJKSkJZMlY5WWNCZWlFVWxiakhDZThpX3Z3QU5BTEZyVm9XNkt5YjFJNXVyQmxuZkxyTk1Jd2Rqelo4Wjk0XzZOU1FkUDBNbEJBZS1EbDJKcVJpZVN3czZRRGk2Mm4teXFENk5VbTVqVFU2ZGFQcFpReDZqcGg2cTZKbG5feDJlRzR1a1otWUtndnZNQWFwdWwzUTJTVWlmSXh5THM1QVlFTFk3Nmtvb3hQWVh6ZnFUdEtmWU43WWF2Yw?oc=5",
+   "data": "2026-12-23T16:14:35.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1utjkx5",
+   "titulo": "Take-Two derruba 2,4 mil repositórios ligados a GTA 6 no PC",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZDlRai1XeVl5azN3eGpXMWhYYldRQ0NzUTFkVjJvMC1UVGU2TmtEWUpqZTJfX01wUWNTVWlsbXdodTNZa2RrSDZPdjhNTTZ5VWRQRVB5Ni1la0VtUG9kQnE0enRjMXBFTDJXREFCTE1UR3lucGo3Ym1yWnliWlB5Yl9LUVA3dnoxck16NVRZem43WkxCNU4yVQ?oc=5",
+   "data": "2026-12-23T16:09:56.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "wwri2v",
+   "titulo": "CVM eleva limite de RLP de 15% para 20% em minicontratos do Ibovespa",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ0ZUWTFFd0hrenViQVlFNVhKek5mUnhYa1ZmSk0wU3RYRXlHdmZjc1lmUU93NXBZeHI2VHVXOVFJbmR3Z2ZIemdMNjJBcjhMd3JxOXRhZ0lDeVpGZWdTZm5XWjhna1l4MVZXUWlkWk1HaGNRaWQ5akJBVG1hRmZfVHgyVWFRNWE3LThxSWxheE9PNUlsU0lRaS12MnEzZzNfbHZxTVdaZ1fSAa4BQVVfeXFMTnc4U2FaWm90WjFQamxLYXRvUWxHcXZ4OEV3TWNyU3dKZEo5VmkzQUtFcVk5UWp5Q3RzdlBaQkRHdkp0RGozUnVPdEZ6N01RZWFmNEcwUy01SUZyOXlZLUNEZ2YwUkUtN1pkWUYwSDZMSzk2SnB0NjRocktYam5CdUgzNDEzUU4wZ1BaYkhDY0dyNl9SVjRRcXYyMF9faDhRNkxrdnBFRThHX19ub1l3?oc=5",
+   "data": "2026-12-23T15:55:21.000Z",
+   "cat": "Regulação",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "c2kkch",
    "titulo": "Manni L. Perez leva Lucia de 'GTA VI' para clipe de Travis Scott | Diário do Grande ABC - Notícias e informações",
@@ -1834,42 +1870,6 @@
    "cat": "Regulação",
    "empresa": "B3",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hdqqui",
-   "titulo": "Ibovespa sobe com otimismo externo e adiamento da implementação da Reforma Tributária",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOekNOOURKMW9Hd1hQdWZ0M244aHhKUWdDRENCMWViYlpUZlBmcDhYLS1aaW1JN1BwVUtBdW81anFwaVZfeHlZY0NHUGEteXMyQWMwc3Vvak9DZkc4dWp4anZ3VE0tYzNtMTJld292R0psUVpBY2wyYXV6eHdNNURiMU9GdEtjcnJRdENza0tOOUlEc0RUNU5tZ1Q1UUFZQl95VGhJVkRxbHljLWs3Mmp6WXpRcW5nM1AxVTJJdF9n?oc=5",
-   "data": "2026-12-21T21:28:01.000Z",
-   "cat": "Lançamento",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1dpnm01",
-   "titulo": "Ibovespa sobe 1% com apetite a risco global e adiamento da Reforma Tributária; dólar cai a R$ 5,65",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94SWw3MG5yM1ZVaWZicG5jdWhaOWUzM3lGbVFidk55OGdJYWhuaHM3aXZkaU0wWG5fUTBEWURtV2tmZW0xVHd0UVdheU0yYkRiTjFnTTJ0YjdmVXdHMEVXZGVuMA?oc=5",
-   "data": "2026-12-21T21:24:40.000Z",
-   "cat": "Lançamento",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "g1woe1",
-   "titulo": "Ibovespa salta 1,41% e volta aos 167 mil pontos puxado pelo exterior",
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXRVdmltTWFDUGlLeVY2TlEyajhPbXRMWmdHdG9pRlJDd252R3hRRmV6NHVIYUJ6ZHR3RnZWUFJuR1JtVHY0N3QyUmdMWW9INFlENUJjbVM4Rlg0eWFsRXpTSlFqV2FtVC1wME83dzBIbUplMjd0Qk9sZXNzeWtSMEFmNS10V1IzWXlac05QYw?oc=5",
-   "data": "2026-12-21T21:24:37.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
