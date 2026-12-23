@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T21:00:39.156Z",
+ "atualizado": "2026-12-23T21:16:16.040Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-04": 1796378432731,
@@ -66,6 +66,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1hxxg4n",
+   "titulo": "Wall Street ignora inflação acima do esperado e fecha em alta com Nvidia (NVDA)",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2SHlDZ1JkMVdiRWRSdnQtZmlJOFpVTENFbHR6R3lhdTBQMy1adktwWjczbGtKTWpNbUZjNHRhVTJNeFVKN2c3LUY5Y2JuUkdaVWxXamlCTGlpNzVsZ3c?oc=5",
+   "data": "2026-12-23T21:06:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Nvidia",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "4jq2o0",
    "titulo": "Opinião - Solange Srour: Incerteza fiscal e inflação acima da meta tornam persistentes choques que deveriam passar",
@@ -1856,18 +1868,6 @@
    "data": "2026-12-22T10:45:38.000Z",
    "cat": "Lançamento",
    "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1vdunr1",
-   "titulo": "Licença do GTA VI: jogador vê aviso de 15 minutos no PS5",
-   "fonte": "SempreUpdate",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVY0pnVm41NXFJQnFQZHNkRFg5ZnEwcnNGOVkyYWJTR3dwaEFWZ0M1NkxfYndvamlXcWZZS0VrZ1kwb1htcVdNQkYxMlhUNnBla1pyZ2MxMG15ZzZxUmEzTnhvbjczNl9mR2xrbjRXR25pZw?oc=5",
-   "data": "2026-12-22T10:45:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
