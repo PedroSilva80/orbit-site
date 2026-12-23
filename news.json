@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T15:30:32.863Z",
+ "atualizado": "2026-12-23T15:44:16.959Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-04": 1796378432731,
@@ -99,6 +99,18 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ddxj0p",
+   "titulo": "Ex-desenvolvedor da Rockstar acredita que Red Dead Redemption 3 está em desenvolvimento e que a IA deve antecipar o lançamento",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOOHprTVkzckF4MjVPQ1pSU0tlU056cUdueDZ0UUFwbWpQdllicXU3a1htZTlBaEZaSE5IeldqcTZJdW5GdS1JMjlFb2hmUnUydDRmZzFqTThUd2NZS3pyY196ZzR1eUE3LUtnRG0zMC1sTVlmNHlwczk0LUhJVjdnNDhoLXhON0FERmctVl9KNFk1b2lQcDhhaVNCTERqMVlhZnBoX1NCNmNjaGJ2aFRpa2EySTB4ZFAzTVBlemRXMTYwSkFYejBOTGFGNnJhbjhmTGQ0QTdDdm9lZHlkQVdpV2FrejJ6cVluakZVNE9Ya2Y4NjJWU3QyVERQYmFzVTZVZXc?oc=5",
+   "data": "2026-12-23T15:10:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1858,18 +1870,6 @@
    "cat": "Resultado",
    "empresa": "Vale",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "10h0swh",
-   "titulo": "Meta lança a Muse Network para coordenar planos entre agentes de IA",
-   "fonte": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS3ktSkYtcVJ1TTVZbnhpVFZhQWcxWjZPMmp1aEpWWkxHaTRkMWQzdkNrLUJvbUxvRzZVRWNNdVFQQ1ZfNktLUG9jQVUyTjAwYnF2UkhkYkEyQ2pVTEJnX2ZmZ0ZaT2N1RE5FLVRHem1sOUJtSlJPWGJ6bWtRN21vXzNkSVRJWnZrTmZZcl9WdlBEUW8?oc=5",
-   "data": "2026-12-21T20:48:05.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
