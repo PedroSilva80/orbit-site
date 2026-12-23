@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T08:30:35.239Z",
+ "atualizado": "2026-12-23T09:30:33.481Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -66,6 +66,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1baiyl5",
+   "titulo": "Tempo real: Ibovespa reage ao IPCA-15 e dados nos EUA",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lQWljSFZOZ3lvVFpTTWUwSW9hS0FVOTJkbzg5R2pVNDBncUZxRC1XWUFhNzdxc2ZJeEVHZ2NDQ0c0eU1iNnVwRDQzNmY4aTR3SVZyVHBVbGFZbG9LVFF4YnhsOWJTTWdVQVZoQ0NXaHNxZw?oc=5",
+   "data": "2026-12-23T09:00:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1m0asnw",
    "titulo": "Alto Tietê investiga 12 suspeitas de leptospirose após chuvas",
@@ -1855,18 +1867,6 @@
    "data": "2026-12-21T15:07:28.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "5ahkyx",
-   "titulo": "Bradesco Seguros lança novos filmes inspirados em poemas de Carlos Drummond de Andrade",
-   "fonte": "CQCS",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbDVfbmJVblBTbnFzaXp3YTJQd0VrMDI5RXFTWXQydHhheXoxaWtEUmlxRC1fWXdtalJ6TDRZZHA2R2VrMTU5ek90bmR2NFR3NjZ3aWlOYXBkN3R6c21zaHBCcm1vd3hWdEpVZGQ2OUpCZVoyemh0d3dsYTlBRHlrZHBOOVBEdThWOWZNYkRDVmNVZ0lFLTd6clZxRkpkUGVwNGxDVGo5dUxCVENZdjM2YWFCZFFBZw?oc=5",
-   "data": "2026-12-21T15:06:22.000Z",
-   "cat": "Lançamento",
-   "empresa": "Bradesco",
    "score": 6,
    "marco": false,
    "avisado": false
