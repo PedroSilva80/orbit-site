@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T17:30:39.182Z",
+ "atualizado": "2026-12-23T18:00:43.656Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-04": 1796378432731,
@@ -171,6 +171,18 @@
    "cat": "Lançamento",
    "empresa": "Take-Two",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "rlxbdt",
+   "titulo": "Tesla e SpaceX encerram conversas sobre fusão: choque de avaliações, ambições em IA e o que vem a seguir em 2027",
+   "fonte": "HackerNoon",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd0kzcWhkTmxablNRLXJsUXhfd05JYTdjV3RkMWFtTGdFTVJPNHZ5RFdQRHZyV3VwSFFYaTZ3SFFIc1BxQ3lHVnplalVnVFFJR0RCMXdrS3UtalZzQ1BZRE1rX1gxT25wWnBBNUtKR2ZJZWN5a1FkZWI4dzBkNlVySTRQYXU4ZTM5M1NtZnVVRS1hYW5XTGttd3JCT0QzN2N3NUlraWlfbEFzZ1lIX0dESnlkWjI1eW9Mdmw1cjR6dHgybEZK?oc=5",
+   "data": "2026-12-23T16:09:51.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1859,18 +1871,6 @@
    "empresa": "Anthropic",
    "score": 6,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "14ribry",
-   "titulo": "China — Brasil: compra da Serra Verde por empresa americana redireciona exportações de terras raras de Minaçu",
-   "fonte": "Prensa Mercosur",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNEFnMVdwVFplNERUNnlxMUduNEJQSXRic05tM09UaUg5eGVyZERtTGoyQkk5bEd6eHVSMnZsMkI2ZGxJb1NBVHFlUDV5NGQ5amhfTnFsOUFmb3JnREtFOXNRVVdMV3VKWlFaZHM0bC0zRnAtTjltWGo3N3ZIU0VzWmcxZTVHQVI0djlndmJHaG1rckVhcWZaYVlsWTd4SzdUNFJlVk1WQzVrZnNvVENhQW9MNy1aWWhnR0Q3OTRDMzlMS2VIbUw2UjBqQ0ZWWXNMdnE5M2RWdHp5aHdnWFE?oc=5",
-   "data": "2026-12-22T01:05:37.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
    "avisado": false
   }
  ]
