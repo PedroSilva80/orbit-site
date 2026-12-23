@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T10:30:36.854Z",
+ "atualizado": "2026-12-23T11:30:36.040Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-04": 1796378432731,
@@ -66,6 +66,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "8ok7kh",
+   "titulo": "Petrobras (PETR4) estende apuração de preços, Axia (AXIA3) resgata R$ 2,2 bi e Copasa (CSMG3) reajusta tarifa",
+   "fonte": "trademap.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0LVIxYnVyY2NuR0ZFelNkdE5TZzc1a3hkV0VEZHZLdjl0anBjWHNEVUNRT3pnSS13MlBWbWFmWFdlejlKV25mQXlLRWRNRzA2QW5GR3MyM0Q?oc=5",
+   "data": "2026-12-23T11:08:00.000Z",
+   "cat": "Regulação",
+   "empresa": "Petrobras",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "161r0xj",
+   "titulo": "Com 29 milhões de visualizações, série da Netflix bate recorde em 2026",
+   "fonte": "UOL",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeGVlakU4MjhxbDZIS0dhLUVzUU5MUWlmQ1dWMHNQcGtDVXk4WUZiRG5oWjFia0JsMDQyYjVtTk9LeThZQTA0d1ZBaEV0SmhGTDAxQlA1a1B1RVJ3RnVUS21ycXBaQnhvd1VjLXB5dnpIam00ckxLRjlYRlVFbGtkRmZDWnR4N3NVMnNBaUF4YnpXQTFWRENQOE8tYmtsRDY2anFUY1B6ckUydEhOU25BZmhHTQ?oc=5",
+   "data": "2026-12-23T11:00:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Netflix",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "9rsi5o",
    "titulo": "Day Trade hoje (23): Ibovespa recua após quatro altas e Bitcoin futuro dispara 8,24%",
@@ -1842,30 +1866,6 @@
    "fonte": "Critical Hits",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTEE5ektMT2RFczB6TVE4bUpYdnBaQVE2VW1QRHhfd3Q3TmU5bXRjSnpYSUZxNkY3ZmxlU05VY1pDLUVmM3dvZGQ4T1JlVnBZbXV2SHJPcnNUenBsNU1lUF8zUVFZQmVfWFpPVEE1bU5CNl9EaWszX2NueFR0RzhlenFET3M0dWF5ajJQc2pKYkh6WVVpT0ZFLVFqZmJwRWs?oc=5",
    "data": "2026-12-21T15:41:48.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ktfdki",
-   "titulo": "GTA VI pode ter dado pistas envolvendo expansão; Confira",
-   "fonte": "O Vício",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNlM5aGpuVjExbmthWGFHWjM5VEltZmQ0RDFCLVBnNmVWanlXTnoxbjU0RWNpQUU2b1BSekFOUllMY1JSaVpMS0toTTVDaUdndzZoZjRNeGVQdXd0ZjNjaVF2RmotZHBOTUY0dDJ2XzNEYU5vdFluQ0JXZk4yUTVIcVJHY08?oc=5",
-   "data": "2026-12-21T15:35:41.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "fvs3ek",
-   "titulo": "GTA VI lidera Jogo do Ano 2026 do PlayStation Blog com nove Troféus de Platina",
-   "fonte": "Gamers & Games",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQm9pRzhXM3B0VE9DQThyVEllWDFiR0NwWFhWcnhLTm1vRHhYRmE1X3RGSnhCUkNRT18zc01JV2hJdHV1eUttTUNYRENGRTRPTTVxbmlpQmlNSWxyYjJ5MTR2Zk5XeTlCOUpsVVdKdHBCR1FCaHF0dmEtWGtmN25sX29oaFBwcUc4QVVMR3NHM0lxNUphUkpKMlJKa2UzekVqa2RzS0NkSjdMUmdOMUl0TUNiLTk4eDNxemg0MUdaSdIBxAFBVV95cUxOMmRyWXV2OWQyX0RlS1NEdGloNmFFYjluQzNWS0NQMkEtM0VqY0M2d2owQ1BXQjZ4TjJIU0l3b3RseDBsMGNlaDRfZEJPdWdPMG1uNjRGbnlra2hxdklYclNtOTM0blhadWt3YjAyb3d4dW5jTVpLbHNBUW1BQzdOWEtnX2pMODdQSDVpLUQ1YWo5cWVRUndicVVnSDU4amk3MDZZbXhYUFBLVXdIOWJ5NEVWZGVSbHd0YXVVdlZpVkRJN05K?oc=5",
-   "data": "2026-12-21T15:35:08.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
