@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T01:16:59.383Z",
+ "atualizado": "2026-12-23T01:30:34.435Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "q17su1",
+   "titulo": "Ibovespa B3 sobe 1,41% a 167.388 pontos com petróleo e exterior; dólar fecha em R$ 5,65",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdUlPYkx2aEVRLUFwU1JJNE5raHBWSmZOVDRRR09XMlZWaWFkazZ4RHlYZXYxd0xxUHBOekw2MWFONzgzQ1J0MWdqOUFTdVhXU3UtdEJPQm5oWmdRbmgxM2plbUd4dUs3MFQzWVhsdTBtMFNPQzc4cUZzalo4b214blVndHlzWVhzbW95T2RtMkRJNHhzTXZReGZ6MkkzUkNhTzl4UXJLV2FXNVRQNnBmWFl5bw?oc=5",
+   "data": "2026-12-23T01:20:11.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1q0gzxy",
    "titulo": "Ranking da Forbes reúne disparada de Elon Musk, queda na Nvidia e despedida de Warren Buffett em alta aos 96 anos",
@@ -1847,18 +1859,6 @@
    "data": "2026-12-21T14:29:00.000Z",
    "cat": "Lançamento",
    "empresa": "Netflix",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "f26nce",
-   "titulo": "SpaceX adia lançamento do Starship após vazamento de combustível no Texas",
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUy04U3B6V01EOVFheVN3MG16YVRINW1LT1hpWTVrbzhQcTQ3RER2M0twRllJcmZuRUJyc3p2SHFwSWtCWlFiUnM4WVNDOFFGZmd4ZHVCY1Y4MTdHWVRoU2dVdmlySGFLWW1tQ3JqTTU5dDVHcmo2Y1E0NHJPd3BnWTVISDZtVkt0OW5UTGFZSmozYzY4R0R5V3Z5U29wM1JodzhPQlN3?oc=5",
-   "data": "2026-12-21T14:23:41.000Z",
-   "cat": "Lançamento",
-   "empresa": "SpaceX",
    "score": 6,
    "marco": false,
    "avisado": false
