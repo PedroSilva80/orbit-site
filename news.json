@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T20:30:44.929Z",
+ "atualizado": "2026-12-23T21:00:39.156Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-04": 1796378432731,
@@ -66,6 +66,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "4jq2o0",
+   "titulo": "Opinião - Solange Srour: Incerteza fiscal e inflação acima da meta tornam persistentes choques que deveriam passar",
+   "fonte": "Folha de S.Paulo",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkVjS1VmNTQ2Mk9sMm5lUV9fYU5NVmlwaDFNX1pWMGtLOTJ1MW9YS0FGMUY3U1JvVVpaWU02RWtpQ05WNFJUeE1aUkVNaXlRRGUxT19ObDhkaEJraWVVMEZCeFRRS0lMS0toeXNaVlo3cFk1QjdodXBZaVNac2pVekF0SnU4YkZ2d0pueTB5VmJZNGRQMmljOFJUcGhiOXhldXd4NEtJWnc3VmtiNVhhcXY1eWRLWlJnTlA0d3czbjNLc0x5aElielo2VGhOWEtLUWk4bDJuMURpRUhoMnFvNlRyVGxlNlJLTmhN?oc=5",
+   "data": "2026-12-23T20:27:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "avy11e",
    "titulo": "Rockstar explica as escolhas por trás do final de GTA 6",
@@ -147,6 +159,18 @@
    "data": "2026-12-23T18:35:30.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "imuiat",
+   "titulo": "IBGE aponta alta de 0,67% no IPCA-15 em dezembro e fecha 2026 em 5,08% superando teto da meta",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRGpMX1U5bEtIa3ZWR2dvaC1WbUtmeTJpbkRodWplN0dfckhWTnN3Y20zNld2MTFvTi04SnBROHl5RC1PMjU3WEJ2YXpSbHhYODFTSHVWNzh1dUNYeGp1VmFFNUNfSHhJeFY0SVJSOXNIRkxqNVBqTGtySlEyTmpRRnNJVlFLSkMtZUpyS0tETld1MmZIQlNMM0lOQl8xcFdVVlBJNUV1WE43ekQ3R0V1aUxTcHFlMnZycXVQdA?oc=5",
+   "data": "2026-12-23T17:55:22.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -316,6 +340,18 @@
    "cat": "IPO",
    "empresa": "",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "alftyv",
+   "titulo": "SAP negocia compra da Pigment, de planejamento com IA",
+   "fonte": "Let's Money",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR0tDRnl3aV9qMmp2UlVpNUVIdmtKSFlIaUhSQUhQT002OTk2UXVGaUJKTHB4aEhhdTQwRUYweE1aYVpRUU1Ub2ZRMGVoZUhabnUxOVRpS1huTEw2aGs4Y000TmNqX0hrZ0lCamRGaHVoMHFwSU9XSGZNdWR3UDhvdw?oc=5",
+   "data": "2026-12-23T15:43:47.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1833,43 +1869,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hyxn5a",
-   "titulo": "Nova gigante de R$ 3,3 bilhões, Cooper foi criada por funcionários da Hering em meio a escassez da 2ª Guerra Mundial",
-   "fonte": "NSC Total",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcERjNHhHbHNLd21xZXBKYjJ5Vk1ONXhYNUk1cFZsZGZOSWdyZEYzZEJLMlVtcjVWSVdyQzJ5akJsRlllMzR3WEtWMk9oWHB6dHdFdEQzRW5sOFRqU0s1UzdyMGIwaUl6YUs4VkFEN090dEx6OEVjME4wSmU2VkNUNDdDOEhIRzN3eTZEalFYWFRrekU2X3Bod25lZE1OOFRELUFidU1xLXd2MkZYY1hIU1ZRLXJFZmJJMUpMM196aF8ySVpBVy00UkJlMUhFYU1NU2Y2azBSNmNKVzQ4eDA4MVZCTEM?oc=5",
-   "data": "2026-12-22T10:10:21.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ii3csh",
-   "titulo": "Investigação sobre chips da Nvidia envolve contratos de US$ 13,3 bilhões em Singapura",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa2M4MHRrMHlSclZqU29fODVZa0dvQmZBUXUtTU14dFd0MmdwYUh6VlpkSjFObXdOVVdMREVJY2pWLThGMXozYW41M3lRYlJfel9jRWdSXzhoYVYwTWEwVG9lUHlnYmpCRG9fTnlXZ0YtVHI4ZFJHVVY5Y0JpdDluWVc5UjNDODNUYUNzTmFxdUU1TXZuLWY1dVMtdUNiU2FrTG9wd2QzdlFua2NaOHNhMWxRaTlTWkV0anJEcWZJeEY1R2VjZFN3V3FmS0M?oc=5",
-   "data": "2026-12-22T10:00:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797935442427
-  },
-  {
-   "id": "iuua5a",
-   "titulo": "Por que as empresas aceleraram a recompra de ações em 2026 e o que muda em 2027",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbzE5T1lKWkVRTTFwRmpOYUhvRTE4UjNxc3lJdnZkSWQ1X1hYOGRfbzJjUHBwOGpKRHhMTm02RHNMLW5aUWRSMl91SzFIeHA3ZmpZVUtqdko2eU1YeWg4cTI5UDRUdDM5bF9ueHFIVTZTRy1GdmlIRzA4OC1WYTBTVkZTRTZqLWM4cnJqdHhnMlRzSXNoTldSMmlyVW5YbFFjYWc?oc=5",
-   "data": "2026-12-22T10:00:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
