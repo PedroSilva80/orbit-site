@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T15:44:16.959Z",
+ "atualizado": "2026-12-23T16:00:41.134Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-04": 1796378432731,
@@ -66,6 +66,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "c2kkch",
+   "titulo": "Manni L. Perez leva Lucia de 'GTA VI' para clipe de Travis Scott | Diário do Grande ABC - Notícias e informações",
+   "fonte": "Diário do Grande ABC",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQekEtbkxGZHJVYktmS1VtbGx3MnZpbXZJVFRiWnFudnhmVVNXSEtwZU9hYndpQVRiWElBaklyVjFGUC1aOTRacXlFa1IzbDJORGJ5R1lpMDNvV0RUakdVQkh5Zk01NjJGNjhFV3E1N1dXZFhmOGRneWhqMmFlWnFyX0VMT21tR19PRGM0Uzl1YUJZWHVVdm5DdGhHZmlJc2JGVTNoQg?oc=5",
+   "data": "2026-12-23T15:51:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1k4uzja",
+   "titulo": "Bradesco vê Selic em 13,75% por boa parte de 2027",
+   "fonte": "Let's Money",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMFlsWjVQLWJuSTk1MHp5SkIyRGZKNkp1eEIteXZKY0RjbEI2YmVBQWducUVRV0tPV2FxMDNyY2VsWUVpcm8zelczNzI1eG5RVWdDbVhjUk1mYWFhWHp1Q1psV21fSVNWTV9SVFpaYXhCQWlGVzNwN21JZXFVRFUwRnBFOHZCRXM4cDU0?oc=5",
+   "data": "2026-12-23T15:43:16.000Z",
+   "cat": "Mercado",
+   "empresa": "Bradesco",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "ipxry3",
    "titulo": "IPCA-15 de dezembro sai nesta quarta; B3 e bancos mudam horário no Natal",
@@ -1846,30 +1870,6 @@
    "cat": "Movimento",
    "empresa": "Ibovespa",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "adj045",
-   "titulo": "Ibovespa acompanha exterior e fecha em alta; CSN dispara mais de 10%",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93ZlE1UUhaUi01eFpyUGw3TzR3N0JaTGFDWmFhaXktUzh3Y3J3Uzdtem9GLWFDTGhfRi1GNXR1am8zYlhSWk40Uk1wUEhYNkkwT3MydWFpZ0UyamdEQ1hoSGhNYndBYTVVMlhSbWt2QUpTSDg0YzFJ?oc=5",
-   "data": "2026-12-21T21:00:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "izr9jy",
-   "titulo": "Carro de leilão vale a pena? Veja cinco cuidados para não transformar economia em prejuízo",
-   "fonte": "Portal do Trânsito",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZEVfcDRac3RRMmpwdzExTG52ZDBnTWtxWEIwVGh4WmgyU1hPQ05DUDQzUlFveGtzWm9mazliVm9OajdmNXVnT3ZwcllxeVczMXJjR25XV0g4bG9pZXoxckZLVFBlMzNsLWZpdDNaeElWUWE4OGIwWjR5dmlGRnR3N0pWelVpQ3YteXlnVGVjUUJtelZiRHJMUDhHbmJsSnZxZlpfcUlxUnEwMUtaQ3FaNFlnaUQ0U2lJNF9INVFpUzRSTlhrazJvemNZWC1DMVY1ZnF2TnVJSlhpM2R1bUVqLXFqWlRDYTVtZVB3aTJPeXRPOTRQSnJ1RzAtN0XSAYICQVVfeXFMTlZhWF9Xb3dOSUNVYjhENEVWX0tGYTNaTEUtNEluMzdwbkQ2LWZLUVVicjExNGVCQkM0clQxR1Q0clNlVW0zVUpodGJKRzFmR21JRXR5SVZONUl3ejNROWY1S2hENjNQclVHMElwQzZwOE9sRUVvbjBPMHdYZnQxeU56UERwb2V1dGRlYmRqY3FLYVdURTFxcmtfdjZRdTFjN2Q0WnlldlpmbWcwbW52Szd3bmYtOWxaOWlJX2UzSl9OUldocHpNSXo0NEhXZXpUampXNVY5d3pHbDBSLXFvTDRESTBVNEp6a29RVC1yZ1g3RnRrVkNmUG94cDhWWjZuYlNB?oc=5",
-   "data": "2026-12-21T20:55:34.000Z",
-   "cat": "Resultado",
-   "empresa": "Vale",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
