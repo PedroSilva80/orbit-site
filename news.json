@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T21:30:32.086Z",
+ "atualizado": "2026-12-23T22:00:44.985Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-04": 1796378432731,
@@ -67,6 +67,66 @@
  ],
  "itens": [
   {
+   "id": "yt22p5",
+   "titulo": "Trinity na Netflix: como a série coloca o Brasil e os BRICS na mira da guerra cultural",
+   "fonte": "luizmuller.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMUJuNkdLN0hfQXR6aFpLTjBCN2s3UEFzZU85ZVpTRVNfWUptSUEtVXdDM09XVVRjSGpvQ0JoZ21CYlVPYkhVNVJmajRTR0VRZDBoUEtLYmJZN0pEaU12UkZhZHRhd1dac3lUSWdTREdUVW1ubDRrNXlMVG5Fb2hTQUtWQzdRYUQ0bDlaYWlPNHVpY2xKSnB3bnVLMFBKUldOUFRzWUNNTHdPd1VySFZCWWVmM29EYi1zYTBIdA?oc=5",
+   "data": "2026-12-23T21:57:49.000Z",
+   "cat": "Mercado",
+   "empresa": "Netflix",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ako4eq",
+   "titulo": "Ibovespa tem valorização de 0,63% com IPCA-15, índices americanos e equipe econômica de Trabuco",
+   "fonte": "VEJA",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbkZEN0ZwVU9BSml3X2FZNXBVMnRFTjZOYWxfaXhIdlBkYUwtbTViNnpiMUNuNHpYSDE2SGtfd2dEQkFSdEgzSDNvSUktcGZxVWY1UE1nWmlJRnlWOWhfc1l1c1NiWlhmQmJ5Q2dXM0l6RUU2eW9oOHpTSF93TExVM1R1UGRlalJ0bmVEcjNBN0ppMnp2eGFCeG1kRzdwUmF4SnR1NWVOU1o2Mk1CM1pkRnBva3VJYjQ2enZvZWhpQmRnb25nRUdr?oc=5",
+   "data": "2026-12-23T21:51:41.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1xtpbml",
+   "titulo": "Bundeskartellamt aprova aquisição de ativos da alemã EMAG pela Tesla para robótica industrial",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd2E1ZmNZNmE3WGI2SGMwRVdRLVdQR05BUkVVcWlZeGRvbDFWenNzdzAxdmR1Z2owRVdTTWw0S1oyNXhKZ0NDTnoyM0o5OE9iUXQ4bk5HNW9FTzJnLXVDQTdfWThkX2k5ckxSRFNfOG5pSGIzeS1rNVo5Y1Z4SGRjdkc0cUxBNVhIZnp3c3RFM084VDIxUTJibFNjQlltU1FDQnpOeHdQSHpveGVIbzZJYThlMHRHZUZCQkZ5SmEyOVpQQQ?oc=5",
+   "data": "2026-12-23T21:50:18.000Z",
+   "cat": "Corporativo",
+   "empresa": "Tesla",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "okacyo",
+   "titulo": "PRIO aprova dividendos de R$ 1,15 bilhão, cancelamento e recompra de ações PRIO3",
+   "fonte": "Clube FII News",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ3NoTW5DYlEwUmg5Y05RWWlnaXpROTJiRUpsZzZCWXJFeHFhZ3NxMkZUV2FLbWVlbURCc0hpa2R1clNza2s4OWVHZ1lndUlmU09XWnA2eF9vd1BDc1FpRVhrdkhuUVFEUGVsQlcyMzhKQk1rckgwcWlPaXlZUlVqTUk5UWpzVkJrSmg0RG9qenY1RUZ3N3Vz?oc=5",
+   "data": "2026-12-23T21:50:07.000Z",
+   "cat": "Corporativo",
+   "empresa": "PRIO",
+   "score": 8,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "t9hina",
+   "titulo": "Ibovespa fecha em alta com anúncio da equipe econômica de Trabuco e dados de inflação em foco",
+   "fonte": "TradeMap",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBITmU5VTdpdS00dHRXdnBwLXNOQjhnaFBZUWNSZHMwSEhsZFhsbUltUm1zSmt6VGNIallvNDhPcE44d2puSnBFc2dndFNkZ2xWZ0dmX3c2c2M?oc=5",
+   "data": "2026-12-23T21:34:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1hxxg4n",
    "titulo": "Wall Street ignora inflação acima do esperado e fecha em alta com Nvidia (NVDA)",
    "fonte": "Money Times",
@@ -127,6 +187,18 @@
    "avisado": false
   },
   {
+   "id": "1fmgmx5",
+   "titulo": "Tem conta parada na Bolsa? B3 prevê cobrança de até R$ 48; confira as tarifas de 2027",
+   "fonte": "Guia do Investidor",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdExfV1VkNkhDY2xvN2tnYWM0OWlSelpJR0pGQkZmYi1RejhnVlg2cDRhNjl4NDRsdjFpYVQ4U0thN29vcGxLREhKWVJocldnYW9GZHVqY2dnVWZrYTdzOFFYTkYxWUFqbDlNT1M1MTFud0xsRS00eWNTc2FHckhRTkFjeld2dmVseXE5TlowRU5pdmlpOUk2YTdNMzJXa1NkTkFiSXB4ZjVfT0NLNWpjXzR2aURxUEQ0TmNTTGxITmlSdw?oc=5",
+   "data": "2026-12-23T19:40:53.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1e5zk1",
    "titulo": "Wall Street sobe com Nvidia, mas negociações oscilam à medida que dados de inflação geram cautela",
    "fonte": "TradingView",
@@ -135,6 +207,18 @@
    "cat": "Mercado",
    "empresa": "Nvidia",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "aol6yh",
+   "titulo": "Suzano impulsiona Turismo e economia local com balanço positivo em 2026",
+   "fonte": "Guarulhos Online",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR3FHUEtNN0Q4cjY3X0RlVmlITlBiR1FtRUlVeVFwUGs1cG5IMWFWeGVPNkxRaVZHMjlZb0U3TDNVTE9qRkFDakRqVTNnNVl6bS1WUUk3Z3A1ZDhFeWxwSk5fWS15UG1UWUV0UXlkdTlkMkFqOGhpamx5djE0VTBvdFVHYlB6LXNo0gGOAUFVX3lxTE85NzNHVFkxY1dvbklyRUVaaUhpY0VqR2w4Zi10V3U1R1JIUlRWRHhsSU9lTFhDVzZPWTFjQ0drcG1XNnJHTktUbHlZcmRib3NsMjFRWVhKcUJaR0xWSTVsVm5HWm5MNHZIOUVhZmVYa1JPOTduNTZNRUFET3lDbVYyVU9UUEgwT3pGbWRNaVE?oc=5",
+   "data": "2026-12-23T19:20:52.000Z",
+   "cat": "Resultado",
+   "empresa": "Suzano",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1785,90 +1869,6 @@
    "cat": "Regulação",
    "empresa": "Amazon",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1frlmpy",
-   "titulo": "General Motors dispara 7,44% e Anthropic cai 4,24% após entrada no Nasdaq-100",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMLU55ZVVNdzlkZWpCdHJzQUFrNTVvUlFjT1lUbHRMLXpoY2M1RmR1ck5aZ2NlLVUyQTFwd2NBVVM5UEZVNFRhZURNX2c2NmFpeVExZ1hnR09BYllCMEFRWFktRVZ5TG12SXc?oc=5",
-   "data": "2026-12-22T11:55:46.000Z",
-   "cat": "Movimento",
-   "empresa": "Anthropic",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "e045lj",
-   "titulo": "Vale a pena voltar a jogar Path of Exile 2 com o lançamento da versão 1.0?",
-   "fonte": "IGN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVlB4NlVuZWZHWmgwV0JaSGpwbkp1M1VST2V2amdLLUJCd0duN3UtZVNOX2Ywb1paSFJob3dJZUFVRkhjcFBEUWRuVWZ4VWJLaFpEWmJSbDZoT0tIVWtGRnBZLUZOOHJjRkJPMjFncWdPNGhaOWZrMDd4TWJvQVB5WmpKanFsLWE3Y052bzZZM0E0WUhUeldBYndhWDBpMS1qeFkxaGY4bmwwM1Q0?oc=5",
-   "data": "2026-12-22T11:43:48.000Z",
-   "cat": "Lançamento",
-   "empresa": "Vale",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13kauqp",
-   "titulo": "Fusão entre Tan Phuong e Cao Thanh: um novo marco para o sistema de crédito popular na capital.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTXBwOEtsZE0tWTRMU1lnTEZjM2FObEFjQkNEV0g2Ui1QOHZaTGV1czc2X1BaR0YtWmxxMExlenF0UC0tMHZVb0hSRkxoak5GaDBFeHgxTEloY3NRbFFtbWVMLVI2NnpLenYteVRjSkVwbFlaaEZqam5rM1J5cG5yNkRtNXFJM3J3aExTYW1aN0h2UWhleXZsbVM2amVKcENkZVYyZ0twYVpDclN2X2c?oc=5",
-   "data": "2026-12-22T11:42:14.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1f94910",
-   "titulo": "EMS conclui compra da Medley por R$ 3,5 bilhões; Hortolândia em destaque",
-   "fonte": "Portal Hortolândia",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYWlnenJHM3NVdmxSV0RuX3pFVF9zbkZVVGRxaVVRaGljYkhfUnBBZnJKcDZzWGxqZTQyRVctcV9WNXBxTjI3eDg4RDRMaU93UU1xU3B2V3BEOW1rUzlwTXlyMUxGVTI2ZXppTjVJV0VMNXdsUDMtWDFsc3JuNl84bGl0a1liUTNiZTV6UWVvYw?oc=5",
-   "data": "2026-12-22T11:28:58.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3gvtu3",
-   "titulo": "Pernod Ricard e Carlsberg apostam em IPOs na Índia com expansão do mercado de bebidas premium",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNelJfVEdhbkhxek53Q1dPS1ZvM2FLVmxtZzlWTHQ4d09YUThYX1pfYW5TSzNxVkowSF9sRzRQTGxKcThaUWlMWVRwcmdBUERBTlUzby04elNFTm4tcDFKNjQyTm9yX2JDTDdhV0Q2SUpLWFVGcEM4eXk5T0VBbDBKYjl0T1JnSHFScEFMUVdGVFRwbk55ZHFwVkEtT29PWWZyTjlJOUJYbFVDSUZtMC1Ua2lQdVA5QUVQU3l3SEk3c2JmS3hSM3JfTQ?oc=5",
-   "data": "2026-12-22T11:15:52.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "wjpika",
-   "titulo": "Bradesco lança simulador da Reforma Tributária no aplicativo para apoiar a gestão de empreendedores",
-   "fonte": "Contadores.cnt.br",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRGE2dXBjdjdiM2lPUWxEZW80LWFva0xKNXM4clpRVUdPb05QamZXeFhUeTJKV3BFS0RoZFRtd0ZTZ0ZtV0RZMVFNWUNENHlMQ19VbmZsellqclFfTXJNYzM5SVVlT2gxNEh1RnNRRWxqY0VyTndKZU95THVMQzFWbUlXd0owbVhrcEZJMDRxbm1zZ3RORXpPT2FtdVZsbzVnVDRhX2VpTkduRm10SXhVT2tHUUxPSG1fYnliZlU4YkN3dUJFNUQ4dVhwM2FPRDNIdUs0SGpycW1jZHZmOXNXaXZRVjQyYmc5cmdmY2FPUUtES1Zo?oc=5",
-   "data": "2026-12-22T11:11:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Bradesco",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ikshkp",
-   "titulo": "Scherm adquire Altoria AI e lança nova unidade com meta de R$112 milhões",
-   "fonte": "O GLOBO",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZzlzOFhQZDVzVk5scjFKWFFwWnh3eTBreUVZeGpKc3p5Y3o3SVR3YVJLZjJjSFg3akY3a1hoOGd5cTMxT0x2dHBXbUEtYjIxQld5VjlfR0Q3RHBWbWpobGIyTEpZdDRfeFZPd2hwbzFOTlBNd3kyWGFhZ2FlNG9ORHNRaHV4dkZpMlZYQU5aeVNrWFJRQTZzSFoxandRd3U4ZUFTQ25ocjVHX2RadGgtcWZWaWdNR3ZVajJCR2xxWnlfcnVsdU92aWxKblIycms5VFM2QVpfWlVmOEJSdEhfZ9IB7wFBVV95cUxQdy1NbkZPS01CSFNZZTl4YVNHWFJjcEE0MkRGTzhEN0RFQTZ4V1ExOFgzNlBURHNmeXhSd2RVbVpNUlplQmFyUnFEdVRRUXN1VmZlU2FoQURPNGJrTEx3cDZXeGwyaF8xQlRlNDhTLWtfOXByUGxSc1pyV3otbmVvLVJpWEFoYXNuMmZlcTdyR3hQTE1nU1J4LXJFTkFHWlNnTzJURGc2MXdHRHFZdWJUM09leVJ6VlBOeVZabEx0Szd5R3cxZkhKSWdiMXpJdEtGSi0wUzRRai1Hbkg4ckgzS1E0UVk3MzdyRHBDTk85QQ?oc=5",
-   "data": "2026-12-22T11:01:03.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
