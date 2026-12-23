@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T13:30:35.588Z",
+ "atualizado": "2026-12-23T14:00:40.029Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-04": 1796378432731,
@@ -67,6 +67,42 @@
  ],
  "itens": [
   {
+   "id": "nhxi4v",
+   "titulo": "Ibovespa abre em queda após pessimismo do IPCA-15 sobre inflação de 2026",
+   "fonte": "Metrópoles",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPak1qQWxGOU1sMVhoVXMtNEs5bWc5emt6RVVJUWhyVVFvUEkxVGJrRlhnaE11UXluN2MtbUFJNFc1SWxidnFfU0hFY25fUTFKOTlXTFRFSmtTSUpzSkY3M1JjblcyaGNxWXB1cGgxc18xbFJwRWhVSDNSMmFvN0JFdDZkazJyNU51eWE5WHR2Tm40S1RPLXRzUE9nUFVNcWIwaDJSQnlXVFduQQ?oc=5",
+   "data": "2026-12-23T13:32:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "bjbhbd",
+   "titulo": "B3 aponta alta de 49% no volume diário de derivativos e recorde histórico no Tesouro Direto",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSlBsU0Z6blo5cU9RV3NLaXhLTWFIRnpjejI1RUQtWVpRTE43Sml0QXJ5cVpHVHFwaVY5OTlDbmVJdE5xNUVHUFNGRUFDNjRnMkZreGx3TVM2ZHZBM3c5UGQ5OWNXeVNkUEEzbTlZTVdoQnlWaTlyUWVNalhoVlY1QURQbXdEZ20wbG44OXVxeUVWSEtEd2lsdkJWUTZCZ0dPRmpDeWE0cUhmb2w1VTBORHI2aFF6ejlwVDZ5OGJB?oc=5",
+   "data": "2026-12-23T13:25:03.000Z",
+   "cat": "Movimento",
+   "empresa": "B3",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1boedd1",
+   "titulo": "Ibovespa hoje: inflação acelera no Brasil e futuro dos juros entra no radar da Bolsa",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaEt5NWRkQngzc19ENFhlWGp1UmtfT3FiU2hCNkxXUUpWa2NJRnVGWkV1LUdETU15YnJGOEdXSUZPZ3djeWY0RXVGLXhGX19ITWhCSzh0dDlZR29ocEpVZHRPLXZ6SUQ2czJWLUJuYXlxdGFzVVZvalgxeHFOUEF4UFJiOTFPV1BPVXEyaHdhd2drQy1XUHFQdWRta21hMDFLMTJ2M3IxbGI1OGJaUFZZa0NHeF9iajR0QzZKdUVadUxWNXgwYjF3aEM0SC1mTXlfY2M0cG8tS3Iwd9IB3wFBVV95cUxNV05zQVJSd0k4RXAwWFNIM0k1MG9aUktoOU10VnZMZThuTnh6S0c0Rzh5dlZ6RWE3Qmptc2RmQy16WlpPTEFqQ1JIaWhzc014YzRiaTZlakk5OEhiUERXWHd3ZnYwd0xMT2xnbThfSThmZmF3MDZUbWo1YzdSN1AwQXAwb2lMNHE5QmNPUGdoamNBeWxhdVFkRWFld2M1OGVIS1JKbk9YM3NmM2MtT083bkpXWnk0eTlZR3BPdUxzeWhrdnhleUZmenU3QUZVSWJjMkhXUFBNU3ZtTnF3SEU4?oc=5",
+   "data": "2026-12-23T13:22:49.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "litx1a",
    "titulo": "Petrobras, PRIO e Brava: ações caem na Bolsa seguindo baixa do petróleo",
    "fonte": "InfoMoney",
@@ -99,6 +135,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "wkq9hz",
+   "titulo": "Ibovespa abre em queda com prévia da inflação e equipe de Trabuco em foco",
+   "fonte": "TradeMap",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lQUlNZC1HbkR5U29BdzF2bVdwQWpxMlFhdU9rcmd5QU1LSnFpdXhCbkh2cDZRZU5la29PUWVBSERKZWprcWVKN0RpWGhlRkxhMk5IazR6QWY?oc=5",
+   "data": "2026-12-23T13:15:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -196,6 +244,18 @@
    "cat": "Mercado",
    "empresa": "Meta",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "foub78",
+   "titulo": "Preços sobem 0,67% em dezembro e IPCA-15 fecha 2026 com alta de 5,08%",
+   "fonte": "O GLOBO",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObmMtem9wTE1YQ2V2QndlNTFLelhDMEFtODVXUWVxN1E2SG9CVnBrSkNEQmY3dnhNYlJ4ang4UDFTLVMwZ2hwdGQxclJDYjBVM1ZEdElLaFEyVE5YMkNJcGtVengwVFh3Yi14VGRSYWhSZGNueDBpZGsydktzdkZUR25PNldYSU9kNzJBT0ZlcXNNNUNRa3R4eWY1Ukdoem42WXNqZ05lWlZlQW1EZExFSUlhNTJSbUU0TkhpM3ZtckQ5V2tfSDU0NUdPRUdsd29DcUN6ZtIB4wFBVV95cUxQQjRqUFZPTmdZNEotUXkyZHJpc1c3NnFQTDR2OEh1YkRwbFY4eTgzd1ZoYlR6RGVSR05NdDNSN3VtNk9vNHQ5dmRpRUNIR2tmNXhwMThhX0lVeHRoTjJCWWMwV2dkRXBkaDRrRFBGbDNhdHFUNUZFUnIzdHM4N2xyX0d6LTJnYUpBeS1VSjl4R2dvMEpmbldRX1JqMW1mbjFRMGx6aEJqNG9sNFNWdmt1ZTY1UTVqdFdYUm9ocXNacjFoOVN6cXhrYnRoRGoxNU85VHlKWlo2WGQ5eXNaMG82WlZmRQ?oc=5",
+   "data": "2026-12-23T12:00:24.000Z",
+   "cat": "Mercado",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1812,66 +1872,6 @@
    "empresa": "B3",
    "score": 6,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "b25bru",
-   "titulo": "2027 será mais desafiador em crescimento econômico e crédito, novo presidente do conselho do Bradesco",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOX2dqRXRHWE9hZHpRaXdWSVpZVnlHZmp2a3ZhWVVRX29pajZkWVNPQlY3RXB2RFdUZXo5Xy1LQTh1WG1MUU5pdG5YR0FiS2tFQ0h6MjM1WWluVEVyYUJoeFN5RC11cG50bkp3d2xYMHpmZ0FwMlE4UFZIcjhnampEQ1hhblhqR3NrZHpvYXlqSEg2Tl9kNHh3SFh1SDgyNU1aS25KMERuUEFJOVZYS1Y0ZldJb2w4UW9CMEw4Y3d5Rk9jOS01WjhUelJ5MnM1Wnpybmt1MkJYYU1ZM1JNRmIzTVRMcUMwLXd4VlZncFM0Z9IB_gFBVV95cUxNOU1FSzM2aHNUYkJDcVRiNUxxMkxaRzREVUJ1dFV1R2xSbWowbTVRZWFqOTNPNE1McHhoT0dBSjh1WHluUEttQ2VVeWFTZC0tTHFJeVJBVTQtYnVVZUZ5VzQwS2RnRjYwMjNsdmJRNGotVHQ0ZVVRWmNNOThRbzFBdzJkdWM1VGI5NEhPaE5UaTNaOFVMNDVPRFFzanFnMEJFR0d5R0NaTUp3OUZMdTM0X0xXbVYzWlNiQ0JVdHEzWWJJWTV4LVI4VlkxWXQ1andiQjBzbWdrQ01ReFFRUmlKYkMzMWNCOEFOX3ZGNXd0ODJJSk8tMjk5Yzg4ajNhZw?oc=5",
-   "data": "2026-12-21T18:11:11.000Z",
-   "cat": "Liderança",
-   "empresa": "Bradesco",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1a3gfis",
-   "titulo": "Petrobras ou PRIO: quem ganha com o petróleo?",
-   "fonte": "Acionista.com.br",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vWV9xZjhxUlVoSk1oaGtBb19tRmhJeThrYlh6YldKNGdIX1hJRHF1ZU9sYkpDa28wRm5WdnBQN3NJR05RN0Raam5BOWlDMWdCYVJnalZTZllZWHdfcGNieTdhLTlhRFVFaFRtWnI0MVY5cjJoNkFGRg?oc=5",
-   "data": "2026-12-21T18:11:01.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "x192va",
-   "titulo": "Instituto Raoni pede investigação contra Meta após Instagram remover homenagem ao cacique",
-   "fonte": "Alma Preta Jornalismo",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa1VJbFF6NUlwbkdaaElnWGFoVi1ONGhkanllSEJ6NVZ1amMzVVN2S2pveWFBbVlhX0x4aG9MOG1jYUZzNXpxeEhPZFFpcThTSDRURHpaQklxVDh3NUNsUmZVX2dJc05CQWlXZFpVaTE5Ui1Celd1ZURDWGZJajRKeGZ3?oc=5",
-   "data": "2026-12-21T18:06:57.000Z",
-   "cat": "Risco grave",
-   "empresa": "Meta",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17qjzt6",
-   "titulo": "Criador de BioShock elogia GTA VI: \"algo verdadeiramente next-gen\"",
-   "fonte": "MeuPlayStation",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa0xmVGFyS3hxY091OXMxWG81VXp4ck9KZUtrajRXSjRsVjNhbTl0TzVvVUhvQW0zUjZqR3AtM3RCUVJubmRENzdZWG9WcjhMaTRaOU9CcC1iTGdfekcwVmlYVkJlYy1IQ3ZpcFZrQnY1VkVPSWlsQW1QMk5Fa21DODV6eTBha0ZkZGdDYnQ3ekFEWjZnSV8xWEtn?oc=5",
-   "data": "2026-12-21T18:03:06.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "b2q243",
-   "titulo": "GTA VI nas TVs Samsung: 3 formas de jogar sem console",
-   "fonte": "SempreUpdate",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HVnMyUTNYMG5rWDk0ZzJkTGZTV0RDWkk5Wnh4dUF6U3M3eDJmNDYxb3VhR2RHZ2VYX3FjamdaaHE3ZnA0Ql9ZRTlBZE51Zkp2Uzl1dHRUX3FISUZYZFZQLQ?oc=5",
-   "data": "2026-12-21T18:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
    "avisado": false
   }
  ]
