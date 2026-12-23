@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T02:30:33.360Z",
+ "atualizado": "2026-12-23T03:30:36.038Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -59,6 +59,30 @@
  ],
  "itens": [
   {
+   "id": "gu4vj1",
+   "titulo": "Inflação domina último pregão antes do Natal na B3",
+   "fonte": "Bom Dia Mercado",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSERuXzBFOUVpTlBxUm1RSlBpd2FsMlo3WnlBTE1ILXh5Vnk4RXRLZkk2NVdPaVg5eWRPMDhvWG54X1dLZ2ZRMzZRamhOb2xOYnZyTWFKaHlQbWpaT0s5MU1sR1h5d091aG9ud2lndGplNTVBZlFWZlRkQWlaR2hlSTZXUUh5ZF9JdEUxRkFneU54cVpnNHVZRU13dVNUZw?oc=5",
+   "data": "2026-12-23T03:08:29.000Z",
+   "cat": "Mercado",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1u2vix1",
+   "titulo": "Take-Two usa a DMCA para remover o popular port Vodka de GTA 6 para PC e 2.441 repositórios do GitHub em nova ação",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcUNnNVNrTVB4VVc1SHdpVjkxNUV2cXZZVFVxSmhBdVRRZWFKSTJOV0tydFIzVkdfWmozODBKYU9IaE1QM0hHaXRnZjdEMEZfSU5TbUg5aEhUMDZ4QU1OaHNLN21sWlBRUzVta0hpcFo5Wm5qVHdtaWdiR2s1NUZENF8tRFNsb090NHJTTWpPLURqZG1HZ2h5UGRVZE9XS2dUcUl3N0tYWGFGQUdsc1kyWW1fVTFhd2Z2RDJ5d1F4NnJFdWdwSkVoRHRnamwwOGhsd0JzRjVGejkxT0tqZ3FtLW0tN0xlejdZM1kwdzViU0N6UQ?oc=5",
+   "data": "2026-12-23T02:49:43.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1ksh6kl",
    "titulo": "O Corpo marca recorde entre os novos dramas da Netflix e soma 29,3 milhões de visualizações",
    "fonte": "Site GLP4",
@@ -92,6 +116,18 @@
    "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1o1cna5",
+   "titulo": "IPO da Anthropic em 2026: data prevista e avaliação",
+   "fonte": "ThinkMarkets",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZGRXeDc2X09wbXo0b0dKWnpsbFJBRl9tNk1yVWN3Z1lVV1BiSWhzc3J5M3RoS1hKRFdfYXd2aDJlbXZ0NWVjTGhFcXpDMHl1c1ZKZkJpb3ByT2wycmRmdjZzdXJwNC10TVNSUDh1TmktVFp3LXJVdUFCa095SDNZMVJyMEVxd0VXaUMzV0p6OHNlUmg0a29EaTZwVWc4WFVNRzFXdmNtaEd1eGhEckFKc1dPUQ?oc=5",
+   "data": "2026-12-23T00:45:51.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 9,
+   "marco": true,
    "avisado": false
   },
   {
@@ -1824,42 +1860,6 @@
    "cat": "Resultado",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "7zfj1b",
-   "titulo": "Operação da Polícia Civil investiga furto de tratores em Jacareí, SP; 5 são presos",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOEIxN2cxdllPVmQtallrblhBYVNCdkNLTi13R2VnVnMyR2g4aXI0aEhha251azlGM1hTcDREUDFxNHdzTlJYSFdScHoweWEycU15R040N01vZENtU3IwdEMtcnFtdnlQRERhNVk2ZFl2QlFXQUVmMmRwbGRQa0tyM1lLS3JZYkFIRVNfVWtmQnN4Mlh0VWhfX1N1MlJMd0RDTm0yaEs1RkRZR3FRYmlVWjhyQ29WYWE1ZVNFazdnaFpzYkZMWmtUTTR6c0FRdXVyV3FWNWNB0gHkAUFVX3lxTFBCZEliZkEycEFtcmY1Yl84SkF5ZFIyYUx4bjlrZFh2Q1BpazZnRklFMFl2S2N6ODJucFRiNHlqQ3lYZW9GakNtMmxPTW5rSEpkbnA1NzhuMjFTZlNnd3ZLeDdTa3I2X2p6UWlXYm5DVjRmNzdQY0dZeF9jOGZveGVoWlB1NGhCcFJ5VG9qXzJXUktRRkpTMUg1eDBDMDByeDJlUjJnZkw1dGVXYWNUdnplOFc4RmFuTTd5LVBibXlaOUU2cGVfVWs3WlpBUXVwR1pnREs0ejJZWEUwWmM2aFNKUURqLQ?oc=5",
-   "data": "2026-12-21T14:49:16.000Z",
-   "cat": "Risco grave",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1c59a4n",
-   "titulo": "Anthropic (ANT) e SpaceX puxam US$ 219,9 bi em IPOs",
-   "fonte": "Guia do Investidor",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOC1JMFVqNG1FckR0UDcxZUtNVVNEckt5eXBPaVFqa3ZXbU1rZ1ktT2x3MXgxRk1iTjBwamh4VE81QnNjVHFaYl9sWEVXbU1JUGdjTHhVNHpId1V3WGFrYzB4bjBLN1pNLURDSEQ1U1ZubG5xOHlWV0JwYTA0M3dSM0s1UDRDbG5RbkV2QnNIS195T0VnZUgybGEzRDA1QQ?oc=5",
-   "data": "2026-12-21T14:48:06.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 9,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "d6u0x5",
-   "titulo": "Anthropic lança Rattle, linguagem que promete verificar códigos escritos por IA",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZTlaSngtdzh1NFhnenJVb21ydGtxNFhPUDdENnE2VTNfdXRFREdxQnRyVjlTTWJmWXp6Y09uS0I4eTJweC1aNy1jVGsySlJYRlZQcEkyMFhNeXp5TXlRRFVmcHdEc05UX181M2hWRi1IY3l3bVFVQm9hVWdNQl9YRzRrcnEwR2g0ck0tNTdfLXFMN2g0?oc=5",
-   "data": "2026-12-21T14:47:54.000Z",
-   "cat": "Lançamento",
-   "empresa": "Anthropic",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
