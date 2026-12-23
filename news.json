@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T15:00:40.273Z",
+ "atualizado": "2026-12-23T15:30:32.863Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-04": 1796378432731,
@@ -67,6 +67,66 @@
  ],
  "itens": [
   {
+   "id": "ipxry3",
+   "titulo": "IPCA-15 de dezembro sai nesta quarta; B3 e bancos mudam horário no Natal",
+   "fonte": "Paraíba Business",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRkZfU1h5cWtkLVVYdzd3eDlZTk1TcXFJMnVIQ2lxbjNlaHIyRXcxMHRzekxiM0Vtc2xERmJGNnJhOXBpQkJYVFctRFdkaDRkVkZ0bERkeE5yNlNwNHVrMERSXzlCczJNeVh5ZGFUTmZZWlRWejJLVXpxdlpVNjJiQVN2YW5hREdKc1BCeGtRYjJ6NjdGemwzOGI1V2RZeERvSjBUOEZ3?oc=5",
+   "data": "2026-12-23T15:15:00.000Z",
+   "cat": "Mercado",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "p49tv5",
+   "titulo": "Executivos da Epic dizem que IA faria um rival de GTA VI em meses",
+   "fonte": "O Cafezinho",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLWpOZ3EzQnBiaUxRSHBwX29GbW9HR2N4UllNQ3NHVm1STVZhMHp5ZXJZNGRtX1hhU0I4bFF4WGVrUGFEUVhTenhVNG01N3dyZFd1YnNxR1pDekQ3bFVCTzlMazFybWI5eWJLQXhtZ3BRdnMtSnhodkI5eDVLeE5JRno3QmFQQS0tMzlFRDJ6ZGtVeWx3YUlGQ1JuYmgtNlFrODF4WFFPY9IBrAFBVV95cUxQeXlTNkdFbDZRRU1xRkRhLUllVFdQWTBTLUV5eVN0OFVUYXRpY0ttRllNcjRSX3RDUERzM3RDLVBJV2hDM2Q5ZVVpM2V6TkdPWWx2c3JfWWJZTm9sWjNpMWZLMC1FMGZyd1ZQc2xpV2s1WjJ4WW12amV0Rnd6Um1DMWhwekVnU1Uybk9vd28xUVAzRllvUVJOQldPRFh4MUZ6eUxzT2V3eXkyUW9F?oc=5",
+   "data": "2026-12-23T15:15:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "od2ux",
+   "titulo": "Por que montar a trilha de GTA 6 virou um impasse entre a Rockstar e os artistas?",
+   "fonte": "Rolling Stone Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbEJJbF9PTEg4bmx5Wm1rdElxUC1XOWl4cTNIaDAzUk9KZlRaZEZRMEJVb3U1SGpKc05GZkZvNTFZN0poY1huejNXbVhRRWtkaVBFWDQtRXozVEtDT0RZVUY1dmZ1Y011OFJicHZaTmVDeHMyNDFjUTE1YWlJNzI4YUEtdS1VT1NUaVBvc0Q0S2F4Uk1mQV9HLVRpUTVyM2RnZzJFM2VUN0J6R3FuUU9ITXMzTDVsTnlvRnBN?oc=5",
+   "data": "2026-12-23T15:12:02.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "e3zr1m",
+   "titulo": "Ibovespa tem pouco fôlego na última sessão da semana, antes do Natal, de olho em inflação",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNS3B5bXl5WmFwSjVtV09XM0x1TUYwcmVwWFQ5Qy1xT0dBelVpVGIzOXNBUk85OENQWHNSZldUcVBud1NRVXdWWmFadHVDb3hYVUM1M2NsdTFsMlY5QXMxbXRsaE9JcEZKQm5EZWNEUmRmM0JTanNtRGQzVXZSX3lqSThUUmdZYlVFWW9XXzF4bENCRUEzY1BKVm1CR1RFc2EyR2xKeDNyTm1uTk0xRmJVWnpUZThOdV9LeVRObEcxdHd5NUxOWEdqSzdLeTdhaFZjenBQa09wVjV5cmN6Y3ZpUW9jRlkwNmZJbFZaOA?oc=5",
+   "data": "2026-12-23T14:53:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "a3lfp6",
+   "titulo": "Ibovespa hoje cai após IPCA-15 e PCE; Petrobras pesa e bancos seguram perdas",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaEt5NWRkQngzc19ENFhlWGp1UmtfT3FiU2hCNkxXUUpWa2NJRnVGWkV1LUdETU15YnJGOEdXSUZPZ3djeWY0RXVGLXhGX19ITWhCSzh0dDlZR29ocEpVZHRPLXZ6SUQ2czJWLUJuYXlxdGFzVVZvalgxeHFOUEF4UFJiOTFPV1BPVXEyaHdhd2drQy1XUHFQdWRta21hMDFLMTJ2M3IxbGI1OGJaUFZZa0NHeF9iajR0QzZKdUVadUxWNXgwYjF3aEM0SC1mTXlfY2M0cG8tS3Iwd9IB3wFBVV95cUxNV05zQVJSd0k4RXAwWFNIM0k1MG9aUktoOU10VnZMZThuTnh6S0c0Rzh5dlZ6RWE3Qmptc2RmQy16WlpPTEFqQ1JIaWhzc014YzRiaTZlakk5OEhiUERXWHd3ZnYwd0xMT2xnbThfSThmZmF3MDZUbWo1YzdSN1AwQXAwb2lMNHE5QmNPUGdoamNBeWxhdVFkRWFld2M1OGVIS1JKbk9YM3NmM2MtT083bkpXWnk0eTlZR3BPdUxzeWhrdnhleUZmenU3QUZVSWJjMkhXUFBNU3ZtTnF3SEU4?oc=5",
+   "data": "2026-12-23T14:48:03.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "wb6q8z",
    "titulo": "\"Não foi planejado\": Rockstar revela por que trouxe de volta AQUELE personagem na história de GTA 6",
    "fonte": "IGN Brasil",
@@ -87,6 +147,18 @@
    "cat": "Mercado",
    "empresa": "Meta",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1sb6vl3",
+   "titulo": "Negociação de derivativos dispara quase 50% na B3; entenda os riscos desse mercado",
+   "fonte": "Valor Investe",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSjI4LVdjV3hJeWU0Tm5CTnUwbjAtSFZmUW1zOFJ3d2MzYkZIM0RsWnVCTURFQjl4a25pdXlCMXV3VEdRQXltcUpKa05NVzJWRURNck14bHpZRTZrSGxsblV2WWxGenJGWEZncVBWaThhc2JuNjk4d0ZBVTJmNjJ5c29JRi1QSGN4WldBa01pcmEtWkxwSVhPbUg0T25YTmMxNWpsT0RuRzZmSFVlZDhFT3FiS2JfLTE1VHdtYXZUX092NDA3NTJzZzE3LU5SeEVPTm9GVkh6WjJpSTkyVlhuVDk1T2NpSVlQenFJV2JUWnJIa21BVk5n0gGGAkFVX3lxTE1wN0l0dXhLZUw2WEUxbk1DNmpfSmV0Q0tGR1QwWmZ0MkpVSXU1NEdWMDloRFhyMXptbmh2SFpuYW9xYXFSR2diQnNsWEhULVVwRUVoNU1mOU5kR2NubDdqal9wSjFNeWN3MmFnY0kxZXVZYm1YZWp0WFp2alhEUV9Ub01sbFlfZm1BNDI3cjR2Znhpb2RiMl9wREpkSGVTbGc4Zi1CRHJQX3JCYTZKajU3eWtTTHFnVXhEUVFXQTZIaU5ITjFIMW16YmM1cEVtWmdFZGtleVBhWmFKWEZGZkdIOUdEblRHU2RwZ2NldjlSQkdnb1pnY1ZMTDlZOGxVRXVVa216SEE?oc=5",
+   "data": "2026-12-23T14:25:00.000Z",
+   "cat": "Movimento",
+   "empresa": "B3",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1798,78 +1870,6 @@
    "cat": "Lançamento",
    "empresa": "Meta",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "169ttde",
-   "titulo": "18 ações de empresas que nunca deram prejuízo desde 2009",
-   "fonte": "Investidor Sardinha",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSU13QVZPU0tGNzZESm5oVm5zRDlVVmVwV3hPNGlUMjQzNFVZN0tJZVFSVTZRbFJteTdjNGplcGxZWHhtejdtWVkxUGdQa1dCalpvWS1sNnowQ09KV3Q3eXB3Yk8wa1pvNGpRREhDTHlEVGlIUXJZZTd2WnFjX2x2MjVNVQ?oc=5",
-   "data": "2026-12-21T20:44:40.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "18pna0s",
-   "titulo": "Novo presidente do conselho do Bradesco prevê 2027 desafiador e diz que Trabuco 'não terá vida fácil' na Fazenda",
-   "fonte": "Expressão Rondônia",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORDdzUHdNOGlwSXVxOHd3VzBTaVFIUlF6NnRiaUJLdkFRZDdzZUVxN00xZlpkeHg0a09PckRNZlB4NHFQSFdsclE4dkxfRG1tcUt3TEVtWjZhWFJkWWtEWVc3eUZoUmdtZWhjRkFsajZabm4tSFpXTmhGSDg4cmd6c3dia292a1pWNlBVZWVwbHd4SnFzR3c5Ni1qMlVKTjBFcWZyWGhqcFFfaExjYTJSSzU0MWhhaHd6OUlTMndEYmhlLXlxMWlPTDl6SnhSdGxDUXFMUmhYeHNWSTRL?oc=5",
-   "data": "2026-12-21T20:06:07.000Z",
-   "cat": "Liderança",
-   "empresa": "Bradesco",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "a1khc0",
-   "titulo": "Google lança app de rival do Claude Code para celulares",
-   "fonte": "Canaltech",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd3FoT3hSTFRiQkRJQ0FkMnp1eE53Y2hpbEU1b3FmZ01LalVuRm5YdXl4U2ZHQzd1dVhtdUVHbTdmRUROaUI2dlJUWGd2QVpCb0s0Z3RJVnlVdE9IVUFILXNkY0IwYXFpa1UwSDRDX1FUOExzTlhodklfVU9BQWYzVUQyQnp6SG1XWUs4Rm1YQ1FSVTRYUC1VQVBZT3Y5UlVCQUdhTHFORTY?oc=5",
-   "data": "2026-12-21T20:06:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "91oi7j",
-   "titulo": "Meta lança no Brasil IA que acessa dados pessoais e pode agir por você; entenda os riscos do Muse",
-   "fonte": "Tribuna do Planalto",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04N2laME10cUpXbVMzdjJiREJaRDJxeUdTQWN3ZmtpV1NyR1d4ZFRBUGV2OUEyWS1IVWVIOXh5VzEyWGRzLTBkWGFuQWN4N0xoM1BtTVVjMlRvWEowWTk4TjVDdE1HRnk5MHFaendmaXg1N0FWVU9LOWVORFE?oc=5",
-   "data": "2026-12-21T19:54:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1s9ueey",
-   "titulo": "Anthropic lança novos modelos de IA com travas de segurança",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUUgtd0xPSERFTm1mWGY4WEhlVGFQajRvdnRrMmpjd014akJLSENEM1dtTHZYaGsxZkRhUFhEVXc1bGJ3ZTJPVXAyYmhaTDYxRGhSMzZJSFBfWDdkaTR1TFdHd0U0TkxETlRGZm9sZE1NclB6bEo2RE9GVEFVYjdzV3ljZXVHaUVxYWh6R3pLaXNhVHhaZ1Rvb3E4aw?oc=5",
-   "data": "2026-12-21T19:49:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Anthropic",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "rtmiyf",
-   "titulo": "Suspeito em investigação sobre grupo de hackers mandou matar pesquisador do Google, diz promotoria da Holanda",
-   "fonte": "UOL Notícias",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVHhwaEs0eDVmVjg2MkN6RDN6ZG8taDVxbFRaNGlLNjU4ZHY0TEd5Ri1iZ0R5bzVJdWV3RlhZb3VEVjdPVHdkVmZ2a1F4VXlJNEkxU1dhNkcyUDlmckVMNTdGM0NDSEVKMDBBU1RTdjBZZ190OS1jOGQ1Q3VEb2pKc19icHR2c1l0XzhsaWo4VzlRT0h4ajRGZkV3M1V0S3pfOXJaUU53Mm8yMGpON24wYTJpYW5iRXRLbzNGNnU1QWhnaldvMWdCeVVsaHpEa1hpU3FVV2JIMXdDUGRnOWN2WTJUVktBWXhHSFNzbFN0T2pwMkJzTEJGR0tPaFQzZHZURzEtRVV3?oc=5",
-   "data": "2026-12-21T19:41:32.000Z",
-   "cat": "Risco grave",
-   "empresa": "Google",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
