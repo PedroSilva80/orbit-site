@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T00:00:40.887Z",
+ "atualizado": "2026-12-23T00:30:35.220Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -58,6 +58,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1q0gzxy",
+   "titulo": "Ranking da Forbes reúne disparada de Elon Musk, queda na Nvidia e despedida de Warren Buffett em alta aos 96 anos",
+   "fonte": "Gazeta de São Paulo",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMjZndzk4Xy1aU0VkMmN4RHJvZkRXSnprZEVOekFjZldnWDVLelRweWZNdGxTNGZyM083MlNvZ2p2akk3RE5wSm9DN2xtTTJaeEt1NHlCdDlESWp3UnVJMkRWY21oOWEwaHNLMzJhUE1RV21COE1Jd0NXeFlfQUdnbUdHZ19SME8yN0Fra3QyOHdaRFNzaGJWb0M2dFpLS0JXaDZXLVBMaXNpQVdkOG8wQjRmcExnU3U1N1hMRXQzRDV3dlVaTjlsWlFzQlZNWGpfOWJWUmdTVXFLYkw4emJ2QjlVMlk?oc=5",
+   "data": "2026-12-23T00:00:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Nvidia",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1bls2i6",
+   "titulo": "Ações da Nvidia despencam após rebaixamento de nota e nova lei nos EUA",
+   "fonte": "cadernomercado.com.br",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOc2tTWEtQQWNKZ1l0M1FZNXdZeDJUSW5UTXFXQzdDTDFJUFl4QXZ4Y29TWnV6UHZIaVMtUHkyS3lQdHNSMWx4QVZxRWVrT0dJeTBaT0NsSFRjVXBfREU2SFdjN0FhRGdxMk41VzdXM0NSTWJrUXR1dUl4RjZzQVZicEVkM2RSWk4yRTNyLUFTZzRCWVRLNnZHM3VOeG1WR0RXSkZBNl9DWW9HQk03bmk5V2hJdjRkbll5R2VZX0x6Z2JidFRHUVVsb1RPVWZjSXlKemx0WEFQNWx0dw?oc=5",
+   "data": "2026-12-22T23:55:39.000Z",
+   "cat": "Movimento",
+   "empresa": "Nvidia",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "16joel7",
    "titulo": "Disney lança maior ação de games da história da Marvel para promover ‘Vingadores: Doutor Destino’",
@@ -1836,30 +1860,6 @@
    "cat": "Lançamento",
    "empresa": "OpenAI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "14nruf9",
-   "titulo": "Por que as ações da Alphabet estão disparando hoje?",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcUYwUkFqZHVzcFFwSDUxQ0Z6aW4wVUpBY0RsTVZPOFBiUTZwNEtjZS10VUppS2xRRTZLbGM2cGY0VjQtTFFoUnFEVHQzemFDdElqRVRpUVFub1UxclJHWGt1cXRXUEpmcXJWb3g3YXRwdUhBLWpSYWIwc09tcjJFRlVUb013U3RqMTJKZDJRa1VQTFdRQ0ZhazFLWm9McXZHUHdEcF85SElWdTRRZ3Rxag?oc=5",
-   "data": "2026-12-21T14:12:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Alphabet",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1lmhnky",
-   "titulo": "ICE conclui aquisição de US$ 5,9 bilhões da plataforma MarketAxess",
-   "fonte": "Invezz",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWUZid19WOEVWbWxURHdRblQ5WHFvQ3JPa0pZaGZZaHdxTDQ5YU8tNHVvUVNpWmxzd1JWT0lvcjNfQzhsOVYtSnV1MHAwX1hBMDhwTHJxMEprTDRpMjdFdjN0cklwRGJRRGNtSjdlQ2cteG8yM2FEcnJia2RZSXYtRmZlNnV0V2dkempUb09lX0FkQ3F4M1pMVElqMjExZkw0RFE2Z0xoUFMtMFlfU2tQbmpDTQ?oc=5",
-   "data": "2026-12-21T14:05:14.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
