@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T07:30:32.892Z",
+ "atualizado": "2026-12-23T07:48:12.862Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -41,6 +41,14 @@
    "manchete": "‘As Novas Desventuras de Cliff Booth’, com Brad Pitt, estreia nesta quarta na Netflix"
   },
   {
+   "data": "2026-12-23",
+   "tipo": "Indicador",
+   "empresa": "Ibovespa",
+   "origem": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaEt5NWRkQngzc19ENFhlWGp1UmtfT3FiU2hCNkxXUUpWa2NJRnVGWkV1LUdETU15YnJGOEdXSUZPZ3djeWY0RXVGLXhGX19ITWhCSzh0dDlZR29ocEpVZHRPLXZ6SUQ2czJWLUJuYXlxdGFzVVZvalgxeHFOUEF4UFJiOTFPV1BPVXEyaHdhd2drQy1XUHFQdWRta21hMDFLMTJ2M3IxbGI1OGJaUFZZa0NHeF9iajR0QzZKdUVadUxWNXgwYjF3aEM0SC1mTXlfY2M0cG8tS3Iwd9IB3wFBVV95cUxNV05zQVJSd0k4RXAwWFNIM0k1MG9aUktoOU10VnZMZThuTnh6S0c0Rzh5dlZ6RWE3Qmptc2RmQy16WlpPTEFqQ1JIaWhzc014YzRiaTZlakk5OEhiUERXWHd3ZnYwd0xMT2xnbThfSThmZmF3MDZUbWo1YzdSN1AwQXAwb2lMNHE5QmNPUGdoamNBeWxhdVFkRWFld2M1OGVIS1JKbk9YM3NmM2MtT083bkpXWnk0eTlZR3BPdUxzeWhrdnhleUZmenU3QUZVSWJjMkhXUFBNU3ZtTnF3SEU4?oc=5",
+   "manchete": "Ibovespa hoje: inflação no Brasil e nos EUA dá o tom do último pregão antes do Natal"
+  },
+  {
    "data": "2026-12-24",
    "tipo": "Lançamento",
    "empresa": "Amazon",
@@ -58,6 +66,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "18v3x7l",
+   "titulo": "Ibovespa hoje: inflação no Brasil e nos EUA dá o tom do último pregão antes do Natal",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaEt5NWRkQngzc19ENFhlWGp1UmtfT3FiU2hCNkxXUUpWa2NJRnVGWkV1LUdETU15YnJGOEdXSUZPZ3djeWY0RXVGLXhGX19ITWhCSzh0dDlZR29ocEpVZHRPLXZ6SUQ2czJWLUJuYXlxdGFzVVZvalgxeHFOUEF4UFJiOTFPV1BPVXEyaHdhd2drQy1XUHFQdWRta21hMDFLMTJ2M3IxbGI1OGJaUFZZa0NHeF9iajR0QzZKdUVadUxWNXgwYjF3aEM0SC1mTXlfY2M0cG8tS3Iwd9IB3wFBVV95cUxNV05zQVJSd0k4RXAwWFNIM0k1MG9aUktoOU10VnZMZThuTnh6S0c0Rzh5dlZ6RWE3Qmptc2RmQy16WlpPTEFqQ1JIaWhzc014YzRiaTZlakk5OEhiUERXWHd3ZnYwd0xMT2xnbThfSThmZmF3MDZUbWo1YzdSN1AwQXAwb2lMNHE5QmNPUGdoamNBeWxhdVFkRWFld2M1OGVIS1JKbk9YM3NmM2MtT083bkpXWnk0eTlZR3BPdUxzeWhrdnhleUZmenU3QUZVSWJjMkhXUFBNU3ZtTnF3SEU4?oc=5",
+   "data": "2026-12-23T07:30:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1ylr6nt",
    "titulo": "Série de Justin Timberlake estreia na Apple TV com recorde e resposta de Britney Spears",
@@ -1848,18 +1868,6 @@
    "cat": "Lançamento",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "19ns9cq",
-   "titulo": "Strategy triplica compras de Bitcoin e investe US$ 68 milhões mesmo com prejuízo de US$ 26 bilhões",
-   "fonte": "Portal do Bitcoin",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWG91SHpWQi1Mb1VodUlhWkhnU0VHeTM3R0VkZzVWX0JhcS04LWl6dy1RRUV5Zm01ZU9JWTh4UFYwdkdnenJjNFY5ckNDMlFyVkk0M21OeU9NRE84TXp2WkJPNkdZcGZhb0hzcUtTTHFYcHVKMFE3UmpoZ3ZnRlNMMElIb2NKelZfVEJoMV9LMk1JVzB5Q2dhNnE3VGlZTUhVcW13TnB0VDRhamRTZzlfRXIwZUJQZ3laa1BocDlQc2N6XzFkN2EzcVF1UkLSAdIBQVVfeXFMTXM0RkplSC1lMkFrY1BZdlNKeGwwd1BXUzVGRk9YUW5LV3VZTjlQV2NNbHp0b3oxNnhPZTk2WFJUQjBHbm42MzFfbVhfZXg5Szg1bGFBaVJWeXlZck5CeUt1RkZTX2dpcVY0VEY0c1JtQkJoemY0djQ2elAyM2FmMzBGakJUcktBdDd6NXM4d0RiTTE3cWRpTXJnNTR2Q2E1RmNiTXF6bWF5T2l6Z3ZRN09qYUpidUo3WkRpY3Rwa2ZHUmZTUmRkUUxETzg2UEh5Rkl3?oc=5",
-   "data": "2026-12-21T14:57:00.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
