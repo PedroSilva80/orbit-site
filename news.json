@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T03:30:36.038Z",
+ "atualizado": "2026-12-23T05:00:42.909Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -58,6 +58,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ylr6nt",
+   "titulo": "Série de Justin Timberlake estreia na Apple TV com recorde e resposta de Britney Spears",
+   "fonte": "escutai",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XdjJzenlabzVBdkc5QXhFNXctVm4yR0Z6bDhXcXM0MnJoT2pmc0pyajVYTUt6cmJCTWgydnNmcEFhTWQ5TDJIT1lNVGwtT205NFpNODR0U2pHQl9NS3YwNUtub052T0QzWEctdUtIRk1JVTA5SlE?oc=5",
+   "data": "2026-12-23T03:49:45.000Z",
+   "cat": "Movimento",
+   "empresa": "Apple",
+   "score": 5,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "gu4vj1",
    "titulo": "Inflação domina último pregão antes do Natal na B3",
@@ -1848,18 +1860,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "6ktcbp",
-   "titulo": "Ação da Casas Bahia chega a cair mais de 6% após novo prejuízo no 3º tri",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcS1YTlF4Sy1GT3dvRzJNR1pNSnR0bUgyVnBLdHFiNUYyU3VTTVVDVmc5SXBjWFBUM2paMUJsZV8zUlBXcUI2b18ycHc4a3RhWE5LamdNb3RYRkNZUVN6Q2RCNC0zQl9EcnlSbWZzY00wLXpJXzRjZ3ZzRVlRTTJRZjZlT0lfN3l2bzJRZ1dhUkhRSkw4aUxCRFdIb2dDOGUzTWR2UUQ2RTB0T1BCN0xubA?oc=5",
-   "data": "2026-12-21T14:53:51.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
