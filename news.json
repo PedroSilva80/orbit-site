@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T19:00:54.650Z",
+ "atualizado": "2026-12-23T19:30:35.758Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-04": 1796378432731,
@@ -66,6 +66,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "76e7mm",
+   "titulo": "Saulo Souza faz balanço de dois anos de governo e aponta avanços em Poá",
+   "fonte": "Diário de Suzano",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYmlNanZoNFVha3l6aWdvRWJEWnpuN3UwOWVuVkV6YV9TVzctbDhxcm4xUk01dWNJYmxONi1wRnpqYjNQYVA3NVdzSk1CeXZoTTVZQTZjQkJyY3A1VXBiRlE3akVqaXlSS29xWlZEeU0weFNNT3RMY29jWmw1d2ZGV0dvSmVaM2ctRlNzTGl2SEY5N0g3VjNBM201MUpLLXkzLVJZY3pQc29uei1GYmpxNmdaY2t1Vms0VEg2YTVkWVZ2QzBIS1ow?oc=5",
+   "data": "2026-12-23T19:10:00.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "v0f96b",
+   "titulo": "PF indicia Paulo Guedes por suspeita de fraude com criptomoedas",
+   "fonte": "Diário de Suzano",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNUpBeUQzY0cyYmltN0ZWak9GLU9Qb1RQNHJaWTFrU2FTakV2VWdYUUJWVFVfTlpleGh2TEM1QTBERmpHT29VQ0d4dFJsZGlfRklCTUpmbGtqaTJDT0g4Z3dUcENGUUdFSlV4SlJPMGdFYnJEZVk0cWV2YndFSlBERGpMVDVRLUF1ZWEyZ21KSklXanJxMVdBckxocGw3azFxLS1jWThmVUs3OWttUktYejMxWFMwWDFUZVVBYW1aQQ?oc=5",
+   "data": "2026-12-23T19:04:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "6eshns",
    "titulo": "Tesla entrega primeiro Cybercab a cliente particular em meio a investigação nos EUA",
@@ -1847,30 +1871,6 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3nxzch",
-   "titulo": "GTA VI ainda tem mistérios não revelados?",
-   "fonte": "MeuPlayStation",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16RXdlaWFvSXJtSFBUMENfanNYN09xZ3pJbVBvQnR2YkltZ3NEVjExTmRSUjA0aWlzcEcyU0JmVlgyazVEM1NrUVZQbm43bjRGODhyWVpjRl93bDk3X3RKQmM0V2dqZkJHVUFmb01zdzBKQUR5YjRyLWM3WQ?oc=5",
-   "data": "2026-12-22T06:31:04.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1rmuqpc",
-   "titulo": "Vivo lança Hub de Agentes com Google para ampliar inteligência artificial em PMEs brasileiras",
-   "fonte": "Brasil Inovador",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS2pTc05GNzhRUTFMaUFlRjAyb0FneVoxajd0N2J3Vjl0Z1lMdDZaZGwxTUY2Q29uM1pZR01EV2V4LVdVcVpza3dMODFvTUNoTU9QdlM3MEdBQS1JLVNpREFmeENic0NFZVQ1S2NHdG15UjFzQTNiUTBJUnhYdXpUaDJpSnEweHoxTGk4YTE0dXFMQkp4cnE3SEkyS2FQRnJUN0ZjUWlacVlFUnRhakU4Qk9IdTVhNFVHZ1pET1NuNG5Udw?oc=5",
-   "data": "2026-12-22T06:30:07.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
