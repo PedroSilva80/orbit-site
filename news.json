@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T16:30:35.390Z",
+ "atualizado": "2026-12-23T17:00:40.924Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-04": 1796378432731,
@@ -67,6 +67,66 @@
  ],
  "itens": [
   {
+   "id": "1xz84om",
+   "titulo": "O ‘annus horribilis’ da CSN, ação que mais derreteu em 2026 no Ibovespa",
+   "fonte": "O GLOBO",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeTlDeUtHcG9jUVdLX290amxrWTItdTczc3FvM0RIR01iWEMtSHIyVFZfNzF2YmJxS0JGS0ZfSkRhdzR0c2JwSW1OYjV5Q2ZtM0lRVXVGZXNfeXhFazBqRnplX3dwRC1CZlhqMTFia2xTbnhuYWlXdHF6OHgzbVBoUzd2dUZkbTc1QkxwNUtyTjVSckt2Q0VXbUFXRWhTcWxQU1dUM2duYjY3U0xlTGxJc2dOaUpXWnE3cDBOWDJjWGdhMDRC0gHTAUFVX3lxTFBCLVpGOFlNTV9Pamx5M2w2NlBjN0VwTzh2N0RRbktoV0xVVnF3clRkM29JcHhqMVdMcnZTX3g5VDVvMDI5SHlqX2d6VTVUNGxrUWh6T192UkJ3ei1kNU5ObHFzTzlKdWdrRkVqWVNLUnVNMWlLcHVvUm94NmRLSEhDbGp6RUo5Q0ZPZEo3aUpldTYwM3FtSFVDMWpnZXF2Q1VGV2dVSUp2UDZRdDNGY1FXNjl0Ul9WRV9ycG1WM1pGVkFKUGQwcVk2ZmJvVndoU3lLeG8?oc=5",
+   "data": "2026-12-23T16:48:49.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "5p452w",
+   "titulo": "Cotas do FIP de infraestrutura de energia do Patria disparam na B3 após anúncio de venda de debêntures",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMjY1SndvSFJNS0ZBMFBPZnlVb1NaS21nWmJsVDhWZzFCeEczRlV4WDQ5NTRHZU9ZTW90OXhNci1xOEg1cXl2VUNUYjZaMy1VUTByZnppamFHa1hFazctVmlITHRTRWhJaGF4RTBOTFpoLWNPaTdXaDBieFk5SEJ1dFhXREI5R1pHOWNaanE2OVZ0NUJZWXZ6TXgwaEdBMEQwZHBiMFNsejE5Z2FleGdsREJtbjVnUHNwUUVhWVB2Q1NCWXE3cVlZUDZkaXhORkpZVklDdlBjX0FaRGpPeEQ5UXM4WXg1bVluVWVuYWtB0gH8AUFVX3lxTFB3REJRSmVfVHBnSU9qWXR4S3dvV2ViVU8ydm1HU1ZWQ1dfWlpyV3pfYjBsMVJPNFZlMHQ2aXV1MTJVNzc1UDN1N241RU55enkyN0FENzd4c3Z5cU5JVzRmY3ptaDBQYTVqVTdnNGVHNFo2ZWY1MlZCOEVDNVJJemNPMWw2RmxJOHFwcmNzMUxpMmtaSW94a1VFTHdnNHRKbndob1dCclp5bHA4WkRuTTJkMENHbExlNDNUOUpxV2hBVkhkZ2hfX2JuVXMtX0pnYTdqRVRzXy1SM1dITGh6c0FGeThSZHg2c3FmTk9fdE9SVDRNaHVEOGcxUFZFOQ?oc=5",
+   "data": "2026-12-23T16:42:55.000Z",
+   "cat": "Movimento",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "sx5cd1",
+   "titulo": "André Barros renuncia ao cargo de CEO da N Sports em meio à crise financeira da emissora",
+   "fonte": "Máquina do Esporte",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS2Vtc05DYndsd3ltczRxRDFIUzNaN0lUTHNJNG9OaFdvclQtWWEtVV9KQkRsZlQzVzJjZUx2VzNZRDRmdXZJOHg1QWRyUEdFUVliMkFYTFczNllHU1hLXzA1NERlNC1ubUJRemcwTW5xRUZrdmo3WXBIX0RaTHY4SVdlNERZNXphTnZMc1J2ZEtSTUhZQ09KV3IxR0NIZHJUZFZyNHV5S1RabUZib1B6cG9BYnlHVXdhdzU1WFMxMkE2MHBTZnc?oc=5",
+   "data": "2026-12-23T16:37:00.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "c35fh1",
+   "titulo": "Petrobras conclui aquisição e retoma 100% de Tartaruga Verde e Espadarte",
+   "fonte": "eixos",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR2hqVjFqNkh1S1A4Qk9PM2p0ck0ycmVKa0Nnb2NGS3dWVlVJVXpUOVl1RlhtSkJOdENrZXJ2OGNGSGxrajJzc0NmN3hrWTJzWFp3Y2d2d1pNSXFaZnVXaUJsWVM2N2tLQ2ZzX2E1c0RhVF9CeGFYYVVZR0V1dEdUSnpwWkNMdml5NWQxbkJhM2FPYk1pa3ZwbFJxYVVnT0MzY19jTnR4UWxjLUs1?oc=5",
+   "data": "2026-12-23T16:36:58.000Z",
+   "cat": "Corporativo",
+   "empresa": "Petrobras",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "196b01m",
+   "titulo": "Executivo André Barros deixa o cargo de CEO da NSports em meio a incertezas",
+   "fonte": "Página 1 MT",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcDF5QVZxOTZyb3RfbllSd0cyM3ZtelRTSVdzSFBWeGpIZlBMNkdtRHVwcXlWQzlMY0g0eDBpcEFMdTlKbm9UU0xmTlJjMVZDRU1jVlFodmZjUlo4QnVlSVZxNElkR3BEYjI2ODhRTEJyUFdycnhCRnVxSW9CWUdKaHlkZFRybDVmbGg1TEpTR3RWSE5Ec2FwVzBobGIwSkZJTEdoMjdVamVXc0NLSmhR?oc=5",
+   "data": "2026-12-23T16:29:00.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "9hsqcp",
    "titulo": "Trabuco anuncia Felipe Salto no Tesouro Nacional; veja suas propostas para meta de inflação e ajuste das contas públicas",
    "fonte": "G1",
@@ -100,6 +160,18 @@
    "empresa": "Ibovespa",
    "score": 7,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "103b07k",
+   "titulo": "André Barros renuncia ao cargo de CEO da NSports e aumenta incerteza sobre o futuro da empresa",
+   "fonte": "Portal Leo Dias",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQm9rSEEyc0VGY2JGWXZKcHp2RWVSR04zemZtdmJmNDZpNl92M25OV3gxZ001VXZteHd1MHgzRzhMX1F1ZkZsRWlDYzJDNkFmN09kZkt5bkhlSVZQck9JOGpBUWdwbm9NY1pic25SUzlqSmx4dkRRNTBuN2N3ZGo4LXNTRFNINHAyaHNLZmlORlFjckp4NE50RUJrUDlKSWhDekI1QVhOMnRJVkotMVRjTHFEamFrNFFobWNmd01HN0xRVjdEUkhaNElmdmhOdnFmQko2YU5PWlXSAd4BQVVfeXFMUFVqLWpEZEt0QnJEMXJXR2ZONUQwcE9aNnJ0ZE9EWDI0a2llenluUlBHbWJCUjZEbElld2RySjJnRGVJcmg2LWJ0ZElZa3JTaEFEYk9jcVRXYTMyNzZXay1RYnB1dEhzX2ZmRHMtWjIzQThNNWZDYXV2azVKY2xmczVpVUpSd2VmbTRxOVg3dWF4THFsMVZQQ0VvWm9EMWkzeEdIS0dtcDljcWpDTXBmTWJtNGhoR2t1VkRSLVpjOWhITWU4c0U4TVlDUkxiY3BpNU9GQWsydW51b3Vwc3FR?oc=5",
+   "data": "2026-12-23T15:54:17.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 5,
+   "marco": true,
    "avisado": false
   },
   {
@@ -1798,78 +1870,6 @@
    "cat": "Resultado",
    "empresa": "Bradesco",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1mgfab3",
-   "titulo": "Apple lança iOS 27.3.1 com correções para três vulnerabilidades",
-   "fonte": "mobidevices.com",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16R09odTYyV2VkLTV0T25SOG5pMlZxbXR6SVBXODB5TjZOb09IYUFJQ3FERG8tU2F4ZFVPT0pNcHJFTnZVYlpxTUxOVTNUZw?oc=5",
-   "data": "2026-12-21T22:46:18.000Z",
-   "cat": "Lançamento",
-   "empresa": "Apple",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "i90ui4",
-   "titulo": "Ibovespa sobe 1,41% com otimismo no exterior; CSN dispara mais de 10%",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYjQ2VjBFZEFqaGhpakN6SVJhd2ZGVnJjaDljeEYxMjdMZHdTZ0ZSYUhjZDVNTHJnazdNSVBCeENqdWNCVk5jUGNVZWoyWEE5cWdNZng3aGNRNTgwZk1Kd1h0ZTl5YVh4RjU3YUpJQkh1QjdqMFdKS2F2cDVpM1NSYlBwWjZVNWpP0gGOAUFVX3lxTE1mcDhPOVFka0ZJd3h6VWFLRXJqRURXdEdSbVJqZXY4QVppek4wLVd0cEVVNVE5U25mMVRqbWtzdUVnS1A1NEtfQi1pekU3WU84SDU2NW0yMnBVdmFOZ3BpWmdOREZXem9NWkliQ2txallabXRIcHlrdG0zWUFjTktmaHVOdWZtcnV2M05JSHc?oc=5",
-   "data": "2026-12-21T22:41:08.000Z",
-   "cat": "Movimento",
-   "empresa": "Ibovespa",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "r08xiq",
-   "titulo": "Apenas 11% dos jogadores de GTA VI concluíram a campanha",
-   "fonte": "O Vício",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUVJ6dng0MjlXZGd5RmQ1RjFpbExuSWVLWHNUcFlSTEZqSmlaalJwU3p3OS1ZdEo3ZXhoVXI4YmlOU2I5QlNYZW5VSEYwRzIyY2lQZDhwc1hoeVZXN3BXaXdOVjlyZEZrTzd6RW0waEdoX0lYTGhZRDdNdDgtT1RlNnc5UDbSAYoBQVVfeXFMUGZtdVVLTkZGOGktRFU4ZUtvV3VZcFlhUk5RendNMVN0OThoLXBRUHE1VHJwRTlXWDFKNjM5ZGxhdmk3RlY3ekRuVGJFVE95Yk01S2x3aXRYQnJFZ2RSOU9BdFROVlBlU3ZLN0p5bHp6ZDkzTlJiX0xUcVJUU1F4RXlaemtzZ1lhS1hB?oc=5",
-   "data": "2026-12-21T22:35:36.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "wwvawi",
-   "titulo": "Anthropic lança novos modelos de IA após restrições ao Claude provocarem críticas",
-   "fonte": "O GLOBO",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUkdaQ2FsY1c3ZWxpd1E4MlZPdWhPalFNcENfTnNyRy00dnZzMHliSjYtb2dMYlJJZm1UeW94djc3ZmY5Y3lxOE9hLXFsRlBGRWsyMm5BWEN0dlJKdEREUUVNSjJzTEdrWl9iUV8wYlF1d1YtYVVfUXdOeDJfcllMWDFGeC1DT0VMQ0dJMWZPYTQyUXRNMXVTMkZVdUh2RHNXMlpXTzlxa1J2Sk40WGlBeTN3dkxqRm9jNWpxVTE3azVheXpnN2NvbHgxXzNmTDJRNFNCN1ZLaEQwTHBsMlh5X3VRQjdvUdIB9AFBVV95cUxNZGlpa1JZSWI1MzVvMm5GcjdvWEFNamJHMzdpR2liTDBmbE5pTkRWUEtkX05vMlFaNU5ST3p1bDBOYjM1c0F1X19maWRGck9tMjBiTTdlblpiRFJEbDM0d0J4T21keVhyQ1lIVFZzaDJHbEFXbEM0MTN1MjBhb0RJbVpGVS1jdjFoeEQxRWRYUUplcHVPYWJ4cFVtQ2RZbXpqd0VVSS0tSXFlVHVCYk80ZlVpX2gycXlLNVgxMmxyTlFVXzNPbGltY2Q5aXFSRFBfcWxBRm9ROFZNUDZvbFdzMVJ6bHUwellZSC1ZZF9oNGY5R0pN?oc=5",
-   "data": "2026-12-21T22:33:39.000Z",
-   "cat": "Lançamento",
-   "empresa": "Anthropic",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "f8o5hz",
-   "titulo": "Anthropic lança os modelos Claude Opus 5.6 e Sonnet 5.6",
-   "fonte": "mobidevices.com",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyN2p5eC1HMjN2TVg1cmZwSUQ2SkhHbW1aN01fNVBHZnkwbDZlbjc4QlkwNkVsRUJOOHF0N0lVWjVBNUlpT1hPMkZ2WmloaWxHQ2xlNFIzRnZHMHFZbHZtdzRqTU43Umpp?oc=5",
-   "data": "2026-12-21T21:58:29.000Z",
-   "cat": "Lançamento",
-   "empresa": "Anthropic",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "11nndtf",
-   "titulo": "CVM absolve Seara e dois executivos de acusação de manipular preço de milho na B3",
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZVFlWWhSN2ZtTTY1ZUtOY2ZHYmlHR3hTYjJtQmpkTFdka05rZy1iLUxmeGFVNUZwRTJ4ei1XYy1xenk0LTFpZkYtNFBNSEgyWTc5MFhzTHk1NGRvM29QQjNvd1RfOW9mRDF6WHQ5OXFOT1BtbUtIa1Fhd3kwOC1tTy1uYzdCRHpaVm4ycnhJdEZFNFY3VWhZQkV3?oc=5",
-   "data": "2026-12-21T21:51:37.000Z",
-   "cat": "Regulação",
-   "empresa": "B3",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
