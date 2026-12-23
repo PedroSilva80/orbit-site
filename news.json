@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T19:30:35.758Z",
+ "atualizado": "2026-12-23T20:00:50.180Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-04": 1796378432731,
@@ -66,6 +66,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1e5zk1",
+   "titulo": "Wall Street sobe com Nvidia, mas negociações oscilam à medida que dados de inflação geram cautela",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yUGpGZzZla3pQdm9jLXJEMUs5LTVLSTlYcXVrTGZBcFdOck8tRzB4NV9aR09zUDNQa3lyZnZYdW40SHVYQkUyeDFKQ0VfTzNNZ0RqUHpjX1FfLV9pRkZxZVlzTTVTVmxDc3NCazlhSDEtdE5rQ2hF?oc=5",
+   "data": "2026-12-23T19:28:19.000Z",
+   "cat": "Mercado",
+   "empresa": "Nvidia",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "76e7mm",
    "titulo": "Saulo Souza faz balanço de dois anos de governo e aponta avanços em Poá",
@@ -267,6 +279,18 @@
    "data": "2026-12-23T15:51:00.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "19849fz",
+   "titulo": "Afiliadas da Bithumb multadas em 4,36M won antes de IPO em 2028",
+   "fonte": "FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05LW9nWHBLTlJSR2o1MC1rekREV1VRWnRobTlacF9ISlNCYWc3dHNDMHNFd096cE9yOU14RGZCZmJESjdPcS1NUDZZeWdmZ1JSbnVocDVZb0dGdEh6TXdQQVRMbmI4dHZSM3F0S3BaMmZNV2dBd1E?oc=5",
+   "data": "2026-12-23T15:50:53.000Z",
+   "cat": "IPO",
+   "empresa": "",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -859,6 +883,18 @@
    "cat": "Movimento",
    "empresa": "Ibovespa",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "11zryub",
+   "titulo": "Ibovespa hoje supera 167 mil pontos com equipe de Trabuco e IPCA-15 no radar",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc01fLXBqbDFLS2p1TExjQVFtTzBNUW01VS04MkNZc2ZSVTdWTFBFakFoQ2tBZmxURlpsdVZ4bVlUalRCeDVib3JxMlFIS214VDdabWpZOGxKSi1uRG1HaXVLeUdTbXN1THVpSDBqbkdhNjNOZDZHNHhvM05LVThEM3VBS3BSQ2hEem5DMEIyNW5lTVNONERYNlAwZFNBa256cnktNWdWM1ZtUzVJMnpNdzJpTlR1QzNqQndpZy1pbmlLYmZrNkdWX0VOQWJtZVZ5V0lPamk1XzM5cUtvVUtpYkRJYjk?oc=5",
+   "data": "2026-12-23T07:38:08.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1834,43 +1870,6 @@
    "cat": "Liderança",
    "empresa": "Bradesco",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1qmof02",
-   "titulo": "Strategy amarga prejuízo de US$ 26 bi com Bitcoin: por que continua comprando?",
-   "fonte": "Invezz",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXRIMzc2LTdvT1RBNWk3X0RWSjFtUFdKTk9sU3NrTE0xQkFHZ0ZTZlI2dExId3QtaGVyUnJ5aDRDSmJxMXprRjFidGppZWd2QVFibVFHaTVJVzNtN1RuVGdVTUdzR25aQ0h1N3NnSUNLZG9nRVd5NTRhdmVnMnFUbHRvVWEtUExKM1Vvb1VQWUJ6SmpzTm53M0UwYW5BSXVzWkRCUDAzdnQxRWR0MFpENUxZeVRXcHdpVndfNHRDbGNKZw?oc=5",
-   "data": "2026-12-22T07:54:06.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "10dmt2g",
-   "titulo": "Nikkei do Japão reverte ganhos com queda da SoftBank por preocupações com IPO da OpenAI",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BOVVRUDRxVEtXbXdyb256VS1nWnVoZzZSWmY1NmJna3YxTGs3a2I4STFOa29VZzhPZ3ZjX28ydzFpcGlHc29vUDRpYlVSVm5IVy0xMHhadm8zUmUyS1ppYm5FMnNlNDBDc2F0LU9IcmpVMXA5cmdF?oc=5",
-   "data": "2026-12-22T07:30:00.000Z",
-   "cat": "IPO",
-   "empresa": "OpenAI",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797951640812
-  },
-  {
-   "id": "1315kqr",
-   "titulo": "Ações da Tamron despencam 17% após Sony desistir de negociar aquisição",
-   "fonte": "Invezz",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNamlzY1NJTmlHYlQ3RkxJTFUwalFKMzFpWXdsSVUzZWJWa3p3TTFseFU1ZE1FM0hHdVFRQ2ZnTUpncl9CT1FHQ1pQZF90NGtXZUk1U2h4N2RRTFduSFpfQ2NjRmIyZHppRXdPaXF3c19jdmJFZVN4bWxrOC14b2s2R3JPN0Y2LS1aWXRtTVZwS0pkdFRzNUN6dWFlRkI2QjVscGZSaks1MEVXNkg1NG8wSUoxZEtUUGtiaW5z?oc=5",
-   "data": "2026-12-22T06:39:56.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
