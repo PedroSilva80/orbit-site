@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T14:30:33.859Z",
+ "atualizado": "2026-12-23T15:00:40.273Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-04": 1796378432731,
@@ -67,6 +67,30 @@
  ],
  "itens": [
   {
+   "id": "wb6q8z",
+   "titulo": "\"Não foi planejado\": Rockstar revela por que trouxe de volta AQUELE personagem na história de GTA 6",
+   "fonte": "IGN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbjNSeHljazQyVnRSUUNUWGdENVpRcWFNaU8tcHFjbHFtTmp1Uk5icVczSUstN19VYzgzX0tMaFJwTmE3TUV6bmFiZ3YzSGgyZ2RzVHRPd0d3a3RMN1Z0Q1hON0JCamhlOWQ4eVBJUzFfRFRZcjZEaVYtZ09DNWtzdDhmWDJ4NFVCaElJZ1FWd3FGUG9fNWk5TVVQa3B2aExxcjdQWlRGMllQWGJodG1zZnZleW1iV2RMOGhsSTJ1c1dqbmpaSDR0QkxhR2p2Z3A2VDlQc1YwZnd3dw?oc=5",
+   "data": "2026-12-23T14:44:09.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1n91k6d",
+   "titulo": "Inflação dispara em dezembro, encerra 2026 em 5,08% e estoura teto da meta",
+   "fonte": "Paralelo 29",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSmJQWWVXUkZpd3g3REV5V0RpT2NBSUxOalN0R3VIUUZ2YlAxTDl1SVRCWXZIWnBHeGhKVkVpemd0emdOTy16SUFZSURKajlBR200T2VObHp5S2lNczJoUFF5SEl4QS05WlpsWGh5ZGgtT3BIVDNpTC12NmxiWWpPUXdpMkVRLXFibzV1a01jTmlqS2ZhakxxU1lKdDZnSzhvcmRDUHpaYWstcDJSZWc?oc=5",
+   "data": "2026-12-23T14:44:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1yvbdvl",
    "titulo": "Euforia com Inteligência Artificial coloca 2026 como o ano dos maiores IPOS da história",
    "fonte": "Broadcast | Financeiro",
@@ -86,6 +110,18 @@
    "data": "2026-12-23T14:12:14.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1qmoz6",
+   "titulo": "GTA VI (GTA6) - R$ 0,0004074",
+   "fonte": "Bleap",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xcXg0TVY1a21SdHV3UlJWU29rVEZsZ2dGLWVndGhHQkxzbU4yUnBIY1BJU1phZjRiR19GaThXUUYtYlJ3a0RhUmxyWVd0ZnZDeHNaZjM2Sjl5NkJjMFh5NEU3WFNYeXRVS0dSYWI2RjlhaHozamRZNkR3MA?oc=5",
+   "data": "2026-12-23T14:05:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -115,6 +151,18 @@
    "avisado": false
   },
   {
+   "id": "1fnwz0v",
+   "titulo": "Ibovespa recua com com inflação nos EUA e no Brasil no radar; dólar oscila",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNclN6RV9xMjQ2MXlnZ1Z5TzJKQllCY0JWRmVKTjN4ZGVnTDVfTExsMmJUNlJQaU5PNjRCekR3RkZBUTVaMHh0VVAwNUlpeGMwd2UzeVhlZzhvRWk2WG9jWlpkYXl2N3llUVZMbzNJZUJ3NjMtaGI0UzJfRXpCbFkxR2pfbWVvckx6bWxEaFNoZFVvMjdSTzZYbEhVaVZHdk1yMFVwOVRB?oc=5",
+   "data": "2026-12-23T14:00:08.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "65n21e",
    "titulo": "Ibovespa monitora inflação e juros dos EUA após queda em Wall Street e alta na Europa",
    "fonte": "Portal do Agronegócio",
@@ -135,6 +183,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1lqe42e",
+   "titulo": "PIB dos EUA acelera e cresce 4,3% no 3º tri; inflação fica acima da meta",
+   "fonte": "www.band.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnVhcW9RSklGZS1wRi1tR0V4S0VBWi14QTV4UTZmZW1BTTRoaXJ5VHduQmwzWU5IbzgxcmsycGFsZnNncExRRjBINTNrSXV5NnhOWWJIOGNJREtLbWgxQWF0VzhlRmlWNXVLTVNleXRBYmxTeTkzVWs4Q2FXakl0VmF5bHlXM1o5dU5mTU92dkZiV2t0dVRVLWQxcVpLMmFZVnlmbEdLSWhZeVE?oc=5",
+   "data": "2026-12-23T13:37:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -858,6 +918,18 @@
    "data": "2026-12-22T19:01:22.000Z",
    "cat": "Lançamento",
    "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "10f1jl1",
+   "titulo": "GTA VI chegou e tem mais: confira uma seleção de jogos Xbox em promoção na Amazon",
+   "fonte": "Olhar Digital",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUld4ZzBnSTYtTU9UMF93TVdQc0NucFVMQ3FxdUhWMzVqQ3dLcEU4YmE4T01QWUdCdGhtQzhRWUNCR2RjN1RHTjhFeG15bUQ1M281R3dnZExTNUxfS2p4eUQ2T013T0gycFdTSE4xRlczQTNjeFpxUzNHSlVXeXU0LWdqamtCdDc4QW82ZU9fSy1RMFoxaXVLcVNiQzJqZFNQbElLQzdfaGk1ekYwbHpxM2gyNFlyRk1KU2pLSTBmeG4ybWY2dGpV?oc=5",
+   "data": "2026-12-22T18:46:28.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1798,78 +1870,6 @@
    "cat": "Risco grave",
    "empresa": "Google",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1srrj9j",
-   "titulo": "Alexandre Glüher será o novo presidente do conselho do Bradesco, substituindo Trabuco",
-   "fonte": "Business Moment",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaG5pWnEySDlnVE5uZ291eTlzTHRwem81R1I5Mm9DS1ZJX3pLRk1GYXpnRFRVQVJNU3o4RWpvck1vbTI1MGtLa3MybjdNZXNtYXRZN3doYnhlaEZtb1FXMDRRSk9ORldhREdYUFhnWFh1MmRURGpYamU0ZTFZNm5RZ1hCaXRqMHZtZkRnZm1raTljVTZ5cklBRWhGY0tFazhJMWhZTzhYRHNONGttclJDdXNBZmlVUdIBvgFBVV95cUxQRkF5cEdJamRtZnBBUU1LWkd4UncteVBacEN4a0NlUzRTaTNreFpNaUhkTlBPX1RXM0thc0xHSVB5N293OEpWdUpTYUd2TlloQVpvcngyR2tTcWpPcGFLa3dwWFgxZnNWWHg5SE5jcmM4cm01STRLejdlbl9JV2x1a2hoSlRzbVctSmZfTEw3dTB3Wmh3ZFhoS1p1M2lvdVVyOUM5dlROS0JhRWNCcGNJNUQ1cXlucExNTzhiWlN3?oc=5",
-   "data": "2026-12-21T19:34:17.000Z",
-   "cat": "Liderança",
-   "empresa": "Bradesco",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1yqbb7g",
-   "titulo": "Deputados aprovam reforma administrativa do governo com fusão de secretarias e meta de economizar R$ 1 bilhão ao ano",
-   "fonte": "Repórter MT",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSW9NbFZnQ2FKc3F6NW02QWN4dFhjTEI5V0VkanZMV3JPRlB3Ym5KSm4zb2RrZWxRWk45RFBWekdLZlYySGx3ME1wZ0thSUJEMzhhUC1XQlE2VDF2TmVyaW5RcjNhSU5lYnpzWUhkMl9aZ0pGcEh2S3BCdGxVbDd1WnEya3k4VnhSZndzNnlqbENPSDBqRDlGYm43elVRYWI4dWNyenZaQU9ObGRUZ0ZwNGtLQTlfaEVwMG5ZQW95UVZOcXNNLXZqQmdjcGFmeEZSdVprU0ZJRVJKeGNSMEdJR2pGV1UtR1ZLMnc?oc=5",
-   "data": "2026-12-21T19:31:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "Meta",
-   "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15cyj2n",
-   "titulo": "Camilla Orlando deixa comando da Seleção Sub-20 Feminina",
-   "fonte": "Esportes Brasília",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaXVEWlF1T1ZJejNyY1Vic3VaRGQxLXpnajlaUkpyWE5uT0FYOHQ3U25YaUdhREJqbjhOWTltNlg3TGxKZmhxWnFWZThZUFhUeXZqQWJSNFZvT0V0T0QtWi1YWUtlbzRERmoyOWxTVlNOejg1ZHRTZ1RnZG5YUDlBcWxtRVplUElYS21Cdko4MUpBQ0RoZGxMVkdvN2NBTkVDQ3VrbWxjaXI?oc=5",
-   "data": "2026-12-21T19:30:14.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ezyw7f",
-   "titulo": "Google lança aplicativo do Antigravity para iOS e iPadOS",
-   "fonte": "MacMagazine",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd2h6Ri14MV8td0JIR2FMNlMwSUE2SFgyUWhkWlhLVUpWYUQzTFhvNGpsM0dJU3JLNF9wRTZ3aHJaMVlwVlhRdkx6V3VHYkx4UkI4MG9rdkYzS3BELWhCem9YYXZQMmVmMzRwY3E2bDhlS3BCSjI0SDQ1Q0F4VERLNjdYMEM4d1NBdzNiOTFSaXhaQ3FtZ2dRNXNGTFNsYmFYdEE?oc=5",
-   "data": "2026-12-21T19:19:27.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1wh93l2",
-   "titulo": "Chevrolet confirma compra da Planta Automotiva do Ceará",
-   "fonte": "Diário do Poder",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPckl2d05wakZvUk8xSXR5SjdCMU9BeVhnZjJwQjN0bFc2b0hkaHJ5a0xvTi1kY3VnSkVPYllON014Z2cxZlk4QVJYQzdrTkJvZGpCMVFYXzNFVWI3X3BuMmtzZlBTSVd5RXlhWURMZUozVWpsZzR3S1Y5b1NlRHFmVHRMMFhzOXdvWTBuZzVEMFpjbXhCQ1NOOXBHb1dlZ9IBowFBVV95cUxNR3l4Y09fb1FOS0pqZFY5bUs3Y2o2VHlQQ2czc2JYSHBwQlQ3anFQTVFpN2RRUVdVWldiZHV3MmYwSlA3cUdmSnVBYy1IX1MzbDJrUEphWXFjOEkwRzd4Sk9ZQ3VtV3hNMklCYjgzRkdtdzhlcUpDaUFnanFDcThaUzc1TGxyQ2p3U0tibFVCYzBjdzZ2eUZWQWlUdzY1ZThPSFE0?oc=5",
-   "data": "2026-12-21T19:12:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1cqzd92",
-   "titulo": "Ensino integral bate recorde e supera meta do PNE",
-   "fonte": "Misto Brasil",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa1RQZm1wVnBoTTlwMUgydHFISklUd3Y2LTZ5aTJKNThTMmRkaVNwd2o1U1pjWTh1Q1dnUVU4VTNFQjdyQTJuZlhfVWRjbWlUZHRvQzRFWVI1al9WTDNvSVVBaEpVWmdadTRrOEMtTEt6eERCQl9pcmxNNXUtYVNUNFNia1drUGp1TWlSY2dB0gGWAUFVX3lxTFBzcm5zSmFyZkR3aU1wTURGWERjR29wcGZ0N21zeWtRVlJLSWtmbDVGcGdvVDhBZU5kWC1qdEJCdlhBYms5bnhRMi1MSkxYaUo0eDJTMTNQR1ZKZXVlZFRYY2g4RFFzeVRMNnY3R0ROUTVydjBWMDN1VFlmOEJnYUZhMnZyVjdLWUlsT3BYWWxxNHVNQkdDUQ?oc=5",
-   "data": "2026-12-21T19:04:14.000Z",
-   "cat": "Movimento",
-   "empresa": "Meta",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
