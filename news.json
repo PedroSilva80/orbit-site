@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T14:00:40.029Z",
+ "atualizado": "2026-12-23T14:30:33.859Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-04": 1796378432731,
@@ -66,6 +66,78 @@
   }
  ],
  "itens": [
+  {
+   "id": "1yvbdvl",
+   "titulo": "Euforia com Inteligência Artificial coloca 2026 como o ano dos maiores IPOS da história",
+   "fonte": "Broadcast | Financeiro",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ3hEcFMxbWl4VkhoejNhZVJLNXNYOW04NGxhX1Fkb2g0S2dHX3hNQk5mUk9yQlluajA5OVdoYk1mVkVYU0dhcS1Ja0JZbi1NQlNwSFNmMk5wcmxETmdZV05PV1I3LVRZbVNEaGUtdEhSRjFTUEE2NWxVOWwtb1VGbFRfd051d05QYjhNakFqSkg4UlhSaF9lRUNreU1lZ21pRU9WMVVFY2FtM1p1dS1xRFRvYUZEaDllLUJ4RHZORQ?oc=5",
+   "data": "2026-12-23T14:15:00.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "10dqlvt",
+   "titulo": "Ibovespa tem queda discreta pressionado por Petrobras, com dados de inflação no radar",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xN2FhUW1EUkx5RVRJMTNlTThsdVBtRTAtVmQySWZGeEROUVhzaW9sME9ZMDdWaXFTTVIyQnJiN0lTTFhYcnZOVlRpUHBZMHVIbmhoNUo1VU0zQWZ1VUQ4bmJ0blFwb1U2enFNTWI2RXU0M21PNURv?oc=5",
+   "data": "2026-12-23T14:12:14.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "m38fe0",
+   "titulo": "Ibovespa recua no último pregão antes do Natal com Petrobras e petróleo em queda",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rVk9KZlZJci1YbHJoX0VseWpSY2N5MTlkY3VGQldOZk1INXlzOUIxUlpMNnFMZUxENjYtYVFaXzBydFBJbGtsUk1femY4LTA4emI5d3E0c0pqVmJCUnFqSy0zM0JTSE9jRkxr?oc=5",
+   "data": "2026-12-23T14:04:39.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1n53j8h",
+   "titulo": "Microsoft lança novos papéis de parede inspirados no clássico Bliss do Windows XP",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQU0k0bDZ1cXhWZC1KZHBSRnZoT2wxVTVwVzMxaEZzcnF6MDhsUTRzUTNVZndUNkVQcFhGNzM4SnNRTkZnX1pnUkJQTlB6ZXhlcVN0UG5pRnpiSXhmTFlfUmF3cHBQejIwTm1jOHdpNXNFeTRONG1mZ3hQVlJZU3lBUGYySmhxX0hyZDh3WFRZdEpRUzJXV2ducndvOHdfTDZOTG1oMVcwSnhyMVRUdElyX21rdmxhSDQ5UVVhODRqbktKRnZXcXRXQlAwT0VUTllMMWJTNEtibENaRGc?oc=5",
+   "data": "2026-12-23T14:03:15.000Z",
+   "cat": "Lançamento",
+   "empresa": "Microsoft",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "65n21e",
+   "titulo": "Ibovespa monitora inflação e juros dos EUA após queda em Wall Street e alta na Europa",
+   "fonte": "Portal do Agronegócio",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPaWhzM3JWZ1hZVFQyVnM2Si1LSGFaX0VhM3BoUGkzclVreFdNaTdtMk0yb1dCbjg2R2EzVFRtYWlUYXMtcndSeHpQUGNCRkNnaUJfY0prLTFndy1QTXBtYUp4RVF2X2lnbFVPZV9wOU12bEp6WWI5RTNmRzVTcTA2RkRnRllpN0ZTZ2puVzMtWlU3OWVweTVMWjhEdjhaM3U1T2NpUkdqSE1ZOXp6dkMwMDMyYnQ5bldIaG90YTZkZGo5VGc1cVFFSktVandCM3dqV1ViQkJxNTdoc2k1NjJVSEpIZUgtSmdMZ2VIYlRSdHpmU1k?oc=5",
+   "data": "2026-12-23T14:00:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1fn0u3o",
+   "titulo": "Ibovespa Hoje Ao Vivo: Bolsa cai com dados de inflação em foco",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZVh3LWpEUTVGWUdfZUpCcUZ3eWNnSXpZN09lTFVwSEdiS2o3c1ZpSHlkT21WSFB0QmdBd2FidDdJTHh5T19xT1dCNlBTY3k0THQ2Sy1jWHNqNWlxMDhNZGkzekQ1bl9mS0dWU3lNcER3MjNKZXVKSHpMcWxXVHZwY3Frc3g3cHNjWW1QX241aw?oc=5",
+   "data": "2026-12-23T13:50:04.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "nhxi4v",
    "titulo": "Ibovespa abre em queda após pessimismo do IPCA-15 sobre inflação de 2026",
@@ -295,6 +367,18 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1798029035875
+  },
+  {
+   "id": "qgwzue",
+   "titulo": "Tempo real: Ibovespa cai com dados de inflação e equipe econômica no radar; dólar sobe",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lQWljSFZOZ3lvVFpTTWUwSW9hS0FVOTJkbzg5R2pVNDBncUZxRC1XWUFhNzdxc2ZJeEVHZ2NDQ0c0eU1iNnVwRDQzNmY4aTR3SVZyVHBVbGFZbG9LVFF4YnhsOWJTTWdVQVZoQ0NXaHNxZw?oc=5",
+   "data": "2026-12-23T11:57:45.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
   },
   {
    "id": "mocvct",
@@ -1787,91 +1871,6 @@
    "empresa": "Meta",
    "score": 5,
    "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "n7pim2",
-   "titulo": "Cinemark lança nova coleção de pelúcias “Minimark” inspirada em personagens da Disney Pixar",
-   "fonte": "ABC Agora",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VUVQ2bV8xclFxTE1waTZ6ZGFOUnRJbHR2aUk2eFJkTXJQUmYtRy1PRnlwVXJIM2FMeHdCUHVWY0p2ZVB6VHBDekNudkY3alpmTG04Y1VsNXJ3UUh4Ri13bmYtY2JGem5pR2s3LVQ4cVNQTFV3UFlld2Jn?oc=5",
-   "data": "2026-12-21T19:04:13.000Z",
-   "cat": "Lançamento",
-   "empresa": "Disney",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1mzesii",
-   "titulo": "Sucesso de GTA VI aumenta procura por consoles e acessórios em Londrina",
-   "fonte": "Bonde",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRWI4WTBUek1jOXhZZHNRdDB6SVFTMVdYbFdWbkJRM3p3aWJqUTRyUUlkU2lnUDBQaTI5UExMb29yanpFRXRNUmxkMWtTU1pyTDNMZklWTERkdE9mODRPQjR0OUhQOWUtZEJzc3pMNGtDNjR1TG5NVm5ocFlQb3p5OXFvN0ltbktic3hMVnduVnhiQnluSGpQMWtEQkw2X2gyMEVBN2llTzBaRzI4TWlCLWRxS0FBZw?oc=5",
-   "data": "2026-12-21T18:53:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "c4rq0t",
-   "titulo": "Natal Bradesco do Palácio Avenida bate recorde e reúne 246 mil pessoas no Centro de Curitiba",
-   "fonte": "Prefeitura de Curitiba",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQX3lyVzZSSTAtZm5CNzV5UHlqck9kYk5iYUFvWUxScGozZmxTX0lEUGg0Z3Noak9WVnJLSHJaVE1qT3B6VV9MOWRIdVY4QzdjSmdBcTNTNGVkM2VsazJmN1FmdUpEbkZ6UVVfaklaOWFSZWp2ODNoc004WjNWaDRZcmhFaWtUdFV4X2QxUWlMZkNCMXhzTUdVa2w5bmFrZW5hcVhub29WMVE0WE5uYUpCenAyMUZKT0tqZ2ZvSXFOSGhTbmxMc3Q3SEpLZnhTNF9KcFpRbVFpdWRrOGp5d1N6MDVsYklIUm1Obl80?oc=5",
-   "data": "2026-12-21T18:53:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Bradesco",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "zocqgt",
-   "titulo": "Prio, PetroChina, TotalEnergies e ExxonMobil arrematam 5 milhões de barris de petróleo da União",
-   "fonte": "Vero Notícias",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMkJ2bXJpRFpNRDFKRG9kMEEybE11alV3RGhuRjNVci05cmkxdTlpVUwwMGtyMXlYZDlzek9RZ0VFSDVXb0NwUTZuYVFOX2Y1WEU4dDg5eHdlSGJYZ2tfUFRoTDBpUEJsNEg4Qnh2c1p6VDhvX0RQRGgtWC00OE0yb3JDVkVCdXJDZ3o0S09pSy1ldEk4VlZfbjVXeWJEXy1YbnhIcHNVdWpGZ3lVM2RFakJWcXNIUndqM2ZzLVNPSUdrdk5GSUlZ?oc=5",
-   "data": "2026-12-21T18:45:00.000Z",
-   "cat": "Mercado",
-   "empresa": "PRIO",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1p07x3x",
-   "titulo": "GTA VI no Xbox e mais: confira uma seleção de jogos em promoção na Amazon",
-   "fonte": "Olhar Digital",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR0hlRmJqVk9RSDRzcUI2RVhESGNoQXJvYjNRcVE4ZDNhdkNJd3pVYTQ4Ym9fMS10ZDhrQTF6RXdHazFPMDQycUY1RnBQMkVYOXo3OWRnMUZzeDVqTUhhdTdlRWdZUWtic29FODlBRFh0aUZZLWt5VGVQNXZBYVhYT3FMTkdWRkRzVHFPUXdId3Y4SGd0T0ZqVzFCN0pOVWFoZWtnVEl2QV9tOVNoT2NNT0pNVjFCM1pkdHVPcjI1MA?oc=5",
-   "data": "2026-12-21T18:42:11.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ri0goa",
-   "titulo": "“Lula é extremamente inteligente e sabe ler cenários”, diz novo presidente do conselho do Bradesco (BBDC4), que elege desafios para 2027",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObFZDb1BQeDQ3ODBaWU5Fc2dnWTNwbHhHTkZqMEZkZHR4dXd2OU5WZV9OdnZDaXRGdDJXRmZ6cFNiSGNhRllpQVZFLWRabWt1QzVER3U4eVhYb1BSakMwSEJnZXc1Z3pWd0VXNk5TUUVrYW81TUd3dzlOZlc4cG4xeFFKOS0yeUxvenBPQVU0RHZ6Uk9odHlCRlB5MkRxT2E3b3dqTXdVNEtDMEpQWUxBY1FEOXRpRlE3S3JpWDRHRFk5X2lrNFJORXNGZWJBcFQ2SW5iMmU1U2VpdmE2MXdmTDdFRlZmb3czWGRxbzZMcDdvblU?oc=5",
-   "data": "2026-12-21T18:38:00.000Z",
-   "cat": "Liderança",
-   "empresa": "Bradesco",
-   "score": 9,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797892234237
-  },
-  {
-   "id": "kjfh0w",
-   "titulo": "CVM Defere Cancelamento De Registro E Emae Deixa De Ter Ações Negociadas Na B3",
-   "fonte": "Cenário Energia",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZU54NGgxMGU5M1IzdTZ0WURUazJ6aGJGRENycWFYZmQyR3ZVaHpQRjJkdk5YRHRoLVRFLVVTNmZJLVhRYjM3UWh4bzhtSnBGNUR6UUlXNWRDQmpVNjRiY2tUU0hvNnVJckdYbGpPQnRobDlkMlZVOFJ4NDduRXZyUG01aW1WVTNpYW9RMkwwVV80cFJFVEdOaWFLUEdLdkpOSTYzZndOUFViLWo0Wl9rY3FBR1FNUTRxSHJydw?oc=5",
-   "data": "2026-12-21T18:25:11.000Z",
-   "cat": "Regulação",
-   "empresa": "B3",
-   "score": 6,
-   "marco": true,
    "avisado": false
   }
  ]
