@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T23:30:35.124Z",
+ "atualizado": "2026-12-23T00:00:40.887Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -58,6 +58,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "16joel7",
+   "titulo": "Disney lança maior ação de games da história da Marvel para promover ‘Vingadores: Doutor Destino’",
+   "fonte": "CinePOP Cinema",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaDdsYTBEVDRlYTFGY0J0VVlzdXVvbW9Qc0c0Tm1heTlaVVJoS0t5VHJycmFkVDVoemxuSUU4azFMaGZvN25ydnE4aFozNERoVEVhQmxVM2tBRGVJcmNORTVoOVZxN3BHY1JlSWVzNDk3MlkyMlJJbS1uYzdiUmZoZzNYSTJrTWFkZUkyNU5iVVpKTGZVcXltQUNyWk1fZWtQQzN3d3ZQdFhWYmxUUzIyX0VoaGsza184ZlF3dGFGZTdPaE0?oc=5",
+   "data": "2026-12-22T23:31:53.000Z",
+   "cat": "Lançamento",
+   "empresa": "Disney",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "14771p4",
+   "titulo": "Ibovespa cai, contaminado por Wall Street, e dólar fecha estável com exterior e inflação no foco",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Cb0JsMmx1NjM2d3labmFGNDVQRUZIbmgyblBUTEZXdEhwSFF4T09scXQyQW9tOU5SQzdtcmVGRGxxNGdYWHpKTEprTWlhZHhiaGd4d1BnVGJ5V1pleDc3aThkZkljclJieHF3c1BKNWplaFZLd3RN?oc=5",
+   "data": "2026-12-22T23:29:04.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1v140up",
+   "titulo": "Rumor aponta expansão de GTA VI com cinco capítulos extras em janeiro",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbG5ESl93RzA2Rks0ODh4djQ1NjNPWUtkMUxrVmdpSXZidWJPMm5lc2tRbkZmaVBPajk2NXdNM2U1TThrczhCMkRnY1R0RXNIQmtvXzJTdnR2RnlSNTlNN1ZSYVpBUnctZ2l6TTFvZzJvUl9YZVNTTXpNQmVwcXUwTUlodVYxSUh4QmNlN2Fsc2U2VEdpZUt5akZoeUwxbHk0cE80YnZvMA?oc=5",
+   "data": "2026-12-22T23:25:59.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "67yhmz",
    "titulo": "GTA VI pode receber “mega expansão” com 5 capítulos adicionais, diz rumor",
@@ -1825,42 +1861,6 @@
    "empresa": "",
    "score": 5,
    "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "xq5xh",
-   "titulo": "EMAE tem registro de companhia aberta cancelado pela CVM e sai da B3",
-   "fonte": "Business Moment",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ2hNTE5FdE8zN2gzTjUxRVNYQ240VEpjbVBMTURQbEpyUXk0M1ZCSzQzYVFJaWJ1d0l5YVRmQ2RxTjFySEdvSHU5UVJQN1dNZDlpc010LWozMEQ3TjBIUHNUUEJ0OTdZWEVVU1JjTm1KYnVITm9lclNGTTE2aGlVTzhGN25RbUs3NkVCZFJCN0NqS2RVLWtSeHZNS1NYNDBy0gGoAUFVX3lxTE1mRUR3dzZNRlQ3MzVZcVdaQkQ5dkxMQXhWNGRIb1B1bm5rY011LUdTRFRnUEs0TFF1cGN6ODQ3T2pDUm50QjRvOTBISU1ZMHctaXotNTFUaGNvZHVHVUVpOC1ESFJpVTNnNnVERENKdHc3VlIxRnp3UWp5MVd5M1FwaDBlaGgyU2U4NVZWLVVNTmlhY2NheXhKUUFjTnhYUnZadUNDUTlrZA?oc=5",
-   "data": "2026-12-21T14:03:25.000Z",
-   "cat": "Regulação",
-   "empresa": "B3",
-   "score": 6,
-   "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "gpl5p",
-   "titulo": "Alphabet dispara com elogios ao Gemini Helium por custos mais baixos",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOTBFcHRGWmVNU1VybWFaaURoMUtadGQ5U2N5Ulp6Mmh2WWxZWmNVak9uUnZ3R0tyV2x2UmctRWIycmFvUjhjYThLVDJUaUdDYzNwZng0NF80SVpLcHpmRm56OXowSXE4bGVzcDYweFBza3p6MGFIZmpNZjdPb1VmcFg5RlhXODBWQm9yRDRwNkg3WUkxaFVET0pJRUlUSTZHblB0Q1BxRDJIQ3N3X193MUtiVTlqZGNZYVFRLTVMSWVjQQ?oc=5",
-   "data": "2026-12-21T14:01:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Alphabet",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "17wckpk",
-   "titulo": "EMAE deixa a B3 após CVM cancelar registro de companhia aberta",
-   "fonte": "Monitor do Mercado",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVFNBYmY1U3hubDFoZGM5YUJaTTdOdzJwX1FGNXZNTzlwSm5sMUZlQk52d3pBRVlVdnhQYmlocDJrVGhnVEJhQ0d5T29FUHZwT185SWVlVlhVLUt0eWpwcGVraDRvWEgydmhVdFV0Y3ZFdWpEaXZoS29UZHI0ODAzVHl2MDFwaFQ4MDYzWXdJdm9iME9MTEVTWXZFeXBFQ3dtZndSbjBRMWdpcDVKUE92Tw?oc=5",
-   "data": "2026-12-21T13:59:16.000Z",
-   "cat": "Regulação",
-   "empresa": "B3",
-   "score": 6,
-   "marco": true,
    "avisado": false
   }
  ]
