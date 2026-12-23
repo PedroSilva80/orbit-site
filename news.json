@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T07:48:12.862Z",
+ "atualizado": "2026-12-23T08:30:35.239Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-03": 1796292033073,
@@ -66,6 +66,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1m0asnw",
+   "titulo": "Alto Tietê investiga 12 suspeitas de leptospirose após chuvas",
+   "fonte": "Diário de Suzano",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUzB2Y09sdzJ2aExBN3ZjN2RWRy1SLWZnZWh5YkZHMDVmbWtQcHRWZWlHSGJacV9lMzRCZ29zSTVnZTJtaDc2VjdnUU14V2lSMmpmZlBHLWhvWWgwbkdrQ3RGb2NQd29JY0NTS1Zxc2RLS0R1ektSLUUxdzJJQnFNOUREV29iY3M4dERIa21WYkdwSFZCdXZyM3lJMTNxOUR6czRpb0NEQ3l3REpQaktDTnNn?oc=5",
+   "data": "2026-12-23T08:00:00.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1v3zplx",
+   "titulo": "Juros desabam e Ibovespa reduz perdas com Pessôa na Fazenda",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0lwRndYQ19zYXlLUjVCOEpuTmluTExLQW16dnExV0p0ZFZadXhlcEg5QmgzeGc0RUwyZUdBQnRZdFFpWHM1MzRBWXlGQWNmTXp1dVFTSTZvTGV2aTN6OGhyZVpDZWJpbEdoUXpydGZGWExqT25FZUdtTXZsUXMxeEFSOGxMMTFzT2RoU3hNcFB1SWNKVHdtVXowUUNFUGwwZjBTRzAwczlUWlhTeWJGVjNsOWNuT3Z30gHHAUFVX3lxTE9nT1hWQUhwc0YteFpiMzUwS1FRdTV2X2J1QkwxMGJIVjlpdXJXRzNtMktURmdJX2R6TnRnY2lnbkQ3T0praWFxYklYSGNwWjJzX3BJUUhpVXAxQnlsaVdYeUFqYXNlTXpwMlU3dS1sN00wR2s1TC1PclR2R1ZrLUhIOHpYTnhROXZKZ3FxVmJ4Rm1xaEFyMWRWZFJpUjdHdHQ2ZVYwbjNQb0xhSWNHS3hMSzl1eXpxTHJ1enlJdnZlTXA5VmZ5R1k?oc=5",
+   "data": "2026-12-23T08:00:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "18v3x7l",
    "titulo": "Ibovespa hoje: inflação no Brasil e nos EUA dá o tom do último pregão antes do Natal",
@@ -1844,30 +1868,6 @@
    "cat": "Lançamento",
    "empresa": "Bradesco",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "rqyrmi",
-   "titulo": "Strategy: prejuízo de US$ 26 bi e compra de BTC",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaFo3eEI2czNGQlhfc0s0enowMmxHMWJ2b0pwaXB2UzRHT2dQUUMtVEViYVFaeDZmQndDNEw2Tk1mSnFHNXFla3lBbVpkLXpVbUM5YjV1bUw1MG43ejJNZVIyVVVSTEJhc2x2alVXUDViOGkybkJlX0ZaWWIzeHhMMnpuaEdlTGdaYjBzQzVZSU1kNkY0aXcw?oc=5",
-   "data": "2026-12-21T15:02:57.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1pw2lx9",
-   "titulo": "DLC de GTA 6 pode trazer três novas áreas para o jogo, segundo rumores",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeXBoLTk5VGdsbnFWd3FyS0NjdzNHREZjeTV5SEhHcWJxRHR2b01paUNibUx6NzBXVVBJX0I0RFN4cjEydVlUUGFWUGt1R1dTU193bld3X3A0ZTZhMDY5aklUNmE4TlNXM0xfd2tkeFFxSE5DZHgyR3RMREgwdy1URjFYQUp3dmpfVEgxZllsSlVfeHNMZTJIWmNMeE9aUHRfdHpiOGRTU1dVcW5PZkJDY2tn0gG3AUFVX3lxTE9yUmtveDlZYUxhbGJkNHZZUjc2VlNNcWtOeFNxOEFkblhCMC1pWHdCdHNvYW5uOFROTDRZNTd2Z2hPWmYwRTZ0Z1hpU3JBeXRTSlcxSFFnUU1pREdXVlJBdGl1TU54bGxrY0VQQi1VUEo1eWd2bl9RQzZyMFR3XzQxSG5lcE5iemJOQUhicXI4aWRWOGFGbHZ6bnllQmRHMWd6blBabklGNmFnUmdxTnZHbnNDS2duYw?oc=5",
-   "data": "2026-12-21T15:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
