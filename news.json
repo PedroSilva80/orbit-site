@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T23:00:41.738Z",
+ "atualizado": "2026-12-24T23:30:43.538Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-05": 1796464828374,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "iugt3x",
+   "titulo": "GTA 6: diretor da Rockstar revela seu detalhe favorito no jogo e escolha bizarra tem ligação com South Park",
+   "fonte": "gamecentral.com.br",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUWlGY1d5cDNzUFh1MjBfSi1NRG1FUEJaS3dPdXdlLTdfVE5qT2liYUEyZWtwbzVjWEVwUDhQYk5ta2s0eU1jaVpqWGNkQ0M2ZFBFSHlrNmhTaHRURUVNMXM0dVFrWnJsS1l2akhwU2RlUTQwaVA3WHRSbFhLZzBLYW1TX0RVNnBob1lha2I5bUZBSVdhcmtVeWlaTEFDcEVmZTdfQXdUc3Eya0Rnc3libl9KbXhIMjVkS01SQXkzODBOZk40LUhsWXYwVXZxNWRwY2x6bw?oc=5",
+   "data": "2026-12-24T23:00:17.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "jj6u5x",
    "titulo": "Petrobras atinge produção de 180 mil barris de petróleo por dia na plataforma P-79",
@@ -1833,18 +1845,6 @@
    "data": "2026-12-23T01:31:12.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "q17su1",
-   "titulo": "Ibovespa B3 sobe 1,41% a 167.388 pontos com petróleo e exterior; dólar fecha em R$ 5,65",
-   "fonte": "Brasil Inovador",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdUlPYkx2aEVRLUFwU1JJNE5raHBWSmZOVDRRR09XMlZWaWFkazZ4RHlYZXYxd0xxUHBOekw2MWFONzgzQ1J0MWdqOUFTdVhXU3UtdEJPQm5oWmdRbmgxM2plbUd4dUs3MFQzWVhsdTBtMFNPQzc4cUZzalo4b214blVndHlzWVhzbW95T2RtMkRJNHhzTXZReGZ6MkkzUkNhTzl4UXJLV2FXNVRQNnBmWFl5bw?oc=5",
-   "data": "2026-12-23T01:20:11.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
    "avisado": false
