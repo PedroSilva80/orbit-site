@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T22:30:46.247Z",
+ "atualizado": "2026-12-24T23:00:41.738Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-05": 1796464828374,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "jj6u5x",
+   "titulo": "Petrobras atinge produção de 180 mil barris de petróleo por dia na plataforma P-79",
+   "fonte": "Vero Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM1A2RVBLNTEzLWxVTENEbEZwRVhHYjJQN1l5bHZfY3Y1Nm9uUGdBSDFyVjlNTThPOGtMZlAxV2ZTdG5BMEhuMm1EZkpfdG5ZcEdnT0hWd295aF9CZk4xSUZUeXRrbXdibjlGN2EzMjJlejRMWVFXNnlSZ2x6bXlyeWNvLW8zSld6RG5WN1dycldUbExvVzZCYWVYTXMyTGFVbDNmaWYxNW80YjExenJnc21BdFVSeUo4?oc=5",
+   "data": "2026-12-24T22:30:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Petrobras",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "15vmfw7",
    "titulo": "PF pede envio de investigação ao Bacen por omissão do BB e do Itaú em suposto desvio de R$ 500 milhões no TCE",
@@ -1836,19 +1848,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "1o1cna5",
-   "titulo": "IPO da Anthropic em 2026: data prevista e avaliação",
-   "fonte": "ThinkMarkets",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZGRXeDc2X09wbXo0b0dKWnpsbFJBRl9tNk1yVWN3Z1lVV1BiSWhzc3J5M3RoS1hKRFdfYXd2aDJlbXZ0NWVjTGhFcXpDMHl1c1ZKZkJpb3ByT2wycmRmdjZzdXJwNC10TVNSUDh1TmktVFp3LXJVdUFCa095SDNZMVJyMEVxd0VXaUMzV0p6OHNlUmg0a29EaTZwVWc4WFVNRzFXdmNtaEd1eGhEckFKc1dPUQ?oc=5",
-   "data": "2026-12-23T00:45:51.000Z",
-   "cat": "IPO",
-   "empresa": "Anthropic",
-   "score": 9,
-   "marco": true,
-   "avisado": true,
-   "avisadoEm": 1798020039719
   }
  ]
 }
