@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T12:30:37.804Z",
+ "atualizado": "2026-12-24T13:30:35.000Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-05": 1796464828374,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "v6it91",
+   "titulo": "Justiça da Holanda proíbe venda de óculos inteligentes da Meta",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcGxQa2hxOVFwYi1NaElVQlM0cmNFVUMwZUVjTUw1SHIyYlZhaGNIME5EYTREOXZxTGU0eWdtLWFJWEY0VnJta2R5eGNGSC03QTN4Vk1aYU1DWkQ4UnNoQ3JkRTVwY294dkkwS0w2aHBTRVg2Vk43VkpzYzdmMzlsNUo0ajMtUWRzTTY3TlE5MUoxSVNzUGlV?oc=5",
+   "data": "2026-12-24T13:22:41.000Z",
+   "cat": "Regulação",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "14udxgx",
    "titulo": "Petrobras na eólica: a conta ainda é do petróleo",
@@ -111,6 +123,18 @@
    "cat": "Resultado",
    "empresa": "",
    "score": 4,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "7sz6mt",
+   "titulo": "Travis Scott lança clipe de \"Burn This Shit Down\" ligado a GTA VI e letra ganha explicação",
+   "fonte": "Terra",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQSVh2Y1dWUUlGbTdRNEZSbWpEaHc1Vzc5aURrVG56elZmZXlDVE1hQVZiczBud3NnUmZDbHQ1ZEVzMWFmZ1htVDhHWlVpY3RQamplZlI3Vjh6aVN2QlFlLW4wQno5WXFkUnNRVk95ZFNuNVJTTGpIdlpNOUlZQThKaER0ZG5YaHlIdzE5LWU5aXZOVmdpdENVNjZwT3JMd2JJc2dDRUFnVmV1RlNHR1dUVmMzYlJuMzFOVVptQlV3ZFZlTnY1ci0yOThYNUFUSlFZN1l6Qkp4a0dxVVMtZVhxeW9JWHhvNlozYkVOdGJtdUY2SF9EbUxoWjhwb05TZHdwRTY5T3J3?oc=5",
+   "data": "2026-12-24T10:05:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1822,30 +1846,6 @@
    "cat": "Lançamento",
    "empresa": "Tesla",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3wcksa",
-   "titulo": "GTA VI é o primeiro jogo que entregou uma experiência de nova geração, diz criador de BioShock",
-   "fonte": "O Vício",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMEtJdTRKNUJtR09hLXY3OFlJY3hMM29GS2xKUnZUSmR4YUdQNjVtdTRHRFQ2UDJJdE9JeTZtZm1QejVMSGFIMG95b3pORnVkMVh1UDRleFQ1SzRNOEtSbGxqWWRpelNvbUdRZUM1R0JvdExialhJTlc5MnJiZFlnbVBjVXc2ZXNjM19kRW1QUEhMMkhWMW10TnNDbjduUWJZN09QOTlwaTdyOGdSejBnTVRHOHF4dUXSAbwBQVVfeXFMTThSWmpSMmdyMUNIOWwwUEpHMGl3YW9abWFQX21sY3d4elQ0QktrV3NWOThIQ1JvRXlxeVFWZERiWUNhNnQ2ZW9wQy1hUllQSm1kZ0luMF9vRjBJVDN4RFJuSTgweHJuOWFDS3Y3VGVqcTRfUUlJalcwSTdTa0NmSXhDTl9SWmZ2RktObmtSaDUtT25aVWZzSXU2ZnctWE5JY3lJX1pIZ0FvUGlfOC0zbGRlWGxQVFNEWTlMVlM?oc=5",
-   "data": "2026-12-22T15:30:16.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "n8cdq4",
-   "titulo": "Netflix anuncia lançamento do filme \"Feito Pipa\" no streaming em 2027",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdzl3ZnpSbURfR1VweEZkck1uMEtXemp5anVaaEEyMGlFSUFsaGVRbWlxVHlwWEdpTVdhMTN3RjJXZmxheFY5NXdqbC1LOUhLdEloM2ptckVXMDRySThYY3J1YzE2WFFIem10a01obUk3bExRZHhteGlIYXpyNlJLSzBGek5UeFVLNjdNU1dFUl9DTDJpbU5uTmxDV3V5TEZQMmlWM2pKMi1pX0g0?oc=5",
-   "data": "2026-12-22T15:20:14.000Z",
-   "cat": "Lançamento",
-   "empresa": "Netflix",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
