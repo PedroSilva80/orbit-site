@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T18:00:56.178Z",
+ "atualizado": "2026-12-24T18:30:35.030Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-05": 1796464828374,
@@ -42,6 +42,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "qhn010",
+   "titulo": "Zarattini critica meta de inflação de 3% e diz que dívida interna explode por causa dos juros, não por gastos",
+   "fonte": "Brasil 247",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYjlZU0ZzN0pua0ViTWhwU3ZHdXYxSWxrNnc3bWNpMy1jdkY0dVNlOGZYMmFYeVhsZ29Pc1lPWk1UN1FGb2FlSHZ1V1lBaXVvZHdlRjJCTWNmX21NWnl6QU9hNVVjM180QzRVRzNxY2p1cFhDRDlPTkZKbEFFZ1NmSGhCYVVybE1XeHR0Q1IwelZrVWEyNzVUeVFNYmJhdVFqeGtSeFpDUHVMQzJhM0JlQVdCSW5PYUVESWxnc1FPSnhoemc4S0xtZF8yZjQxSGlna2FnbGRWeUVUUUJLcVY0?oc=5",
+   "data": "2026-12-24T18:16:31.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ccjp2n",
+   "titulo": "Rockstar fala sobre a aparição inesperada daQUELE personagem em GTA 6: \"Surgiu de forma natural\"",
+   "fonte": "Terra",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUk93ODlMbWxvQUdFeGlsamszWExZQ2UwdUNITmlTZC1JTHkycXVLcTRSRzZ2WF9aTGdQdGltTEo0NGZEUnJfQ3JvaDViWkNwU1lDMGNWQnZmdmoxOHpQR21QNlJYbjZrVEFVWDlOOXdwcURwRGYxN1d1TUx5aEgxcXd4UHRZQXh6VWd0TDdlMTNjZFN5akFGMFFvYXp0eG1tcmZmbWU5bFU3YmdTc3VnYzBuQ3JkWWQzNVRDNXlMeldRTnZIR29sMFhYemluSkppTnNSR21FMEtFbXUwZU5UNnh0MG5iTHZpWHFfMm9Od1dRZE54clR1b1lYd3FSZw?oc=5",
+   "data": "2026-12-24T18:03:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1xruxd1",
    "titulo": "Holanda proíbe venda dos óculos da Meta por violarem privacidade | Mundo | Pleno.News",
@@ -1822,30 +1846,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "15eqils",
-   "titulo": "Netflix lança Marcha das Onças, documentário narrado por Fernanda Torres sobre o Pantanal",
-   "fonte": "Agora RN",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQczhBQ08xamJFd0lzWWw5OFhrQjdkRHkyUGxaSXRIVjJrWHRZczF4Y0t5SHcyejBmdmR4bG1BY0ZNQkJmLTNYd3d5S1pYMzhodXozdEV3ZzlIMXhpeFRqTUd1MXNjZHExb1cydmxaSF9aeGhpbkFhaS1YZTFBTGQ0Qndvb1ZhcjFaekt5MU56MVZWbllPSVVV?oc=5",
-   "data": "2026-12-22T21:53:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Netflix",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "e0kqyv",
-   "titulo": "Ibovespa cede à pressão de NY e fecha em queda na véspera de IPCA-15; dólar cai a R$ 5,65",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNR2RjSmJQUXFybE1TNDJtVkJTTFlyZXNyX2w4STZXOEZwNWxnZUN6ODRCbnc4dmszdUtfcFkwYVdYT1oxT3l0aWo0NWpXOTBXM09NakJDUXE1MUF5VUF2WVlsaw?oc=5",
-   "data": "2026-12-22T21:33:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
