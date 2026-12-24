@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T18:30:35.030Z",
+ "atualizado": "2026-12-24T19:30:36.332Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-05": 1796464828374,
@@ -43,6 +43,42 @@
  ],
  "itens": [
   {
+   "id": "1r7dom",
+   "titulo": "Crimson Desert – Pearl Abyss reafirma meta de lançamento no Switch 2 e detalha desafios da versão",
+   "fonte": "Universo Nintendo",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTmRzUm5ZNFA4WkoyNlBFYU4yak9Nd0xoZExqakp1UllvZVNOQ2pRTGxUWndQRDVfMmVEZGtLWFZFakhBcWlNYmllQVp4bzdkYTFOeGlnSjlMMWhndm1mcmVFbVdjdjZyREFEcWY5RlZWRHdjbXQwQ0lyTkxqWUVIZURHU2JuSTVaT1BNempEUGt6ZzRCcnF2cTdYOUFHTklkV3NwckhDSVA3QUs5d1p5VGZYYjM3eEFlUHQ5WEhhVWU5V0E?oc=5",
+   "data": "2026-12-24T19:22:17.000Z",
+   "cat": "Lançamento",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ulafuw",
+   "titulo": "Chefe da Rockstar aponta cocô arremessado como detalhe favorito de GTA 6",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLXJkZ1I0S01obFhQT0xhT0dyLWh2N3hTUEpwMW5PWWNqVXpUOHktcVVKSWlUcUxOWldUMFFiV05wWm1BMS1TODRSY0hLZEdKTmxsck5ybEpHZW5NRmlJbF90RFctZ3A3blZXMFh0TDQ2MFhRSkpZVzg0TEh0a1pfMUlLZGNlbHN4SkZ4c2k1OHlKbjZiaVRVSFJCUkc4eEtxci01enBOSHp4eE0?oc=5",
+   "data": "2026-12-24T19:09:36.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "101yyxh",
+   "titulo": "Bolsas de Nova York fecham em alta no início do rali de Natal; Anthropic é a estrela guia e atinge valuation recorde",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbWRYdlprMjFYb1FMQV9WYm4tSFI4ZktENzIwV0dHdXNvT1l3UU1SY01TbDhGbGFjZm1wVVdCd3NyZk8yV3p2UWFCcVdBbmlNVEM3dlBWVTFlcVBhdEhRUkI5REEzSnJvRjN6LW9seVpZcmNSZGRqdG9LWUk4TDhoRWFvUnB4ZXRqM1FmRjh3cldUWkMxWW5aQQ?oc=5",
+   "data": "2026-12-24T18:33:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Anthropic",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "qhn010",
    "titulo": "Zarattini critica meta de inflação de 3% e diz que dívida interna explode por causa dos juros, não por gastos",
    "fonte": "Brasil 247",
@@ -50,6 +86,18 @@
    "data": "2026-12-24T18:16:31.000Z",
    "cat": "Mercado",
    "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "8sho61",
+   "titulo": "Negociação de derivativos dispara 49% na B3 em novembro, puxada pelos juros",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZG1MSlhBazYya0xURlREZDdCMU1VajNESGI5OFg1YTVlTXRaQ09CenFPN1o1YlduYk1NMUt2djJ0NUZnTXZMbEJYTmVxTEJoRDJsSjFsYVZORV9Ga0pZR2l6dnFrNHBOamFoc0lxclFIYy01VTNpU0s2M1VoV0hqS2JvclhlWmpqVXdUX0dsdE5rSjFiQmRUUk5ZTWxLMnVlUWhqaUZmcU1TTlhoU3YzbkU4RlFFZ3IyNXFmZTF1ejhBcTlVS1diaGVRQWRQWDhSVVcwQnJ5QQ?oc=5",
+   "data": "2026-12-24T18:05:31.000Z",
+   "cat": "Movimento",
+   "empresa": "B3",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1795,54 +1843,6 @@
    "fonte": "Critical Hits",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbG5ESl93RzA2Rks0ODh4djQ1NjNPWUtkMUxrVmdpSXZidWJPMm5lc2tRbkZmaVBPajk2NXdNM2U1TThrczhCMkRnY1R0RXNIQmtvXzJTdnR2RnlSNTlNN1ZSYVpBUnctZ2l6TTFvZzJvUl9YZVNTTXpNQmVwcXUwTUlodVYxSUh4QmNlN2Fsc2U2VEdpZUt5akZoeUwxbHk0cE80YnZvMA?oc=5",
    "data": "2026-12-22T23:25:59.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "67yhmz",
-   "titulo": "GTA VI pode receber “mega expansão” com 5 capítulos adicionais, diz rumor",
-   "fonte": "O Vício",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTmxQUWhhRjQtNnpxT1BJNElUakRhOXVLQ1hucGx4M1NreGRGWkFXZ0Z2YWc2VDU1Wkp5VjhwV05BY01YY0c5a29hVXdlV0N4THZINi1rLTRoSXVuM1hoWkhUZG11QUtRZFZhbm5LOWh0MDN1OGpCS1JmVG9VZF9NVlNISDBFeExFb2R6Z1dFTlJod21LdXhPR9IBngFBVV95cUxOM0NjbU5zNWRrZjZMQVBQRWlOWHhzOXlMMUF2QUFhU3VfQjNqc3RiR2hnaDNFZW9yVXlzUlZtZk5NR05LVmNpN1R1aUN5WkdxXzVkc2M2ZUtHaGIwb0F6VDItcG9zc083c3hIbHVFUVlsZDhjeWlYano4UzJVc1ZCbkpFeUZESlQ4NmNveEJ3VGVGTHBkVFNBU09GRlgzZw?oc=5",
-   "data": "2026-12-22T23:11:01.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "7pba3b",
-   "titulo": "CVM amplia limite de RLP de 15% para 20% em minicontrato de Ibovespa, em caráter experimental",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZjB3VzZWYno1N18wVzhYdUhHZFQ0WFFrRkZrM2NLY2NfTHVtWXhXRDFkYlM4WUhKQVhVZW9hQTBhTXVUOE1XSE5GVWxGTDh4VURNdThkLWtyZHNZMFNPRDdDMjlEbDMwT2FRZzJxLXdmQVJaaGgtYTRiaERWYm8wY2liRmJsMkFWUjFSM3EwNXFxb1JUM2FfUGVpNjZSTUJPZ2I5eTVfX3ozbEhPTWxrUHFSd1l0Tzk2REJ0TGZHSnppeXZpalVhNzZQWmhmeXl0Vm10THd3QklDSDZsRm1rbHZoZFMtTFJFN3FUNWdlMEVjU1VO0gGDAkFVX3lxTFBiUm5wX2ZMaVZwa3JKMVZmOV9CS3ZmNTVUSkhuMmlYUkZ1bTUtMC05Um0wekZoUlY1TXdpbTR4cXBsUUpya2FJczNoeHpGUW1LUXVtSkx0QUkxeUpaN3hseEttQ0hRWUNqZ215N0wxZm8yRVluU0Y0RGxFelk4c3RMVE9nTkpQalNLczJsU1U0MHlXOVF2RHNuQ0xiNUY2OUlrS3JqTlc0OGxMdk9sVmkxZ1JXVmxidFRkRG5aZmpyclRpdzRjeVR5Vk5CUXloVHBvaEpBUTlhT3lDN0w5NFNwMTNMNDA5RV9sUWpIeVotR3NJSWJhUWloMHhpT2dRREVQUWs?oc=5",
-   "data": "2026-12-22T22:43:19.000Z",
-   "cat": "Regulação",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xj29sk",
-   "titulo": "“Guerra dos chips” contamina Ibovespa (IBOV), que fecha com queda de 1%",
-   "fonte": "Investidor10",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSUtOaXJGSHpVaFhjQ0lCMzZ4WmZrVUQ5bW1rSHRhbzNULWs3ejFZT01ORFREek1jUXdmcGZxMUNabUQ1NGZoYUxudEpvYVZjSWhSc3pjTVZGdE9zTUV3QmJTdWZ6R2h2bFVzQUhEUVBXczZSY3p6RWE4VlcxR1doZDI4NGpGR0JpSmUxM2hVcTZENjhNRUVVdS04WlEzcWlUUXh2WDJ3czVHQ24xNGJz0gG0AUFVX3lxTE1oalgtSVp4U3hQN0swallveFlral84NEFNdE1NbzFvWC1FbjBTYkFjQ0N5R2V1M0Fya21DRGVCekNGcDg5RDRnU2lkNVAxd0x5YmdIMDFpMDg1Q3U4dHpXTlFSVGNrZERZdU5QUjYxa2M1d0V5YzF2cVc5azk0eEFGRGlONTF2RDdXNW9oNlBhZkdnMzZpNFFWZTNzR21lXzhQRWlFci1pZ3RMLVZaM3RfU0NNQg?oc=5",
-   "data": "2026-12-22T22:28:43.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1dn4b2m",
-   "titulo": "GTA VI | Manni L. Perez fará Lucia em live-action em clipe musical de Travis Scott; Confira",
-   "fonte": "O Vício",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSEpYV09OSDZvY3U5RlhGUEVpLUlNaHVaQTVNdWJOWWY0elNEdnBzTWVuVlFsWWFCcGhPdUdDYWtFem9yVlNpQWpPZVYzczlCT1lCM0xpbUd6YW14aG9IRko0emlvOEFTb0lIUDhOLS1PdlFOc09rTk1qX0tneDZmcEk3YTFpZzY2QnRpb1hyMVlZUEpaa0h2OHYybGVHUHFXOEw0ZXlkMHViTmVoRmdZ0gG0AUFVX3lxTE5KV3Z5emdmc1VzT0xSQ3FHeFVzNWR6UFlEbUE4ZUxXR2ZMZm1ieGJCeGtPVGpCdHE4MmcyMnB2QnQ4WUdCaFZKc1BUY053WUs2RXJ4ZS1mYWlsME9OdjZSN1Q0cFlIaWRzd0VqRzUtN0YzREhmZmYyNFV2cGN4ZnFfN2lCVEg0X0NYQnRuS2ZkbU5qSHhjMGc0a3ViN2FQMmwteFJmUmIwOEdET2RiYTRqSFJpMQ?oc=5",
-   "data": "2026-12-22T21:59:19.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
