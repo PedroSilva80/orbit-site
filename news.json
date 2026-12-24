@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-24T09:30:34.820Z",
+ "atualizado": "2026-12-24T10:00:38.144Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
-  "dig|2026-12-04": 1796378432731,
   "dig|2026-12-05": 1796464828374,
   "dig|2026-12-06": 1796551227739,
   "dig|2026-12-07": 1796637635501,
@@ -21,7 +20,8 @@
   "dig|2026-12-20": 1797760836574,
   "dig|2026-12-21": 1797847242991,
   "dig|2026-12-22": 1797933640471,
-  "dig|2026-12-23": 1798020039719
+  "dig|2026-12-23": 1798020039719,
+  "dig|2026-12-24": 1798106438144
  },
  "agenda": [
   {
@@ -50,6 +50,18 @@
    "data": "2026-12-24T09:00:00.000Z",
    "cat": "Mercado",
    "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "15dryz9",
+   "titulo": "Camada não oficial Vodka para GTA VI no PC ganha launcher 0.9.2 com perfis de mods, um dia após a remoção a pedido da Take-Two",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxONEdYZElKSl9hQkRoZlNNbUdJc1JPektEX1N6a2x3cE02dzJGeGgyelVwdFp2OGRvczdiS29oRnNfVEppV0RreVNqUU0zTDNsSWIxZTMxdzhmb0dzV29tbmNibGFYMVN4WGMzTTEtV3FRcFFVS3E5cHprdlYyUUZNUU8xc0ppTWhEZE5hbzRmVVY5Q194Ql9lNldQMzFkakVrZG1LcHZjSFFvSDdWY21iOGhjTzNGY2VFWUFPUXpkbVVQWVQ2ZzBmVEo2UHNuakEzM3JlMEFDVlQydEh5ajh5ZXdwVE00WWxtem5ZZk83S1BzUVZfZ3gxRkFKUTZhWmNL?oc=5",
+   "data": "2026-12-24T08:33:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1832,18 +1844,6 @@
    "data": "2026-12-22T14:18:11.000Z",
    "cat": "Lançamento",
    "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ojnnbh",
-   "titulo": "'Alma Selvagem 2' investiga crise climática e perda de habitats pelo mundo",
-   "fonte": "Folha de S.Paulo",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSDZaVDM0S3VXbVE3bWZHOWVfOWF1ZTU1ZXZnbnQxZWFnQUtTVUU5Z1dsZjNnWnl3Ymc5ZURaWVRraHlyYjFwQmpWSjg5UDA3cWlDRFhNXzhLQkVrQzE3VmlKZGFzY3NoT3hVY3J5ckdtT0w2R3lsbVREbEhqb3B3bzNTQk1WRzVBSUhKT1dnYkxJOFhVTFhjRDBKR2pLTXFITE1nTTZoMVRhUTNyeU0xVEtHT1RyMER6azdjTHRjSGNMWHJ5cmZJbl9RNE9XajhLOHRMamxRbEU?oc=5",
-   "data": "2026-12-22T14:16:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "",
    "score": 6,
    "marco": false,
    "avisado": false
