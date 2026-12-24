@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T10:00:38.144Z",
+ "atualizado": "2026-12-24T10:30:31.273Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-05": 1796464828374,
@@ -55,6 +55,18 @@
    "avisado": false
   },
   {
+   "id": "kduhv1",
+   "titulo": "GTA 6: fãs desafiam a Rockstar e criam modo online para 512 jogadores no PC",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWYwMWpobHpXTGNUaGtuVTRjS3UycVl2ZDBUZ2pHeGM4ZEtZNEtkSUtDTVRlcGhobUZUVVNxQjdfSm90MWR1RWZfYTJMZVZVQTZTblBnSHdqdm1tLXBXRUxLTHJabE02YThPbHgwLUtSVjJ5dHhya3NrcjNrTTlpclZrZDRTMHJVeFVkQXpMdDNHczR0blVSaDln?oc=5",
+   "data": "2026-12-24T08:50:59.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "15dryz9",
    "titulo": "Camada não oficial Vodka para GTA VI no PC ganha launcher 0.9.2 com perfis de mods, um dia após a remoção a pedido da Take-Two",
    "fonte": "Notebookcheck.info",
@@ -88,7 +100,8 @@
    "empresa": "Anthropic",
    "score": 9,
    "marco": true,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1798108231273
   },
   {
    "id": "113czrw",
@@ -1832,18 +1845,6 @@
    "data": "2026-12-22T14:34:58.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1d60axs",
-   "titulo": "Ibovespa cai com adiamento da Reforma Tributária no radar do mercado",
-   "fonte": "VEJA",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQelQ0UVhRMng5NlVxN09wcnFQOVZvMU9KeDBGVlFRclc3cnk5a3N0d0hMeXNwamtldllKMUNhT2xTUHpva2ZObVBmLVMtbjRieFZ0Q3FRak01b0FzTzRrbGVGTHk3SVZzcEpidEU2d1JXSktLd1ZyVlVsNmFOVlVPQlRIYXZBYzlheUtlWHVzek14Yy0zTGMxbzVEbGxQNG43R09sTmwyMA?oc=5",
-   "data": "2026-12-22T14:18:11.000Z",
-   "cat": "Lançamento",
-   "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
    "avisado": false
