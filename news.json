@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T20:00:43.421Z",
+ "atualizado": "2026-12-24T21:00:37.948Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-05": 1796464828374,
@@ -42,6 +42,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1db13dy",
+   "titulo": "Véspera de Natal tem recorde de calor em cinco cidades do Vale do Paraíba e região; veja temperaturas",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZkJwNkw5d25FRFRPZGRaNEZWaElNQjFYUmFleG1Dc3IzNVlqR3hKUjZOUGMwMEczdkNuaEk4ZzRyT0tMSHczVGRUR2N1dTRWUnpYNUdidkdCSjdBdzVvWXkxbnhTZGVtdjctN2ZacHdFeDFaV2dTWHRScE5CYzBtTER4RG5oSVI5OF8zRmJjNmpLVzFZX0xpWk9ydFFPZk1UZjQyVXdubHdzLVB1UWdMdGFXN2ZBTHJtbUF1S0xsWVlPVEVUanV5eEtMNmdKYTM0b3lydmJ0T2c5U1R5YXdWVzJxWWVhemJoMUpHMExqT3ppUlFsbzRka2tJUnczdlVqUHfSAZACQVVfeXFMT0ktSnJPLXliUWhneW1HOVdJT2IzaVNzN1ktemt6aXA5ZXlMRFFhemJFbVRxdGkxa2JTbDNrSHV4eVpUdGNidjBfQ09RUXAtaE4zVS0zNHoxOEh2RXRfN25fd21Nc1BIbzJBUURZV055NE1XMDQ3ZWtnTTZWVG9QdGdmYm5vc3J6ZndFVUlscnR5a3k4OWd5SVNfTUdlbm9QRzY0Rnc0UTNSd1p5SXZqUk5OalVZeHE5ZVo1UTZDX21tMlQ4OWF1NVY1bkpPcmU1SmdNRjRhVml5UE1oQzV5S09hVXpsYzZ5c21DVlRhWVV6MnhFVGNKRHVvaTVSbkFvOWJaWTJJMVdGU1c5cVRlQnM?oc=5",
+   "data": "2026-12-24T20:27:04.000Z",
+   "cat": "Movimento",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "17kwxq",
+   "titulo": "GTA 6: o detalhe favorito de um dos chefes da Rockstar envolve cocô de cachorro",
+   "fonte": "GameHall",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyenlGczk3S0VsYjd2ZFI5dlNWYm8tOXlpOU56b1g4OEJ6QU83RERmTjZnUlNyZmlWaWh4X1JsWmVEb0VEWmxKV1V4b19tMk5qTVpXb1pwN1A1TV9EVTNKbmNvVWlxWFoxOTFYTk9xTEFVQW5YT0lmRTBpVU05Q0E?oc=5",
+   "data": "2026-12-24T20:19:15.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1r7dom",
    "titulo": "Crimson Desert – Pearl Abyss reafirma meta de lançamento no Switch 2 e detalha desafios da versão",
@@ -507,6 +531,18 @@
    "cat": "Mercado",
    "empresa": "B3",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "42r16u",
+   "titulo": "O ex-CEO da VTM confessa ter recebido 62,2 bilhões de VND em subornos e distribuído o dinheiro porque seus subordinados \"trabalhavam duro\".",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTG9VSVpyeGZ4TEdJbkJfQkJCR1l1MnZwSXZZSlRwcG9nRkZ0eG5EX1h0N1RTd1c5UG11UVFqak1ubElEbFl3dzV1bkhhQWMxZnRFYmRjckFJS3c4Vkk5ZFpOQ19Yd1FhRFJ4QmRUVk82Si1fZ1lVSjVyRkNIUDQ3Tzlpam90NEJwZFhrcHNPUVRuTWUwZmozTGVxdFBrbWZlNHgzdzh0WQ?oc=5",
+   "data": "2026-12-24T04:48:19.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1810,42 +1846,6 @@
    "cat": "Movimento",
    "empresa": "Nvidia",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "dkt0i2",
-   "titulo": "O ano dos mega-IPO e a multa aos hospitais privados. Veja o programa do Negócios",
-   "fonte": "Jornal de Negócios",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQ2tkd0h3ZHVLWDRkaUlQRlFaOHBRS0gtdlp6UEctdTVaMm40TE1hZ3NsZ1UwamJ6NTNZcm1QWnNXdEZ2aHdqVFU3UGt6ak1nV2pybEhfNG1hSkhNdFRBNEdaZFk2SXJHUjBhaEREVjJYSW9EUS1uREVUZEUxTkVSQVJiTFdiVkhKUGVUb0k2b1NiaTBkS2lhOHJGekZIdTdscEdrQ1NsSGNtTThHYm1oOUVibUZWbnIwaWVvTWNMXzVjdzRwWXptUC1Gd0s0VEJVbk5CMmZmSmJRdw?oc=5",
-   "data": "2026-12-23T00:00:00.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1bls2i6",
-   "titulo": "Ações da Nvidia despencam após rebaixamento de nota e nova lei nos EUA",
-   "fonte": "cadernomercado.com.br",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOc2tTWEtQQWNKZ1l0M1FZNXdZeDJUSW5UTXFXQzdDTDFJUFl4QXZ4Y29TWnV6UHZIaVMtUHkyS3lQdHNSMWx4QVZxRWVrT0dJeTBaT0NsSFRjVXBfREU2SFdjN0FhRGdxMk41VzdXM0NSTWJrUXR1dUl4RjZzQVZicEVkM2RSWk4yRTNyLUFTZzRCWVRLNnZHM3VOeG1WR0RXSkZBNl9DWW9HQk03bmk5V2hJdjRkbll5R2VZX0x6Z2JidFRHUVVsb1RPVWZjSXlKemx0WEFQNWx0dw?oc=5",
-   "data": "2026-12-22T23:55:39.000Z",
-   "cat": "Movimento",
-   "empresa": "Nvidia",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "16joel7",
-   "titulo": "Disney lança maior ação de games da história da Marvel para promover ‘Vingadores: Doutor Destino’",
-   "fonte": "CinePOP Cinema",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaDdsYTBEVDRlYTFGY0J0VVlzdXVvbW9Qc0c0Tm1heTlaVVJoS0t5VHJycmFkVDVoemxuSUU4azFMaGZvN25ydnE4aFozNERoVEVhQmxVM2tBRGVJcmNORTVoOVZxN3BHY1JlSWVzNDk3MlkyMlJJbS1uYzdiUmZoZzNYSTJrTWFkZUkyNU5iVVpKTGZVcXltQUNyWk1fZWtQQzN3d3ZQdFhWYmxUUzIyX0VoaGsza184ZlF3dGFGZTdPaE0?oc=5",
-   "data": "2026-12-22T23:31:53.000Z",
-   "cat": "Lançamento",
-   "empresa": "Disney",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
