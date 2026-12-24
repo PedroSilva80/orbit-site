@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T14:30:49.720Z",
+ "atualizado": "2026-12-24T15:00:40.256Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-05": 1796464828374,
@@ -218,6 +218,18 @@
    "data": "2026-12-24T08:33:00.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "j91tgd",
+   "titulo": "A Capital Securities foi multada em 200 milhões de VND por empréstimos ilegais e planeja realizar um IPO de 12 milhões de ações.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVHEtd0ZLYTVzRkVucWNRaGF1R3lOMlVIdlZTMVpGZGNEQ1M4VGpueEFhSnZQdHBqMU9JQ245M0djb2pqZUZCYjJ6U2k1bmhUOFhzVkQ1QVV6Q2FPUGJ2VVFNODFNb1A5TnEtU0dUV0tmQzV3Y1BvOFBMTmRCYUVWTlU4UUwtaXBJdUU0ZG9JNEJ2cV9KRFlmX3FDYWJ5YThPQUxYOWNBQkVVMV9CRGtlNXlfVGZ3REZTTVpITnJ6X2lfakozN1Mw?oc=5",
+   "data": "2026-12-24T08:24:52.000Z",
+   "cat": "IPO",
+   "empresa": "",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1834,18 +1846,6 @@
    "cat": "Corporativo",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1alsqf",
-   "titulo": "Google lança plataforma Antigravity nos smartphones e amplia controle de agentes de IA",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOTdYN2stVjhmRDFWLWhfZkVVR3o0MS11dFYyR1RodFB3ekNxcE91cVFMcUJiN3E4VU9ZUkFQZVQ0aC1lUnFNejllUUs5Sk1Ec3U4bnk0UXJGQ2N4aTBUNFZjR1FVckJqdjJzajVJOUh2bHJ6aDN3TlJpYUh4U3VRVHJfTnBSRlZJLTBoSlFJMVFmSGV1eURNdTZtT3ZxeFNEUThmS0ZNTTZJOFJiMmlneTdjU2xWN0xUMnVIMWViQUpTbmJ6OXgzWDg3V0wyc1FJUnNKXzJuNThITXhOamJTSmZ1Mm5qMGdaeHhF?oc=5",
-   "data": "2026-12-22T17:15:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
