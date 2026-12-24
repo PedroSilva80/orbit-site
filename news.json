@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T15:00:40.256Z",
+ "atualizado": "2026-12-24T15:30:46.325Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-05": 1796464828374,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "zkdxpw",
+   "titulo": "Google lança site para você acompanhar a rota do Papai Noel pelo mundo",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNWJhdW5aYUFXSXphNFZOem5sNkZMZW9ISXJKUy1CMzBSbjNpd19ldjdXVWUyZGJOT2I5cGJwQ3B4VlhFa1c0WUozd1VRVlZjUTRkNjQ0RU9fU2tPTUJnMW1LUFJvQWNMcmlsdnZEZ2MwdUpuTnlrN2lBVTljREFWMzctSUxBN21MbURWQ3RKYVRRMzJFVWdwMjBn?oc=5",
+   "data": "2026-12-24T15:01:38.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1ry4c1m",
    "titulo": "Governo oficializa cobrança de imposto sobre exportação de petróleo por mais 60 dias",
@@ -1834,18 +1846,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "19mi6yv",
-   "titulo": "E-commerce precisa investir na fidelização para transformar aquisição em compras recorrentes | SEGS...",
-   "fonte": "SEGS Portal Nacional",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeENVQVVnOVpmYkhWdGF2ODdmSFFWblpLX0tjRWVKMlFIV2syWndyNE5wb2RFclJwZk90NDZzQlZxOW1WNU9sNFc5NEhqVXh3TkZGVklxMm5qSTZ5TzlPWURROTRLRHFVczdiS1ZVdDNwQ3lKWmV0M01mUENRMWZBRWlPbXdvWENENkxwNXJIdkVscXAxc0xDZ0k1Mk1vQVFjYmUwSTBsbUdEYXlYSEYxNXZWbGVMN18yd3lZZjdEcG9KRWJtUkxESkM0a9IB0AFBVV95cUxOWWJxUnZZX1hONm9QbzlDeTF2Y1E3V2VLS2F0RGE1OW9zZjNqVHlrREttUTdXeURpMDZUT1lYVzVYcmYwRXhQMUJzWjRTdWs1T0JzSG1PYl9sbzlkUmdZSEg0T3d0OVVScVJHZzlXR1J5VWV0NGNpQUxuMWcyTTRjWERVMi0wY0N1SDRKc1lXQWUxY28tWDFCSDVFZ2l2cWdrdmNmZi02TnFFZ1VKRjlHbHk0czhiZmRYUFNRTHZQd2pSYlJUcWJlM2o4blE2T09B?oc=5",
-   "data": "2026-12-22T17:23:27.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
