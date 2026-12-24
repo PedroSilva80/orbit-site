@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T01:00:37.854Z",
+ "atualizado": "2026-12-24T01:30:34.288Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-04": 1796378432731,
@@ -66,6 +66,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "113czrw",
+   "titulo": "AMD Zen 6 está chegando aos notebooks gamer; Gigabyte prepara lançamento para janeiro",
+   "fonte": "Adrenaline",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYWc0RU1rUnJvYmNSeFVZZ1lNLUFwUGR0OW0wM2FRbjlMX043aXdmOVBFcXVSR2ZVMUJsWTc2OEpoOXNUd2paQTY4b0NTWGZvV3l0UHVGNGp0bkpBdGp1eHZSYkRCSGVvVnlXX0Y3d0FvZ3pUMXE3OXpFY3hDNDBfTldSbmdFR0ZxbFVvTTVHNXRqdTU0WVF4bzlPVWVuMjdiQk5fdjZXeThjbFhNMGNlUXhxM3docmdRZ2tnOWpxUzU0UQ?oc=5",
+   "data": "2026-12-24T01:02:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "AMD",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "11jnufb",
    "titulo": "Grupo Med+ estrutura nova gestão e prepara empresa para IPO",
@@ -1859,19 +1871,6 @@
    "score": 7,
    "marco": true,
    "avisado": false
-  },
-  {
-   "id": "7fteqv",
-   "titulo": "Índia investiga Meta por bloquear agentes rivais de IA no WhatsApp",
-   "fonte": "Portal Revista Kdea 360",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVlJVUkJleGtpQ1FpMDIyVDFRd3JZZ0Z4REFTdmljZmJvaHViMFF6ZzVhZmVIQURxNHRhRHIyMFE5SG9mRFJzc2ZFazlpekloODZRNkxUNHU3SENLR2F4bTMwUFVRenYyQ1FDV21CRU1HN3QzXzNmZmtZME5Yd09IOW4xcWJiczFzempaWktkbnRySGtFaFdXN1ZYUGN4WjhrM0FtaHRycjJhZEQ3aFZ1QQ?oc=5",
-   "data": "2026-12-22T13:17:57.000Z",
-   "cat": "Risco grave",
-   "empresa": "Meta",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1797982235124
   }
  ]
 }
