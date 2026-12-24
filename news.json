@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T04:00:37.313Z",
+ "atualizado": "2026-12-24T09:30:34.820Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-04": 1796378432731,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "bos9yi",
+   "titulo": "Recessão, inflação fora da meta e juros elevados: a previsão do mercado para a economia em 2027",
+   "fonte": "Terra",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPc2J5QU5lVUNXV1VVa1d6WHVsWkdydjR3TXNuRFk4cmZaQ1JxU0tzQW1IWDNjN0lfOXpjOEhFaVV6MFphMEV4REZKd1VLaGdwNlpTWU9hWkVva1NEeVZhMExjZGppUDlGaGxETVVodlZiZjdWQUNIOEpTcllQQ2laQU1wZzJuMXhPa09hUVE5a01yWDdLV1ZDbnh3Z01mYzN0Xy1Zd2ZtTHNJbzAyQUdnSVJOd3NxcFE2WkFzLVdaM1pGcTBlU2hkNHRONFpGWUZ2aXE3dVQ1c3MyaHJPeU1zcFJqVmtSTUxVbDZLNFBXUWxjMzAtcGdTd1BGUnc3OVdRYVhJ?oc=5",
+   "data": "2026-12-24T09:00:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1nd8c2v",
    "titulo": "SEC teria pedido “super intelligence” no IPO",
@@ -1832,18 +1844,6 @@
    "data": "2026-12-22T14:16:00.000Z",
    "cat": "Risco grave",
    "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3fvsmn",
-   "titulo": "Dólar sobe a R$ 5,67 e Ibovespa recua com inflação e reforma tributária no radar",
-   "fonte": "Portal do Agronegócio",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQXlWZHFEcno4QkVJRVF0VEJCU2FhbFFuMlN1SU50ellPbi1xdndKckVfYXBrc2E5T3huSzhMZXh6QUdzZ0VydHA2T3ZTTnF3a2s3LUZRc1hnak41VTJMTy13ZDRrc2o1cUhRX2Y5SVNmeThaRmhKdVNHZnotdDBQdnN3c2RJRG5BTGhjZnVaWXNTeklTZkN4V1lHMEVWZUtyRXhuaFBPWTlpQlNjajhvZWJRWXV2XzBQOW1lQWYyZnhFUXBVcHp4ekNoTWp5aWwyd1BpcEloaUdaLXpwOGxqNHhCdG5MOWFscHA4?oc=5",
-   "data": "2026-12-22T14:10:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
    "avisado": false
