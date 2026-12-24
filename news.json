@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T19:30:36.332Z",
+ "atualizado": "2026-12-24T20:00:43.421Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-05": 1796464828374,
@@ -75,6 +75,18 @@
    "cat": "Movimento",
    "empresa": "Anthropic",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1sf7b40",
+   "titulo": "Microsoft lança WinApp CLI 0.9 com Hot Reload experimental para Microsoft.UI.Reactor",
+   "fonte": "iMasters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd1pMeUM3aUdFQ2t3YkZLMnVYbEtka04zVE1IMGdDUWozWF9pS2RLeTFwb1dYUWMzclZwRzd3djVuNnBjNkVDQVphUTVfWVZtRnF6TG1iNU1vNE9VR3djMWJnMGFoaThvdWVLeklybnJZNzJMQUd0QndrMDdGOVFDbUNSWVozSHVTQmJEQ2ZXWkw1dldKcjlKLTZncWFxRU04NzFZWVFoS0hBSTNi?oc=5",
+   "data": "2026-12-24T18:20:55.000Z",
+   "cat": "Lançamento",
+   "empresa": "Microsoft",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -701,6 +713,18 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "uksja0",
+   "titulo": "PRIO e Brava caem com baixa do petróleo, mas longe das mínimas; Petrobras sobe",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXlURDBDclFaVVVMQlduRzY0QkRINFRER29qd2p2MFFJNmpiVWZWTk53WlpwNlhxLUxlRldDYzJ3c3dVSG9KRE5YQWdPaFcydzlOdGtxSnlUOFF3WVN4NjZKUE9HUHRxZWtRb2V4TDdtajg0YlJpbjVPYnhhRWpNc1E2TXFVSHF0MURzQkJOcEJnbUpwZXdQMmtTNHBYdHhwN3FSR25Udm11QzBi0gGyAUFVX3lxTFA2N29xWDN5ZFdzM0JMR2dOVUhkaG13UFpBQnNIZy00UWVDZWNJeFlLeGxuUTRqeHNUbHU4U2pxZV9PdC1saUVBdHNab3R1TDIyUzZwbFowUnpUN1RleHBnNU9LQkZPYVhMSEpXRUVpSmNKTmxsZVJrLVVSaTFPQkJtcDQ2ZFZwU2M2UmF4b2ZyeE5KVnBZd2NRcmczamhSa21hMHNXbFNWd05qRlh4bjg5MkE?oc=5",
+   "data": "2026-12-23T21:32:55.000Z",
+   "cat": "Mercado",
+   "empresa": "PRIO",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1821,30 +1845,6 @@
    "data": "2026-12-22T23:31:53.000Z",
    "cat": "Lançamento",
    "empresa": "Disney",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "14771p4",
-   "titulo": "Ibovespa cai, contaminado por Wall Street, e dólar fecha estável com exterior e inflação no foco",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Cb0JsMmx1NjM2d3labmFGNDVQRUZIbmgyblBUTEZXdEhwSFF4T09scXQyQW9tOU5SQzdtcmVGRGxxNGdYWHpKTEprTWlhZHhiaGd4d1BnVGJ5V1pleDc3aThkZkljclJieHF3c1BKNWplaFZLd3RN?oc=5",
-   "data": "2026-12-22T23:29:04.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1v140up",
-   "titulo": "Rumor aponta expansão de GTA VI com cinco capítulos extras em janeiro",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbG5ESl93RzA2Rks0ODh4djQ1NjNPWUtkMUxrVmdpSXZidWJPMm5lc2tRbkZmaVBPajk2NXdNM2U1TThrczhCMkRnY1R0RXNIQmtvXzJTdnR2RnlSNTlNN1ZSYVpBUnctZ2l6TTFvZzJvUl9YZVNTTXpNQmVwcXUwTUlodVYxSUh4QmNlN2Fsc2U2VEdpZUt5akZoeUwxbHk0cE80YnZvMA?oc=5",
-   "data": "2026-12-22T23:25:59.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
