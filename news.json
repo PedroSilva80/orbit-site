@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T17:00:38.854Z",
+ "atualizado": "2026-12-24T17:30:35.233Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-05": 1796464828374,
@@ -43,6 +43,18 @@
  ],
  "itens": [
   {
+   "id": "14xcdt1",
+   "titulo": "Tribunal da Holanda proíbe vendas de óculos Meta no país por preocupações com privacidade",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONzJUVW5WMFRwNm1IT1VGWGEyeGlaanYwaENJcm5FdXAwT2p2eXRoclpJVGpWWEQzakR5bGhaOTVfS2IzTzY2WFdfWTlpeVNHVTcycTdHYVFMY3hXOWtUaEFVZzQxd0c0WV9VRGNiTW12NERGNFNRRUtSY1ptaHo2U0NTRklsU0wzaFVibkV6TEZUMHI2cm9kaW94aDJEeUlmcUIzbEFqWDVQcW9IOXQtczNZemtDem90aFdxaHlXWTlHb0cxMUN6c3lleXdSU2NxODBfdGp4cnYxdEN2TGsteGRmOENxU2V1R21DdmNtVQ?oc=5",
+   "data": "2026-12-24T17:02:00.000Z",
+   "cat": "Regulação",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1w3i2x9",
    "titulo": "Modder recria replay de missões de GTA 6, mas fãs cobram Rockstar",
    "fonte": "Critical Hits",
@@ -51,6 +63,18 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1dp2oad",
+   "titulo": "BRB: balanço de 2025 sai até janeiro de 2027",
+   "fonte": "www.ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNXdxREt5LXVudDBxd1NSY3hwT0hsUDFzME4yaVZuTmU0ZUwtbHhQc29ZZTU1cThyYzIteFBuT0RXQkxGRWU2YmwybFhEQlIybnlKT3pnNHk5c0s2eGJSN0ZfQ3VISV9XNmtUZWN5MnpLSEw2cHJ1XzZ5a2RMcS04UHNwNmZrdWVlT0tGbmhoeGNIVmV4?oc=5",
+   "data": "2026-12-24T15:48:30.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -259,6 +283,18 @@
    "avisado": false
   },
   {
+   "id": "bo7hbl",
+   "titulo": "MUDOU! NOVA ATUALIZAÇÃO DE GTA VI CORRIGIU VÁRIOS BUGS NO XBOX! MELHOROU OS GRÁFICOS?",
+   "fonte": "Xboxers",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcFNyWi1POUN6MjczUVpSYnFXRmE5bzVyaV85NWs1ajdJY3BQUURqbXhkUG1yamJJOXV4S3hOWmdkSERKcGQ4dk1rX0pFSDBGWWpyOHBOeU5VLU9tMHVVQmtvNWlETHl4LS11amxEMmVNRE01b0hNS0E3enY1S1RWeDljaGZOVFpOTXljaVFvcGZKMUNCUzhBY05ZU3lQQWhnVWUyWmE2U0FHQQ?oc=5",
+   "data": "2026-12-24T11:07:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "13pdo3d",
    "titulo": "Priscila Gambale faz balanço do ano em Ferraz e destaca obras",
    "fonte": "Diário de Suzano",
@@ -276,6 +312,18 @@
    "fonte": "Terra",
    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQSVh2Y1dWUUlGbTdRNEZSbWpEaHc1Vzc5aURrVG56elZmZXlDVE1hQVZiczBud3NnUmZDbHQ1ZEVzMWFmZ1htVDhHWlVpY3RQamplZlI3Vjh6aVN2QlFlLW4wQno5WXFkUnNRVk95ZFNuNVJTTGpIdlpNOUlZQThKaER0ZG5YaHlIdzE5LWU5aXZOVmdpdENVNjZwT3JMd2JJc2dDRUFnVmV1RlNHR1dUVmMzYlJuMzFOVVptQlV3ZFZlTnY1ci0yOThYNUFUSlFZN1l6Qkp4a0dxVVMtZVhxeW9JWHhvNlozYkVOdGJtdUY2SF9EbUxoWjhwb05TZHdwRTY5T3J3?oc=5",
    "data": "2026-12-24T10:05:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "70tvx6",
+   "titulo": "MITADA MASTER! XBOX ARREGAÇOU COM ISSO EM GTA VI E MUDANÇA NAS CONQUISTAS!",
+   "fonte": "Xboxers",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTjhlNUYtRmdLV3l3UjFpcGpwbFZXQzRBd0VaalpGbTA1Y2YxOEtQWXIySnVSVTVlU0pSdnVNTjBpNUkySlUweWZQaUk1QVVpaldMY3JaMnotdmRkZWdpc1VSWDZHR25TVEFkYWpOZEpBTk9rMUFTRWh5WG5nQWliaWJuSHBXMXBZUHpPT1d6RmhadjZJZlZnQm1fYng?oc=5",
+   "data": "2026-12-24T09:06:51.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
@@ -331,6 +379,18 @@
    "avisado": false
   },
   {
+   "id": "18mxb5o",
+   "titulo": "IPCA-15 e PCE se espremem em semana curta às vésperas do Natal e B3 fecha na quinta; veja calendário",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQck1XM09QNXNnY0xKeVRGQlZlOFBPRUl0WUhIT21hRHpCNW9fS3Qta3A0WXF3YjBVVUxDamdoTFUxcTh5ZW1iNmxjVGxQeW5SbEJMbVdMejdUdjFQQTVRMEgyU25HVllKOWxXdDJTTC00MnlLV0pINXBPQllFanA4cXg0WkFSU1B4bHJDS0pacHFNZC1vWWtFdkRiT1hSVnUtR3RWSk03dUNTMzMxNktYUFI1aFBvNXJQSHNrM1NTamI2UlkxV2t5SzhGbzl3SG5IZFpHdldudmJTYW9jbC15WUFGLTV4eFoxQklMbjhVbzh0c2JfY0VGY0tn?oc=5",
+   "data": "2026-12-24T05:34:40.000Z",
+   "cat": "Mercado",
+   "empresa": "B3",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1nd8c2v",
    "titulo": "SEC teria pedido “super intelligence” no IPO",
    "fonte": "NeoTeo",
@@ -351,6 +411,18 @@
    "cat": "Lançamento",
    "empresa": "Disney",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "kopt5n",
+   "titulo": "Opinião | Por que o mercado não acredita na meta de inflação?",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdWZJVmRfLVlGcERYMWFid0NGSEk2VWVKaEh1NzhHdDVKQTI3alRRc3U2NHRPdmFKbzE0cWo4WUZfM0V0cWM5NUlEdkFfTzNsVDRqY0pMcGNqVG9wUTdDQjljOW5BSHN0YkZ5b0pmLW5ma1pxRDNDZEFwbUJUWk5KSEZ3SFkzdnhRUG5uaElXLWlDSkM5eFFTUkJLbWI4eGh5VnFlSl9WakFjNjN1VVFUbUxRTGdubHdtTk9NeA?oc=5",
+   "data": "2026-12-24T01:40:26.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1773,78 +1845,6 @@
    "data": "2026-12-22T20:12:30.000Z",
    "cat": "Movimento",
    "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1i4laun",
-   "titulo": "Com 148 premiações em 2026, cervejaria do Vale do Taquari bate novo recorde",
-   "fonte": "GZH",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxORnBjRXBHN1VxX1lWVzRTY3pSTFFQNjVnamJqclpDdGloZWJISFIyaDJiNE9zdXVMdEREWHBKNVI4dldtY0hnRjZQc0R2bE5HN0hJZ2ljaGptWU5USEVQTmlZV0Y0SDBmYTlfOFVaSFpJdE1la3JFUmxHeV9GM0dEV0xJUnlBQ1BXX3A1OXFxa3pGQ2dkZW5KbFRuUGdhSGZDMnMtSFZWd0cyZTV2UnVOMXhrTXJ1c0JtNTZmbXRiWlBzZzZJMEpqSEVtX3h4UlFDdlNwVjJsc2VyOU02UXVXcmRyczhvUFhXUmh4VnlxcmlNZi1WT0E4cENEN2lyQlNzQ0V3bUJkcmMwSEFN?oc=5",
-   "data": "2026-12-22T19:32:57.000Z",
-   "cat": "Movimento",
-   "empresa": "Vale",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "126hhkm",
-   "titulo": "Rockstar explica o retorno de Niko Bellic em GTA 6",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWnk3UzNsY2NWNGhGWnAwZzVBZnBWNGlVMUtmdVBzd2tCUTJhNWhRSkE0TXI3TkJ5dmF3Sm9WM0pOek1Ma19oNTRQMVU5Q2Vla2RKeHNDM1B3RlFQQ05nV3F3S1BUd1dHbTNLaFlpUU5wYWhGRjlhS3N3SmFhTjU4dTBBbE1BZ3dXWnNsQ2pB?oc=5",
-   "data": "2026-12-22T19:25:42.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1o3mnph",
-   "titulo": "IPCA deve fechar 2027 em 5,1%, acima do teto da meta, diz o BC",
-   "fonte": "Agora RN",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lb2VnTUh6akVyOC0wY0FjcTVRdi1iLTFuWFRnMk05V0tzUWRaNUVSR1gyQ2czbGVYVUdLM2tuOHAyandtZjc3bWJZT0NVSGh1TkJPeFVjU2w0N2w4YzRtZVZaSjhoaXZlajNObVlHUTdYWlJyYVE?oc=5",
-   "data": "2026-12-22T19:18:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "gaqki5",
-   "titulo": "E se a Selic cair antes do previsto em 2027? Veja as 3 ações que o Itaú BBA recomenda",
-   "fonte": "Valor Investe",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVjc1aXZrQWVxV0EwMjBhNTFtZGh0MGdtcWRTYlhlNmI0RzJLMEpSeTBNajU1WEwxU1lqUDNzUGtScFJhdTJmOFoxSEs2UXZYdW1FVFJsRlYxUUwxb0NhZkN1dUZhR1d4RmVMT3d4RUpQdlNyeGRXaEJHWnBSMEg5VG1PeVpyZVcwc1ZqclFKNldTTkZCUmNzY2c0Tm5nc0ROSFpyWG00UExRZXkxenF3WjlhZWJXNUlFRHV6VnBMUDMyUlhmeHJXTTB3NHJTakF1Z0l0eTVOczN0NngzLVZYUldQOFNESkcyaFBLZjd3WDFuNW1kVlhZ0gGGAkFVX3lxTE8yaDlSNjlQRW5Ka0tmSmpoWlV5Um02b2JyZVBJN0RBZTVXRUZzUkVZUkJWbERBZndoS19VMnlSN1ZGakVfb2dTVWcxa2pfZ2pHcjBJRlo0MlA1aVdOMllkdXdiYnJ6V2QxRkhPLXoyQkg1YnR2dElDclRJT1lyT010WHlXZm1FQUFxc0RJejFBWUVaN0pNVFRPNkZ1MmlvcHlhUXFKOWRDN3B5MUVxQWJ4d1RUN1JlNjBhRGw4UGJ4VnYxM1lEUEFsYXRIbTFmTGUwcHVpcFNPVnFaM0V2LXZ3SDlVMVYwWFFKb2VMaGZpZ3QyYTFUNHhxZWZvSUw1d3hvcHJQSHc?oc=5",
-   "data": "2026-12-22T19:13:46.000Z",
-   "cat": "Mercado",
-   "empresa": "Itaú",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "16g3j78",
-   "titulo": "GTA VI: o jogo do ano realmente merece nota 10?",
-   "fonte": "GameBlast",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc0hUUGdrSHY1STdhR2VqTmlnTnNDRFo3UnVxempkSHVoQ0pEQno5RU9ZWmM5ZWxRMDZlRTI3ZVJTS1M2U3Y4YlJ4eWZVRVcyWHJwblQ4Ym9SaXZ1Xy1Jenpuc3BTenQ4a0YtQmRRLWJCbkZpWDVNNTYzZVJwa3k5TWhuaUhpQVk?oc=5",
-   "data": "2026-12-22T19:03:14.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ylt6fz",
-   "titulo": "Apple lança iOS 27.3.1; veja quem recebe e como instalar",
-   "fonte": "TechTudo",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVkVjS3hPTElmVUdybzcycm9uTEpJVk9Qb3V0bThNLXVDclVrT29YaUFOS0FUamN3SnYyUFlNQ0p0NnBnSnNHOGFkVzlMclNzRGc2TkwyRFBwZC1MajVrcElvTjZDYmJPcnJmTTh0LVpOM0c1Mkl2YTNVT3pHdTZpZU9pdEVTUkJIRWVtYTN5c3Z6R20yV3lYNVgxTDRjTEl6WWhPOUZGYnNpNTBGSTJEV1c4UlBScXViVjM5ZdIBywFBVV95cUxNcEtEaWR2d0c0dUtvd29ERjBvdzZOOEJSVFA3MXZpeW9XN25hR3A4N2lDa2NtNTcyZkhGSDkwX0k1Qnc2UERtWFl0eGVXRDZPMnNmWFkzRE9raURTN1ExdVVnUW1Kck9RUl9HMTFVdjZXa002VFNabzFuRzJtWU9xR2FkeXBOd08tRXFXTDVQTEJWRTFPd0o0Vl9RRWplZDNERkJTU0tyOWFNNWwtWmNTNTgzekF0THo2QkgzQTVEMThPMU1WUjQxRnpSQQ?oc=5",
-   "data": "2026-12-22T19:01:22.000Z",
-   "cat": "Lançamento",
-   "empresa": "Apple",
    "score": 6,
    "marco": false,
    "avisado": false
