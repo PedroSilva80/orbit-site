@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T15:30:46.325Z",
+ "atualizado": "2026-12-24T16:00:44.830Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-05": 1796464828374,
@@ -42,6 +42,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "6hsgd4",
+   "titulo": "Sicredi Vale Litoral SC amplia campanha Guardiões da Poupança e lança segunda fase para toda a família",
+   "fonte": "radiocidadesc.com.br",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa19NR2VUdW15bFdvZjZpUmozUE5aTGhEQ2kzbE5XN0UzZ1YzOHJlTk9mOTRpVkpmV2YtMDU4MXFhd29PcktsSUx6UDZBMHBpcFpJTDMzNjNadTVjbnJVUXFBbkY1aXlSLVdmZnBqWktLY0l6V2ZBam8yM0ZMYk5HaHRTRjBJaE1tSW95UWU5cFdNRFoxOEtSdjQ2amdJS08xMTQ0UjNmbmtTVk1ZdmV4RjBGMEE1cnFRcnVQRDdJZlFhWjQ5bU1yakJQTDNtRDBHTi11WWU1Nm5wSEd3eVE?oc=5",
+   "data": "2026-12-24T15:35:20.000Z",
+   "cat": "Lançamento",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1erali1",
+   "titulo": "Com rodovias bloqueadas, MS lança “Google Maps” emergencial criado em 24h",
+   "fonte": "Campo Grande News",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVVlzVVByZXZaVkFIOFJGWU5Mb2hsUWd4NC1nMUJXY3lCRHZidDRwMGtBVkpBUjhCcEJIZmZMUEpJZmV5eFZ2ZE9BY1Nrc1c1c3hxa09qQmxvLXVwZVlmRmQ0ZTBlOFMzMHJINUlIaWo3TThLSG1fdzN3aDU1SlUzanNTRnZ4SVl2dnpya0IzTE96QzVuMENqUWZOQ1JSRWF2WXpEYzBpU1o2Q2VtUmxmNVhEOHpBcEx5SzkwdQ?oc=5",
+   "data": "2026-12-24T15:18:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1c0k7dq",
+   "titulo": "Mod de neve transforma GTA 6 sem atualização oficial da Rockstar",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUlsNF8tbXk0VEtwTDVlNTVhV1VyUXVsVkg4ZWN3d21yd0NMalVGT2NFQ0tQcmtWSGFZZzZpZzNVODltQWlVZUtvUzFSREhlOGh1czlYbVc2R0d4ZHJpVUlhdHl2VDZUeU9hSE96bkRUMF9FR1N4X3RGLUpZYWVtOHpOU2lWTTFMaE1XX1hpQi11ZkR1OGxZLWlJQnBzaFFP?oc=5",
+   "data": "2026-12-24T15:12:19.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "zkdxpw",
    "titulo": "Google lança site para você acompanhar a rota do Papai Noel pelo mundo",
@@ -1809,42 +1845,6 @@
    "data": "2026-12-22T18:04:29.000Z",
    "cat": "Lançamento",
    "empresa": "Netflix",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "x8e3or",
-   "titulo": "Prefeitura de São José lança programa Aqui se Faz, Aqui se Compra",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQcTk4TTZjNUh4UjBwOUZZcGVoam5VZ2hJUkYwZEVKVGdIRVM2TUx5LW9xSWFUYnJ3ZEx6TXNZZHZpNUJfNmUtaTVsUDVOXzBaT2IyWms3Wm1RNVJLRE5RLXVZamdVb2lsc0JDU2s0V0cwNDJkMVdXNUNGMVl5Xy02c29vUWNSMTdXV3Z1dzlCdldGcGhhNWlTdjM1VU40YjgzcXNkbHdDV2g3UU12dVN1SFREdWhIV2t2V25OUklTUWxRSW03LUc0dS1iN3p4N0ZBMmk3bHNfR1FDSEdZb1hncTVIeEYxT2xKdXhwM3BGazF0dUhtUjN6UGFNVVZqTlJNa1ZZdG5SRml4QVF6aXhmWFU2UXFhcTVZTk9NemVuQUZscERyaWlocEQ0YW96Vksx0gG_AkFVX3lxTE9QM2hlVHNqMlpQZURLa0VrdHpBTkhLbTI1SkJLVG9GUmpjcENiQTFRVkJFakFjN3E1TnpsSUdqUFlNTEVlOUdkdkxBR05TNVFIaVdBVkIxcWQtWVZnQVA1cHBfbXdMZmwtV2Mwc2x4U2dvTmRUbGJnZGsyd2R0WWw3allRc0N6ZV9CTEZCNzFrNFZqZjd2YkJhT3dxeFVqYVpQQ2ZKMVpGMUtBcUYzUnRqU01rRzZXTVFyajV2NWppVk5wSU5ibGFkSGhHbzdlTVR0dTkzTDk4V2wzakhpTTNvdURqSDBoem9DV2tZS2NzdTFwQS1naWptRjJpdjN5RzBuMkZrUTJ0LXFjN284TUt6Z05aZ3V5aHQ1cWZrRURxWi1LbXZoR3BlTGFmNlZSRmNTZ0dqbWt5VHdRZ1lhdVk?oc=5",
-   "data": "2026-12-22T18:00:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1gubu3b",
-   "titulo": "Antes do fim do ano, turismo nacional já supera meta e movimenta setor em nível recorde",
-   "fonte": "VOENEWS",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTGxQbUlQMWZtaHNNWTBDU3Nnam1NaDdwZ2ZHTEgtU1p3YU00NFduUjBUWUpSQWE0YktTTTNnR1JPeEVxT04yVU93SGZsVU5vdEpjVkRwRWR0OFlBMFllenZRMGxzd0JNMFFEWnQ4RTFWbXhEc1RVT1FoVGNIaUJIMEVXdGRmZktDcjFVM013ZnphRGE4TGRjYlBmckFyMVJLR3diMnJHem9PbHQ5OHhr?oc=5",
-   "data": "2026-12-22T17:33:48.000Z",
-   "cat": "Movimento",
-   "empresa": "Meta",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "yc6fov",
-   "titulo": "GTA VI reduz comandos dos minigames com opção de acessibilidade",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZnRMX2xwa21WeWs2dFdJS1gxSExjYUlhbVBwS2xWVTRwRWRlY1h0ZDhzeVZ1WEFTVDQ5NGJNSVlqU0J1R0pHN21zamRkRlFHdzk5S2ZOYm56SEFES3E2M0pITTBLeXNMbHF4MXUwSFVOWjlzUjd2bkRCUU1FZXFJVloyRFQ0LWNfSjhUMXBMRG1nYjF1NTJBT2U4UE40SnM?oc=5",
-   "data": "2026-12-22T17:30:53.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
