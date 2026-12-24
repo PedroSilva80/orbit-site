@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T03:30:38.106Z",
+ "atualizado": "2026-12-24T04:00:37.313Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-04": 1796378432731,
@@ -98,6 +98,18 @@
    "data": "2026-12-23T23:32:29.000Z",
    "cat": "Mercado",
    "empresa": "Netflix",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "c5rgnt",
+   "titulo": "Petróleo recua 3%, e PRIO e Brava caem; Petrobras avança",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPejdxZzhoWnZpbTBrY21adEZjRFRRNS1MT3U4b0hlTGxmSUx4bXRLWDgzT19NMUJVUWJzYWtUVzNuNnZhMGpCdmQ2Sm1HRDlFUlJpU1I4SFlKaWExN1l2d1lyS0oteUdrd2VTbzIxR3FGMFR6NHFtckpGVWhfSnFnZWNwWGlzQnp5a25XcXRtQ284RER4T25Oenp5OGk?oc=5",
+   "data": "2026-12-23T23:20:00.000Z",
+   "cat": "Mercado",
+   "empresa": "PRIO",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1833,18 +1845,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1djn589",
-   "titulo": "Bezerro bate recorde de preço em SP e exige 9 arrobas de boi gordo para reposição; B3 sinaliza possibilidade de melhora",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XaEpjNUhjQXcwUlV5RmhpbThKWmxPQWVUV3N5UjVvR293alRMdXNQLUY4c2pUcTR2cmpybXRqcUZtMlcyTmNjOWFidmhseXk3NkJHMWJ4SnoxeVhTanZJQWEzZkhFUHY4cFNVcUpVWXJpX2NT?oc=5",
-   "data": "2026-12-22T14:07:56.000Z",
-   "cat": "Movimento",
-   "empresa": "B3",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
