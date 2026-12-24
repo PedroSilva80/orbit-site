@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T03:00:39.779Z",
+ "atualizado": "2026-12-24T03:30:38.106Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-04": 1796378432731,
@@ -42,6 +42,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1nd8c2v",
+   "titulo": "SEC teria pedido “super intelligence” no IPO",
+   "fonte": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON2Z4aXhod2toOFNWa3JMaU9FUjdIVG1ENWRzLW42MnZrczNqOGZzTWp5VnYyR05rZ1I1dUg3NFViOXZfYkRNYWpFRnBhOUdSbTlYX3lVbUQzRExlc3hOV2F1aVYtRmF3R3dEVjNLWi1hVEprNnJSX3FkYUVjSzV5X2JZM1lPZG5kaFdyNlYzenBNb1NB?oc=5",
+   "data": "2026-12-24T03:10:39.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "7xlxt0",
+   "titulo": "A SEC pressionou a Anthropic a usar o termo “superinteligência” de Trump no registro para o IPO",
+   "fonte": "news.lavx.hu",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV3pEQWhyOG5hUGx3SHkxQnNPSm9ERWs4bDBtWEhZVE1keXh0dTkxN0x5RUsyMWxNamJJMU02ZFlKeGxSdThvTjZOUi1OZ0VWU0NZY0pKeHR5LTMxblVqNmg3bDd3a3pudW81SnFteGxJYmVKV0g5azlPajc0QmFpTV9OTGh3cUhfdW1TTVNiR1ZQZnJ2UHdIcnhDOWpiRzlJZllKa0VqOXFIY1BjajMzbUhVWExOOTdseUJlRzdkaGdxdXhWUmxR?oc=5",
+   "data": "2026-12-24T01:33:31.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 9,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "113czrw",
    "titulo": "AMD Zen 6 está chegando aos notebooks gamer; Gigabyte prepara lançamento para janeiro",
@@ -1822,30 +1846,6 @@
    "empresa": "B3",
    "score": 5,
    "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "uxp2l9",
-   "titulo": "Ibovespa opera em queda de mais de 1% após adiamento da Reforma Tributária",
-   "fonte": "Metrópoles",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1obDBEN0plbXN3QWFvb3JzOENSb29WRUhMemh1d3FRVE1MQjZYNnVoY0lZcHhScUk4aXF4MjZBY2ZXZGZZZHlJSEp2QXBnMDRBS25LVWJISzRUTjh2ZE9rSGdJNA?oc=5",
-   "data": "2026-12-22T13:57:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "d7wfu1",
-   "titulo": "Reforma Tributária Segue Adiada? Veja o Que Vale para as Empresas",
-   "fonte": "Forbes Brasil",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV2V1MzJHNmVaTW1HYmpTc0twc05jYi1taDZqRnRqblVJSDVhcFMyaU5UaTRwNFdnblRsOXB5Z21PWk42TGJQaHpSR1hYWm5FUzJiRmNfam5NMjdGSEFUSE5LQUFRQXdFR2dpYjA5ZG5xSzg0YWdfSW5wUWRIbm5zT3hZQ0JTTFlaeXNWV1p4a19McFFmY3JhRDZYRERFbS15b20yNldjRFYyaGda?oc=5",
-   "data": "2026-12-22T13:36:29.000Z",
-   "cat": "Lançamento",
-   "empresa": "Vale",
-   "score": 7,
-   "marco": true,
    "avisado": false
   }
  ]
