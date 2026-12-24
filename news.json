@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T00:00:44.376Z",
+ "atualizado": "2026-12-24T01:00:37.854Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-04": 1796378432731,
@@ -66,6 +66,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "11jnufb",
+   "titulo": "Grupo Med+ estrutura nova gestão e prepara empresa para IPO",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlJNWFpYeF9GRFd5ZW5lMHdIZlh2V0hZYXdDcS1uUEJLTHVna1Q1QTh3ZTFBUHpFb3J6dTlRc3REYzdtY3o1NzNhdDgwamc1NnRITlRoSUtfSEtBcG9uRU1TcXlIZnpZZXBsQWZMc0FHSXYxbFRYRmpYNXlvR1RqRENBdlN0d1l1WURFQVZWV0JaSk9UczZKYmtTZ2ZzbzF0SE1hNnpIaTZyZ2licFBZdtIBtgFBVV95cUxNLW04aDBvT0JEUk40Y1RVUDRObGc0RWY2THBoT254dmR0bFEtQTNlRHZ4VkR4VC1nTEg2aU9NbEprN05zTnp5d20ydGFIa0tMTUZGRWVLWkVXNXBlNnNCa1RaeGF3ZnNNNzFVQnBDcTBIXzNpSFdMU2U1eEZiakF2MWY1aEotbXcxOFU2MU1ZaTd1MkJHWUxRX0JtTUdMXzFwdVAyNHI3NEtnUEdZc1AtQWI4bkJ2UQ?oc=5",
+   "data": "2026-12-24T00:50:00.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "cdpnrx",
    "titulo": "A nova série natalina da Netflix que mistura futebol americano e a Segunda Guerra",
@@ -1860,18 +1872,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1797982235124
-  },
-  {
-   "id": "8egswy",
-   "titulo": "Ibovespa cai 1% com adiamento da Reforma Tributária; 5 coisas para saber antes de investir hoje (21)",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94VW1QRGx4MjY5VXljR0pyeTdMajFvMDZYVERzZTh1Mk1GNzUzOWl1LTROYVAzUG51U2hxdjdJSFc4ZnQ4bEFvQVJSdlB0UkpOYl8tQ2Y3RHNHanVOaHM3LXZjbldRclVQNmV3STBVcw?oc=5",
-   "data": "2026-12-22T13:14:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
