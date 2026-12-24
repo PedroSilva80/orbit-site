@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T10:30:31.273Z",
+ "atualizado": "2026-12-24T11:30:30.796Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-05": 1796464828374,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "13pdo3d",
+   "titulo": "Priscila Gambale faz balanço do ano em Ferraz e destaca obras",
+   "fonte": "Diário de Suzano",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQWtWQkIxdWhsUEIxLTBxODEtS0ViZzc0ZElxM3dYVXo5aVlST2R2VzJZLWh5N2pwTVY3NGtoZzkxQ0d0OEdvVkNjNGlsN1RyQkNCX0liV0NWMjhhQ3REcmtfSzM3a1AtSXhRMVRnbEYyS1BqdVpMZDExQTFybGlUT00xSFoyVHJfQmZwR21hYW1zSGNmZEVFV0hBdVc3dkxidl8td1lJZ2ZVbWFFdUd6OWtkc01yLXd6MEE?oc=5",
+   "data": "2026-12-24T11:00:00.000Z",
+   "cat": "Resultado",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "bos9yi",
    "titulo": "Recessão, inflação fora da meta e juros elevados: a previsão do mercado para a economia em 2027",
@@ -1833,18 +1845,6 @@
    "data": "2026-12-22T14:37:00.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "6h0p9q",
-   "titulo": "Menino ou menina? GTA VI está sendo jogado em um teste de gravidez",
-   "fonte": "MeuPlayStation",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFZ08wX05iZXlLYzdsNUNKcXY2RTB1LVVzSmF4TXEzc0M1cTZXTEptVDFfMHlqNnI4eGdFalduMDZvLU9oRy1mdDFNYjJwMDFvQ0xIdEdzSWJTa1lMekhtZUFuaWdhdFZ3QnFxZFZPdlRxRlFzWEpZWTJKRmQ?oc=5",
-   "data": "2026-12-22T14:34:58.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
