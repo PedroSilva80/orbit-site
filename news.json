@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T03:00:37.997Z",
+ "atualizado": "2026-12-25T06:30:34.781Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-05": 1796464828374,
@@ -34,6 +34,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "1mjvaim",
+   "titulo": "SB Energy pode suspender IPO, recuperação das ações do SoftBank não deve durar",
+   "fonte": "TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHlWSE1UNFowT0FScWptMTdoUW55QWZHbUVrRXlnak04cENfdThXT1dZSUQyTTRYbTJXdXg3MnFLT1RSbUU4MFpiMVN4SEQ5MnJOSHZnVy0xUGc1cy0yR3ZyMnE0ZkRyUy00OWFoNjJNZ0VzdVhfWEl5VXhiRGZvTFNRblBMNXhwZzVmczlxcmlndEdaa0l3SmJuSm9VMFVvV29XU3JVcmNBd1BHMW14a19Xb04wVUMwR3c?oc=5",
+   "data": "2026-12-25T06:09:42.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "97wiay",
+   "titulo": "Natal Bradesco no Palácio Avenida bate recorde com 246 mil pessoas",
+   "fonte": "Portal do Holanda",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbER4dFBkYlhsYlYydkgxX19mMVFyOWUzQWZxT09nTzZpVW14bDBYLVY4eVVaZTVGblhEYnRvVUsydTV2a042Nmp3M2RiajNmV0R3UFBqTXBsX1hYSDlEc2xsLVJ2RHpEUk1uTTA4TXNuWkh0QkRSTnVsaFo2cVVoNldUaEJ1M3dIWF9teW9aVnhWT0Rud20yckUxQUF5aDRTU0VDTlI1T3RkbThqSUJ5NTI4ZkFQQQ?oc=5",
+   "data": "2026-12-25T01:11:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Bradesco",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "byozse",
    "titulo": "Sem ajuste fiscal, dólar pode chegar a R$ 6,50 e agravar inflação em 2027, diz Sérgio Vale",
@@ -1816,30 +1840,6 @@
    "empresa": "Ibovespa",
    "score": 7,
    "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "18v3x7l",
-   "titulo": "Ibovespa hoje: inflação no Brasil e nos EUA dá o tom do último pregão antes do Natal",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaEt5NWRkQngzc19ENFhlWGp1UmtfT3FiU2hCNkxXUUpWa2NJRnVGWkV1LUdETU15YnJGOEdXSUZPZ3djeWY0RXVGLXhGX19ITWhCSzh0dDlZR29ocEpVZHRPLXZ6SUQ2czJWLUJuYXlxdGFzVVZvalgxeHFOUEF4UFJiOTFPV1BPVXEyaHdhd2drQy1XUHFQdWRta21hMDFLMTJ2M3IxbGI1OGJaUFZZa0NHeF9iajR0QzZKdUVadUxWNXgwYjF3aEM0SC1mTXlfY2M0cG8tS3Iwd9IB3wFBVV95cUxNV05zQVJSd0k4RXAwWFNIM0k1MG9aUktoOU10VnZMZThuTnh6S0c0Rzh5dlZ6RWE3Qmptc2RmQy16WlpPTEFqQ1JIaWhzc014YzRiaTZlakk5OEhiUERXWHd3ZnYwd0xMT2xnbThfSThmZmF3MDZUbWo1YzdSN1AwQXAwb2lMNHE5QmNPUGdoamNBeWxhdVFkRWFld2M1OGVIS1JKbk9YM3NmM2MtT083bkpXWnk0eTlZR3BPdUxzeWhrdnhleUZmenU3QUZVSWJjMkhXUFBNU3ZtTnF3SEU4?oc=5",
-   "data": "2026-12-23T07:30:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ylr6nt",
-   "titulo": "Série de Justin Timberlake estreia na Apple TV com recorde e resposta de Britney Spears",
-   "fonte": "escutai",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XdjJzenlabzVBdkc5QXhFNXctVm4yR0Z6bDhXcXM0MnJoT2pmc0pyajVYTUt6cmJCTWgydnNmcEFhTWQ5TDJIT1lNVGwtT205NFpNODR0U2pHQl9NS3YwNUtub052T0QzWEctdUtIRk1JVTA5SlE?oc=5",
-   "data": "2026-12-23T03:49:45.000Z",
-   "cat": "Movimento",
-   "empresa": "Apple",
-   "score": 5,
-   "marco": true,
    "avisado": false
   }
  ]
