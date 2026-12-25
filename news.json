@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T16:30:46.825Z",
+ "atualizado": "2026-12-25T17:00:37.556Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-06": 1796551227739,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1c8k5t1",
+   "titulo": "Na Netflix, a série policial que bateu o próprio recorde nos EUA e superou The Rookie por 590 mil espectadores",
+   "fonte": "Revista Bula",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jRGx4S2h1UUkwbkhJMHpTczIwQUNKVi1qcjdMYTFFdzB2eGVSaUZYTElPUnMySVNMUzFzcXZIWGM5WE56TFAwZndSYTRCTzU4cG9Ma2FIcWJWQlVDVjFpTjl1VWlacVBaZnFCNk1QbGFLUkJPOHRuazA4NkFxZw?oc=5",
+   "data": "2026-12-25T16:50:09.000Z",
+   "cat": "Movimento",
+   "empresa": "Netflix",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "hozoid",
    "titulo": "GTA VI chegou à Xbox e a seleção de jogos em promoção está imperdível",
@@ -1827,18 +1839,6 @@
    "cat": "Mercado",
    "empresa": "Meta",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "foub78",
-   "titulo": "Preços sobem 0,67% em dezembro e IPCA-15 fecha 2026 com alta de 5,08%",
-   "fonte": "O GLOBO",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObmMtem9wTE1YQ2V2QndlNTFLelhDMEFtODVXUWVxN1E2SG9CVnBrSkNEQmY3dnhNYlJ4ang4UDFTLVMwZ2hwdGQxclJDYjBVM1ZEdElLaFEyVE5YMkNJcGtVengwVFh3Yi14VGRSYWhSZGNueDBpZGsydktzdkZUR25PNldYSU9kNzJBT0ZlcXNNNUNRa3R4eWY1Ukdoem42WXNqZ05lWlZlQW1EZExFSUlhNTJSbUU0TkhpM3ZtckQ5V2tfSDU0NUdPRUdsd29DcUN6ZtIB4wFBVV95cUxQQjRqUFZPTmdZNEotUXkyZHJpc1c3NnFQTDR2OEh1YkRwbFY4eTgzd1ZoYlR6RGVSR05NdDNSN3VtNk9vNHQ5dmRpRUNIR2tmNXhwMThhX0lVeHRoTjJCWWMwV2dkRXBkaDRrRFBGbDNhdHFUNUZFUnIzdHM4N2xyX0d6LTJnYUpBeS1VSjl4R2dvMEpmbldRX1JqMW1mbjFRMGx6aEJqNG9sNFNWdmt1ZTY1UTVqdFdYUm9ocXNacjFoOVN6cXhrYnRoRGoxNU85VHlKWlo2WGQ5eXNaMG82WlZmRQ?oc=5",
-   "data": "2026-12-23T12:00:24.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
