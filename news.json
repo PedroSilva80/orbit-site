@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T21:00:39.850Z",
+ "atualizado": "2026-12-25T21:30:33.642Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-06": 1796551227739,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "sdpdsu",
+   "titulo": "Ryan Reynolds e Will Ferrell bateram o recorde de popularidade dos filmes originais da Apple TV em 2022 com este musical de Natal",
+   "fonte": "Revista Bula",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhcWFmMTZuQU5qRmdPS3F0SVAzWWV1OVVmbEplQUpjRE5KMkRINi11R2VENkliMW05ZV9zUWtjR01haWtGd1NVUnNGUHhGd1pwbm5VN0pyZnEyMmh4bHRxNHpUMUtzX2JpbDVMb3RsZkJMZw?oc=5",
+   "data": "2026-12-25T20:42:46.000Z",
+   "cat": "Movimento",
+   "empresa": "Apple",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "8yvxf6",
    "titulo": "Erling Haaland vai a Vice City! Astro do Manchester City exibe retrato de Natal no estilo de GTA VI dado pela namorada Isabel",
@@ -1825,18 +1837,6 @@
    "data": "2026-12-23T13:15:00.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "mpiyb0",
-   "titulo": "Prévia da inflação fecha 2026 em 5,08% e ultrapassa limite da meta; veja o que muda no bolso dos brasileiros",
-   "fonte": "Sistema Província de Comunicação",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZHEyclFNMUdUZzZjRnNBbGJTTDJFZ3RkWHBPa0hWRmpTRkpYampGRUtHbGxRQTFnRE91ZzN4dlY4amE5Q0Jzay1Na2lIMGdSdU85cWJud1JOanJnU1BhWjlLR2UxZzZtTEF0Q1FDV3BDRWZGeUptelV5YURXYUpRVFFwY2dqRG5MaDBLUDU4MjlOSnBrUkJkX1REUWtXZWNUT3ZoYlRLT2hoZHNJNklNd0pJU3NLRURlczN0U3RkcWNuRXIwUERiaEpjRGVaTVc5THZIczFNX2g4QlpxVk5jRFNZbkZEWmc?oc=5",
-   "data": "2026-12-23T13:07:24.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
    "score": 6,
    "marco": false,
    "avisado": false
