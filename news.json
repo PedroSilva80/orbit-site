@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T16:29:32.494Z",
+ "atualizado": "2026-12-25T16:30:46.825Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-06": 1796551227739,
@@ -40,6 +40,18 @@
    "fonte": "Prensa Mercosur",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN1F5Y1lQWnNBbUJZd3A0M2RaMEZ3ckJWNWM1enpwR1JDN0QyRW1mdEtNdGpacW1UYTZicFpXVHc3b2RGMmlxeFFoSUJuYnlNTW5JOXlvckZLdVB2Q1dyV2lEQjVYWkR2M3dURWVaUm5NTTh2dXlLTHl5Y1dPcndXdmplMTJCaFMtVEJwNVJYRmNYekNKaUdGcmtTa21fVzgwQ0FHd21LY2JWOGFY?oc=5",
    "data": "2026-12-25T16:24:11.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "x1mcoo",
+   "titulo": "Mod Faster Startup reduz em 68% a inicialização de GTA VI no PC",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaVFodXdpZDdMZl9IMEFiSTR4cUJKWEp3bmpib1dERjQ1dG15cUFWTzJHWDdBM3lyQ2JTTUpsc2Q5X2dXTFJqRmlPUGl4WWFJUHE0empTRnh6bzZieXNSR0pVbUczdkcxQ3dPVjdOMlNHYTRfS2tVbkJuenJSUVhSZHdMTWs4a20zbVhpN0hXRGtUU0ZibHo2Nm9DdEpFUQ?oc=5",
+   "data": "2026-12-25T16:18:32.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
@@ -1827,18 +1839,6 @@
    "cat": "Mercado",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "f14lji",
-   "titulo": "Meta lança Muse Network: agora sua IA pode conversar com a dos outros",
-   "fonte": "GZH",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOOTJ1QXpQVFdVYUs5eXIwVko5ZTFRRzZfNVFaZTR0SkJ6UW1tdlFnZG4tYlF0SGY4TG1QSUd6bnZxQ0t3MUtBaktSMWVwcHRneDJYWFhaTGtOWHpqaTBWcHhHTkhzMUhyQ2FxWkY1TTRxbUZudF9uRXo0WVlrUzl0VjNGOTRjNUtXWlc3N2RQcHc4MlJzSy02VV9JeUs3emktMktzRUV5d1ROa2lCOXNkOU5tZHYxVHI0eUV5V2I4cmVaaGhhWEhfOGFkQ1RBbGlJUUpRSVdyaVYtS3d0LUh3WU5GZ2dRbGduYVhWSnNockotMXI4T2lFc1JtcDNQMkxGTXlF?oc=5",
-   "data": "2026-12-23T12:00:03.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
