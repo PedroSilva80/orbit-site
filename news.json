@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T16:00:37.169Z",
+ "atualizado": "2026-12-25T16:29:32.494Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-06": 1796551227739,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "hozoid",
+   "titulo": "GTA VI chegou à Xbox e a seleção de jogos em promoção está imperdível",
+   "fonte": "Prensa Mercosur",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN1F5Y1lQWnNBbUJZd3A0M2RaMEZ3ckJWNWM1enpwR1JDN0QyRW1mdEtNdGpacW1UYTZicFpXVHc3b2RGMmlxeFFoSUJuYnlNTW5JOXlvckZLdVB2Q1dyV2lEQjVYWkR2M3dURWVaUm5NTTh2dXlLTHl5Y1dPcndXdmplMTJCaFMtVEJwNVJYRmNYekNKaUdGcmtTa21fVzgwQ0FHd21LY2JWOGFY?oc=5",
+   "data": "2026-12-25T16:24:11.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1x4jnuj",
    "titulo": "Crusoé: Irã é o último país a banir jogo GTA VI",
@@ -1827,18 +1839,6 @@
    "cat": "Lançamento",
    "empresa": "Meta",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1w603zw",
-   "titulo": "Dólar abre com mercado à espera de dados de inflação e anúncio da equipe econômica de Trabuco",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwbkllamFDMXNxV01fQWthTTBPdHd2T0JGLV9OMEJvbmxOcGQzTjU1RXBZbnV5elhIRnRERU1UM0FIZUhMb3lpb01MbWlJZl9kTUFTR3laSUVOWGttTnNYSUgtY01yUktyclJIMnpoR3FGOFkyZm5HcdIBhwFBVV95cUxPSzVMSjNHdENHWEQyYXJJRndHXzNzRTcySlFmM2lfakZJcWJJLXBmNEhoSTh3d01JeExaamtIQVV4U2VoTXVfa3FtMTZBb0pJdExLb0RHdDZmZTZLV2RMMThFOFNLd0FnQ3l6UHVZbk9RbGFYa0VYaDdrTnN4djlWcExidDFqbGc?oc=5",
-   "data": "2026-12-23T12:00:00.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
