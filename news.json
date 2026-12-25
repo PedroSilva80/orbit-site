@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T23:30:43.538Z",
+ "atualizado": "2026-12-25T00:00:44.636Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-05": 1796464828374,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "byozse",
+   "titulo": "Sem ajuste fiscal, dólar pode chegar a R$ 6,50 e agravar inflação em 2027, diz Sérgio Vale",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOWphZ25TdUFOYWxWTUJMTUtaa0RUSGRuMnppSFZhSlVqSDdHeHRUcURIbERtVGVDS3ZQTmVtWW83ckh4X3l0bC1BUW1lcHBPTzVDdUZuaF84WUhlU2Ztam1LaVBqQzZWWkRTOEpDNi1oVEd4U0R5ZEMzTEVPdVUyM0dKM2lZSXh6bk5mNUVRNXNCUlBqR01PeEJHZF9scDVJZGhRUm9OUk10LUEzcEFDUDRsNVBZMEtiQktqQ0NiRU45UQ?oc=5",
+   "data": "2026-12-24T23:49:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "iugt3x",
    "titulo": "GTA 6: diretor da Rockstar revela seu detalhe favorito no jogo e escolha bizarra tem ligação com South Park",
@@ -1834,18 +1846,6 @@
    "cat": "Movimento",
    "empresa": "Netflix",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "dbkvkw",
-   "titulo": "Expansão de GTA VI em janeiro volta a ser comentada",
-   "fonte": "MeuPlayStation",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd0FkX2FWSm9aNHN1WVh3M25Gd2FQU3p5UDdGc1E5ZS1ZaUp1Tjh1cjlWRVNTenR2cmU4bml1SHNsMGl4U3Qwakw4bGpBMzdWaDY4eUxBcFhhV0F0ZDl2SFljb253Y1Y3ekdtaS1vMFN3OXhTMDJoTzZQSEMyZnVvWWxfZGVUc2piLVE?oc=5",
-   "data": "2026-12-23T01:31:12.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
