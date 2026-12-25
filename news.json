@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T13:00:37.058Z",
+ "atualizado": "2026-12-25T13:30:34.085Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-06": 1796551227739,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "bd4sab",
+   "titulo": "GTA VI ganha nova versão de port não oficial para PC, apesar de ações da Take-Two",
+   "fonte": "mmorpgbr",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSTRDT19XNEJZNWVhcV9xSVZpdGpzdHZSMEhQTFFqU0ZPQzZrY1NfTldMcXFTVEhaMHRFd25jM2lfOEloV092QlhSUzl1QVNuY0ZXczFCU2c2MEJJeXlmemJydHhVMk5YaGh6ZlNfQW5HaHZOYzJNTUlrZ1lNaG9MZGhBRGIxS0wyc2NRdU5Pc2xkcnZ0QmktS2hnTzlTVlRQRkw5TVVib1o?oc=5",
+   "data": "2026-12-25T13:11:16.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1k80i2",
    "titulo": "Graças a Ryan Reynolds, a Apple TV teve seu melhor lançamento de todos os tempos!",
@@ -128,7 +140,8 @@
    "empresa": "Vale",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1798205434085
   },
   {
    "id": "1bmqn79",
@@ -1829,19 +1842,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "1n5gorp",
-   "titulo": "Polícia Militar divulga balanço de apreensões de armas no Vale do Pindaré",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWXAzbGVtM3BlVnRNT3drM2VrTlJBc2hhenRaM1dXVF9mLXd3QXp5WWtCXzNleWJleF9wVmZmQ2x0N1ZPZ0pJaVY1WVdRbnhVLV9pMGRFbHFxSFRTdXZua2wxUW5Tb1Q3Nnh2RUJzUW0yV0tESmlSS2swQWswSFBWVVhKd2ZOUmlWWnNmeDdmblEweFpiYWxBYTk0RmtyUzlRMGd4cDdMdmpvM0lUcVZFUWNHN3dOSTdkM255T2xXMkQ1OFNiTWFucnZmWndTRWt0Vm9rZWVzQ2VlWjhZZEhuWHZsOXHSAfMBQVVfeXFMUGo1ckVKRE9lb25zdmdsd1lsanJsQXA4SFJubGs3eTdCRFdqaUZuSm9nZllBLWxobFplMjRUQ2ROSHU3eWF3LUxSa2wtbXN6NzRvNUwwUjZMTXBpOW9RbHRxX29OZkJGVDJJQVcwb05XaEQwOHU2enIzb0c3bzZLdjY2X0sxcW1CZHBjakdoZ3F0UEZ0SkdVVDVzR3Awd1NqYnRqVzBad3NESmxHQ3Q1VWhZV3hCdUZraWMzaGNMT1pGQmxWVnRuSHd6VmcyYmVkNWc0RnFwNVhjTm5Jcko3dHhkVVpwNjc3c0U2bVhRd0pnSC1z?oc=5",
-   "data": "2026-12-23T11:33:50.000Z",
-   "cat": "Resultado",
-   "empresa": "Vale",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1798032635588
   }
  ]
 }
