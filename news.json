@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T14:30:31.552Z",
+ "atualizado": "2026-12-25T15:00:40.670Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-06": 1796551227739,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1x4jnuj",
+   "titulo": "Crusoé: Irã é o último país a banir jogo GTA VI",
+   "fonte": "O Antagonista",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd1diU1F5eVFyZVI5Y3pLeEFKME56TVhmdmZSR1l1bHpXYzRFRVdDTlBXWlI5ZmZzeldhNWN6QVFpT0pLUmNJRHRrSUpZVk81RG5ZaXpPY2RSZW5TTzRxSklsbkRiTHlTRTBQYy1KU2ZNNnp5YVhQZXpqV0huT3VUUG16TWczdUV0cU5NWEhBVnFDZFpBd3Ewdw?oc=5",
+   "data": "2026-12-25T14:27:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "bd4sab",
    "titulo": "GTA VI ganha nova versão de port não oficial para PC, apesar de ações da Take-Two",
@@ -1828,18 +1840,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "mocvct",
-   "titulo": "Ex-Rockstar vê GTA 6 como marco para o avanço da IA nos games",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUEdSS2c4ZWdiMURJMFRPYXBrLWVjSHZicW5HQTN1WlVOMHN3ZWhULVZJN09mbmlkQ3l1QjFUakpMeU1XY21RWlUyeWo2SjJETm9uODJGOTl5X0o1cWt3M2d4ekJMQnQ1TWx4Q19uUE80QWFLb0t0UDVsbFRzdXQwcG00T2tTMTFNaGRueVZwd0NHU0FPOVBWOC03VXc?oc=5",
-   "data": "2026-12-23T11:55:25.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
