@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T18:00:39.175Z",
+ "atualizado": "2026-12-25T18:30:36.606Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-06": 1796551227739,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "ycx28p",
+   "titulo": "Ucrânia: controverso batalhão Azov adota estética do game GTA VI em campanha de recrutamento",
+   "fonte": "UOL Notícias",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQenlQVDdTVFNrT3cwWktNa2pIdXllcGRZOFJIWEo1M05sZ0l6WVNnU2RxMlJaaTVvQlVPUlctWDE5WTFpUFk5dG5QYWFtdnhac1Yza2s3blVMUF94aDI0aFZRVWFDMm1fN1J3Tl9DOWNGbEFvcFNMVUtfR19CSGNpWUd2dHNkbTlxNGVZR0JIZG5ENk1KNUluejFiZjZRalV6dTFZWmQzMF9hRXo5d2o5UTF6WG50d0ZXRllNRE1kVzB1TFF4VWJQcnZpaUVyX0FTRUxuVWZUSG9mblc5ZFZESTA2clZFOVBSMjdR?oc=5",
+   "data": "2026-12-25T18:19:58.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1c8k5t1",
    "titulo": "Na Netflix, a série policial que bateu o próprio recorde nos EUA e superou The Rookie por 590 mil espectadores",
@@ -91,6 +103,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1m1wbg8",
+   "titulo": "Prévia da inflação acelera para 0,67% em dezembro e fecha 2026 em 5,08%, acima do teto da meta",
+   "fonte": "Folha de Goiás",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUUZmaUo0SXVsdGoyQUpBOW43WUxPaS1UYXZMVDREQ28tNFhGcG1ienlWZ1Nrdzc0cmNSNWtVT1ZhR1MxUWdfdzV0QTlOc2pSNHNpY3AyWEhRSXJxRkUzckV2SUF2YkJLOE0wSDF6Y08wdkUtQzc0YkVRd3hsNXdwXzZtRVU0VWlZMUJaTGF1WTZaY3NaRExZRnZYXzhLN2xKblJoMUdhNGZmLUx2RnlQVEhVYlZCREszV2xtQ3hQaUU2QQ?oc=5",
+   "data": "2026-12-25T14:42:24.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1813,31 +1837,6 @@
    "data": "2026-12-23T12:50:16.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1e4qwj4",
-   "titulo": "Santander (SANB11) lança OPA de permuta no Brasil e oferta nos EUA após aval da CVM e da B3; veja",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWTB6b1JUdk1oaUctN2t3cVh1bU40LUtmXzFIbFo0M2Zxd3ZEbkpRV3lHM3NtMzdta1REanNMcVBFTGxhdHVTeGloRHY5bFJ1emhVTGhya1RkaHp0ZTVkMmM2a0pnOGdsVnhNRUlrYXRaT3hkUXh2LTlieVgxa3dYc2h3blNwd045dlF0SWVFbVVOTnZZRUxpeXRyRHF1dGJ4eHVGaWUzZUNKWFJzeGJma1JJbDlWSXpoT3p6NzFXNW1CMWQ4VEw3R1N3?oc=5",
-   "data": "2026-12-23T12:35:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "B3",
-   "score": 10,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1798030854314
-  },
-  {
-   "id": "qd1ceu",
-   "titulo": "Dólar abre estável após IPCA-15 projetar inflação acima da meta em 2026",
-   "fonte": "Metrópoles",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kcmZjN1Bvc2pPY19ETWdYSFZSZS1tOXBsak40d2pWT2NJUTZEYXJUVnI0dnVOMmticWx3YjU2M3FKRDQ5N3gzSE92VGVLUE1oRFB6NmlmdnJEZGVqaUQ1SEZfM2pYa18tbzA5djR1NUY?oc=5",
-   "data": "2026-12-23T12:28:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
    "score": 6,
    "marco": false,
    "avisado": false
