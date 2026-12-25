@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T00:00:44.636Z",
+ "atualizado": "2026-12-25T00:30:35.608Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-05": 1796464828374,
@@ -74,6 +74,18 @@
    "data": "2026-12-24T22:30:00.000Z",
    "cat": "Mercado",
    "empresa": "Petrobras",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ck2yys",
+   "titulo": "Expansão de GTA VI pode trazer velho protagonista de volta?",
+   "fonte": "DOL",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMGRXVDVPYTE1b2czZ05oRERtUlNaWTBmXzczZkhQTWVSNzVmZXJVYmhmUXd5aUpyRmwweFBOR3BmaG1ISWtzdnducXRmU3c2bWxncUsyTVFGTXpKX3dfYXh3czhOTFFpVkVhdnpOeWgzNVhpdGlkU0pfVmhlNmtOOUFmMmJRNkJOOFFENExlTk5Ba0lzV2gwUV9WMmgyVWMtS0ZtRXVjaHjSAbABQVVfeXFMTTFjMFpBSmVfSVFsVEMxMGZoUUlKcEVzUWpsWXMyVWFiSkh2S1A3Sm1nVkJ0ZkhYb3daUW9NSVdmVlhScFNHaU1wbDlhLWxnSTlWaFJLcVZIelR1cV9vVlVzZTRhdXRDUjRGNmc4bnVGb25EWnRzRC1NMExrd3prUGU2Rkd0bGh1Rk0xNnZlbDZQbFZxT3JwVzRpYzhuTnZxeGNpbnJCWnJISGdYR2ZDXzE?oc=5",
+   "data": "2026-12-24T22:20:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1834,18 +1846,6 @@
    "cat": "Lançamento",
    "empresa": "Take-Two",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ksh6kl",
-   "titulo": "O Corpo marca recorde entre os novos dramas da Netflix e soma 29,3 milhões de visualizações",
-   "fonte": "Site GLP4",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORTh4aG1CeVZjR3NJXzNzN1NNWWFxcEJ4MUF6WUM0N2RBdG9RZU5ScXdTYkltR3hOb1JfaUgxMXJ1UXdCaUZ5TmF0QzN5eG9JNTNKU0l6YWRVT3lnYUY5V2owOEQ3U2ltNmx3ZGMtaS1Eb1o1dnJBbFZrdzI1ZnJDRnI1aTJRbVh0NlprWERvRS1JeWFPc0lFQUdYdi1RejlCazdKRjNyQndKbzRaRjY5OTg0NjU5Vkk?oc=5",
-   "data": "2026-12-23T02:00:05.000Z",
-   "cat": "Movimento",
-   "empresa": "Netflix",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
