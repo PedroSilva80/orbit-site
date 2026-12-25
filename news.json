@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T17:00:37.556Z",
+ "atualizado": "2026-12-25T18:00:39.175Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-06": 1796551227739,
@@ -43,6 +43,30 @@
    "cat": "Movimento",
    "empresa": "Netflix",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1o2hp8u",
+   "titulo": "Jogou GTA VI, quis repetir na vida real e acabou travado por um taser",
+   "fonte": "SAPO",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTXl5eGUxSXBNc0cxX0pEQ0U4U3NHX3dmRk1jSnVEaVlnQWdHSDZJRnpZbU5LZ0phb0FkSDBvV0JGODhTVWRFMnk1bW1nMkM1UVExQVNDVnFXYXpoMjVoWnhLR09TaEI0TDBBTFp0SHZleTJfUkFwRDdTNzBxSjFqYXdZeGpQSEZuTWVSUVo3WkQwNHU2T1VyblJPMzM0OFFUQUNhT1pHcHhwanJILWtRbnExbTdtTDA?oc=5",
+   "data": "2026-12-25T16:45:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "4lrzb7",
+   "titulo": "Petrobras lança maior edital cultural da história com investimento de R$ 270 milhões",
+   "fonte": "Diário da Guanabara",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNUlvcmUxdTYyWFp5MWR5bDVJZTVIVU14cDZKZXB3MDlFS292M2ZCRm1XaWZNQ3RBQmNfdDlDUFpLR282ZHVkcFl2NWhrWXNWMjlPeHhPdnFYWWtKVHNUd2FPT0NrTkptTm8xLWtSUE9wTFVLdThudVZzNWZYSjF2VURUcDcyVXNqaFBkMm4wZ2JZbDFHVllQell4RjdfeW14eGVsNGkxZmNfRXNOY1Z1LUJ2QjNyLVhKVGFLeFlUTGdnY3It?oc=5",
+   "data": "2026-12-25T16:39:52.000Z",
+   "cat": "Lançamento",
+   "empresa": "Petrobras",
+   "score": 6,
    "marco": false,
    "avisado": false
   },
@@ -1815,30 +1839,6 @@
    "cat": "Mercado",
    "empresa": "Meta",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1owvxoj",
-   "titulo": "Ibovespa Futuro avança com dados de inflação no Brasil e nos EUA no radar",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ1JRZ2NITEFsN21haUJKakdSRkdLdGpyTGdHNFRhTHJYRnhhMlFySWppMld6N3h6SVJKNWFVanR3MjBweEhUVVRvNzI4Zm1pczFVdmU5SFZ3ZEtRU0Q2alFkREN5U0NDOGRRUklwNklfbjVPTGhRdXZtWmMweEhXRHFtN29lUWFodzNYelVkUEJ0TFA2YXBjOUVPZEwyV1VqcTd5MmlLMk55dTBteVhYUHJR0gG3AUFVX3lxTFAxMFViVzhxLVc3NHNvWjNJNjEtaVRJNkk5QnZtNVdUVW1VTS1TZy1NbTVsMUptdGRXM0REeTZNNVlGUFM3ZnBWVXBIdkswcGxIZjlsMHR6M1VadXFDTzhhbHFPQjAwNDl0Qk5JdUUwak9XX3pDQjR4LV94ZTRyQzB1eEZMUUJvZ2l5R3VYUFFrXzFKVF9nOEpBajdmZTlMR2pNbGVnS2hmR1J6SW42ZElsX2szMkIzYw?oc=5",
-   "data": "2026-12-23T12:15:03.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "q13t4y",
-   "titulo": "IPCA-15: prévia da inflação sobe 0,67% em dezembro e fecha 2026 acima do teto da meta",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNemozaGZyUTFwYlJXNDZ6NGZoNzRrWVp2cUhoVTJuZVNHQ0NueW9xNVc4UUFqQnB3MHBJWGNSamNWeFN2V2JNMExab0lHMGlTaTBRMnM0WVVJMEFYMW1HQ0hnY3p5LV8yemlmVkx5Z0ZOYWVsQ0stQlBkTXNSUVFPbXBmaDBlNkp5NlZ4OUtvbWdZNi11dnFhMC0tbmZVSUthVmlfUElhY2RVY2Z5Y0HSAbwBQVVfeXFMTzRvOHNCZkh1VHBvdlhsV3JMUThORzBrM0JEclFGZzZDMGhTLXYzME5TbHY1bUl1UUEyTU50TENoNFVUNXdPZUs4QnBCTTJYMkRIM2lNTkliZlZqMXpEa1dzMUs3SE9xZ1lkeDU4MUdGNWU4bEZQc2lZd2tKS3MteVU3cmxfRE44Z1o4dzhERmNla0pUQmFxOWkzbzRCVFFVdGhDcWJ1b0RrdC1wOVo0S0hoMG14a2lPd2s3REs?oc=5",
-   "data": "2026-12-23T12:00:32.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
