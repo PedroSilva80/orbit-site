@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T12:30:35.911Z",
+ "atualizado": "2026-12-25T13:00:37.058Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-06": 1796551227739,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1k80i2",
+   "titulo": "Graças a Ryan Reynolds, a Apple TV teve seu melhor lançamento de todos os tempos!",
+   "fonte": "AdoroCinema",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nX0tsX2Z4cnd2RExRSzV5NnNtdlFYbV85TjN1Z0pnVXZaSEJ2M2NJdmxWc05rR3gwR1lHWFU5aF9VVzlRZnlkb0N4WS1JQm9JTFZ5azBVcDl1NkE2OEl1WEh2bllhbnJRZDlLVW9HenbSAXZBVV95cUxQZnEyLVdlU0NGYUZObTY2V3dLSnhGLXJFZ0hfcktkbEVvVVpMMlhPeU4ycldUeGN2MWlZNUw4SE0tT0NnSVVPYXBIekZQNGpMZFRzbTVOeURISE5Oa3FyTEdWVnQ3eGdRMFhNNUNBOTd0aW16eG13?oc=5",
+   "data": "2026-12-25T12:30:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1ba14ck",
    "titulo": "Polícia Localiza Carga De Cerveja Em Galpão E Evita Prejuízo Superior A R$ 500 Mil",
@@ -1830,18 +1842,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1798032635588
-  },
-  {
-   "id": "8ok7kh",
-   "titulo": "Petrobras (PETR4) estende apuração de preços, Axia (AXIA3) resgata R$ 2,2 bi e Copasa (CSMG3) reajusta tarifa",
-   "fonte": "trademap.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0LVIxYnVyY2NuR0ZFelNkdE5TZzc1a3hkV0VEZHZLdjl0anBjWHNEVUNRT3pnSS13MlBWbWFmWFdlejlKV25mQXlLRWRNRzA2QW5GR3MyM0Q?oc=5",
-   "data": "2026-12-23T11:08:00.000Z",
-   "cat": "Regulação",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
