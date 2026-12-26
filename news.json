@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T02:30:33.680Z",
+ "atualizado": "2026-12-26T05:00:35.739Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-06": 1796551227739,
@@ -138,6 +138,18 @@
    "data": "2026-12-25T20:25:43.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "b4vsul",
+   "titulo": "Banco do Brasil Lança eSIM Correios Celular em Seu Aplicativo",
+   "fonte": "Metrô News Jornal",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUzd5M1hvVTc2R2RKSXlvcWxQeFBja1NQekVrb2Y2bjhCeG9BbGlfY1FVcEpvOVNhM2RKVC1GVGlTNFkyMktpZ2F3VU1waVJaUVZ4U1JiRl9ORWd3UV9HMzVYLWpmZF9BVFFic3FBejBrdHZmVkFBa1Q2bV8xSGttZW9GbXNlaGxQeXNQSTk3b3I?oc=5",
+   "data": "2026-12-25T20:01:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Banco do Brasil",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1826,18 +1838,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1lqe42e",
-   "titulo": "PIB dos EUA acelera e cresce 4,3% no 3º tri; inflação fica acima da meta",
-   "fonte": "www.band.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnVhcW9RSklGZS1wRi1tR0V4S0VBWi14QTV4UTZmZW1BTTRoaXJ5VHduQmwzWU5IbzgxcmsycGFsZnNncExRRjBINTNrSXV5NnhOWWJIOGNJREtLbWgxQWF0VzhlRmlWNXVLTVNleXRBYmxTeTkzVWs4Q2FXakl0VmF5bHlXM1o5dU5mTU92dkZiV2t0dVRVLWQxcVpLMmFZVnlmbEdLSWhZeVE?oc=5",
-   "data": "2026-12-23T13:37:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
