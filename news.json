@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T10:00:47.798Z",
+ "atualizado": "2026-12-26T10:30:33.014Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-07": 1796637635501,
@@ -68,7 +68,8 @@
    "empresa": "Petrobras",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1798281033014
   },
   {
    "id": "bqrs2u",
