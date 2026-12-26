@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T14:00:36.177Z",
+ "atualizado": "2026-12-26T14:30:33.132Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-07": 1796637635501,
@@ -35,6 +35,42 @@
  ],
  "itens": [
   {
+   "id": "1rix28y",
+   "titulo": "Take-Two registra marca SixM ligada a possíveis servidores de GTA 6 Online",
+   "fonte": "Critical Hits",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR3pNeGczOFNnWW1ZRjNuU0E0bml3UXlRVERMVmJKTWhIam9PN3MyZ2lPbnFnaFdqTXdHbDVlM20wbHBINTRNS1c2elV6OXp1XzI1RmtFOGlya3cxMS1vc3VhVF94Z0IyeTlrNmt6bjJZdFI4QUdVRGwtV1FzU25tVm9qT1F4M3c4QTJfNXUzMUlUbmRacjJWeU1pbnYwREJzUXBNUGJ2eTFONEdVU3c?oc=5",
+   "data": "2026-12-26T14:08:47.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1aweugd",
+   "titulo": "Ucrania — Ucrânia: batalhão Azov usa estética de GTA VI em…",
+   "fonte": "Prensa Mercosur",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYjJ0dkFwdi1WU1gzeFd1d2pMUENjMXMwVlRDcF82MXpkdW9FN3doZThJSzd6TWZFS0pLTmFRNG1CTXNIZ3VNOUx5R0ZqNFRsUkFwOWhXemw4U2tIdWRhQ09CUktmRUdZZWkxWXBMSkVKeU1kWElKUGV1ZjBnYm1LUEhudDFKdmdGOFYxR0E4cGlUZ3dvWXlvZU5JUzZaUC01ZGFkSzMzalE5U1pwclExWWMxUVlTR1VXUjFRMUJraHNVb3ZEUkNmem8wOWdnZ2ZLQ0NHQW44eVNTNExYcHluMzRXUHhrQQ?oc=5",
+   "data": "2026-12-26T14:03:12.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1v9dsnl",
+   "titulo": "Versão ainda não lançada de GTA VI chega perto de 60 FPS em 4K com DLSS no modo Qualidade em uma RTX 5090, mas sofre quedas para 9 FPS",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOM3pqZ25fWW9HV29KSzJVWFJJTTBiYjFjVDdzT3JfQWt4cUhWeW5YbzNONi1sTWtFRDNaVWxVRHdNSUsyZWdORmJfekFhZ0t2ckRUZy10R1hUMFFMV3preGU2RDFVeXcwZ213Q3dmQ2JocW1icTMtbjFHTktCVFZ5eDZ1MTUteUVZalFjRUJfYzVhRElVSmN4UU90TkNjQ3NabG0wYTQ1UnpCZm9rS2FhcXptWldiU3VtS2pobkJxSkJlNHgxLVVJQkx3MzV3bXVWU1BoOVBadERFZU1MTmVxSU53LVd5VEdnQ2w5akRWWjFfUGJzZTNqcnhFbHFVZmE4Q1hMNGpsRDZQMDg?oc=5",
+   "data": "2026-12-26T13:29:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "12hca37",
    "titulo": "GTA 6: Take-Two regista a marca SixM, possível sucessor do FiveM",
    "fonte": "Future Behind",
@@ -56,6 +92,18 @@
    "empresa": "",
    "score": 4,
    "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "m9hsus",
+   "titulo": "Antigravity no celular: Google lança app de agentes de IA para Android e iOS",
+   "fonte": "Portal Viu",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM3ozWGhqbVI2a3Q4QURlSjR6a0lNdDhUN0dIVUdLNjhqaVNnaEVYbUxSUFA0a01LQ3gzdVI1WkhWdW1vZkVZWWRxSEpJb2E2bGYxMjJvSm9HbkVQQThCeWQ5YnoteEsydGw5eXZvTEYzcnlfTTJTWWF2REpCNkZ4Qzk4bkYtUHVWQ1o1ci13?oc=5",
+   "data": "2026-12-26T12:53:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
    "avisado": false
   },
   {
@@ -1791,54 +1839,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ddxj0p",
-   "titulo": "Ex-desenvolvedor da Rockstar acredita que Red Dead Redemption 3 está em desenvolvimento e que a IA deve antecipar o lançamento",
-   "fonte": "Notebookcheck.info",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOOHprTVkzckF4MjVPQ1pSU0tlU056cUdueDZ0UUFwbWpQdllicXU3a1htZTlBaEZaSE5IeldqcTZJdW5GdS1JMjlFb2hmUnUydDRmZzFqTThUd2NZS3pyY196ZzR1eUE3LUtnRG0zMC1sTVlmNHlwczk0LUhJVjdnNDhoLXhON0FERmctVl9KNFk1b2lQcDhhaVNCTERqMVlhZnBoX1NCNmNjaGJ2aFRpa2EySTB4ZFAzTVBlemRXMTYwSkFYejBOTGFGNnJhbjhmTGQ0QTdDdm9lZHlkQVdpV2FrejJ6cVluakZVNE9Ya2Y4NjJWU3QyVERQYmFzVTZVZXc?oc=5",
-   "data": "2026-12-23T15:10:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "e3zr1m",
-   "titulo": "Ibovespa tem pouco fôlego na última sessão da semana, antes do Natal, de olho em inflação",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNS3B5bXl5WmFwSjVtV09XM0x1TUYwcmVwWFQ5Qy1xT0dBelVpVGIzOXNBUk85OENQWHNSZldUcVBud1NRVXdWWmFadHVDb3hYVUM1M2NsdTFsMlY5QXMxbXRsaE9JcEZKQm5EZWNEUmRmM0JTanNtRGQzVXZSX3lqSThUUmdZYlVFWW9XXzF4bENCRUEzY1BKVm1CR1RFc2EyR2xKeDNyTm1uTk0xRmJVWnpUZThOdV9LeVRObEcxdHd5NUxOWEdqSzdLeTdhaFZjenBQa09wVjV5cmN6Y3ZpUW9jRlkwNmZJbFZaOA?oc=5",
-   "data": "2026-12-23T14:53:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "a3lfp6",
-   "titulo": "Ibovespa hoje cai após IPCA-15 e PCE; Petrobras pesa e bancos seguram perdas",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaEt5NWRkQngzc19ENFhlWGp1UmtfT3FiU2hCNkxXUUpWa2NJRnVGWkV1LUdETU15YnJGOEdXSUZPZ3djeWY0RXVGLXhGX19ITWhCSzh0dDlZR29ocEpVZHRPLXZ6SUQ2czJWLUJuYXlxdGFzVVZvalgxeHFOUEF4UFJiOTFPV1BPVXEyaHdhd2drQy1XUHFQdWRta21hMDFLMTJ2M3IxbGI1OGJaUFZZa0NHeF9iajR0QzZKdUVadUxWNXgwYjF3aEM0SC1mTXlfY2M0cG8tS3Iwd9IB3wFBVV95cUxNV05zQVJSd0k4RXAwWFNIM0k1MG9aUktoOU10VnZMZThuTnh6S0c0Rzh5dlZ6RWE3Qmptc2RmQy16WlpPTEFqQ1JIaWhzc014YzRiaTZlakk5OEhiUERXWHd3ZnYwd0xMT2xnbThfSThmZmF3MDZUbWo1YzdSN1AwQXAwb2lMNHE5QmNPUGdoamNBeWxhdVFkRWFld2M1OGVIS1JKbk9YM3NmM2MtT083bkpXWnk0eTlZR3BPdUxzeWhrdnhleUZmenU3QUZVSWJjMkhXUFBNU3ZtTnF3SEU4?oc=5",
-   "data": "2026-12-23T14:48:03.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "wb6q8z",
-   "titulo": "\"Não foi planejado\": Rockstar revela por que trouxe de volta AQUELE personagem na história de GTA 6",
-   "fonte": "IGN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbjNSeHljazQyVnRSUUNUWGdENVpRcWFNaU8tcHFjbHFtTmp1Uk5icVczSUstN19VYzgzX0tMaFJwTmE3TUV6bmFiZ3YzSGgyZ2RzVHRPd0d3a3RMN1Z0Q1hON0JCamhlOWQ4eVBJUzFfRFRZcjZEaVYtZ09DNWtzdDhmWDJ4NFVCaElJZ1FWd3FGUG9fNWk5TVVQa3B2aExxcjdQWlRGMllQWGJodG1zZnZleW1iV2RMOGhsSTJ1c1dqbmpaSDR0QkxhR2p2Z3A2VDlQc1YwZnd3dw?oc=5",
-   "data": "2026-12-23T14:44:09.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
