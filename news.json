@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T11:30:33.923Z",
+ "atualizado": "2026-12-26T12:00:41.137Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-07": 1796637635501,
@@ -34,6 +34,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "svqwq",
+   "titulo": "iPhone 18: Um informante tem uma data de lançamento para os iPhones mais baratos da Apple de 2027",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTVBHN0NsQjJMYkdscE5WdVpEZGZIb0o0SFkwQWItUS01ekhoeXA4NUQwYXBhSTl6bUtNY1VYQkI3YU1wUUU1MVExcTI3azB5UzZRcklld2d4QjMxbnRjc3RoUUx0aThKb1dzZkJfbFN3N3B3ZmpadUJzYlJmYUpIZVlxSXdFZWpxdGNOUV9fYXZJajRyRl9iZUJVODdLZGhsUGQxUU5xUG5oX2VfV01QWW1lRjZ3VmFpVzlYc21ENVE2OG9DVWV4cnlpWnphME5zUFpHTGZVbHlrdw?oc=5",
+   "data": "2026-12-26T11:46:07.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "kc8set",
+   "titulo": "Holanda proíbe venda dos óculos da Meta: luz de gravação não basta para avisar quem é filmado",
+   "fonte": "EpicGeek",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcVF2eW05cWNHdWM5S3RUZXFlckdvTzUzVVV4amMxeVFIVXRaWm1VWkdLTkQxYzhNVXRVUjlreTlLVUEzQTJuSVdWNG9JYWZsSVBiSXRBM0VkcTI4Q2Z2bVhvZDhTLUpTdnM4dGl6QjZCZFh5S1NMdzg4WWV6ajJNQzJB?oc=5",
+   "data": "2026-12-26T11:30:00.000Z",
+   "cat": "Regulação",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "wf8hd3",
    "titulo": "Ibovespa recua 3% na semana e inflação supera teto da meta",
@@ -1815,30 +1839,6 @@
    "cat": "Mercado",
    "empresa": "Ibovespa",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1qmoz6",
-   "titulo": "GTA VI (GTA6) - R$ 0,0004074",
-   "fonte": "Bleap",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xcXg0TVY1a21SdHV3UlJWU29rVEZsZ2dGLWVndGhHQkxzbU4yUnBIY1BJU1phZjRiR19GaThXUUYtYlJ3a0RhUmxyWVd0ZnZDeHNaZjM2Sjl5NkJjMFh5NEU3WFNYeXRVS0dSYWI2RjlhaHozamRZNkR3MA?oc=5",
-   "data": "2026-12-23T14:05:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "m38fe0",
-   "titulo": "Ibovespa recua no último pregão antes do Natal com Petrobras e petróleo em queda",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rVk9KZlZJci1YbHJoX0VseWpSY2N5MTlkY3VGQldOZk1INXlzOUIxUlpMNnFMZUxENjYtYVFaXzBydFBJbGtsUk1femY4LTA4emI5d3E0c0pqVmJCUnFqSy0zM0JTSE9jRkxr?oc=5",
-   "data": "2026-12-23T14:04:39.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
