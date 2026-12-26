@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T15:00:34.510Z",
+ "atualizado": "2026-12-26T15:14:35.453Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-07": 1796637635501,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1trv2dy",
+   "titulo": "Morte de bebê em Lorena: Polícia Civil investiga caso de criança de 43 dias que morreu no Natal",
+   "fonte": "Metrovale Notícias",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ2pTZGVSeWg5X0MyMFdFTkRDRlREQml1bHhiX2RYdkNKc2tQeE9ubU9sUTlNd2R3UlV0dDlQU2h1U25lZDZrMEgxZlhwVC1zZDQ0QlhqbmcxSUw1NlA5bHpPNXEtbXJPYWVaTUVvbjdBYzRKTnJGR21xMVRpeFJUZDlqV3Q5U2hJZ2QtYm80MWF1OXczY2NzZ3JZLTBDdw?oc=5",
+   "data": "2026-12-26T15:01:50.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1bvwdfe",
    "titulo": "Entusiasmo pelo Claude e foguetões levou a dois IPO históricos em 2026",
@@ -1826,18 +1838,6 @@
    "data": "2026-12-23T15:51:00.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "19849fz",
-   "titulo": "Afiliadas da Bithumb multadas em 4,36M won antes de IPO em 2028",
-   "fonte": "FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05LW9nWHBLTlJSR2o1MC1rekREV1VRWnRobTlacF9ISlNCYWc3dHNDMHNFd096cE9yOU14RGZCZmJESjdPcS1NUDZZeWdmZ1JSbnVocDVZb0dGdEh6TXdQQVRMbmI4dHZSM3F0S3BaMmZNV2dBd1E?oc=5",
-   "data": "2026-12-23T15:50:53.000Z",
-   "cat": "IPO",
-   "empresa": "",
    "score": 6,
    "marco": false,
    "avisado": false
