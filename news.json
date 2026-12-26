@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T17:00:35.325Z",
+ "atualizado": "2026-12-26T17:30:34.241Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-07": 1796637635501,
@@ -43,6 +43,18 @@
    "cat": "Movimento",
    "empresa": "Netflix",
    "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "9trph0",
+   "titulo": "Tesla e SpaceX: 30.221 bitcoins ainda 41% no lucro",
+   "fonte": "CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KX2FJYlA2OFkxWkE0M093Q3pPQ1I1dDU3ZVJSak9BeURJbVZtNWg2dDAwdVFsemVzTGVfaDB1TGw4bWdQZlJyMWhid1lVSzFodHBaODR5SU1HS3NTdFVzY2RJWnIzWmlDZDdqVDNKeE5fRWhiM3dQUG5Idnk?oc=5",
+   "data": "2026-12-26T16:17:54.000Z",
+   "cat": "Resultado",
+   "empresa": "Tesla",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1779,30 +1791,6 @@
    "data": "2026-12-23T17:55:22.000Z",
    "cat": "Mercado",
    "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "18ayyhb",
-   "titulo": "IPCA-15 acelera e índice fica acima do teto da meta em 2026",
-   "fonte": "CanalEnergia",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM08zeXlkWWl1ZmJIb3dkWnZBMV81dkl3dzMwRVdzdTZJdDZVNGQ0a3lVdW56a3h0OFBPemo2MG5mb2lyOUJlcDFVbzM1V3hpZFV1dlQ1SzJ5UXlvSExnUWV4eUdXVXZqTTc1Yk1EbDFpUlYxM3lIbktPNHpaSkFQcUExSmVENU9tdXpzRjNlcDFTV0l0bk5MZXZHaHQyOTZseE8wOEt1dWgxcG5YWnc?oc=5",
-   "data": "2026-12-23T17:02:21.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "o306v6",
-   "titulo": "Para além do ‘GTA VI’: 7 games incríveis que passaram batido em 2026",
-   "fonte": "VEJA",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOUt0ZTFEeEVZWEtESG1rbUZDTTdWcW5TUkN6enNULXJaZWo5S1RmQXNmUUdzV0J3VDctZ0wwQjhNRXRvT1Z3WUNYTWxWY1NNZkxlRV9hOURWTnUzeG1JbjAtLTd4elZCR3o0Nzk5MjlRcGotMHZ3MHRDN0laelJTUUJJOThuT09Jel9mbUZFOXlGaV9ySm5Vcm1TMEtPMDZIdjZoNnln?oc=5",
-   "data": "2026-12-23T17:00:40.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
