@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T23:30:37.593Z",
+ "atualizado": "2026-12-26T00:30:35.161Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-06": 1796551227739,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1s6d5pt",
+   "titulo": "Take-Two solicita o registro da marca SixM enquanto mod de GTA 6 Online para PC com o mesmo nome é lançado",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVy1jbGJ1TDY2N3NWRmRzRVNoN3ZaQ19Fa094eS1aVDljeTBaVE1yNGJRS0RSUnl5YTdVVmJfU0FzNGQyVmpCRzR6dE9vRlBzaGdEeXJjelBlNW1VZW1zTXdDeHBCb2Fnb3NKYU8xWDZBNDc1RjAtUXJ5M21YMnJqeDNzVlF6enk5TG5CdWgyeDU2X2RvQkh5Q01ZWTBJX2JfVmxwMGU4N09KR054NXdlcjlQMVAxNHR2T0RiUjl5alU5dk9DZm9RN0hMQ1pGNzZwME1XWTE0WjdLTEZIN1lGbmJMV1F4NnM?oc=5",
+   "data": "2026-12-25T23:46:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "94za16",
    "titulo": "Walmart retoma Apple Pay online e prevê lançamento completo até 2027",
@@ -1825,18 +1837,6 @@
    "data": "2026-12-23T13:22:49.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "litx1a",
-   "titulo": "Petrobras, PRIO e Brava: ações caem na Bolsa seguindo baixa do petróleo",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXlURDBDclFaVVVMQlduRzY0QkRINFRER29qd2p2MFFJNmpiVWZWTk53WlpwNlhxLUxlRldDYzJ3c3dVSG9KRE5YQWdPaFcydzlOdGtxSnlUOFF3WVN4NjZKUE9HUHRxZWtRb2V4TDdtajg0YlJpbjVPYnhhRWpNc1E2TXFVSHF0MURzQkJOcEJnbUpwZXdQMmtTNHBYdHhwN3FSR25Udm11QzBi0gGyAUFVX3lxTFA2N29xWDN5ZFdzM0JMR2dOVUhkaG13UFpBQnNIZy00UWVDZWNJeFlLeGxuUTRqeHNUbHU4U2pxZV9PdC1saUVBdHNab3R1TDIyUzZwbFowUnpUN1RleHBnNU9LQkZPYVhMSEpXRUVpSmNKTmxsZVJrLVVSaTFPQkJtcDQ2ZFZwU2M2UmF4b2ZyeE5KVnBZd2NRcmczamhSa21hMHNXbFNWd05qRlh4bjg5MkE?oc=5",
-   "data": "2026-12-23T13:21:32.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
    "score": 7,
    "marco": false,
    "avisado": false
