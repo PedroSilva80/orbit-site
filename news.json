@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T16:00:38.237Z",
+ "atualizado": "2026-12-26T16:30:41.912Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-07": 1796637635501,
@@ -35,6 +35,42 @@
  ],
  "itens": [
   {
+   "id": "1k0kg8l",
+   "titulo": "Em dois fins de semana, filme agora na Netflix derrubou um recorde de 9 anos do cinema indiano nos EUA e no Canadá",
+   "fonte": "Revista Bula",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GWk15SkZDcTRfRlJfVEdHRjhtSm9SQ3ZlRDZuem5zZ2g5blhFc180WE80NDdhTUFpUU9oN1hEejM2bWJfRnZWU2J4T1BpR0xUUkxKcVRXSkx3OG9Pa0lGMTJoZ193M1ZObzBfYzd0emZxNFE?oc=5",
+   "data": "2026-12-26T16:18:05.000Z",
+   "cat": "Movimento",
+   "empresa": "Netflix",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "11wsu7f",
+   "titulo": "Balanço do ano. PRR cumpriu meta no património embora obras continuem em vários museus e monumentos",
+   "fonte": "CNN Portugal",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPUHdJd2h3WVRQc245SmhNQm83eXNZckdlRXFOeVlyLWh2RGVGTklxZE1LdXpCMFhIOEo5SkU2MG5jVDBRTzFnS19lVFZHX0FmRFpRa18tR1VhSWtfUVlGaS1oamIzbElNaFJHUlZjWEJVUllQVWJ2ZnMybTJjQ2xDNWR1U0p6N1h3NG9qbGVyRE5JYllSSkZIMkROWkU3QVc1eXRFUXBtYV9kMEZvMEdLdDBmRGZ3clVNQkNjN000WUtQdVRjMTlmN052QXhXWlVXd1FWekozNGh6RHVfLVdKd09PaWlXT2VpdFVUaGw5OG9sZjVMSXJidDFfSWtjZmo5YVJRQW1PdC1HcXAxcEF3RVhxc2g3THo5b3ViLVZSVlhlYThQREF4cw?oc=5",
+   "data": "2026-12-26T16:07:30.000Z",
+   "cat": "Resultado",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "c1bh66",
+   "titulo": "Buscas por 'frente fria' disparam 1.000% no Google durante calor extremo do Natal",
+   "fonte": "Revista Oeste",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdzNpbnBjdHVOdXZ6ZHVLdXROY2pmZkN4ZEJ1UVpCaU91TmNPSXZLLXZqUVZsNnJ0TC14Q3JoR0JONVdhYktjSHQtVUxTOWEwdFI4WjBNVksydUJRX0plWUVtcXdOMEN1TkpSd2xnREg0UUFaTjhOYXRFYVA3LWFJR25tY0dyRWl1cmtpZXRUcHNKSXdXXzlwZkFkM3JiUQ?oc=5",
+   "data": "2026-12-26T16:06:54.000Z",
+   "cat": "Movimento",
+   "empresa": "Google",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1fw3gcj",
    "titulo": "De Anthropic a Spacex: os 5 Maiores IPOs de 2026",
    "fonte": "Forbes Brasil",
@@ -55,6 +91,18 @@
    "data": "2026-12-26T15:30:14.000Z",
    "cat": "Mercado",
    "empresa": "Netflix",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "madx7u",
+   "titulo": "GTA VI, Assassin's Creed Shadows e mais: seleção de jogos Xbox em promoção na Amazon",
+   "fonte": "Olhar Digital",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeXJxUGEwZmJzWkl4V2JlNzJLOVZZSGhTT0F5blFLc0V0VFgwTjBJTHZQTVFCUkdsbHZIV0VIRmJvX0szZzJ4QVBMb1AxcVo1U29uQVk3Vkg0a1dhb2g1VVFFSU1lU3BKa1I3WHVPSjVSVmdCRXJhdUtUNjktUTgySnotNzhmQkdWUUo1N21IUGt2THNoQTNNUERlX2F5OXlJY0ZvYlctQloxUDRqQXEtMVpUOUJSNFhsVVNUTjd0RXdFZUg1UWgxTA?oc=5",
+   "data": "2026-12-26T15:22:30.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -272,6 +320,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "12nefqk",
+   "titulo": "Top 5 IPOs Globally In 2026",
+   "fonte": "Forbes Middle East",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80Zk9KU2xfQVltU21xVHlqN0cyNkZRdG9Benhab1N5XzhRRFlfcXg0U3I2Yl9kUVFTWDc2bkVIRElqVXdDOHRnekFwLUVxVGlXQm94cU1sWTBvN2FxbjBmSmF0dmd5Y0k5TW5TbGtFQi1rLUFramZEVjRR?oc=5",
+   "data": "2026-12-26T08:56:32.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1781,66 +1841,6 @@
    "empresa": "",
    "score": 5,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "c35fh1",
-   "titulo": "Petrobras conclui aquisição e retoma 100% de Tartaruga Verde e Espadarte",
-   "fonte": "eixos",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR2hqVjFqNkh1S1A4Qk9PM2p0ck0ycmVKa0Nnb2NGS3dWVlVJVXpUOVl1RlhtSkJOdENrZXJ2OGNGSGxrajJzc0NmN3hrWTJzWFp3Y2d2d1pNSXFaZnVXaUJsWVM2N2tLQ2ZzX2E1c0RhVF9CeGFYYVVZR0V1dEdUSnpwWkNMdml5NWQxbkJhM2FPYk1pa3ZwbFJxYVVnT0MzY19jTnR4UWxjLUs1?oc=5",
-   "data": "2026-12-23T16:36:58.000Z",
-   "cat": "Corporativo",
-   "empresa": "Petrobras",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "196b01m",
-   "titulo": "Executivo André Barros deixa o cargo de CEO da NSports em meio a incertezas",
-   "fonte": "Página 1 MT",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcDF5QVZxOTZyb3RfbllSd0cyM3ZtelRTSVdzSFBWeGpIZlBMNkdtRHVwcXlWQzlMY0g0eDBpcEFMdTlKbm9UU0xmTlJjMVZDRU1jVlFodmZjUlo4QnVlSVZxNElkR3BEYjI2ODhRTEJyUFdycnhCRnVxSW9CWUdKaHlkZFRybDVmbGg1TEpTR3RWSE5Ec2FwVzBobGIwSkZJTEdoMjdVamVXc0NLSmhR?oc=5",
-   "data": "2026-12-23T16:29:00.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "9hsqcp",
-   "titulo": "Trabuco anuncia Felipe Salto no Tesouro Nacional; veja suas propostas para meta de inflação e ajuste das contas públicas",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNaWxvV3Z2TDVuTEE2VnhOTmZuU1FlT2kzOTBqUGgyMGpMa1p3bzRJSUd5dTl5aUxheE16ZmppdW5UZDEwbEgwNW1GYklia0RjcThzQWFfZE9XcENjc1BDdWU1SmdXVVlMdjc2VGpTOHh0UWUzbkNHRlBkYnZEbXN5aFNPd3ZDSXNoMTlwaFU2b0dmX2RjZ2laRzNvRVY5MEpENE9reUlveFBqcUZNR0x2RzBuM1Q3YTJydUdKTVNxRTdNQVJQT2l6LVo0OVJaaU1ic29MSVA5dUFKR2w3aXZ2alVKeVZ1SUs4S3pDVlcxUktaXzN1Wm52RDRZU1ItT1ZaVXF0S9IBkwJBVV95cUxNM1k3V2RwcDZwVHgyczdUdGlPUk5EYmowNXctRFN2T0IxeFhoWUU5VDZzRVlTWUdSZFVlMmxVOWk1dW9Cb242dm5reDZ5ZTNmN0V3OXhMSmJvUTJKSkJZMlY5WWNCZWlFVWxiakhDZThpX3Z3QU5BTEZyVm9XNkt5YjFJNXVyQmxuZkxyTk1Jd2Rqelo4Wjk0XzZOU1FkUDBNbEJBZS1EbDJKcVJpZVN3czZRRGk2Mm4teXFENk5VbTVqVFU2ZGFQcFpReDZqcGg2cTZKbG5feDJlRzR1a1otWUtndnZNQWFwdWwzUTJTVWlmSXh5THM1QVlFTFk3Nmtvb3hQWVh6ZnFUdEtmWU43WWF2Yw?oc=5",
-   "data": "2026-12-23T16:14:35.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1utjkx5",
-   "titulo": "Take-Two derruba 2,4 mil repositórios ligados a GTA 6 no PC",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZDlRai1XeVl5azN3eGpXMWhYYldRQ0NzUTFkVjJvMC1UVGU2TmtEWUpqZTJfX01wUWNTVWlsbXdodTNZa2RrSDZPdjhNTTZ5VWRQRVB5Ni1la0VtUG9kQnE0enRjMXBFTDJXREFCTE1UR3lucGo3Ym1yWnliWlB5Yl9LUVA3dnoxck16NVRZem43WkxCNU4yVQ?oc=5",
-   "data": "2026-12-23T16:09:56.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "rlxbdt",
-   "titulo": "Tesla e SpaceX encerram conversas sobre fusão: choque de avaliações, ambições em IA e o que vem a seguir em 2027",
-   "fonte": "HackerNoon",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd0kzcWhkTmxablNRLXJsUXhfd05JYTdjV3RkMWFtTGdFTVJPNHZ5RFdQRHZyV3VwSFFYaTZ3SFFIc1BxQ3lHVnplalVnVFFJR0RCMXdrS3UtalZzQ1BZRE1rX1gxT25wWnBBNUtKR2ZJZWN5a1FkZWI4dzBkNlVySTRQYXU4ZTM5M1NtZnVVRS1hYW5XTGttd3JCT0QzN2N3NUlraWlfbEFzZ1lIX0dESnlkWjI1eW9Mdmw1cjR6dHgybEZK?oc=5",
-   "data": "2026-12-23T16:09:51.000Z",
-   "cat": "Corporativo",
-   "empresa": "Tesla",
-   "score": 7,
-   "marco": false,
    "avisado": false
   }
  ]
