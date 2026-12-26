@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T21:00:38.511Z",
+ "atualizado": "2026-12-26T21:30:35.604Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-07": 1796637635501,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "xk001n",
+   "titulo": "Com máxima de até 38,6°C, quatro cidades do Vale e região batem novo recorde de calor no ano",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcy1ZNWhpaUNYZXhvNG9zdWphOC1mTmlJdDVQZGFSR1dKN0FpNXhOZTVKZ3FqUFpfekhpd21kQXliUGVLdlEzcFdJU3p0cVVWNTFqTTYyMk85NzdybkVOS3prLUh0U0phLW1mSHM5MEN2bHI1Uk9rLUJEN3FSQXk4WnBPUkdqWmgwbXlpVGRCb2dvVVNIMVZSWDJwa3U1Y09aV3M3WUNsSzNma2ZGZHRqSFRiVGllN3dtV3V4eWlrVTJZSzR3dEZLcVFqa0d6bzRDdTB6YTFxMTgxS3NWb1JpWkhqSTAwcUo5Z3F4RHhSVWViU2PSAYICQVVfeXFMTi0wZ1dBaUg4SkJpTms2WEdCeWlFYjdnNm0xYnJOQmN3MzFQVmdsUXNCbWlEYVZBVnNGb2k5Vk9Yb3RMYU9XVlhGVWpDSUtUNTR3OVZZSEFld21PRFFsSFYxQlFkcGN4YzJveldRWFpTZ1U0NDBMZVJERzJyTV9tYjhRQ0hIMGdtaDY3anp6am9PNm1zVmxxcGYtMGpxT2dWOC1Qak5GWldOZml2Q0pDakVITV9xRWtJSTBwM3JVY0dDZHhnZ21sRHlqT19NYkswQ3hteGtSd2ZXaVB3UDlDS1A0MGNTV3doWFc3bk1HLUZjMWRCMDdFVWtXU1hyZnh3MTdB?oc=5",
+   "data": "2026-12-26T20:55:22.000Z",
+   "cat": "Movimento",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "16q8bs9",
    "titulo": "GTA VI é eleito o melhor jogo de PS5 no PS Blog GOTY 2026",
@@ -1695,30 +1707,6 @@
    "cat": "Mercado",
    "empresa": "Nvidia",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1hxxg4n",
-   "titulo": "Wall Street ignora inflação acima do esperado e fecha em alta com Nvidia (NVDA)",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2SHlDZ1JkMVdiRWRSdnQtZmlJOFpVTENFbHR6R3lhdTBQMy1adktwWjczbGtKTWpNbUZjNHRhVTJNeFVKN2c3LUY5Y2JuUkdaVWxXamlCTGlpNzVsZ3c?oc=5",
-   "data": "2026-12-23T21:06:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xvl64q",
-   "titulo": "Série da Netflix dispara e lidera o Top 10 mundial",
-   "fonte": "O Tempo",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRHNMLUNDSmJ0TFVOaGRaVHR2TElaSWhaemJadVphdEFlcHh5OGZJeUU5dGVYNXNUZ2pVZ0RkeGMwRGVKcWdDd1RrakJxNEg1VVVlVFRNSU03TVI3R2dIakd6RjhEX1ktNWtPVzlybVlvSVJBN3hOWUNEX2RpMU1LTWdhSkFlUDBKWGNiUTJuSFdPcTQtNnB6YkR4XzlEYWxEWVZnSV9PanpXZS12OE9J?oc=5",
-   "data": "2026-12-23T21:00:58.000Z",
-   "cat": "Movimento",
-   "empresa": "Netflix",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
