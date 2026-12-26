@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T20:00:38.875Z",
+ "atualizado": "2026-12-26T20:30:35.128Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-07": 1796637635501,
@@ -34,6 +34,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "16q8bs9",
+   "titulo": "GTA VI é eleito o melhor jogo de PS5 no PS Blog GOTY 2026",
+   "fonte": "jeu.video",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByTkEzVWt6c3dUWWs4Z3d2R0NTaUU1aHJLYXZpa0dfdFl2VEdleWhwRlZGWm1vSzVJMUxtRnZ0SWJONWZWcUQ2Z0tKcUgyd3VoZXhMcGo1OGhRZ2xHRXlDZU1CNGFvdFZodUVmVXM5bkg0Yl9vTlpSTnBsUEY?oc=5",
+   "data": "2026-12-26T20:07:53.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1t9gntf",
+   "titulo": "Inflação dispara como preocupação dos brasileiros e fecha o ano acima do teto da meta",
+   "fonte": "MundoBA",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOREhYUXlLSlNBVDBkcVFYbmR1WUdJNG5FQlNodGJVTUpscjlIY3htOENWanI2dU1FMldRUDZMNVNoa0FUa3U4eHZhMFlRYWpJa2pWWEpZVzhYbUx5c2pKMDFSV3ctN2JYREVlZXpuMTJuNFZMTnY5Ql96V2MyVW9UYjA4UmZnX2dXd1NsNTAwWHBsTGpxLWY0YmhlN21SOFBNR2JENURtQzVUU2laNjNjSHdaNk9UcktVRnc?oc=5",
+   "data": "2026-12-26T20:00:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "cenjp4",
    "titulo": "SAP negocia aquisição de empresa de IA avaliada em US$ 2,3 bilhões",
@@ -477,6 +501,18 @@
    "cat": "Lançamento",
    "empresa": "Walmart",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "uol4fj",
+   "titulo": "Continental Aerospace Technologies compra a AeroTec Engines, da Nova Escócia, sua quarta aquisição de serviços de motores desde o fim de novembro",
+   "fonte": "Avi-Go",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WdmU5ZDl5TWNBallCUDNLbjdsMVl6empZT3MzV2djc0ItaFNzOFVBZnhJQWlOM1RaLUp6N0x1alZzVnhvX1JMeGZjaU9kWDF2dmVISnpHLVFpOU44X0sxNGQ4bV9iVlFfdExkeDlqZWRhLXBGNk5OMkU4Mk5lQQ?oc=5",
+   "data": "2026-12-25T22:24:22.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1692,42 +1728,6 @@
    "fonte": "Olhar Digital",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWTd4SVhWZTMtWDhvYk1jeGl4OWJkcldBTldfQ1NoQVdoXzJEZHdndF9JRGxzaHplWVdkcXFQMVdiSHBuODVCbkJ5ZUZFYWRzeVNPU1ZCUVVzOEtadHJUZ0w4TkpuNEQ5clA4UUJ0SDcyN3F1LW9zeEpNWHZPZ3JIeHJ4R0NvRDdmMWUzUzhDdkZod01qWE9YLUc2em9HMkRnTWpueG5sbVJSMDlOUnE5cnJHT3pZLTBYSVpkYnZGWlNyMEhFRWdzM0g5bw?oc=5",
    "data": "2026-12-23T20:33:42.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "4jq2o0",
-   "titulo": "Opinião - Solange Srour: Incerteza fiscal e inflação acima da meta tornam persistentes choques que deveriam passar",
-   "fonte": "Folha de S.Paulo",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkVjS1VmNTQ2Mk9sMm5lUV9fYU5NVmlwaDFNX1pWMGtLOTJ1MW9YS0FGMUY3U1JvVVpaWU02RWtpQ05WNFJUeE1aUkVNaXlRRGUxT19ObDhkaEJraWVVMEZCeFRRS0lMS0toeXNaVlo3cFk1QjdodXBZaVNac2pVekF0SnU4YkZ2d0pueTB5VmJZNGRQMmljOFJUcGhiOXhldXd4NEtJWnc3VmtiNVhhcXY1eWRLWlJnTlA0d3czbjNLc0x5aElielo2VGhOWEtLUWk4bDJuMURpRUhoMnFvNlRyVGxlNlJLTmhN?oc=5",
-   "data": "2026-12-23T20:27:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "avy11e",
-   "titulo": "Rockstar explica as escolhas por trás do final de GTA 6",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeC1DbDJBeGdYZk9fTnlyNFR4dXpwbzE0RGFhdXZFZF9vUEJrTWRGX28tU1pKdGp4UUFrNFNnMHZTbVhsUHZxRjlOa01UMkVRYWhGanhCNXFWbGxlMUVuSkpObG5SNFg2blB6Ry1LX3lNeHZud2pRY2pVTDl5Qjg1Y0ZTRU90aEE0d1pPX2VyQldSSFpJ?oc=5",
-   "data": "2026-12-23T20:12:58.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "whu5w6",
-   "titulo": "GTA VI, Zelda e Forza Horizon: confira quais são os 10 melhores jogos de 2026",
-   "fonte": "O Tempo",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbzVEN2VYNUpfYWQwRnBOVU12blBENklYdXRuMWxqTkdGZDdja0RaY1dXbkx1ZWZIUDFVbE1mY25OOG9QTFVTLWxfSE1DMWdobnZ3NmNFQndONDNocEFkcXdqeXBhdnhQYkZ5Mkg0TGEyYlg3LVVfek11ZXRrbWtHM3FleVJMS2lRZ1ZtQ3RRaS1VdlJLMmJGS2xFX2dRQi1MUU1PazlvSkZKYjAxZzE1OUFxbkk3dUFxeGd1ZnJsaVd0Z0hVOWwwSy1kYw?oc=5",
-   "data": "2026-12-23T20:10:07.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
