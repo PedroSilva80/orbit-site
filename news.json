@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T01:43:41.357Z",
+ "atualizado": "2026-12-26T02:30:33.680Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-06": 1796551227739,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ms7sok",
+   "titulo": "Petrobras paga R$ 15,6 bilhões em dividendos extraordinários",
+   "fonte": "Blog Edmar Lyra",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT0JoM2RVSWE5cWVURDZfT3ZBRFV0aGhyNVhKcC1YMnE4cjB6OHFNeTJuTl9JNUN6WUoyeHJQMzRTOXl0MlBMMDRGVnptc0dFVTdYTnBVVDFVdzB4QXhjR2ItTEh6ZTRTcE51OFNoUFZtSml5YjZqbXVWSDZiWXhCT282Yl9PbWxaVHMzR0x3?oc=5",
+   "data": "2026-12-26T02:04:19.000Z",
+   "cat": "Corporativo",
+   "empresa": "Petrobras",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "144y005",
    "titulo": "Google lança agente de IA gratuito que organiza e-mails e gerencia tarefas",
@@ -1825,18 +1837,6 @@
    "data": "2026-12-23T13:37:00.000Z",
    "cat": "Mercado",
    "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "nhxi4v",
-   "titulo": "Ibovespa abre em queda após pessimismo do IPCA-15 sobre inflação de 2026",
-   "fonte": "Metrópoles",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPak1qQWxGOU1sMVhoVXMtNEs5bWc5emt6RVVJUWhyVVFvUEkxVGJrRlhnaE11UXluN2MtbUFJNFc1SWxidnFfU0hFY25fUTFKOTlXTFRFSmtTSUpzSkY3M1JjblcyaGNxWXB1cGgxc18xbFJwRWhVSDNSMmFvN0JFdDZkazJyNU51eWE5WHR2Tm40S1RPLXRzUE9nUFVNcWIwaDJSQnlXVFduQQ?oc=5",
-   "data": "2026-12-23T13:32:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
    "avisado": false
