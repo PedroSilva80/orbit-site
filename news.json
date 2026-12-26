@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T19:30:34.753Z",
+ "atualizado": "2026-12-26T19:40:36.549Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-07": 1796637635501,
@@ -55,6 +55,18 @@
    "cat": "Mercado",
    "empresa": "B3",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1ya8i0n",
+   "titulo": "Itaú (ITUB4) rende 0,11% a R$ 10 mil: lucro forte não vira retorno",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOem9PcFd3SW9MSU5Ba0pucW5LeGxVWUxpQ1ljS01kcTNjUjFiczkwU29ZdW5QR3I4VWQ4S0dHY19nN1otS1Q4eVVsV3k1X203UVNTcHBWQ21tYXpoRnF3ZDJRYjZSMk82TkwtZ0xrQ1dJTm5aRVpGWWRMTXBIZlVxa3QyMFFhMmtnRVF0bHloZncwR1BlX1Z4QTljRUs1UUo4THFPWkthYlY1a3c?oc=5",
+   "data": "2026-12-26T18:02:37.000Z",
+   "cat": "Resultado",
+   "empresa": "Itaú",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
