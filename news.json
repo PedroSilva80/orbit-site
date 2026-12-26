@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T13:30:39.344Z",
+ "atualizado": "2026-12-26T14:00:36.177Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-07": 1796637635501,
@@ -102,6 +102,18 @@
    "data": "2026-12-26T10:53:55.000Z",
    "cat": "Mercado",
    "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "3keb5p",
+   "titulo": "Mural dos grafiteiros do GTA VI em Madrid",
+   "fonte": "Madrid Secreto",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RVWlGamhPRjQtS2NCbjlpRFlKZmN4cWI2TUZEeDJtaDRuTTViWW5SMk90Z2cwOWYzbTZ1UUt3SVQyWm91QUN1NG9BS1pHOXB4VDVvbjdITl9GZkMtYTdOdUlVRlcwdWhVaHp6cmc0dmRvU0dwNWFnbC1B?oc=5",
+   "data": "2026-12-26T09:15:54.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1827,18 +1839,6 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1n91k6d",
-   "titulo": "Inflação dispara em dezembro, encerra 2026 em 5,08% e estoura teto da meta",
-   "fonte": "Paralelo 29",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSmJQWWVXUkZpd3g3REV5V0RpT2NBSUxOalN0R3VIUUZ2YlAxTDl1SVRCWXZIWnBHeGhKVkVpemd0emdOTy16SUFZSURKajlBR200T2VObHp5S2lNczJoUFF5SEl4QS05WlpsWGh5ZGgtT3BIVDNpTC12NmxiWWpPUXdpMkVRLXFibzV1a01jTmlqS2ZhakxxU1lKdDZnSzhvcmRDUHpaYWstcDJSZWc?oc=5",
-   "data": "2026-12-23T14:44:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
