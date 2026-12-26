@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T19:00:39.392Z",
+ "atualizado": "2026-12-26T19:30:34.753Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-07": 1796637635501,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "cenjp4",
+   "titulo": "SAP negocia aquisição de empresa de IA avaliada em US$ 2,3 bilhões",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOUQ1Vi1XNkFRMFBNUlBwaUdUcV9lMFF2bkViVHFhdmcxZGVNa1MwYXJ6eGVVaURSLXM5TzNjci1Pbk5HUUJOczhzTWF0eC1OMUZrNTlFV0VRaV9HRlo2YllkUC0zcUZyOW5sT1p3OC1rUzJ1aDlaLWRWQlNyX3liNVBGMDU2RmdZeTRDNEh2bXlnWjlMTzNHbXo3dm9BRFBBX0diZ0RIMGc3ZC1tZVFHZWx3?oc=5",
+   "data": "2026-12-26T19:00:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1ba5hf4",
    "titulo": "B3 terá apenas três pregões até o fim de 2026; Focus, IGP-M, desemprego e ata do Fed movimentam a semana",
@@ -1719,54 +1731,6 @@
    "cat": "Regulação",
    "empresa": "B3",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1e5zk1",
-   "titulo": "Wall Street sobe com Nvidia, mas negociações oscilam à medida que dados de inflação geram cautela",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yUGpGZzZla3pQdm9jLXJEMUs5LTVLSTlYcXVrTGZBcFdOck8tRzB4NV9aR09zUDNQa3lyZnZYdW40SHVYQkUyeDFKQ0VfTzNNZ0RqUHpjX1FfLV9pRkZxZVlzTTVTVmxDc3NCazlhSDEtdE5rQ2hF?oc=5",
-   "data": "2026-12-23T19:28:19.000Z",
-   "cat": "Mercado",
-   "empresa": "Nvidia",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "aol6yh",
-   "titulo": "Suzano impulsiona Turismo e economia local com balanço positivo em 2026",
-   "fonte": "Guarulhos Online",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR3FHUEtNN0Q4cjY3X0RlVmlITlBiR1FtRUlVeVFwUGs1cG5IMWFWeGVPNkxRaVZHMjlZb0U3TDNVTE9qRkFDakRqVTNnNVl6bS1WUUk3Z3A1ZDhFeWxwSk5fWS15UG1UWUV0UXlkdTlkMkFqOGhpamx5djE0VTBvdFVHYlB6LXNo0gGOAUFVX3lxTE85NzNHVFkxY1dvbklyRUVaaUhpY0VqR2w4Zi10V3U1R1JIUlRWRHhsSU9lTFhDVzZPWTFjQ0drcG1XNnJHTktUbHlZcmRib3NsMjFRWVhKcUJaR0xWSTVsVm5HWm5MNHZIOUVhZmVYa1JPOTduNTZNRUFET3lDbVYyVU9UUEgwT3pGbWRNaVE?oc=5",
-   "data": "2026-12-23T19:20:52.000Z",
-   "cat": "Resultado",
-   "empresa": "Suzano",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "76e7mm",
-   "titulo": "Saulo Souza faz balanço de dois anos de governo e aponta avanços em Poá",
-   "fonte": "Diário de Suzano",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYmlNanZoNFVha3l6aWdvRWJEWnpuN3UwOWVuVkV6YV9TVzctbDhxcm4xUk01dWNJYmxONi1wRnpqYjNQYVA3NVdzSk1CeXZoTTVZQTZjQkJyY3A1VXBiRlE3akVqaXlSS29xWlZEeU0weFNNT3RMY29jWmw1d2ZGV0dvSmVaM2ctRlNzTGl2SEY5N0g3VjNBM201MUpLLXkzLVJZY3pQc29uei1GYmpxNmdaY2t1Vms0VEg2YTVkWVZ2QzBIS1ow?oc=5",
-   "data": "2026-12-23T19:10:00.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "v0f96b",
-   "titulo": "PF indicia Paulo Guedes por suspeita de fraude com criptomoedas",
-   "fonte": "Diário de Suzano",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNUpBeUQzY0cyYmltN0ZWak9GLU9Qb1RQNHJaWTFrU2FTakV2VWdYUUJWVFVfTlpleGh2TEM1QTBERmpHT29VQ0d4dFJsZGlfRklCTUpmbGtqaTJDT0g4Z3dUcENGUUdFSlV4SlJPMGdFYnJEZVk0cWV2YndFSlBERGpMVDVRLUF1ZWEyZ21KSklXanJxMVdBckxocGw3azFxLS1jWThmVUs3OWttUktYejMxWFMwWDFUZVVBYW1aQQ?oc=5",
-   "data": "2026-12-23T19:04:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
