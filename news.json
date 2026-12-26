@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T23:30:35.883Z",
+ "atualizado": "2026-12-26T23:36:33.378Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-07": 1796637635501,
@@ -80,6 +80,18 @@
    "empresa": "Vale",
    "score": 5,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1yb21zp",
+   "titulo": "BHIA3: prejuízo de R$ 4,47 bilhões e recuperação judicial em 2026",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeVpONHhNTTg0UktsQUp3b1pHdTh5MmtQSGZWRnZ5VW45dElfWGl4TElvMkRNOTlrM1ZTODdSd3NZV3J5SUlvalpaMzFDOTlUSGFQWjNaeGxZQVBka2Z3SzYzMXBJZUpsa08yajJNbGJJakpKcDM3ZmREdWQ1V3poUm9YMDhrOWpXUG5YSTZaTUFELWgzXy1aVUFPclRzdnJlYno3OEVERWh2QnU3VWc?oc=5",
+   "data": "2026-12-26T21:35:37.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 7,
+   "marco": true,
    "avisado": false
   },
   {
@@ -1622,18 +1634,6 @@
    "cat": "IPO",
    "empresa": "",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "cdpnrx",
-   "titulo": "A nova série natalina da Netflix que mistura futebol americano e a Segunda Guerra",
-   "fonte": "Rádio Itatiaia",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYTc1VTF1aVdsdWVNTFZLWDFSQ3p5N2ZjRGRSdWNmMFVhMWo2ZUI4WmlGZ2o3M2kxR1pSb3lDaW9LRWxSMXpWUUhPSTlESGF1dFFXczFLVWVKUlN4OC1Nb04wT2xhUnFnUU5kdkRIaFN1T2kxVHh0Rnk5dVB3dDNfa3FDYmc0RllrdTV2YjZoQzVJaklJZ2lOSmY0bUtUajkzZXdpZHdoNnBZQTJud0NlYXdtVm1JRlJl?oc=5",
-   "data": "2026-12-23T23:32:29.000Z",
-   "cat": "Mercado",
-   "empresa": "Netflix",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
