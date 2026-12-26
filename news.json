@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T12:30:30.169Z",
+ "atualizado": "2026-12-26T13:30:39.344Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-07": 1796637635501,
@@ -34,6 +34,30 @@
   }
  ],
  "itens": [
+  {
+   "id": "12hca37",
+   "titulo": "GTA 6: Take-Two regista a marca SixM, possível sucessor do FiveM",
+   "fonte": "Future Behind",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rMWY4dlV3RTQ2Tm54ZzM3X0thcHdHUHZHQXdUMkliTzlLTEhfMWpQVEdQZVNEU3ExQUsxWWhLRkJSNG1kOUxwRXpyQTlNcjRURWpsdmN2YW8wOV9ObzVMOTVGODgtR1RyLVF0bGN4bkVDcXM?oc=5",
+   "data": "2026-12-26T13:07:44.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "c3xu75",
+   "titulo": "Núclea conclui aquisição da Data Rudder",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nbDhXcElPUERoU1hyazA4TXpBY0daSU5fd2FPb3pNaHBFazQwOVoycEVNVXBtVVZ5X2lxNVRuaTZyT1l1c1VObmtMbXRDSHFlM1lKdzBwVTVvTThLS2lCYnNzSmVTbGRMUmw4UG41Ync?oc=5",
+   "data": "2026-12-26T13:05:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "1h6r6x6",
    "titulo": "Esportes a motor em GTA VI",
@@ -1815,30 +1839,6 @@
    "cat": "Mercado",
    "empresa": "Meta",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1sb6vl3",
-   "titulo": "Negociação de derivativos dispara quase 50% na B3; entenda os riscos desse mercado",
-   "fonte": "Valor Investe",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSjI4LVdjV3hJeWU0Tm5CTnUwbjAtSFZmUW1zOFJ3d2MzYkZIM0RsWnVCTURFQjl4a25pdXlCMXV3VEdRQXltcUpKa05NVzJWRURNck14bHpZRTZrSGxsblV2WWxGenJGWEZncVBWaThhc2JuNjk4d0ZBVTJmNjJ5c29JRi1QSGN4WldBa01pcmEtWkxwSVhPbUg0T25YTmMxNWpsT0RuRzZmSFVlZDhFT3FiS2JfLTE1VHdtYXZUX092NDA3NTJzZzE3LU5SeEVPTm9GVkh6WjJpSTkyVlhuVDk1T2NpSVlQenFJV2JUWnJIa21BVk5n0gGGAkFVX3lxTE1wN0l0dXhLZUw2WEUxbk1DNmpfSmV0Q0tGR1QwWmZ0MkpVSXU1NEdWMDloRFhyMXptbmh2SFpuYW9xYXFSR2diQnNsWEhULVVwRUVoNU1mOU5kR2NubDdqal9wSjFNeWN3MmFnY0kxZXVZYm1YZWp0WFp2alhEUV9Ub01sbFlfZm1BNDI3cjR2Znhpb2RiMl9wREpkSGVTbGc4Zi1CRHJQX3JCYTZKajU3eWtTTHFnVXhEUVFXQTZIaU5ITjFIMW16YmM1cEVtWmdFZGtleVBhWmFKWEZGZkdIOUdEblRHU2RwZ2NldjlSQkdnb1pnY1ZMTDlZOGxVRXVVa216SEE?oc=5",
-   "data": "2026-12-23T14:25:00.000Z",
-   "cat": "Movimento",
-   "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1yvbdvl",
-   "titulo": "Euforia com Inteligência Artificial coloca 2026 como o ano dos maiores IPOS da história",
-   "fonte": "Broadcast | Financeiro",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ3hEcFMxbWl4VkhoejNhZVJLNXNYOW04NGxhX1Fkb2g0S2dHX3hNQk5mUk9yQlluajA5OVdoYk1mVkVYU0dhcS1Ja0JZbi1NQlNwSFNmMk5wcmxETmdZV05PV1I3LVRZbVNEaGUtdEhSRjFTUEE2NWxVOWwtb1VGbFRfd051d05QYjhNakFqSkg4UlhSaF9lRUNreU1lZ21pRU9WMVVFY2FtM1p1dS1xRFRvYUZEaDllLUJ4RHZORQ?oc=5",
-   "data": "2026-12-23T14:15:00.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
