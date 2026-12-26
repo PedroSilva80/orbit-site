@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T18:00:40.344Z",
+ "atualizado": "2026-12-26T19:00:39.392Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-07": 1796637635501,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ba5hf4",
+   "titulo": "B3 terá apenas três pregões até o fim de 2026; Focus, IGP-M, desemprego e ata do Fed movimentam a semana",
+   "fonte": "Gazeta Mercantil",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zZ1V3VGxZQ0FuMDNxRFlqZzhScndMRmIzcXVCbzAtOGNpdFZ4bHNxUDFHM1hPM3Uwbmp5XzNFMGhYMU9lekp5ZFBKd1FBTzZNbGtuajAwb0gzQWt3emdPX29sOTRqZllXVHdHNlozSVp4RG5xSWNv?oc=5",
+   "data": "2026-12-26T18:39:17.000Z",
+   "cat": "Mercado",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1k0kg8l",
    "titulo": "Em dois fins de semana, filme agora na Netflix derrubou um recorde de 9 anos do cinema indiano nos EUA e no Canadá",
@@ -1755,31 +1767,6 @@
    "cat": "Risco grave",
    "empresa": "",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "6eshns",
-   "titulo": "Tesla entrega primeiro Cybercab a cliente particular em meio a investigação nos EUA",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPclp4T2k4TW1oWm1mRUFIc3ZlRVpTTl9mVHBGYlktMFVkeDJEVG5jNEJmNTJibFNJdHhpNF9sUDk2bWFteHE2YjY4YVoxTHVDQWtSSjFIU2NRLWtOdG9EbHJVOHVyczVYTVNzdm1DdmtpLVRMdVp4QS1xTTJaSzFVLTlCMEU5LUpaMjNvSGhmVi1QNjM5SExjVWtHdzB4UDBqd0tSMVYxRDZ1Q1hhZmp6NXlKS0hlVlUwbS1yMGpzN1RLNE5hR2MxWEw2LXU1SnVocE43VkZCaGd6cjA?oc=5",
-   "data": "2026-12-23T18:42:34.000Z",
-   "cat": "Risco grave",
-   "empresa": "Tesla",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1798052454650
-  },
-  {
-   "id": "1au8hdz",
-   "titulo": "Rockstar explica por que GTA 6 não terá pós-jogo tradicional",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd1pyQmlObjVhVmxvMHV2N3lxWjFBd1JmRU1PZzhsYlQ1OWl2S0VycmcwNjlSSkt4akRySl9kTmNEMFk3RkhuOW5tdWE3WHpBZ0V3bDBCb29PaWY3YmhVZFVDQ1F0VWNRenNvd2tXM21vdnNKQl9DWkhaRGpFNktFNV96Y1R6QkpudXI4bTlSX2JBY2VnTjRhVUM2QQ?oc=5",
-   "data": "2026-12-23T18:35:30.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
