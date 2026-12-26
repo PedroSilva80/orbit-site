@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T15:14:35.453Z",
+ "atualizado": "2026-12-26T15:30:33.875Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-07": 1796637635501,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "mxm9yc",
+   "titulo": "Um ex-desenvolvedor da Rockstar acredita que GTA 6 marcará o fim de uma era nos videogames",
+   "fonte": "Demócrata",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMEp5TlMxak1GRkwwNmt3dzRKX2MtSHQ1VWoydThvcWZBSm9wbldHTndPNGpnbjQ3dGl3VGZRWkd0OF9rUGZKR2l4MWdUMnViT0ZBQjFva1ZYMkFLMGstVnp0M2ExZFdiNjd4QlVwcjVyM0JpdGpab19rYndRVkt1RnRMcDNlZWpiYkJ0Qk5BOHdUUGdnek9xYS15UWN4eVd6MEl1OURoNXVGWHRWWFpsejFlcTViOGhqOFlSOXRXMGdXbkc3TGhXM1FB0gHPAUFVX3lxTE42a2lnRkpQTG5LUC1hNDRUbzgzaXJfampTNm1xN1NZMVJEZ19aMWYxdjVsdmloTkpxX3k4X1dCbFFTWXBNNFlScVVpY185WDBpaEhiMnR5TE0zRnBwQnpzWndUWGUyLUtMSUMzaks3T3lKX3JGcEtMNHVzUlk2bXJlNFpTajUyYXZlZ3llNVFKcnJVSE9nSXNNakNYOUdHOUo4RFQzV3pMZnltWWx3czFTN1BzYTlPeVRqYkV1cG5XTGdOS3JQNlhCYmtObDZyVQ?oc=5",
+   "data": "2026-12-26T15:17:24.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1trv2dy",
    "titulo": "Morte de bebê em Lorena: Polícia Civil investiga caso de criança de 43 dias que morreu no Natal",
@@ -1828,18 +1840,6 @@
    "empresa": "",
    "score": 5,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "c2kkch",
-   "titulo": "Manni L. Perez leva Lucia de 'GTA VI' para clipe de Travis Scott | Diário do Grande ABC - Notícias e informações",
-   "fonte": "Diário do Grande ABC",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQekEtbkxGZHJVYktmS1VtbGx3MnZpbXZJVFRiWnFudnhmVVNXSEtwZU9hYndpQVRiWElBaklyVjFGUC1aOTRacXlFa1IzbDJORGJ5R1lpMDNvV0RUakdVQkh5Zk01NjJGNjhFV3E1N1dXZFhmOGRneWhqMmFlWnFyX0VMT21tR19PRGM0Uzl1YUJZWHVVdm5DdGhHZmlJc2JGVTNoQg?oc=5",
-   "data": "2026-12-23T15:51:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
    "avisado": false
   }
  ]
