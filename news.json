@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T22:00:37.517Z",
+ "atualizado": "2026-12-26T22:30:35.662Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-07": 1796637635501,
@@ -34,6 +34,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "1fvvjy0",
+   "titulo": "Google proíbe anúncios de bets na Argentina após nova lei",
+   "fonte": "Live Marketing News",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN0dlLWdtampaOTlrcl9RYWJKek53d2VZelFoWncxeUdoNDVETDlDV0p0OUxFSG8wdFNLYXBzVFpyaFMzMDlzeklmZHdmMGN4bGlQM2ZEd1Q1dXRveURKRWNWU0MzU29JSkQwTkt6QXNjc0FmQ1c2VHRYUFRsSFdUWTNB?oc=5",
+   "data": "2026-12-26T22:13:58.000Z",
+   "cat": "Regulação",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "165il4u",
+   "titulo": "Valor de mercado da Anthropic supera US$ 2 trilhões após IPO: quais lições para a OpenAI?",
+   "fonte": "TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT0Zfcm5pTTFqZ1lFeUNOTnlSSTl2VlpUU05hUWZNZHE2RnNuZWFUc3M5T3dKdzNhOThZSExkWW1nRm5GQ1BjUS1GR3BlU0NWT1JsbHlZc2NjeU5iWjNUTG1TYklZVlBhMTJZenE0TFZSd1BsQl9jN1NhMHJCTG1pbExMdFpzeDZuUC1iSXJsVVFILXdiX1lkRWR3d3dOZVFTOF96SHM3YTJZOHFVSFBaZEFDa3RTS0l2LW92SWdn?oc=5",
+   "data": "2026-12-26T22:09:05.000Z",
+   "cat": "IPO",
+   "empresa": "Anthropic",
+   "score": 10,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "pim22x",
+   "titulo": "Calor recorde no Vale: Cachoeira Paulista chega a 38,6°C e Taubaté a 37,5°C",
+   "fonte": "Metrovale Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ1lVYXAwX1FZbkYwQ3d1UFQycjZMbGRSYkxrZ3FFcTM2eTh3NXEyYVpicDdfaENkMEJyeXV3MGI1VVNiRjdkQXJLZHpKWXVlTkhMNEVpdHNNbEhDcGtlekhhdWdfMU4zVEZIX0ptT2ZxMGcxWHd1aG9kUUNST1N6NkRIdVRlcUJjU0FKRnBGVzcwVS1ob2RmWkcxSENiYjdzSnBFZzFsNHBNS2pOM0d4OTlsaDhWa3Ff?oc=5",
+   "data": "2026-12-26T22:02:24.000Z",
+   "cat": "Movimento",
+   "empresa": "Vale",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "xk001n",
    "titulo": "Com máxima de até 38,6°C, quatro cidades do Vale e região batem novo recorde de calor no ano",
@@ -1597,18 +1633,6 @@
    "data": "2026-12-23T23:20:00.000Z",
    "cat": "Mercado",
    "empresa": "PRIO",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "cffc1z",
-   "titulo": "Adiamento da reforma vale mesmo com destaque de Dino, diz governo",
-   "fonte": "Poder360",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNW96MXBJOGJFZlRzWUZKUTAxczFpRi11MkdsV0QtX2JDV0U5ZnF2M1JoRWhCN19pZVNqZ1ZNamxDZWZKRDNRWjNlMU1xRzJtdXpHSktiLUhlZVJYQkN3cDBvOHRPcUdMRHBCam5qMTFiaTdaWllvNHZnZTRRbHRnWlUxdGk2dTFCa01yTVJrWTNtd202WU5KTmhtY1NXQ2xCSXhqelNwX3lNRmVL?oc=5",
-   "data": "2026-12-23T22:20:27.000Z",
-   "cat": "Lançamento",
-   "empresa": "Vale",
    "score": 6,
    "marco": false,
    "avisado": false
