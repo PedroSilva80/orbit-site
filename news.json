@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T17:30:34.241Z",
+ "atualizado": "2026-12-26T18:00:40.344Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-07": 1796637635501,
@@ -1779,18 +1779,6 @@
    "data": "2026-12-23T18:35:30.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "imuiat",
-   "titulo": "IBGE aponta alta de 0,67% no IPCA-15 em dezembro e fecha 2026 em 5,08% superando teto da meta",
-   "fonte": "Brasil Inovador",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRGpMX1U5bEtIa3ZWR2dvaC1WbUtmeTJpbkRodWplN0dfckhWTnN3Y20zNld2MTFvTi04SnBROHl5RC1PMjU3WEJ2YXpSbHhYODFTSHVWNzh1dUNYeGp1VmFFNUNfSHhJeFY0SVJSOXNIRkxqNVBqTGtySlEyTmpRRnNJVlFLSkMtZUpyS0tETld1MmZIQlNMM0lOQl8xcFdVVlBJNUV1WE43ekQ3R0V1aUxTcHFlMnZycXVQdA?oc=5",
-   "data": "2026-12-23T17:55:22.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
    "score": 6,
    "marco": false,
    "avisado": false
