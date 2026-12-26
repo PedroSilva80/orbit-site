@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T12:00:41.137Z",
+ "atualizado": "2026-12-26T12:30:30.169Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-07": 1796637635501,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1h6r6x6",
+   "titulo": "Esportes a motor em GTA VI",
+   "fonte": "AutoHebdo",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX0psZmVhTkUxRXl6SHpuczc1VmZkQzdhSmxnY2ZPV0o3U3JVb2h4ZUR3elh6UE1DRjZvUmdiWW5jc2x6OUFIbHpaTWFlUzBjazZBZGVtSG8zR25UVnNHX1U4WElocFFWYzEtNXpuMkNIbkcwSms2YzJ6c2xBMGpkbjhVYXNhSlRzVlVJWEhjWQ?oc=5",
+   "data": "2026-12-26T12:08:04.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "svqwq",
    "titulo": "iPhone 18: Um informante tem uma data de lançamento para os iPhones mais baratos da Apple de 2027",
@@ -1826,18 +1838,6 @@
    "data": "2026-12-23T14:15:00.000Z",
    "cat": "IPO",
    "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "10dqlvt",
-   "titulo": "Ibovespa tem queda discreta pressionado por Petrobras, com dados de inflação no radar",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xN2FhUW1EUkx5RVRJMTNlTThsdVBtRTAtVmQySWZGeEROUVhzaW9sME9ZMDdWaXFTTVIyQnJiN0lTTFhYcnZOVlRpUHBZMHVIbmhoNUo1VU0zQWZ1VUQ4bmJ0blFwb1U2enFNTWI2RXU0M21PNURv?oc=5",
-   "data": "2026-12-23T14:12:14.000Z",
-   "cat": "Mercado",
-   "empresa": "Ibovespa",
    "score": 6,
    "marco": false,
    "avisado": false
