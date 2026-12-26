@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T14:30:33.132Z",
+ "atualizado": "2026-12-26T15:00:34.510Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-07": 1796637635501,
@@ -35,6 +35,42 @@
  ],
  "itens": [
   {
+   "id": "1bvwdfe",
+   "titulo": "Entusiasmo pelo Claude e foguetões levou a dois IPO históricos em 2026",
+   "fonte": "ECO",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUXV0clRGVGQwcHNrYy1JbDByZkdlRmNtSzc2X2FTTkVqemVMbVY0b04zQ01vSkx4dmNsRFJqZWIyUEFJRUthekl5SUNZalo5RHVNc3puRWFua0c0eUpPZFZKek1VZkdvbmRfcFBwZm5NQVA2REtpZm53MmhWc0puVHFkN1dnTU9taHJqeENlT3UtYVY1TF9MUmZpbEUwTmQ0Vk5B?oc=5",
+   "data": "2026-12-26T14:55:34.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1jkypoh",
+   "titulo": "GTA 6 RP: dona da Rockstar pede registro da marca SixM",
+   "fonte": "Rap Mídia",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVa0dfbFlKNXpXRlQ2MEFZS2stZTRmUUdRVWp1QnFhckxNd24zRG9fSDhUQktVX005YktMaGp0ODdFUDIzaWZUX05BRndOV2hTWG4zSm5NQ1ROYmI5bTJ0SER6NA?oc=5",
+   "data": "2026-12-26T14:54:22.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "1mp2wmn",
+   "titulo": "Policial de folga mata motociclista após atropelamento e luta corporal; investigação analisa legítima defesa",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdlFoeDJrR1A1OXZOQ3ZkZFctSXlVQmJHdWhmQ3pFeFMwS19TdnJ6cEstSUU5czVTRkVYcGl3eWtuTTQ5T1BlTDZack1fcjIxN250NUJVYktrY0RaSGYwTVNDSmNYX2ZLR2tkTFpnak9tc2NmQVE4aVlmYlFsNm11UnpodExEbjFfd0VoQWw5cGlncHVhYkpXdWdqWV9nNmxTOHctRlE2SUhqN1E5NGQzc2NfU3A0d1VXVThfbjJydjJuZlduTk5lSGlpSW5jaTAtTEhHQTJ6cEgwWXlYbVhEUlVCUm5oZlBmRzNGbmVwUS1uWWxlWGk2QlI2dlh3UkJNZjZycHVBVXFNb3fSAZoCQVVfeXFMTy1EM1lyZHdFVk5pTk9BRUJJQU9TcWtiSzhIelhZdkRsVmJIRXREWVplaE9LNTNES2FIT2tmZDExUXhUQ0lpeXQwSE5MQm00bGdmWXBUeHFIUWlHOG1RUmpBM0cyY0Z0eUowQ3hXWmUwaEdJbVhRRF8xN3lJYTUwYkczZXAtNm5YNnVKd3V6bVNDREs2TzZBTUEtWWRLQlNsLWpmYVFoX19KMENVQ2RWdXBEdEFLUDFVZkVkV3JBVlJPSFI1U3dXWG8yRjJHbmxMRzVGUzhjNy1lY25USWFPUkFpNmF6QXdSVkxLeDlhaTRPWm5uTE4zQzJyM1lOaXRvdUlyRFBrWE5zTngxTnJmUmhYNTU4ZDFQblhR?oc=5",
+   "data": "2026-12-26T14:33:32.000Z",
+   "cat": "Risco grave",
+   "empresa": "",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1rix28y",
    "titulo": "Take-Two registra marca SixM ligada a possíveis servidores de GTA 6 Online",
    "fonte": "Critical Hits",
@@ -66,6 +102,30 @@
    "data": "2026-12-26T13:29:00.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "jxwuhn",
+   "titulo": "Versão não lançada de GTA VI roda a 58 FPS em média na RTX 5090 e apresenta travamentos de 551,9 ms",
+   "fonte": "news.lavx.hu",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOX0JkaHZ2cldKS1lQMmI3MTUzMFN0LTNRQVk0NGFzQnBDaUpRNUtMc0VfZnc0ajl4TVZZbHdpdmxkRWN0NkVybVRjUU1ucUJNakFqX2Z6aF9XWWxrQWM1NkoyM041T29RcE00eG5VaU1TNnBkem5hWkI5X1laUTNYTktpdzNWQ0pjMFBfUU0tZENndTJuQnBQejV4REtmYjlVTkcyYXhTVmgtNk5BLW1nQWlmekEyNFoxYUh3eGVJdjBQMWVxT3A3XzFFclRCLTg?oc=5",
+   "data": "2026-12-26T13:16:10.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1giemrb",
+   "titulo": "Crypto: Hyperliquid libera a negociação de Stripe, Kraken e Kalshi antes da IPO",
+   "fonte": "Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM0xwZzBiRGVqbjBMdG9XeWRBaTlRRmVxZUZaOEQ1SDhEcWFHNEpodEo2TVBRWEYzS2NJUXJENm5Jam9Dd2EzUExEVElrM1VtOXc5bHpBUzl0cDBtQXRoZmUxTFdVTlhaa2dSbDRhV1pyUC1vUHRSU1NyUkp0VFhyUy1ieFh6NUU5WU82RFVCMERuR2hVXzlvVVZHOU11QkJyNGV3QTFSeGFhQlVTaGg2VTln?oc=5",
+   "data": "2026-12-26T13:15:00.000Z",
+   "cat": "IPO",
+   "empresa": "",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1779,66 +1839,6 @@
    "cat": "IPO",
    "empresa": "",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "alftyv",
-   "titulo": "SAP negocia compra da Pigment, de planejamento com IA",
-   "fonte": "Let's Money",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR0tDRnl3aV9qMmp2UlVpNUVIdmtKSFlIaUhSQUhQT002OTk2UXVGaUJKTHB4aEhhdTQwRUYweE1aYVpRUU1Ub2ZRMGVoZUhabnUxOVRpS1huTEw2aGs4Y000TmNqX0hrZ0lCamRGaHVoMHFwSU9XSGZNdWR3UDhvdw?oc=5",
-   "data": "2026-12-23T15:43:47.000Z",
-   "cat": "Corporativo",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1k4uzja",
-   "titulo": "Bradesco vê Selic em 13,75% por boa parte de 2027",
-   "fonte": "Let's Money",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMFlsWjVQLWJuSTk1MHp5SkIyRGZKNkp1eEIteXZKY0RjbEI2YmVBQWducUVRV0tPV2FxMDNyY2VsWUVpcm8zelczNzI1eG5RVWdDbVhjUk1mYWFhWHp1Q1psV21fSVNWTV9SVFpaYXhCQWlGVzNwN21JZXFVRFUwRnBFOHZCRXM4cDU0?oc=5",
-   "data": "2026-12-23T15:43:16.000Z",
-   "cat": "Mercado",
-   "empresa": "Bradesco",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ipxry3",
-   "titulo": "IPCA-15 de dezembro sai nesta quarta; B3 e bancos mudam horário no Natal",
-   "fonte": "Paraíba Business",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRkZfU1h5cWtkLVVYdzd3eDlZTk1TcXFJMnVIQ2lxbjNlaHIyRXcxMHRzekxiM0Vtc2xERmJGNnJhOXBpQkJYVFctRFdkaDRkVkZ0bERkeE5yNlNwNHVrMERSXzlCczJNeVh5ZGFUTmZZWlRWejJLVXpxdlpVNjJiQVN2YW5hREdKc1BCeGtRYjJ6NjdGemwzOGI1V2RZeERvSjBUOEZ3?oc=5",
-   "data": "2026-12-23T15:15:00.000Z",
-   "cat": "Mercado",
-   "empresa": "B3",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "p49tv5",
-   "titulo": "Executivos da Epic dizem que IA faria um rival de GTA VI em meses",
-   "fonte": "O Cafezinho",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLWpOZ3EzQnBiaUxRSHBwX29GbW9HR2N4UllNQ3NHVm1STVZhMHp5ZXJZNGRtX1hhU0I4bFF4WGVrUGFEUVhTenhVNG01N3dyZFd1YnNxR1pDekQ3bFVCTzlMazFybWI5eWJLQXhtZ3BRdnMtSnhodkI5eDVLeE5JRno3QmFQQS0tMzlFRDJ6ZGtVeWx3YUlGQ1JuYmgtNlFrODF4WFFPY9IBrAFBVV95cUxQeXlTNkdFbDZRRU1xRkRhLUllVFdQWTBTLUV5eVN0OFVUYXRpY0ttRllNcjRSX3RDUERzM3RDLVBJV2hDM2Q5ZVVpM2V6TkdPWWx2c3JfWWJZTm9sWjNpMWZLMC1FMGZyd1ZQc2xpV2s1WjJ4WW12amV0Rnd6Um1DMWhwekVnU1Uybk9vd28xUVAzRllvUVJOQldPRFh4MUZ6eUxzT2V3eXkyUW9F?oc=5",
-   "data": "2026-12-23T15:15:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "od2ux",
-   "titulo": "Por que montar a trilha de GTA 6 virou um impasse entre a Rockstar e os artistas?",
-   "fonte": "Rolling Stone Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbEJJbF9PTEg4bmx5Wm1rdElxUC1XOWl4cTNIaDAzUk9KZlRaZEZRMEJVb3U1SGpKc05GZkZvNTFZN0poY1huejNXbVhRRWtkaVBFWDQtRXozVEtDT0RZVUY1dmZ1Y011OFJicHZaTmVDeHMyNDFjUTE1YWlJNzI4YUEtdS1VT1NUaVBvc0Q0S2F4Uk1mQV9HLVRpUTVyM2RnZzJFM2VUN0J6R3FuUU9ITXMzTDVsTnlvRnBN?oc=5",
-   "data": "2026-12-23T15:12:02.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
