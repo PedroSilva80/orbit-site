@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T21:00:38.547Z",
+ "atualizado": "2026-12-27T22:00:36.833Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "iqfqrv",
+   "titulo": "Google lança medidas de segurança para o Gemini a fim de conter riscos relacionados à criptografia",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GQVVvcFRzYlRkX25mQk5jb1YwZjdHWW4zWVQ0bm53M3gxZkdscmNmaHkwU0ExdUZPMEVBRFBZb0RHTDhNcXN1Z2laQU5kNFlHTkotSk5Sb2I1QVBSeDFHTmRyckg4S0R1SGdsNmp2a2hIVjdib1Nr?oc=5",
+   "data": "2026-12-27T21:34:01.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "yjbxms",
    "titulo": "Associação que representa 38 mil médicos dos EUA pede que Rockstar remova violência em hospitais de GTA VI",
