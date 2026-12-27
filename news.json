@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T03:00:44.166Z",
+ "atualizado": "2026-12-27T03:30:42.054Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-07": 1796637635501,
@@ -223,6 +223,18 @@
    "data": "2026-12-26T18:02:37.000Z",
    "cat": "Resultado",
    "empresa": "Itaú",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "3uzp3e",
+   "titulo": "Shein perde US$ 5 bilhões em valor de mercado após IPO em Hong Kong",
+   "fonte": "Vero Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSWl4Yno2YzV0bzdhdUMxVW9JVHJLTk1UOGxjTHp5Y1ZDVDk4bFRwYWVRMi15UUJUck9wcXVsVmtKaU5XV3FQejNYQjVCNmpoanV3ai1waHpibEFyMU5lZTBzaGxkZFpjME8zZ182cmxUMlVBM2ZtcElmeE55T0poLW10ejVVN3pndUNzVFQ0UVpPalRHaVA1OHJoTDk5aFo1Y2lJ?oc=5",
+   "data": "2026-12-26T16:45:00.000Z",
+   "cat": "IPO",
+   "empresa": "",
    "score": 7,
    "marco": false,
    "avisado": false
@@ -1633,18 +1645,6 @@
    "data": "2026-12-24T03:57:16.000Z",
    "cat": "Mercado",
    "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1nd8c2v",
-   "titulo": "SEC teria pedido “super intelligence” no IPO",
-   "fonte": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON2Z4aXhod2toOFNWa3JMaU9FUjdIVG1ENWRzLW42MnZrczNqOGZzTWp5VnYyR05rZ1I1dUg3NFViOXZfYkRNYWpFRnBhOUdSbTlYX3lVbUQzRExlc3hOV2F1aVYtRmF3R3dEVjNLWi1hVEprNnJSX3FkYUVjSzV5X2JZM1lPZG5kaFdyNlYzenBNb1NB?oc=5",
-   "data": "2026-12-24T03:10:39.000Z",
-   "cat": "IPO",
-   "empresa": "",
    "score": 6,
    "marco": false,
    "avisado": false
