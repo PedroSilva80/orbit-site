@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T17:30:33.692Z",
+ "atualizado": "2026-12-27T18:00:36.262Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "eg7764",
+   "titulo": "Modder transforma Xbox Series S em console portátil que consegue rodar até 1 hora de GTA VI",
+   "fonte": "Hardware.com.br",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNW1Fa1BkN2VJak9lb3YwM2t3QXVDR3JVWlI2NnpCMjBmX0FmdVBzTW5jVlR4LUU2RXdiMlBSdExwQVU5VzRFOGh4VFR3ZDlmempKWk0wWmNLVC11bHpsSl9RUTBILVgtMUNSTlRZTjFkU0x0WmxjQ3oxNG5UeHd6ODJ2YjVRcnk4dVpwdnBMbS1lSFFYZmc?oc=5",
+   "data": "2026-12-27T17:49:44.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1ufb8ma",
    "titulo": "Minissérie de guerra produzida por Spielberg e Tom Hanks bateu recorde de estreia na Apple TV+",
@@ -1539,30 +1551,6 @@
    "data": "2026-12-24T18:03:00.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1xruxd1",
-   "titulo": "Holanda proíbe venda dos óculos da Meta por violarem privacidade | Mundo | Pleno.News",
-   "fonte": "Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5IdXpIYVlkV2RGV2RfNHlUN25MTzljN2hXcFlsU2Nwa0JVbWFHd2hxc09BYWlza1p0eVRv?oc=5",
-   "data": "2026-12-24T17:57:13.000Z",
-   "cat": "Regulação",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "3euts8",
-   "titulo": "Rhythm Heaven “manda lembranças” ao GTA VI no Japão",
-   "fonte": "Meio Bit",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONnE4bjFUTnIxbVFzS3Uwd1BPYVJxU1RRcW9qNC1ydEhhaHpfR1hwUmkxd19BckxJUGpPZHY2LThvM3BVM290Qk1BaXpVaU5GTmZHWlllYXgyV01kOVFEZUdKejBSSjlBRXNFeUxNaGEyTVpBM0g0cGdrMW1GZDZ3cHQxbnlSaHRYTmdOSHktbndtbHRMbERNaFpWU2YxYmFOaDU4RTV1dUtNdG5DWUpGb0Q1LW8yNXNvc2ZjaldEejFCVnRGYnc?oc=5",
-   "data": "2026-12-24T17:57:07.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
    "score": 6,
    "marco": false,
    "avisado": false
