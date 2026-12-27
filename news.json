@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T16:30:34.865Z",
+ "atualizado": "2026-12-27T16:56:48.553Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1ufb8ma",
+   "titulo": "Minissérie de guerra produzida por Spielberg e Tom Hanks bateu recorde de estreia na Apple TV+",
+   "fonte": "Revista Bula",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96TnNPQ2RWeUoxRTkwa3I2RWR0ckN3SkpkSXNGa3BYeDJwMmJxWjk1UW5BZUJVMTM5U1FFQVBobnBEVGlxb3UxNlZFNEQ3aHJUMHBlb0NfRWV3OS1ZUm5uU3RIcVFNa3htN05yaWtNZkM3TTI2RkNuVA?oc=5",
+   "data": "2026-12-27T16:53:51.000Z",
+   "cat": "Mercado",
+   "empresa": "Apple",
+   "score": 7,
+   "marco": true,
+   "avisado": false
+  },
   {
    "id": "1rh3k4e",
    "titulo": "OpenAI prepara IPO para 2027 com 1,2 bilhão de usuários semanais e uma conta bilionária para fechar",
@@ -1551,18 +1563,6 @@
    "data": "2026-12-24T17:02:00.000Z",
    "cat": "Regulação",
    "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1w3i2x9",
-   "titulo": "Modder recria replay de missões de GTA 6, mas fãs cobram Rockstar",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY0ZUQjJCdUg3YVRGZmNBdkJOSWVLcFlweXZGdlFldHNHd19NcG03OGhGTmtIZ25HcVVtb3c1RVBLWnR4LXJKcjNqSmY3Ml9qS3F6bWs4cWtmREdNQ2NQS2dBZGpkTUozTVB5WXJ1aldGYmF0M2xXeGVJQ1otUFJZX2ZVSkZ2bkdyTTFSdEgzb3hDTFFQWjRpYTNNNTIzanNI?oc=5",
-   "data": "2026-12-24T16:34:02.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
    "score": 6,
    "marco": false,
    "avisado": false
