@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T22:30:36.576Z",
+ "atualizado": "2026-12-27T23:00:43.660Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "wivups",
+   "titulo": "Google lança proteções no Gemini em meio a temores sobre criptografia",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORWNjSjhlUDdDaEM5VXoxWEpWblNNZnlyckRvRURFbW9aSllEb2NFQWFzc3UzSHl6LVlRT0p3Q20tRVVoUGt3cFJxWkVTSXdudXNqaGhjTkpPcENNTWN1bFktb3Vva0Y4WEJaUjJEY1Q5cnd4TllleDktLVUybzlrZVpNckl1dU9LOXp3YlcwQmNlTTRqSE5wSC00OFhiS2pieVdSZ2FFZGtsMFRaLWZUUUk3U19Tam4xOTFtUnhjbjBBT0E?oc=5",
+   "data": "2026-12-27T22:30:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "iqfqrv",
    "titulo": "Google lança medidas de segurança para o Gemini a fim de conter riscos relacionados à criptografia",
@@ -1513,18 +1525,6 @@
    "marco": true,
    "avisado": true,
    "avisadoEm": 1798160438390
-  },
-  {
-   "id": "iugt3x",
-   "titulo": "GTA 6: diretor da Rockstar revela seu detalhe favorito no jogo e escolha bizarra tem ligação com South Park",
-   "fonte": "gamecentral.com.br",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUWlGY1d5cDNzUFh1MjBfSi1NRG1FUEJaS3dPdXdlLTdfVE5qT2liYUEyZWtwbzVjWEVwUDhQYk5ta2s0eU1jaVpqWGNkQ0M2ZFBFSHlrNmhTaHRURUVNMXM0dVFrWnJsS1l2akhwU2RlUTQwaVA3WHRSbFhLZzBLYW1TX0RVNnBob1lha2I5bUZBSVdhcmtVeWlaTEFDcEVmZTdfQXdUc3Eya0Rnc3libl9KbXhIMjVkS01SQXkzODBOZk40LUhsWXYwVXZxNWRwY2x6bw?oc=5",
-   "data": "2026-12-24T23:00:17.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
