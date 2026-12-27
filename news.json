@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T12:00:48.869Z",
+ "atualizado": "2026-12-27T12:30:35.203Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "l4sqyp",
+   "titulo": "GTA 6: Take-Two solicita marca que pode indicar chegada do RP",
+   "fonte": "Metrópoles",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLUxDMUJEVG5mYkxDdFpOSThGQ29xOHJ1cS1MaXlBRkwxZ2VvYU9FRjlMT1hBNDVqTlU5aDUxa1lYSzFUNVhWM3NoZGZsWjVZLXlRTmpjMVJZQTJsNFZBdnJvdE9WbXpDWVFxUjJ2MkdDb3NaZFNXSjFJXzhsVndZaklaempCSXJpRFZKRDhfZWFpRS00Rk43WmFJTGZEVUlwbWRkMGJSdmxueUViSGNEQWtR?oc=5",
+   "data": "2026-12-27T12:05:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Take-Two",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1jqwslv",
    "titulo": "Irmãos Batista, da JBS, querem comprar o SBT da família de Silvio Santos após aquisição de outra emissora de TV",
@@ -1538,42 +1550,6 @@
    "cat": "Regulação",
    "empresa": "Meta",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "14udxgx",
-   "titulo": "Petrobras na eólica: a conta ainda é do petróleo",
-   "fonte": "www.ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSHJsdTBUV3Y5VVdfUWdYLXNtMU9YeFIwUWM5blFwZjZRQTB5TjhXY1hDQjhNa2VHNERjS0ZESThxUkU5Qjl2enJkR2lqa25rVkI5TnpzRG1NaGJfc2lsRGxxeXhLT0ctY29aSlRCLV9WV3doY0tzd3VJRXN0NjlhaUR4LXlVWEZxNzU0VFdWdlZPV1RzOVBUN0pn?oc=5",
-   "data": "2026-12-24T12:23:23.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1iqvbo3",
-   "titulo": "SpaceX limita velocidade de satélites na Ucrânia após uso indevido em drones de guerra",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeTNtcWR3UTh0S3dSbnJpR1BtVGJGaEMtNlpQYnlyMXVpVm9OUGFERXV3Y0M5N0JNdGRqTTkzZVk4SVF2QjZzVmdvRk85eTd3SjZNX1JfMk5TZTl2M1drQ1pLM1pRQkRHWVJUWkZpN2JMOE80clZ1Y185eDkzeFpjTHlZRVd1SmNhWk5DTGFrTDNyRU5HU0xCeFdoYm16aHp2N19ndzdfcHNKOXA0YU4yY1NxUG1sY3hYbTVmNXdMX3c5cGZNcU1jLWY1VFFZQzN0LTZPT0R0WQ?oc=5",
-   "data": "2026-12-24T12:21:43.000Z",
-   "cat": "Mercado",
-   "empresa": "SpaceX",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "vbhf48",
-   "titulo": "PRIO pode desembolsar até R$ 5,3 bilhões com pagamento de dividendos e recompra de ações",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMk1OdUhvblZIMUl2LTUwbGMzVm1hQ2NKOWM5WGR2MVY3RG5uWWtsemN2QjBMN1g2NE1aWVJ5MHhnVVotT05JMmJOa21JaWVzWGNycG82MUJtNUFYUWpWM0R5OWkyUF9kaWltV0dGM1dFN0NqR1VHTWh1SkluSHFhTWNKbmk?oc=5",
-   "data": "2026-12-24T12:18:00.000Z",
-   "cat": "Corporativo",
-   "empresa": "PRIO",
-   "score": 8,
    "marco": false,
    "avisado": false
   }
