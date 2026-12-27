@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T15:00:38.750Z",
+ "atualizado": "2026-12-27T15:30:36.803Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -35,6 +35,30 @@
  ],
  "itens": [
   {
+   "id": "hb1kf5",
+   "titulo": "Banco do Brasil lança medidas emergenciais para vítimas de temporais em MS",
+   "fonte": "Brasil 247",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdVQ1OXlISWxOc1hDSWp6SGlSbHVpX2hwTzBuMW50Z1c3X1JaV3JRNUh3V0F5TXp3ZVMxRTJJQ1Nrc2hyeUtOYktOVjUyUTg3cGtnVldMWWo1SUFzUUNPTkFHTUlJc05lM1dLUFkwQ3FyODlDd2ZYS0R1XzB5ZllnWXFpNnpzcmt2OW9yV21JWXVtLXB3M21McVFRZ1pIbWROUzdkNGxMZURDeGJC?oc=5",
+   "data": "2026-12-27T15:07:01.000Z",
+   "cat": "Lançamento",
+   "empresa": "Banco do Brasil",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "12p2u8m",
+   "titulo": "Banco do Brasil lança pacote de apoio a vítimas das chuvas em Mato Grosso do Sul",
+   "fonte": "Metrô News Jornal",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcTVXZmJwUkZ0THFVT3VrdEE2NDJxUS03V1pGUjgzNzFxU21meFl5M29nSkl4YnAtQUZlN1RpOEM3cEhXTUY0Zko5NGFWTUFreEl3ZUZ3ZUN0cmg1YXBQWXlHYThCeWs5Tl96S1g0VGRwUDAzODJJRldyQXhFZXR3aFBIcDlFNHJjWVJDQW5xemxBWUREXzlMME1EZllFS3lTYV9zRU0xdVlndw?oc=5",
+   "data": "2026-12-27T15:03:54.000Z",
+   "cat": "Lançamento",
+   "empresa": "Banco do Brasil",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "18ssymk",
    "titulo": "Incêndio em estufa de fumo causa prejuízo de R$ 50 mil no Alto Vale do Itajaí",
    "fonte": "Jornal de Pomerode",
@@ -54,6 +78,18 @@
    "data": "2026-12-27T13:07:31.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1c3hoff",
+   "titulo": "É, simplesmente, o melhor filme de guerra da Netflix: Uma joia do cinema que mostra o lado mais atroz da guerra",
+   "fonte": "AdoroCinema",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WUXNpaDJKU3d6Vm1PSlBnZjh6d0Q3Tko4Ym80TXdFYjNSLXRSQjVVQ3RKN1d6Vk1jMzQzdVg2Yk81ZWp1RWFMMS1VbHpYSFdhQVNLOGlTa3FueWNsNzFhUEVjdEJtVWFjU1VGdWtpT0LSAXZBVV95cUxQbzFsX0lBd1l1bXpZeExQSHZ5LXhCQjNHR1RSZmNEZThwMEc1c0xLclN4TzI0c25NQWtLZTRjcE03VjdXUzk4cC13dHJmWDhlb3NMQ1dnei05d0NNdzZfNVVTZ2p1dHlXSkFiWllVWlpBcENXTVB3?oc=5",
+   "data": "2026-12-27T13:00:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Netflix",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1538,54 +1574,6 @@
    "data": "2026-12-24T15:35:20.000Z",
    "cat": "Lançamento",
    "empresa": "Vale",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "12ngwsn",
-   "titulo": "GTA VI no Xbox e mais: selecionamos os melhores jogos em promoção agora",
-   "fonte": "Olhar Digital",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSE5mMmx6MDlERnczdlBOa1phMDNLTThwVUdtblBiV3FSTzJ1aGxPT2treFZZaEZZSEhRSll1V29JS0QtTUJqYzJNNkxyNWswS0kyWHpYZDR1alJMOE42RHRCZEJYYWlFTFo2dGswd2pHcDQzdDhqRWp2SzhGZGpUTEhpUzdFTnVJUFYxb190aTFERWZUZUJiWU1MRVVhaHlGX1p3azFKUVJacGpWZGZPeEVfZ1Boc01BWnc?oc=5",
-   "data": "2026-12-24T15:22:30.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1erali1",
-   "titulo": "Com rodovias bloqueadas, MS lança “Google Maps” emergencial criado em 24h",
-   "fonte": "Campo Grande News",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVVlzVVByZXZaVkFIOFJGWU5Mb2hsUWd4NC1nMUJXY3lCRHZidDRwMGtBVkpBUjhCcEJIZmZMUEpJZmV5eFZ2ZE9BY1Nrc1c1c3hxa09qQmxvLXVwZVlmRmQ0ZTBlOFMzMHJINUlIaWo3TThLSG1fdzN3aDU1SlUzanNTRnZ4SVl2dnpya0IzTE96QzVuMENqUWZOQ1JSRWF2WXpEYzBpU1o2Q2VtUmxmNVhEOHpBcEx5SzkwdQ?oc=5",
-   "data": "2026-12-24T15:18:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1c0k7dq",
-   "titulo": "Mod de neve transforma GTA 6 sem atualização oficial da Rockstar",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUlsNF8tbXk0VEtwTDVlNTVhV1VyUXVsVkg4ZWN3d21yd0NMalVGT2NFQ0tQcmtWSGFZZzZpZzNVODltQWlVZUtvUzFSREhlOGh1czlYbVc2R0d4ZHJpVUlhdHl2VDZUeU9hSE96bkRUMF9FR1N4X3RGLUpZYWVtOHpOU2lWTTFMaE1XX1hpQi11ZkR1OGxZLWlJQnBzaFFP?oc=5",
-   "data": "2026-12-24T15:12:19.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "zkdxpw",
-   "titulo": "Google lança site para você acompanhar a rota do Papai Noel pelo mundo",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNWJhdW5aYUFXSXphNFZOem5sNkZMZW9ISXJKUy1CMzBSbjNpd19ldjdXVWUyZGJOT2I5cGJwQ3B4VlhFa1c0WUozd1VRVlZjUTRkNjQ0RU9fU2tPTUJnMW1LUFJvQWNMcmlsdnZEZ2MwdUpuTnlrN2lBVTljREFWMzctSUxBN21MbURWQ3RKYVRRMzJFVWdwMjBn?oc=5",
-   "data": "2026-12-24T15:01:38.000Z",
-   "cat": "Lançamento",
-   "empresa": "Google",
    "score": 6,
    "marco": false,
    "avisado": false
