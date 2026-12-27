@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T01:00:39.830Z",
+ "atualizado": "2026-12-27T01:30:36.040Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-07": 1796637635501,
@@ -442,6 +442,18 @@
    "empresa": "Google",
    "score": 6,
    "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "14i9bc6",
+   "titulo": "BC aprova compra da Data Rudder pela Núclea; bloqueios somam R$ 76,4 bi",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ1VYN3p2b0w0U0ZrLV9VRmNMd3dLaFNwalJld2dsZW41SzRoSkhVVm1mZURhaEhHRXJKUnYzeC15clc5cXZmSUg4Zm5lR3otYzZhTjhyNmozejd2T3lkSVNfTVJvRHJFLUk0ZjVSak9YNEVpNzVKQ3Q2d0psYjdNNWJXbXM4MnBITHRreG9XZWtQWG9YZ29Pa1h0YW9jemNnUEFJdWlsNWJJckFrVDItYWhaREx4dw?oc=5",
+   "data": "2026-12-26T12:32:01.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": true,
    "avisado": false
   },
   {
@@ -1637,18 +1649,6 @@
    "marco": true,
    "avisado": true,
    "avisadoEm": 1798108231273
-  },
-  {
-   "id": "113czrw",
-   "titulo": "AMD Zen 6 está chegando aos notebooks gamer; Gigabyte prepara lançamento para janeiro",
-   "fonte": "Adrenaline",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYWc0RU1rUnJvYmNSeFVZZ1lNLUFwUGR0OW0wM2FRbjlMX043aXdmOVBFcXVSR2ZVMUJsWTc2OEpoOXNUd2paQTY4b0NTWGZvV3l0UHVGNGp0bkpBdGp1eHZSYkRCSGVvVnlXX0Y3d0FvZ3pUMXE3OXpFY3hDNDBfTldSbmdFR0ZxbFVvTTVHNXRqdTU0WVF4bzlPVWVuMjdiQk5fdjZXeThjbFhNMGNlUXhxM3docmdRZ2tnOWpxUzU0UQ?oc=5",
-   "data": "2026-12-24T01:02:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "AMD",
-   "score": 6,
-   "marco": false,
-   "avisado": false
   }
  ]
 }
