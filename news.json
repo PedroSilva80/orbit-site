@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T14:30:40.397Z",
+ "atualizado": "2026-12-27T15:00:38.750Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "18ssymk",
+   "titulo": "Incêndio em estufa de fumo causa prejuízo de R$ 50 mil no Alto Vale do Itajaí",
+   "fonte": "Jornal de Pomerode",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRmdTMW12SWJ4M25tWkNxMW93N09VbzFrOEJKWXdxeUhzbkRrdlhFQklpdnRTcVAtX2tsWEpYNEx6R096RVdQNmd0RldkcmhyY0xwMHZuelA4eWVkYkFiVzhOXzRyQ3hjSGhMY09jc01nZy1JZ0QwRlJ4Q0VGX3J0R3d2Q2tqUW1qbWpITE1heUh6VjF5bVFpVVo5aHQ1RTJVTU95dThRMGNCVGxJbjktX1FaSQ?oc=5",
+   "data": "2026-12-27T13:33:38.000Z",
+   "cat": "Resultado",
+   "empresa": "Vale",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1o4g1u3",
    "titulo": "GTA 6: 38 mil médicos de urgência pedem à Rockstar o fim da violência nos hospitais",
@@ -96,6 +108,30 @@
    "avisado": false
   },
   {
+   "id": "1bip17w",
+   "titulo": "SURREAL! APÓS PATCHES, GTA VI NO SERIES S AINDA IMPRESSIONA CONTRA O PS5!",
+   "fonte": "Xboxers",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNXM4QU1uRktTOFRRZDJGZkozZ0pNcGxBZkVRRVNXaXdMOWtCY3d0M1pURXh3bVgxd1o5YlRHSjViczJoclZBTEJ2d184RlBGVzJQNS1EZEJZOTBOZF9Lc3NZNWNQU19NNW9Wb0lSYmNrRUJMaUJZbVIxQVJDa2ZQZnVoQTdWVHdZTThYV0ZpeGZRdm5PdlM3QVNR?oc=5",
+   "data": "2026-12-27T11:07:51.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "bo7hbl",
+   "titulo": "MUDOU! NOVA ATUALIZAÇÃO DE GTA VI CORRIGIU VÁRIOS BUGS NO XBOX! MELHOROU OS GRÁFICOS?",
+   "fonte": "Xboxers",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcFNyWi1POUN6MjczUVpSYnFXRmE5bzVyaV85NWs1ajdJY3BQUURqbXhkUG1yamJJOXV4S3hOWmdkSERKcGQ4dk1rX0pFSDBGWWpyOHBOeU5VLU9tMHVVQmtvNWlETHl4LS11amxEMmVNRE01b0hNS0E3enY1S1RWeDljaGZOVFpOTXljaVFvcGZKMUNCUzhBY05ZU3lQQWhnVWUyWmE2U0FHQQ?oc=5",
+   "data": "2026-12-27T11:07:13.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1jqwslv",
    "titulo": "Irmãos Batista, da JBS, querem comprar o SBT da família de Silvio Santos após aquisição de outra emissora de TV",
    "fonte": "Portal Tempo Novo",
@@ -127,6 +163,18 @@
    "data": "2026-12-27T09:30:00.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1nw3snv",
+   "titulo": "Os veículos elétricos europeus agora superam os da Tesla em autonomia, mas as tarifas dos EUA podem limitar a oferta",
+   "fonte": "news.lavx.hu",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVVMwOXlnYmVqVkt5SHZ0LVR6YnlmcUk4aGZ0ZTNGb1lTMFFwblNkWjFpQUl3YktIREVvUk1STjdKUG9wOUFNaGRSbm1peDgzaWJxRWtXLW1BYXMzLXZYVF9WZFVCXy1lWTQ2RFoydUFJdmN6c3JZT2pCLWRYbWJfSUQ3SG9DcENJNWJFcnFBTnJWTzFqQUFiaEtHRW5xRkJmLTJvMVYyU2VCR2lnbkxXTHIzR2xOMW9ub3FmYk1hR25SUkE3Ri12anJpU1M0andkcFNVT3BKblR4NTkyWGVxS2hYMFo?oc=5",
+   "data": "2026-12-27T07:47:04.000Z",
+   "cat": "Regulação",
+   "empresa": "Tesla",
    "score": 6,
    "marco": false,
    "avisado": false
