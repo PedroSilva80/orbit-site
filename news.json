@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T16:00:39.464Z",
+ "atualizado": "2026-12-27T16:30:34.865Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -34,6 +34,19 @@
   }
  ],
  "itens": [
+  {
+   "id": "1rh3k4e",
+   "titulo": "OpenAI prepara IPO para 2027 com 1,2 bilhão de usuários semanais e uma conta bilionária para fechar",
+   "fonte": "Revista Empreende",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNWxYZVhjLV94UXJidDN2SW40U1FDcTFwdDdNbG9JMU1MSWwxWTBGbGVwbU5zaVNEdHVVVjRGd3FvdzdSTXFJN0RBRzlmSi12Y2pTUy0zMHNVZFBKUHprVmJ0WHFtVnViNlJKV2EwWXZvZUU4cnlRVVI5UkF1VkNfajJtMU5oT182T24tZ0xZN2VZdGNacWkzazRtS2JzVUR2SzBDZzAzX3Vva2NlOEt6Uy1qWHZnbGxYUV9RcGZfbkwxdGxHcXIzdlYyRQ?oc=5",
+   "data": "2026-12-27T16:05:00.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 10,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1798389034865
+  },
   {
    "id": "hb1kf5",
    "titulo": "Banco do Brasil lança medidas emergenciais para vítimas de temporais em MS",
