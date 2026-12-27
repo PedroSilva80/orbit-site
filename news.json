@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T16:56:48.553Z",
+ "atualizado": "2026-12-27T17:00:39.993Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -47,6 +47,18 @@
    "avisado": false
   },
   {
+   "id": "179p2yi",
+   "titulo": "Iphone: Apple lança atualização para corrigir falha de segurança crítica",
+   "fonte": "DOL",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdml5bVJzM2QyVnpZQTU1NGtxZTJpNTd6ektNYlhDbHZvSFVEcGZOR0pJSUdMb25qMTB3YjVXTElBMTFucU9iSHltVDBuSlpyVWhlZnh0WXQ2QURoRFpBNlFhSkdYTFpWWWdVWVI4OHVyQmdBMVd2NlJ1WXNrQUIwdnpFT1dUX3VWNU5pVUF2UHQzanhKZmV0YXBjUVFtYjNMRjN4QUkxMGRNcEtNRmNqY21laW9ERlct0gHAAUFVX3lxTE53YkpZak5uZU9ZYWNPMkpqX3UtU1pSY2tzMFpjWFJteTBKYmh0cjQ3T2lvNDJ6U1pGN0lidjhIb0RvaFQtOTlWYUF5bi1remlCWld1UDBOanRpY0ZxdlVsUlk4dnRQdE9GN1NabFE0WjZYS2xXUUloYXJRNmxMTmxRRnp1ekpqVlV6LXVGSExIMWp4a1ZvWFlyMFV0NjdMRTVjenIzTFBnZ3BNUldGRTYyWEZnQkoyNnZKX0ZoWk45UQ?oc=5",
+   "data": "2026-12-27T16:35:10.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1rh3k4e",
    "titulo": "OpenAI prepara IPO para 2027 com 1,2 bilhão de usuários semanais e uma conta bilionária para fechar",
    "fonte": "Revista Empreende",
@@ -58,6 +70,18 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1798389034865
+  },
+  {
+   "id": "1ckmjsg",
+   "titulo": "GTA VI chegou e está na Amazon: confira os melhores jogos para Xbox em oferta agora",
+   "fonte": "Olhar Digital",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUlpqTE9hREtOTWZXZGl3NGVaNndqMS1KSFNtbnZZTndVMHJzZ3FEa3lUX2pqdDV6RUFWQW1IS0M4cU1UM0VGLXV2UUZUTjVtOVlPRi1CUzI1Unhvd19Pc3ZWOEdzVlRJd195Z21MdnJuZk84QS1iUTZTOEdqMUdwYmZnYTZfV2VXb0JyZHo1MXdxTEJGOU9mcXEzTFdISGlTWjVuZ0c5UUZGdk41S0l5eUFDZE5qSUMxVXpuTUtja1k4bmhLNTNZY0dB?oc=5",
+   "data": "2026-12-27T15:22:30.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
   },
   {
    "id": "hb1kf5",
