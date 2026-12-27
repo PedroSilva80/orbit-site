@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-27T09:30:39.443Z",
+ "atualizado": "2026-12-27T10:00:51.614Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
-  "dig|2026-12-07": 1796637635501,
   "dig|2026-12-08": 1796724037572,
   "dig|2026-12-09": 1796810436862,
   "dig|2026-12-10": 1796896831316,
@@ -21,7 +20,8 @@
   "dig|2026-12-23": 1798020039719,
   "dig|2026-12-24": 1798106438144,
   "dig|2026-12-25": 1798192845305,
-  "dig|2026-12-26": 1798279247798
+  "dig|2026-12-26": 1798279247798,
+  "dig|2026-12-27": 1798365651614
  },
  "agenda": [
   {
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1jb3am8",
+   "titulo": "De Bad Bunny ao macaco Punch, do GTA VI a James Bond: 10 momentos que marcaram a cultura pop em 2026",
+   "fonte": "SIC Notícias",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONVFlMV9YSzF2emZ0M2hueUxPZ0htd0RVQ0RWUW5SeUx5Y0tET2F5ZWhJTVlnQ2xGdkZaYzZ1MXdwMjM3ZkRjTDR6THN4Y2owcURfblBLVEpPSmZzTW9YSmNGSDhSOFZUekRNVzJNeHE3TkFMYWFabjhaX25LSXZ2ckFXejRJbldJbWQ4N3hBQl9YNFplNjFOaGZDcE12VDg2c0VfS3kxS19OTGhPV2Z3RjA4Z3AwZnFuY3BaOHpxc0xlWm5vT2huZGx0YTYzVTZhWXN0UEdMNThaVk4yQ2F0WmIyYw?oc=5",
+   "data": "2026-12-27T09:30:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "17gsqmq",
    "titulo": "Nvidia fecha 2026 sob escrutínio regulatório, com receitas recorde e nova plataforma de IA",
