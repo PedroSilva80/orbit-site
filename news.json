@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T03:30:42.054Z",
+ "atualizado": "2026-12-27T04:00:40.104Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-07": 1796637635501,
@@ -1633,18 +1633,6 @@
    "data": "2026-12-24T04:48:19.000Z",
    "cat": "Liderança",
    "empresa": "",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1o3mnph",
-   "titulo": "IPCA deve fechar 2027 em 5,1%, acima do teto da meta, diz o BC",
-   "fonte": "Agora RN",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lb2VnTUh6akVyOC0wY0FjcTVRdi1iLTFuWFRnMk05V0tzUWRaNUVSR1gyQ2czbGVYVUdLM2tuOHAyandtZjc3bWJZT0NVSGh1TkJPeFVjU2w0N2w4YzRtZVZaSjhoaXZlajNObVlHUTdYWlJyYVE?oc=5",
-   "data": "2026-12-24T03:57:16.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
    "score": 6,
    "marco": false,
    "avisado": false
