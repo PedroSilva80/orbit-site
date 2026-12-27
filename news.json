@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T12:30:35.203Z",
+ "atualizado": "2026-12-27T13:00:37.575Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -34,6 +34,31 @@
   }
  ],
  "itens": [
+  {
+   "id": "1aicie",
+   "titulo": "O combinado entre Lula e o novo presidente do Banco do Brasil",
+   "fonte": "O GLOBO",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOTBDaE4wWDBmU3k0VEtYRWtrYzFCemJIVGMydmR2Q3NBM2xEajRhT3M1QWw0dkN1NzhWT1JPcHN5SzNfaEhJcEwzUS15cG91VGxIT3BDMV83QmxIajJRTjJGZ3JYbDl2ZGQwcm1Ba2U5azg2cUVhUzFLOHNzRFlYczZnbFM4RmtUSXhpRTJ0NURIa29la2I1SjNmWVpTblVLUUx0YzBvWWJ2THhkUjVZMS1nTzJEUTd5SGVYeTduZ0hpZw?oc=5",
+   "data": "2026-12-27T12:40:00.000Z",
+   "cat": "Liderança",
+   "empresa": "Banco do Brasil",
+   "score": 9,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1798376437575
+  },
+  {
+   "id": "uwksfu",
+   "titulo": "GTA 6: Rockstar recebe pedido para alterar conteúdo",
+   "fonte": "games.gg",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYzZpdUNpUlI3emdJTlR3aXo3azJIeG84cEdwck9kQ1dURUI0T0FfQ2NENm1Sa0xfbkw1V2x5UDVGWTljRTQzV3hBdGcxeVBnTXhTaXM1OG1iRXh0djJheW5Yc01LU3V1dG5hb3NiR2ktRGZ6Q3RzS1d5WFVSZ25yZ3pOVTFJZk45UEJJOQ?oc=5",
+   "data": "2026-12-27T12:39:12.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "l4sqyp",
    "titulo": "GTA 6: Take-Two solicita marca que pode indicar chegada do RP",
