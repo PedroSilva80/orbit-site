@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T23:00:43.660Z",
+ "atualizado": "2026-12-27T23:30:33.999Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -101,6 +101,19 @@
    "score": 6,
    "marco": false,
    "avisado": false
+  },
+  {
+   "id": "49qx0l",
+   "titulo": "Fortunas da tecnologia, do IPO da SpaceX e de startups de IA impulsionam a demanda por jatos particulares",
+   "fonte": "Avi-Go",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Nak8tSDhCb2xtdmFrWFhOcGJKcnFkbEFIeTcxcWZtblVSZGR3elpleDNxREk1ekh5Zmpnd1Nka1pvQ2FXeXZBSkpIN2dzbVYwT3ZreHNMbUl4bGM0S255SGRvbGZCTHVxNDNZRXdiWkxWWVRjLU54OTZhNEVEZw?oc=5",
+   "data": "2026-12-27T18:14:43.000Z",
+   "cat": "IPO",
+   "empresa": "SpaceX",
+   "score": 9,
+   "marco": false,
+   "avisado": true,
+   "avisadoEm": 1798414233999
   },
   {
    "id": "1fig2z6",
@@ -1512,19 +1525,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "h9yqb9",
-   "titulo": "Já disponível na Netflix: Adaptada de um romance de sucesso, esta minissérie de suspense se assiste em apenas 5 horas... e vai agradar aos fãs de investigações no estilo Agatha Christie!",
-   "fonte": "AdoroCinema",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzTEZUenpOY0VUZ01WVzFYOTc2aldsTlVta1ZSZWhXelFOYUxicHhkV3dOYktjMTdtOXNVTWR4MGlnRFJSZkUwVkN6WE82THBfU180SndxR3lxLU9tQWtYNDJKSXF6UDNHYTNMUm9hSDHSAXZBVV95cUxPMTlGWkVWWFM4QVBORnNwQkN5WlFBT09qRW5LeG5ycldNdWVDbkFMVnpzeXJCbHllRXJqSkhpNDNoTzV2cll1dmdoelZkdE1Fa29uZV9lYmVualFWTnZaZk1iQ3duRkcyQUYwdWJRYk9aWUJvNllB?oc=5",
-   "data": "2026-12-24T23:30:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Netflix",
-   "score": 8,
-   "marco": true,
-   "avisado": true,
-   "avisadoEm": 1798160438390
   }
  ]
 }
