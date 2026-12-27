@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T20:30:41.036Z",
+ "atualizado": "2026-12-27T21:00:38.547Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -24,6 +24,14 @@
   "dig|2026-12-27": 1798365651614
  },
  "agenda": [
+  {
+   "data": "2026-12-27",
+   "tipo": "Lançamento",
+   "empresa": "Netflix",
+   "origem": "Folha de Curitiba",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55eTZBdlg0M3Z4b1QydGdNTF9ZRmw1Vzd5ZndJUXZvV1FkcHljQzNla3h3b3Z2TXNwYlJrVldkUnQwYUp2ZkVvaXlaZ1M0dHZaZklkM3M3aGdqT2FmaGhBUDc2VVRoVlBGZ3paVUFQdzZvWE9IUFlteG1Ucw?oc=5",
+   "manchete": "Os Assassinatos de Åre estreia 2ª temporada hoje na Netflix com seis episódios e dois novos casos"
+  },
   {
    "data": "2027-01-04",
    "tipo": "Lançamento",
@@ -237,6 +245,18 @@
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "9g9cdd",
+   "titulo": "A Semana à Frente: Ata de dezembro do Fed é aguardada, entregas da Tesla caminham para recorde enquanto ações dos EUA encerram o ano",
+   "fonte": "TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUGMydHloaXBETnl1MHJCd2NWX3NoZEg3a25PRUxEWUtGZ3kyZEtuOEZHaDdFQ1dQQjZpZmM5QzhGcVY1ak5rZGF4UDVibURBaHQ4WjRiWnJVZFdGQUNpYy1KTVJBazFtQmstMmpxR2xPQWdxVjZKU2ZJOHFmZjUtODYxNFJFajZDaDVyWGRtd3ZhSGVMYW93by1lSHVJaXlrdVRPOEMxbGgzTVdIQkdreldQai1Yckh0Mlk0NzBWQWt6ZEU2eWFFZ1lCa2pkaGpCWVM3SWktaUM3Y0dfckExVGNJTl9PcElsb1E?oc=5",
+   "data": "2026-12-27T12:20:52.000Z",
+   "cat": "Mercado",
+   "empresa": "Tesla",
+   "score": 7,
    "marco": false,
    "avisado": false
   },
@@ -1505,19 +1525,6 @@
    "score": 6,
    "marco": false,
    "avisado": false
-  },
-  {
-   "id": "15vmfw7",
-   "titulo": "PF pede envio de investigação ao Bacen por omissão do BB e do Itaú em suposto desvio de R$ 500 milhões no TCE",
-   "fonte": "Olhar Direto",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPd3YzWXhibEYwSXRTWlMtVndoaWppcmY1UlhndEhTNjcyUHhLYjVoTTl0b3NjZTZkRXlFTlNMTWs3VW9PMWRhNW8xUGg4SzJaLU5tZzVjMUxhRmpMU28yU1FmdTVrR0psRTRDMDNTZTBra3lqN1NPLWNUaW9CazJYaTlaVnN2aWpmQ1RRdzI4Z01wUHBRVW9QaldIUDdqQV9ZekNqRk1OTjc4S3YxYm1PQ3JaTUkxYnJDN3Q5Wl9QRjNtVkdUM1pTNEtENmZGT0ZhdVJVdlVwZkw4amRLSGpGeHBLcEZnRHBNcUkwV29B?oc=5",
-   "data": "2026-12-24T20:37:00.000Z",
-   "cat": "Risco grave",
-   "empresa": "Itaú",
-   "score": 8,
-   "marco": false,
-   "avisado": true,
-   "avisadoEm": 1798151446247
   }
  ]
 }
