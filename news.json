@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T11:30:35.522Z",
+ "atualizado": "2026-12-27T12:00:48.869Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -34,6 +34,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1jqwslv",
+   "titulo": "Irmãos Batista, da JBS, querem comprar o SBT da família de Silvio Santos após aquisição de outra emissora de TV",
+   "fonte": "Portal Tempo Novo",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRTUxcVBhTUZjR2FkMlI4Q0djNk5Wc1VZTXJhM1pVWDVRdnhUV2dmYnl0eGxLQ3RwVWJQcWFmenpkcHpfUGxsdEtTc3Nhc0FTZ3pMOW95OGEzMG9CdEgyZmVMVmhESUZvR0JMdzlfcDR1THdHRkJ3SnJvMEVubjYtZg?oc=5",
+   "data": "2026-12-27T10:24:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "p3wvme",
    "titulo": "IPO recorde da Anthropic e \"assaltos\" na banca europeia. Estes foram os negócios internacionais do ano",
@@ -1562,30 +1574,6 @@
    "cat": "Corporativo",
    "empresa": "PRIO",
    "score": 8,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "unh3fn",
-   "titulo": "Antes do novo episódio, Twisted-Wonderland bateu recorde entre os animes do Disney+",
-   "fonte": "Site GLP4",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONkdtYmJsWERTaUgyU0ZkMnVHZGFJZENUdHQxeWhQOVlIYi1rQ3pNci1DdWhrN0NlLTdYUlJETkhJbHliWDEzUzMxTHFFX1prUmJNVFN2ZHZsR2JMVjM3b0hnY0JkNlRib2pvdGN4ZGFULVZsMVFPVkJUa2RFUWtjalpqY0dDNlJmelZQX0tweHZIVGlwZ09EOEpOcFZqZTBsbDJvT3ZFZVJuZw?oc=5",
-   "data": "2026-12-24T11:45:45.000Z",
-   "cat": "Movimento",
-   "empresa": "Disney",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "prkzx",
-   "titulo": "GTA VI: onde fica a casa de Natal e como chegar",
-   "fonte": "GeekPop News",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYkRQSE5ZYm1Yc1dOMmxTSFlSSXhuTEFmYzNvbUQ1Um5kNEdSY1FSd2lwYy05NC1FaS1HcDlXblpJcS1DZmxFWkxlUmhkY04xUnZyaHl1X21DVWcyTDctQ1NpbUM3QUtvRWVJZE5DTjM2UmU4RkJNYW1FcnlwejZhQ20xNklFRmZDNHZvTlJ5aEFDLWtVOFE?oc=5",
-   "data": "2026-12-24T11:32:13.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
