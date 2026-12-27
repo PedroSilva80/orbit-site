@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T15:30:36.803Z",
+ "atualizado": "2026-12-27T16:00:39.464Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -140,6 +140,18 @@
    "cat": "Lançamento",
    "empresa": "Take-Two",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1jrhrxw",
+   "titulo": "Israel lança onda de ataques no Líbano após matar comandante do Hezbollah",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMzFReWpBd1k0b2JocmlFeVpsaVFMRUZkd3pVZEdPdGVRRjNfR3MwTHhHdTFxbTE3dzBnRkFFa202UVhqNHhXVHh3Tlh5SUkzVi1vRzVHZDNrT1J3enhGUUhwYU4xMFlJdC10OTlaSVBvbEtCTXh6NTJtUWRRanowY0RIbzh0SDd2bGZ2cGpzQ1dxVXpOSXpKWHBxREpERjRqVTEyUmZibExoRm91YjQ4dDBiSUQ5UG5ST0lONmpGaEg3RkXSAdIBQVVfeXFMTy1yVGh2bzQyTUhaRnlMU1pEZ0hVREswZUtDVmdZYUNqN2RCWHEzaFJwUVdwa1dsZjB4eWlrRXJmcnpGTnI3MkVTcnNYQ2pIMGdGRFE2ZDVxdUhwRmNBanNfbWx6cS00WENtV25zWjJpWC13Z2xTaE5pNGw1Qnd6T2hSbUVqcmx3RzEweTdQZVpqZVFraUMwMzFpRWg3aU0yU1MwMzNlaUFkc3luVUlJaEF1RVVLUURPVXdyVzdyQmpJQ0RMaEJselpqQzNoY3lPZWdn?oc=5",
+   "data": "2026-12-27T11:19:17.000Z",
+   "cat": "Lançamento",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -1538,42 +1550,6 @@
    "data": "2026-12-24T16:34:02.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1dp2oad",
-   "titulo": "BRB: balanço de 2025 sai até janeiro de 2027",
-   "fonte": "www.ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNXdxREt5LXVudDBxd1NSY3hwT0hsUDFzME4yaVZuTmU0ZUwtbHhQc29ZZTU1cThyYzIteFBuT0RXQkxGRWU2YmwybFhEQlIybnlKT3pnNHk5c0s2eGJSN0ZfQ3VISV9XNmtUZWN5MnpLSEw2cHJ1XzZ5a2RMcS04UHNwNmZrdWVlT0tGbmhoeGNIVmV4?oc=5",
-   "data": "2026-12-24T15:48:30.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1u9sle3",
-   "titulo": "Jogadores de GTA VI se irritam com ausência do ator de Jason em clipe musical de Travis Scott",
-   "fonte": "O Vício",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWpHdzdHM2wzTENoUGlpUmN6UUNfQ2wyQmxOWHZOdExwclNmblNleEw4WUlvQmFHcHdrTy16T1B1OHZ0UDkzUHA1S2EzMjNIMnZ6cl9QMTB1bWxKd1lSUGd0enNvVXRmX05LM2FFbGV4eF9xQ0x5ckl2NW5HTDFFaWtGcFBNblY5NzNqM1ZzU2FsVmRIZ3QzcnVnbGhScUVSampnTEJ6WXktRXVSakVHYm9RSmtwMnfSAbwBQVVfeXFMTjNRWVZPTGRhZHR3TkdLSlo5d1pwdEViZ0phTHNIRElnT1pleC1sQXh5TFJ4aHJCZlRYQXlWeG9lWV9rTzFMS3lBQ253Y1lLMWJBdy1WQ2xFZ0xNWW1NbXFCWkpjOVNjMHV3UzA2OHd2Yjk4OXJtS2dUWHN0RnJGUXVycGVpazJmYl9GNnZ1SENLUkQ3R2V5V0s1dTgtOVpPZXVlZXRpa0ZBWWhfVmFBN0dTMUhpVzdva3ZLTEg?oc=5",
-   "data": "2026-12-24T15:45:30.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "6hsgd4",
-   "titulo": "Sicredi Vale Litoral SC amplia campanha Guardiões da Poupança e lança segunda fase para toda a família",
-   "fonte": "radiocidadesc.com.br",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa19NR2VUdW15bFdvZjZpUmozUE5aTGhEQ2kzbE5XN0UzZ1YzOHJlTk9mOTRpVkpmV2YtMDU4MXFhd29PcktsSUx6UDZBMHBpcFpJTDMzNjNadTVjbnJVUXFBbkY1aXlSLVdmZnBqWktLY0l6V2ZBam8yM0ZMYk5HaHRTRjBJaE1tSW95UWU5cFdNRFoxOEtSdjQ2amdJS08xMTQ0UjNmbmtTVk1ZdmV4RjBGMEE1cnFRcnVQRDdJZlFhWjQ5bU1yakJQTDNtRDBHTi11WWU1Nm5wSEd3eVE?oc=5",
-   "data": "2026-12-24T15:35:20.000Z",
-   "cat": "Lançamento",
-   "empresa": "Vale",
    "score": 6,
    "marco": false,
    "avisado": false
