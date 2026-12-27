@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T14:00:54.938Z",
+ "atualizado": "2026-12-27T14:30:40.397Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -1539,42 +1539,6 @@
    "cat": "Lançamento",
    "empresa": "Google",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ry4c1m",
-   "titulo": "Governo oficializa cobrança de imposto sobre exportação de petróleo por mais 60 dias",
-   "fonte": "Folha de S.Paulo",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT05keGxSRU1wVUVJNDNIbElacThfdHhDYzQyVjltY0pwSVF5S3h5TTVZYjBSem9sYUM2Qy0zOVFXLXA4Qm1sOEtaZzIzQUVTSmJ0RFRQMmJ2MUxyU053bjZvTE9EU25lVVZGVUw1OTBUNFE4U203cDktVzdJTTFVY1Y0dHJMVmRzeHV1VWx0Q2UwZmFURkRMOU1wZVJud25DaDY2eGZHOUJ0UU5wRkd4UTd3b2RPZGdwQWRUZERvZHVESGh4NUVncTJRbDlOR1NMZlE?oc=5",
-   "data": "2026-12-24T14:23:00.000Z",
-   "cat": "Mercado",
-   "empresa": "",
-   "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "11o06nx",
-   "titulo": "GTA 6 no PC: após Take-Two derrubar VODKA, modders servem \"Tequila\" em dose extra",
-   "fonte": "TudoCelular.com",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaDFSUFVxM2FnN0llNUZuSHdHRl9qdFdQTDZXb3J6YjNmV3p1SXFGV2U4bXI2UDhreFYwWHgwMzJzeFQwVmhWZ2lXdEtRM2d6LTdncjJ3RGdlTEVlVk1UU3hMMUlFaUNUNjNGME1NUXphUUNRd290Yl9mTTNNeDRIMk90dEN3VGlMSzJNSGQtSXY?oc=5",
-   "data": "2026-12-24T14:07:45.000Z",
-   "cat": "Lançamento",
-   "empresa": "Take-Two",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "we15iz",
-   "titulo": "Corpo de Bombeiros localiza terceira vítima de desabamento em Franco da Rocha",
-   "fonte": "Metrô News Jornal",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb253TUVfcl9qUmNUSlhkd2MyaW9oM3hBdTdqNzJCdE1aOUtNS0czdGhNSFFsTTA1VDhFelB3eVFrbHlnZHVnRUVyMUJoLUtvbDJSYjhOc21BYTNxTHpiYTNfZm1pWWxpaXdpX1dLbW85azk4SU9jMFBVanJLeVcyd2xodjlaeDNrRTRheEI2OUM0djhwM0ZYS1ktcmNzV21nUU9JUnd3?oc=5",
-   "data": "2026-12-24T14:01:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Localiza",
-   "score": 5,
    "marco": false,
    "avisado": false
   }
