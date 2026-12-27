@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T19:00:47.173Z",
+ "atualizado": "2026-12-27T19:30:36.654Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -35,6 +35,18 @@
  ],
  "itens": [
   {
+   "id": "yjbxms",
+   "titulo": "Associação que representa 38 mil médicos dos EUA pede que Rockstar remova violência em hospitais de GTA VI",
+   "fonte": "Howl.link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1pRkZGNHFpU19pTW1oUmJGYzNqN2ltd3E2bWlsSS1JbmxMS2hfZXFIYWc1Z2hKSy1FaWVv?oc=5",
+   "data": "2026-12-27T18:53:37.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1t968di",
    "titulo": "Apple lança Idade Biológica no iPhone com o iOS 27.3",
    "fonte": "Pasquale Pillitteri",
@@ -64,6 +76,30 @@
    "fonte": "Hardware.com.br",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNW1Fa1BkN2VJak9lb3YwM2t3QXVDR3JVWlI2NnpCMjBmX0FmdVBzTW5jVlR4LUU2RXdiMlBSdExwQVU5VzRFOGh4VFR3ZDlmempKWk0wWmNLVC11bHpsSl9RUTBILVgtMUNSTlRZTjFkU0x0WmxjQ3oxNG5UeHd6ODJ2YjVRcnk4dVpwdnBMbS1lSFFYZmc?oc=5",
    "data": "2026-12-27T17:49:44.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "c1miam",
+   "titulo": "Modder transforma o Xbox Series S em um portátil de bolso de casaco que roda GTA VI",
+   "fonte": "news.lavx.hu",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmJXWEZZQzFLQnNoUlhuM1p1UEV2U0UzWWs2eDg5WUsyNjNQcHBRdXR2d1J4OEVpUS1OQ0lUNjBZSDJQZlRkWUZhT2NDTER5S1Q4a01VVlFmR1VXSVlBM0Eycm0tNS15SFRpRUhtY04yYjBhdmlTUXc3a1ViblZ1TlZVU0dfTHdvOWc1ODQ2MTEyRk85anFWTUZHU3JuWHc5V3RoeC13Qnh1VTRHMVQ2SFRURnowWUxRSFE?oc=5",
+   "data": "2026-12-27T17:48:49.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "136k394",
+   "titulo": "Travis Scott lança \"Burn This Shit Down\", faixa ligada a GTA VI, e letra ganha explicação",
+   "fonte": "Terra",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPczItTkhIMWE0OEw1bFIyc3d1cEEydVl2ME94ZjdFaVVBXzUtVzBPcTk0UjdWTzZaOVo2aGN2cW5kRnNoT3R5NGN3T041Tm9PVHdwZDQyckpidVZiLTdLRDhwcS1YX0ZJN1VRVXUzVTBnZ1RDSVhzMTRqYVVnbWQ2bFBUR0Z5VFI2THZQUzFzNTF4WjRhaFFFRVFOaXBYUk9MY1FZQ0dTR1c3Qm5zcWlHSGhkWk1ueHBrM241bjZLLWFMUHZOY21HQnEzeGpnNDdyMXJtOWVDcktOOWx5UXBSaTJBc0xRLVRhOXBEU0YzSEZlS2Rhb3FCVWllOG4xd3dQVFE?oc=5",
+   "data": "2026-12-27T16:55:00.000Z",
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
@@ -1489,30 +1525,6 @@
    "fonte": "GameHall",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyenlGczk3S0VsYjd2ZFI5dlNWYm8tOXlpOU56b1g4OEJ6QU83RERmTjZnUlNyZmlWaWh4X1JsWmVEb0VEWmxKV1V4b19tMk5qTVpXb1pwN1A1TV9EVTNKbmNvVWlxWFoxOTFYTk9xTEFVQW5YT0lmRTBpVU05Q0E?oc=5",
    "data": "2026-12-24T20:19:15.000Z",
-   "cat": "Lançamento",
-   "empresa": "Rockstar",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1r7dom",
-   "titulo": "Crimson Desert – Pearl Abyss reafirma meta de lançamento no Switch 2 e detalha desafios da versão",
-   "fonte": "Universo Nintendo",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTmRzUm5ZNFA4WkoyNlBFYU4yak9Nd0xoZExqakp1UllvZVNOQ2pRTGxUWndQRDVfMmVEZGtLWFZFakhBcWlNYmllQVp4bzdkYTFOeGlnSjlMMWhndm1mcmVFbVdjdjZyREFEcWY5RlZWRHdjbXQwQ0lyTkxqWUVIZURHU2JuSTVaT1BNempEUGt6ZzRCcnF2cTdYOUFHTklkV3NwckhDSVA3QUs5d1p5VGZYYjM3eEFlUHQ5WEhhVWU5V0E?oc=5",
-   "data": "2026-12-24T19:22:17.000Z",
-   "cat": "Lançamento",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "ulafuw",
-   "titulo": "Chefe da Rockstar aponta cocô arremessado como detalhe favorito de GTA 6",
-   "fonte": "Critical Hits",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLXJkZ1I0S01obFhQT0xhT0dyLWh2N3hTUEpwMW5PWWNqVXpUOHktcVVKSWlUcUxOWldUMFFiV05wWm1BMS1TODRSY0hLZEdKTmxsck5ybEpHZW5NRmlJbF90RFctZ3A3blZXMFh0TDQ2MFhRSkpZVzg0TEh0a1pfMUlLZGNlbHN4SkZ4c2k1OHlKbjZiaVRVSFJCUkc4eEtxci01enBOSHp4eE0?oc=5",
-   "data": "2026-12-24T19:09:36.000Z",
    "cat": "Lançamento",
    "empresa": "Rockstar",
    "score": 6,
