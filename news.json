@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T05:00:38.396Z",
+ "atualizado": "2026-12-28T06:00:36.881Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "15jf1jh",
+   "titulo": "A Meta está colaborando com parceiros internacionais para desmantelar as operações de centros de fraude.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcHF6SnNPaUlrNzJZMDJVN01tWkZmb2NJTVZKTWowVzB3R3F0dlh1LXZVNVFNTmV0bkVucks4ZmJiSnd5QVJTQk5OWEliUmlteDZaN095Y0IyWWhpSE1KdEhjb0V4UHNzMFlVRzU5amJUTEgyS2tqUl91U1k1T0NpZDJFMTRzLWxoTkVySE1WSUdPNnRjSmp0bF8tQ1NJX0l4SjRQV2ljb0o?oc=5",
+   "data": "2026-12-28T05:18:13.000Z",
+   "cat": "Risco grave",
+   "empresa": "Meta",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1aw8wti",
    "titulo": "Banco do Brasil lança pacote emergencial para famílias, empresas e produtores rurais atingidos pelas chuvas em Mato Grosso do Sul",
