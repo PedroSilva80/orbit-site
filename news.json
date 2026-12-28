@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T03:30:33.718Z",
+ "atualizado": "2026-12-28T05:00:38.396Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -87,6 +87,18 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "aqayqt",
+   "titulo": "Azzas 2154 aprova etapa de cisão para 1º de janeiro de 2027",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5XaXdCUDJiaURpazZSVDBQTzFYdmhzdDIzSWlRRmptcXdocER4Y1NEd0F0UTRmM0tmMXBsWGp6NXZKenAzNmNEdGlrN1VMN2VVTjQ0czZVcEdCSDNPdmdCcVZEV2M5bExCRnFQNThMdERXc0FtazdfSUE5bHF2Zw?oc=5",
+   "data": "2026-12-28T02:07:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
