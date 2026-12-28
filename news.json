@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T13:30:36.584Z",
+ "atualizado": "2026-12-28T14:00:52.013Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-09": 1796810436862,
@@ -42,6 +42,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "1a4tgv3",
+   "titulo": "CVC recebe alerta da B3 por ações abaixo de R$ 1 e diz avaliar grupamento",
+   "fonte": "Monitor do Mercado",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMFRyR3IzUGs4OEVwVVhaMThFNmRxSzBMb1dXVjlnc1lENmt2TFREamhndDZ5U3k5ZVpTU0RyOXEydzhhZDc0YUFPYW8xM2QyanZtNkh2RWEtVlJLdVBMNEIyWV9ZYzYxRVV2cE9MaExXRlUtaU5EN0trYXc0a3VJUWt6dmh0cGtvNndVVldWNjRzbFVPMEs1SWV2dk5VR1VOMy10R1Z2QVlzdUpCMmRfakVZY3ZvdUk?oc=5",
+   "data": "2026-12-28T13:47:05.000Z",
+   "cat": "Corporativo",
+   "empresa": "B3",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "shd0ic",
+   "titulo": "Médicos afirmam, em carta à Rockstar, que querem que missões violentas em hospitais sejam removidas de GTA 6",
+   "fonte": "IGN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaUpMWnBWaTU5cXZBd3FIcmpYa2RkWW52RFVnSktBelVac01yNkk5SDUyNW9IdHlQVHJZdWx0WlVWeC1ZMndwSkRQLXllRkdENGhqZXdDSTN3MFN4aDNYdkFTZTRRRHFya0RFbmxTeUVKQ2d1VkNUa2lMQ2FtY1o2NHYxcWZDQlNLVEo1QmN4czR5bmluczQta3lYWDVYSGhyVmJYblZaNzdXdWE3REh0Q1NPSGxILW1kMmliUGtFeEhRTjRRRG1JSmgtdlJMR2YyMFR1MndTLXdCTXNLWFlJ?oc=5",
+   "data": "2026-12-28T13:34:27.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "11ikv5k",
+   "titulo": "Associação médica pede que Rockstar proíba a violência em hospitais do GTA 6",
+   "fonte": "Central Xbox",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQczZSR1lwU2FtTGdQbXM1OXdrZ3JSNWJwTHFMSF93Y3JoX1JMTmpjSGQtLWxmNG9aamZVTmk4MEZjcHY2cFkyN05TaThucFBVTVZ1LThabFFrOWxxMHRkQTJOWTlvVUNielJ3ejhrU2huaFA3X2Q3bkhQLS1FUXZVTGlHbWpreVlEWXBqTEVVdGl3QWxHQmI0VjB6SGJYZUE0WC1jOERtVDNBNjYxLUZQV3VWZHBYUQ?oc=5",
+   "data": "2026-12-28T13:26:05.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "rdwq3n",
    "titulo": "ABToken entrega proposta à CVM para 'acabar' com monopólio da B3 e liberar brasileiros comprar ações em qualquer bolsa do mundo",
