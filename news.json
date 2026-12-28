@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T12:30:36.618Z",
+ "atualizado": "2026-12-28T13:00:42.945Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-09": 1796810436862,
@@ -42,6 +42,42 @@
   }
  ],
  "itens": [
+  {
+   "id": "1q0f8uy",
+   "titulo": "Apple lança promoção de Ano Novo no Japão com gift cards e AirTags",
+   "fonte": "MacMagazine",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY0FUaGttWkhyUEV3WUpTa2ZXa2w1UDFMQ1Z5eVhCYmtiZW54bnpZVHBjdGw2MDRXU1NMb3M2YnJvczFjNmhET25YUUhiTllwdEc2ZXdiQ1VYNXc3cWFlZzZJNHA2UzBNYzlNTFhVejZYWDZPdFhlV2o5TlFwNlE2cWVJLUpIWFNoV1ZKWlBhaEVBOUl3WXo0ZlBhaTdoYU1KbEE5OFlUUHlIU0x3bDdB?oc=5",
+   "data": "2026-12-28T12:45:19.000Z",
+   "cat": "Lançamento",
+   "empresa": "Apple",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "p3xa82",
+   "titulo": "Boletim Focus: mercado encerra 2026 com projeção de inflação acima do teto da meta e juros elevados",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOV0lralZISGQ2MHNXNHJNcExDSDZpdTQ2NXZza295RURiX0YtRFlTdTkwNVhUTXJpa1AzVGpsbHFqUmtPbzVOUWpxOVlkVTlSOHdNR0JKc0kzYXdVT2FUT3R2REdkVG85OXRtRy1IUWR3emUwLUVsMXdjU1pTdFlTNTc4b2pCRUdwa1dYdEZsUFJSRkFSV1ZhN0V0RjdsSklGUkxxLXNjUVg0VTBZVDV2alpPaGJSSUtTZll1NlQ4WFdTQnU4LTF1WjRVZGR5S3VRNTJoX2tLVU4xTEs1RWRQMm85U2ZlY0hBNEtlbThR0gHzAUFVX3lxTE4wR0VYQXZmbFV1MmwzbjlIVzI5UWVZTXluUlJJWFNGSHZkaE1GelBkWG5TMTNsV0dNU05OeTZXeWFpc3IxcnQ5SWFfN2wyOXRqcTFnX2FtaHJWNTNBTnZUbDFkUXJodExWbGxLRDMtWTNuazQ3aW9tZkhhcS1Fa0M4ejhWdk1CZWtUM1VrTFh4eURheWhFOWwxQi1OTVc1Q2JxTU5wanUzZFZEa3B3OTRBMy1HYVF3SkJkQlNLZk9zZ1RrOGZwdlFDdDdEVklVeUhQZkYyYjRyZVJHcElQWWNCUzdGLW9CQU9NbEtxd19vT1k5cw?oc=5",
+   "data": "2026-12-28T12:27:30.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1hdkaje",
+   "titulo": "Nvidia e Micron caem no pré-mercado; USA Rare Earth dispara",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbGtXUVg1TGhvSllHbkhkelRDd0ItNVVFWXBhU244amc1RndQeVhhU3pxeWV4S2dxYmJ3d0FPa2dpRE9FSHBWdjF1Uk9aRmZRYnRxNUpNZTRIVXhodE5jQlZQVERSbF83VUp6c3o2cHpPdVNldWFhdEJQMmtHQjg3eWd5VmV2RFk3a2VfMHVEX1AxajVNNTBOXzJSR2VvQjlkMjRqQnZVTlp2cDhpdFhad2IxWQ?oc=5",
+   "data": "2026-12-28T12:27:00.000Z",
+   "cat": "Movimento",
+   "empresa": "Nvidia",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1w60rgv",
    "titulo": "GTA VI tem uma missão Nota 10 e sete quase perfeitas",
@@ -1656,18 +1692,6 @@
    "cat": "Resultado",
    "empresa": "",
    "score": 4,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1ffb7f1",
-   "titulo": "GTA VI vence o prêmio de jogo do ano no Game Awards; veja lista dos ganhadores",
-   "fonte": "GZH",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaEJ2RE93SzBrMmxxS25ZQkh0UFJIZzFUWFBBYmozeHJDOEQwVklUMTRqNGhpWkR0QjctOGVoQmZGY1NNQXJPbV9NSlNkNUVYRkJ5RFlEWHNGRFRJVU53U2loTWxsa3VuMy1fOTZFZVZ6dnpmeXJWc3JMNEFLdG94b05VM2NsMnJtSGZuOFc4YWw4UnRHekpRclpjMHBBX2RLcS1hVWRjVjgyNXZ2b2hNVlItbVNZdkxHUWFjendYRzlkTE5zdWJ0amZyU2RxZm1Eenc?oc=5",
-   "data": "2026-12-25T12:59:22.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
