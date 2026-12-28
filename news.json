@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T01:00:39.146Z",
+ "atualizado": "2026-12-28T01:30:33.519Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "134h6ka",
+   "titulo": "Médicos emergencistas exigem que Rockstar remova missões violentas em hospitais de GTA 6",
+   "fonte": "gamepad.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE54cXZiVFV4MGJsc2dKUWZZNUswWEE0LXhBa3I5SWZXdWJDMkc1LTNrVXVIeEV3dzBmdjZ6Wk9GM0lEUzEySnc?oc=5",
+   "data": "2026-12-28T01:10:09.000Z",
+   "cat": "Lançamento",
+   "empresa": "Rockstar",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "zlish8",
    "titulo": "Eduardo Brito põe necessidades do Vale em evidência no balanço de 2026",
@@ -1524,18 +1536,6 @@
    "empresa": "",
    "score": 6,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "97wiay",
-   "titulo": "Natal Bradesco no Palácio Avenida bate recorde com 246 mil pessoas",
-   "fonte": "Portal do Holanda",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbER4dFBkYlhsYlYydkgxX19mMVFyOWUzQWZxT09nTzZpVW14bDBYLVY4eVVaZTVGblhEYnRvVUsydTV2a042Nmp3M2RiajNmV0R3UFBqTXBsX1hYSDlEc2xsLVJ2RHpEUk1uTTA4TXNuWkh0QkRSTnVsaFo2cVVoNldUaEJ1M3dIWF9teW9aVnhWT0Rud20yckUxQUF5aDRTU0VDTlI1T3RkbThqSUJ5NTI4ZkFQQQ?oc=5",
-   "data": "2026-12-25T01:11:00.000Z",
-   "cat": "Movimento",
-   "empresa": "Bradesco",
-   "score": 5,
-   "marco": false,
    "avisado": false
   }
  ]
