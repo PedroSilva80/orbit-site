@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T09:00:41.777Z",
+ "atualizado": "2026-12-28T09:30:37.250Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -43,6 +43,30 @@
  ],
  "itens": [
   {
+   "id": "14tv583",
+   "titulo": "SB Energy: IPO pausado afeta data center da OpenAI",
+   "fonte": "iMasters",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWnFscDFsMFZoa2pBblFTNGtMYUFMQzhGYmd0MWZBRjhjbDlhRE1UT2E0R3NWMVg0WTQzTm9YSWpJaDNCdkszSVJEaXh3MG9ENmZSeXB4bnRqYjJpcHZMdjhVdlJDaE9mNUxsVzlOWXlrMTd4UGh6M19OVnFmRHhwbFUzdmhTR2ZKRDNMbm5HT096ZHozOGswdThKWDh1MjF4aUN3?oc=5",
+   "data": "2026-12-28T09:05:48.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 9,
+   "marco": true,
+   "avisado": false
+  },
+  {
+   "id": "un5iry",
+   "titulo": "Da euforia ao circuit breaker: os momentos que marcaram o Ibovespa em 2026",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX0NZeTdFYU1yd3VrN01IR2hGWFFCUDJYanFXQW5YTWlWMThOM3B5VGZ2d3dvYUZrb2VreHdaM1VueXVXOUJLbzRpd2lmd1JaTUpaQUIwNU5xV0VUNmluRk9neUJ0VjhZSUFsamtFM0hSX2ZKeFJERzEweTgzNXB2V3dQR2pDSWU0eWpTTkwxbkFhYWdpNWZadHNSMFVPTjlQZUdGRmwzNlJldndKWGYxclNR0gG3AUFVX3lxTE1FQUlINEg3clo5M3pVZzZwYVpOelp1bkJGejVHWXpNR1NucGg5Z0RnWFVHZ0hJcXBkNDk5Yy15aFhaWEQyTFBUQWRiekIxSXE0dDBMaUw0anNpSTRjdmNWVXlmTkRBSUMzbDIxdGZoWTA5NV9td1pNOU93RUNyVXNJOG1EQmgycU90Y1ROSkstcm9VOXFHU2VTaDlKOUhoYUd2RFpZckJqVE9VMW1tQXVFbHhHTEpVWQ?oc=5",
+   "data": "2026-12-28T09:00:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1xq727o",
    "titulo": "Banco do Brasil lança pacote emergencial para MS",
    "fonte": "Acia Araçatuba",
@@ -51,6 +75,30 @@
    "cat": "Lançamento",
    "empresa": "Banco do Brasil",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "8afeoa",
+   "titulo": "Ações da Anthropic a US$157: Fechamento Recorde, Interesse Short Sobe 79%",
+   "fonte": "FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOU9XdklLZngxaTgzaU8xZ0VmU2pQRHh6SVZQMWVBRk8zcDJqT2k1WVBPcFhBaDVRTVEtbUVzMVdoMHlkQXBWd1hkTU1MSy1pU2s4V2IweXc3TkViX1ZWRFRHZUsyeVkyWUZnUUNzM2Y2UGNaU3dmZm9iVlZrNkEwOGFXTjM5Zw?oc=5",
+   "data": "2026-12-28T08:06:12.000Z",
+   "cat": "Movimento",
+   "empresa": "Anthropic",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "ywmdvj",
+   "titulo": "IPO de US$ 1 trilhão da OpenAI enfrenta teste à medida que desaceleração da receita força comercialização acelerada",
+   "fonte": "TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeVk4d1pLTU9ZNkRLVVJibV85NEJMUUFveVp4eWhMakRvYUcwdGFOTHBVTVNMSThuR1Z0RjBaXzVYeTdsN1lYbmlsNlNUVVdydzVvRHhxWGV4NVVLQ2tWOXNSM01QeHVyaTItVHBLM2J2MXF2QmhHRk5nc3ZGWFpvY19zMTdHdmlna1lKNnFvaUZpakJFX3NFa1hSZ2plaGdzanprRVU3Q2dxWW9lVW5jcFczcGlwTmM?oc=5",
+   "data": "2026-12-28T06:36:58.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 10,
    "marco": false,
    "avisado": false
   },
@@ -1590,18 +1638,6 @@
    "fonte": "Metrovale Notícias",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdnd4UjRJNEdlMElYUWdWR0V0UEI3dWtJdFVyUWczbWdaX1VDRE16Z0liMGVGNFFQMHRKYjhOMWFzWjhNeUphdWxfbVp5WFMtU194V1hqVjhpbl81aDE0UGNfdEd4MUJ6R2JCLW9YejVJYThMSi1VLVdPdDZnQmNsNnJqeThHSk04NVA3aW9kaWhDS3M?oc=5",
    "data": "2026-12-25T09:44:41.000Z",
-   "cat": "Movimento",
-   "empresa": "Vale",
-   "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "hymea3",
-   "titulo": "Taubaté bate recorde de calor de 2026 com 36,2°C e Natal pode ter até 36°C no Vale",
-   "fonte": "MEON",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORVZMWU1ZWEctS1RUVUVReUJNQy1lVm93M0NqWHJjbkpzMExkcnJZemNFTjZSc0tFNFg5SURjQVMxZXl1YzJRTDFFV0FzTGdRaXVONHQ0am4zVE9nSWJLOGtaMXJpOW1LbHFRYWpfSGRweWtBUktNTmk4WlFsa3NKX1hmUkhJRVh1S1F3VFJJejIyS2ZTM2NaNGpwcDhCQU4tTElucA?oc=5",
-   "data": "2026-12-25T09:02:59.000Z",
    "cat": "Movimento",
    "empresa": "Vale",
    "score": 5,
