@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T09:30:37.250Z",
+ "atualizado": "2026-12-28T09:41:14.422Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "6hsgd4",
+   "titulo": "Sicredi Vale Litoral SC amplia campanha Guardiões da Poupança e lança segunda fase para toda a família",
+   "fonte": "No Ponto SC",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMEJKc1lfUS0yZ3RhR2VtVTJxUDdYaDBVc0ZTV25LVXQtWEhPR09IN1VSNjRlSTZMVmZVOW84V1NaNldnczFJcHdlVTFnVGRFSHYtZ3E2cXZUekptRjJNd1Uya3paUmhOeWFyQ19DWXhSMjVTYWVSTGUzX1A5LTYtZjZ2TXBRRTRzd3ltQVctNjlsc29hYzZqSUFTclE3TVIweTdpX1Z0NmFiazhIT3JLQzFma0pUUWI2Vl9vU1NpUUFONjFiXzNjajBobXdOSEFXYTEyTWp3?oc=5",
+   "data": "2026-12-28T09:30:28.000Z",
+   "cat": "Lançamento",
+   "empresa": "Vale",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "14tv583",
    "titulo": "SB Energy: IPO pausado afeta data center da OpenAI",
