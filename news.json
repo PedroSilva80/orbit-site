@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T13:00:42.945Z",
+ "atualizado": "2026-12-28T13:30:36.584Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-09": 1796810436862,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "rdwq3n",
+   "titulo": "ABToken entrega proposta à CVM para 'acabar' com monopólio da B3 e liberar brasileiros comprar ações em qualquer bolsa do mundo",
+   "fonte": "BitNotícias",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbEtHV09BUHV0ZktWOUNiX3V3ZlJ2Ulg5MXNpT3g4Xzl0QjFJcm5SZ1JyYmVLWHlLMWdWWndlNjdpZDBDZ0xsUEp5X093bzlsMUdPVUhHTWpLM2NFcS1rXzJKMTdVbVZGcVJPQ1d6U09KYWhKYWJEVXd4X3UySnhmQVNPajFPajg?oc=5",
+   "data": "2026-12-28T13:00:29.000Z",
+   "cat": "Regulação",
+   "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1q0f8uy",
    "titulo": "Apple lança promoção de Ano Novo no Japão com gift cards e AirTags",
@@ -91,6 +103,18 @@
    "avisado": false
   },
   {
+   "id": "zv0j8c",
+   "titulo": "Fato relevante Inepar: a renúncia que mexe na governança da recuperação judicial",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQl9mRk9yZG4xWUoyOERjNFAtbWgxSDI5d3ZlZ2hYRzN3U3B2UnRodUUySHNXcHhrdlB1YVF4dmtwU3lyaGV1ckxLNVVNOEYyWUFISktIZHFRQTVkZW5HV0k5MlN5Ukt3MTJCbk9JM1JsNDVOU012SEluMjhQMlZRU3V5RXZaMGtCUW5xaWRFaVlPRXN5TXFMZi1WUjlCd2ZvN2N3eGVCdC1sSlRTaHY0dC15V1hKdk02dTU0dVhOTnVUdUh1?oc=5",
+   "data": "2026-12-28T11:46:06.000Z",
+   "cat": "Liderança",
+   "empresa": "",
+   "score": 6,
+   "marco": true,
+   "avisado": false
+  },
+  {
    "id": "kvwgu2",
    "titulo": "Singapura acusa Megaspeed de fraude em transferência de servidores com chips da Nvidia",
    "fonte": "Tribuna do Sertão",
@@ -100,7 +124,8 @@
    "empresa": "Nvidia",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1798464636584
   },
   {
    "id": "t1oyhj",
@@ -1656,42 +1681,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "anj7xm",
-   "titulo": "Imposto de exportação de petróleo é prorrogado: como afeta Petrobras, Brava e PRIO?",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOTTU2MXQwOEFNckdERklNU1BvR1JGWkZpdl9KU3pZTWdXSHlTN2NvYU5OUjZ4Z1U1OFRNNVhWX3BhRlpMLWZwXzhSTGZEdERCUktoMlFNZllKVXZ6a3NZV0J3M0dxUmRab3lXMWROdXc3YWRlZzJISzlRR0k5R0pHS3FRb0RFLTRDemV3Ni1qa0tDekp6NDJwUW1CamFTY1h0bDNqREktWGpGMjFjSXdzeS1JbXdPT2hOR1ZGVnZ6WHZMQm1JWXItUklZTmVyMFgzNEFiWXFwdEhvQk5ROFhDdWt5R2pKN2V6cEliY1dNaXF4ekh3bXZMUExBdUpuRnlCM0d4ZVpuSjE2ZmRXVzVOWHp5RkdNaE42cDNFN1NVUWVIVk3SAaMCQVVfeXFMTk01NjF0MDhBTXJHREZJTVNQb0dSRlpGaXZfSlN6WU1nV0h5Uzdjb2FOTlI2eGdVNThUTTVYVl9wYUZaTC1mcF84UkxmRHREQlJLaDJRTWZZSlV2emtzWVdCdzNHcVJkWm95VzFkTnV3N2FkZWcySEs5UUdJOUdKR0txUW9ERS00Q3pldzYtamtLQ3pKejQycFFtQmphU2NYdGwzakRJLVhqRjIxY0l3c3ktSW13T09oTkdWRlZ2elh2TEJtSVlyLVJJWU5lcjBYMzRBYllxcHRIb0JOUThYQ3VreUdqSjdlenBJYmNXTWlxeHpId212TFBMQXVKbkZ5QjNHeGVabkoxNmZkV1c1Tlh6eUZHTWhONnAzRTdTVVFlSFZN?oc=5",
-   "data": "2026-12-25T13:14:16.000Z",
-   "cat": "Mercado",
-   "empresa": "Petrobras",
-   "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "bd4sab",
-   "titulo": "GTA VI ganha nova versão de port não oficial para PC, apesar de ações da Take-Two",
-   "fonte": "mmorpgbr",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSTRDT19XNEJZNWVhcV9xSVZpdGpzdHZSMEhQTFFqU0ZPQzZrY1NfTldMcXFTVEhaMHRFd25jM2lfOEloV092QlhSUzl1QVNuY0ZXczFCU2c2MEJJeXlmemJydHhVMk5YaGh6ZlNfQW5HaHZOYzJNTUlrZ1lNaG9MZGhBRGIxS0wyc2NRdU5Pc2xkcnZ0QmktS2hnTzlTVlRQRkw5TVVib1o?oc=5",
-   "data": "2026-12-25T13:11:16.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1lghkbi",
-   "titulo": "Magalu tem prejuízo de R$ 10,7 milhões no 3º trimestre",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUlljVURXeV9UR2RhemdfLU9zRkRVSWEtUmNjVWRwdExIS3B1LWVYZVdKQWxtc2JYVG1CeWQ1b25WU1M5ZldudWE4elBYME5tbUVfUGhwZE5Tam45R2pJbGUybmpGWkdoWlFOUVBXOUEwNk4wMlFMWHYyelNONWZzTHdETmZiZzhJQld6Xw?oc=5",
-   "data": "2026-12-25T13:08:00.000Z",
-   "cat": "Resultado",
-   "empresa": "",
-   "score": 4,
    "marco": false,
    "avisado": false
   }
