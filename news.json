@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T14:30:36.162Z",
+ "atualizado": "2026-12-28T15:00:41.350Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-09": 1796810436862,
@@ -42,6 +42,78 @@
   }
  ],
  "itens": [
+  {
+   "id": "usm9nc",
+   "titulo": "Nomos faz quarta aquisição no ano e chega a R$ 12 bilhões sob custódia",
+   "fonte": "NeoFeed",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb3RzcFZXX3A4Qmx5cXdmOEwzT0hWVUtfanBFU3ZPT0JrZk9HYmpnVXFlYkVyMXQ0VG11OEp5M3dOZjJJUV9PbExDX05TeDFiY1h5c0MtdFBTZkJxd2dDZERfbk9XQ3MyYk11bVVCS2ZvY29RZDhCdURMTm84UTRlMXEwRmtET3RwaHRfTDhCeUk2a19Mc3RGQm11emR5OGMwWlpPVjZNR08yNHhrOW94Sg?oc=5",
+   "data": "2026-12-28T14:45:00.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "xjsjza",
+   "titulo": "5G dispara no Brasil, supera meta de expansão e já representa 25% dos acessos móveis",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMnR1SUhfWjhOdmFtVGdBSkN5VVdnT3N6Z3IxXy1jN2o3T0NGOEJJMDRXeDVnYWFRSVRZQmF3dnh1X1dfWHlTTTVfaEZQRGRFcjE3T0wzSTVWek5YbFJfbHdPSktOdkZnQ1l3MGNrUmFxel9JYkdib0VGaGI4Q2V0bENHZFBPLVNLd3Q0VEFlaUFDekU5bEZaQg?oc=5",
+   "data": "2026-12-28T14:37:30.000Z",
+   "cat": "Movimento",
+   "empresa": "Meta",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "z27tpf",
+   "titulo": "Focus projeta IPCA de 5,38% em 2027, acima do teto da meta",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYV9icktOVXBIQ05BMFFJVHdVdkFxVVJUellxQUJfdDBKMC16dU9QRU5xdHBNOVo1dDFlaXVHVTM3QUVmWDlDaGpDSzV0dmJNQl9qNlVaamh5Y3c3Z2RZUEVyMkF5QmRlR05CWDlqVzJUVUJmSVg2QnlhNEpiWTFFN3hhTXM5cEMwcERUTlhhbG8?oc=5",
+   "data": "2026-12-28T14:34:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1c3oumt",
+   "titulo": "Meio-Dia Mercado: Ibovespa recua após Focus projetar mais inflação e menos PIB; ataque dos EUA a Cuba adiciona pressão ao radar dos investidores",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNa1hNRGlJS2loQ0R6VHpzQVYyUUl0UnJ4dVJhUVhYOTdzWHJCcFMzWVpwQW5qbEdSSEtTS1p1NDRqWTNlQUJ4Si1JZkhNanVpcE1ES295LVFybXBxcWwxSjNidEtPLXMxOVNVSHNuWndROEUyZm9WUW51TC1vd1NyVkZUQ01kbmxpeFNQZFBlUXlvd3F4OURkVFFWUDZhdUhXamx5ZGVuXzkwU0VRMGdhV2dpYk81Q3lSdUkyMmFKZWRNdV94Nm1tVXJJN1oxMm1CaVJKakFMZnFhUUlIcFJQX3RrRXZpT1JlbjFBeml6VHY0ZTVRajBpU2xKVnc1V2dWdlZyVXRVS1h2dw?oc=5",
+   "data": "2026-12-28T14:33:55.000Z",
+   "cat": "Mercado",
+   "empresa": "Ibovespa",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "13gcovb",
+   "titulo": "Google DeepMind lança dois modelos de aprendizado de máquina para aliviar o congestionamento da rede elétrica",
+   "fonte": "Data Center Dynamics",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOXzgxR2JxSnJLaXQ2MXVrQ3p6Rm1zdjcwZjNZd0Z4OTF0NmlaSjIycmtPTmpJajlsWC1XLVpoYVpMcHdlXzcwQW9iN2ZsVFpqT2RmVC1zWThJZ2pQNjhIVndqYTNnb2ZTMUxxcEd5TjZtMWRlZDZqN1VDWjVCaXhCRXA1Z2ZSRXJ5aGpaaVBtU29BVzlncGtSUWZXUnI4LUJ1M2RBN1k5QjdpRGNHOTB3Y0VJSGp2LUhxMUw0WjdjZGZfbmx1bF9hTXAzY1gySjNUTEhNWmRYVHNnbzFkWDBUNXItc2JKRmdFa3E5Wm1aamVfUmpGWkw0TkJ2bVpxbUc4Z09DNUlOYnY4c3VWczZvel9NY0E?oc=5",
+   "data": "2026-12-28T14:31:56.000Z",
+   "cat": "Lançamento",
+   "empresa": "Google",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "grmnc4",
+   "titulo": "Ações da Anthropic disparam após entrada no Nasdaq 100: por que podem cair em 2027",
+   "fonte": "Invezz",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc0dvSFdTa1Y1dThLeWQ0cGYxa2hoLXpJc0U3dUVYUEVmU2tPbWpwc2dmRUpjUWpnSXRBWVh6MGZsZ25Vb3JNaFRLT2tKR0Nja2JTNW4tQU1HY1pVZGFtaFZmN0FUcmw3bWstWW5sSlpjZTI0N2g3NXRnOUYwVzRkVzlqR1Q2ZzNZdXdwWWFXY2pFU1p3Wk9ZY0F5alhLc2hFbW9vMG84cE5UM2otY0FTd3JQNW91WDh6ckxTUHYtcmplZw?oc=5",
+   "data": "2026-12-28T14:21:33.000Z",
+   "cat": "Movimento",
+   "empresa": "Anthropic",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "1hxi6w1",
    "titulo": "NVIDIA GeForce RTX 5090: preços disparam na Coreia do Sul e preocupam entusiastas ao redor do mundo",
@@ -1741,18 +1813,6 @@
    "cat": "Lançamento",
    "empresa": "GTA VI",
    "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1m1wbg8",
-   "titulo": "Prévia da inflação acelera para 0,67% em dezembro e fecha 2026 em 5,08%, acima do teto da meta",
-   "fonte": "Folha de Goiás",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUUZmaUo0SXVsdGoyQUpBOW43WUxPaS1UYXZMVDREQ28tNFhGcG1ienlWZ1Nrdzc0cmNSNWtVT1ZhR1MxUWdfdzV0QTlOc2pSNHNpY3AyWEhRSXJxRkUzckV2SUF2YkJLOE0wSDF6Y08wdkUtQzc0YkVRd3hsNXdwXzZtRVU0VWlZMUJaTGF1WTZaY3NaRExZRnZYXzhLN2xKblJoMUdhNGZmLUx2RnlQVEhVYlZCREszV2xtQ3hQaUU2QQ?oc=5",
-   "data": "2026-12-25T14:42:24.000Z",
-   "cat": "Mercado",
-   "empresa": "Meta",
-   "score": 7,
    "marco": false,
    "avisado": false
   }
