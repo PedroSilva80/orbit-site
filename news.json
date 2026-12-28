@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T23:30:33.999Z",
+ "atualizado": "2026-12-28T00:00:41.135Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "zlish8",
+   "titulo": "Eduardo Brito põe necessidades do Vale em evidência no balanço de 2026",
+   "fonte": "Blog do Chico Soares",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRVZYY2x0dVRqR1Z0TGtfZlpNT0NsRGdzY3NfR1Z5X1JlS3ZpT0VpNVhjenJDOVlWUEtlUGhjSHdCTFB3bnlRMHdJbzJLUE1EM3VpTmtxY08zbGxuQTdFT2psVUhzbXRBVnozT3I2WV80ajVuZTVMZ3BoUUVBWXNKUzdTYWVjTjcyRy1ET3M2UmN2VkJGRXNsYmV0MU8wU0p3?oc=5",
+   "data": "2026-12-27T23:53:34.000Z",
+   "cat": "Resultado",
+   "empresa": "Vale",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "wivups",
    "titulo": "Google lança proteções no Gemini em meio a temores sobre criptografia",
@@ -1511,18 +1523,6 @@
    "cat": "Movimento",
    "empresa": "Bradesco",
    "score": 5,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "byozse",
-   "titulo": "Sem ajuste fiscal, dólar pode chegar a R$ 6,50 e agravar inflação em 2027, diz Sérgio Vale",
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOWphZ25TdUFOYWxWTUJMTUtaa0RUSGRuMnppSFZhSlVqSDdHeHRUcURIbERtVGVDS3ZQTmVtWW83ckh4X3l0bC1BUW1lcHBPTzVDdUZuaF84WUhlU2Ztam1LaVBqQzZWWkRTOEpDNi1oVEd4U0R5ZEMzTEVPdVUyM0dKM2lZSXh6bk5mNUVRNXNCUlBqR01PeEJHZF9scDVJZGhRUm9OUk10LUEzcEFDUDRsNVBZMEtiQktqQ0NiRU45UQ?oc=5",
-   "data": "2026-12-24T23:49:00.000Z",
-   "cat": "Mercado",
-   "empresa": "Vale",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
