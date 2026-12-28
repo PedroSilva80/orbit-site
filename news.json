@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T10:00:41.477Z",
+ "atualizado": "2026-12-28T10:30:37.243Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-09": 1796810436862,
@@ -43,6 +43,18 @@
  ],
  "itens": [
   {
+   "id": "1f3k5ez",
+   "titulo": "Ambev (ABEV3): três pregões finais de 2026 reúnem Fed e R$ 8,2 bilhões",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYVQ1ZGpHaDdjUGJ3NzB0bm42UEViRTJ5RnloMlozVUJnd05RMnh2QXVaRy14SDVVdUxlSW5GbldTbU1EdW56MlZmVEtXbEotSU9YeDYxUDc0NnBjVF9WUXY3VEJNZ01Oc2NfLXd6RFBPUlFBMlpwOUd3eExYUTI1bVIzXzI1RXVYTkx6RVUxdEE0eGkyT01VLUZ4SjFOeWRWU1ZaQjIxQXYzbUI0cGpPOWhn?oc=5",
+   "data": "2026-12-28T10:03:32.000Z",
+   "cat": "Mercado",
+   "empresa": "Ambev",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "6hsgd4",
    "titulo": "Sicredi Vale Litoral SC amplia campanha Guardiões da Poupança e lança segunda fase para toda a família",
    "fonte": "No Ponto SC",
@@ -66,6 +78,18 @@
    "marco": true,
    "avisado": true,
    "avisadoEm": 1798452041477
+  },
+  {
+   "id": "1xfmqyp",
+   "titulo": "SoftBank pausa IPO da SB Energy e testa data center de US$ 500 bilhões",
+   "fonte": "iMasters",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWnFscDFsMFZoa2pBblFTNGtMYUFMQzhGYmd0MWZBRjhjbDlhRE1UT2E0R3NWMVg0WTQzTm9YSWpJaDNCdkszSVJEaXh3MG9ENmZSeXB4bnRqYjJpcHZMdjhVdlJDaE9mNUxsVzlOWXlrMTd4UGh6M19OVnFmRHhwbFUzdmhTR2ZKRDNMbm5HT096ZHozOGswdThKWDh1MjF4aUN3?oc=5",
+   "data": "2026-12-28T09:05:48.000Z",
+   "cat": "IPO",
+   "empresa": "",
+   "score": 7,
+   "marco": true,
+   "avisado": false
   },
   {
    "id": "un5iry",
@@ -161,7 +185,8 @@
    "empresa": "Meta",
    "score": 9,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1798453837243
   },
   {
    "id": "1ap0yp0",
@@ -1619,18 +1644,6 @@
    "empresa": "Netflix",
    "score": 6,
    "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "13x1z0t",
-   "titulo": "CEO da N Sports renuncia ao cargo após atrasos salariais e calote dado pelo SBT",
-   "fonte": "TV Pop",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ackZZc2tLM0d1cHVjYm1ON0daQk5DeGN5bU81ZjV5UDhsNVVzd1RKazJVTkNqVVgwWTA3clVtdDRObHdLZlhNVVpR?oc=5",
-   "data": "2026-12-25T10:01:00.000Z",
-   "cat": "Liderança",
-   "empresa": "",
-   "score": 6,
-   "marco": true,
    "avisado": false
   }
  ]
