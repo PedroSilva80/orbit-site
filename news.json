@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T00:00:41.135Z",
+ "atualizado": "2026-12-28T01:00:39.146Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -75,6 +75,18 @@
    "cat": "Lançamento",
    "empresa": "Google",
    "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1g1j8ce",
+   "titulo": "Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdlRwZ3IyNDVqVzFqWDAxYmhzSGp0ZFlIYkZOclkxbEVfU0MwXzk1NjZ0WkdjWThQakZCdFhEcnpEa2FpUEdWRXVfQjY1Vnh2M1J3N0JzaEhxbVJiaDNEWlI2aC1HRlh4cDF0NURaTC1pYnRXcnFvaWg4dld6VVhPbFh0dkhJNHozSGo3YjM0ODlwd29hdktFeUlOaWNiQnppcTctd1JraHN5X3NMRWNxYk81dGZBYjNzTHViMjdR0gHDAUFVX3lxTE1kZ21TVllIOWZDc09kTzAxTlctMTZxa0RrRjRDWF9lTmxtMHN6NlFFYnRzSWo0SG9iX3JLNHYwMml6TGprcUJTbWYySWVKRDFoZUJvWHl4aTVkWTNiNEROSnQ3MzNlT2tfdENmSFc2QnFlRkRYNGdGZGNlcmx3Z1lhV2hpWFZiQUZhenFiOEx6UnVQRkJOZEFtS1l3MTlhbzZsUG5hcUFERHNZWFhLNU5uVUtoLWlqWWgxdENUdVNSY1ZIWQ?oc=5",
+   "data": "2026-12-27T20:00:00.000Z",
+   "cat": "Mercado",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
