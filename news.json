@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T11:30:48.157Z",
+ "atualizado": "2026-12-28T12:00:38.019Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-09": 1796810436862,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1w60rgv",
+   "titulo": "GTA VI tem uma missão Nota 10 e sete quase perfeitas",
+   "fonte": "MeuPlayStation",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ0RCTmdLMjgxVXRCcUJib0VVNjV0N1ZZZklrcnVtbWVuaHd5QlVFTjhFbVRpNi05SXptVEhoQUx5MzFSQXRJbGlwQUtobGRBdW1zbkZkdFJvWU52NlU2M1l4WUNBR1ZVc2JhYTFpSEdtbjBHbUN1X3ZGS0gtYks4Xy1KRU1hRVhFYTU4?oc=5",
+   "data": "2026-12-28T11:52:59.000Z",
+   "cat": "Lançamento",
+   "empresa": "GTA VI",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "kvwgu2",
    "titulo": "Singapura acusa Megaspeed de fraude em transferência de servidores com chips da Nvidia",
