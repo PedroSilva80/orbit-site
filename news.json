@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T06:00:36.881Z",
+ "atualizado": "2026-12-28T06:30:44.504Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -50,6 +50,18 @@
    "data": "2026-12-28T05:18:13.000Z",
    "cat": "Risco grave",
    "empresa": "Meta",
+   "score": 8,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "klz3v1",
+   "titulo": "Filme de investigação da Netflix com 92% de aprovação merece sua lista",
+   "fonte": "A TARDE",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa1hmV0FXTTk0QkpDWFo5ak5EcG5PdkJrbUlMenJ1SzZUazEyMHozdE5FWkRudHpLa2xpMjBKbkU2U011ZHh5XzNtMkRvdHdPUS1haXNjWk54WENtbkIwSVBSZkdadXVVZElpMFNtQnFzWXZQLWpFa0Z2VkFZMGlPQ3VBSFhaSFlOcWpuY0lWaElFSmgyWEc1YTlOdHpIQkRqd0d2TlBEeHRyTk4weU5B0gG3AUFVX3lxTE9MMGJRM3lKZ3VjRU9fdHp1azRsSWM1cFNOa2ZVTGNCSU9BNnpZS1JZbVNBR3J6VzAyeWw5R3prMk16R1J6OWNRUTFzVjdPcHpjSFBrbnpyaUF3SFJEUThuQkF4UzY1VHVndmRVQW9ISkxLd2hMWkRaR0FWM2JTcjEySlpBVzBfQmppLWF4dW5QTU9vb29UWFotS1NxVThxbzV6d1A0alpyY3pDMTFJOWdNYk4xSi1Mcw?oc=5",
+   "data": "2026-12-28T05:13:13.000Z",
+   "cat": "Risco grave",
+   "empresa": "Netflix",
    "score": 8,
    "marco": false,
    "avisado": false
@@ -1609,18 +1621,6 @@
    "marco": true,
    "avisado": true,
    "avisadoEm": 1798192845305
-  },
-  {
-   "id": "1mjvaim",
-   "titulo": "SB Energy pode suspender IPO, recuperação das ações do SoftBank não deve durar",
-   "fonte": "TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHlWSE1UNFowT0FScWptMTdoUW55QWZHbUVrRXlnak04cENfdThXT1dZSUQyTTRYbTJXdXg3MnFLT1RSbUU4MFpiMVN4SEQ5MnJOSHZnVy0xUGc1cy0yR3ZyMnE0ZkRyUy00OWFoNjJNZ0VzdVhfWEl5VXhiRGZvTFNRblBMNXhwZzVmczlxcmlndEdaa0l3SmJuSm9VMFVvV29XU3JVcmNBd1BHMW14a19Xb04wVUMwR3c?oc=5",
-   "data": "2026-12-25T06:09:42.000Z",
-   "cat": "IPO",
-   "empresa": "",
-   "score": 6,
-   "marco": true,
-   "avisado": false
   }
  ]
 }
