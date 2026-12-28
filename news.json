@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T10:30:37.243Z",
+ "atualizado": "2026-12-28T11:00:38.023Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-09": 1796810436862,
@@ -51,6 +51,18 @@
    "cat": "Mercado",
    "empresa": "Ambev",
    "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1wosscn",
+   "titulo": "Azzas 2154 (AZZA3) aprova cisão com 74,07% e define divisão das marcas",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY3ktNXUtX0xURGNidjR2dXRrd0lGYkpHZ2pOSm9TZS1mdzllQ256SjdNNXNXVUhyRFVlQkhKUS1oSklYNFYwYTVCVlA3R3RaSG9raGRYMnFtVWxnN1J3Ni1PZWhHa1VkeWkwYnBmT1pLQWpReFR6RFYyYk9DZnhvZHg5TzBHOS00ZHZkREd1UUhlNmtQaHJIUEo2d0xhWWRHUGk4a1dFTjltd0tiRnBWSUp0Yw?oc=5",
+   "data": "2026-12-28T10:02:30.000Z",
+   "cat": "Corporativo",
+   "empresa": "",
+   "score": 4,
    "marco": false,
    "avisado": false
   },
@@ -161,7 +173,8 @@
    "empresa": "Netflix",
    "score": 8,
    "marco": false,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1798455638023
   },
   {
    "id": "1aw8wti",
