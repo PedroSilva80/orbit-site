@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-28T09:41:14.422Z",
+ "atualizado": "2026-12-28T10:00:41.477Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
-  "dig|2026-12-08": 1796724037572,
   "dig|2026-12-09": 1796810436862,
   "dig|2026-12-10": 1796896831316,
   "dig|2026-12-11": 1796983229993,
@@ -21,7 +20,8 @@
   "dig|2026-12-24": 1798106438144,
   "dig|2026-12-25": 1798192845305,
   "dig|2026-12-26": 1798279247798,
-  "dig|2026-12-27": 1798365651614
+  "dig|2026-12-27": 1798365651614,
+  "dig|2026-12-28": 1798452041477
  },
  "agenda": [
   {
@@ -64,7 +64,8 @@
    "empresa": "OpenAI",
    "score": 9,
    "marco": true,
-   "avisado": false
+   "avisado": true,
+   "avisadoEm": 1798452041477
   },
   {
    "id": "un5iry",
@@ -1630,30 +1631,6 @@
    "empresa": "",
    "score": 6,
    "marco": true,
-   "avisado": false
-  },
-  {
-   "id": "1sqknwv",
-   "titulo": "Holanda proíbe venda de óculos da Meta e cita centenas de mulheres filmadas às escondidas",
-   "fonte": "UOL",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ1VBY0ROZjl5TkY3WHpXX2RZN0xrMUpYQ3JkeXBGYWxlaktFLXNGejdmUDkxNkhjUlBPdnM4NkVKYnhnaU0zTGdPNlI3eDl4R3NZQ1lpZVFHQzZVT2h2OTQwZnhLMGRndUpqRXZNRy1zZ1lFc01FM3R5UVpZM2J3OUttT3RXRTNhVUJVaG9heDjSAZYBQVVfeXFMTkR4dDJsQms3T2tzd1pmc0lUdmsxQVV3MGRHeWpoSXRXNjNrNUdUQmJGVl9Zc0JPdl9oSVo4bGtsa0ZDUm5kWGF3eVFSSXkwQU1yd2l6LXFSS05rYXc4em1MV1k0UUszeTBHMGRld1pqWVJCVDNQOXVzdFJnXzQyTkM2R3BJVFNJeEJfQU0xbTJjdkJtMWtB?oc=5",
-   "data": "2026-12-25T09:46:53.000Z",
-   "cat": "Regulação",
-   "empresa": "Meta",
-   "score": 6,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "qk4ute",
-   "titulo": "Calor recorde Taubaté e Natal com 36°C no Vale do Paraíba | Metrovale",
-   "fonte": "Metrovale Notícias",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdnd4UjRJNEdlMElYUWdWR0V0UEI3dWtJdFVyUWczbWdaX1VDRE16Z0liMGVGNFFQMHRKYjhOMWFzWjhNeUphdWxfbVp5WFMtU194V1hqVjhpbl81aDE0UGNfdEd4MUJ6R2JCLW9YejVJYThMSi1VLVdPdDZnQmNsNnJqeThHSk04NVA3aW9kaWhDS3M?oc=5",
-   "data": "2026-12-25T09:44:41.000Z",
-   "cat": "Movimento",
-   "empresa": "Vale",
-   "score": 5,
-   "marco": false,
    "avisado": false
   }
  ]
