@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T14:00:52.013Z",
+ "atualizado": "2026-12-28T14:30:36.162Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-09": 1796810436862,
@@ -43,6 +43,30 @@
  ],
  "itens": [
   {
+   "id": "1hxi6w1",
+   "titulo": "NVIDIA GeForce RTX 5090: preços disparam na Coreia do Sul e preocupam entusiastas ao redor do mundo",
+   "fonte": "TudoCelular.com",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbnpBbmlheW1ZU1R4NkRoRVRwT1djZ2tSaTA3ZmlpTmF2TmR6eVROcEFTdXl5X09rbjhicEFsUEwxVTE0V0JIVTlQUmxhMkptbEp1aHZSeFZYYlh6a3o4LWk3OTFjRlNoY2NKMXdnV3htY0dOTHlrTnFscmRYS2I0Sk5NcGxTdXdXbDNaYi1oc1QwRTJrMWQ4MmNZSDdlaG9xaVAzLWNCNENfUFE?oc=5",
+   "data": "2026-12-28T14:05:39.000Z",
+   "cat": "Movimento",
+   "empresa": "Nvidia",
+   "score": 5,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "1gzjffg",
+   "titulo": "OpenAI enfrenta provas de fogo antes de possível IPO em 2027",
+   "fonte": "Repórter PB",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMW9oczJWUzRnblhJYTZFWHhjY2ZxN2dKLUtjTm1xbkZTekZPeHlfVTlfVTlHXzgtN19TV3o4VHhycHRKNEVMOGoxUi1lcC0wWnduNE52TUlhMEZhNHJHSG1CaVl3eE1tZE9tSC11a1ZxVzFNWHNENDBzb0lwRmJqa04wY3MzeTNOUmROOWpXQmtJR1lZdV9RY3RjaHVmZWd0cDRfa3F6eU9QYUdPZ2w4ZjI5UnJWblVDREg3ZlBSUG81Q25NMmc?oc=5",
+   "data": "2026-12-28T13:52:00.000Z",
+   "cat": "IPO",
+   "empresa": "OpenAI",
+   "score": 9,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "1a4tgv3",
    "titulo": "CVC recebe alerta da B3 por ações abaixo de R$ 1 e diz avaliar grupamento",
    "fonte": "Monitor do Mercado",
@@ -67,6 +91,18 @@
    "avisado": false
   },
   {
+   "id": "87uhlz",
+   "titulo": "Mercado prevê inflação de 5,38% em 2027, acima do teto da meta, e Campo Grande já tem a maior alta do país",
+   "fonte": "A Crítica de Campo Grande",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZWlIQWVnUFRpN0s1QTRURkRYeVBiOEhKLW00MXZuZnI0MU1UcTRvSE9CQjdnVUNuYl9jOS1yTE9jNlVrNnJtVGUtR3RRYzB1YWw5Zm5XUDFyc0trRWlReUJiNXE0Vm9IVTFjN1dGRlJnXzNMb2VJS3MyN2ZhODVNUm9WTS1lcDZSdlhlM18wNW94S1huTG5XZmwtUTVmSE5rNmJOek1xSUVGMllLQXd1ZzdZeEQ?oc=5",
+   "data": "2026-12-28T13:30:00.000Z",
+   "cat": "Mercado",
+   "empresa": "Meta",
+   "score": 7,
+   "marco": false,
+   "avisado": false
+  },
+  {
    "id": "11ikv5k",
    "titulo": "Associação médica pede que Rockstar proíba a violência em hospitais do GTA 6",
    "fonte": "Central Xbox",
@@ -86,6 +122,18 @@
    "data": "2026-12-28T13:00:29.000Z",
    "cat": "Regulação",
    "empresa": "B3",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
+  {
+   "id": "r541ts",
+   "titulo": "Pré-venda de jogos vale a pena? O que Cyberpunk 2077, No Man’s Sky e GTA 6 mostram",
+   "fonte": "Olhar Digital",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZnY1emoxcWFDV0RoRWRBTUVyRmRlVGVCMnZHSUhUemo2NGZ1UkRUYk5PWUFxckdacUJnQ2hDUnMzLU5iczdOenFDa2kzWHdHNm02Wnl5SWh1bEVaY2plY2dzamhxVHlfRjVkcnlocmZNZmNPTi1rOGtGeS1Za3VybmMxaUp3NVlIYWFaR2pRRjVmM04wSHVHeW8zMlBHWTRWZEdOcU9tT2N2b3hZ?oc=5",
+   "data": "2026-12-28T13:00:00.000Z",
+   "cat": "Lançamento",
+   "empresa": "Vale",
    "score": 6,
    "marco": false,
    "avisado": false
@@ -1705,18 +1753,6 @@
    "cat": "Mercado",
    "empresa": "Meta",
    "score": 7,
-   "marco": false,
-   "avisado": false
-  },
-  {
-   "id": "1x4jnuj",
-   "titulo": "Crusoé: Irã é o último país a banir jogo GTA VI",
-   "fonte": "O Antagonista",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd1diU1F5eVFyZVI5Y3pLeEFKME56TVhmdmZSR1l1bHpXYzRFRVdDTlBXWlI5ZmZzeldhNWN6QVFpT0pLUmNJRHRrSUpZVk81RG5ZaXpPY2RSZW5TTzRxSklsbkRiTHlTRTBQYy1KU2ZNNnp5YVhQZXpqV0huT3VUUG16TWczdUV0cU5NWEhBVnFDZFpBd3Ewdw?oc=5",
-   "data": "2026-12-25T14:27:00.000Z",
-   "cat": "Lançamento",
-   "empresa": "GTA VI",
-   "score": 6,
    "marco": false,
    "avisado": false
   }
