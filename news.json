@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T07:30:34.076Z",
+ "atualizado": "2026-12-28T08:30:37.301Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -42,6 +42,18 @@
   }
  ],
  "itens": [
+  {
+   "id": "1xq727o",
+   "titulo": "Banco do Brasil lança pacote emergencial para MS",
+   "fonte": "Acia Araçatuba",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ReGh3S0ZHbmJfTGVoY1Y3ckZLOFF0T3pwTDlmZjlVSDM1aTJXMnJZZDMxZ3luTWkyeGRzcFVKLUpiUHdQR0FWbWt5TURidjNQY2U0UzNyMlMybElPaVpZU2tBR29rQ3VUSWRkaEk4dkpoeFNUMWtSVVplYw?oc=5",
+   "data": "2026-12-28T08:20:58.000Z",
+   "cat": "Lançamento",
+   "empresa": "Banco do Brasil",
+   "score": 6,
+   "marco": false,
+   "avisado": false
+  },
   {
    "id": "15jf1jh",
    "titulo": "A Meta está colaborando com parceiros internacionais para desmantelar as operações de centros de fraude.",
