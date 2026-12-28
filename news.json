@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T06:30:44.504Z",
+ "atualizado": "2026-12-28T07:30:34.076Z",
  "agendaCal": "2026-12-17T13:00:42.769Z",
  "eventosAvisados": {
   "dig|2026-12-08": 1796724037572,
@@ -1608,19 +1608,6 @@
    "marco": false,
    "avisado": true,
    "avisadoEm": 1798205434085
-  },
-  {
-   "id": "1bmqn79",
-   "titulo": "Estrutura pouco usual da Nvidia levou empresa a valer US$ 5 trilhões, mas também quase gerou sua falência",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPOEI1cGdxVE9pZnhEaHRlWFFVZFByZUo2QUV2VmlidzYzbjJLM3NnZEhySVZSMzQ2a0Y5WEFmNGo3dnhtZmdqTWRKYmFfcVlreEkwMDlxUVVxbjFBdXN5NzhqX1Blc0k2R1ZZZ2JZZnZLRWR4YTZPOWg0RUl2bDZNNnZRbzk0TU5jdTFzMW5EZXk3RVhuaUstRTF0Nmg5ejBwZmF2Sk5MZFRQcnRxNFNIR1hxNVc4N1dVTWdHaS1zOWZvS2ZaN2ViZ2V0VWtyN3FQa2lBbXBuZ2ZxSGxxRWtFNE5naF9ET3ZHVXpTQmRn?oc=5",
-   "data": "2026-12-25T07:15:37.000Z",
-   "cat": "Risco grave",
-   "empresa": "Nvidia",
-   "score": 10,
-   "marco": true,
-   "avisado": true,
-   "avisadoEm": 1798192845305
   }
  ]
 }
